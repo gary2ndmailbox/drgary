@@ -1,2 +1,5 @@
 # Index backups written by tools/index.py --apply
 *.bak
+
+# macOS Finder metadata
+.DS_Store
