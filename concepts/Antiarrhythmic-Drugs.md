@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Antiarrhythmic Drugs"
 tags: [antiarrhythmic-drugs, atrial-fibrillation, ventricular-arrhythmia, pharmacology, proarrhythmia]
-source_count: 5
 last_updated: 2026-05-16
 ---
 

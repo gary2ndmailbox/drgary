@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Bicuspid Aortic Valve"
 tags: [valvular-heart-disease, bicuspid-aortic-valve, congenital-heart-disease, genetics, aortic-stenosis]
-source_count: 1
 ---
 
 # Bicuspid Aortic Valve (BAV)

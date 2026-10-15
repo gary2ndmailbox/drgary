@@ -2,7 +2,6 @@
 dg-publish: true
 title: "CHA2DS2-VA Score"
 tags: [atrial-fibrillation, stroke-prevention, anticoagulation, risk-stratification]
-source_count: 2
 last_updated: 2026-04-12
 ---
 

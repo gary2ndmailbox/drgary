@@ -2,7 +2,6 @@
 dg-publish: true
 title: "SCAI Shock Classification"
 tags: [cardiogenic-shock, risk-stratification, hemodynamic-monitoring, guidelines]
-source_count: 3
 last_updated: 2026-05-25
 ---
 

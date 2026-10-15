@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Circadian Rhythm and Cardiac Electrophysiology"
 tags: [circadian-rhythm, sudden-cardiac-death, cardiac-electrophysiology, ion-channels, arrhythmia-mechanisms]
-source_count: 1
 last_updated: 2026-05-01
 ---
 

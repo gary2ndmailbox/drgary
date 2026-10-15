@@ -5,7 +5,6 @@ tags:
   - pulmonary-embolism
   - risk-stratification
   - guidelines
-source_count: 2
 last_updated: 2026-04-21
 ---
 

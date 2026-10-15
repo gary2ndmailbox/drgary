@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Pharmacogenomics in Heart Failure"
 tags: [pharmacogenomics, heart-failure, precision-medicine, beta-blockers, CYP450]
-source_count: 1
 last_updated: 2026-04-29
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Atrial Septal Defect"
 tags: [atrial-septal-defect, adult-congenital-heart-disease, congenital-heart-disease, pulmonary-arterial-hypertension, arrhythmia-management]
-source_count: 5
 last_updated: 2026-05-28
 ---
 

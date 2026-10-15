@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Primary Mitral Regurgitation"
 tags: [valvular-heart-disease, mitral-regurgitation]
-source_count: 2
 last_updated: 2026-04-19
 ---
 

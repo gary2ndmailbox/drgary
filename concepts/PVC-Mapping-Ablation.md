@@ -2,7 +2,6 @@
 dg-publish: true
 title: "PVC Mapping and Ablation"
 tags: [premature-ventricular-complexes, catheter-ablation, ventricular-arrhythmias, electrophysiology, mapping]
-source_count: 2
 last_updated: 2026-05-29
 ---
 

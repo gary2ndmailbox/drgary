@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Sports Cardiology and Shared Decision-Making"
 tags: [sports-cardiology, shared-decision-making, sudden-cardiac-death, guidelines]
-source_count: 1
 last_updated: 2026-04-25
 ---
 

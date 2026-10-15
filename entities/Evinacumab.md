@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Evinacumab"
 tags: [angptl3, familial-hypercholesterolemia, lipid-lowering-therapy, monoclonal-antibody]
-source_count: 1
 ---
 
 # Evinacumab

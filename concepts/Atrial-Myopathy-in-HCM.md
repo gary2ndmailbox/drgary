@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Atrial Myopathy in HCM"
 tags: [hypertrophic-cardiomyopathy, atrial-fibrillation, atrial-myopathy, genetics]
-source_count: 2
 last_updated: 2026-04-12
 ---
 

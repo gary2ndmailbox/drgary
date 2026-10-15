@@ -2,7 +2,6 @@
 dg-publish: true
 title: "AI in Cardio-Oncology"
 tags: [cardio-oncology, artificial-intelligence, precision-medicine, cardiotoxicity, multi-omics]
-source_count: 1
 last_updated: 2026-04-25
 ---
 

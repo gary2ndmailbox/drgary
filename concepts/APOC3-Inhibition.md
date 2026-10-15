@@ -2,7 +2,6 @@
 dg-publish: true
 title: "APOC3 Inhibition"
 tags: [apolipoprotein-C-III, hypertriglyceridemia, antisense-oligonucleotide, lipid-lowering-therapy, cardiovascular-risk]
-source_count: 1
 last_updated: 2026-05-21
 ---
 

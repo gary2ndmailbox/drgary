@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Early Repolarization Syndrome"
 tags: [channelopathies, inherited-arrhythmias, sudden-cardiac-death, ERS]
-source_count: 2
 last_updated: 2026-04-11
 ---
 

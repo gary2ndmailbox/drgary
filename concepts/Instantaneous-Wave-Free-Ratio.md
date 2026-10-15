@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Instantaneous Wave-Free Ratio (iFR)"
 tags: [ifr-guided-pci, coronary-physiology, fractional-flow-reserve, coronary-artery-disease, stemi]
-source_count: 1
 last_updated: 2026-05-19
 ---
 

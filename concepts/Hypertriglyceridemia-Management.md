@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Hypertriglyceridemia Management"
 tags: [hypertriglyceridemia, lipid-lowering-therapy, apolipoprotein-C-III, cardiovascular-risk, pancreatitis]
-source_count: 1
 last_updated: 2026-10-15
 ---
 

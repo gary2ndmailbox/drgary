@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiac Action Potential"
 tags: [cardiac-electrophysiology, channelopathies, ion-channels]
-source_count: 4
 last_updated: 2026-05-01
 ---
 

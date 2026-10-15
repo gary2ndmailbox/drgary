@@ -2,7 +2,6 @@
 dg-publish: true
 title: "ACMG Secondary Findings"
 tags: [actionable-genotypes, ACMG-secondary-findings, genetics, population-genomics, genetic-testing]
-source_count: 2
 last_updated: 2026-05-17
 ---
 

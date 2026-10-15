@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Pericardial Effusion and Cardiac Tamponade"
 tags: [pericarditis, pericardial-effusion, cardiac-tamponade, cardiac-imaging, pericardiocentesis]
-source_count: 1
 last_updated: 2026-05-27
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Preeclampsia"
 tags: [preeclampsia, hypertensive-disorders-of-pregnancy, maternal-health, placenta, angiogenesis]
-source_count: 2
 last_updated: 2026-04-28
 ---
 

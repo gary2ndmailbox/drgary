@@ -2,7 +2,6 @@
 dg-publish: true
 title: "DSC2 (Desmocollin-2)"
 tags: [genetics, arrhythmogenic-cardiomyopathy, ARVC, desmosome]
-source_count: 1
 last_updated: 2026-05-05
 ---
 

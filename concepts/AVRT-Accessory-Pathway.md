@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Atrioventricular Reentrant Tachycardia (AVRT) and Accessory Pathways"
 tags: [supraventricular-tachycardia, accessory-pathway, AVRT, wolff-parkinson-white, pre-excitation]
-source_count: 2
 last_updated: 2026-05-21
 ---
 

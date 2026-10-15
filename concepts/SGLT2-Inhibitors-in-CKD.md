@@ -2,7 +2,6 @@
 dg-publish: true
 title: "SGLT2 Inhibitors in Chronic Kidney Disease"
 tags: [sglt2-inhibitors, chronic-kidney-disease, empagliflozin, cardiorenal-outcomes, nephroprotection]
-source_count: 6
 last_updated: 2026-05-22
 ---
 

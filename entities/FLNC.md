@@ -2,7 +2,6 @@
 dg-publish: true
 title: "FLNC (Filamin-C)"
 tags: [genetics, arrhythmogenic-cardiomyopathy, ALVC, cardiomyopathy-genetics]
-source_count: 4
 last_updated: 2026-05-10
 ---
 

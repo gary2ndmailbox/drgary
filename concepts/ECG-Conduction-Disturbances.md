@@ -2,7 +2,6 @@
 dg-publish: true
 title: "ECG Conduction Disturbances"
 tags: [electrocardiography, bundle-branch-block, intraventricular-conduction, ECG-standardization, ventricular-preexcitation]
-source_count: 6
 last_updated: 2026-05-30
 ---
 

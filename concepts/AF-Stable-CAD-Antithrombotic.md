@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Antithrombotic Strategy in AF with Stable Coronary Artery Disease"
 tags: [atrial-fibrillation, coronary-artery-disease, anticoagulation, antithrombotic-therapy, edoxaban]
-source_count: 4
 last_updated: 2026-05-30
 ---
 

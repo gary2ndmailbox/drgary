@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Aneurysm-Osteoarthritis Syndrome"
 tags: [connective-tissue-disorders, aortic-aneurysm, tgf-beta-signaling, genetics, related-marfan-diseases]
-source_count: 1
 ---
 
 # Aneurysm-Osteoarthritis Syndrome

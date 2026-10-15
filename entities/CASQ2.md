@@ -7,7 +7,6 @@ tags:
   - channelopathies
   - CPVT
   - gene-therapy
-source_count: 9
 last_updated: 2026-05-10
 ---
 

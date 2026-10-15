@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Iron Deficiency in Heart Failure"
 tags: [iron-deficiency, heart-failure, HFrEF, intravenous-iron, ferric-carboxymaltose]
-source_count: 4
 last_updated: 2026-05-17
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Q-Wave Remodeling"
 tags: [myocardial-infarction, electrocardiography, late-gadolinium-enhancement, stemi, cardiac-mri]
-source_count: 1
 last_updated: 2026-05-01
 ---
 

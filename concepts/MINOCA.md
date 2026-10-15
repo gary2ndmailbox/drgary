@@ -2,7 +2,6 @@
 dg-publish: true
 title: "MINOCA"
 tags: [MINOCA, myocardial-infarction, coronary-vasospasm, SCAD, coronary-microvascular-dysfunction]
-source_count: 2
 last_updated: 2026-04-29
 ---
 

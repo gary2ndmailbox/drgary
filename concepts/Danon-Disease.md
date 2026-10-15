@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Danon Disease"
 tags: [lysosomal-storage-disorder, hypertrophic-cardiomyopathy, gene-therapy, LAMP2, X-linked]
-source_count: 1
 last_updated: 2026-05-18
 ---
 

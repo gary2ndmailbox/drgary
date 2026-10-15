@@ -2,7 +2,6 @@
 dg-publish: true
 title: "MYBPC3 (Cardiac Myosin Binding Protein C)"
 tags: [genetics, hypertrophic-cardiomyopathy, sarcomere, sudden-cardiac-death, MYBPC3, gene-therapy, cardiomyopathy, DCM]
-source_count: 4
 last_updated: 2026-05-17
 ---
 

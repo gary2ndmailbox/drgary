@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Lipid Gene Therapy"
 tags: [gene-therapy, lipid-lowering-therapy, PCSK9, familial-hypercholesterolemia, cardiovascular-genetics]
-source_count: 3
 last_updated: 2026-10-15
 ---
 

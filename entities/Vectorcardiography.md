@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Vectorcardiography"
 tags: [vectorcardiography, Frank-lead-system, ECG-derived-VCG, QRS-T-angle, cardiac-signal-processing]
-source_count: 2
 ---
 
 # Vectorcardiography

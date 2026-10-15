@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Anderson-Fabry Disease (AFD)"
 tags: [fabry-disease, lysosomal-storage-disorders, cardiomyopathy, hypertrophic-cardiomyopathy, genetics]
-source_count: 4
 last_updated: 2026-05-02
 ---
 

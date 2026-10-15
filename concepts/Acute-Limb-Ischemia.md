@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Acute Limb Ischemia (ALI)"
 tags: [peripheral-artery-disease, vascular-emergency, revascularization]
-source_count: 1
 last_updated: 2026-04-24
 ---
 

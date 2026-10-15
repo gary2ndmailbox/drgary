@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Paroxysmal AV Block"
 tags: [paroxysmal-AV-block, His-Purkinje-system, tachycardia-dependent-block, concealed-conduction, atrioventricular-block]
-source_count: 1
 last_updated: 2026-05-30
 ---
 

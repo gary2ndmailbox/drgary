@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Heart-Healthy Dietary Patterns"
 tags: [cardiovascular-prevention, dietary-control, nutrition-guidelines, ultraprocessed-foods, primary-prevention]
-source_count: 4
 last_updated: 2026-05-28
 ---
 

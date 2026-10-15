@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Sinus Node Dysfunction"
 tags: [sinus-node-dysfunction, bradycardia, permanent-pacing, chronotropic-incompetence, tachy-brady-syndrome]
-source_count: 1
 last_updated: 2026-05-23
 ---
 

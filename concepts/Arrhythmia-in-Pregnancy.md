@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Arrhythmia in Pregnancy"
 tags: [pregnancy, arrhythmia, antiarrhythmic-drugs, maternal-arrhythmia, cardio-obstetrics]
-source_count: 3
 last_updated: 2026-05-22
 ---
 

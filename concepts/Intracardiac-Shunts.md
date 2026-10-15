@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Intracardiac Shunts"
 tags: [intracardiac-shunt, congenital-heart-disease, pediatric-hemodynamics, cardiac-output, hemodynamic-monitoring]
-source_count: 2
 last_updated: 2026-05-28
 ---
 

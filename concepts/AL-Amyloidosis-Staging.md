@@ -2,7 +2,6 @@
 dg-publish: true
 title: "AL Amyloidosis — Staging and Risk Stratification"
 tags: [al-amyloidosis, amyloid-staging, plasma-cell-dyscrasia, cardiac-amyloidosis, biomarkers]
-source_count: 1
 last_updated: 2026-05-18
 ---
 

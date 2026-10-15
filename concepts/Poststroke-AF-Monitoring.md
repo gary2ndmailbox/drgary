@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Post-Stroke AF Monitoring"
 tags: [atrial-fibrillation, stroke-prevention, cardiac-monitoring, anticoagulation, guidelines]
-source_count: 1
 last_updated: 2026-05-25
 ---
 

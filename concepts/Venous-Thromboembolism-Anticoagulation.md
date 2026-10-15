@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Venous Thromboembolism — Anticoagulation"
 tags: [venous-thromboembolism, noac, anticoagulation, apixaban, rivaroxaban, extended-anticoagulation, provoked-VTE, bleeding-risk]
-source_count: 2
 last_updated: 2026-05-20
 ---
 

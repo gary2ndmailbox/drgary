@@ -6,7 +6,6 @@ tags:
   - pulmonary-hypertension
   - RV-PA-coupling
   - hemodynamics
-source_count: 2
 last_updated: 2026-05-17
 ---
 

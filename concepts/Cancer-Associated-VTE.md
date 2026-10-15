@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cancer-Associated VTE"
 tags: [cancer-associated-VTE, venous-thromboembolism, anticoagulation, cardio-oncology, thrombosis]
-source_count: 2
 last_updated: 2026-05-19
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "HCM Risk-SCD (and HCM Risk-Kids)"
 tags: [sudden-cardiac-death, HCM, diagnostics, risk-stratification, guideline]
-source_count: 5
 last_updated: 2026-05-30
 ---
 

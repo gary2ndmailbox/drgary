@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Hypertension"
 tags: [hypertension, blood-pressure-management, cardiovascular-risk, guidelines]
-source_count: 9
 last_updated: 2026-05-20
 ---
 

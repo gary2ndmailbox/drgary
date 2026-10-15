@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Hypertrophic Cardiomyopathy (HCM)"
 tags: [cardiomyopathy, sudden-cardiac-death, genetics, multimodality-imaging, guideline]
-source_count: 14
 last_updated: 2026-05-16
 ---
 

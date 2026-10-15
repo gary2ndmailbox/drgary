@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Desmosome (Cardiac)"
 tags: [arrhythmogenic-cardiomyopathy, ARVC, cardiomyopathy-genetics]
-source_count: 1
 last_updated: 2026-04-11
 ---
 

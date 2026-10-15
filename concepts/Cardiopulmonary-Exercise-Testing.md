@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiopulmonary Exercise Testing (CPET)"
 tags: [CPET, heart-failure, COPD, exercise-physiology, cardiopulmonary-interaction]
-source_count: 3
 last_updated: 2026-05-28
 ---
 

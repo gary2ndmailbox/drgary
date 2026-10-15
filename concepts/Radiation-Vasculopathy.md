@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Radiation Vasculopathy"
 tags: [radiation-vasculopathy, cardio-oncology, premature-CAD, radiation-therapy, vascular-toxicity]
-source_count: 1
 last_updated: 2026-05-09
 ---
 

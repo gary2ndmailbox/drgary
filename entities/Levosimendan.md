@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Levosimendan"
 tags: [calcium-sensitizer, inotropes, advanced-heart-failure, pharmacology, heart-failure]
-source_count: 4
 last_updated: 2026-05-26
 ---
 

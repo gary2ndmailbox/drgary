@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Amiodarone"
 tags: [amiodarone, antiarrhythmic-drugs, drug-toxicity, ventricular-arrhythmias, atrial-fibrillation]
-source_count: 7
 ---
 
 # Amiodarone

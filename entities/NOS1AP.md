@@ -2,7 +2,6 @@
 dg-publish: true
 title: "NOS1AP"
 tags: [modifier-genes, long-qt-syndrome, sudden-cardiac-death, NOS1AP, genetics, GWAS]
-source_count: 2
 last_updated: 2026-05-07
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Valvular Heart Disease"
 tags: [valvular-heart-disease, guideline]
-source_count: 2
 last_updated: 2026-10-15
 ---
 

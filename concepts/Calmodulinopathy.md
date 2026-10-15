@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Calmodulinopathy"
 tags: [calmodulinopathy, calcium-handling, long-qt-syndrome, CPVT, channelopathies]
-source_count: 3
 last_updated: 2026-05-10
 ---
 

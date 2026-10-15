@@ -2,7 +2,6 @@
 dg-publish: true
 title: "TAVI (Transcatheter Aortic Valve Implantation)"
 tags: [valvular-heart-disease, TAVI, aortic-stenosis]
-source_count: 8
 last_updated: 2026-05-19
 ---
 

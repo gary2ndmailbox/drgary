@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Hyperacute T-waves"
 tags: [occlusion-MI, ECG-diagnosis, LAD-occlusion, myocardial-ischemia, hyperacute-T-waves]
-source_count: 2
 last_updated: 2026-05-03
 ---
 

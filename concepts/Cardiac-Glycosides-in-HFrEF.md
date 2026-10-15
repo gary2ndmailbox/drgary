@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiac Glycosides in HFrEF"
 tags: [cardiac-glycosides, heart-failure, HFrEF, digoxin, digitoxin]
-source_count: 2
 last_updated: 2026-05-22
 ---
 

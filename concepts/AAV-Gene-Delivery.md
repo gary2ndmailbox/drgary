@@ -2,7 +2,6 @@
 dg-publish: true
 title: "AAV Gene Delivery"
 tags: [gene-therapy, viral-vectors, cardiac-delivery, channelopathies, gene-editing]
-source_count: 6
 last_updated: 2026-05-23
 ---
 

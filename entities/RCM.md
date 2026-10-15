@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Restrictive Cardiomyopathy (RCM)"
 tags: [cardiomyopathy, genetics, heart-failure]
-source_count: 1
 last_updated: 2026-04-11
 ---
 

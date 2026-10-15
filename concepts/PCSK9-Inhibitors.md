@@ -2,7 +2,6 @@
 dg-publish: true
 title: "PCSK9 Inhibitors"
 tags: [PCSK9-inhibitors, LDL-cholesterol, dyslipidemia, cardiovascular-outcomes, lipid-lowering-therapy]
-source_count: 4
 last_updated: 2026-05-27
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Inter-Atrial Block"
 tags: [inter-atrial-block, atrial-cardiomyopathy, electrocardiography, atrial-fibrillation, stroke]
-source_count: 2
 last_updated: 2026-05-16
 ---
 

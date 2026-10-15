@@ -6,7 +6,6 @@ tags:
   - cardiomyopathy-genetics
   - sudden-cardiac-death
   - inherited-arrhythmias
-source_count: 3
 last_updated: 2026-05-05
 ---
 

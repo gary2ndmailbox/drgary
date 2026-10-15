@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Transthyretin Amyloidosis (ATTR)"
 tags: [cardiomyopathy, amyloidosis, genetics, multimodality-imaging]
-source_count: 11
 last_updated: 2026-05-23
 ---
 

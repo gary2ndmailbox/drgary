@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Chronic Coronary Disease"
 tags: [chronic-coronary-disease, secondary-prevention, coronary-artery-disease, angina, revascularization, guidelines]
-source_count: 6
 last_updated: 2026-05-20
 ---
 

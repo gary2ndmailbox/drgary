@@ -2,7 +2,6 @@
 dg-publish: true
 title: "VA Risk Stratification in Dilated Cardiomyopathy"
 tags: [dilated-cardiomyopathy, ventricular-arrhythmias, ICD, sudden-cardiac-death, risk-stratification]
-source_count: 7
 last_updated: 2026-05-14
 ---
 

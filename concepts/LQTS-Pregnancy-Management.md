@@ -6,7 +6,6 @@ tags:
   - pregnancy
   - arrhythmia-management
   - channelopathies
-source_count: 3
 last_updated: 2026-05-22
 ---
 

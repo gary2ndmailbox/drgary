@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Maternal Health Disparities"
 tags: [maternal-health, health-disparities, adverse-pregnancy-outcomes, structural-racism, social-determinants]
-source_count: 2
 ---
 
 # Maternal Health Disparities

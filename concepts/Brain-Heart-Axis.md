@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Brain-Heart Axis"
 tags: [brain-heart-axis, takotsubo-cardiomyopathy, autonomic-nervous-system, catecholamines, neuro-cardiac]
-source_count: 1
 last_updated: 2026-05-10
 ---
 

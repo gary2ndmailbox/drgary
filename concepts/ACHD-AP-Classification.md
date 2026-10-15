@@ -2,7 +2,6 @@
 dg-publish: true
 title: "ACHD Anatomic–Physiologic (AP) Classification"
 tags: [congenital-heart-disease, risk-stratification, guideline]
-source_count: 2
 last_updated: 2026-05-26
 ---
 

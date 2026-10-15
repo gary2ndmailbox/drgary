@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Constrictive Pericarditis vs Restrictive Cardiomyopathy"
 tags: [pericardial-disease, restrictive-cardiomyopathy, hemodynamics, cardiac-catheterization, right-heart-failure]
-source_count: 2
 last_updated: 2026-04-20
 ---
 

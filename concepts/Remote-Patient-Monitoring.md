@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Remote Patient Monitoring in Cardiovascular Medicine"
 tags: [wearable-digital-health, remote-patient-monitoring, heart-failure, atrial-fibrillation, cardiovascular-monitoring]
-source_count: 1
 last_updated: 2026-05-17
 ---
 

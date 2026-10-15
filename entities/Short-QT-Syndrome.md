@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Short QT Syndrome"
 tags: [channelopathies, inherited-arrhythmias, sudden-cardiac-death, SQTS, KCNH2, quinidine]
-source_count: 5
 last_updated: 2026-05-07
 ---
 

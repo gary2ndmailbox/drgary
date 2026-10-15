@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Heart Failure with Preserved Ejection Fraction (HFpEF)"
 tags: [heart-failure, HFpEF, SGLT2-inhibitors, echocardiography, diastolic-function]
-source_count: 18
 last_updated: 2026-05-18
 ---
 

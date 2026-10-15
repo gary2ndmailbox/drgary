@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Patisiran"
 tags: [patisiran, RNA-interference, attr-cardiomyopathy, TTR-knockdown, heart-failure]
-source_count: 1
 last_updated: 2026-05-17
 ---
 

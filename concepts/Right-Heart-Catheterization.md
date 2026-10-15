@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Right Heart Catheterization"
 tags: [right-heart-catheterization, pulmonary-hypertension, heart-failure, cardiogenic-shock, advanced-heart-failure, invasive-hemodynamics]
-source_count: 4
 last_updated: 2026-05-25
 ---
 

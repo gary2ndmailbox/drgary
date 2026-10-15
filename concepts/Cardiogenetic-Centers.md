@@ -6,7 +6,6 @@ tags:
   - arrhythmia
   - channelopathy
   - cardiomyopathy
-source_count: 2
 last_updated: 2026-04-28
 ---
 

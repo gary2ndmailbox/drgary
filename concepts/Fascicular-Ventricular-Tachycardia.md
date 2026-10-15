@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Fascicular Ventricular Tachycardia"
 tags: [fascicular-ventricular-tachycardia, ventricular-arrhythmias, electrocardiography, idiopathic-VT, verapamil-sensitive]
-source_count: 1
 last_updated: 2026-05-21
 ---
 

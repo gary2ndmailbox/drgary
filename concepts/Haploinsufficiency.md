@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Haploinsufficiency"
 tags: [haploinsufficiency, genetics, MYBPC3, hypertrophic-cardiomyopathy, gene-therapy]
-source_count: 1
 last_updated: 2026-05-09
 ---
 

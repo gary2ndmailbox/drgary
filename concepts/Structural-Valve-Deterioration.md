@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Structural Valve Deterioration"
 tags: [valvular-heart-disease, prosthetic-valves]
-source_count: 3
 last_updated: 2026-05-17
 ---
 

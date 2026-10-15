@@ -2,7 +2,6 @@
 dg-publish: true
 title: "AI-ECG Detection of LV Scar in HCM"
 tags: [hypertrophic-cardiomyopathy, artificial-intelligence, ECG, LV-scar, explainability]
-source_count: 1
 last_updated: 2026-05-30
 ---
 

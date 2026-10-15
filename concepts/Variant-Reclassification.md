@@ -6,7 +6,6 @@ tags:
   - channelopathy
   - cardiomyopathy
   - genetic-testing
-source_count: 4
 last_updated: 2026-04-28
 ---
 

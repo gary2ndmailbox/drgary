@@ -5,7 +5,6 @@ tags:
   - pulmonary-hypertension
   - pulmonary-arterial-hypertension
   - risk-stratification
-source_count: 3
 last_updated: 2026-05-16
 ---
 

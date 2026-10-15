@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Pericarditis"
 tags: [pericarditis, inflammation, cardiac-imaging, anti-IL1, guidelines]
-source_count: 1
 last_updated: 2026-05-27
 ---
 

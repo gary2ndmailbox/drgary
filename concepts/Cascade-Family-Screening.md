@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cascade Family Screening (ACM & HCM)"
 tags: [arrhythmogenic-cardiomyopathy, hypertrophic-cardiomyopathy, genetics, cardiomyopathy-genetics]
-source_count: 9
 last_updated: 2026-04-29
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Blood Pressure Target in Type 2 Diabetes"
 tags: [type-2-diabetes, hypertension, blood-pressure-control, cardiovascular-outcomes-trial, guidelines]
-source_count: 2
 last_updated: 2026-05-20
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Olezarsen"
 tags: [antisense-oligonucleotide, apolipoprotein-C-III, hypertriglyceridemia, lipid-lowering-therapy]
-source_count: 1
 ---
 
 # Olezarsen

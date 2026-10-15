@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Coronary Vasospasm"
 tags: [coronary-vasospasm, MINOCA, vasospastic-angina, coronary-artery-disease]
-source_count: 2
 last_updated: 2026-04-30
 ---
 

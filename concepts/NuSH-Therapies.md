@@ -2,7 +2,6 @@
 dg-publish: true
 title: "NuSH Therapies"
 tags: [NuSH-therapy, GLP-1-receptor-agonist, GIP-receptor-agonist, obesity-management, cardiovascular-prevention]
-source_count: 1
 last_updated: 2026-05-25
 ---
 

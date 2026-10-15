@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Genetic Testing in Atrial Fibrillation"
 tags: [genetic-testing, atrial-fibrillation, genetics, rare-variants]
-source_count: 8
 last_updated: 2026-04-16
 ---
 

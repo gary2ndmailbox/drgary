@@ -2,7 +2,6 @@
 dg-publish: true
 title: "DSG2 (Desmoglein-2)"
 tags: [genetics, arrhythmogenic-cardiomyopathy, ARVC, desmosome]
-source_count: 1
 last_updated: 2026-05-05
 ---
 

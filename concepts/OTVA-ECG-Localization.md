@@ -2,7 +2,6 @@
 dg-publish: true
 title: "OTVA ECG Localization"
 tags: [outflow-tract-ventricular-arrhythmia, ECG-localization, catheter-ablation, PVC, ventricular-tachycardia]
-source_count: 2
 last_updated: 2026-05-29
 ---
 

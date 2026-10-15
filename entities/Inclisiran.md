@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Inclisiran"
 tags: [PCSK9-inhibitors, LDL-cholesterol, siRNA, lipid-lowering-therapy, RNA-therapeutics]
-source_count: 2
 ---
 
 # Inclisiran

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Atherosclerosis Pathophysiology"
 tags: [atherosclerosis, inflammation, oxidative-stress, foam-cells, cardiovascular-disease]
-source_count: 1
 last_updated: 2026-05-24
 ---
 

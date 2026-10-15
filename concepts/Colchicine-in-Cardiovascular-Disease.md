@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Colchicine in Cardiovascular Disease"
 tags: [colchicine, anti-inflammatory-therapy, secondary-prevention, acute-myocardial-infarction, coronary-artery-disease]
-source_count: 3
 last_updated: 2026-05-18
 ---
 

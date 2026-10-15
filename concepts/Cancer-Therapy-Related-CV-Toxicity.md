@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cancer Therapy-Related Cardiovascular Toxicity (CTR-CVT)"
 tags: [cardio-oncology, cardiovascular-toxicity, CTRCD, heart-failure, cancer, vascular-toxicity]
-source_count: 8
 last_updated: 2026-05-24
 ---
 

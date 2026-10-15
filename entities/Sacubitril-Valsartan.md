@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Sacubitril–Valsartan (ARNI)"
 tags: [heart-failure, HFrEF, HFpEF, sacubitril-valsartan, angiotensin-neprilysin-inhibition]
-source_count: 3
 ---
 
 # Sacubitril–Valsartan (ARNI)

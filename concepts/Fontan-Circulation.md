@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Fontan Circulation — Adult Management"
 tags: [congenital-heart-disease, Fontan-circulation, single-ventricle, heart-failure, liver-disease]
-source_count: 1
 last_updated: 2026-04-21
 ---
 

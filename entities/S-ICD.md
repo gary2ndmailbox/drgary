@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Subcutaneous ICD (S-ICD)"
 tags: [implantable-cardioverter-defibrillator, subcutaneous-ICD, sudden-cardiac-death, arrhythmia, heart-failure]
-source_count: 1
 ---
 
 # Subcutaneous ICD (S-ICD)

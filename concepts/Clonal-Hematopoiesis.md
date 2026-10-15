@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Clonal Hematopoiesis"
 tags: [clonal-hematopoiesis, cardiovascular-risk, inflammation, atherosclerosis, cardio-oncology]
-source_count: 2
 last_updated: 2026-05-02
 ---
 

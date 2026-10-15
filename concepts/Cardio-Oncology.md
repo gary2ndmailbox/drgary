@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardio-Oncology"
 tags: [cardio-oncology, cardiovascular-toxicity, cancer, multidisciplinary, clonal-hematopoiesis]
-source_count: 7
 last_updated: 2026-05-02
 ---
 

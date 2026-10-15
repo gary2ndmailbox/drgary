@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Late Gadolinium Enhancement (LGE)"
 tags: [multimodality-imaging, cardiomyopathy, diagnostics, sudden-cardiac-death]
-source_count: 5
 last_updated: 2026-05-01
 ---
 

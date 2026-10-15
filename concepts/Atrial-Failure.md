@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Atrial Failure"
 tags: [atrial-cardiomyopathy, atrial-fibrillation, heart-failure]
-source_count: 2
 last_updated: 2026-05-17
 ---
 

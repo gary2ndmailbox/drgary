@@ -2,7 +2,6 @@
 dg-publish: true
 title: "MEPPC (Multifocal Ectopic Premature Purkinje-Related Complexes)"
 tags: [SCN5A, channelopathies, premature-ventricular-complexes, ventricular-arrhythmias, dilated-cardiomyopathy]
-source_count: 1
 last_updated: 2026-05-05
 ---
 

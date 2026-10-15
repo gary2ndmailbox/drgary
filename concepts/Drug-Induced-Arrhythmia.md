@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Drug-Induced Arrhythmia"
 tags: [drug-induced-arrhythmias, arrhythmia-management, pharmacology, QT-prolongation]
-source_count: 1
 last_updated: 2026-04-19
 ---
 

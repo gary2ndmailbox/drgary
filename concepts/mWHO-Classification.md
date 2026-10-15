@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Modified WHO Classification of Maternal Cardiovascular Risk"
 tags: [pregnancy, cardiovascular-risk, maternal-health, risk-stratification, guidelines]
-source_count: 2
 last_updated: 2026-05-10
 ---
 

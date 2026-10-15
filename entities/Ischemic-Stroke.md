@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Ischemic Stroke"
 tags: [acute-ischemic-stroke, endovascular-thrombectomy, thrombolysis, stroke-management, guideline]
-source_count: 1
 last_updated: 2026-04-24
 ---
 

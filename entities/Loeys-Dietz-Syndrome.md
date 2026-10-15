@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Loeys-Dietz Syndrome"
 tags: [marfan-syndrome, connective-tissue-disorders, aortic-aneurysm, tgf-beta-signaling, genetics]
-source_count: 3
 ---
 
 # Loeys-Dietz Syndrome

@@ -5,7 +5,6 @@ tags:
   - pulmonary-embolism
   - venous-thromboembolism
   - anticoagulation
-source_count: 2
 ---
 
 # Pulmonary Embolism

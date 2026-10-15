@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Epigenetics of Cardiac Arrhythmia"
 tags: [epigenetics, ventricular-arrhythmia, non-coding-RNA, DNA-methylation, channelopathies]
-source_count: 1
 last_updated: 2026-05-09
 ---
 

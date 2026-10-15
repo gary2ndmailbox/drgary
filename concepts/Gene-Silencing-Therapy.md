@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Gene Silencing Therapy"
 tags: [gene-therapy, channelopathies, RNA-interference, precision-medicine, RNA-therapeutics]
-source_count: 3
 last_updated: 2026-05-16
 ---
 

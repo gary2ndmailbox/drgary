@@ -2,7 +2,6 @@
 dg-publish: true
 title: "OSA Arrhythmogenic Substrate"
 tags: [obstructive-sleep-apnea, atrial-fibrillation, atrial-remodeling, arrhythmogenesis, sleep-disordered-breathing, ventricular-arrhythmia]
-source_count: 2
 last_updated: 2026-04-29
 ---
 

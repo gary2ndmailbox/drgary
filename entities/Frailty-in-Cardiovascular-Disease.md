@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Frailty in Cardiovascular Disease"
 tags: [frailty, elderly, cardiovascular-disease, physical-function, secondary-prevention]
-source_count: 3
 ---
 
 # Frailty in Cardiovascular Disease

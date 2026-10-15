@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Chronic Limb-Threatening Ischemia (CLTI)"
 tags: [CLTI, peripheral-artery-disease, revascularization]
-source_count: 1
 last_updated: 2026-04-24
 ---
 

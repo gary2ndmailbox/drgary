@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Dyslipidemia Management"
 tags: [dyslipidemia, ldl-c, statin, primary-prevention, ASCVD, guidelines]
-source_count: 10
 last_updated: 2026-05-27
 ---
 

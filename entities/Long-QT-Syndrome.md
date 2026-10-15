@@ -6,7 +6,6 @@ tags:
   - inherited-arrhythmias
   - sudden-cardiac-death
   - LQTS
-source_count: 20
 last_updated: 2026-05-31
 ---
 

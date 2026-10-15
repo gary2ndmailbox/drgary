@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Prepregnancy Cardiovascular Health"
 tags: [prepregnancy-cardiovascular-health, maternal-health, adverse-pregnancy-outcomes, lifes-essential-8, primary-prevention]
-source_count: 1
 last_updated: 2026-04-28
 ---
 

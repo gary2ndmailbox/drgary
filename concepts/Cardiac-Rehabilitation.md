@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiac Rehabilitation"
 tags: [cardiac-rehabilitation, secondary-prevention, exercise-training, heart-failure, cardiovascular-disease]
-source_count: 4
 last_updated: 2026-05-22
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiac Rehabilitation in Heart Failure"
 tags: [heart-failure, cardiac-rehabilitation, exercise-training, HFrEF, HFpEF, guidelines]
-source_count: 1
 last_updated: 2026-05-22
 ---
 

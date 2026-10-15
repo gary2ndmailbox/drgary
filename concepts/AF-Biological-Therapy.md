@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Biological Therapies for Atrial Fibrillation"
 tags: [atrial-fibrillation, gene-therapy, microRNA, atrial-fibrosis, biological-therapy]
-source_count: 2
 last_updated: 2026-05-15
 ---
 

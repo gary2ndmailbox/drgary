@@ -2,7 +2,6 @@
 dg-publish: true
 title: "NSTEMI Invasive Strategy in Elderly Patients"
 tags: [nstemi, elderly-patients, invasive-strategy, frailty, coronary-artery-disease]
-source_count: 1
 last_updated: 2026-05-18
 ---
 

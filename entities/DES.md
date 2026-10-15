@@ -2,7 +2,6 @@
 dg-publish: true
 title: "DES (Desmin)"
 tags: [genetics, arrhythmogenic-cardiomyopathy, dilated-cardiomyopathy, conduction-disease, myopathy]
-source_count: 1
 last_updated: 2026-05-05
 ---
 

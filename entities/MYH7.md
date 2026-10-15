@@ -2,7 +2,6 @@
 dg-publish: true
 title: "MYH7 (Beta-Myosin Heavy Chain)"
 tags: [genetics, cardiomyopathy, hypertrophic-cardiomyopathy, atrial-fibrillation, rare-variants]
-source_count: 3
 last_updated: 2026-04-12
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Subclinical Atrial Fibrillation (SCAF)"
 tags: [subclinical-atrial-fibrillation, atrial-fibrillation, stroke-prevention, cardiac-monitoring, anticoagulation]
-source_count: 7
 last_updated: 2026-05-25
 ---
 

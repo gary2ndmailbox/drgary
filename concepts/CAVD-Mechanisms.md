@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Calcific Aortic Valve Disease — Molecular Mechanisms"
 tags: [calcific-aortic-valve-disease, valvular-heart-disease, molecular-mechanisms, aortic-stenosis, lipoprotein-a]
-source_count: 1
 last_updated: 2026-04-25
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Shanghai Score System"
 tags: [diagnostics, channelopathies, Brugada-syndrome, early-repolarization-syndrome]
-source_count: 3
 last_updated: 2026-04-30
 ---
 

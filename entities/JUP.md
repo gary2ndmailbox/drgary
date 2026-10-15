@@ -2,7 +2,6 @@
 dg-publish: true
 title: "JUP (Plakoglobin) — Naxos Disease"
 tags: [genetics, arrhythmogenic-cardiomyopathy, ARVC, desmosome, Naxos-disease]
-source_count: 1
 last_updated: 2026-05-05
 ---
 

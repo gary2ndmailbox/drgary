@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Dronedarone"
 tags: [dronedarone, antiarrhythmic-drugs, atrial-fibrillation, amiodarone, heart-failure]
-source_count: 1
 last_updated: 2026-05-07
 ---
 

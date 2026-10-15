@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Non-Dilated Left Ventricular Cardiomyopathy (NDLVC)"
 tags: [cardiomyopathy, sudden-cardiac-death, genetics, multimodality-imaging]
-source_count: 1
 last_updated: 2026-04-11
 ---
 

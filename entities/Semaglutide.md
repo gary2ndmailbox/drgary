@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Semaglutide"
 tags: [GLP-1-receptor-agonist, obesity, heart-failure-preserved-ejection-fraction, cardiovascular-outcomes, weight-management, type-2-diabetes, oral-semaglutide]
-source_count: 5
 last_updated: 2026-05-25
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Pulmonary Artery Pulsatility Index"
 tags: [cardiogenic-shock, hemodynamic-monitoring, right-ventricular-failure, mechanical-circulatory-support, pulmonary-artery-catheter, pulmonary-arterial-capacitance]
-source_count: 2
 last_updated: 2026-05-25
 ---
 

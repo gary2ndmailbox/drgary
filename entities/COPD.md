@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Chronic Obstructive Pulmonary Disease (COPD)"
 tags: [COPD, heart-failure, comorbidities, pulmonary-disease, prognosis]
-source_count: 4
 last_updated: 2026-05-21
 ---
 

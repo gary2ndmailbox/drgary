@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Atrioventricular Block"
 tags: [atrioventricular-block, bradycardia, permanent-pacing, cardiac-conduction-delay, infranodal-block]
-source_count: 2
 last_updated: 2026-05-30
 ---
 

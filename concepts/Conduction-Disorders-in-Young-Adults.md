@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Conduction Disorders in Young Adults"
 tags: [conduction-disorders, atrioventricular-block, genetics, cardiomyopathy, young-adults]
-source_count: 1
 last_updated: 2026-05-02
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Potassium and Ventricular Arrhythmias"
 tags: [ventricular-arrhythmias, potassium, ICD, mineralocorticoid-receptor-antagonist, arrhythmia-prevention]
-source_count: 1
 last_updated: 2026-05-16
 ---
 

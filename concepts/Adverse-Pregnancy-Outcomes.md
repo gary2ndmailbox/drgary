@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Adverse Pregnancy Outcomes"
 tags: [adverse-pregnancy-outcomes, maternal-health, prepregnancy-cardiovascular-health, hypertensive-disorders-of-pregnancy, gestational-diabetes]
-source_count: 3
 last_updated: 2026-04-28
 ---
 

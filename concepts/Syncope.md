@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Syncope"
 tags: [syncope, risk-stratification, cardiac-syncope, transient-loss-of-consciousness, guidelines]
-source_count: 1
 last_updated: 2026-08-10
 ---
 

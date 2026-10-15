@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Hypertensive Disorders of Pregnancy"
 tags: [hypertensive-disorders-of-pregnancy, maternal-health, preeclampsia, blood-pressure-in-pregnancy, adverse-pregnancy-outcomes]
-source_count: 4
 last_updated: 2026-05-20
 ---
 

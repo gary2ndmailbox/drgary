@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Wellens Syndrome"
 tags: [myocardial-ischemia, ECG-diagnosis, LAD-occlusion, acute-coronary-syndrome, electrocardiography]
-source_count: 1
 last_updated: 2026-05-16
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Infective Endocarditis"
 tags: [infective-endocarditis, diagnostics, echocardiography, cardiac-surgery, guideline]
-source_count: 1
 last_updated: 2026-04-25
 ---
 

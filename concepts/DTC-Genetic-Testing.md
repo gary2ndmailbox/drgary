@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Direct-to-Consumer Genetic Testing (DTC-GT)"
 tags: [genetic-testing, direct-to-consumer-genetics, polygenic-risk-scores, pharmacogenomics, precision-medicine]
-source_count: 2
 last_updated: 2026-04-28
 ---
 

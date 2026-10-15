@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Obesity Paradox"
 tags: [obesity, cardiovascular-disease, heart-failure, coronary-artery-disease, prognosis]
-source_count: 2
 last_updated: 2026-05-17
 ---
 

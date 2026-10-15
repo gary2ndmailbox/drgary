@@ -7,7 +7,6 @@ tags:
   - pulmonary-hypertension
   - lung-transplantation
   - mechanical-circulatory-support
-source_count: 1
 last_updated: 2026-05-31
 ---
 

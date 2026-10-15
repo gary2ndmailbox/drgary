@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Marfan Syndrome"
 tags: [marfan-syndrome, connective-tissue-disorders, aortic-aneurysm, fibrillin-1, tgf-beta-signaling]
-source_count: 5
 last_updated: 2026-05-23
 ---
 

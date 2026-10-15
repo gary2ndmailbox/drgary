@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Exercise Restriction in ARVC"
 tags: [ARVC, arrhythmogenic-cardiomyopathy, sudden-cardiac-death, lifestyle]
-source_count: 3
 last_updated: 2026-05-05
 ---
 

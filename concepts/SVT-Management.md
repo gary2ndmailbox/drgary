@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Supraventricular Tachycardia (SVT) Management"
 tags: [supraventricular-tachycardia, arrhythmia-management, catheter-ablation, antiarrhythmic-drugs, guidelines]
-source_count: 2
 last_updated: 2026-05-21
 ---
 

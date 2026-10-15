@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Gene Editing Risk-Benefit Framework"
 tags: [gene-editing, CRISPR-Cas9, inherited-cardiac-conditions, gene-therapy, precision-medicine]
-source_count: 2
 last_updated: 2026-10-15
 ---
 

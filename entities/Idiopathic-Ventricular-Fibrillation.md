@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Idiopathic Ventricular Fibrillation"
 tags: [channelopathies, inherited-arrhythmias, sudden-cardiac-death, IVF]
-source_count: 2
 last_updated: 2026-04-11
 ---
 

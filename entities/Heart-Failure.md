@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Heart Failure"
 tags: [heart-failure, HFrEF, HFpEF, SGLT2-inhibitors, guideline, acute-heart-failure]
-source_count: 25
 last_updated: 2026-10-15
 ---
 

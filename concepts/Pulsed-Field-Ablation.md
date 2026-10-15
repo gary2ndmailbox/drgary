@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Pulsed-Field Ablation"
 tags: [atrial-fibrillation, catheter-ablation, ablation-technology, ventricular-arrhythmias]
-source_count: 4
 last_updated: 2026-08-01
 ---
 

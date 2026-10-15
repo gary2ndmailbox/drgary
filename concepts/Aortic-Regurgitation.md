@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Aortic Regurgitation"
 tags: [valvular-heart-disease, aortic-regurgitation]
-source_count: 1
 last_updated: 2026-04-18
 ---
 

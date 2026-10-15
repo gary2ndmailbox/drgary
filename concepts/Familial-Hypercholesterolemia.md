@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Familial Hypercholesterolemia"
 tags: [dyslipidemia, ldl-c, genetics, primary-prevention, ASCVD, guidelines]
-source_count: 8
 last_updated: 2026-10-15
 ---
 

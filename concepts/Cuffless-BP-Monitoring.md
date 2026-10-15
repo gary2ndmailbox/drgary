@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cuffless Blood Pressure Monitoring"
 tags: [hypertension, blood-pressure-monitoring, digital-health, wearable-technology, photoplethysmography]
-source_count: 1
 last_updated: 2026-04-24
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Orthostatic Hypotension"
 tags: [orthostatic-hypotension, autonomic-dysfunction, syncope, neurogenic-OH, dysautonomia]
-source_count: 1
 last_updated: 2026-05-23
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Aficamten"
 tags: [hypertrophic-cardiomyopathy, cardiac-myosin-inhibitor, pharmacology, obstructive-HCM, LVOTO]
-source_count: 2
 last_updated: 2026-05-17
 ---
 

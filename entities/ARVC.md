@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC)"
 tags: [cardiomyopathy, inherited-arrhythmias, gene-therapy, sudden-cardiac-death, arrhythmogenic-cardiomyopathy]
-source_count: 12
 last_updated: 2026-05-09
 ---
 

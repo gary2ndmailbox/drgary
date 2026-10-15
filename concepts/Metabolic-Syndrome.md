@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Metabolic Syndrome"
 tags: [metabolic-syndrome, cardiovascular-prevention, insulin-resistance, dietary-patterns, cardiovascular-risk]
-source_count: 2
 last_updated: 2026-05-28
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Precision Medicine in LQTS"
 tags: [long-qt-syndrome, precision-medicine, beta-blockers, antiarrhythmic-drugs, left-cardiac-sympathetic-denervation]
-source_count: 1
 last_updated: 2026-05-09
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiac Resynchronization Therapy"
 tags: [cardiac-resynchronization-therapy, heart-failure-reduced-EF, biventricular-pacing, QRS-duration, device-therapy]
-source_count: 10
 last_updated: 2026-05-30
 ---
 

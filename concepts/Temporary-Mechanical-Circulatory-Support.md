@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Temporary Mechanical Circulatory Support"
 tags: [cardiogenic-shock, mechanical-circulatory-support, acute-myocardial-infarction, heart-failure, hemodynamic-monitoring]
-source_count: 6
 last_updated: 2026-05-25
 ---
 

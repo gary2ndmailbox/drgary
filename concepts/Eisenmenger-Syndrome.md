@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Eisenmenger Syndrome"
 tags: [congenital-heart-disease, Eisenmenger-syndrome, pulmonary-arterial-hypertension, right-heart-failure]
-source_count: 1
 last_updated: 2026-04-21
 ---
 

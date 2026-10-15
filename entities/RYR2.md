@@ -2,7 +2,6 @@
 dg-publish: true
 title: "RYR2"
 tags: [genetics, calcium-handling, channelopathies, CPVT, RYR2, ryanodine-receptor, variant-interpretation, sudden-cardiac-death]
-source_count: 8
 last_updated: 2026-05-09
 ---
 

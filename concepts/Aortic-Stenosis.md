@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Aortic Stenosis"
 tags: [valvular-heart-disease, aortic-stenosis, guideline]
-source_count: 9
 last_updated: 2026-05-19
 ---
 

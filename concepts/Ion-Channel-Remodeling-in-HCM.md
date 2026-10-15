@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Ion Channel Remodeling in HCM"
 tags: [hypertrophic-cardiomyopathy, ion-channel-remodeling, arrhythmia, calcium-handling, cardiac-electrophysiology]
-source_count: 1
 last_updated: 2026-04-11
 ---
 

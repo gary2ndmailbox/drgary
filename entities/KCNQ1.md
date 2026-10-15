@@ -2,7 +2,6 @@
 dg-publish: true
 title: "KCNQ1"
 tags: [genetics, ion-channels, channelopathies, potassium-channel]
-source_count: 5
 last_updated: 2026-05-17
 ---
 

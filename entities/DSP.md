@@ -2,7 +2,6 @@
 dg-publish: true
 title: "DSP (Desmoplakin)"
 tags: [genetics, arrhythmogenic-cardiomyopathy, ARVC, desmosome]
-source_count: 3
 last_updated: 2026-05-05
 ---
 

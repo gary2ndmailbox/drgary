@@ -2,7 +2,6 @@
 dg-publish: true
 title: "GWAS in Cardiac Genetics"
 tags: [GWAS, polygenic-risk-score, cardiomyopathy, inherited-arrhythmias, genetics, coronary-artery-disease, mendelian-randomization]
-source_count: 2
 last_updated: 2026-05-16
 ---
 

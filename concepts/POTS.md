@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Postural Tachycardia Syndrome (POTS)"
 tags: [POTS, autonomic-dysfunction, orthostatic-intolerance, dysautonomia]
-source_count: 3
 last_updated: 2026-05-23
 ---
 

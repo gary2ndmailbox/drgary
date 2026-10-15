@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Conduction System Pacing"
 tags: [conduction-system-pacing, cardiac-pacing, his-bundle-pacing, left-bundle-area-pacing, cardiac-resynchronization-therapy]
-source_count: 5
 last_updated: 2026-05-23
 ---
 

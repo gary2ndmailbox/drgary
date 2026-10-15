@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Modifier Genes"
 tags: [modifier-genes, long-qt-syndrome, sudden-cardiac-death, NOS1AP, genetics, incomplete-penetrance]
-source_count: 1
 last_updated: 2026-05-05
 ---
 

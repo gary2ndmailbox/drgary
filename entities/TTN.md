@@ -2,7 +2,6 @@
 dg-publish: true
 title: "TTN (Titin)"
 tags: [genetics, cardiomyopathy, dilated-cardiomyopathy, atrial-fibrillation, rare-variants]
-source_count: 11
 last_updated: 2026-05-11
 ---
 

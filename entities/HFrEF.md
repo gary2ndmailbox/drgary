@@ -2,7 +2,6 @@
 dg-publish: true
 title: "HFrEF — Heart Failure with Reduced Ejection Fraction"
 tags: [heart-failure, HFrEF, GDMT, ischemic-cardiomyopathy, heart-failure-management]
-source_count: 26
 last_updated: 2026-05-14
 ---
 

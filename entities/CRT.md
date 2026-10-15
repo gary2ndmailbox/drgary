@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiac Resynchronization Therapy (CRT)"
 tags: [cardiac-resynchronization-therapy, heart-failure, HFrEF, left-bundle-branch-block, biventricular-pacing]
-source_count: 4
 ---
 
 # Cardiac Resynchronization Therapy (CRT)

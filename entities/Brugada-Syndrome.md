@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Brugada Syndrome"
 tags: [channelopathies, inherited-arrhythmias, sudden-cardiac-death, BrS]
-source_count: 11
 last_updated: 2026-05-30
 ---
 

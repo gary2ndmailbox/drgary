@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Permanent Pacing Indications"
 tags: [permanent-pacing, bradycardia, sinus-node-dysfunction, atrioventricular-block, cardiac-conduction-delay]
-source_count: 1
 last_updated: 2026-05-23
 ---
 

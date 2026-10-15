@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Ion Channel Mutations"
 tags: [genetics, channelopathies, cardiac-electrophysiology, sudden-cardiac-death]
-source_count: 1
 last_updated: 2026-05-29
 ---
 

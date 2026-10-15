@@ -2,7 +2,6 @@
 dg-publish: true
 title: "PLN (Phospholamban)"
 tags: [genetics, arrhythmogenic-cardiomyopathy, ALVC, cardiomyopathy-genetics, calcium-handling]
-source_count: 4
 last_updated: 2026-05-05
 ---
 

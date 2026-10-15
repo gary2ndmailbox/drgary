@@ -2,7 +2,6 @@
 dg-publish: true
 title: "PRKAG2 Cardiac Syndrome"
 tags: [gene-editing, inherited-cardiac-conditions, CRISPR-Cas9, arrhythmia, cardiomyopathy]
-source_count: 1
 ---
 
 # PRKAG2 Cardiac Syndrome

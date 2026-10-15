@@ -2,7 +2,6 @@
 dg-publish: true
 title: "HF-COPD Comorbidity"
 tags: [heart-failure, COPD, cardiopulmonary-interaction, HFpEF, HFrEF]
-source_count: 4
 last_updated: 2026-05-21
 ---
 

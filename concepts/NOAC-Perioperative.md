@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Perioperative NOAC Management"
 tags: [anticoagulation, noac, perioperative, surgery, bridging]
-source_count: 1
 last_updated: 2026-05-30
 ---
 

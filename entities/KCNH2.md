@@ -2,7 +2,6 @@
 dg-publish: true
 title: "KCNH2 (hERG)"
 tags: [genetics, ion-channels, channelopathies, potassium-channel, long-qt-syndrome, short-qt-syndrome, KCNH2, hERG]
-source_count: 4
 last_updated: 2026-05-10
 ---
 

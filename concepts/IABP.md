@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Intra-Aortic Balloon Pump (IABP)"
 tags: [intra-aortic-balloon-pump, cardiogenic-shock, mechanical-circulatory-support, hemodynamic-monitoring, acute-myocardial-infarction]
-source_count: 2
 last_updated: 2026-05-25
 ---
 

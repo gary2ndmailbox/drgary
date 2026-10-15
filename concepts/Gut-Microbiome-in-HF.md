@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Gut Microbiome in Heart Failure"
 tags: [gut-microbiome, heart-failure, TMAO, dysbiosis, precision-medicine]
-source_count: 2
 last_updated: 2026-05-27
 ---
 

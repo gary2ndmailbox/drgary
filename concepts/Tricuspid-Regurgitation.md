@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Tricuspid Regurgitation"
 tags: [valvular-heart-disease, tricuspid-regurgitation, transcatheter-interventions]
-source_count: 6
 last_updated: 2026-10-15
 ---
 

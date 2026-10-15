@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Heteroplasmy"
 tags: [mitochondrial-genetics, cardiovascular-disease, genetics]
-source_count: 1
 last_updated: 2026-04-25
 ---
 

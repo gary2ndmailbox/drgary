@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardio-Obstetrics"
 tags: [cardio-obstetrics, cardiovascular-disease-in-pregnancy, maternal-health, multidisciplinary-team, peripartum-cardiomyopathy]
-source_count: 3
 last_updated: 2026-05-22
 ---
 

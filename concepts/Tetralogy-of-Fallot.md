@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Tetralogy of Fallot (Repaired) — Adult Management"
 tags: [congenital-heart-disease, tetralogy-of-fallot, pulmonary-valve, sudden-cardiac-death, arrhythmia]
-source_count: 1
 last_updated: 2026-04-21
 ---
 

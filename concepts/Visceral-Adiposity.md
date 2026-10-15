@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Visceral Adiposity and Ectopic Fat"
 tags: [obesity, cardiovascular-disease, visceral-adiposity, epicardial-fat, atrial-fibrillation]
-source_count: 2
 last_updated: 2026-05-17
 ---
 

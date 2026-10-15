@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Complementary and Alternative Medicine in Heart Failure"
 tags: [heart-failure, complementary-alternative-medicine, drug-interactions, nutraceuticals, guidelines]
-source_count: 1
 last_updated: 2026-04-30
 ---
 

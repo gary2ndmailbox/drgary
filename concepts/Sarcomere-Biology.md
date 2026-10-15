@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Sarcomere Biology"
 tags: [sarcomere, hypertrophic-cardiomyopathy, MYBPC3, crossbridge-cycling, cardiomyopathy]
-source_count: 2
 last_updated: 2026-05-22
 ---
 

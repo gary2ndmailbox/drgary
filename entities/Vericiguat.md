@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Vericiguat"
 tags: [heart-failure, HFrEF, soluble-guanylate-cyclase, nitric-oxide-cGMP, pharmacology]
-source_count: 2
 last_updated: 2026-05-10
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Left Bundle Branch Area Pacing"
 tags: [conduction-system-pacing, left-bundle-area-pacing, cardiac-pacing, cardiac-resynchronization-therapy]
-source_count: 2
 last_updated: 2026-04-19
 ---
 

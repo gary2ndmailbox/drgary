@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Dilated Cardiomyopathy (DCM)"
 tags: [cardiomyopathy, genetics, sudden-cardiac-death, heart-failure]
-source_count: 16
 last_updated: 2026-05-10
 ---
 

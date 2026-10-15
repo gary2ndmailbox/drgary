@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Left Cardiac Sympathetic Denervation"
 tags: [surgery, channelopathies, LQTS, CPVT, arrhythmia-management]
-source_count: 5
 last_updated: 2026-05-16
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Periprocedural CIED Management"
 tags: [cied-management, perioperative-care, leadless-pacemaker, electromagnetic-interference, icd]
-source_count: 1
 last_updated: 2026-04-25
 ---
 

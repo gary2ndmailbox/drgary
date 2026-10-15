@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Mineralocorticoid Receptor Antagonists After Myocardial Infarction"
 tags: [mineralocorticoid-receptor-antagonist, spironolactone, acute-myocardial-infarction, heart-failure, STEMI]
-source_count: 1
 last_updated: 2026-08-10
 ---
 

@@ -7,7 +7,6 @@ tags:
   - right-ventricular-failure
   - extracorporeal-membrane-oxygenation
   - intensive-care
-source_count: 1
 last_updated: 2026-05-31
 ---
 

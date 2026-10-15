@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Left Atrial Appendage Occlusion (LAAO)"
 tags: [atrial-fibrillation, stroke-prevention, devices, anticoagulation, interventional-cardiology]
-source_count: 6
 last_updated: 2026-05-16
 ---
 

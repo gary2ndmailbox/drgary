@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Mavacamten"
 tags: [cardiomyopathy, pharmacology, HCM, LVOTO, cardiac-myosin-inhibitors]
-source_count: 5
 last_updated: 2026-05-22
 ---
 

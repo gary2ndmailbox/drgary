@@ -2,7 +2,6 @@
 dg-publish: true
 title: "iPSC-Derived Cardiomyocytes"
 tags: [precision-medicine, channelopathies, genetics, drug-testing]
-source_count: 2
 last_updated: 2026-04-11
 ---
 

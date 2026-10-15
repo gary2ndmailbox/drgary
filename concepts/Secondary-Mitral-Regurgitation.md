@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Secondary Mitral Regurgitation"
 tags: [valvular-heart-disease, mitral-regurgitation, heart-failure]
-source_count: 5
 last_updated: 2026-05-19
 ---
 

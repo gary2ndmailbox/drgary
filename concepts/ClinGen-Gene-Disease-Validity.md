@@ -2,7 +2,6 @@
 dg-publish: true
 title: "ClinGen Gene-Disease Validity Framework"
 tags: [genetics, gene-disease-validity, clingen, variant-classification, precision-medicine]
-source_count: 1
 last_updated: 2026-05-09
 ---
 

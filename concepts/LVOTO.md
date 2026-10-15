@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Left Ventricular Outflow Tract Obstruction (LVOTO)"
 tags: [cardiomyopathy, HCM, diagnostics, pharmacology, cardiac-myosin-inhibitors]
-source_count: 6
 last_updated: 2026-05-22
 ---
 

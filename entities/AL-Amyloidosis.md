@@ -2,7 +2,6 @@
 dg-publish: true
 title: "AL (Light Chain) Amyloidosis"
 tags: [al-amyloidosis, plasma-cell-dyscrasia, cardiac-amyloidosis, amyloidosis, hematology]
-source_count: 1
 last_updated: 2026-05-18
 ---
 

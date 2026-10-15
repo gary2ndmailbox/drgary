@@ -2,7 +2,6 @@
 dg-publish: true
 title: "TMEM43"
 tags: [genetics, arrhythmogenic-cardiomyopathy, ARVC, sudden-cardiac-death]
-source_count: 2
 last_updated: 2026-05-10
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Intracoronary Imaging-Guided PCI"
 tags: [ivus, oct, intracoronary-imaging, pci, coronary-artery-disease, complex-pci, left-main-pci]
-source_count: 3
 last_updated: 2026-05-16
 ---
 

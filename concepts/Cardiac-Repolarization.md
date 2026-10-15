@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiac Repolarization"
 tags: [cardiac-electrophysiology, long-qt-syndrome, short-qt-syndrome, channelopathies, arrhythmia]
-source_count: 3
 last_updated: 2026-05-01
 ---
 

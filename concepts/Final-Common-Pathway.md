@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Final Common Pathway (Cardiomyopathy)"
 tags: [arrhythmogenic-cardiomyopathy, cardiomyopathy-genetics, ARVC]
-source_count: 1
 last_updated: 2026-04-11
 ---
 

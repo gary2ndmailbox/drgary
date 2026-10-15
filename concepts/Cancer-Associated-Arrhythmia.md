@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cancer-Associated Arrhythmia"
 tags: [arrhythmia, cardio-oncology, atrial-fibrillation, QT-prolongation, autonomic-dysfunction]
-source_count: 3
 last_updated: 2026-05-24
 ---
 

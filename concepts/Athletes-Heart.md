@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Athlete's Heart"
 tags: [endurance-athletes, cardiac-remodeling, LV-compliance, cardiac-output, exercise-physiology]
-source_count: 1
 last_updated: 2026-05-28
 ---
 

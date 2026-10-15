@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Sotatercept"
 tags: [sotatercept, pulmonary-arterial-hypertension, activin-signaling, TGF-beta-superfamily, biologic-therapy]
-source_count: 3
 ---
 
 # Sotatercept

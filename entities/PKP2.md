@@ -2,7 +2,6 @@
 dg-publish: true
 title: "PKP2 (Plakophilin-2)"
 tags: [genetics, arrhythmogenic-cardiomyopathy, ARVC, desmosome]
-source_count: 6
 last_updated: 2026-05-09
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Electrical Remodeling"
 tags: [cardiac-electrophysiology, arrhythmia-mechanisms, ion-channels, electrical-remodeling, channelopathies]
-source_count: 1
 last_updated: 2026-04-30
 ---
 

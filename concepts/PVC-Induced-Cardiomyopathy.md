@@ -2,7 +2,6 @@
 dg-publish: true
 title: "PVC-Induced Cardiomyopathy"
 tags: [premature-ventricular-complexes, PVC-induced-cardiomyopathy, ventricular-arrhythmias, heart-failure, electrophysiology]
-source_count: 2
 last_updated: 2026-05-29
 ---
 

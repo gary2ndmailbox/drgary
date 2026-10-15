@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Left Atrial Strain"
 tags: [left-atrial-strain, atrial-cardiomyopathy, echocardiography, atrial-fibrillation, HFpEF]
-source_count: 1
 last_updated: 2026-05-09
 ---
 

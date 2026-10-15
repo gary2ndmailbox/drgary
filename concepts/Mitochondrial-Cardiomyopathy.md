@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Mitochondrial Cardiomyopathy"
 tags: [mitochondrial-genetics, cardiomyopathy, arrhythmia, cardiovascular-disease]
-source_count: 1
 last_updated: 2026-04-25
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Sudden Cardiac Death"
 tags: [sudden-cardiac-death, channelopathies, epidemiology, cardiology, circadian-rhythm]
-source_count: 7
 last_updated: 2026-05-01
 ---
 

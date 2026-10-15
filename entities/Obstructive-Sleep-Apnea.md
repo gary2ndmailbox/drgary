@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Obstructive Sleep Apnea"
 tags: [obstructive-sleep-apnea, atrial-fibrillation, CPAP, sleep-medicine, cardiac-arrhythmias, ventricular-arrhythmia, sleep-disordered-breathing]
-source_count: 3
 last_updated: 2026-04-29
 ---
 

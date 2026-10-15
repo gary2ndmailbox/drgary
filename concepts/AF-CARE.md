@@ -2,7 +2,6 @@
 dg-publish: true
 title: "AF-CARE Framework"
 tags: [atrial-fibrillation, guidelines, management-framework]
-source_count: 2
 last_updated: 2026-05-30
 ---
 

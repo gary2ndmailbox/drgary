@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiogenic Shock"
 tags: [cardiogenic-shock, heart-failure, acute-myocardial-infarction, hemodynamic-monitoring, mechanical-circulatory-support]
-source_count: 4
 last_updated: 2026-05-25
 ---
 

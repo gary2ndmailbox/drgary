@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Hypertension-Mediated Organ Damage"
 tags: [hypertension, hmod, left-ventricular-hypertrophy, chronic-kidney-disease, cardiovascular-risk]
-source_count: 1
 last_updated: 2026-05-20
 ---
 

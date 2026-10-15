@@ -2,7 +2,6 @@
 dg-publish: true
 title: "PCI Before TAVI (Coronary Revascularisation in TAVI Candidates)"
 tags: [TAVI, coronary-artery-disease, percutaneous-coronary-intervention, fractional-flow-reserve, aortic-stenosis]
-source_count: 1
 last_updated: 2026-05-19
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Acute Coronary Syndrome"
 tags: [acute-coronary-syndrome, STEMI, NSTE-ACS, coronary-artery-disease, antiplatelet-therapy, revascularization, guidelines]
-source_count: 10
 last_updated: 2026-05-18
 ---
 

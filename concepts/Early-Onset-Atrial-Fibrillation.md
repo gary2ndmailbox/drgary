@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Early-Onset Atrial Fibrillation"
 tags: [atrial-fibrillation, genetics, cardiomyopathy, rare-variants, lifestyle-risk-factors]
-source_count: 4
 last_updated: 2026-05-02
 ---
 

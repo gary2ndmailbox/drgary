@@ -2,7 +2,6 @@
 dg-publish: true
 title: "LMNA (Lamin A/C)"
 tags: [genetics, arrhythmogenic-cardiomyopathy, ALVC, cardiomyopathy-genetics]
-source_count: 12
 last_updated: 2026-05-02
 ---
 

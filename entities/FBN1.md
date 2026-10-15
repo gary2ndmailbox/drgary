@@ -2,7 +2,6 @@
 dg-publish: true
 title: "FBN1"
 tags: [marfan-syndrome, fibrillin-1, connective-tissue-disorders, genetics]
-source_count: 4
 ---
 
 # FBN1

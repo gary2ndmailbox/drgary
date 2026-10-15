@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Exercise and Sports Participation in HCM"
 tags: [hypertrophic-cardiomyopathy, lifestyle, sudden-cardiac-death, sports-cardiology]
-source_count: 3
 last_updated: 2026-04-25
 ---
 

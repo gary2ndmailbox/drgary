@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Fascicular Blocks"
 tags: [left-anterior-hemiblock, left-posterior-hemiblock, fascicular-block, intraventricular-conduction-delay, electrocardiography]
-source_count: 2
 last_updated: 2026-05-30
 ---
 

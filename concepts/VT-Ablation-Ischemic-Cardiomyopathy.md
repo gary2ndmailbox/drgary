@@ -7,7 +7,6 @@ tags:
   - ischemic-cardiomyopathy
   - antiarrhythmic-drugs
   - ICD
-source_count: 2
 last_updated: 2026-05-16
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "ANGPTL3 Inhibition"
 tags: [angptl3, dyslipidemia, lipid-lowering-therapy, familial-hypercholesterolemia, atherosclerotic-cardiovascular-disease]
-source_count: 2
 last_updated: 2026-10-15
 ---
 

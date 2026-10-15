@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Beta-Blocker Therapy After Myocardial Infarction"
 tags: [beta-blockers, myocardial-infarction, secondary-prevention, coronary-artery-disease, noninferiority-trial]
-source_count: 6
 last_updated: 2026-05-17
 ---
 

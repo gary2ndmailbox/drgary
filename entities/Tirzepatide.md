@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Tirzepatide"
 tags: [GLP-1-receptor-agonist, GIP-receptor-agonist, obesity, heart-failure-preserved-ejection-fraction, weight-management]
-source_count: 3
 last_updated: 2026-05-25
 ---
 

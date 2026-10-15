@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Torsades de Pointes"
 tags: [arrhythmia, channelopathies, LQTS, cardiac-electrophysiology, drug-induced-arrhythmias]
-source_count: 9
 last_updated: 2026-05-16
 ---
 

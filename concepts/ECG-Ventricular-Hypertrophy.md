@@ -2,7 +2,6 @@
 dg-publish: true
 title: "ECG Ventricular Hypertrophy"
 tags: [electrocardiography, left-ventricular-hypertrophy, cardiac-chamber-hypertrophy, ECG-standardization, atrial-abnormality]
-source_count: 2
 last_updated: 2026-05-16
 ---
 

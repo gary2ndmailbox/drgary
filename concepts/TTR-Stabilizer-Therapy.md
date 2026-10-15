@@ -2,7 +2,6 @@
 dg-publish: true
 title: "TTR Stabilizer Therapy"
 tags: [attr-cardiomyopathy, TTR-stabilizer, heart-failure, amyloidosis, pharmacology]
-source_count: 3
 last_updated: 2026-05-17
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Diuretic Resistance"
 tags: [diuretic-resistance, heart-failure, kidney-dysfunction, cardiorenal-syndrome]
-source_count: 2
 last_updated: 2026-05-14
 ---
 

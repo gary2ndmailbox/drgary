@@ -2,7 +2,6 @@
 dg-publish: true
 title: "OMI/NOMI Paradigm"
 tags: [occlusion-MI, STEMI-criteria, ECG-diagnosis, acute-coronary-syndrome, artificial-intelligence-ECG]
-source_count: 2
 last_updated: 2026-05-03
 ---
 

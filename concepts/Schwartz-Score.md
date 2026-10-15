@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Schwartz Score"
 tags: [diagnostics, LQTS, SQTS, channelopathies]
-source_count: 3
 last_updated: 2026-05-10
 ---
 

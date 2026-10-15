@@ -2,7 +2,6 @@
 dg-publish: true
 title: "HFA-ICOS Cardiovascular Toxicity Risk Stratification"
 tags: [cardio-oncology, risk-stratification, cardiovascular-toxicity, cancer]
-source_count: 1
 last_updated: 2026-04-12
 ---
 

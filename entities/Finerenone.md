@@ -3,7 +3,6 @@ dg-publish: true
 title: "Finerenone (Kerendia)"
 tags: [heart-failure, HFpEF, chronic-kidney-disease, mineralocorticoid-receptor-antagonist, nonsteroidal-MRA, pharmacology]
 last_updated: 2026-08-10
-source_count: 1
 ---
 
 # Finerenone (Kerendia)

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Suppression-and-Replacement (SupRep) Therapy"
 tags: [gene-therapy, channelopathies, LQTS, precision-medicine]
-source_count: 1
 last_updated: 2026-04-11
 ---
 

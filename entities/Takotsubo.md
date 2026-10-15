@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Takotsubo Cardiomyopathy"
 tags: [takotsubo-cardiomyopathy, heart-failure, cardiomyopathy, prognosis, brain-heart-axis]
-source_count: 1
 last_updated: 2026-05-10
 ---
 

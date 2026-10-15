@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Peripartum Cardiomyopathy"
 tags: [peripartum-cardiomyopathy, cardiomyopathy, heart-failure, pregnancy, genetics, maternal-health]
-source_count: 3
 last_updated: 2026-05-17
 ---
 

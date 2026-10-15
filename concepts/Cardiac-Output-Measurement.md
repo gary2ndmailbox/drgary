@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiac Output Measurement"
 tags: [cardiac-output, hemodynamic-monitoring, thermodilution, pulmonary-artery-catheter, fick-principle, pulse-contour-analysis, critical-care]
-source_count: 4
 last_updated: 2026-05-29
 ---
 

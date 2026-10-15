@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Noncoding RNA in Cardiovascular Disease"
 tags: [noncoding-RNA, microRNA, lncRNA, RNA-therapeutics, extracellular-RNA]
-source_count: 1
 last_updated: 2026-04-29
 ---
 

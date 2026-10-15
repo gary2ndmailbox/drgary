@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Amiodarone-Induced Thyroid Disorders"
 tags: [amiodarone, thyroid-dysfunction, thyrotoxicosis, drug-toxicity, antiarrhythmic-drugs]
-source_count: 2
 last_updated: 2026-05-07
 ---
 

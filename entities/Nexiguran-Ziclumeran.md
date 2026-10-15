@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Nexiguran Ziclumeran (Nex-z / NTLA-2001)"
 tags: [gene-therapy, attr-cardiomyopathy, CRISPR-Cas9, TTR-knockdown, lipid-nanoparticle]
-source_count: 1
 ---
 
 # Nexiguran Ziclumeran (Nex-z / NTLA-2001)

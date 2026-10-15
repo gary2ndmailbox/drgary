@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Pompe Disease"
 tags: [lysosomal-storage-disorder, gene-therapy, acid-alpha-glucosidase, cardiomyopathy, enzyme-replacement-therapy]
-source_count: 1
 last_updated: 2026-05-17
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Multivessel PCI Timing in STEMI"
 tags: [stemi, multivessel-pci, complete-revascularization, coronary-artery-disease, pci-timing]
-source_count: 3
 last_updated: 2026-10-15
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Wide Complex Tachycardia"
 tags: [wide-complex-tachycardia, ventricular-tachycardia, supraventricular-tachycardia, electrocardiography, ECG-algorithm]
-source_count: 10
 last_updated: 2026-05-22
 ---
 

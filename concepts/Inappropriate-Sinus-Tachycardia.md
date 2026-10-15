@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Inappropriate Sinus Tachycardia (IST)"
 tags: [inappropriate-sinus-tachycardia, autonomic-dysfunction, arrhythmia, supraventricular-tachycardia]
-source_count: 3
 last_updated: 2026-05-21
 ---
 

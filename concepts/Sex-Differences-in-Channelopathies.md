@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Sex Differences in Channelopathies"
 tags: [channelopathies, sex-differences, long-qt-syndrome, arrhythmia, hormonal-effects]
-source_count: 1
 last_updated: 2026-05-09
 ---
 

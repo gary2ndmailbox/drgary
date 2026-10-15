@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Polygenic Risk Score"
 tags: [polygenic-risk-score, long-qt-syndrome, cardiac-repolarization, genetics, precision-medicine, cardiomyopathy, GWAS, inherited-arrhythmias]
-source_count: 5
 last_updated: 2026-05-16
 ---
 

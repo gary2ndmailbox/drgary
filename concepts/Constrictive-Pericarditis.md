@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Constrictive Pericarditis"
 tags: [pericarditis, constrictive-pericarditis, cardiac-imaging, heart-failure, pericardiectomy]
-source_count: 1
 last_updated: 2026-05-27
 ---
 

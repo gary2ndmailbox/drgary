@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Fractional Flow Reserve (FFR)"
 tags: [fractional-flow-reserve, coronary-physiology, coronary-artery-disease, pci-guidance, acute-coronary-syndrome]
-source_count: 3
 last_updated: 2026-10-15
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "ARVC Task Force Criteria (2010 Modified)"
 tags: [diagnostics, ARVC, arrhythmogenic-cardiomyopathy]
-source_count: 1
 last_updated: 2026-04-11
 ---
 

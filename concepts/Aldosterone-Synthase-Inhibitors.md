@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Aldosterone Synthase Inhibitors"
 tags: [aldosterone-synthase-inhibitor, resistant-hypertension, hypertension, mineralocorticoid, renin-angiotensin-aldosterone-system]
-source_count: 2
 last_updated: 2026-05-20
 ---
 

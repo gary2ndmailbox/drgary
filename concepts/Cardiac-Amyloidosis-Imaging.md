@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiac Amyloidosis — Multimodality Imaging"
 tags: [cardiac-amyloidosis, multimodality-imaging, ATTR-amyloidosis, echocardiography, radionuclide-imaging]
-source_count: 3
 last_updated: 2026-04-22
 ---
 

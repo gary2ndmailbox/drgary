@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Implantable Cardioverter-Defibrillator (ICD)"
 tags: [implantable-cardioverter-defibrillator, sudden-cardiac-death, heart-failure, arrhythmia, primary-prevention, secondary-prevention]
-source_count: 10
 ---
 
 # Implantable Cardioverter-Defibrillator (ICD)

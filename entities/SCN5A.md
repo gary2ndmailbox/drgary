@@ -2,7 +2,6 @@
 dg-publish: true
 title: "SCN5A"
 tags: [genetics, ion-channels, channelopathies, sodium-channel, SCN5A, dilated-cardiomyopathy]
-source_count: 6
 last_updated: 2026-05-09
 ---
 

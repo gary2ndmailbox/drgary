@@ -2,7 +2,6 @@
 dg-publish: true
 title: "PAD Medical Therapy"
 tags: [peripheral-artery-disease, antithrombotic-therapy, guideline, statin, GDMT]
-source_count: 1
 last_updated: 2026-05-09
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Titin Post-Translational Modifications (PTMs)"
 tags: [titin, sarcomere, heart-failure, HFpEF, post-translational-modifications]
-source_count: 1
 last_updated: 2026-04-19
 ---
 

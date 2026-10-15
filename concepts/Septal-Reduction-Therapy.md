@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Septal Reduction Therapy (SRT)"
 tags: [cardiomyopathy, HCM, surgery, LVOTO, guideline]
-source_count: 2
 last_updated: 2026-04-11
 ---
 

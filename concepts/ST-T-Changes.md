@@ -2,7 +2,6 @@
 dg-publish: true
 title: "ST-T Changes"
 tags: [electrocardiography, ST-T-changes, myocardial-ischemia, cardiac-electrophysiology, electrolyte-disturbances]
-source_count: 8
 last_updated: 2026-05-16
 ---
 

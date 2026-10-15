@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Right Bundle Branch Block"
 tags: [right-bundle-branch-block, ECG-criteria, ventricular-conduction-delay, bifascicular-block, Brugada-syndrome]
-source_count: 3
 last_updated: 2026-05-30
 ---
 

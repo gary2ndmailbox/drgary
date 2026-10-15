@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Carotid Sinus Syndrome"
 tags: [carotid-sinus-syndrome, syncope, reflex-syncope, permanent-pacing, autonomic-dysfunction]
-source_count: 1
 last_updated: 2026-05-23
 ---
 

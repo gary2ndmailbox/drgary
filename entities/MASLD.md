@@ -2,7 +2,6 @@
 dg-publish: true
 title: "MASLD (Metabolic Dysfunction–Associated Steatotic Liver Disease)"
 tags: [MASLD, metabolic-syndrome, cardiovascular-risk, liver-disease, GLP-1-agonists]
-source_count: 1
 last_updated: 2026-05-18
 ---
 

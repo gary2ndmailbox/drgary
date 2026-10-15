@@ -2,7 +2,6 @@
 dg-publish: true
 title: "AF Staging"
 tags: [atrial-fibrillation, risk-stratification, diagnostics]
-source_count: 2
 last_updated: 2026-04-12
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Obesity"
 tags: [obesity, cardiovascular-disease, metabolic-syndrome, cardiometabolic-risk]
-source_count: 3
 last_updated: 2026-05-25
 ---
 

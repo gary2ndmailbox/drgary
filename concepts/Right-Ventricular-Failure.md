@@ -7,7 +7,6 @@ tags:
   - hemodynamics
   - right-heart-catheterization
   - right-ventricular-remodeling
-source_count: 4
 last_updated: 2026-10-15
 ---
 

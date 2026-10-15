@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Type 2 Diabetes"
 tags: [type-2-diabetes, metabolic-disease, cardiovascular-risk, hypertension]
-source_count: 1
 last_updated: 2026-05-20
 ---
 

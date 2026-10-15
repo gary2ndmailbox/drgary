@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Titin Isoform Switch"
 tags: [titin, sarcomere, heart-failure, HFpEF, dilated-cardiomyopathy]
-source_count: 1
 last_updated: 2026-04-19
 ---
 

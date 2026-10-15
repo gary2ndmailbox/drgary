@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Long Noncoding RNA in CVD"
 tags: [lncRNA, noncoding-RNA, cardiac-hypertrophy, atherosclerosis, RNA-therapeutics]
-source_count: 1
 last_updated: 2026-04-29
 ---
 

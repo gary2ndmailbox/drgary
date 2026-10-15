@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Pulmonary Hypertension"
 tags: [pulmonary-hypertension, PAH, CTEPH, right-heart-failure, pulmonary-arterial-hypertension, haemodynamics, vascular-resistance, classification]
-source_count: 13
 last_updated: 2026-05-31
 ---
 

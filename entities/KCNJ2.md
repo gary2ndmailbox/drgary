@@ -2,7 +2,6 @@
 dg-publish: true
 title: "KCNJ2 (Kir2.1)"
 tags: [genetics, channelopathies, inherited-arrhythmias]
-source_count: 1
 last_updated: 2026-04-12
 ---
 

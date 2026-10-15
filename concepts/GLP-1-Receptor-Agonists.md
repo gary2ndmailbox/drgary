@@ -2,7 +2,6 @@
 dg-publish: true
 title: "GLP-1 Receptor Agonists"
 tags: [GLP-1-receptor-agonist, type-2-diabetes, cardiovascular-outcomes, obesity, weight-management]
-source_count: 5
 last_updated: 2026-05-25
 ---
 

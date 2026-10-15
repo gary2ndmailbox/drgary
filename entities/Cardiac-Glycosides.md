@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiac Glycosides"
 tags: [cardiac-glycosides, digoxin, digitoxin, heart-failure, antiarrhythmic-drugs, drug-toxicity]
-source_count: 7
 ---
 
 # Cardiac Glycosides

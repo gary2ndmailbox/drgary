@@ -2,7 +2,6 @@
 dg-publish: true
 title: "DAPT Strategies in ACS and CCD"
 tags: [acute-coronary-syndrome, chronic-coronary-disease, antiplatelet-therapy, DAPT, bleeding-risk, secondary-prevention]
-source_count: 5
 last_updated: 2026-08-10
 ---
 

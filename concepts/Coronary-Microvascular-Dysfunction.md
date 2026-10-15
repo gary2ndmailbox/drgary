@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Coronary Microvascular Dysfunction"
 tags: [coronary-microvascular-dysfunction, MINOCA, ischemia, coronary-artery-disease]
-source_count: 1
 last_updated: 2026-04-29
 ---
 

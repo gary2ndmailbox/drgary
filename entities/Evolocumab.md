@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Evolocumab"
 tags: [PCSK9-inhibitors, LDL-cholesterol, cardiovascular-outcomes, lipid-lowering-therapy, monoclonal-antibody]
-source_count: 1
 ---
 
 # Evolocumab

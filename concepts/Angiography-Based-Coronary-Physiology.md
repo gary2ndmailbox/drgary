@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Angiography-Based Coronary Physiology"
 tags: [angiography-based-physiology, fractional-flow-reserve, coronary-physiology, intermediate-coronary-lesions, pci-guidance]
-source_count: 1
 last_updated: 2026-10-15
 ---
 

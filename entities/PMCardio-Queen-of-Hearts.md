@@ -2,7 +2,6 @@
 dg-publish: true
 title: "PMCardio Queen of Hearts"
 tags: [artificial-intelligence-ECG, occlusion-MI, ECG-diagnosis]
-source_count: 2
 ---
 
 # PMCardio Queen of Hearts

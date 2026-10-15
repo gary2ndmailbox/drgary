@@ -6,7 +6,6 @@ tags:
   - CTEPH
   - right-heart-failure
   - pulmonary-embolism
-source_count: 3
 last_updated: 2026-04-28
 ---
 

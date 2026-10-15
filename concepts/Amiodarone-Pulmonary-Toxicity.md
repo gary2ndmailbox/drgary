@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Amiodarone Pulmonary Toxicity"
 tags: [amiodarone, drug-induced-lung-disease, pulmonary-toxicity, antiarrhythmic-drugs, drug-toxicity]
-source_count: 3
 last_updated: 2026-05-16
 ---
 

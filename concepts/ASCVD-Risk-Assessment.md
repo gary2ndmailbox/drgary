@@ -2,7 +2,6 @@
 dg-publish: true
 title: "ASCVD Risk Assessment"
 tags: [ASCVD, primary-prevention, risk-stratification, dyslipidemia, guidelines]
-source_count: 4
 last_updated: 2026-04-25
 ---
 

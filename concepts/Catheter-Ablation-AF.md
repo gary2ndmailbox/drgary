@@ -6,7 +6,6 @@ tags:
   - catheter-ablation
   - rhythm-control
   - guidelines
-source_count: 10
 last_updated: 2026-08-10
 ---
 

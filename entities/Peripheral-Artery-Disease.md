@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Peripheral Artery Disease"
 tags: [peripheral-artery-disease, guidelines, revascularization, CLTI, claudication]
-source_count: 1
 ---
 
 # Peripheral Artery Disease

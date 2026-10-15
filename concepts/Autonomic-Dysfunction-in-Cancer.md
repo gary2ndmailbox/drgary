@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Autonomic Dysfunction in Cancer"
 tags: [arrhythmia, cardio-oncology, autonomic-dysfunction, cancer-survivorship]
-source_count: 1
 last_updated: 2026-04-29
 ---
 

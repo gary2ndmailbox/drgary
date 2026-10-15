@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Phenotypic Approach to Cardiomyopathy"
 tags: [cardiomyopathy, diagnostics, multimodality-imaging, genetics]
-source_count: 1
 last_updated: 2026-04-11
 ---
 

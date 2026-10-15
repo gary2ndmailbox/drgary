@@ -2,7 +2,6 @@
 dg-publish: true
 title: "ECG Lead Standards"
 tags: [electrocardiography, ECG-technology, ECG-standardization, lead-placement, digital-ECG]
-source_count: 1
 last_updated: 2026-05-16
 ---
 

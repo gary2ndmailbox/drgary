@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Perioperative Cardiovascular Assessment"
 tags: [perioperative-medicine, noncardiac-surgery, cardiovascular-risk, guideline]
-source_count: 2
 last_updated: 2026-04-25
 ---
 

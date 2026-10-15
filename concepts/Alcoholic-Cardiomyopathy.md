@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Alcoholic Cardiomyopathy"
 tags: [cardiomyopathy, alcohol-consumption, heart-failure, genetics]
-source_count: 1
 last_updated: 2026-04-28
 ---
 

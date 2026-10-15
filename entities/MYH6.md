@@ -2,7 +2,6 @@
 dg-publish: true
 title: "MYH6 (Alpha-Myosin Heavy Chain)"
 tags: [genetics, cardiomyopathy, atrial-fibrillation, rare-variants]
-source_count: 1
 last_updated: 2026-04-11
 ---
 

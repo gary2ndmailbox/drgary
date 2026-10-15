@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Mitral Valve Prolapse"
 tags: [valvular-heart-disease, mitral-valve-prolapse, molecular-mechanisms, genetics, TGF-beta]
-source_count: 1
 ---
 
 # Mitral Valve Prolapse (MVP)

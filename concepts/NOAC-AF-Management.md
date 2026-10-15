@@ -2,7 +2,6 @@
 dg-publish: true
 title: "NOAC Management in Atrial Fibrillation"
 tags: [atrial-fibrillation, anticoagulation, noac, stroke-prevention, pharmacokinetics]
-source_count: 1
 last_updated: 2026-05-30
 ---
 

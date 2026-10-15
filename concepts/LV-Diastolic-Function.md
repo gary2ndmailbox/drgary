@@ -2,7 +2,6 @@
 dg-publish: true
 title: "LV Diastolic Function"
 tags: [echocardiography, diastolic-function, heart-failure, HFpEF]
-source_count: 2
 last_updated: 2026-05-14
 ---
 

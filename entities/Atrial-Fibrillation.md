@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Atrial Fibrillation"
 tags: [cardiac-arrhythmias, acquired-arrhythmias, gene-therapy, atrial-fibrillation, anticoagulation, stroke-prevention]
-source_count: 34
 last_updated: 2026-05-23
 ---
 

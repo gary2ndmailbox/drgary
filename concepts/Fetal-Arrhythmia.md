@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Fetal Arrhythmia"
 tags: [fetal-arrhythmia, pregnancy, antiarrhythmic-drugs, cardio-obstetrics, fetal-SVT]
-source_count: 1
 last_updated: 2026-05-22
 ---
 

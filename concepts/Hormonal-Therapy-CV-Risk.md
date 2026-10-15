@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Hormonal Therapy Cardiovascular Risk"
 tags: [cardio-oncology, breast-cancer, prostate-cancer, androgen-deprivation-therapy, cardiovascular-toxicity]
-source_count: 1
 last_updated: 2026-04-29
 ---
 

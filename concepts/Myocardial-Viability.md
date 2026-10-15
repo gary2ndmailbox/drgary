@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Myocardial Viability"
 tags: [myocardial-viability, ischemic-cardiomyopathy, cardiac-imaging, coronary-revascularization, late-gadolinium-enhancement]
-source_count: 2
 last_updated: 2026-05-11
 ---
 

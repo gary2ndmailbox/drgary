@@ -2,7 +2,6 @@
 dg-publish: true
 title: "VO2max (Maximal Oxygen Uptake)"
 tags: [VO2max, exercise-physiology, cardiac-output, oxygen-transport, endurance-athletes]
-source_count: 1
 last_updated: 2026-05-28
 ---
 

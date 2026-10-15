@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Renal Denervation"
 tags: [hypertension, resistant-hypertension, renal-denervation, catheter-based-therapy, sympathetic-nervous-system]
-source_count: 3
 last_updated: 2026-05-20
 ---
 

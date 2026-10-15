@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Catecholaminergic Polymorphic Ventricular Tachycardia (CPVT)"
 tags: [channelopathies, inherited-arrhythmias, sudden-cardiac-death, CPVT]
-source_count: 12
 last_updated: 2026-05-10
 ---
 

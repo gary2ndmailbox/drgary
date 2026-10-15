@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Mitral Stenosis"
 tags: [valvular-heart-disease, mitral-stenosis]
-source_count: 3
 last_updated: 2026-04-22
 ---
 

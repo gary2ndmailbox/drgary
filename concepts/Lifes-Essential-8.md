@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Life's Essential 8"
 tags: [lifes-essential-8, cardiovascular-health, primary-prevention, ASCVD, guidelines]
-source_count: 1
 last_updated: 2026-04-28
 ---
 

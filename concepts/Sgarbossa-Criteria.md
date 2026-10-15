@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Sgarbossa Criteria"
 tags: [myocardial-ischemia, LBBB, ECG-diagnosis, acute-coronary-syndrome, electrocardiography]
-source_count: 3
 last_updated: 2026-05-30
 ---
 

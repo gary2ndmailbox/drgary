@@ -2,7 +2,6 @@
 dg-publish: true
 title: "ECPELLA"
 tags: [cardiogenic-shock, mechanical-circulatory-support, VA-ECMO, Impella, ECPELLA]
-source_count: 1
 last_updated: 2026-05-25
 ---
 

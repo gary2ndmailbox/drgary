@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiorenal Syndrome"
 tags: [cardiorenal-syndrome, heart-failure, kidney-dysfunction, advanced-heart-failure, LVAD]
-source_count: 2
 last_updated: 2026-10-15
 ---
 

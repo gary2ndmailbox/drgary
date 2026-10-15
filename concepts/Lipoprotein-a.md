@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Lipoprotein(a)"
 tags: [dyslipidemia, ASCVD, lipoprotein-a, primary-prevention, risk-stratification]
-source_count: 7
 last_updated: 2026-05-23
 ---
 

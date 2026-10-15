@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Vasoactive Agents in Cardiogenic Shock"
 tags: [cardiogenic-shock, vasopressors, inotropes, pharmacology, hemodynamic-monitoring]
-source_count: 5
 last_updated: 2026-05-26
 ---
 

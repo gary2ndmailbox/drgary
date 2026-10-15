@@ -2,7 +2,6 @@
 dg-publish: true
 title: "CETP Inhibitors"
 tags: [dyslipidemia, CETP-inhibitor, LDL-cholesterol, lipid-lowering-therapy, ASCVD]
-source_count: 1
 last_updated: 2026-05-20
 ---
 

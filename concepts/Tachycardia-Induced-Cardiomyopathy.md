@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Tachycardia-Induced Cardiomyopathy (TCM)"
 tags: [tachycardiomyopathy, heart-failure, catheter-ablation, arrhythmia-management, cardiomyopathy]
-source_count: 1
 last_updated: 2026-05-21
 ---
 

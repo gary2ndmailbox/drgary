@@ -6,7 +6,6 @@ tags:
   - CTEPH
   - pulmonary-hypertension
   - interventional-cardiology
-source_count: 1
 last_updated: 2026-04-28
 ---
 

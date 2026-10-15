@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Bidirectional Ventricular Tachycardia"
 tags: [arrhythmia, CPVT, cardiac-electrophysiology]
-source_count: 1
 last_updated: 2026-04-11
 ---
 

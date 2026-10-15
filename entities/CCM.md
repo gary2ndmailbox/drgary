@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Cardiac Contractility Modulation (CCM)"
 tags: [cardiac-contractility-modulation, heart-failure, HFrEF, narrow-QRS, device-therapy]
-source_count: 1
 ---
 
 # Cardiac Contractility Modulation (CCM)

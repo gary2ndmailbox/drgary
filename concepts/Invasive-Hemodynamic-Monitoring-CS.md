@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Invasive Hemodynamic Monitoring in Cardiogenic Shock"
 tags: [cardiogenic-shock, hemodynamic-monitoring, pulmonary-artery-catheter, cardiac-power-output, right-heart-catheterization]
-source_count: 4
 last_updated: 2026-05-25
 ---
 

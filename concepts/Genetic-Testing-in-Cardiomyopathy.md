@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Genetic Testing in Cardiomyopathy"
 tags: [genetics, cardiomyopathy, genetic-testing, guideline]
-source_count: 12
 last_updated: 2026-05-02
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "PAD Exercise Therapy"
 tags: [peripheral-artery-disease, exercise-therapy, claudication, supervised-exercise, rehabilitation]
-source_count: 1
 last_updated: 2026-05-09
 ---
 

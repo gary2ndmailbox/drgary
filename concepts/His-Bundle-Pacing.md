@@ -2,7 +2,6 @@
 dg-publish: true
 title: "His Bundle Pacing"
 tags: [conduction-system-pacing, his-bundle-pacing, cardiac-pacing]
-source_count: 2
 last_updated: 2026-04-19
 ---
 

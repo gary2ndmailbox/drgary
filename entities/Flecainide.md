@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Flecainide"
 tags: [flecainide, antiarrhythmic-drugs, atrial-fibrillation, proarrhythmia, sodium-channel-blockade, CPVT]
-source_count: 2
 last_updated: 2026-05-07
 ---
 

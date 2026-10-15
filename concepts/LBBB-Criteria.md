@@ -2,7 +2,6 @@
 dg-publish: true
 title: "LBBB Criteria"
 tags: [left-bundle-branch-block, ECG-criteria, cardiac-resynchronization-therapy, vectorcardiography, ventricular-conduction-delay]
-source_count: 4
 last_updated: 2026-05-30
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "Arrhythmogenic Left Ventricular Cardiomyopathy (ALVC)"
 tags: [arrhythmogenic-cardiomyopathy, cardiomyopathy-genetics, sudden-cardiac-death]
-source_count: 1
 last_updated: 2026-05-02
 ---
 

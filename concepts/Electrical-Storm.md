@@ -5,7 +5,6 @@ tags:
   - ventricular-arrhythmia
   - ICD-risk-stratification
   - arrhythmia-management
-source_count: 3
 last_updated: 2026-05-16
 ---
 

@@ -2,7 +2,6 @@
 dg-publish: true
 title: "CRISPR-Cas9 in Channelopathies"
 tags: [gene-therapy, channelopathies, precision-medicine, genetics, gene-editing]
-source_count: 4
 last_updated: 2026-10-15
 ---
 
