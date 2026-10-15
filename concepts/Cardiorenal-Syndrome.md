@@ -3,7 +3,7 @@ dg-publish: true
 title: "Cardiorenal Syndrome"
 tags: [cardiorenal-syndrome, heart-failure, kidney-dysfunction, advanced-heart-failure, LVAD]
 source_count: 2
-last_updated: 2026-04-30
+last_updated: 2026-10-15
 ---
 
 # Cardiorenal Syndrome
@@ -70,6 +70,10 @@ Cardiorenal syndrome (CRS) refers to the bidirectional pathophysiological intera
 - Post-HTx kidney failure requiring dialysis: 13.4% within 90 days; independent predictors include ECMO, IABP, ventilator use, longer ischemia time ([[sources/AKI-HF-AHA-2024]], rating: very high)
 - Delayed kidney graft function in sHKTx: 27–37%; primary kidney nonfunction: 14–33% ([[sources/AKI-HF-AHA-2024]], rating: very high)
 - Safety net policy: priority access to deceased donor kidneys for HTx recipients meeting KTx criteria at 60–365 days post-HTx ([[sources/AKI-HF-AHA-2024]], rating: very high)
+
+### Tricuspid Regurgitation as a Modifiable Driver of Cardiorenal Congestion
+- **TRIC-I-HF (N=360; NEJM 2026):** 81.7% of enrolled patients had cardiorenal syndrome (eGFR <60) and 46.2% cardiohepatic syndrome, yet transcatheter tricuspid-valve repair plus medical therapy reduced death or heart-failure hospitalization through 3 years by 60% versus medical therapy alone (HR 0.40; 95% CI 0.29–0.55; P<0.001). Freedom from HF hospitalization at 1 year was 79.6% vs 51.3% (HR 0.35) ([[sources/TRIC-I-HF-NEJM-2026]] — very high)
+- **Interpretation:** this is the clearest randomized evidence that a mechanical intervention relieving right-sided congestion improves heart-failure outcomes even in patients with established renal impairment — supporting the view that in TR-driven cardiorenal syndrome the kidney is a *victim* of venous congestion rather than the primary driver, and that correcting the upstream lesion can help. Body weight (+0.13 vs −0.65 kg) and peripheral oedema (12.0% vs 17.5%) at 1 year moved in a consistent direction ([[sources/TRIC-I-HF-NEJM-2026]] — very high)
 
 ### Dialysis Modalities in Advanced HF
 - **Hemodialysis:** High ultrafiltration rates cause hemodynamic instability (especially 3–4×/week); platelet dysfunction + endothelial dysfunction → paradoxical bleeding + prothrombotic state; central catheter infection risk; logistically complex for LVAD patients ([[sources/AKI-HF-AHA-2024]], rating: very high)
@@ -146,3 +150,4 @@ Cardiorenal syndrome (CRS) refers to the bidirectional pathophysiological intera
 - [[sources/AKI-HF-AHA-2024]]
 - [[sources/cardiorenal-aha-2019]]
 - [[sources/empagliflozin-empakidney-nejm-2025]]
+- [[sources/TRIC-I-HF-NEJM-2026]] — transcatheter tricuspid-valve repair in advanced HF with cardiorenal syndrome; death/HF hospitalization HR 0.40 at 3 years

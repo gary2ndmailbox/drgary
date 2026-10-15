@@ -3,7 +3,7 @@ dg-publish: true
 title: "Syncope"
 tags: [syncope, risk-stratification, cardiac-syncope, transient-loss-of-consciousness, guidelines]
 source_count: 1
-last_updated: 2026-05-23
+last_updated: 2026-08-10
 ---
 
 # Syncope
@@ -27,12 +27,11 @@ last_updated: 2026-05-23
 - **Unexplained syncope**: No cause determined after thorough initial evaluation; ~37% of ED presentations
 
 ### Epidemiology
-- Prevalence up to 41%; recurrent syncope in 13.5% [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- Female predominance in prevalence (22% vs 15%; p<0.001)
-- Trimodal age distribution in both sexes: ~20yr, ~60yr, ~80yr; third peak 5–7yr earlier in males
-- Etiology in the community: reflex syncope 21% > cardiac 9% = OH 9% > unexplained 37%
-- ED burden: 0.77% of all ED patients; 58% of patients >80yr admitted to hospital
-- NYHA Class III–IV HF: syncope present in 12–14% of patients
+- Affects one-third to one-half of the general population during their lifetime; women 22% vs men 15% prevalence. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- Cumulative incidence increases markedly with age: ~5% among women 20–29yr → ~50% among women ≥80yr; lifetime cumulative incidence in women nearly twice that in men. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- Recurrent syncope in up to 20% of affected persons; associated with greater risks of death (HR 1.87) and MACE (HR 2.69) over 24 months vs nonrecurrent syncope. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- **Syncope–falls overlap:** Syncope and falls frequently overlap, particularly in older adults. Unexplained falls increase with age (~4%/year at 50–60yr → ~8%/year at ≥70yr); 20–30% of ED falls in older adults may be unexplained, potentially reflecting underlying syncope. Falls account for ~15% of ED visits among older adults. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- Trimodal age distribution in both sexes: ~20yr, ~60yr, ~80yr; third peak 5–7yr earlier in males. [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
 
 ### Initial Evaluation
 
@@ -59,10 +58,18 @@ last_updated: 2026-05-23
 
 **Risk scores** (OESIL, SFSR, STePS, ROSE, Boston Syncope Rule): validated but **have NOT outperformed unstructured clinical judgment** (Class IIb, B-NR) [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
 
+### Syncope in Older Adults — KEY PEARL
+- **Syncope frequently presents as unexplained falls** — must consider cardiac/reflex syncope in older patients with recurrent unexplained falls. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- Complex syncope (>1 mechanism) occurs in >25% of older patients → multifactorial evaluation and intervention recommended. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- Orthostatic BP measurements, carotid sinus massage, and tilt-table testing can be performed even in frail patients with cognitive impairment. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- Culprit medications: diuretics, antianginals, psychotropics, anticholinergics, opioids, anticoagulants, antiplatelets; recent introduction of antihypertensives/antiarrhythmics. Antihypertensives with lowest hypotensive risk: ACE inhibitors (OR 0.85) and calcium-channel blockers (OR 0.81). [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- **Carotid sinus syndrome accounts for 9–17% of syncope and up to 30% of otherwise-unexplained falls** in older adults. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+
 ### Disposition
 - **Hospital required (Class I, B-NR)**: presence of a serious medical condition — arrhythmic, structural cardiac, vascular, or major noncardiac comorbidity
 - **Outpatient acceptable (Class IIa, C-LD)**: presumptive reflex-mediated syncope without serious conditions; VVS mortality = same as matched controls
-- **Structured ED observation protocol (Class IIa, B-R)**: intermediate-risk patients; reduces hospitalization without harm vs unstructured admission
+- **Structured ED observation protocol (Class IIa, B-R)**: intermediate-risk patients; 6–12 hours cardiac monitoring; reduces hospitalization without harm vs unstructured admission; RCT (n=124, age >50): similar serious outcomes at 30 days and 6 months, substantially lower index hospital costs. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- **Dedicated syncope management unit**: enables definitive diagnosis, carotid sinus massage (supine + upright), tilt, ambulatory monitoring, personalized treatment plan, and follow-up; endorsed by ESC 2018 but not ACC/AHA/HRS 2017. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
 - **Outpatient for suspected cardiac syncope (Class IIb, C-LD)**: in absence of serious medical conditions; expedited specialist referral as alternative
 
 ### Additional Diagnostic Testing
@@ -94,10 +101,13 @@ last_updated: 2026-05-23
 **Implantable cardiac monitor superiority** [[sources/syncope-aha-acc-hrs-2017]] (rating: very high):
 - Diagnosis established in 55% ICM vs 19% conventional testing (external loop recorder → tilt table → EPS); p=0.0014
 - Cost per diagnosis is lower with ICM despite higher device cost
-- Battery life 2–3 years; remote monitoring and automatic arrhythmia detection
+- Current devices (Abbott, Biotronik, Boston Scientific, Medtronic) offer battery life up to 4 years — enabling detection of less-frequent events. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- Remote monitoring and automatic arrhythmia detection
+- ESC 2018 recommends earlier ILR use for unexplained syncope and unexplained falls (vs ACC/AHA/HRS 2017 more conservative approach). [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
 
 ### Cause-Specific Management: Cardiac Conditions
-- **Bradycardia** (Class I, C-EO): GDMT per device guidelines; permanent pacemaker reasonable for unexplained syncope + chronic bifascicular block when other causes excluded
+- **Bradycardia** (Class I, C-EO): GDMT per device guidelines; permanent pacemaker reasonable for unexplained syncope + chronic bifascicular block when other causes excluded. Cardiac pacing is the most effective therapy for symptomatic bradycardia, particularly in older patients; meta-analysis of pacing RCTs in recurrent reflex syncope with documented bradycardia shows >50% reduction in syncope recurrence. Continued presyncope/syncope despite pacing = clinically significant hypotension independent of bradycardia. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- **Cardioneural ablation:** Emerging intervention for vagally-mediated syncope — ablation of epicardial ganglionated plexuses reduces vagal activity; promising for bradycardic reflex syncope. Multiple RCTs ongoing. Evidence remains preliminary. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
 - **SVT/AF** (Class I, C-EO): GDMT per SVT/AF guidelines; syncope from rapid ventricular response uncommon; WPW syncope requires history + possible EPS
 - **Ventricular arrhythmia** (Class I, C-EO): GDMT; ICD for lethal VA; VA ≥200 bpm → 65% syncope rate
 - **Ischemic/nonischemic cardiomyopathy** (Class I, C-EO): GDMT; ICD reasonable for unexplained syncope + significant VA on EPS; ICD reasonable for unexplained syncope + nonischemic dilated CMP with significant LV dysfunction
@@ -123,10 +133,14 @@ last_updated: 2026-05-23
 
 ## Contradictions / Open Questions
 - Risk scores from multiple studies fail to outperform clinical judgment — reason unclear; possibly reflects the heterogeneity of syncope populations and composite endpoint issues [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
+- **ESC 2018 vs ACC/AHA/HRS 2017 discordance:** ESC strongly recommends syncope units and earlier ILR use for unexplained syncope/falls; ACC/AHA/HRS does not. This may reflect European vs North American practice divergence rather than evidence-based superiority. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
 - Optimal threshold for ICM implantation vs continued external monitoring is not defined; cost varies substantially by setting
 - Role of structured syncope management units in North American healthcare systems: promising diagnostic yield reduction in European data but not studied in NA healthcare context
 - ICD vs observation for unexplained syncope in non-ischemic CMP is debated (tension with DANISH trial showing no all-cause mortality benefit for primary prevention in NICM) — see [[concepts/ICD]]
 - Cardiac syncope in Brugada with reflex features: distinguishing arrhythmic vs vasovagal mechanism can be challenging; overlap not fully characterized
+- **Cardioneural ablation:** Promising but evidence remains preliminary; multiple RCTs ongoing; optimal patient selection, technique, and long-term efficacy unknown. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- **Unexplained falls in older adults:** Optimal diagnostic pathway and management for syncope presenting as falls is not established. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- **Fludrocortisone for OH/VVS:** Widely used but evidence not definitive — POST 2 narrowly missed significance (HR 0.69; P=0.07); Cochrane review inconclusive. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
 
 ## Connections
 - Related to [[concepts/Vasovagal-Syncope]] — most common form of syncope
@@ -143,3 +157,4 @@ last_updated: 2026-05-23
 
 ## Sources
 - [[sources/syncope-aha-acc-hrs-2017]]
+- [[sources/Syncope-Kenny-NEJM-2026]]

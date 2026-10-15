@@ -108,7 +108,7 @@ Heart failure; reduced ejection fraction; soluble guanylate cyclase; cyclic GMP;
 
 ## Wiki Pages Updated
 - [[wiki/sources/vericiguat-victoria-nejm-2020]] — created
-- [[wiki/sourceindex.md]] — entry added
+- [[wiki/sourceindex]] — entry added
 - [[entities/Vericiguat]] — created
 - [[entities/Heart-Failure]] — source_count updated; vericiguat entry enriched with primary VICTORIA data
-- [[wiki/wikiindex.md]] — Vericiguat entity entry added
+- [[wiki/wikiindex]] — Vericiguat entity entry added

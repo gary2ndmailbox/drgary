@@ -160,5 +160,5 @@ First-degree relatives of DCM index patient should be screened with ECG + echoca
 
 ## Wiki Pages Updated
 - [[wiki/sources/dcm-precision-hfreview-2022]] — created
-- [[wiki/sourceindex.md]] — entry added
+- [[wiki/sourceindex]] — entry added
 - [[entities/DCM]] — source_count updated; Pinto 2016 relative diagnostic criteria; exercise echo LVEF >11% thresholds; genotype-specific LVRR + apparent healing; sports criteria for high-intensity eligibility

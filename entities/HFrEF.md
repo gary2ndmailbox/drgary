@@ -161,6 +161,8 @@ See [[entities/Heart-Failure]] for full advanced HF criteria, LVAD candidacy, he
 - Related to [[entities/COPD]] — beta-blocker choice in HFrEF+COPD; bisoprolol preferred; β-blockers reduce both HF and COPD exacerbations
 - Related to [[concepts/HF-COPD-Comorbidity]] — treatment algorithm, pathophysiology, and diagnostic challenges in HFrEF+COPD
 
+- Related to [[concepts/Beta-Blockers]] — carvedilol, bisoprolol, metoprolol succinate and nebivolol have mortality benefit
+
 ## Sources
 - [[sources/arni-paradigm-hf-nejm-2014]]
 - [[sources/pci-hf-revived-bcis2-nejm-2022]]

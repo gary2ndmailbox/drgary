@@ -3,7 +3,7 @@ dg-publish: true
 title: "Angiography-Based Coronary Physiology"
 tags: [angiography-based-physiology, fractional-flow-reserve, coronary-physiology, intermediate-coronary-lesions, pci-guidance]
 source_count: 1
-last_updated: 2026-05-20
+last_updated: 2026-10-15
 ---
 
 # Angiography-Based Coronary Physiology
@@ -60,7 +60,9 @@ Angiography-based coronary physiological indices derive a functional assessment 
 
 ## Contradictions / Open Questions
 - **Higher revascularization rate with vFFR without better outcomes:** vFFR drove 9 pp more revascularizations (45% vs 36%) with identical outcomes. Does this indicate that vFFR better identifies prognostically relevant lesions (revascularization beneficial but not captured in 1-year composite), or that vFFR over-detects, adding stents without benefit? A prespecified cost-effectiveness analysis is planned ([[sources/vffr-fastiii-nejm-2026]], rating: very high)
-- **vFFR in ACS:** Only 18.7% of FAST III patients had ACS; vFFR reliability in ACS is less established (increased microvascular dysfunction post-ACS may further magnify vFFR-FFR discordance)
+- **vFFR in ACS — diagnostic reliability gap now partly closed by outcome data:** only 18.7% of FAST III patients had ACS, and vFFR reliability in ACS was considered less established (post-ACS microvascular dysfunction may magnify vFFR–FFR discordance). **AIR-STEMI (NEJM 2026) addresses the outcome side of that gap:** in 1,823 STEMI patients with multivessel disease, complete revascularization guided by functional coronary angiography (angiography-derived distal FFR, FFR ≤0.80 treated, core-lab analysed, no pressure wire or hyperaemic agent) beat angiography-guided completion — primary composite of death/MI/stroke-TIA/ischaemia-driven revascularization 8.9% vs 13.7% (**HR 0.62; 0.47–0.83**), with a *better* safety composite of contrast-associated AKI or major bleeding (4.6% vs 7.1%; HR 0.63). This is the **first randomized outcome evidence** for angiography-derived physiology, as distinct from FAST III's diagnostic non-inferiority evidence ([[sources/AIR-STEMI-NEJM-2026]], rating: very high)
+  - Note the contrast with FAST III's revascularization signal: vFFR treated **more** lesions than wire FFR (45% vs 36%) with identical outcomes, whereas in AIR-STEMI physiology-guided treatment of **fewer** vessels than angiography produced **better** outcomes. The two are compatible — angiography over-treats most, and vFFR sits between angiography and wire FFR — but they mean "angiography-derived physiology" is not a single behaviour, and its calibration relative to both comparators remains unsettled
+  - AIR-STEMI used the derived physiology for **two** purposes (lesion selection **and** PCI planning via pullback/stent sizing); which drives the benefit is unknown
 - **Long-term outcomes unknown:** The higher stent burden with vFFR (more lesions treated) may affect long-term stent thrombosis, restenosis, and repeat revascularization beyond 1 year
 - **QFR vs vFFR discordance:** FAVOR III Europe (QFR) and FAST III (vFFR) give different answers. Which angiography-based index is superior remains unresolved and is not directly tested
 - **Generalizability beyond high-volume European centers:** vFFR requires specific training, certification, and accurate angiographic acquisition technique; adoption in lower-volume centers may yield different results
@@ -73,3 +75,4 @@ Angiography-based coronary physiological indices derive a functional assessment 
 
 ## Sources
 - [[sources/vffr-fastiii-nejm-2026]]
+- [[sources/AIR-STEMI-NEJM-2026]] — first randomized outcome evidence for angiography-derived physiology (STEMI, multivessel disease)

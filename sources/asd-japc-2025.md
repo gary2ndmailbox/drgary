@@ -84,7 +84,7 @@ Atrial septal defect, pathophysiology, unresolved questions
 
 ## Wiki Pages Updated
 - [[wiki/sources/asd-japc-2025]] — created
-- [[wiki/wikiindex.md]] — updated
-- [[wiki/sourceindex.md]] — updated
+- [[wiki/wikiindex]] — updated
+- [[wiki/sourceindex]] — updated
 - [[concepts/Atrial-Septal-Defect]] — new section on Qp:Qs limitations, exercise physiology, PAH predictors; new open questions
 - [[concepts/Intracardiac-Shunts]] — updated with absolute vs relative shunt volume distinction

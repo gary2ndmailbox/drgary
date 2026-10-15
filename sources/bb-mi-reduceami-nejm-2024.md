@@ -91,8 +91,8 @@ Beta-blockers; myocardial infarction; preserved ejection fraction; metoprolol; b
 ## Key Entities Mentioned
 - [[entities/SWEDEHEART]] — Swedish registry used for outcome ascertainment and follow-up
 - [[entities/Acute-Coronary-Syndrome]] — index event population; PCI performed in 95.5%
-- [[entities/Metoprolol]] — beta-1 selective blocker; first choice in trial
-- [[entities/Bisoprolol]] — beta-1 selective blocker; alternative in trial
+- [[concepts/Beta-Blockers]] — metoprolol (beta-1 selective); first choice in the trial
+- [[concepts/Beta-Blockers]] — bisoprolol (beta-1 selective); alternative in the trial
 
 ## Wiki Pages Updated
 - `wiki/sources/bb-mi-reduceami-nejm-2024.md` — created (this page)

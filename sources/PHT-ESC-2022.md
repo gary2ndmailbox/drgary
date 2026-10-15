@@ -151,4 +151,4 @@ Pulmonary hypertension, pulmonary arterial hypertension, CTEPH, haemodynamic def
 - [[entities/CTEPH]] — created
 - [[concepts/PAH-Risk-Stratification]] — created
 - [[entities/Heart-Failure]] — added Group 2 PH-LHD section
-- [[wiki/wikiindex.md]] — PHT-ESC-2022 entry added
+- [[wiki/wikiindex]] — PHT-ESC-2022 entry added

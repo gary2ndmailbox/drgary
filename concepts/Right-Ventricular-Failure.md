@@ -8,7 +8,7 @@ tags:
   - right-heart-catheterization
   - right-ventricular-remodeling
 source_count: 4
-last_updated: 2026-05-31
+last_updated: 2026-10-15
 ---
 
 # Right Ventricular Failure
@@ -101,6 +101,7 @@ Right ventricular (RV) failure is a clinical syndrome of inadequate right ventri
 
 #### Disorders of Excessive Preload
 - **Tricuspid regurgitation:** Acute severe TR is initially well-tolerated if afterload is normal; chronic TR causes volume overload, RV dilatation, progressive systolic dysfunction ([[sources/rvfailure-nejm-2023]], rating: very high)
+- **Interrupting the TR–RV failure cycle is now a proven strategy:** TRIC-I-HF randomized 360 patients with severe TR and advanced heart failure (81.7% cardiorenal, 46.2% cardiohepatic) to transcatheter tricuspid-valve repair plus medical therapy or medical therapy alone. Repair reduced death or heart-failure hospitalization through 3 years by 60% (HR 0.40; 95% CI 0.29–0.55), with a post hoc NNT of 4 at 1 year — the first randomized evidence that relieving RV volume overload in established RV failure changes hard outcomes, not just symptoms ([[sources/TRIC-I-HF-NEJM-2026]] — very high)
 - **Intracardiac left-to-right shunts:** Detected by bubble contrast echo or oximetric run during RHC; quantified as shunt fraction
 - **Arteriovenous fistulas (HD access):** AV fistula flow correlates with RV dilatation and reduced RV systolic function ([[sources/rvfailure-nejm-2023]], rating: very high)
 
@@ -182,3 +183,4 @@ Right ventricular (RV) failure is a clinical syndrome of inadequate right ventri
 - [[sources/rv-failure-aha-2026]] (very high)
 - [[sources/papi-ejhf-2020]] (high)
 - [[sources/PHT-RVsupport-WSPH-2019]] (high)
+- [[sources/TRIC-I-HF-NEJM-2026]] — first RCT showing that relieving TR/RV volume overload changes hard outcomes (death/HF hospitalisation HR 0.40 at 3 years)

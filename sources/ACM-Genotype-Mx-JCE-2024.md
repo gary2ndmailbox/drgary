@@ -167,5 +167,5 @@ ACM, ARVC, cardiac arrest/sudden death, clinical electrophysiology, gene specifi
 - [[entities/ARVC]] — updated
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] — updated
 - [[concepts/Exercise-Restriction-in-ARVC]] — updated
-- [[wiki/sourceindex.md]] — updated
-- [[wiki/wikiindex.md]] — updated
+- [[wiki/sourceindex]] — updated
+- [[wiki/wikiindex]] — updated

@@ -3,7 +3,7 @@ dg-publish: true
 title: "ANGPTL3 Inhibition"
 tags: [angptl3, dyslipidemia, lipid-lowering-therapy, familial-hypercholesterolemia, atherosclerotic-cardiovascular-disease]
 source_count: 2
-last_updated: 2026-05-23
+last_updated: 2026-10-15
 ---
 
 # ANGPTL3 Inhibition
@@ -59,6 +59,10 @@ Angiopoietin-like protein 3 (ANGPTL3) is a liver-exclusive hepatokine that inhib
 ### Pharmacological Approaches — Gene Editing
 - **BE3-Angptl3 (Chadwick et al.; murine pre-clinical):** 3rd-generation base editor + gRNA targeting Angptl3 Gln135; median 35% editing rate; no off-target mutagenesis at 10 top sites; −49% ANGPTL3, −31% TG, −19% LDL-C vs control ([[sources/angptl3-inhibition-tcm-2024]] — high)
 - Clinical gene editing — see [[concepts/Lipid-Gene-Therapy]]: **CTX310** (CRISPR-Cas9; Phase 1; 15 patients): LDL-C −49%, TG −55%; **VERVE-201/Pulse-1** (adenine base editor via GalNAc-LNP; Phase 1b; HoFH indication — LDLR-independent advantage) ([[sources/gene-editing-acc-2026]] — very high)
+- **CTX310 — primary Phase 1 data (NEJM 2025):** LNP-encapsulated Cas9 mRNA plus an *ANGPTL3* guide RNA, given as a single intravenous infusion to 15 patients with dyslipidemia refractory to maximally tolerated therapy (40% familial hypercholesterolemia, 40% clinical ASCVD). No dose-limiting toxic effects and no serious adverse events attributed to the drug. ANGPTL3 change at 30 days: **+9.6%** (0.1 mg/kg), **+9.4%** (0.3), **−32.7%** (0.6), **−79.7%** (0.7), **−73.2%** (0.8) — the two lowest doses produced no target engagement at all. At 0.8 mg/kg (n=4, 60 days): LDL-C **−48.9%** and TG **−55.2%**, comparable to evinacumab ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **Target knockdown does not track lipid lowering in CTX310:** 0.7 mg/kg achieved the deepest ANGPTL3 reduction (−79.7%) but only −21.0% LDL-C and −19.2% TG, whereas 0.8 mg/kg (−73.2% ANGPTL3) produced roughly double the lipid effect. Cohorts were n=2 and n=4 respectively, so this may be sampling variation; the authors attribute response variability to hepatic steatosis, inflammation and pre-existing genetic/metabolic profile rather than administered dose alone ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **CTX310 toxicity profile:** infusion-related reactions in 20% (grade 2 back pain and nausea beginning minutes after infusion, managed by pausing); one allergic upper-torso rash; and one transient grade 2 aminotransferase rise 3–5× baseline that peaked on day 4 and normalised by day 14 **without** bilirubin, alkaline phosphatase or prothrombin-time elevation — a milder hepatic profile than vupanorsen. One death occurred 179 days after the 0.1 mg/kg dose and was reported as unrelated ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **One-time dosing as the core value proposition:** the authors frame durable editing as a direct answer to waning adherence — up to half of patients discontinue statins or PCSK9 monoclonal antibodies within 12 months. They also note that **no existing therapy substantially lowers LDL-C and TG simultaneously**, which CTX310 achieved at 0.8 mg/kg ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
 
 ### Pharmacological Approaches — Vaccines
 - VLP-based vaccine encapsulating ANGPTL3 peptide aa32-47 (LPL-binding domain): robust TG clearance and enhanced LPL activity in mice; 30-week antibody production sustained in ob/ob model; no major cytotoxic autoimmune responses ([[sources/angptl3-inhibition-tcm-2024]] — high)
@@ -75,6 +79,9 @@ Angiopoietin-like protein 3 (ANGPTL3) is a liver-exclusive hepatokine that inhib
 - **Glycemic benefit of genetic LOF not reproduced pharmacologically:** ANGPTL3 LOF variants associate with better insulin sensitivity in population studies, but pharmacological inhibition (vupanorsen 6 months) did not improve glycemia — mechanism of discordance unclear ([[sources/angptl3-inhibition-tcm-2024]] — high)
 - **LDLR-independent mechanism detail:** EL-dependent VLDL clearance pathway explains some LDL-C lowering, but whether increased LPL activity by ANGPTL3 inhibition also contributes to LDL metabolism remains an ongoing area of study ([[sources/angptl3-inhibition-tcm-2024]] — high)
 - **Antidrug antibodies and adherence:** Monoclonal antibodies risk antidrug antibody development (as seen with some PCSK9 mAbs); frequent IV administration challenges real-world adherence; siRNA/ASO require less frequent dosing but have emerging safety signals ([[sources/angptl3-inhibition-tcm-2024]] — high)
+- **Is the lipid-lowering effect fully ANGPTL3-mediated?** In CTX310, the cohort with the deepest ANGPTL3 reduction (0.7 mg/kg, −79.7%) had *less* LDL-C and TG lowering than the 0.8 mg/kg cohort (−73.2% ANGPTL3 but −48.9% LDL-C / −55.2% TG). With n=2 versus n=4 this is not conclusive, but it is the first clinical hint that plasma ANGPTL3 level may be an incomplete surrogate for the downstream lipid effect — and it bears on whether ANGPTL3 reduction is a valid surrogate endpoint for outcomes trials ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **Durability of an irreversible edit is asserted rather than demonstrated.** The therapeutic premise of CTX310 is a permanent loss-of-function mutation, but the report covers only 60–90 days. Whether the edit persists — and whether hepatocyte turnover erodes it over years — is unknown, and the FDA recommends up to 15 years of follow-up for genome-editing products. This is the central unanswered question distinguishing gene editing from siRNA, whose reversibility is a safety feature even if a convenience drawback ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **A single grade 5 event in a 15-patient safety trial.** The death at 179 days after the lowest dose is reported as unrelated, but the trial cannot exclude a low-frequency treatment-related risk — the same limitation that makes long-term registries mandatory for this drug class ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
 
 ## Connections
 - Related to [[concepts/Familial-Hypercholesterolemia]] — HoFH: primary approved indication; LDLR-independent mechanism fills unmet need when PCSK9 inhibition is ineffective
@@ -84,7 +91,9 @@ Angiopoietin-like protein 3 (ANGPTL3) is a liver-exclusive hepatokine that inhib
 - Related to [[concepts/APOC3-Inhibition]] — parallel TG-lowering pathway; APOC3 inhibition (olezarsen/plozasiran) approved/in late-stage trials for TG lowering vs ANGPTL3 inhibition
 - Related to [[concepts/GWAS-Cardiac-Genetics]] — ANGPTL3 LOF as example of genetics-to-therapeutics pipeline
 - Related to [[entities/Evinacumab]] — anti-ANGPTL3 mAb; FDA/EMA approved HoFH
+- Related to [[entities/CTX310]] — in vivo CRISPR-Cas9 editing of *ANGPTL3*; primary Phase 1 data now available
 
 ## Sources
 - [[sources/angptl3-inhibition-tcm-2024]] — comprehensive biology, genetics, and trial data review; rating: high
 - [[sources/gene-editing-acc-2026]] — clinical gene editing (CTX310, VERVE-201) for ANGPTL3; rating: very high
+- [[sources/CRISPR-Cas9-NEJM-2025]] — primary Phase 1 trial of CTX310 (CRISPR-Cas9 editing of *ANGPTL3*); rating: high

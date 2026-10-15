@@ -3,7 +3,7 @@ dg-publish: true
 title: "CRISPR-Cas9 in Channelopathies"
 tags: [gene-therapy, channelopathies, precision-medicine, genetics, gene-editing]
 source_count: 4
-last_updated: 2026-05-23
+last_updated: 2026-10-15
 ---
 
 # CRISPR-Cas9 in Channelopathies
@@ -31,6 +31,7 @@ CRISPR/Cas9 (Clustered Regularly Interspaced Short Palindromic Repeats and assoc
 - **2026 ACC statement — GET delivery platform framework:** The ACC 2026 scientific statement codifies the strategic rule: LNP for hepatic targets (ATTR-CM, lipid disorders), AAV for cardiac targets. Only disorders where pathogenic protein is hepatically produced are tractable with current LNP-GET; LNP has advantages of re-dosability and lower immunogenicity vs. AAV. LNP modifications are in development to target non-liver tissues. ([[sources/gene-editing-acc-2026]] — very high)
 - **DMD clinical fatality — AAV-CRISPR innate immune response:** A 27-year-old patient with advanced DMD died 8 days after AAV-based CRISPR epigenome editing therapy due to innate immune response to the AAV vector, aggravated by baseline poor health. The first two boys treated with AAV-CRISPR-Cas12 in clinical trial showed minimal evidence of long-term dystrophin rescue. These results highlight the challenge of AAV-based GET for myocardial/vascular diseases and support development of non-viral delivery methods. ([[sources/gene-editing-acc-2026]] — very high)
 - **Lipid disorder GET — PCSK9/ANGPTL3/LPA targets (clinical trials):** PCSK9 base editing (VERVE-102/Heart-2, GalNAc-LNP; NEJM 2026; n=35): highest dose 1.0 mg/kg → mean PCSK9 −88%, LDL-C −62% (absolute −78 mg/dL), stable to ≥18 months; no thrombocytopenia; no DLTs; ANGPTL3 editing (CTX310, CRISPR Therapeutics): LDL-C −49% + TG −55% at highest dose; LPA gene editing (CTX320/VERVE-301) in development; APOC3 base editing for familial chylomicronemia initiated. All use LNP/GalNAc delivery targeting hepatocytes. See [[concepts/Lipid-Gene-Therapy]]. ([[sources/verve102-pcsk9-nejm-2026]] — high; [[sources/gene-editing-acc-2026]] — very high)
+- **CTX310 primary Phase 1 data (NEJM 2025;393:2119-30):** first-in-human *nuclease* editing — Cas9 mRNA + *ANGPTL3* sgRNA in a single LNP infusion, 15 patients with refractory dyslipidemia, doses 0.1–0.8 mg/kg. No dose-limiting toxicities and no related serious adverse events. Dose-dependent ANGPTL3 reduction only above 0.6 mg/kg (0.7 mg/kg −79.7%, 0.8 mg/kg −73.2% at 30 days); 0.8 mg/kg achieved **−48.9% LDL-C and −55.2% TG at 60 days**. Notable as the counterpoint to base editing: both CTX310 (Cas9 nuclease) and VERVE-102/VERVE-201 (base editors) work in humans, so the theoretical advantage of avoiding double-strand breaks remains untested rather than demonstrated ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
 
 ## Contradictions / Open Questions
 - **Allele-specific targeting vs. mutation heterogeneity:** CRISPR/Cas9-based correction requires a guide RNA designed for a specific mutation. In diseases with extreme mutational heterogeneity (RYR2: >150 variants; KCNQ1/KCNH2: hundreds of variants), individual correction constructs must be redesigned for each patient — clinically impractical. SupRep's mutation-agnostic approach was developed precisely to overcome this; CRISPR remains allele-specific unless targeting conserved non-coding regulatory elements or shared pathway nodes. ([[sources/gene-therapy-arrhythmia-2025]])
@@ -51,6 +52,7 @@ CRISPR/Cas9 (Clustered Regularly Interspaced Short Palindromic Repeats and assoc
 - Related to [[entities/Nexiguran-Ziclumeran]] — first clinical application of LNP-delivered CRISPR-Cas9 in ATTR-CM
 - Related to [[entities/ATTR-Amyloidosis]] — ATTR-CM as the first disease to reach clinical-stage CRISPR-Cas9 in vivo gene editing with LNP delivery; MAGNITUDE Phase 3 pause
 - Related to [[concepts/Lipid-Gene-Therapy]] — PCSK9/ANGPTL3/LPA base editing clinical trials
+- Related to [[entities/CTX310]] — nuclease-based hepatic editing; contrast with base editing and with cardiac AAV delivery
 
 ## Sources
 - [[sources/channelopathies-jaha-2025]]
@@ -59,3 +61,4 @@ CRISPR/Cas9 (Clustered Regularly Interspaced Short Palindromic Repeats and assoc
 - [[sources/gene-therapy-arrhythmia-2025]]
 - [[sources/nexz-crispr-attrcm-nejm-2024]]
 - [[sources/verve102-pcsk9-nejm-2026]] — VERVE-102 Heart-2 Phase 1 NEJM 2026; GalNAc-LNP adenine base editing of PCSK9; full safety and dose-response data
+- [[sources/CRISPR-Cas9-NEJM-2025]] — CTX310 Phase 1 primary report: CRISPR-Cas9 editing of ANGPTL3, −48.9% LDL-C / −55.2% TG at 0.8 mg/kg

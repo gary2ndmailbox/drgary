@@ -97,7 +97,7 @@ Ventricular tachycardia, catheter ablation, antiarrhythmic drugs, ischemic cardi
 - [[concepts/Amiodarone-Pulmonary-Toxicity]] — 1 death, 7 pulmonary infiltrates/fibrosis in drug arm over 4.3 years
 
 ## Key Entities Mentioned
-- [[entities/Sotalol]] — first-line AAD for patients without severe ventricular dysfunction, renal impairment, or electrical storm
+- [[concepts/Antiarrhythmic-Drugs]] — sotalol as first-line AAD for patients without severe ventricular dysfunction, renal impairment, or electrical storm
 - [[entities/Amiodarone]] — preferred for severe ventricular dysfunction or electrical storm; 400 mg BD ×2w → 400 mg daily ×4w → 200 mg maintenance
 
 ## Wiki Pages Updated

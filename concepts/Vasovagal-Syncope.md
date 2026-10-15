@@ -3,7 +3,7 @@ dg-publish: true
 title: "Vasovagal Syncope (VVS)"
 tags: [vasovagal-syncope, autonomic-dysfunction, orthostatic-intolerance, syncope]
 source_count: 2
-last_updated: 2026-05-23
+last_updated: 2026-08-10
 ---
 
 # Vasovagal Syncope (VVS)
@@ -55,9 +55,11 @@ last_updated: 2026-05-23
 - **Physical counterpressure maneuvers:** Isometric exercise of large muscles (leg crossing, hand-grip, arm-tensing) during impending syncope prodrome; 39% relative risk reduction vs controls in prospective parallel RCT; risk-free; recommended as core management for all severity levels [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
 - **Tilt training:** Home standing protocols NOT beneficial; clinic-based monitored protocols possibly beneficial but poor long-term compliance and unproven biologic mechanism; no formal recommendation possible [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
 - **Beta-blockers:** Adequately powered double-blind RCTs (POST I — metoprolol; atenolol trial) show NOT effective overall; signal of benefit in patients >40 years from POST meta-analysis (prespecified prestratified substudy); POST 5 (prospective multicenter RCT in older patients) was ongoing; reasonable to use metoprolol in older patients, avoid in younger patients [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Fludrocortisone:** POST 2 (unpublished at time of guideline) showed strong trend to benefit only; pediatric trial showed placebo superior to fludrocortisone; reasonable to try in patients with sufficient symptom severity [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
+- **Fludrocortisone:** POST 2 (published): HR 0.69 (95% CI 0.46–1.03; P=0.07) — marginally nonsignificant; pediatric trial showed placebo superior to fludrocortisone; reasonable to try in patients with sufficient symptom severity. Widely used clinically despite non-definitive evidence. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high); [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
 - **Midodrine:** ~70% risk reduction across 4 RCTs; all with significant design limitations (pediatric populations, tilt test primary outcomes, open-label design, or extraordinarily symptomatic patients); no conventional placebo-controlled RCT in moderate-to-severe adult VVS (POST 4 was ongoing); caution in older men (urinary retention) and women of childbearing age (teratogenic effects unknown) [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
 - **Serotonin transporter inhibitors:** Biologically plausible (serotonin regulates midbrain HR/BP); 3 small RCTs; considerable uncertainty about efficacy [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
+
+- **Cardioneural ablation:** Emerging intervention — ablation of epicardial ganglionated plexuses reduces vagal activity; promising for bradycardic reflex syncope. Multiple RCTs ongoing. Evidence remains preliminary; not yet guideline-endorsed. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
 
 ### ACC/AHA/HRS 2017 Guideline Treatment Recommendations (Class/LOE)
 [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
@@ -106,6 +108,8 @@ last_updated: 2026-05-23
 - Two distinct physiologic phenotypes (low-pressure vs normal-pressure) described but not yet used to guide personalised therapy
 - **AHA 2017 vs HRS 2015 pacemaker threshold**: AHA 2017 specifies ≥40yr + documented spontaneous pauses as Class IIb [SR]; HRS 2015 also highlights ISSUE-3 (documented asystole + negative tilt); both agree pacing not appropriate in typical reflex VVS without documented bradycardia [[sources/syncope-aha-acc-hrs-2017]] (rating: very high); [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
 - **Beta-blocker age cutoff**: AHA 2017 specifies ≥42 years (derived from age-stratified meta-analysis); HRS 2015 used >40 years as a reference; minor discrepancy in threshold [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
+- **Cardioneural ablation:** Promising but unproven — multiple ongoing RCTs; optimal patient selection, ablation technique, and long-term efficacy unknown. Preliminary meta-analyses suggest benefit but selection bias and lack of sham-controlled trials limit conclusions. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+- **Syncope–falls overlap:** Up to 30% of unexplained falls in older adults may be attributable to carotid sinus syndrome or other syncope mechanisms — integration of cardiovascular assessment into falls services is inconsistent and evidence for optimal pathways is lacking. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
 
 ## Connections
 - Related to [[concepts/POTS]] — diagnoses not mutually exclusive; shared orthostatic physiology; many POTS patients experience presyncope/syncope
@@ -118,3 +122,4 @@ last_updated: 2026-05-23
 ## Sources
 - [[sources/POTS-IST-VVS-HRS-2015]]
 - [[sources/syncope-aha-acc-hrs-2017]]
+- [[sources/Syncope-Kenny-NEJM-2026]]

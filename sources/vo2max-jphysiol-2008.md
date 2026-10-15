@@ -112,8 +112,8 @@ Maximal oxygen uptake, VO2max, Fick equation, cardiac output, endurance athletes
 
 ## Wiki Pages Updated
 - [[wiki/sources/vo2max-jphysiol-2008]] — created
-- [[wiki/wikiindex.md]] — updated
-- [[wiki/sourceindex.md]] — updated
+- [[wiki/wikiindex]] — updated
+- [[wiki/sourceindex]] — updated
 - [[concepts/VO2max]] — new concept page created
 - [[concepts/Athletes-Heart]] — new concept page created
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — updated with VO2max physiological basis

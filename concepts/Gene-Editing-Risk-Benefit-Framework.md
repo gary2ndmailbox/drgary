@@ -3,7 +3,7 @@ dg-publish: true
 title: "Gene Editing Risk-Benefit Framework"
 tags: [gene-editing, CRISPR-Cas9, inherited-cardiac-conditions, gene-therapy, precision-medicine]
 source_count: 2
-last_updated: 2026-05-23
+last_updated: 2026-10-15
 ---
 
 # Gene Editing Risk-Benefit Framework
@@ -28,6 +28,7 @@ Five criteria determine whether gene editing is clinically justified for a given
 ### Paradigm Cases — When Gene Editing IS Appropriate
 - **PRKAG2 Cardiac Syndrome:** Multisystem monogenic disease (hypertrophy + WPW + glycogen storage + progressive conduction disease); catheter ablation addresses the pathway but cannot reverse the underlying metabolic defect; no effective pharmacological disease modification exists → gene editing is **appropriate** ([[sources/gene-editing-cv-tcm-2025]]; see [[entities/PRKAG2-Cardiac-Syndrome]])
 - **Homozygous familial hypercholesterolaemia:** Despite advanced lipid therapies, residual ASCVD risk remains high; PCSK9 and ANGPTL3 gene editing trials demonstrate durable lipid reduction ([[sources/gene-editing-cv-tcm-2025]])
+- **Refractory dyslipidaemia — CTX310 worked example (NEJM 2025):** 15 patients with hypercholesterolaemia, hypertriglyceridaemia, or mixed dyslipidaemia refractory to maximally tolerated therapy received a single IV dose of LNP-CRISPR-Cas9 editing *ANGPTL3*; no dose-limiting toxicities and no related serious adverse events, with −48.9% LDL-C and −55.2% TG at the highest dose. This is the clearest clinical instance of the framework's central trade: a **one-time irreversible intervention replacing lifelong therapy** in patients whose adherence to existing agents is poor, justified by an unmet need (no therapy lowers LDL-C and TG together substantially). The authors' own caveat is equally a framework statement — "as with all irreversible interventions, enthusiasm must be tempered by the need for rigorous, long-term follow-up" ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
 - **TTR amyloidosis:** Tafamidis and RNA interference partially address disease; gene editing enabling permanent TTR silencing offers a potentially curative approach that existing agents do not ([[sources/gene-editing-cv-tcm-2025]])
 - **CPVT (RYR2 GOF):** Pharmacological suppression (β-blockers + flecainide) is effective but not curative; direct RYR2 editing or CASQ2 pathway correction targets the root genetic defect with mutation-agnostic potential ([[sources/gene-editing-cv-tcm-2025]]; see [[entities/CPVT]])
 - **DMD cardiomyopathy:** No pharmacological disease modification; dystrophin restoration of ~40% in preclinical models improves cardiac architecture and contractility ([[sources/gene-editing-cv-tcm-2025]])
@@ -76,6 +77,8 @@ Five criteria determine whether gene editing is clinically justified for a given
 - As gene editing safety profiles improve, conditions currently classified as "inappropriate" (e.g., isolated WPW with young patients who relapse) may become appropriate candidates
 - How the framework applies to polygenic conditions (e.g., polygenic HCM/DCM) versus monogenic variants of the same phenotype remains unresolved
 - **Phase 1 data may not predict Phase 3 safety:** MAGNITUDE pause in Oct 2025 (hepatotoxicity, 1 death) was not anticipated from the 36-patient Phase 1 nex-z trial — raises concern about adequacy of Phase 1 population sizes for detecting rare but serious GET-specific toxicities ([[sources/gene-editing-acc-2026]] — very high)
+- **CTX310 is a second, smaller instance of the same problem:** its Phase 1 enrolled only **15 patients** and reported **one death** (179 days after the lowest dose, judged unrelated) alongside two serious adverse events. A trial of this size cannot distinguish a rare treatment-related toxicity from background events in a population with 33% diabetes and 40% established ASCVD. Together with MAGNITUDE (n=36), this suggests that for irreversible interventions the Phase 1→3 safety extrapolation is systematically weaker than for reversible drugs, where a serious event can at least be reversed ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **Does an irreversible therapy need a higher evidentiary bar than a reversible one?** CTX310's durability, its principal claimed advantage, is unproven at 60–90 days, while its risks are permanent. The framework currently treats "durability" as an upside and "irreversibility" as a risk factor, but does not resolve how much durability evidence should be required before an irreversible intervention is preferred over a reversible agent (siRNA, monoclonal antibody) with existing outcomes data ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
 
 ## Connections
 - Related to [[entities/PRKAG2-Cardiac-Syndrome]]
@@ -84,7 +87,10 @@ Five criteria determine whether gene editing is clinically justified for a given
 - Related to [[entities/Familial-Hypercholesterolemia]]
 - Related to [[concepts/CRISPR-Cas9-in-Channelopathies]]
 - Related to [[concepts/AAV-Gene-Delivery]]
+- Related to [[concepts/Lipid-Gene-Therapy]] — CTX310 and VERVE programmes as the leading clinical test of this framework
+- Related to [[entities/CTX310]] — worked example of the irreversibility trade-off
 
 ## Sources
 - [[sources/gene-editing-acc-2026]]
 - [[sources/gene-editing-cv-tcm-2025]]
+- [[sources/CRISPR-Cas9-NEJM-2025]] — CTX310 Phase 1: n=15 irreversible intervention with one death; durability asserted but unproven

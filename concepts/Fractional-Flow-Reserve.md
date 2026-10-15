@@ -3,7 +3,7 @@ dg-publish: true
 title: "Fractional Flow Reserve (FFR)"
 tags: [fractional-flow-reserve, coronary-physiology, coronary-artery-disease, pci-guidance, acute-coronary-syndrome]
 source_count: 3
-last_updated: 2026-05-20
+last_updated: 2026-10-15
 ---
 
 # Fractional Flow Reserve (FFR)
@@ -44,7 +44,9 @@ Fractional flow reserve (FFR) is a pressure wire-based physiologic index measuri
 - **FULL REVASC trial (NEJM 2024; n=1,542):** FFR-guided complete revascularization → neutral (HR 0.93, P=0.53) ([[sources/ffrpci-mi-fullrevasc-nejm-2024]], rating: very high)
 - **Mechanistic hypothesis for divergence:** Angiography-guided approach treats high-grade stenoses (≥60–80%) that are not only flow-limiting but also harbor vulnerable plaques — FFR defers some of these because FFR >0.80, yet these plaques carry future MI risk that FFR cannot detect
 - COMPLETE OCT substudy confirmed vulnerable plaque features in nonculprit lesions, independent of stenosis severity
-- The ongoing **COMPLETE-2 trial** is directly comparing physiology-guided vs angiography-guided complete revascularization in ACS
+- **AIR-STEMI trial (NEJM 2026; n=1,823) — the direct comparison, and it reverses the inference:** physiology-guided complete revascularization beat angiography-guided completion in STEMI (primary composite 8.9% vs 13.7%; **HR 0.62; 95% CI 0.47–0.83; P<0.001**), and was also *safer* (contrast-associated AKI or major bleeding 4.6% vs 7.1%; HR 0.63). Mortality did not differ. **Caveat on transferability:** AIR-STEMI tested **functional coronary angiography** (angiography-derived FFR, no pressure wire or hyperaemic agent, core-lab analysed), applied within 48 h of culprit PCI and used for **both lesion selection and PCI planning** via pullback — not wire-based FFR used as a binary gate ([[sources/AIR-STEMI-NEJM-2026]], rating: very high)
+- **Synthesis across the four trials — timing and implementation, not modality:** FLOWER-MI applied wire FFR predominantly in *staged* procedures (96%) as a binary gate and was neutral; FULL REVASC applied wire FFR to guide completion vs culprit-only and was neutral; FRAME-AMI integrated physiology into the *index* procedure (60%) and improved outcomes, driven by procedure-related MI; AIR-STEMI used angiography-derived physiology at the index hospitalization for selection **and** planning and won decisively. The pattern suggests benefit requires **integration into a predefined physiological strategy**, not an isolated binary deferral decision. Whether the vulnerable-plaque argument (FFR >0.80 deferring plaques that still cause MI) survives AIR-STEMI — whose benefit *was* in MI — remains open
+- The ongoing **COMPLETE-2 trial** will provide a further direct physiology-vs-angiography comparison in ACS
 
 ### FFR vs iFR
 - Both measure hemodynamic significance via intracoronary pressure wire
@@ -85,3 +87,4 @@ Fractional flow reserve (FFR) is a pressure wire-based physiologic index measuri
 - [[sources/ffrpci-mi-fullrevasc-nejm-2024]]
 - [[sources/PCI-TAVI-NOTION3-NEJM-2024]]
 - [[sources/vffr-fastiii-nejm-2026]]
+- [[sources/AIR-STEMI-NEJM-2026]] — first outcome RCT of angiography-derived physiology for nonculprit lesion selection and PCI planning in STEMI

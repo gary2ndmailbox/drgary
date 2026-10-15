@@ -7,7 +7,7 @@ tags:
   - rhythm-control
   - guidelines
 source_count: 10
-last_updated: 2026-05-18
+last_updated: 2026-08-10
 ---
 
 # Catheter Ablation for Atrial Fibrillation
@@ -17,22 +17,25 @@ Catheter ablation for AF (primarily pulmonary vein isolation, PVI) is a percutan
 
 ## Key Concepts
 
-### Paroxysmal AF: First-Line Class I/A
+### Indications
+
+#### Paroxysmal AF: First-Line Class I/A
 - The 2024 ESC Guidelines upgraded catheter ablation to **Class I/Level A** as a first-line option within a shared decision-making rhythm control strategy for paroxysmal AF (upgraded from Class IIa/B in 2020) ([[sources/AF-ESC-2024]], rating: very high)
 - This reflects consistent evidence from multiple RCTs showing superior symptom control, AF recurrence reduction, and AF burden reduction compared to antiarrhythmic drugs
 - First-line catheter ablation can be chosen over antiarrhythmic drug (AAD) therapy after shared patient-physician discussion ([[sources/AF-ESC-2024]])
 
-### Persistent AF
+#### Persistent AF
 - Catheter ablation is Class I/B after failed AAD therapy in persistent AF ([[sources/AF-ESC-2024]])
 - Catheter ablation as initial strategy (without prior AAD trial) in persistent AF: Class IIb/B ([[sources/AF-ESC-2024]])
 - Large variability exists in ablation techniques for persistent AF; optimal strategy remains unknown (evidence gap) ([[sources/AF-ESC-2024]])
+- **AVANT GUARD (NEJM 2026) — first-line PFA for persistent AF:** International multicenter RCT (n=310) in previously untreated persistent AF: PFA (PVI + posterior wall ablation, pentaspline FARAWAVE) vs AAD therapy (flecainide 57%, sotalol 28%); all patients ICM-monitored. **Treatment success at 12 months: 56% PFA vs 30% AAD** (HR 0.46; P<0.001); median AF burden 0% vs 0.2%. First RCT establishing first-line catheter ablation as superior to AADs for persistent AF — extends the first-line ablation paradigm from paroxysmal to persistent AF. 6 procedure-related strokes (2%) led to a trial pause and protocol modifications (mandatory TEE/CT <24h, uninterrupted OAC ≥4 weeks, ACT ≥350s, exclude CHA₂DS₂-VASc ≥4), after which 0 strokes occurred. ([[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]], rating: very high)
 
-### AF with HFrEF
+#### AF with HFrEF
 - Class I recommendation if **high probability of tachycardia-induced cardiomyopathy** (TIC) — curative in this subgroup ([[sources/AF-ESC-2024]])
 - Class IIa in selected HFrEF patients to improve prognosis — supported by CASTLE-AF trial (catheter ablation vs. standard treatment: reduced all-cause mortality and HF hospitalization) ([[sources/AF-ESC-2024]])
 - CABANA trial (catheter ablation vs. AAD/rate control in symptomatic AF): no significant difference in mortality or morbidity in primary analysis; benefit in per-protocol subgroup analysis ([[sources/AF-ESC-2024]])
 
-### AF with End-Stage HFrEF — CASTLE-HTx (NEJM 2023)
+#### AF with End-Stage HFrEF — CASTLE-HTx (NEJM 2023)
 - CASTLE-HTx is the **first RCT of catheter ablation in end-stage HFrEF** (LVEF ≤35%, NYHA ≥II, referred for transplant/LVAD evaluation) with symptomatic AF. ([[sources/CA-HF-CASTLEHTx-NEJM-2023]], rating: very high)
 - **Primary composite endpoint** (all-cause death + LVAD implantation + urgent heart transplantation): **8% ablation vs 30% medical therapy; HR 0.24 (95% CI 0.11–0.52); P<0.001** — trial stopped early by DSMB for overwhelming efficacy after median 18-month follow-up
 - **All-cause mortality:** 6% vs 20%; HR 0.29 (95% CI 0.12–0.72); 2-year Kaplan–Meier 6% vs 23%
@@ -46,26 +49,13 @@ Catheter ablation for AF (primarily pulmonary vein isolation, PVI) is a percutan
 - **Key limitation:** Single-center, open-label, stopped early (18-month median vs 3-year planned follow-up) — effect size may be inflated; 16% of control patients crossed over to ablation (dilutes ITT treatment effect)
 - Clinical implication: Catheter ablation should be considered **before** heart transplant listing, not as an alternative to it — the authors note consideration for ablation should not postpone transplant listing ([[sources/CA-HF-CASTLEHTx-NEJM-2023]])
 
-### Anticoagulation Around Ablation
-- **Uninterrupted OAC** is recommended during AF catheter ablation (Class I/A) ([[sources/AF-ESC-2024]])
-- OAC should be continued for at least 3 months post-ablation regardless of rhythm outcome ([[sources/AF-ESC-2024]])
-- Long-term OAC decision after ablation is based on thromboembolic risk (CHA2DS2-VA), not ablation success — OAC should NOT be stopped based on successful rhythm outcome in patients with elevated stroke risk ([[sources/AF-ESC-2024]])
-
-### LAAO as Alternative to Indefinite OAC Post-Ablation — OPTION Trial (NEJM 2025)
-- The OPTION trial (n=1,600; 106 sites; 10 countries; Watchman FLX vs OAC — 95% NOAC) is the first large RCT testing LAAO in patients undergoing catheter ablation with CHA₂DS₂-VASc ≥2 (men) / ≥3 (women). ([[sources/laao-option-nejm-2025]], rating: very high)
-- LAAO was performed concomitantly with ablation (40.9%) or 90–180 days sequentially; post-implant: OAC + aspirin × 90 days → aspirin alone to 12 months.
-- **Non-procedure-related bleeding (primary safety, superiority):** 8.5% LAAO vs 18.1% OAC; HR 0.44 (95% CI 0.33–0.59); P<0.001. LAAO reduces non-procedural bleeding by 56% relative to DOACs.
-- **Death/stroke/SE at 36 months (primary efficacy, noninferiority):** 5.3% vs 5.8%; HR 0.91; P<0.001 for NI. Ischemic stroke: 1.2% vs 1.3% — equally low in both arms.
-- The 18.1% bleeding rate in the OAC arm (despite HAS-BLED 1.2) underscores that long-term DOAC therapy generates substantial clinically relevant bleeding even in low-bleeding-risk post-ablation patients.
-- Clinical implication: LAAO at the time of ablation is a viable strategy to eliminate lifelong anticoagulation burden while maintaining equivalent stroke protection; the procedure adds a low complication burden (0.3% pericardial tamponade). ([[sources/laao-option-nejm-2025]], rating: very high)
-
-### Repeat Ablation
+#### Repeat Ablation
 - Repeat catheter ablation: Class IIa/B in patients with AF recurrence after initial ablation whose symptoms were improved post-initial PVI or after failed initial PVI ([[sources/AF-ESC-2024]])
 
-### Sinus Node Disease / Bradycardia
+#### Sinus Node Disease / Bradycardia
 - AF catheter ablation may be considered in AF-related bradycardia or sinus pauses at AF termination to improve symptoms and avoid pacemaker implantation (Class IIa/C) ([[sources/AF-ESC-2024]])
 
-### AHA 2023 Catheter Ablation Recommendations
+#### AHA 2023 Catheter Ablation Recommendations
 - **Class I/A (after failed AAD):** In patients with symptomatic AF in whom AADs are ineffective, contraindicated, not tolerated, or not preferred ([[sources/AF-AHA-2023]], rating: very high)
 - **Class I/A (first-line, selected patients):** In younger patients with few comorbidities with paroxysmal AF, catheter ablation is first-line — EARLY-AF, STOP AF First, MANTRA-AF trials; first-line ablation reduced persistent AF development (HR 0.25 vs. AAD) ([[sources/AF-AHA-2023]])
 - **Class IIa/B-R (first-line, broader group):** Other paroxysmal or persistent AF patients as first-line strategy; lower certainty of benefit than selected group ([[sources/AF-AHA-2023]])
@@ -75,6 +65,21 @@ Catheter ablation for AF (primarily pulmonary vein isolation, PVI) is a percutan
 - **EAST-AFNET 4 context:** In the trial, ablation was used in only ~8% initially (rising to 19.4% at 2 years) — majority of the early rhythm-control benefit was attributable to AADs; this establishes that the strategy effect is not exclusively an ablation effect ([[sources/EAST-AFNET4-NEJM-2020]], rating: very high)
 - **Complications occur in ~5%:** atrioesophageal fistula (0.2%, often fatal); tamponade (0.4–1.5%); stroke/TIA (<1%); PV stenosis (0.1–0.8%); death (0.1–0.4%) ([[sources/AF-AHA-2023]])
 - **OAC peri-ablation (AHA):** Uninterrupted or minimally interrupted DOAC preferred (Class I/A); OAC continued ≥3 months minimum; long-term OAC based on CHA₂DS₂-VASc ≥2 regardless of ablation outcome ([[sources/AF-AHA-2023]])
+
+### Periprocedural Anticoagulation
+
+#### Anticoagulation Around Ablation
+- **Uninterrupted OAC** is recommended during AF catheter ablation (Class I/A) ([[sources/AF-ESC-2024]])
+- OAC should be continued for at least 3 months post-ablation regardless of rhythm outcome ([[sources/AF-ESC-2024]])
+- Long-term OAC decision after ablation is based on thromboembolic risk (CHA2DS2-VA), not ablation success — OAC should NOT be stopped based on successful rhythm outcome in patients with elevated stroke risk ([[sources/AF-ESC-2024]])
+
+#### LAAO as Alternative to Indefinite OAC Post-Ablation — OPTION Trial (NEJM 2025)
+- The OPTION trial (n=1,600; 106 sites; 10 countries; Watchman FLX vs OAC — 95% NOAC) is the first large RCT testing LAAO in patients undergoing catheter ablation with CHA₂DS₂-VASc ≥2 (men) / ≥3 (women). ([[sources/laao-option-nejm-2025]], rating: very high)
+- LAAO was performed concomitantly with ablation (40.9%) or 90–180 days sequentially; post-implant: OAC + aspirin × 90 days → aspirin alone to 12 months.
+- **Non-procedure-related bleeding (primary safety, superiority):** 8.5% LAAO vs 18.1% OAC; HR 0.44 (95% CI 0.33–0.59); P<0.001. LAAO reduces non-procedural bleeding by 56% relative to DOACs.
+- **Death/stroke/SE at 36 months (primary efficacy, noninferiority):** 5.3% vs 5.8%; HR 0.91; P<0.001 for NI. Ischemic stroke: 1.2% vs 1.3% — equally low in both arms.
+- The 18.1% bleeding rate in the OAC arm (despite HAS-BLED 1.2) underscores that long-term DOAC therapy generates substantial clinically relevant bleeding even in low-bleeding-risk post-ablation patients.
+- Clinical implication: LAAO at the time of ablation is a viable strategy to eliminate lifelong anticoagulation burden while maintaining equivalent stroke protection; the procedure adds a low complication burden (0.3% pericardial tamponade). ([[sources/laao-option-nejm-2025]], rating: very high)
 
 ### Energy Sources and Ablation Technologies
 
@@ -189,6 +194,7 @@ Catheter ablation for AF (primarily pulmonary vein isolation, PVI) is a percutan
 - Related to [[entities/MYH7]]
 
 ## Sources
+- [[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]]
 - [[sources/pfa-advent-nejm-2023]]
 - [[sources/pfa-cryo-singleshotchampion-nejm-2025]]
 - [[sources/CA-HF-CASTLEHTx-NEJM-2023]]

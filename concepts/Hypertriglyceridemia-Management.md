@@ -3,7 +3,7 @@ dg-publish: true
 title: "Hypertriglyceridemia Management"
 tags: [hypertriglyceridemia, lipid-lowering-therapy, apolipoprotein-C-III, cardiovascular-risk, pancreatitis]
 source_count: 1
-last_updated: 2026-05-21
+last_updated: 2026-10-15
 ---
 
 # Hypertriglyceridemia Management
@@ -53,6 +53,10 @@ Hypertriglyceridemia is defined by elevated fasting triglyceride (TG) levels and
 | Zodasiran | ANGPTL3 | siRNA | ~40–50% | Phase 3 (mixed hyperlipidemia) |
 | ANGPTL4 mAb | ANGPTL4 | Monoclonal antibody | ~40–50% | Phase 1b/2a |
 | Pegozafermin | FGF21 | FGF21 analogue | 29–53% | Phase 2 (severe HTG) |
+| CTX310 | ANGPTL3 | CRISPR-Cas9 gene editing (LNP) | **−55.2%** at 0.8 mg/kg | Phase 1 (n=15; mixed dyslipidemia) |
+
+- **CTX310 — simultaneous LDL-C and TG lowering:** in the Phase 1 trial of LNP-CRISPR-Cas9 *ANGPTL3* editing, the 0.8 mg/kg cohort achieved **−48.9% LDL-C alongside −55.2% TG** at 60 days. The authors identify this combination as the specific unmet need: existing oral TG therapies have limited effectiveness, and **no available treatment substantially lowers both LDL-C and TG at once**. TG lowering was dose-dependent and absent at 0.1 and 0.3 mg/kg (which actually raised TG by +46.7% and +38.8%), appearing only at 0.6 mg/kg and above ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- Relevance to severe HTG: the trial enrolled only 13% with severe hypertriglyceridemia and excluded familial chylomicronemia syndrome with lipoprotein lipase activity <5%, so efficacy in the populations where TG lowering matters most (severe HTG, FCS, pancreatitis prevention) is **not established** ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
 
 ### Clinical Management Framework
 - **TG 150–499 mg/dL + elevated CV risk:**
@@ -81,6 +85,8 @@ Hypertriglyceridemia is defined by elevated fasting triglyceride (TG) levels and
 - Related to [[concepts/Dyslipidemia-Management]] — full lipid management framework including TG section
 - Related to [[entities/Olezarsen]] — the lead clinical APOC3 ASO
 - Related to [[concepts/ASCVD-Risk-Assessment]] — TG and remnant cholesterol as emerging ASCVD risk factors
+- Related to [[entities/CTX310]] — durable ANGPTL3 editing producing simultaneous LDL-C and TG reduction
 
 ## Sources
 - [[sources/olezarsen-essence-timi73b-nejm-2025]] — ESSENCE-TIMI 73b Phase 3 RCT; olezarsen −58–61 pp TG; 85–89% TG normalization; remnant cholesterol up to −70%
+- [[sources/CRISPR-Cas9-NEJM-2025]] — CTX310 Phase 1: −55.2% TG alongside −48.9% LDL-C at 0.8 mg/kg; simultaneous LDL-C/TG lowering not achieved by existing agents

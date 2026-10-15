@@ -3,7 +3,7 @@ dg-publish: true
 title: "Valvular Heart Disease"
 tags: [valvular-heart-disease, guideline]
 source_count: 2
-last_updated: 2026-04-19
+last_updated: 2026-10-15
 ---
 
 # Valvular Heart Disease
@@ -59,6 +59,7 @@ Valvular heart disease (VHD) encompasses acquired structural abnormalities of th
 - **Stage C2:** Asymptomatic severe; LV/RV decompensation
 - **Stage D:** Symptomatic severe VHD
 - This A–D framework was introduced by ACC/AHA 2020 and has been widely adopted [[sources/VHD-AHA-2020]] `very high`
+- **Tricuspid valve — the evidence base changed in 2026:** transcatheter tricuspid-valve repair (TEER) plus medical therapy beat medical therapy alone in TRIC-I-HF (N=360; 2:1; win ratio 2.42, 3-year death/HF-hospitalization HR 0.40), the first positive hard-outcome trial in this valve. Prior RCTs (TRILUMINATE Pivotal, Tri.Fr) showed quality-of-life benefit without hard-outcome reduction, and ESC 2025 recommended transcatheter TV treatment at Class IIa A on that basis — the recommendation now rests on stronger evidence than when it was written, and in a specifically advanced-heart-failure population ([[sources/TRIC-I-HF-NEJM-2026]] — very high)
 
 ## Contradictions / Open Questions
 - Lifetime durability of transcatheter valves (TAVI, TMVI) remains unknown beyond 5–8 years — long-term valve-in-valve outcomes are the key unknown for younger patients
@@ -85,3 +86,4 @@ Valvular heart disease (VHD) encompasses acquired structural abnormalities of th
 ## Sources
 - [[sources/VHD-AHA-2020]]
 - [[sources/vhd-esc-2025]]
+- [[sources/TRIC-I-HF-NEJM-2026]] — transcatheter tricuspid-valve repair, first positive hard-outcome RCT in tricuspid disease

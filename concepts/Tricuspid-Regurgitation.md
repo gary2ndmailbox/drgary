@@ -3,7 +3,7 @@ dg-publish: true
 title: "Tricuspid Regurgitation"
 tags: [valvular-heart-disease, tricuspid-regurgitation, transcatheter-interventions]
 source_count: 6
-last_updated: 2026-05-23
+last_updated: 2026-10-15
 ---
 
 # Tricuspid Regurgitation
@@ -119,6 +119,17 @@ Tricuspid regurgitation (TR) is retrograde systolic flow from the RV into the RA
   - **QoL–TR reduction correlation:** TR ≤moderate → mean KCCQ +15.6; TR severe+ → +3.8; ≥2 grade reduction → +18 pts; no change → +2 pts
   - **Safety:** 98.8% device implant success; 98.3% MAE-free at 30 days; PPM 2.9% in both groups (no increase with TEER); BARC ≥3a bleeding 5.2%; no device embolization or thrombosis; single-leaflet attachment 7.0% (no associated MAEs)
   - **TriClip G4 FDA-approved** for symptomatic severe TR [[sources/TV-Mx-AHA-2024]] `high`
+- **TRIC-I-HF (RCT — TEER + medical therapy vs medical therapy alone; N=360; 2:1; NEJM 2026) — the first trial to show a HARD-OUTCOME benefit:** investigator-initiated, open-label, 29 high-volume German centres; enrolled patients with severe TR **and advanced heart failure** (75.0% NYHA III/IV; 55.0% hospitalised for HF in the prior year; 81.7% cardiorenal; 46.2% cardiohepatic; mean age 80.3; 56.4% women) ([[sources/TRIC-I-HF-NEJM-2026]] — very high)
+  - **First primary (hierarchical composite of death, HF hospitalisation, QoL improvement at 1 year, win ratio): 2.42 (95% CI 1.76–3.33; P<0.001)** — for comparison, TRILUMINATE 1.48 and TRISCEND II 2.02
+  - **Second primary (death or HF hospitalisation through 3 years): freedom 52.4% vs 21.0%; HR 0.40 (95% CI 0.29–0.55; P<0.001)**; events 33.3% vs 61.8%
+  - Win-ratio components: death 15.0% vs 10.9% of pairs (+4.1 pp); **HF hospitalisation 31.8% vs 9.8% (+22.0 pp — the dominant contributor)**; QoL 11.2% vs 3.2% (+8.0 pp). Total wins 58.0% vs 23.9% (+34.1 pp)
+  - **Post hoc NNT = 4** to prevent one death or HF hospitalisation at 1 year — comparable to transcatheter repair for secondary mitral regurgitation
+  - **Mortality caveat:** the standalone **1-year survival end point was NOT significant** (86.5% vs 82.5%; HR 0.74; 95% CI 0.42–1.29). The signal rests on the hierarchical composite and the 3-year time point (72.3% vs 53.9%; HR 0.62; 0.40–0.96). **All secondary end points were unadjusted for multiplicity** and the trial states they cannot be used to infer treatment effects
+  - Other secondary results: freedom from HF hospitalisation HR 0.35 (0.25–0.51) at 1 year and HR 0.35 (0.25–0.50) at 3 years; KCCQ change +11.20 vs +4.31 (mean difference 6.89; 1.76–12.02); NYHA I/II at 1 year 73.8% vs 57.0% (OR 2.13; 1.24–3.64); 6-minute walk +40 vs +20 m (mean difference 20; −0.1 to 40.1); body weight +0.13 vs −0.65 kg; peripheral oedema ≥2+ 12.0% vs 17.5% (OR 0.64; 0.31–1.34)
+  - TR reduction: ≤moderate at 30 days in 70.3% vs 29.6%; ≤mild at 1 year 56.3% vs 19.2%
+  - **Safety:** major adverse events ≤30 days in 14 patients (5.9%); one noncardiac death 17 days post-procedure; single-leaflet device attachment in 4 (1.7%). Different devices used, so no device-specific conclusions
+  - **Why this trial succeeded where TRILUMINATE and Tri.Fr did not:** the authors attribute it to (1) a **sicker population** generating enough events — prior-year HF hospitalisation 55.0% vs 23.8% (TRILUMINATE Pivotal) vs 40.3% (Tri.Fr), NYHA III/IV 75.0% vs 55.1% vs 42.3%, and 1-year mortality in the medical arm 17.5% vs 8% vs 5.4% — and (2) **operator experience** (sites had performed a mean 176±163 tricuspid procedures; volume–outcome relationship, PASTE registry)
+  - **Crossover:** 48 medical-arm patients crossed over, 58% during the qualifying hospitalisation; permitted by protocol only *after* a primary end-point event, so it did not affect the primary analysis but complicates the secondary end points and cross-trial comparison
 - **TEER efficacy benchmarks:** Reduces TR to ≤moderate in 80–85% of patients; to ≤mild in only 30–50% — limited by jet location, coaptation gap, lead impingement, leaflet complexity [[sources/tr-nejm-2023]] `very high`
 - **PASCAL Precision:** CLASP TR US EFS (n=34): 85% ≥1 grade TR reduction; 52% TR ≤moderate at 30 days; pivotal RCT ongoing [[sources/TV-Mx-AHA-2024]] `high`
 
@@ -143,7 +154,7 @@ Tricuspid regurgitation (TR) is retrograde systolic flow from the RV into the RA
 
 #### ESC 2025 Recommendations
 - **Class IIa A (upgraded from IIb C):** Transcatheter TV treatment should be considered to improve QoL and promote RV remodelling in high-risk patients with symptomatic severe TR despite optimal medical therapy, without severe RV dysfunction or pre-capillary PH [[sources/vhd-esc-2025]] `very high`
-- Evidence base: TRILUMINATE Pivotal, Tri.Fr (TEER + GDMT vs GDMT alone), TRISCEND II
+- Evidence base: TRILUMINATE Pivotal, Tri.Fr (TEER + GDMT vs GDMT alone), TRISCEND II, and now TRIC-I-HF (first RCT with a positive hard-outcome result)
 - Transcatheter TV replacement reduces TR more completely than repair but has less favourable safety profile
 - All transcatheter TV procedures should be performed at experienced Heart Valve Centres with dedicated TV expertise
 - Careful anatomical eligibility assessment required: jet location, coaptation gap, leaflet tethering, CIED lead position [[sources/vhd-esc-2025]] `very high`
@@ -180,7 +191,11 @@ Tricuspid regurgitation (TR) is retrograde systolic flow from the RV into the RA
 - After transcatheter intervention: close follow-up given high residual TR rates and ongoing RV remodelling process
 
 ## Contradictions / Open Questions
-- **No mortality benefit demonstrated** in any RCT for transcatheter TR treatment — TRILUMINATE Pivotal (TEER, WR 1.48) and TRISCEND II (TTVR, WR 2.02) both QoL-driven; all-cause death 12.6% vs 15.2% (TRISCEND II, NS, not powered); whether TR treatment modifies mortality remains unknown [[sources/TV-Mx-AHA-2024]] `high` [[sources/ttvr-triscendii-nejm-2025]] `very high`
+- **Hard-outcome benefit is now demonstrated — but in an advanced-HF population and not on mortality alone.** TRIC-I-HF (NEJM 2026) is the first RCT to show a reduction in death or HF hospitalisation (HR 0.40 at 3 years), superseding the prior position that all transcatheter TR trials were QoL-driven (TRILUMINATE Pivotal WR 1.48; TRISCEND II WR 2.02; all-cause death 12.6% vs 15.2%). **However the standalone 1-year survival end point was not significant** (HR 0.74; CI 0.42–1.29), so a mortality benefit *per se* remains formally undemonstrated, and all secondary end points were unadjusted for multiplicity ([[sources/TRIC-I-HF-NEJM-2026]] — very high; [[sources/tvteer-triluminate-nejm-2023]] — very high; [[sources/ttvr-triscendii-nejm-2025]] — very high)
+- **Is the treatment effect population-dependent, or has the field simply learned to operate?** TRIC-I-HF succeeded where TRILUMINATE Pivotal and Tri.Fr failed, and the authors' own explanation is a sicker enrolled population (prior-year HF hospitalisation 55.0% vs 23.8% vs 40.3%; medical-arm 1-year mortality 17.5% vs 8% vs 5.4%) plus operator experience (mean 176±163 prior tricuspid procedures per site). This is unresolved and consequential in both directions: if the benefit is **population-dependent**, then earlier negative trials were underpowered by low event rates rather than wrong, and the indication is narrower than "severe TR"; if it is **experience-dependent**, the result may not transfer to lower-volume centres, and the national single-country design of TRIC-I-HF cannot settle it ([[sources/TRIC-I-HF-NEJM-2026]] — very high)
+- **The mortality signal rests on a composite and a multiplicity-unadjusted secondary end point.** TRIC-I-HF's own footnote states that secondary-end-point confidence intervals were not adjusted for multiplicity and should not be used to infer treatment effects — so the 3-year survival HR of 0.62 and the HF-hospitalisation HRs are supportive rather than confirmatory, and a dedicated mortality-powered trial does not exist ([[sources/TRIC-I-HF-NEJM-2026]] — very high)
+- **Industry funding in a trial whose conclusion favours the intervention.** TRIC-I-HF was supported by the DZHK and LMU Munich **plus an unrestricted research grant from Edwards Lifesciences**, a transcatheter valve manufacturer, and used different devices without device-specific conclusions. The authors report unrestricted data access and sole authorship of drafts; the conflict is disclosed but notable given the direction of the result ([[sources/TRIC-I-HF-NEJM-2026]] — very high)
+- **Crossover design limits cross-trial comparison.** In TRIC-I-HF crossover was permitted only after a primary end-point event, so it did not affect the primary analysis — but 48 patients crossed (58% during the qualifying hospitalisation), which the authors state complicates interpretation of the secondary end points and limits direct comparison with TRILUMINATE and Tri.Fr. It may also have **attenuated** the treatment effect, meaning the true benefit could be larger than measured ([[sources/TRIC-I-HF-NEJM-2026]] — very high)(TRISCEND II, NS, not powered); whether TR treatment modifies mortality remains unknown [[sources/TV-Mx-AHA-2024]] `high` [[sources/ttvr-triscendii-nejm-2025]] `very high`
 - **TTVR vs TEER efficacy–safety tradeoff:** TRISCEND II achieves TR ≤mild in 95.2% (vs TEER 30–50%); win ratio 2.02 (vs TRILUMINATE 1.48); but severe bleeding 15.4% vs 5.3% and new PPM 27.8% in naive patients (vs ~11% TEER) — no head-to-head RCT; optimal patient selection not defined [[sources/ttvr-triscendii-nejm-2025]] `very high` vs [[sources/TV-Mx-AHA-2024]] `high`
 - **HF hospitalization paradox in both RCTs:** In TRILUMINATE Pivotal, control had a marginally *lower* HF hospitalisation rate (0.17 vs 0.21/pt-yr); in TRISCEND II, TTVR had fewer wins on HF hospitalization (9.7% vs 10.0%). Despite TR elimination and QoL improvement, neither TEER nor TTVR reduced HF hospitalization — possibly Hawthorne effect, rigorous patient selection, atrial secondary TR predominance (lower baseline HF burden), or insufficient follow-up; 5-year data needed [[sources/tvteer-triluminate-nejm-2023]] `very high` [[sources/ttvr-triscendii-nejm-2025]] `very high`
 - **Echo core laboratory blinding gap (TRILUMINATE):** TR severity graded by core lab aware of group assignments — potential for differential TR grading bias favouring TEER; echocardiographic outcomes should be interpreted with this caveat [[sources/tvteer-triluminate-nejm-2023]] `very high`
@@ -209,3 +224,4 @@ Tricuspid regurgitation (TR) is retrograde systolic flow from the RV into the RA
 - [[sources/vhd-esc-2025]]
 - [[sources/ttvr-triscendii-nejm-2025]]
 - [[sources/tvteer-triluminate-nejm-2023]]
+- [[sources/TRIC-I-HF-NEJM-2026]] — first RCT showing a hard-outcome benefit for transcatheter tricuspid repair; advanced-HF population

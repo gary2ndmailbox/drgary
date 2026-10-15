@@ -3,7 +3,7 @@ dg-publish: true
 title: "Familial Hypercholesterolemia"
 tags: [dyslipidemia, ldl-c, genetics, primary-prevention, ASCVD, guidelines]
 source_count: 8
-last_updated: 2026-05-27
+last_updated: 2026-10-15
 ---
 
 # Familial Hypercholesterolemia (FH)
@@ -115,6 +115,8 @@ Familial hypercholesterolemia (FH) is a common autosomal codominant genetic diso
 - Debate on when to start statins in children with FH: ACC/AHA recommends age 8–10 in US guidelines; some European guidelines more aggressive (from age 6–8); concerns about very long-term statin safety in children vs magnitude of cumulative LDL-C benefit
 - Whether genetic vs phenotypic FH diagnosis changes management beyond risk stratification: genetics identifies higher-risk subset within LDL-C ≥190 mg/dL group, but treatment goals are identical in most cases
 - HoFH: emerging RNA-based therapies (siRNA targeting PCSK9, ANGPTL3, or APOB) and ANGPTL3 gene editing (CTX310, VERVE-201) may eventually replace current complex regimens — not yet guideline-incorporated; ARO-ANG3 siRNA Phase 2b (ARCHES-2) ongoing in HoFH ([[sources/angptl3-inhibition-tcm-2024]] — high)
+- **CTX310 — primary Phase 1 data relevant to FH:** of 15 treated patients, **40% had familial hypercholesterolemia** (one homozygous, five heterozygous; five genetically confirmed), and 27% had statin intolerance. The 0.8 mg/kg cohort achieved −48.9% LDL-C and −55.2% TG at 60 days, comparable to evinacumab. Because ANGPTL3 acts independently of the LDL receptor, ANGPTL3 editing retains efficacy where LDLR function is absent — the mechanistic rationale for HoFH, though this trial enrolled only one homozygous patient and cannot establish efficacy in that subgroup ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **One-time dosing specifically targets the adherence failure that defines FH care:** the CTX310 authors note that up to half of patients discontinue statins and PCSK9 monoclonal antibodies within 12 months. In FH, where lifelong multi-agent therapy and apheresis are the norm, a single durable intervention addresses the dominant real-world failure mode rather than the pharmacological one ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
 - **Evinacumab COR discordance (HoFH):** ESC 2025 COR IIa B (consider in HoFH ≥5 y not at LDL-C goal on max therapy) vs ACC/AHA 2026 COR 2b (weaker — HoFH with LDL-C ≥100 mg/dL on max statin + ezetimibe + PCSK9 mAb). ESC also extends indication to paediatric patients ≥5 years explicitly [[sources/lipid-esc-2025]] [[sources/lipid-aha-2026]] (both very high)
 
 ## Connections
@@ -128,6 +130,7 @@ Familial hypercholesterolemia (FH) is a common autosomal codominant genetic diso
 - Related to [[concepts/PCSK9-Inhibitors]] — PCSK9 GoF mutations cause FH; mAb genotype-specific response in HoFH; evolocumab FOURIER; alirocumab ODYSSEY
 - Related to [[entities/Evolocumab]] — genotype-specific HoFH dosing table; FOURIER CVOT
 - Related to [[entities/Alirocumab]] — ODYSSEY Outcomes CVOT
+- Related to [[entities/CTX310]] — ANGPTL3 CRISPR-Cas9 editing; 40% of its Phase 1 cohort had FH
 
 ## Sources
 - [[sources/consumer-genetictest-aha-2025]]
@@ -139,3 +142,4 @@ Familial hypercholesterolemia (FH) is a common autosomal codominant genetic diso
 - [[sources/angptl3-inhibition-tcm-2024]] — evinacumab clinical trial data (Raal Phase 3; Rosenson Phase 2); LDLR-independent mechanism; siRNA/ASO/gene editing review
 - [[sources/pcsk9-inhibitors-nrc-2018]] — PCSK9 GoF FH genetics; evolocumab HoFH genotype-specific response; FOURIER CVOT; LDL-C cumulative burden concept
 - [[sources/verve102-pcsk9-nejm-2026]] — VERVE-102 Heart-2 Phase 1 NEJM 2026; PCSK9 base editing in HeFH/premature CAD; safety and dose-response data (high)
+- [[sources/CRISPR-Cas9-NEJM-2025]] — CTX310 Phase 1 primary data; 40% of cohort had FH; ANGPTL3 editing is LDLR-independent

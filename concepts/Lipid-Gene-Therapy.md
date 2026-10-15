@@ -3,7 +3,7 @@ dg-publish: true
 title: "Lipid Gene Therapy"
 tags: [gene-therapy, lipid-lowering-therapy, PCSK9, familial-hypercholesterolemia, cardiovascular-genetics]
 source_count: 3
-last_updated: 2026-05-27
+last_updated: 2026-10-15
 ---
 
 # Lipid Gene Therapy
@@ -31,6 +31,10 @@ Gene editing therapies (GET) targeting hepatically expressed lipid metabolism ge
 ### ANGPTL3 Gene Editing (Clinical)
 - **BE3-Angptl3 (Chadwick et al.; murine proof-of-concept):** 3rd-generation base editor + gRNA targeting murine Angptl3 Gln135; median 35% editing rate; no detectable off-target mutagenesis at 10 top predicted sites; −49% ANGPTL3, −31% TG, −19% LDL-C vs non-targeting gRNA control — validated durable base editing for ANGPTL3 in animal models ([[sources/angptl3-inhibition-tcm-2024]] — high)
 - **CTX310 (CRISPR Therapeutics; Phase 1):** LNP-encapsulated CRISPR-Cas9 editor targeting ANGPTL3; 15 patients with severe hyperlipidemias; few adverse events; at highest dose: mean LDL-C **−49%**, TG **−55%**; reductions in ANGPTL3 protein levels confirmed ([[sources/gene-editing-acc-2026]] — very high)
+- **CTX310 — primary Phase 1 report (NEJM 2025;393:2119-30):** first-in-human, single ascending IV dose across 0.1–0.8 mg/kg (estimated lean body weight) in 15 adults with dyslipidemia refractory to maximally tolerated therapy. **No dose-limiting toxicities, no CTX310-related serious adverse events.** Dose–response was clear only above 0.6 mg/kg: ANGPTL3 changed **+9.6%** (0.1), **+9.4%** (0.3), **−32.7%** (0.6), **−79.7%** (0.7) and **−73.2%** (0.8) at 30 days; the 0.8 mg/kg cohort (n=4) reached **−48.9% LDL-C and −55.2% TG** at 60 days, with individual LDL-C responses ranging from −86.6% to −19.5%. Background lipid therapy was unchanged throughout, isolating the effect to the edit ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **This is the first peer-reviewed clinical demonstration of in vivo CRISPR-Cas9 editing of a lipid gene.** The authors infer that extensive hepatocyte editing was probably achieved, and note that simultaneous substantial LDL-C and TG reduction is something **no existing therapy delivers** ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **Safety profile of CTX310 specifically:** infusion-related reactions in 20% (grade 2 back pain and nausea, managed by pausing the infusion), one allergic rash, and one transient grade 2 ALT/AST rise 3–5× baseline that peaked day 4 and normalised by day 14 without bilirubin or ALP elevation. One death occurred 179 days after the 0.1 mg/kg dose, reported as unrelated. Two serious adverse events occurred, neither attributed to the drug ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **Dose–response discordance:** the cohort with the deepest ANGPTL3 knockdown (0.7 mg/kg) had *less* lipid lowering than 0.8 mg/kg. With n=2 versus n=4 this is not definitive, but it is the first clinical evidence that plasma ANGPTL3 level may not be a complete surrogate for the downstream lipid effect ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
 - **VERVE-201 / Pulse-1 (Verve Therapeutics; Phase 1b; NCT06451770):** mRNA-encoded adenine base editor + gRNA via GalNAc-LNP targeting ANGPTL3; for patients with homozygous FH and refractory hypercholesterolaemia (ANGPTL3 acts independent of LDL receptor — key advantage for HoFH where LDLR is defective) ([[sources/gene-editing-acc-2026]] — very high)
 - Mechanistic note: ANGPTL3 blocks lipolysis of TG-rich lipoproteins via LPL inhibition AND raises LDL-C through endothelial lipase inhibition of VLDL clearance; ANGPTL3 LOF lowers LDL-C through a mechanism independent of the LDL receptor — enabling treatment of HoFH (where PCSK9 editing is less effective due to absent/non-functional LDLR) ([[sources/angptl3-inhibition-tcm-2024]] — high)
 
@@ -58,6 +62,9 @@ Gene editing therapies (GET) targeting hepatically expressed lipid metabolism ge
 - **PCSK9 editing vs. inclisiran/evolocumab — durability vs. safety trade-off uncharacterised:** Inclisiran (GalNAc-siRNA) achieves ~50% LDL-C reduction with twice-yearly SC dosing without permanent genomic change; PCSK9 inhibitors (evolocumab/alirocumab) have >5-year CV outcomes data. Whether the one-time convenience of permanent PCSK9 base editing justifies the unknown long-term genomic risks versus well-characterised existing agents remains unanswered ([[sources/gene-editing-acc-2026]] — very high)
 - **HoFH and LDLR-dependent strategies:** PCSK9 editing (which works by sparing LDL receptor from degradation) is less effective in HoFH patients with absent/severely dysfunctional LDLR; ANGPTL3 editing (LDLR-independent) is therefore the rationale for HoFH-focused trials — comparative efficacy not yet established ([[sources/gene-editing-acc-2026]] — very high)
 - **Germline transmission risk:** Somatic editing of hepatocytes should not affect germline, but rigorous exclusion is required; current trials preferentially enroll adults past reproductive age or use contraception protocols ([[sources/gene-editing-acc-2026]] — very high)
+- **Plasma target protein may be an incomplete surrogate (CTX310):** The 0.7 mg/kg cohort achieved the deepest ANGPTL3 knockdown (−79.7%) but only −21.0% LDL-C and −19.2% TG, whereas 0.8 mg/kg (−73.2% ANGPTL3) roughly doubled the lipid effect. With n=2 and n=4 this is not conclusive, but if confirmed it means editing efficiency and downstream lipid benefit are decoupled — with implications for using target-protein reduction as the surrogate for dose selection and for regulatory approval ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **Durability of a permanent edit remains unproven in humans:** CTX310's premise is a lifelong loss-of-function mutation from a single infusion, yet the primary report covers only 60–90 days. Hepatocyte turnover, immune clearance of edited cells, or incomplete editing of the hepatocyte pool could all erode the effect over years, and none can be assessed at this follow-up. This is the key evidentiary gap separating GET from siRNA, where reversibility is a safety advantage ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
+- **No head-to-head comparison within the GET class:** CTX310 (Cas9 nuclease, LNP) and VERVE-201 (adenine base editor, GalNAc-LNP) both target ANGPTL3, and both CTX310 and evinacumab achieve comparable lipid reductions — but no trial compares modalities. Whether base editing's avoidance of double-strand breaks translates into a safety advantage is untested ([[sources/CRISPR-Cas9-NEJM-2025]] — high; [[sources/gene-editing-acc-2026]] — very high)
 
 ## Connections
 - Related to [[concepts/CRISPR-Cas9-in-Channelopathies]] — editing platform
@@ -67,8 +74,11 @@ Gene editing therapies (GET) targeting hepatically expressed lipid metabolism ge
 - Related to [[concepts/Dyslipidemia-Management]] — pharmacological context
 - Related to [[entities/Familial-Hypercholesterolemia]] — primary therapeutic target
 - Related to [[entities/ATTR-Amyloidosis]] — parallel LNP-GET application; MAGNITUDE hepatotoxicity precedent
+- Related to [[entities/CTX310]] — first in vivo CRISPR-Cas9 lipid gene-editing product with primary clinical data
+- Related to [[entities/CRISPR-Therapeutics]] — developer of CTX310, CTX320 and CTX340
 
 ## Sources
 - [[sources/verve102-pcsk9-nejm-2026]] — VERVE-102 Heart-2 Phase 1 NEJM 2026; full dose-response data; safety profile; durability to 18 months
 - [[sources/gene-editing-acc-2026]]
 - [[sources/angptl3-inhibition-tcm-2024]] — BE3-Angptl3 murine proof-of-concept; ANGPTL3 biology and LDLR-independent mechanism
+- [[sources/CRISPR-Cas9-NEJM-2025]] — CTX310 Phase 1 primary report; first peer-reviewed clinical in vivo CRISPR-Cas9 editing of a lipid gene

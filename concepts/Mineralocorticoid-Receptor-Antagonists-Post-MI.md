@@ -3,7 +3,7 @@ dg-publish: true
 title: "Mineralocorticoid Receptor Antagonists After Myocardial Infarction"
 tags: [mineralocorticoid-receptor-antagonist, spironolactone, acute-myocardial-infarction, heart-failure, STEMI]
 source_count: 1
-last_updated: 2026-05-18
+last_updated: 2026-08-10
 ---
 
 # Mineralocorticoid Receptor Antagonists After Myocardial Infarction
@@ -83,7 +83,8 @@ Mineralocorticoid receptor antagonists (MRAs) — including the steroidal agents
 - Related to [[entities/Acute-Coronary-Syndrome]] — CLEAR defines role of spironolactone post-AMI; EPHESUS defines eplerenone in AMI+HFrEF
 - Related to [[entities/HFrEF]] — RALES and EPHESUS established MRA as cornerstone of HFrEF therapy; CLEAR does not challenge this
 - Related to [[entities/HFpEF]] — TOPCAT (neutral) and FINEARTS-HF (positive for finerenone) are HFpEF MRA trials
-- Related to [[entities/Finerenone]] — nonsteroidal MRA with distinct profile; potential future AMI candidate
+- Related to [[entities/Finerenone]] — nonsteroidal MRA with distinct profile; FIND-CKD extends CKD nephroprotection to non-diabetic population; potential future AMI candidate
+- Related to [[concepts/Chronic-Kidney-Disease]] — FIND-CKD (NEJM 2026) establishes finerenone as third pillar of CKD pharmacotherapy alongside RASi and SGLT2i
 - Related to [[concepts/Beta-Blocker-Post-MI]] — parallel era-defining trials challenging historic post-MI pharmacotherapy assumptions
 - Related to [[concepts/SGLT2-Inhibitors-in-CKD]] — EMPACT-MI as parallel null result in same post-MI prevention space
 - Related to [[concepts/Potassium-and-Ventricular-Arrhythmias]] — POTCAST demonstrates K 4.5–5.0 target reduces VA; MRA subgroup effect suggests K-mediated mechanism may partly explain RALES/EPHESUS benefit

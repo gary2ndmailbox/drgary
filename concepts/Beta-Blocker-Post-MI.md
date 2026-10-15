@@ -72,6 +72,8 @@ The question of whether to initiate, maintain, or discontinue beta-blocker thera
 - Related to [[entities/Heart-Failure]] — LVEF <40% subset; Class I BB use unchanged
 - Related to [[concepts/Pharmacogenomics-in-HF]] — GRK5/ADRB1 polymorphisms affecting BB response
 
+- Related to [[concepts/Beta-Blockers]] — the drug class; selectivity and respiratory-safety properties
+
 ## Sources
 - [[sources/bb-mi-abyss-nejm-2024]]
 - [[sources/bb-mi-reduceami-nejm-2024]]

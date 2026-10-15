@@ -110,5 +110,5 @@ AHA Scientific Statements, cardiovascular diseases, diet, food, nutrition policy
 - Updated: [[wiki/concepts/Dyslipidemia-Management]]
 - Updated: [[wiki/entities/Atrial-Fibrillation]]
 - Updated: [[wiki/entities/Heart-Failure]]
-- Updated: [[wiki/wikiindex.md]]
-- Updated: [[wiki/sourceindex.md]]
+- Updated: [[wiki/wikiindex]]
+- Updated: [[wiki/sourceindex]]

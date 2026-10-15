@@ -101,7 +101,7 @@ Bisoprolol, COPD, beta-blocker, beta1-selective, lung function, FEV1, inflammato
 
 ## Key Entities Mentioned
 - [[entities/COPD]] — primary disease; lung function and inflammatory marker outcomes
-- [[entities/Bisoprolol]] — drug under study; high β1-selectivity (14:1); distinct from metoprolol
+- [[concepts/Beta-Blockers]] — the class studied; bisoprolol's high β1-selectivity (14:1) distinguishes it from metoprolol
 
 ## Wiki Pages Updated
 - `wiki/sources/bisoprolol-copd-jcopd-2023.md` — created (this file)

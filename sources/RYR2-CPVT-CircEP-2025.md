@@ -120,5 +120,5 @@ exons, humans, incidence, phenotype, treatment outcome
 - [[sources/RYR2-CPVT-CircEP-2025]] — created
 - [[entities/RYR2]] — updated with domain-specific age of onset, 263-variant catalog, structural mechanisms, variant-specific treatment data
 - [[entities/CPVT]] — updated with 964-patient database statistics, median onset, variant-specific therapeutic data
-- [[wiki/sourceindex.md]] — updated
-- [[wiki/wikiindex.md]] — updated
+- [[wiki/sourceindex]] — updated
+- [[wiki/wikiindex]] — updated

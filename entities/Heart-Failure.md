@@ -3,7 +3,7 @@ dg-publish: true
 title: "Heart Failure"
 tags: [heart-failure, HFrEF, HFpEF, SGLT2-inhibitors, guideline, acute-heart-failure]
 source_count: 25
-last_updated: 2026-05-12
+last_updated: 2026-10-15
 ---
 
 # Heart Failure
@@ -229,6 +229,7 @@ See [[entities/HFrEF]], [[entities/ICD]], and [[entities/CRT]] for full AUC 2025
 - **Definition:** ≥2 episodes of congestion/low output in 12 months requiring IV therapy, NYHA III–IV, severe cardiac dysfunction (LVEF ≤30%, pVO2 <12 mL/kg/min), or ≥1 recent hospitalization. ([[sources/HF-ESC-2021]], rating: very high)
 - **Heart transplantation:** Class I for advanced HF refractory to medical/device therapy. ([[sources/HF-ESC-2021]], rating: very high)
 - **Long-term LVAD (destination therapy):** Viable alternative when transplant is not an option. ([[sources/HF-ESC-2021]], rating: very high)
+- **Transcatheter tricuspid-valve repair in advanced HF with severe TR:** TRIC-I-HF (N=360; 2:1; NEJM 2026) showed repair plus medical therapy superior to medical therapy alone on a hierarchical composite of death, HF hospitalization and quality-of-life improvement at 1 year (win ratio 2.42), and reduced death or HF hospitalization through 3 years (52.4% vs 21.0% freedom; HR 0.40; 95% CI 0.29–0.55). Post hoc NNT 4 at 1 year. The standalone 1-year survival end point was **not** significant (HR 0.74; 0.42–1.29) and secondary end points were unadjusted for multiplicity. Benefit was demonstrated in an advanced-HF population (75% NYHA III/IV, 55% hospitalized in the prior year) — see [[concepts/Tricuspid-Regurgitation]] ([[sources/TRIC-I-HF-NEJM-2026]] — very high)
 
 ### Kidney Dysfunction in Advanced HF
 Over two-thirds of patients with advanced HF have kidney dysfunction. See [[concepts/Cardiorenal-Syndrome]] for the full pathophysiology and assessment framework. Key clinical points: ([[sources/AKI-HF-AHA-2024]], rating: very high)
@@ -440,3 +441,4 @@ See [[concepts/CAM-in-Heart-Failure]] for full evidence synthesis.
 - [[sources/vericiguat-victoria-nejm-2020]]
 - [[sources/digitoxin-hfref-digithf-nejm-2025]]
 - [[sources/mra-hfref-rales-nejm-1999]]
+- [[sources/TRIC-I-HF-NEJM-2026]] — tricuspid-valve intervention in advanced HF; first positive hard-outcome tricuspid RCT

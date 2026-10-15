@@ -249,5 +249,5 @@ AHA Scientific Statements · athlete · atrial fibrillation · cardiac myosin in
 - [[concepts/HCM-Risk-SCD]] (updated: AHA 2024 major risk factor approach, pediatric tools, apical aneurysm as Class IIa)
 - [[concepts/Septal-Reduction-Therapy]] (updated: AHA 2024 outcome benchmarks, indication criteria, ASA long-term data)
 - [[concepts/Exercise-in-HCM]] (created: new exercise/sports paradigm)
-- [[wiki/index.md]] (updated)
-- [[wiki/log.md]] (updated)
+- [[wiki/index]] (updated)
+- `log.md` (updated — not a wiki page, so not a wikilink)

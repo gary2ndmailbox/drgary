@@ -82,6 +82,8 @@ Antiarrhythmic drugs (AADs) modify cardiac ion channel function, automaticity, c
 - Related to [[concepts/Precision-Medicine-LQTS]]
 - Related to [[concepts/Ion-Channel-Mutations]]
 
+- Related to [[concepts/Beta-Blockers]] — overlapping class; sotalol carries both beta-blocking and class III activity
+
 ## Sources
 - [[sources/amiodarone-cvdrug-2020]]
 - [[sources/dronedarone-circ-2009]]

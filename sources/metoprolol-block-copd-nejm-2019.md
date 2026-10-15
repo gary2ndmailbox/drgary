@@ -87,7 +87,7 @@ Beta-blockers, COPD, exacerbations, metoprolol, beta-blocker safety, BLOCK COPD,
 
 ## Key Entities Mentioned
 - [[entities/COPD]] — primary disease studied; exacerbation prevention as endpoint; metoprolol harmful in non-indicated COPD
-- [[entities/Metoprolol]] — drug under study; extended-release formulation; dose 25–100 mg/day
+- [[concepts/Beta-Blockers]] — the class studied; extended-release metoprolol, dose 25–100 mg/day
 
 ## Wiki Pages Updated
 - `wiki/sources/metoprolol-block-copd-nejm-2019.md` — created (this file)

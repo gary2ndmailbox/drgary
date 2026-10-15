@@ -73,7 +73,7 @@ Catheter ablation for ventricular tachycardia (VT) in patients with prior myocar
 - Related to [[concepts/Late-Gadolinium-Enhancement]] — LGE-CMR delineates scar substrate targeted by VT ablation
 - Related to [[concepts/Myocardial-Viability]] — ischemic cardiomyopathy substrate context
 - Related to [[entities/Amiodarone]] — comparator drug; toxicity profile motivates ablation-first
-- Related to [[entities/Sotalol]] — comparator drug for lower-risk patients in VANISH2
+- Related to [[concepts/Antiarrhythmic-Drugs]] — sotalol as comparator drug for lower-risk patients in VANISH2
 
 ## Sources
 - [[sources/vt-ablation-vanish2-nejm-2025]]
