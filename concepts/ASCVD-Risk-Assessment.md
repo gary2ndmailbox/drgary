@@ -13,6 +13,8 @@ ASCVD (atherosclerotic cardiovascular disease) risk assessment quantifies an ind
 ## Key Concepts
 
 ### PREVENT-ASCVD Equations — Overview
+#### Calculator (<https://cardiologywiki-pwa.pages.dev/#/calc>)
+
 - Derived in ~3.3 million contemporary US adults; validated in separate ~3.3 million — far larger and more contemporary than PCE (~25,000 subjects, older cohorts) [[sources/lipid-aha-2026]] (very high)
 - Age range: 30–79 years
 - Variables (base model): age, sex, systolic BP, total cholesterol, HDL-C, diabetes, tobacco use, BMI, eGFR, statin use, antihypertensive medication use
@@ -20,45 +22,6 @@ ASCVD (atherosclerotic cardiovascular disease) risk assessment quantifies an ind
 - **Race/ethnicity is NOT included** — did not add predictive value in derivation
 - Outputs: 10-year and 30-year estimates for hard ASCVD, heart failure, and total CVD
 - Risk estimates are **40–50% lower** than PCE for the same risk profile; PCE was substantially over-calibrated
-
-### Calculating the PREVENT Score
-The equations can be evaluated locally. The PWA has a calculator under the **Calculate** tab (<https://cardiologywiki-pwa.pages.dev/#/calc>), and the arithmetic mirrors the reference implementation, `preventr` (R, MIT licence):
-
-`risk = 1 / (1 + exp(−(β₀ + Σ βᵢ·xᵢ)))`
-
-- Each predictor is centred at the derivation cohort's reference value: age 55 y, non-HDL-C 3.5 mmol/L, HDL-C 1.3 mmol/L, SBP 130 mmHg, BMI 25 kg/m², eGFR 90 mL/min/1.73 m²; no diabetes, smoking or medication at the reference point
-- SBP, BMI and eGFR enter as piecewise linear splines with knots at 110 mmHg, 30 kg/m² and 60 mL/min/1.73 m²; age enters per 10 years, and the 30-year models add an age-squared term
-- Interaction terms multiply age by non-HDL-C, HDL-C, SBP ≥110 mmHg, diabetes, smoking, BMI ≥30 and eGFR <60; treated SBP and treated non-HDL-C carry their own coefficients
-- The 10- and 30-year models have separate intercepts, and every coefficient is sex-specific — twenty coefficient sets for the base model alone (five outcomes × two horizons × two sexes)
-
-| Predictor | Unit | Notes |
-|---|---|---|
-| Age | years | 30–79 only |
-| Sex | female / male | Separate coefficient sets |
-| Systolic BP | mmHg | Knot at 110 |
-| Antihypertensive use | yes / no | Interacts with treated SBP |
-| Total cholesterol | mg/dL or mmol/L | Converted to mmol/L internally |
-| HDL-C | mg/dL or mmol/L | Knot-free; centred at 1.3 mmol/L |
-| Statin use | yes / no | Interacts with non-HDL-C |
-| Diabetes | yes / no | |
-| Current smoking | yes / no | |
-| BMI | kg/m² | Knot at 30 |
-| eGFR | mL/min/1.73 m² | Knot at 60; the calculator takes eGFR directly |
-
-**Validation example** — the case published with the equations (female, 50 y, SBP 160 mmHg on treatment, total cholesterol 200 mg/dL, HDL-C 45 mg/dL, diabetes, non-smoker, eGFR 90, BMI 35):
-
-| Outcome | 10-year | 30-year |
-|---|---|---|
-| Total CVD | 14.7% | 53.0% |
-| ASCVD | 9.2% | 35.4% |
-| Heart failure | 8.1% | 39.0% |
-| CHD | 4.4% | 19.8% |
-| Stroke | 5.4% | 22.1% |
-
-- Coefficients come from the AHA supplement to Khan et al., *Circulation* 2024 (doi:10.1161/CIRCULATIONAHA.123.067626), as distributed in `preventr` 0.12.2, and include the **2026-10-14 erratum** that corrected the HbA1c terms
-- The same equations are what the 2026 lipid guideline uses for its 3%, 5% and 10% thresholds ([[sources/lipid-aha-2026]], rating: very high), and what the 2025 hypertension guideline uses at 7.5% total-CVD risk ([[sources/HT-AHA-2025]], rating: very high)
-- Any implementation must be pinned to a coefficient version: a copy predating the erratum, or an online tool using the PCE, will not reproduce these figures
-- The equations must not be applied in HeFH (COR 3: Harm); the 2026 guideline discusses the 30-year output mainly in adults 30–59 y
 
 ### Risk Categories (PREVENT vs PCE Crosswalk)
 | Risk Group | PREVENT-ASCVD (New) | PCE (Old) |
