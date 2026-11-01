@@ -2,7 +2,7 @@
 dg-publish: true
 title: "ASCVD Risk Assessment"
 tags: [ASCVD, primary-prevention, risk-stratification, dyslipidemia, guidelines]
-last_updated: 2026-04-25
+last_updated: 2026-11-01
 ---
 
 # ASCVD Risk Assessment
@@ -15,11 +15,50 @@ ASCVD (atherosclerotic cardiovascular disease) risk assessment quantifies an ind
 ### PREVENT-ASCVD Equations — Overview
 - Derived in ~3.3 million contemporary US adults; validated in separate ~3.3 million — far larger and more contemporary than PCE (~25,000 subjects, older cohorts) [[sources/lipid-aha-2026]] (very high)
 - Age range: 30–79 years
-- Variables (base model): age, sex, systolic BP, total cholesterol, HDL-C, diabetes, tobacco use, eGFR, statin use, antihypertensive medication use
+- Variables (base model): age, sex, systolic BP, total cholesterol, HDL-C, diabetes, tobacco use, BMI, eGFR, statin use, antihypertensive medication use
 - Optional enhanced inputs: HbA1c (glycaemic status), urine albumin-to-creatinine ratio (proteinuria/CKD), zip code (social deprivation index)
 - **Race/ethnicity is NOT included** — did not add predictive value in derivation
 - Outputs: 10-year and 30-year estimates for hard ASCVD, heart failure, and total CVD
 - Risk estimates are **40–50% lower** than PCE for the same risk profile; PCE was substantially over-calibrated
+
+### Calculating the PREVENT Score
+The equations can be evaluated locally. The PWA has a calculator under the **Calculate** tab (<https://cardiologywiki-pwa.pages.dev/#/calc>), and the arithmetic mirrors the reference implementation, `preventr` (R, MIT licence):
+
+`risk = 1 / (1 + exp(−(β₀ + Σ βᵢ·xᵢ)))`
+
+- Each predictor is centred at the derivation cohort's reference value: age 55 y, non-HDL-C 3.5 mmol/L, HDL-C 1.3 mmol/L, SBP 130 mmHg, BMI 25 kg/m², eGFR 90 mL/min/1.73 m²; no diabetes, smoking or medication at the reference point
+- SBP, BMI and eGFR enter as piecewise linear splines with knots at 110 mmHg, 30 kg/m² and 60 mL/min/1.73 m²; age enters per 10 years, and the 30-year models add an age-squared term
+- Interaction terms multiply age by non-HDL-C, HDL-C, SBP ≥110 mmHg, diabetes, smoking, BMI ≥30 and eGFR <60; treated SBP and treated non-HDL-C carry their own coefficients
+- The 10- and 30-year models have separate intercepts, and every coefficient is sex-specific — twenty coefficient sets for the base model alone (five outcomes × two horizons × two sexes)
+
+| Predictor | Unit | Notes |
+|---|---|---|
+| Age | years | 30–79 only |
+| Sex | female / male | Separate coefficient sets |
+| Systolic BP | mmHg | Knot at 110 |
+| Antihypertensive use | yes / no | Interacts with treated SBP |
+| Total cholesterol | mg/dL or mmol/L | Converted to mmol/L internally |
+| HDL-C | mg/dL or mmol/L | Knot-free; centred at 1.3 mmol/L |
+| Statin use | yes / no | Interacts with non-HDL-C |
+| Diabetes | yes / no | |
+| Current smoking | yes / no | |
+| BMI | kg/m² | Knot at 30 |
+| eGFR | mL/min/1.73 m² | Knot at 60; the calculator takes eGFR directly |
+
+**Validation example** — the case published with the equations (female, 50 y, SBP 160 mmHg on treatment, total cholesterol 200 mg/dL, HDL-C 45 mg/dL, diabetes, non-smoker, eGFR 90, BMI 35):
+
+| Outcome | 10-year | 30-year |
+|---|---|---|
+| Total CVD | 14.7% | 53.0% |
+| ASCVD | 9.2% | 35.4% |
+| Heart failure | 8.1% | 39.0% |
+| CHD | 4.4% | 19.8% |
+| Stroke | 5.4% | 22.1% |
+
+- Coefficients come from the AHA supplement to Khan et al., *Circulation* 2024 (doi:10.1161/CIRCULATIONAHA.123.067626), as distributed in `preventr` 0.12.2, and include the **2026-10-14 erratum** that corrected the HbA1c terms
+- The same equations are what the 2026 lipid guideline uses for its 3%, 5% and 10% thresholds ([[sources/lipid-aha-2026]], rating: very high), and what the 2025 hypertension guideline uses at 7.5% total-CVD risk ([[sources/HT-AHA-2025]], rating: very high)
+- Any implementation must be pinned to a coefficient version: a copy predating the erratum, or an online tool using the PCE, will not reproduce these figures
+- The equations must not be applied in HeFH (COR 3: Harm); the 2026 guideline discusses the 30-year output mainly in adults 30–59 y
 
 ### Risk Categories (PREVENT vs PCE Crosswalk)
 | Risk Group | PREVENT-ASCVD (New) | PCE (Old) |
@@ -112,6 +151,7 @@ Coronary artery calcium (CAC) scoring by non-contrast cardiac CT is the primary 
 - ESC 2025 LDL-C targets (unchanged from 2019): very high risk <1.4 mmol/L (<55 mg/dL) + ≥50% reduction; high risk <1.8 mmol/L (<70 mg/dL); moderate risk <2.6 mmol/L (<100 mg/dL); low risk <3.0 mmol/L (<116 mg/dL)
 - **CAC as risk modifier** (new ESC 2025 COR IIa B): subclinical coronary atherosclerosis by imaging or elevated CAC score should be considered as risk modifier at moderate risk or around treatment thresholds [[sources/lipid-esc-2025]] (very high)
 - SCORE2/SCORE2-OP should NOT be used in patients with existing ASCVD or those on lipid-lowering therapy
+- **What to do at ≥70 — randomized evidence now exists (STAREE, 2026).** SCORE2-OP quantifies risk, but until 2026 the *treatment* decision in this age group rested on extrapolation. STAREE randomized 9,971 adults ≥70 with no cardiovascular disease, diabetes or dementia to atorvastatin 40 mg or placebo (median 5.9 y): **major cardiovascular events fell from 15.5 to 10.9 per 1000 person-years (HR 0.70; 95% CI 0.61–0.82; P<0.001)** while **disability-free survival was unchanged (HR 0.94; 0.84–1.05; P=0.25)** and **cardiovascular death was identical (74 vs 74; HR 1.00)**. The demonstrated benefit at ≥70 is therefore in **nonfatal** events — nonfatal MI (HR 0.58) and coronary revascularization (HR 0.57) — and the trade-off includes a **four-fold hepatobiliary adverse-event excess** (3.3% vs 0.9%) in a population with a median of 2 concurrent medications. See [[concepts/Dyslipidemia-Management]] for the full result and safety table. ([[sources/lipid-staree-nejm-2026]], rating: very high)
 
 ### Clonal Hematopoiesis as Emerging ASCVD Risk Factor
 - **DNMT3A/TET2/ASXL1 CH confers 1.7–2× higher ASCVD risk** vs. non-carriers; CH carriers have higher CAC scores; CH is enriched **4-fold in early-onset MI**. ([[sources/ch-aha-2026]], rating: very high)
@@ -128,15 +168,17 @@ Coronary artery calcium (CAC) scoring by non-contrast cardiac CT is the primary 
 - **ESC SCORE2 vs ACC/AHA PREVENT — different risk category thresholds:** ESC defines high risk at SCORE2 ≥10% (fatal+non-fatal 10-year); ACC/AHA defines high risk at PREVENT ≥10% (hard ASCVD 10-year including HF). Thresholds appear similar but equations are not interchangeable: populations, endpoints, and calibration differ. Applying one in a population calibrated for the other may misclassify risk [[sources/lipid-aha-2026]] [[sources/lipid-esc-2025]] (both very high)
 - **PREVENT dual-use — lipid vs. hypertension guideline thresholds differ:** The 2026 ACC/AHA lipid guideline uses PREVENT-ASCVD with a ≥10% threshold for initiating high-intensity statin. The 2025 AHA HT guideline uses PREVENT total CVD with a ≥7.5% threshold for initiating antihypertensives at SBP ≥130 mmHg. The same PREVENT tool generates both ASCVD and total CVD outputs — clinicians must use the correct output for each decision context. A patient at 8% total CVD risk may qualify for antihypertensive initiation but not yet for statin intensification. ([[sources/HT-AHA-2025]], rating: very high)
 - **ESC vs ACC/AHA treatment initiation thresholds differ substantially** for moderate-risk primary prevention: ESC recommends pharmacological LLT consideration at LDL-C ≥2.6 mmol/L (100 mg/dL) in moderate risk (COR IIa A); ACC/AHA defines intermediate risk at PREVENT 5–<10% with LDL-C ≥70 mg/dL. Practical implications for who gets treated vary across guidelines
+- **Risk-based eligibility at ≥70 rests substantially on age alone, and the one RCT in that group returned a split verdict.** SCORE2-OP places most people ≥70 in at least a moderate risk category largely *because of their age*, making them eligible for primary-prevention statins — yet STAREE showed that treating them reduces nonfatal cardiovascular events without extending disability-free survival, preventing dementia, or reducing cardiovascular death. **A risk score cannot express that dissociation**: it estimates the probability of events, not whether preventing those events changes survival, cognition or independence. Both the 2024 ESC and the 2026 ACC/AHA lipid guidance predate the trial, so the eligibility threshold in this age band is currently set by a score whose implied treatment benefit has not been confirmed for the outcomes patients most care about. ([[sources/lipid-staree-nejm-2026]], rating: very high)
 
 ## Connections
-- Related to [[concepts/Dyslipidemia-Management]] — risk score drives all treatment threshold and intensity decisions
+- Related to [[concepts/Dyslipidemia]] — risk score drives all treatment threshold and intensity decisions
 - Related to [[concepts/Lipoprotein-a]] — Lp(a) is a key risk enhancer not captured by PREVENT or SCORE2 equations
 - Related to [[concepts/Familial-Hypercholesterolemia]] — PREVENT equations explicitly contraindicated in HeFH; SCORE2/SCORE2-OP similarly not validated in FH
 - Related to [[entities/Hypertension]] — 2025 AHA HT guideline adopts PREVENT at ≥7.5% threshold for medication initiation at SBP ≥130 mmHg
 - Related to [[concepts/DTC-Genetic-Testing]] — DTC PRS products have no FDA clearance; population-ancestry bias; not interchangeable with physician-ordered clinical PRS
 - Related to [[concepts/Clonal-Hematopoiesis]] — CH as emerging ASCVD risk factor (1.7–2× risk with DNMT3A/TET2/ASXL1) not yet incorporated in PREVENT or SCORE2 equations
 - Related to [[sources/ch-aha-2026]]
+- Related to [[concepts/Dyslipidemia-Management]] — STAREE statin evidence for primary prevention at age ≥70
 
 ## Sources
 - [[sources/HT-AHA-2025]]
@@ -145,3 +187,4 @@ Coronary artery calcium (CAC) scoring by non-contrast cardiac CT is the primary 
 - [[sources/lipid-aha-2026]]
 - [[sources/lipid-esc-2025]]
 - [[sources/lpa-aha-2021]]
+- [[sources/lipid-staree-nejm-2026]]
