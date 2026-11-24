@@ -98,7 +98,7 @@ Hypertrophic cardiomyopathy, obstructive HCM, aficamten, cardiac myosin inhibito
 ## Key Concepts Mentioned
 - [[concepts/LVOTO]] — primary pathophysiology addressed; aficamten reduces dynamic LVOTO via sarcomere hypercontractility inhibition
 - [[concepts/Septal-Reduction-Therapy]] — secondary endpoint: aficamten reduced SRT eligibility duration by 78 days vs placebo
-- [[concepts/Calcium-Homeostasis-in-HCM]] — upstream mechanism; myosin inhibition reduces cross-bridge cycling → reduces Ca²⁺ demand
+- [[concepts/HCM-Mechanism]] — upstream mechanism; myosin inhibition reduces cross-bridge cycling → reduces Ca²⁺ demand
 
 ## Key Entities Mentioned
 - [[entities/Aficamten]] — drug under study; first phase 3 RCT evidence vs placebo in obstructive HCM

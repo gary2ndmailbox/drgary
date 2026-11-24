@@ -28,14 +28,13 @@ Human induced pluripotent stem cell-derived cardiomyocytes (iPSC-CMs) are heart 
 - **Machine learning classification — channelopathy vs. HCM subtyping:** ML analysis of Ca²⁺ transients in iPSC-CMs can distinguish HCM from LQTS. However, the clinical actionability of this subtyping is currently limited to research settings — no validated diagnostic pipeline using iPSC-CM + ML has entered clinical evaluation. ([[sources/HCM-VA-FCVMed-2022]])
 
 ## Connections
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[concepts/CRISPR-Cas9-in-Channelopathies]]
 - Related to [[entities/Long-QT-Syndrome]]
 - Related to [[entities/Brugada-Syndrome]]
 - Related to [[entities/CPVT]]
 - Related to [[entities/HCM]]
-- Related to [[concepts/Calcium-Homeostasis-in-HCM]]
-- Related to [[concepts/Ion-Channel-Remodeling-in-HCM]]
+- Related to [[concepts/HCM-Mechanism]]
 
 ## Sources
 - [[sources/HCM-VA-FCVMed-2022]]

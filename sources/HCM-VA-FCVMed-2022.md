@@ -102,8 +102,7 @@ hypertrophic cardiomyopathy (HCM), sudden cardiac death (SCD), ion channel, reen
 - Polygenic modifiers increasingly expected to dominate SCD risk determination as large patient databases mature.
 
 ## Key Concepts Mentioned
-- [[concepts/Ion-Channel-Remodeling-in-HCM]] — three-ion-channel mechanism: ↑INaL, ↑ILTCC, ↓K⁺ currents; CaMKII-mediated link to gene mutations
-- [[concepts/Calcium-Homeostasis-in-HCM]] — myofilament Ca²⁺ sensitivity, SR Ca²⁺ overload, EADs/DADs
+- [[concepts/HCM-Mechanism]] — three-ion-channel mechanism (↑INaL, ↑ILTCC, ↓K⁺ currents) and calcium homeostasis (myofilament Ca²⁺ sensitivity, SR Ca²⁺ overload, EADs/DADs); CaMKII-mediated link to gene mutations
 - [[concepts/HCM-Risk-SCD]] — limitations of existing risk models for early-stage HCM
 - [[concepts/iPSC-Derived-Cardiomyocytes]] — HCM-specific applications including CRISPR Ca²⁺ reporter lines
 - [[concepts/CRISPR-Cas9-in-Channelopathies]] — CRISPR Ca²⁺ indicator knock-in; platform for HCM functional genomics
@@ -127,8 +126,8 @@ hypertrophic cardiomyopathy (HCM), sudden cardiac death (SCD), ion channel, reen
 ## Wiki Pages Updated
 - wiki/sources/HCM-VA-FCVMed-2022.md (created)
 - wiki/entities/MYBPC3.md (created)
-- wiki/concepts/Ion-Channel-Remodeling-in-HCM.md (created)
-- wiki/concepts/Calcium-Homeostasis-in-HCM.md (created)
+- `wiki/concepts/HCM-Ion-Channel-Remodeling.md` (created; merged into HCM-Mechanism)
+- `wiki/concepts/HCM-Calcium-Homeostasis.md` (created; merged into HCM-Mechanism)
 - wiki/entities/HCM.md (updated)
 - wiki/concepts/HCM-Risk-SCD.md (updated)
 - wiki/entities/Mavacamten.md (updated)

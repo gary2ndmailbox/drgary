@@ -75,8 +75,7 @@ Electrical remodeling refers to disease-driven, adaptive or maladaptive changes 
 - Related to [[entities/CPVT]]
 - Related to [[concepts/Cardiac-Action-Potential]]
 - Related to [[concepts/Torsades-de-Pointes]]
-- Related to [[concepts/Ion-Channel-Remodeling-in-HCM]]
-- Related to [[concepts/Calcium-Homeostasis-in-HCM]]
+- Related to [[concepts/HCM-Mechanism]]
 - Related to [[concepts/Cardiac-Repolarization]]
 - Related to [[sources/membrane-potential-physrev-2021]]
 

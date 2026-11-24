@@ -7,6 +7,12 @@ last_updated: 2026-05-17
 
 # MYBPC3 (Cardiac Myosin Binding Protein C)
 
+**Contents.** [[#Details]] · [[#Key Facts]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+
+**Detailed pages.** [[concepts/Sarcomere-Biology]] · [[concepts/Haploinsufficiency]]
+
+**Parent.** [[concepts/HCM-Diagnosis-and-Phenotype]] — the HCM diagnosis, genetics and phenotype spoke. Protein-level mechanism is on [[concepts/HCM-Mechanism]].
+
 ## Details
 MYBPC3 encodes cardiac myosin-binding protein C (cMyBP-C), a thick-filament regulatory protein of the cardiac sarcomere that modulates crossbridge cycling, diastolic relaxation, and filament state transitions via phosphorylation-dependent binding switches. It is the most frequently mutated gene in HCM, accounting for 40–50% of all pathogenic HCM variants; >60% of mutations are truncating and produce haploinsufficiency through NMD/UPS/autophagy-mediated degradation of the truncated protein. MYBPC3 mutations also cause DCM (13% of genetic DCM cases), LVNC, and restrictive CMP, and bi-allelic truncating mutations cause uniformly fatal neonatal cardiomyopathy. A 25-bp South Asian founder deletion present in 4% of South Asians confers a 6.99-fold increased heart failure risk, making MYBPC3 among the most globally important cardiomyopathy genes.
 
@@ -29,29 +35,10 @@ All identified founder MYBPC3 mutations are truncating, lacking the M-motif phos
 - Center-East France c.1898-2A>G (intron 20, arose ~10 centuries ago): **8.4%** of cases
 - High founder prevalence increases compound heterozygote/homozygote likelihood and therefore the risk of severe pediatric cardiomyopathy in these populations.
 
-### cMyBP-C Protein Structure and Function
-- MYBPC3 is >21 kbp with 35 exons (34 coding) at chr11p11.2. cMyBP-C comprises **8 immunoglobulin-like (Ig) and 3 fibronectin-like (Fn3) domains**. Cardiac-specific structural additions vs. skeletal isoforms: N-terminal **C0 domain**, multiple phosphorylation sites in the **M motif** (between C1 and C2), and a 28-aa insertion in the C5 domain — making cMyBP-C an ideal signalling platform. Located in the C-zone of the A-band, forming transverse stripes ~43 nm apart. ([[sources/mybpc3-gene-2015]], rating: medium)
-- **Crossbridge braking role:** cMyBP-C tethers myosin S1 heads via the C1-M-C2 region binding to myosin S2 — constraining actin-myosin interaction and limiting loaded shortening velocity and power output. Loss of cMyBP-C (knockout mice) accelerates crossbridge cycling rates and increases force redevelopment. ([[sources/mybpc3-gene-2015]])
-- **Thin/thick filament coordination:** The cMyBP-C N-terminus stabilises the ON state of thin filaments and the OFF state of thick filaments, coordinating both filament systems to control contractility (Kampourakis et al. 2014). ([[sources/mybpc3-gene-2015]])
-- **Diastolic relaxation:** cMyBP-C prevents residual crossbridge cycling at low diastolic Ca²⁺; reduced/absent cMyBP-C impairs diastolic relaxation → diastolic dysfunction as an early consequence of MYBPC3 mutation, independent of hypertrophy. ([[sources/mybpc3-gene-2015]])
-
-### Pathomechanisms
-- **Haploinsufficiency (truncating mutations):** Truncated cMyBP-Cs are undetectable in human myocardium and heterozygous knock-in mice — degraded by **NMD (nonsense-mediated mRNA decay)**, the **ubiquitin-proteasome system (UPS)**, and the **autophagy-lysosome pathway**. The result is a reduced total cMyBP-C level, not a stable toxic fragment. ([[sources/mybpc3-gene-2015]], rating: medium)
-- **Poison polypeptide (missense mutations):** Stable mutant cMyBP-Cs may be incorporated into the sarcomere, disrupting sarcomeric structure/function. Homozygous c.772G>A knock-in mice produce three different mutant mRNAs/proteins at low levels — suggesting combined haploinsufficiency + polypeptide poisoning in the homozygous state. ([[sources/mybpc3-gene-2015]])
-- **Reduced cMyBP-C → increased myofilament Ca²⁺ sensitivity:** Demonstrated across human HCM samples, heterozygous and homozygous knock-in mice, and engineered heart tissue (EHT) models. Mechanism linking haploinsufficiency to Ca²⁺ sensitivity is not fully elucidated; likely involves relief of the diastolic crossbridge-braking role. The Mybpc3-KI knock-in model (c.772G>A, exon 6) exhibits higher Ca²⁺ sensitivity, faster Ca²⁺ transient decay, and diastolic dysfunction — a confirmed proarrhythmic substrate. ([[sources/mybpc3-gene-2015]], [[sources/HCM-VA-FCVMed-2022]])
-- **RyR2 interaction:** MYBPC3 may interact directly with RyR2; MYBPC3 mutation or conformational change can disrupt intracellular Ca²⁺ homeostasis through this protein–protein interaction, contributing to spontaneous SR Ca²⁺ release and arrhythmogenic DADs. ([[sources/HCM-VA-FCVMed-2022]])
-- **UPS impairment:** Neurohumoral stress or aging combined with Mybpc3 mutations impairs proteasomal activity in mice; proteasomal activities are also depressed in human HCM patient samples (Predmore et al. 2010). ([[sources/mybpc3-gene-2015]])
-
-### Phosphorylation of cMyBP-C
-- **M-motif sites:** Ser273, Ser282, Ser302 (mouse numbering). **Ser282 is a hierarchical switch** — its phosphorylation renders Ser273 and Ser302 more accessible. Kinases: PKA (beta-adrenergic/cAMP, most important), CaMKII, RSK, PKD, PKC. GSK3beta phosphorylates Ser131/133 at the actin-binding site outside the M-domain. ([[sources/mybpc3-gene-2015]], rating: medium)
-- **Functional switch:** Dephosphorylated cMyBP-C binds myosin S2 → brakes crossbridges (diastolic state). Phosphorylation by PKA via beta-adrenergic stimulation shifts binding to actin → accelerates crossbridge cycling, enhances force development, and promotes relaxation. Phosphorylation is required for normal cardiac function and the inotropic/lusitropic response to adrenergic stimulation.
-- **Disease state:** cMyBP-C phosphorylation is **reduced in human and experimental heart failure** — loss of the protective phosphorylation state. Transgenic phosphomimetic cMyBP-C protected hearts from ischaemia-reperfusion injury and reduced calpain-mediated proteolysis (40-kDa fragment). Preserving phosphorylation is therapeutically beneficial. ([[sources/mybpc3-gene-2015]])
-
-### Other Posttranslational Modifications of cMyBP-C
-- **Acetylation:** 8 sites (5 in N-terminal C0-C1 region); confirmed in vivo during ischaemia-reperfusion in mouse hearts. The 40-kDa calpain-degradation fragment is heavily acetylated — acetylation may **promote proteolysis**, contrasting with the protective role of phosphorylation. Functional significance in intact cardiomyocytes remains unclear. ([[sources/mybpc3-gene-2015]], rating: medium)
-- **S-glutathiolation:** Three sites (Cys479, 627, 655 in mouse); enhanced in hypertensive mouse models correlating with diastolic dysfunction. In vitro S-glutathiolation increases myofilament Ca²⁺ sensitivity — potentially pathological. Cell-level ablation experiments are needed to confirm cMyBP-C specificity vs. other co-glutathiolated myofilament proteins. ([[sources/mybpc3-gene-2015]])
-- **S-nitrosylation:** Cys1270 identified via SNO-resin tandem MS in mouse perfusion experiments; functional role and in vivo occurrence not yet established. ([[sources/mybpc3-gene-2015]])
-- **Carbonylation:** Irreversible oxidative modification detected after doxorubicin treatment; potential contributor to chemotherapy-induced cardiac dysfunction. ([[sources/mybpc3-gene-2015]])
+### Protein and Regulatory Biology — See [[concepts/HCM-Mechanism]]
+- **cMyBP-C is a thick-filament brake.** Eight immunoglobulin-like and three fibronectin-like domains, an N-terminal C0, and an M-motif between C1 and C2 carrying the regulatory phosphorylation sites; it tethers myosin S1 heads to myosin S2 and limits loaded shortening velocity and power output. cMyBP-C also prevents residual crossbridge cycling at low diastolic calcium, so reduced protein impairs relaxation before any hypertrophy appears. ([[sources/mybpc3-gene-2015]], rating: medium)
+- **Phosphorylation at Ser273/Ser282/Ser302 releases the brake,** with Ser282 as the hierarchical switch; PKA is the principal kinase. Phosphorylation falls in heart failure and phosphomimetic protein is cardioprotective, whereas acetylation and S-glutathiolation may act in the opposite direction.
+- **Truncating variants produce haploinsufficiency, not a toxic fragment.** The truncated protein is undetectable in human myocardium and degraded by NMD, the ubiquitin–proteasome system and autophagy, leaving roughly half-normal protein; reduced cMyBP-C raises myofilament calcium sensitivity. Missense variants may instead form stable poison polypeptides, which is the distinction that decides whether gene replacement or gene silencing is the appropriate therapy. The full account — calcium sensitivity, the RyR2 interaction and proteostasis failure — is on [[concepts/HCM-Mechanism]] and [[concepts/Haploinsufficiency]].
 
 ### Arrhythmia and Electrophysiology
 - **Arrhythmia risk in HCM:** Japanese HCM studies found MYBPC3 mutation carriers have a higher incidence of ventricular arrhythmia and syncope compared to carriers of other sarcomere mutations. ([[sources/HCM-VA-FCVMed-2022]], rating: high)
@@ -62,6 +49,8 @@ All identified founder MYBPC3 mutations are truncating, lacking the M-motif phos
 
 ### Penetrance and Clinical Genetics
 - **Incomplete penetrance and variable expressivity:** MYBPC3 mutations show highly variable penetrance; a genotype-positive first-degree relative of an HCM proband may never develop phenotypic disease. MYBPC3 is a primary target for cascade family screening — genotype-positive/phenotype-negative relatives require longitudinal surveillance but not pre-emptive ICD. ([[sources/HCM-VA-FCVMed-2022]], rating: high)
+- **Lifetime penetrance roughly 55%** — the low end of the cardiomyopathy range, and the reason a *MYBPC3* variant is compatible with a normal pregnancy and a normal ejection fraction for decades. Compare *LMNA* at 90–95% by age 60. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
+- **Hypertrabeculation in 54.6% (6 of 11) of *MYBPC3*-DCM** — within the motor sarcomeric group, and the second-highest gene-level prevalence after *MYH7* (71%). Caveat: the authors of that cohort concede some *MYBPC3* carriers may have had end-stage HCM rather than DCM. ([[sources/trabeculation-dcm-circ-2026]], rating: high)
 - **Genotype-phenotype complexity:** Incomplete penetrance predictors are lacking, meaning genotype-positive individuals carry a labelled diagnosis with uncertain individual risk — with implications for insurance, employment, and psychological wellbeing. ([[sources/HCM-VA-FCVMed-2022]])
 
 ### ACMG Secondary Findings — Lifespan and Cause-of-Death Data (Iceland WGS)
@@ -82,7 +71,7 @@ All identified founder MYBPC3 mutations are truncating, lacking the M-motif phos
 - **K⁺ current reduction — mouse finding not replicated in human:** Mybpc3 knock-in mice show reduced K⁺ currents as the dominant proarrhythmic mechanism in HCM. This finding was NOT replicated in human MYBPC3-homozygous engineered heart tissue (EHT) or LV septum samples from HCM patients undergoing surgical myectomy. The translational gap undermines using mouse Mybpc3 models to guide antiarrhythmic drug development for human HCM. ([[sources/HCM-VA-FCVMed-2022]])
 - **Incomplete penetrance — no validated predictors:** MYBPC3 mutations show variable expressivity and incomplete penetrance. A genotype-positive relative may never develop phenotypic disease; current guidelines recommend surveillance but not pre-emptive ICD. No validated tool exists to predict individual penetrance — genotype-positive individuals carry a labelled diagnosis with uncertain personal risk, with implications for insurance, employment, and psychological wellbeing. ([[sources/HCM-VA-FCVMed-2022]])
 - **Haploinsufficiency vs. dominant-negative — therapeutically critical but unresolved per variant:** Most truncating variants produce haploinsufficiency (truncated protein absent by Western blot, degraded via NMD/UPS/autophagy). Some missense variants likely produce stable dominant-negative poison polypeptides incorporated into the sarcomere. The therapeutic implications differ — gene replacement addresses haploinsufficiency; gene silencing or exon skipping is needed for dominant-negative. Distinguishing the mechanism for individual variants is not routinely performed in clinical practice. ([[sources/HCM-VA-FCVMed-2022]], [[sources/mybpc3-gene-2015]])
-- **Opposing PTM effects on cMyBP-C — net disease fingerprint unknown:** Phosphorylation at the M-motif (PKA/CaMKII) is broadly protective — reduced in heart failure, phosphomimetic cardioprotective. However, S-glutathiolation increases myofilament Ca²⁺ sensitivity (potentially pathological), and acetylation may promote calpain-mediated proteolysis. The net PTM fingerprint under disease conditions and the question of which modifications to target therapeutically have not been systematically established. ([[sources/mybpc3-gene-2015]])
+- **The 55% penetrance figure is doing an enormous amount of clinical work with very little support.** It is what justifies reassuring a genotype-positive woman that pregnancy is reasonable, and it is a population average over a lifetime — not a prediction for her. No validated individual penetrance tool exists for *MYBPC3*, which the entry above already concedes for cascade counselling. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
 
 ## Connections
 - Related to [[concepts/ACMG-Secondary-Findings]] — MYBPC3 in cardiovascular ACMG SF group; lifespan and cause-of-death data
@@ -90,14 +79,15 @@ All identified founder MYBPC3 mutations are truncating, lacking the M-motif phos
 - Related to [[entities/DCM]]
 - Related to [[entities/MYH7]]
 - Related to [[entities/RYR2]]
-- Related to [[concepts/Calcium-Homeostasis-in-HCM]]
-- Related to [[concepts/Ion-Channel-Remodeling-in-HCM]]
+- Related to [[concepts/HCM-Mechanism]]
 - Related to [[concepts/HCM-Risk-SCD]]
-- Related to [[concepts/Atrial-Myopathy-in-HCM]]
+- Related to [[concepts/HCM-Atrial-Myopathy]]
 - Related to [[concepts/Catheter-Ablation-AF]]
 - Related to [[concepts/AAV-Gene-Delivery]]
 - Related to [[concepts/Sarcomere-Biology]]
 - Related to [[concepts/Cascade-Family-Screening]]
+- Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — 55% lifetime penetrance in preconception counselling
+- Related to [[concepts/LV-Hypertrabeculation]] — 55% prevalence in *MYBPC3*-DCM
 - Related to [[sources/HCM-VA-FCVMed-2022]]
 - Related to [[sources/MYBPC3-MYH7-JACCEP-2024]]
 - Related to [[sources/mybpc3-gene-2015]]
@@ -109,3 +99,5 @@ All identified founder MYBPC3 mutations are truncating, lacking the M-motif phos
 - [[sources/gene-therapy-arrhythmia-2025]]
 - [[sources/mybpc3-gene-2015]]
 - [[sources/genotype-lifespan-nejm-2023]]
+- [[sources/cmp-pregnancy-jaccadv-2026]]
+- [[sources/trabeculation-dcm-circ-2026]]

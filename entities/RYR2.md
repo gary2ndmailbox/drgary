@@ -2,7 +2,7 @@
 dg-publish: true
 title: "RYR2"
 tags: [genetics, calcium-handling, channelopathies, CPVT, RYR2, ryanodine-receptor, variant-interpretation, sudden-cardiac-death]
-last_updated: 2026-05-09
+last_updated: 2026-10-24
 ---
 
 # RYR2 (Ryanodine Receptor 2)
@@ -30,6 +30,11 @@ RYR2 encodes ryanodine receptor 2 (RyR2), the primary sarcoplasmic reticulum Ca�
 - Systematic review of 221 publications catalogued **263 unique RYR2 protein-coding variants in 964 CPVT patients** — the largest compilation to date. 76.43% of variants reported in ≤3 patients each. ([[sources/RYR2-CPVT-CircEP-2025]], rating: very high)
 - **Four historical hotspot regions** contain 77.13% of variants: Hotspot I (exons 3–15), II (44–50), III (83–90), IV (93–105). Authors propose adding exons 37 and 42 to hotspot II based on clustering data. ([[sources/RYR2-CPVT-CircEP-2025]])
 - Publicly accessible web app: **markslab-cpvtdb.org** — queryable by phenotype, age of onset, and variant location with 3D structural visualisation via Mol* Viewer (cryo-EM structure PDB 7UA5). ([[sources/RYR2-CPVT-CircEP-2025]])
+
+### Background Variation in Clinical WES Referrals
+- In 6,517 unselected clinical WES referrals, 8.8% carried a rare RYR2 or CASQ2 variant; **RYR2 accounted for 84.5% (506/599)** of variants and **98.8% of RYR2 variants were VUS**. ([[sources/cpvt-exome-circep-2017]], rating: high)
+- WES RYR2 variants mapped to **278 residues** and overlapped control residues in **60.4%** of cases versus CPVT-case residues in **7.9%**; only **10.5%** lay within a canonical hotspot versus **80.2%** of CPVT-case variants. They were distributed across the linear sequence without clustering. ([[sources/cpvt-exome-circep-2017]], rating: high)
+- **Implication:** an incidentally found RYR2 VUS in a patient without a CPVT phenotype is more likely to reflect background variation than disease; do not use it for cascade testing. ([[sources/cpvt-exome-circep-2017]], rating: high)
 
 ### Domain Architecture & Age of Onset
 - Age of onset differs significantly by RyR2 structural domain (median, IQR): ([[sources/RYR2-CPVT-CircEP-2025]])
@@ -60,9 +65,9 @@ RYR2 encodes ryanodine receptor 2 (RyR2), the primary sarcoplasmic reticulum Ca�
 - See [[entities/CPVT]] for full management algorithm including epinephrine provocation testing and exercise stress testing protocol.
 
 ### CaM–RyR2 Regulatory Interaction and Calmodulinopathy CPVT
-CaM binds RyR2 with nanomolar affinity in both the apo and holo (Ca²⁺-loaded) forms, resulting in a large pre-bound CaM pool at RyR2. The key physiological function of pre-bound apo-CaM at RyR2 is Ca²⁺-independent: it allosterically reinforces the "zipping" interaction between the N-terminal and central cytosolic RyR2 domains, stabilising the closed state. This is distinct from CaM's role at Cav1.2, where C-lobe Ca²⁺ sensing drives Ca²⁺-dependent inactivation (CDI). CaMKII (activated by holo-CaM) phosphorylates RyR2 at Ser2814, increasing opening probability — an indirect Ca²⁺-dependent pathway. ([[sources/CALM-FCVM-2018]], rating: high)
+CaM binds RyR2 with nanomolar affinity in both the apo and holo (Ca²⁺-loaded) forms, resulting in a large pre-bound CaM pool at RyR2. The key physiological function of pre-bound apo-CaM at RyR2 is Ca²⁺-independent: it allosterically reinforces the "zipping" interaction between the N-terminal and central cytosolic RyR2 domains, stabilising the closed state. This is distinct from CaM's role at Cav1.2, where C-lobe Ca²⁺ sensing drives Ca²⁺-dependent inactivation (CDI). CaMKII (activated by holo-CaM) phosphorylates RyR2 at Ser2814, increasing opening probability — an indirect Ca²⁺-dependent pathway. ([[sources/calm-fcvm-2018]], rating: high)
 
-**Calmodulinopathy CPVT subtype (CALM1/2/3 mutations):** Specific mutations (CALM1-p.N98S, CALM1-p.N54I, CALM3-p.A103V) alter the 3D CaM–RyR2 binding interface and disrupt apo-CaM–dependent stabilisation of RyR2 → destabilise RyR2 closed state → spontaneous Ca²⁺ waves → NCX-mediated depolarising current (ITI) → DADs → bidirectional VT. These calmodulinopathy-CPVT mutations differ from RYR2 GOF mutations: the RyR2 gene is normal; the dysfunction arises from an abnormal regulatory partner. ClinGen classifies CALM1/2/3 as Moderate evidence for CPVT. See [[concepts/Calmodulinopathy]] for full detail. ([[sources/CALM-FCVM-2018]])
+**Calmodulinopathy CPVT subtype (CALM1/2/3 mutations):** Specific mutations (CALM1-p.N98S, CALM1-p.N54I, CALM3-p.A103V) alter the 3D CaM–RyR2 binding interface and disrupt apo-CaM–dependent stabilisation of RyR2 → destabilise RyR2 closed state → spontaneous Ca²⁺ waves → NCX-mediated depolarising current (ITI) → DADs → bidirectional VT. These calmodulinopathy-CPVT mutations differ from RYR2 GOF mutations: the RyR2 gene is normal; the dysfunction arises from an abnormal regulatory partner. ClinGen classifies CALM1/2/3 as Moderate evidence for CPVT. See [[concepts/Calmodulinopathy]] for full detail. ([[sources/calm-fcvm-2018]])
 
 ### RYR2 Beyond CPVT
 - **HCM arrhythmogenesis:** RyR2 hyperphosphorylation at CaMKII-sensitive sites (secondary to Ca²⁺ overload from sarcomere mutations) → increased RyR2 opening probability → spontaneous SR Ca²⁺ release → EADs/DADs → ventricular arrhythmia. Confirmed in human HCM specimens and mouse models. ([[sources/HCM-VA-FCVMed-2022]], rating: high)
@@ -97,10 +102,10 @@ CaM binds RyR2 with nanomolar affinity in both the apo and holo (Ca²⁺-loaded)
 ## Connections
 - Related to [[entities/CPVT]]
 - Related to [[entities/CASQ2]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[concepts/Bidirectional-Ventricular-Tachycardia]]
 - Related to [[concepts/CRISPR-Cas9-in-Channelopathies]]
-- Related to [[concepts/Calcium-Homeostasis-in-HCM]]
+- Related to [[concepts/HCM-Mechanism]]
 - Related to [[concepts/Early-Onset-Atrial-Fibrillation]]
 - Related to [[entities/Idiopathic-Ventricular-Fibrillation]]
 - Related to [[entities/HCM]]
@@ -126,4 +131,5 @@ CaM binds RyR2 with nanomolar affinity in both the apo and holo (Ca²⁺-loaded)
 - [[sources/eoaf-jama-2021]]
 - [[sources/flecainide-af-europace-2011]]
 - [[sources/gene-therapy-arrhythmia-2025]]
-- [[sources/CALM-FCVM-2018]]
+- [[sources/calm-fcvm-2018]]
+- [[sources/cpvt-exome-circep-2017]]

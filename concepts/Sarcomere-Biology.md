@@ -48,7 +48,7 @@ The cardiac sarcomere is the basic contractile unit of the cardiomyocyte, compri
 - Related to [[entities/DCM]]
 - Related to [[concepts/Haploinsufficiency]]
 - Related to [[concepts/AAV-Gene-Delivery]]
-- Related to [[concepts/Ion-Channel-Remodeling-in-HCM]]
+- Related to [[concepts/HCM-Mechanism]]
 
 ## Sources
 - [[sources/mybpc3-gene-2015]]

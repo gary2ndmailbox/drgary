@@ -238,8 +238,8 @@ Action potential; arrhythmia; heart; ion channels; remodeling
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Action-Potential]] — comprehensive mechanistic basis of all 5 phases; human-specific channel details
 - [[concepts/Torsades-de-Pointes]] — EAD mechanism; sex hormone modulation; drug-induced IKr block
-- [[concepts/Ion-Channel-Mutations]] — complete table of channelopathy genes and ionic mechanisms (Table 1)
-- [[concepts/Ion-Channel-Remodeling-in-HCM]] — INaLate upregulation pre-structural change; ranolazine reversal
+- [[concepts/Channelopathies]] — complete table of channelopathy genes and ionic mechanisms (Table 1)
+- [[concepts/HCM-Mechanism]] — INaLate upregulation pre-structural change; ranolazine reversal
 - [[concepts/Cardiac-Repolarization]] — repolarization reserve concept; IKr/IKs interplay; transmural heterogeneity
 - [[concepts/Electrical-Remodeling]] — AF/HF/HCM/MI-specific remodeling tables (Table 2)
 - [[concepts/iPSC-Derived-Cardiomyocytes]] — HiPSC limitations (immature phenotype, low IK1); engineered heart tissue progress

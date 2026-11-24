@@ -15,6 +15,8 @@ Sudden cardiac death (SCD) is an unexpected death due to a cardiovascular event 
 - **Out-of-hospital cardiac arrest (OHCA) survival: ~10% overall** (6% when arrest occurs at home; best outcomes from witnessed arrest + bystander CPR + AED + shockable initial rhythm). In-hospital cardiac arrest survival to discharge: ~24%. ([[sources/va-scd-aha-2017]], rating: very high)
 - At least **25% of SCD cases are the first symptomatic cardiac event** ([[sources/va-scd-aha-2017]]); up to half of SCD cases represent the first clinical manifestation of underlying heart disease. ([[sources/channelopathies-jaha-2025]])
 - **Age-dependent etiology:** In younger individuals, primary electrical disorders, cardiomyopathies, myocarditis, and coronary anomalies predominate. From the fourth decade onward, coronary artery disease (especially acute coronary syndrome) accounts for ~50% of cases. In older populations, chronic structural diseases dominate. ([[sources/channelopathies-jaha-2025]])
+- **SCD in 1–35-year-olds occurs at 1.3–3.2 per 100,000 person-years** (US, Danish and Dutch studies). A 3-year prospective Australian/New Zealand study found male predominance and death predominantly during sleep (38%) or at rest (27%); autopsy showed a **structurally normal heart in 40%**, coronary disease in 24% and inherited cardiomyopathy in 16% — the inverse of the adult pattern. ([[sources/inherited-arrhythmias-nrdp-2020]], rating: very high)
+- **About 10% of infants dying suddenly in the first year carry LQTS-causing variants**, and a prolonged neonatal QT predicts sudden death. Without genetic testing these deaths are labelled SIDS, which supports neonatal ECG screening and cautions against assuming recurrent infant deaths are infanticide. ([[sources/inherited-arrhythmias-nrdp-2020]])
 - **Channelopathies account for >50% of SCD in individuals aged <50 years**, making them a critical target for prevention in young patients. ([[sources/channelopathies-jaha-2025]])
 - Risk factors for SCD include hypertension, diabetes, dyslipidemia, obesity, and family history of SCD. ([[sources/channelopathies-jaha-2025]])
 - The primary arrhythmic mechanism in channelopathy-related SCD is ventricular fibrillation (VF), often initiated by torsades de pointes (LQTS), bidirectional VT (CPVT), or short-coupled PVCs (IVF/ERS). ([[sources/channelopathies-jaha-2025]])
@@ -57,10 +59,9 @@ Sudden cardiac death (SCD) is an unexpected death due to a cardiovascular event 
 
 ## Connections
 - Related to [[entities/HCM]]
-- Related to [[concepts/Ion-Channel-Remodeling-in-HCM]]
-- Related to [[concepts/Calcium-Homeostasis-in-HCM]]
+- Related to [[concepts/HCM-Mechanism]]
 - Related to [[concepts/HCM-Risk-SCD]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[concepts/Torsades-de-Pointes]]
 - Related to [[entities/Long-QT-Syndrome]]
 - Related to [[entities/Brugada-Syndrome]]
@@ -75,20 +76,6 @@ Sudden cardiac death (SCD) is an unexpected death due to a cardiovascular event 
 - Related to [[entities/PLN]]
 - Related to [[entities/LMNA]]
 - Related to [[entities/FLNC]]
-- Related to [[entities/HCM]]
-- Related to [[concepts/Ion-Channel-Remodeling-in-HCM]]
-- Related to [[concepts/Calcium-Homeostasis-in-HCM]]
-- Related to [[concepts/HCM-Risk-SCD]]
-- Related to [[concepts/Ion-Channel-Mutations]]
-- Related to [[concepts/Torsades-de-Pointes]]
-- Related to [[entities/Long-QT-Syndrome]]
-- Related to [[entities/Brugada-Syndrome]]
-- Related to [[entities/CPVT]]
-- Related to [[entities/Idiopathic-Ventricular-Fibrillation]]
-- Related to [[entities/Early-Repolarization-Syndrome]]
-- Related to [[concepts/Electrical-Storm]]
-- Related to [[entities/Andersen-Tawil-Syndrome]]
-- Related to [[concepts/VA-Risk-Stratification-DCM]]
 - Related to [[concepts/Circadian-Rhythm-Cardiac-Electrophysiology]] — circadian modulation of trigger-substrate SCA risk; loss of morning peak; aging effects
 - Related to [[entities/Obesity]] — most common non-ischaemic SCA cause; epicardial fat mechanisms
 - Related to [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]] — EAT → fibro-fatty infiltration → VT/SCD substrate
@@ -102,4 +89,5 @@ Sudden cardiac death (SCD) is an unexpected death due to a cardiovascular event 
 - [[sources/channelopathies-jaha-2025]]
 - [[sources/circadian-scd-jmcc-2025]]
 - [[sources/esc-cmp-2023]]
+- [[sources/inherited-arrhythmias-nrdp-2020]]
 - [[sources/obesity-cv-aha-2021]]
