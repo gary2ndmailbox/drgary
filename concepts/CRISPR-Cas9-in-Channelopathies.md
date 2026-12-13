@@ -2,7 +2,8 @@
 dg-publish: true
 title: "CRISPR-Cas9 in Channelopathies"
 tags: [gene-therapy, channelopathies, precision-medicine, genetics, gene-editing]
-last_updated: 2026-10-15
+last_updated: 2026-11-28
+summary: "CRISPR/Cas9 (Clustered Regularly Interspaced Short Palindromic Repeats and associated protein 9) is a gene-editing technology that uses a guide RNA to direct Cas9 endonuclease to a precise genomic location..."
 ---
 
 # CRISPR-Cas9 in Channelopathies
@@ -26,7 +27,7 @@ CRISPR/Cas9 (Clustered Regularly Interspaced Short Palindromic Repeats and assoc
   - *PRKAG2 cardiac syndrome:* AAV9-CRISPR/Cas9-sgRNA single postnatal injection restored cardiac function in mice; CRISPR correction in iPSC-CMs normalised arrhythmic behaviour — paradigm case for gene editing over standard ablation. ([[sources/gene-editing-cv-tcm-2025]]; see [[entities/PRKAG2-Cardiac-Syndrome]])
 - **Mosaicism threshold:** In in vivo cardiac gene editing, >70% phenotypic correction is required to achieve restoration of cardiac function in mouse models. Heterogeneous editing (regions of corrected and uncorrected myocardium) carries risks of arrhythmia from electrophysiological heterogeneity, compensatory fibrosis, and neoantigen immunogenicity. ([[sources/gene-editing-cv-tcm-2025]])
 - **Risk-benefit framework:** Gene editing is clinically appropriate when existing standard therapy is insufficient for the disease burden (e.g., PRKAG2 syndrome, HoFH, TTR amyloidosis, CPVT) and inappropriate when effective alternatives exist (e.g., isolated WPW — ablation 90–95% success). See [[concepts/Gene-Editing-Risk-Benefit-Framework]]. ([[sources/gene-editing-cv-tcm-2025]])
-- **First in-human CRISPR-Cas9 in ATTR-CM — Phase 1 clinical translation (Fontana et al. NEJM 2024):** Nexiguran ziclumeran (nex-z/NTLA-2001) uses a hepatotropic LNP (not AAV) to deliver single-guide RNA + Cas9 mRNA to hepatocytes, permanently knocking out the TTR gene via NHEJ in 36 patients with ATTR-CM. Mean serum TTR reduction −89% at 28 days, −90% at 12 months, sustained through 24 months — demonstrating that LNP-delivered CRISPR can achieve durable, deep in vivo gene knockout in humans with a single infusion. LNP delivery has distinct practical advantages over AAV: no pre-existing immunity exclusion, no viral genome, rapid clearance. The permanent nature of the edit distinguishes nex-z from RNAi (vutrisiran/patisiran), which require repeat dosing. **MAGNITUDE Phase 3 trial paused Oct 2025 due to rare severe hepatotoxicity, including one death from liver failure** — a signal not anticipated from Phase 1 data. See [[entities/Nexiguran-Ziclumeran]]. ([[sources/nexz-crispr-attrcm-nejm-2024]] — high; [[sources/gene-editing-acc-2026]] — very high)
+- **First in-human CRISPR-Cas9 in ATTR-CM — Phase 1 clinical translation (Fontana et al. NEJM 2024):** Nexiguran ziclumeran (nex-z/NTLA-2001) uses a hepatotropic LNP (not AAV) to deliver single-guide RNA + Cas9 mRNA to hepatocytes, permanently knocking out the TTR gene via NHEJ in 36 patients with ATTR-CM. Mean serum TTR reduction −89% at 28 days, −90% at 12 months, sustained through 24 months — demonstrating that LNP-delivered CRISPR can achieve durable, deep in vivo gene knockout in humans with a single infusion. LNP delivery has distinct practical advantages over AAV: no pre-existing immunity exclusion, no viral genome, rapid clearance. The permanent nature of the edit distinguishes nex-z from RNAi (vutrisiran/patisiran), which require repeat dosing. **MAGNITUDE Phase 3 trial paused Oct 2025 due to rare severe hepatotoxicity, including a death** — a signal not anticipated from Phase 1 data. See [[entities/Nexiguran-Ziclumeran]]. ([[sources/nexz-crispr-attrcm-nejm-2024]] — high; [[sources/gene-editing-acc-2026]] — very high)
 - **2026 ACC statement — GET delivery platform framework:** The ACC 2026 scientific statement codifies the strategic rule: LNP for hepatic targets (ATTR-CM, lipid disorders), AAV for cardiac targets. Only disorders where pathogenic protein is hepatically produced are tractable with current LNP-GET; LNP has advantages of re-dosability and lower immunogenicity vs. AAV. LNP modifications are in development to target non-liver tissues. ([[sources/gene-editing-acc-2026]] — very high)
 - **DMD clinical fatality — AAV-CRISPR innate immune response:** A 27-year-old patient with advanced DMD died 8 days after AAV-based CRISPR epigenome editing therapy due to innate immune response to the AAV vector, aggravated by baseline poor health. The first two boys treated with AAV-CRISPR-Cas12 in clinical trial showed minimal evidence of long-term dystrophin rescue. These results highlight the challenge of AAV-based GET for myocardial/vascular diseases and support development of non-viral delivery methods. ([[sources/gene-editing-acc-2026]] — very high)
 - **Lipid disorder GET — PCSK9/ANGPTL3/LPA targets (clinical trials):** PCSK9 base editing (VERVE-102/Heart-2, GalNAc-LNP; NEJM 2026; n=35): highest dose 1.0 mg/kg → mean PCSK9 −88%, LDL-C −62% (absolute −78 mg/dL), stable to ≥18 months; no thrombocytopenia; no DLTs; ANGPTL3 editing (CTX310, CRISPR Therapeutics): LDL-C −49% + TG −55% at highest dose; LPA gene editing (CTX320/VERVE-301) in development; APOC3 base editing for familial chylomicronemia initiated. All use LNP/GalNAc delivery targeting hepatocytes. See [[concepts/Lipid-Gene-Therapy]]. ([[sources/verve102-pcsk9-nejm-2026]] — high; [[sources/gene-editing-acc-2026]] — very high)
@@ -39,8 +40,9 @@ CRISPR/Cas9 (Clustered Regularly Interspaced Short Palindromic Repeats and assoc
 - **MAGNITUDE Phase 3 hepatotoxicity — Phase 1 did not predict Phase 3 signal:** Nexiguran ziclumeran Phase 1 (n=36) showed manageable safety (5 infusion reactions, 2 transient AST elevations). The MAGNITUDE Phase 3 pause in Oct 2025 for severe hepatotoxicity including one death demonstrates that Phase 1 safety data may be insufficient to predict rare serious events in larger populations — with implications for how all cardiovascular GET trials are designed and monitored. ([[sources/gene-editing-acc-2026]] — very high)
 
 ## Connections
+- Part of [[concepts/Gene-Therapy-in-Arrhythmia]] — the parent overview
 - Related to [[concepts/iPSC-Derived-Cardiomyocytes]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[concepts/Gene-Editing-Risk-Benefit-Framework]]
 - Related to [[concepts/AAV-Gene-Delivery]]
 - Related to [[entities/CPVT]]
@@ -59,5 +61,5 @@ CRISPR/Cas9 (Clustered Regularly Interspaced Short Palindromic Repeats and assoc
 - [[sources/gene-editing-cv-tcm-2025]]
 - [[sources/gene-therapy-arrhythmia-2025]]
 - [[sources/nexz-crispr-attrcm-nejm-2024]]
-- [[sources/verve102-pcsk9-nejm-2026]] — VERVE-102 Heart-2 Phase 1 NEJM 2026; GalNAc-LNP adenine base editing of PCSK9; full safety and dose-response data
-- [[sources/CRISPR-Cas9-NEJM-2025]] — CTX310 Phase 1 primary report: CRISPR-Cas9 editing of ANGPTL3, −48.9% LDL-C / −55.2% TG at 0.8 mg/kg
+- [[sources/verve102-pcsk9-nejm-2026]]
+- [[sources/CRISPR-Cas9-NEJM-2025]]

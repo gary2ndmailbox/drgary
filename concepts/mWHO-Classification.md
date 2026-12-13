@@ -45,6 +45,23 @@ The modified WHO (mWHO) classification is the primary prospectively validated ri
 - IVF: contraindicated in mWHO IV; high risk in mWHO III (natural cycle IVF preferred to avoid superovulation thrombotic risk)
 - **Surveillance intensity:** Class I/II — two or three visits per pregnancy; Class III — monthly; Class IV — individualised intensive with specialist teams
 
+### What the Classification Cannot See: Genotype
+
+- **mWHO takes no genetic input.** It classifies the phenotype in front of it, so a woman who carries a pathogenic cardiomyopathy variant with a normal ejection fraction and no arrhythmia is scored exactly as a woman with no disease — even when the variant predicts the phenotype with 90–95% certainty by age 60 ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium).
+- The same is true of CARPREG II. Neither tool incorporates gene-specific risk, which is why both are now being used alongside, rather than instead of, a genotype-informed preconception assessment.
+- Where the classification does bite is through ejection fraction, and the boundaries are the ones that matter clinically:
+
+| Phenotype | mWHO class | Threshold |
+|---|---|---|
+| DCM | III | LVEF 30–45% — pregnancy discouraged, intensive specialist monitoring |
+| DCM | IV | LVEF <30% or NYHA III–IV — pregnancy contraindicated |
+| HCM | II–III | Assign by symptoms and gradient; LVOTO >100 mmHg concentrates risk |
+| ACM | II–III | Neither mWHO nor CARPREG II captures the postpartum arrhythmic window |
+| PPCM | IV | Any residual LV impairment, even mild |
+| GP/PN | Not assigned | No class exists; management is individualised on phenotype |
+
+- **The practical consequence for genotype-positive women with normal function:** they are formally low-risk (class I or II) and clinically unclassifiable, which is the argument for the Pregnancy Heart Team rather than the score.
+
 ### Predictors of Adverse Cardiac Events in Pregnancy
 - NT-proBNP >128 pg/mL at 20 weeks gestation → independent predictor of later cardiac events [[sources/cv-pregnancy-esc-2018]]
 - CARPREG II score integrates: prior cardiac event/arrhythmia, NYHA II–IV or cyanosis, mechanical valve, ventricular dysfunction, high-risk lesion, emergent CS, late pregnancy visit
@@ -55,15 +72,19 @@ The modified WHO (mWHO) classification is the primary prospectively validated ri
 - mWHO classification does not account for the severity of PAH therapy; patients on combination oral PAH therapy may have better outcomes than historically reported 16–30% mortality rates with targeted therapy
 - The mWHO II–III category boundary is not sharply defined and inter-observer variation exists in categorising mild-moderate lesions
 - Validated primarily in European/high-income country populations; applicability to diverse global populations and lower-resource settings uncertain [[sources/cv-pregnancy-aha-2020]]
+- **Genotype is not an input, and the gap is widest exactly where the stakes are highest.** Two women with the same normal ejection fraction and no arrhythmia history score identically, though one carries an *LMNA* variant with 90–95% penetrance by age 60 and the other no variant at all. No genotype-inclusive score has been proposed; the alternative on offer is individualised Pregnancy Heart Team assessment. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
+- **The LVEF 30–45% band is assigned to more than one class in the source guidelines.** The ROPAC/ESC schema lists "mild-moderate systemic ventricular dysfunction (EF 30–45%)" under class II–III and "moderate systemic ventricular dysfunction (EF 30–45%)" under class III, while dedicated DCM counselling places LVEF 30–45% in class III outright. The same ejection fraction therefore yields a different class depending on which table is consulted — a distinction that changes whether pregnancy is "discouraged" or merely "higher risk." ([[sources/cmp-pregnancy-jaccadv-2026]])
 
 ## Connections
 - Related to [[concepts/Cardio-Obstetrics]] — mWHO is the central tool of the pregnancy heart team
 - Related to [[entities/Peripartum-Cardiomyopathy]] — prior PPCM with any residual LV dysfunction = mWHO IV
 - Related to [[concepts/Hypertensive-Disorders-of-Pregnancy]] — pre-eclampsia and gestational HTN influence subsequent mWHO assessment
-- Related to [[concepts/pulmonary-hypertension]] — PAH is the prototypical mWHO IV condition
+- Related to [[concepts/Pulmonary-Hypertension]] — PAH is the prototypical mWHO IV condition
 - Related to [[concepts/Eisenmenger-Syndrome]] — mWHO IV (severe PH with right-to-left shunt)
 - Related to [[concepts/Fontan-Circulation]] — mWHO III (uncomplicated) or IV (complicated)
+- Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — the genotype-blindness problem in full
 
 ## Sources
 - [[sources/cv-pregnancy-esc-2018]]
 - [[sources/cv-pregnancy-aha-2020]]
+- [[sources/cmp-pregnancy-jaccadv-2026]]

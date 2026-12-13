@@ -5,7 +5,7 @@ date_ingested: 2026-05-30
 source_type: review article
 Citation: "Ikeda T. Right Bundle Branch Block: Current Considerations. Curr Cardiol Rev. 2021;17(1):24-30."
 DOI: "https://doi.org/10.2174/1573403X16666200708111553"
-tags: [right-bundle-branch-block, ECG-criteria, ventricular-conduction-delay, Brugada-syndrome, bifascicular-block]
+tags: [right-bundle-branch-block, ecg-criteria, ventricular-conduction-delay, brugada-syndrome, bifascicular-block]
 rating: medium
 raw_path: raw/RBBB-CCR-2021.md
 ---

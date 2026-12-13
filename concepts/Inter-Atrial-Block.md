@@ -48,6 +48,7 @@ The 2025 ESC/HFA AtCM P-wave scoring system builds directly on the AHA 2009 ECG 
 - **P-wave measurement reliability:** P-wave amplitude may be low; amplified 12-lead ECG (threshold ≥150 ms) is more sensitive than standard ECG (≥120 ms) but is not universally available. AF itself distorts P-wave analysis. ([[sources/atrial-cmp-esc-2025]])
 
 ## Connections
+- Part of [[concepts/ECG-Conduction-Disturbances]] — the parent overview
 - Related to [[concepts/Atrial-Cardiomyopathy]]
 - Related to [[concepts/Atrial-Failure]]
 - Related to [[concepts/Left-Atrial-Strain]]

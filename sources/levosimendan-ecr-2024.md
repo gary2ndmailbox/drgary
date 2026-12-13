@@ -130,9 +130,9 @@ Cardiogenic shock, levosimendan, calcium sensitiser, KATP channel, inotrope, mec
 
 ## Key Concepts Mentioned
 - [[entities/Levosimendan]] — primary subject; comprehensive mechanistic and clinical update
-- [[concepts/Vasoactive-Agents-in-CS]] — comparative framework; inotrope comparison table
+- [[concepts/Cardiogenic-Shock]] — comparative framework; inotrope comparison table
 - [[concepts/Cardiogenic-Shock]] — CS definition, pathophysiology, SCAI classification
-- [[concepts/SCAI-Shock-Classification]] — A–E staging referenced throughout
+- [[concepts/Cardiogenic-Shock]] — A–E staging referenced throughout
 - [[concepts/Right-Ventricular-Failure]] — RV haemodynamic effects and pre-LVAD context
 - [[concepts/ECPELLA]] — VA-ECMO weaning evidence
 

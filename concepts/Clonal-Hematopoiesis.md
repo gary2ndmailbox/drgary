@@ -3,6 +3,7 @@ dg-publish: true
 title: "Clonal Hematopoiesis"
 tags: [clonal-hematopoiesis, cardiovascular-risk, inflammation, atherosclerosis, cardio-oncology]
 last_updated: 2026-05-02
+aliases: ["CHIP", "CH"]
 ---
 
 # Clonal Hematopoiesis

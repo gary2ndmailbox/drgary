@@ -121,10 +121,8 @@ Note: Benchmark Registry complication rates substantially lower than later syste
 - **JCS vs ESC vs ACC guideline discordance**: JCS retains Class IIa for refractory post-reperfusion ischemia; ESC Class III; ACC 2025 does not recommend routine IABP — no RCT in mechanical MI complications exists
 
 ## Connections
-- Related to [[concepts/Temporary-Mechanical-Circulatory-Support]]
 - Related to [[concepts/Cardiogenic-Shock]]
 - Related to [[concepts/ECPELLA]]
-- Related to [[concepts/SCAI-Shock-Classification]]
 
 ## Sources
 - [[sources/iabp-ajc-2006]]

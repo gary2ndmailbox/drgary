@@ -131,8 +131,8 @@ Cardiogenic shock, mechanical circulatory support, hemodynamic phenotypes, vasoa
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiogenic-Shock]] — central subject; hemodynamic phenotypes, CS spiral, epidemiology, management
-- [[concepts/Temporary-Mechanical-Circulatory-Support]] — IABP, Impella, VA-ECMO, CentriMag, Impella RP, durable MCS, bridge-to-bridge
-- [[concepts/SCAI-Shock-Classification]] — staging system that subsequently formalized the phenotype categories introduced in this statement
+- [[concepts/Cardiogenic-Shock]] — IABP, Impella, VA-ECMO, CentriMag, Impella RP, durable MCS, bridge-to-bridge
+- [[concepts/Cardiogenic-Shock]] — staging system that subsequently formalized the phenotype categories introduced in this statement
 
 ## Key Entities Mentioned
 - SHOCK trial — landmark revascularization RCT; historical foundation

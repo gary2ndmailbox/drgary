@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 title: "ACHD Anatomic–Physiologic (AP) Classification"
-tags: [congenital-heart-disease, risk-stratification, guideline]
+tags: [congenital-heart-disease, risk-stratification, guidelines]
 last_updated: 2026-05-26
 ---
 
@@ -59,7 +59,7 @@ An intracardiac shunt is hemodynamically significant if: evidence of **chamber e
 - Related to [[concepts/Tetralogy-of-Fallot]]
 - Related to [[concepts/Fontan-Circulation]]
 - Related to [[concepts/Eisenmenger-Syndrome]]
-- Related to [[concepts/pulmonary-hypertension]] — PAH staging within AP class
+- Related to [[concepts/Pulmonary-Hypertension]] — PAH staging within AP class
 - Related to [[concepts/Atrial-Septal-Defect]] — most common CHD diagnosed in adulthood; secundum ASD = Class I Simple; ASD + PAH can reach Stage C–D
 
 ## Sources

@@ -280,12 +280,8 @@ Three urgency tiers:
 - [[concepts/Venous-Thromboembolism-Anticoagulation]] — cross-indication NOAC dosing
 
 ## Key Entities Mentioned
-- [[entities/Dabigatran]] — direct thrombin inhibitor; 80% renal; idarucizumab reversal
-- [[entities/Apixaban]] — FXa inhibitor; 27% renal; lowest renal dependence
-- [[entities/Rivaroxaban]] — FXa inhibitor; 35% renal; CYP3A4+P-gp substrate; food interaction
-- [[entities/Edoxaban]] — FXa inhibitor; 50% renal; reduced efficacy at high CrCl
-- [[entities/Idarucizumab]] — dabigatran-specific reversal agent (antibody fragment)
-- [[entities/Andexanet-Alfa]] — FXa inhibitor reversal agent (recombinant FXa analogue)
+- [[concepts/NOAC-AF-Management]] — dabigatran (direct thrombin inhibitor; 80% renal); apixaban (27% renal, lowest renal dependence); rivaroxaban (35% renal; CYP3A4 + P-gp substrate; food interaction); edoxaban (50% renal; reduced efficacy at high CrCl)
+- [[concepts/NOAC-AF-Management]] — reversal agents: idarucizumab (dabigatran-specific antibody fragment) and andexanet alfa (recombinant FXa analogue)
 
 ## Wiki Pages Updated
 - wiki/sources/noac-ehra-2018.md — created (this file)

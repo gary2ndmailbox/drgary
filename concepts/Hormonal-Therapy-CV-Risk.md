@@ -122,10 +122,10 @@ Hormonal therapies for hormone-dependent cancers — endocrine therapy for breas
 - Related to [[concepts/Torsades-de-Pointes]]
 - Related to [[concepts/HFA-ICOS-Risk-Stratification]]
 - Related to [[concepts/ASCVD-Risk-Assessment]]
-- Related to [[concepts/Dyslipidemia-Management]]
+- Related to [[concepts/Dyslipidemia]]
 - Related to [[entities/Heart-Failure]]
 - Related to [[entities/Atrial-Fibrillation]]
-- Related to [[concepts/pulmonary-hypertension]]
+- Related to [[concepts/Pulmonary-Hypertension]]
 - Related to [[sources/Hormonal-Rx-AHA-2021]]
 - Related to [[sources/Cardio-Oncology-ESC-2022]]
 

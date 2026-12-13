@@ -96,12 +96,12 @@ Transcatheter aortic-valve implantation, cerebral embolic protection, Sentinel d
 - [[concepts/Cerebral-Embolic-Protection-TAVI]] — primary subject of this trial
 - [[concepts/TAVI]] — the procedure in which CEP was tested
 - [[concepts/Aortic-Stenosis]] — primary indication
-- [[concepts/Stroke-Prevention]] — clinical goal of CEP
+- [[entities/Ischemic-Stroke|Stroke Prevention]] — clinical goal of CEP
 
 ## Key Entities Mentioned
-- [[entities/Boston-Scientific]] — manufacturer of Sentinel CEP device (provided devices; no design/conduct role)
-- [[entities/British-Heart-Foundation]] — primary funder
-- [[entities/Sentinel-CEP-Device]] — the specific device tested
+- Boston Scientific — manufacturer of Sentinel CEP device (provided devices; no design/conduct role)
+- British Heart Foundation — primary funder
+- [[concepts/Cerebral-Embolic-Protection-TAVI]] — the Sentinel CEP device tested
 
 ## Wiki Pages Updated
 - Created: `wiki/sources/cep-tavi-bhfprotecttavi-nejm-2025.md`

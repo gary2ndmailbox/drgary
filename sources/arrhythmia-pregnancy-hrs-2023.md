@@ -216,7 +216,7 @@ Antiarrhythmic; Atrial fibrillation; Bradyarrhythmia; Fetal arrhythmia; Inherite
 - [[concepts/Torsades-de-Pointes]] — LQTS-triggered TdP in pregnancy
 - [[concepts/Vasovagal-Syncope]] — most common syncope type in pregnancy
 - [[concepts/Inappropriate-Sinus-Tachycardia]] — IST in pregnancy (8% triggered by pregnancy)
-- [[concepts/Tachycardia-Induced-Cardiomyopathy]] — from sustained focal AT in pregnancy
+- [[concepts/Arrhythmia-Induced-Cardiomyopathy]] — from sustained focal AT in pregnancy
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — for IAS in pregnancy (post-partum)
 - [[concepts/Sudden-Cardiac-Death]] — IAS-related SCD risk
 

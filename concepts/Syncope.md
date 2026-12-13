@@ -2,7 +2,8 @@
 dg-publish: true
 title: "Syncope"
 tags: [syncope, risk-stratification, cardiac-syncope, transient-loss-of-consciousness, guidelines]
-last_updated: 2026-08-10
+last_updated: 2026-10-15
+aliases: ["Fainting", "Loss of Consciousness"]
 ---
 
 # Syncope
@@ -82,8 +83,8 @@ last_updated: 2026-08-10
 | CT/MRI cardiac | IIb B-NR | If structural abnormality suspected |
 | Routine cardiac imaging | III No Benefit | |
 | Exercise stress testing | IIa C-LD | Exertional syncope |
-| External cardiac monitors | IIa B-NR | Holter/loop recorder/patch/MCOT; frequency-based selection |
-| Implantable cardiac monitor (ICM) | IIa B-R | Recurrent infrequent unexplained syncope; 55% diagnostic yield vs 19% conventional |
+| External cardiac monitors | IIa B-NR | Holter/loop recorder/patch/MCOT; frequency-based selection. **Diagnosis only — ASPIRED shows 14-day monitoring does not reduce syncope at 1 year (IRR 0.89, NS)** |
+| Implantable cardiac monitor (ICM) | IIa B-R | Recurrent infrequent unexplained syncope; 55% diagnostic yield vs 19% conventional. **Yield advantage is not an outcome advantage — see ASPIRED** |
 | In-hospital telemetry | I B-NR | Hospitalized patients with suspected cardiac etiology |
 | EPS | IIa B-NR | Suspected arrhythmic etiology + structural/conduction disease |
 | EPS (normal ECG, normal structure) | III No Benefit | Low diagnostic yield (2.6%) |
@@ -103,6 +104,14 @@ last_updated: 2026-08-10
 - Current devices (Abbott, Biotronik, Boston Scientific, Medtronic) offer battery life up to 4 years — enabling detection of less-frequent events. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
 - Remote monitoring and automatic arrhythmia detection
 - ESC 2018 recommends earlier ILR use for unexplained syncope and unexplained falls (vs ACC/AHA/HRS 2017 more conservative approach). [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+
+**Diagnostic yield ≠ patient benefit — ASPIRED (NEJM 2026)** [[sources/Syncope-ASPIRED-NEJM-2026]] (rating: very high):
+- **The first randomized test of whether early ambulatory monitoring improves outcomes, and it is null.** 2,234 patients at 45 UK emergency departments with syncope unexplained after ED assessment were randomized to 14-day ambulatory ECG monitoring (BodyGuardian Mini) or site-standard care. Patient-reported syncope episodes at 1 year: **1.37 vs 1.58; IRR 0.89 (95% CI 0.68–1.18); P=0.42**; syncope recurrence was identical (27.9% vs 28.6%)
+- **Monitoring did exactly what it is designed to do, and it did not help:** clinically significant arrhythmia detected in **22.0% vs 9.0% (OR 2.95; 2.28–3.81)**, with time to detection **22 vs 54.5 days (HR 0.35; 0.28–0.44)**; antiarrhythmic initiation 10.8% vs 7.3% and pacemaker implantation 6.8% vs 4.6%. Roughly **seven patients monitored to detect one significant arrhythmia**
+- **ILR placement was unchanged (7.5% vs 7.6%)** — a non-diagnostic patch did not reduce the eventual need for an implantable monitor, which qualifies the "55% vs 19% diagnostic yield" argument above: that yield advantage did not alter how often an ILR was implanted
+- **Mortality was halved: 1.5% (16/1095) vs 2.9% (31/1085); OR 0.50 (0.27–0.93)** — but this is a **secondary outcome with no multiplicity adjustment**, and the trial states its secondary confidence intervals should not be used to infer treatment effects. Hypothesis-generating only
+- **Adverse events 49 vs 8**, almost all minor skin irritation — monitoring harms the group that receives it, even when events are trivial
+- Monitoring must therefore be justified on **diagnostic** grounds (it finds treatable arrhythmias faster and more often), not on an assumed reduction in syncope. Whether the mortality signal is real is unresolved
 
 ### Cause-Specific Management: Cardiac Conditions
 - **Bradycardia** (Class I, C-EO): GDMT per device guidelines; permanent pacemaker reasonable for unexplained syncope + chronic bifascicular block when other causes excluded. Cardiac pacing is the most effective therapy for symptomatic bradycardia, particularly in older patients; meta-analysis of pacing RCTs in recurrent reflex syncope with documented bradycardia shows >50% reduction in syncope recurrence. Continued presyncope/syncope despite pacing = clinically significant hypotension independent of bradycardia. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
@@ -130,10 +139,20 @@ last_updated: 2026-08-10
 ### Uncommon Conditions Associated with Syncope
 - Subclavian steal syndrome, pulmonary hypertension, pacemaker syndrome, cardiac tamponade, aortic dissection — uncommon but important structural causes requiring targeted investigation
 
+### Hospital Authority protocol — assessment and vasovagal management
+
+- **History structured as the 3Ps before the event** — provokers (activity), posture, prodrome — then the event itself including any witness account, then recovery (autonomic symptoms, confusion, drowsiness).
+- **Short-term high-risk criteria** prompting admission or intensive evaluation: syncope while supine or on exertion; palpitations at the time; chest pain, breathlessness, abdominal pain or headache; ECG showing acute ischaemia, VT, AF, sinus bradycardia <50, BBB or IVCD ≥120 ms, LVH, Q waves, pre-excitation, long or short QT, Brugada pattern or ARVC features; and important comorbidity including acute GI bleeding, severe anaemia, electrolyte disturbance, or unexplained SBP <90 mmHg.
+- **Vasovagal management:** hydration ± salt; trigger avoidance; isometric counter-manoeuvres at the prodrome; reduce hypotensive drugs targeting SBP 140 mmHg (class IIa); fludrocortisone 50–300 µg; midodrine 2.5 mg BD to 15 mg TDS; dual-chamber pacing in selected cases (IIa/IIb). ([[sources/Handbook-HA-2024]], rating: high)
+
 ## Contradictions / Open Questions
+
+- **The 140 mmHg systolic target for cutting hypotensive drugs in vasovagal syncope is uncited and sits above every goal on the wiki's hypertension pages.** It is a floor set to prevent recurrence rather than a target to treat towards, but nothing on this page says what to do when the same patient also has hypertension — where the guidance is to treat below 130, and the advice here is to accept 140. ([[sources/Handbook-HA-2024]], rating: high)
 - Risk scores from multiple studies fail to outperform clinical judgment — reason unclear; possibly reflects the heterogeneity of syncope populations and composite endpoint issues [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
 - **ESC 2018 vs ACC/AHA/HRS 2017 discordance:** ESC strongly recommends syncope units and earlier ILR use for unexplained syncope/falls; ACC/AHA/HRS does not. This may reflect European vs North American practice divergence rather than evidence-based superiority. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
 - Optimal threshold for ICM implantation vs continued external monitoring is not defined; cost varies substantially by setting
+- **Does better arrhythmia detection actually help the patient?** ASPIRED (NEJM 2026; n=2,234) is the first randomized answer and it is negative: 14-day ambulatory monitoring at the index ED visit **tripled detection** of clinically significant arrhythmia (22.0% vs 9.0%) and **halved the time to detection** (22 vs 54.5 days), increased antiarrhythmic and pacemaker therapy, and yet produced **no reduction in patient-reported syncope** (1.37 vs 1.58; IRR 0.89, NS) and identical recurrence (27.9% vs 28.6%). Every other argument on this page for monitoring — diagnostic yield, cost per diagnosis, earlier ILR use — is a **surrogate**, and this trial is the first test of whether the surrogate delivers. It does not, at 1 year. **Countervailing signal:** all-cause mortality was halved (1.5% vs 2.9%; OR 0.50; 0.27–0.93), a secondary outcome unadjusted for multiplicity. Whether detection helps on a mortality axis but not a symptom axis is now the central open question in syncope monitoring ([[sources/Syncope-ASPIRED-NEJM-2026]] — very high)
+- **Why might detection not reduce syncope?** Three possibilities the trial does not resolve: (1) much detected arrhythmia is **not** the cause of the syncope — non-sustained VT was detected 8× more often (10.0% vs 1.2%) yet is frequently incidental; (2) treating the arrhythmia may not abolish symptoms if a reflex or orthostatic mechanism coexists, which is common in older patients with mixed mechanisms; (3) the trial population had **lower recurrence than assumed** (~28% vs the 42.5% used for powering), so a modest true effect could have been missed ([[sources/Syncope-ASPIRED-NEJM-2026]] — very high)
 - Role of structured syncope management units in North American healthcare systems: promising diagnostic yield reduction in European data but not studied in NA healthcare context
 - ICD vs observation for unexplained syncope in non-ischemic CMP is debated (tension with DANISH trial showing no all-cause mortality benefit for primary prevention in NICM) — see [[concepts/ICD]]
 - Cardiac syncope in Brugada with reflex features: distinguishing arrhythmic vs vasovagal mechanism can be challenging; overlap not fully characterized
@@ -157,3 +176,5 @@ last_updated: 2026-08-10
 ## Sources
 - [[sources/syncope-aha-acc-hrs-2017]]
 - [[sources/Syncope-Kenny-NEJM-2026]]
+- [[sources/Syncope-ASPIRED-NEJM-2026]]
+- [[sources/Handbook-HA-2024]]

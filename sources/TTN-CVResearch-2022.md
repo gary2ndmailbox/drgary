@@ -99,8 +99,8 @@ Heart failure, Cardiomyopathy, Sarcomere, Mechanical function, Signalling
 - Titin's gigantic size prevents full recombinant expression, limiting mechanistic studies to small fragments.
 
 ## Key Concepts Mentioned
-- [[concepts/Titin-Isoform-Switch]] — N2B vs N2BA ratio as a stiffness regulator in health and HF
-- [[concepts/Titin-PTMs]] — Acetylation, oxidation, phosphorylation of titin spring
+- [[entities/TTN]] — N2B vs N2BA ratio as a stiffness regulator in health and HF
+- [[entities/TTN]] — Acetylation, oxidation, phosphorylation of titin spring
 - [[entities/HFpEF]] — Titin stiffness as a pathophysiological mechanism; cGMP-PKG targeting
 - [[concepts/iPSC-Derived-Cardiomyocytes]] — hiPSC-CM disease modelling for TTNtv-DCM
 

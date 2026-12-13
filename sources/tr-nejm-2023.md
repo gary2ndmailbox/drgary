@@ -118,7 +118,7 @@ Tricuspid regurgitation, tricuspid valve, secondary TR, atrial TR, ventricular T
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — major driver of atrial secondary TR; rhythm control improves TR
 - [[entities/Heart-Failure]] — HFpEF as common context for TR; cardiohepatic and cardiorenal syndromes
-- [[concepts/pulmonary-hypertension]] — key cause and prognostic factor in ventricular secondary TR
+- [[concepts/Pulmonary-Hypertension]] — key cause and prognostic factor in ventricular secondary TR
 
 ## Wiki Pages Updated
 - `wiki/sources/tr-nejm-2023.md` — created (this file)

@@ -1,135 +1,145 @@
 ---
 dg-publish: true
 title: "Cancer-Associated Arrhythmia"
-tags: [arrhythmia, cardio-oncology, atrial-fibrillation, QT-prolongation, autonomic-dysfunction]
-last_updated: 2026-05-24
+tags: [arrhythmia, cardio-oncology, atrial-fibrillation, QT-prolongation, btk-inhibitors]
+last_updated: 2026-10-29
 ---
 
 # Cancer-Associated Arrhythmia
 
 ## Definition
-Cardiac arrhythmias in patients with cancer or cancer survivors arising from the direct effects of anticancer therapy, secondary cardiotoxicity (heart failure, ischaemia, myocarditis), electrolyte abnormalities, or the cancer itself. Atrial fibrillation is the most common, but QT prolongation/ventricular arrhythmias and bradyarrhythmias also occur across all major drug classes.
+Cardiac arrhythmias in patients with cancer or in cancer survivors, arising from the direct electrophysiological effects of anticancer therapy, from secondary cardiotoxicity (heart failure, ischaemia, myocarditis), from electrolyte abnormality, or from the cancer itself. Atrial fibrillation is the most common, but QT prolongation, ventricular arrhythmia and bradyarrhythmia occur across all major drug classes.
+
+This page holds the **drug-by-drug framework**: incidence by agent, mechanisms, the interactions that constrain antiarrhythmic choice, QT assessment and management, ventricular arrhythmia and conduction disease. The AF management decision — rate and rhythm control, anticoagulation and the TBIP framework — is covered in [[concepts/AF-Special-Populations]].
 
 ## Key Concepts
 
-### Epidemiology and the Cancer–AF Bidirectional Relationship
-- The cancer–AF relationship is **bidirectional**: cancer patients have higher AF incidence, and AF patients have higher cancer incidence, likely from shared risk factors (advanced age, inflammation, metabolic disorders). ([[sources/arrhythmia-cardio-oncology-aha-2021]], rating: very high)
-- A study of >15,000 patients confirmed higher prevalent AF in cancer vs. non-cancer controls; AF also occurs in 2–16% of patients during active cancer therapy (post-lung surgery up to 32%). ([[sources/arrhythmia-cardio-oncology-aha-2021]], [[sources/Cardio-Oncology-ESC-2022]])
-- Cancer-associated AF carries 2× higher stroke/thromboembolism risk and 6× higher HF risk versus AF in the non-cancer population. ([[sources/Cardio-Oncology-ESC-2022]], rating: very high)
+### Epidemiology
+- The cancer–AF relationship is **bidirectional**: cancer patients have more AF and AF patients have more cancer, driven by shared risk factors of age, inflammation and metabolic disease. A cohort of more than 15,000 patients confirmed higher prevalent AF in cancer than in non-cancer controls ([[sources/arrhythmia-cardio-oncology-aha-2021]], rating: very high).
+- AF occurs in **2–16%** of patients during active cancer therapy, with post-lung-surgery the highest at 6–32% ([[sources/Cardio-Oncology-ESC-2022]], rating: very high).
+- Cancer-associated AF carries **2× the stroke and thromboembolic risk and 6× the HF risk** of AF in the non-cancer population ([[sources/Cardio-Oncology-ESC-2022]]).
+- Incidence by agent, with the mechanism that generates it:
 
-### Drug-Specific AF Incidence
-
-| Drug class | Agent | AF incidence | Key mechanism |
+| Drug class | Agent | AF incidence | Mechanism |
 |---|---|---|---|
 | Anthracyclines | Doxorubicin | 10.3%; up to 56.6% if LVD | Secondary to cardiomyopathy |
-| Alkylating agent / HSCT | Melphalan | 11% (melphalan-based) | Direct + HSCT-related |
-| BTK inhibitor | Ibrutinib | 3.5–16%; RR **4.69** (95% CI 2.17–7.64) | BTK/Tec/PI3K; Ca²⁺ dysregulation |
-| BTK inhibitor (2nd gen) | Acalabrutinib | 4.1% | Higher BTK selectivity |
-| BTK inhibitor (3rd gen) | Zanubrutinib | 2% | Higher BTK selectivity |
-| ICI | Nivolumab/Pembrolizumab | 25–30% in myocarditis cohorts | ICI-driven myocarditis → AF |
-| CAR-T therapy | Tisagenlecleucel/Axicabtagene | 7.5% | Cytokine release syndrome |
-| BCR-ABL TKI (3rd gen) | Ponatinib | 1.9–7% | Unclear |
-| VEGFi | Sorafenib + 5-FU | 5.1% (small series) | Unclear |
+| Alkylating agent / HSCT | Melphalan | 11% (melphalan-based) | Direct plus HSCT-related |
+| BTK inhibitor | Ibrutinib | 3.5–16%; RR **4.69** (95% CI 2.17–7.64) | BTK/Tec/PI3K; calcium handling |
+| BTK inhibitor (2nd generation) | Acalabrutinib | 4.1% | Higher BTK selectivity |
+| BTK inhibitor (3rd generation) | Zanubrutinib | 2% | Higher BTK selectivity |
+| Immune checkpoint inhibitor | Nivolumab, pembrolizumab | 25–30% in myocarditis cohorts | Myocarditis-driven |
+| CAR-T | Tisagenlecleucel, axicabtagene | 7.5% | Cytokine release syndrome |
+| BCR-ABL TKI (3rd generation) | Ponatinib | 1.9–7% | Unclear |
+| VEGF inhibitor | Sorafenib + 5-FU | 5.1% (small series) | Unclear |
 
 ([[sources/arrhythmia-cardio-oncology-aha-2021]])
 
-### Ibrutinib and AF — Detailed Mechanism
-- Meta-analysis of 8 RCTs (n=2,580): ibrutinib relative risk for AF 4.69 (95% CI 2.17–7.64, P<0.001). ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- Proposed mechanisms: on-target BTK inhibition; off-target Tec kinase inhibition; PI3K pathway inhibition; enhanced automaticity from altered sarcoplasmic reticulum calcium handling.
-- Patients developing AF on ibrutinib have increased risk of mortality, likely from ischaemic or haemorrhagic cerebrovascular events.
-- **Newer-generation BTKi** (acalabrutinib, zanubrutinib) have significantly lower AF rates due to higher BTK selectivity; **pirtobrutinib** (third-generation reversible BTKi) AF incidence 3.2%; choice between agents should factor in individual AF risk. ([[sources/arrhythmia-cardio-oncology-aha-2021]], [[sources/cancer-rx-cv-acc-2025]])
+### Mechanisms — direct versus secondary arrhythmogenesis
+- **Ibrutinib** carries the highest AF burden of any targeted agent: relative risk **4.69** (95% CI 2.17–7.64, P<0.001) in a meta-analysis of 8 RCTs (n=2,580) ([[sources/arrhythmia-cardio-oncology-aha-2021]], rating: very high).
+- Proposed mechanisms are both on- and off-target: BTK inhibition, off-target Tec kinase inhibition, PI3K pathway inhibition, and enhanced automaticity from altered sarcoplasmic reticulum calcium handling.
+- Patients who develop AF on ibrutinib have higher mortality, probably through ischaemic or haemorrhagic cerebrovascular events rather than arrhythmic death.
+- Newer-generation agents have lower AF rates through greater BTK selectivity, and pirtobrutinib (third-generation, reversible) reports 3.2%; the choice between agents should weigh individual AF risk. ([[sources/arrhythmia-cardio-oncology-aha-2021]], [[sources/cancer-rx-cv-acc-2025]])
+- **Most cancer-drug arrhythmia is secondary, not direct.** Anthracycline-associated AF follows cardiomyopathy and atrial remodelling; AF in checkpoint-inhibitor patients occurs mainly within myocarditis cohorts; CAR-T arrhythmia follows cytokine release. The exceptions are QT prolongation, which is a direct channel effect, and ibrutinib's ventricular arrhythmia (see below).
 
-### Ibrutinib Drug Interactions — Key AF/Arrhythmia Implications (ACC 2025)
-- **Diltiazem/verapamil (non-DHP CCBs): MAJOR interaction** — ↑ ibrutinib plasma levels **6–9×** via CYP3A4 inhibition → contraindicated for rate control; use beta-blockers instead ([[sources/cancer-rx-cv-acc-2025]], rating: very high)
-- **Amiodarone/dronedarone: MAJOR interaction** — ↑ ibrutinib levels **6–9×** via CYP3A4 inhibition → avoid for rhythm control in ibrutinib-treated patients
-- **Dabigatran: MAJOR interaction** — ibrutinib inhibits P-glycoprotein efflux pump → ↑ dabigatran plasma levels → contraindicated; Factor Xa inhibitors are the preferred anticoagulant class
-- **Digoxin: Moderate** — ibrutinib P-gp inhibition ↑ digoxin levels → avoid
-- Dihydropyridine CCBs (amlodipine, nifedipine): safe — are CYP3A4 substrates but do not inhibit ibrutinib metabolism
+### Drug interactions that constrain antiarrhythmic choice
+Rate and rhythm control in these patients is limited less by efficacy than by metabolism. CYP3A4 and P-glycoprotein dominate, and combinations must be checked drug by drug rather than assumed safe by class ([[sources/cardio-oncology-drug-aha-2022]], rating: very high).
 
-### AF Management in Cancer — Key Principles
-- Follow general population algorithms with attention to **drug-drug interactions** (CYP 3A4, CYP 2D6, P-glycoprotein systems). ([[sources/arrhythmia-cardio-oncology-aha-2021]], [[sources/cardio-oncology-drug-aha-2022]])
-- **β-blockers:** preferred rate control agent; particularly important in ibrutinib-treated patients where non-DHP CCBs are contraindicated.
-- **Diltiazem/verapamil: CONTRAINDICATED with ibrutinib** — CYP3A4 inhibition increases ibrutinib 6–9×; avoid unless switching to 2nd/3rd-gen BTKi with ibrutinib dose reduction. ([[sources/cancer-rx-cv-acc-2025]], rating: very high)
-- **Digoxin:** AVOID with ibrutinib — P-gp inhibition increases digoxin levels significantly. ([[sources/cancer-rx-cv-acc-2025]])
-- **Dronedarone: avoid** in cancer — CYP 3A4 + P-glycoprotein effects cause dangerous drug accumulation; also MAJOR interaction with ibrutinib.
-- **Amiodarone:** MAJOR interaction with ibrutinib (6–9× ibrutinib level increase); if required, temporary ibrutinib dose reduction or withholding.
-- **Ibrutinib-AF algorithm (ACC 2025):** Assess hemodynamic stability first → unstable: cardioversion; stable: rule out reversible causes + rate control (beta-blockers preferred) → Factor Xa inhibitors preferred anticoagulation (dabigatran avoided); LAA closure and AF ablation acceptable in select patients. ([[sources/cancer-rx-cv-acc-2025]])
-- **Rhythm control:** EAST-AFNET 4 benefit not established in cancer patients; cardioversion less durable in inflammatory cancer milieu; antiarrhythmic drug interactions with cancer therapy require careful pharmacological review. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
+| Cardiovascular drug | Interaction with ibrutinib | Action |
+|---|---|---|
+| Diltiazem, verapamil | Raise ibrutinib **6–9×** through CYP3A4 inhibition | Avoid for rate control; use a beta-blocker |
+| Amiodarone, dronedarone | Raise ibrutinib **6–9×** through CYP3A4 inhibition | Avoid for rhythm control; if unavoidable, reduce or withhold ibrutinib |
+| Dabigatran | Raised by P-glycoprotein inhibition | Contraindicated; use a factor Xa inhibitor |
+| Digoxin | Raised by P-glycoprotein inhibition | Avoid |
+| Amlodipine, nifedipine | Dihydropyridine CCBs are CYP3A4 substrates but do not inhibit ibrutinib metabolism | Safe |
 
-### Anticoagulation in Cancer-Associated AF
-- **CHA₂DS₂-VASc** is the recommended stroke risk scoring tool but may **underestimate** thromboembolic risk in cancer patients — cancer-specific predictors are not captured. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **HAS-BLED** underestimates bleeding risk in cancer — does not account for thrombocytopenia or intracranial metastases; cancer-specific bleeding risk algorithms are urgently needed. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **DOACs preferred** over warfarin for non-valvular AF in cancer patients: ARISTOTLE subgroup (n=1,236 cancer patients) confirmed apixaban superior to warfarin for stroke/systemic embolism; ENGAGE AF-TIMI 48 showed similar results for edoxaban. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **DOAC drug interactions:** All DOACs interact with P-glycoprotein (dabigatran most); rivaroxaban/apixaban also metabolised via CYP 3A4 — caution with ibrutinib (CYP 3A4 inducer).
-- **Aspirin:** No longer recommended for AF stroke prevention; higher risk in cancer due to thrombocytopenia and ibrutinib platelet dysfunction. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **TBIP algorithm (ESC 2022):** Thrombotic risk + Bleeding risk + drug–drug Interactions + Patient preferences. See [[concepts/Cancer-Therapy-Related-CV-Toxicity]]. ([[sources/Cardio-Oncology-ESC-2022]])
+([[sources/cancer-rx-cv-acc-2025]], rating: very high)
 
-### QT Prolongation in Cancer
+Dronedarone deserves separate caution in cancer beyond the ibrutinib interaction: its combined CYP3A4 and P-glycoprotein effects cause dangerous accumulation with several anticancer agents.
 
-#### Epidemiology and Mechanism
-- QT prolongation incidence up to **22%** across cancer drug classes; **arsenic trioxide** highest at 26–93% (acute promyelocytic leukaemia). ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- Mechanisms: direct K⁺ channel blockade; PI3K signalling pathway inhibition (many TKIs) → delayed ventricular repolarization.
-- Life-threatening arrhythmias remain **rare (<1%)** despite high QT prolongation rates — cancer therapy interruption requires collaborative oncology/cardiology/patient decision. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
+### Atrial fibrillation — rate and rhythm control
+The full decision framework, including the TBIP anticoagulation algorithm and agent selection by cancer type, is in [[concepts/AF-Special-Populations]]. What is specific to this page:
 
-#### QT Measurement in Cancer Patients
-- Manual calculation in lead II or V5 averaged over 3–5 beats (sinus arrhythmia) or 10 beats (during AF). ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **Fridericia formula (QTcF = QT/RR^(1/3))** preferred over Bazett in cancer population — more accurate at heart rate extremes. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- JT interval (QT − QRS) can be used with bundle branch block or ventricular pacing, but is difficult to implement clinically.
+- **Rate control** with a beta-blocker is preferred. Non-dihydropyridine calcium channel blockers are contraindicated with ibrutinib, and digoxin should be avoided in the same patients (see the table above).
+- **The ibrutinib-AF algorithm** starts with haemodynamic stability: unstable patients are cardioverted; stable patients are assessed for reversible causes and rate-controlled with a beta-blocker as first choice, anticoagulated with a factor Xa inhibitor in preference to dabigatran, with left atrial appendage closure and AF ablation acceptable in selected patients without an oncological alternative ([[sources/cancer-rx-cv-acc-2025]], rating: very high).
+- **Rhythm control is less well supported.** The benefit of early rhythm control in EAST-AFNET 4 has not been tested in cancer patients, who were not enrolled; cardioversion is less durable in an inflammatory cancer milieu; and antiarrhythmic drugs interact with anticancer therapy and require pharmacological review before use ([[sources/arrhythmia-cardio-oncology-aha-2021]], rating: very high).
 
-#### Monitoring and Management
-- No standardised QT monitoring protocol exists — follow drug-label instructions; novel therapeutics require ECG after first dose and after each dose change. Standardised protocols are urgently needed. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **Arrhythmic risk threshold:** QTc >500 ms or change from baseline >60 ms. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **Treatment:** Discontinue non-essential QT-prolonging drugs; correct electrolytes (K⁺, Mg²⁺); IV magnesium sulfate for TdP; maintain HR >100 bpm with isoproterenol or temporary pacing; ACLS/lidocaine for refractory cases. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **Mexiletine:** Emerging evidence for arsenic-induced QT prolongation and recurrent TdP prevention; further RCT evidence needed for broader cancer use. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- See [[concepts/Torsades-de-Pointes]] for general TdP management.
+### Anticoagulation
+- **CHA₂DS₂-VASc** remains the recommended tool but probably **underestimates** thromboembolic risk in cancer, because cancer-specific predictors — type, stage, active treatment — are not represented ([[sources/arrhythmia-cardio-oncology-aha-2021]], rating: very high).
+- **HAS-BLED underestimates bleeding risk** because it captures neither thrombocytopenia nor intracranial metastases. Cancer-specific bleeding algorithms are needed and do not exist.
+- **DOACs are preferred over warfarin** for non-valvular AF: the ARISTOTLE cancer subgroup (n=1,236) confirmed apixaban superior to warfarin for stroke and systemic embolism, and ENGAGE AF-TIMI 48 showed similar findings for edoxaban.
+- **Aspirin is not a substitute** for anticoagulation (Class III); thrombocytopenia and ibrutinib-related platelet dysfunction make bleeding more likely without offering reliable protection.
+- **TBIP** — thrombotic risk, bleeding risk, drug–drug **I**nteractions, **P**atient preference — is the ESC framework that organises the decision, with thresholds, the very-high-bleeding exclusions and the LMWH exceptions set out in [[concepts/AF-Special-Populations]] ([[sources/Cardio-Oncology-ESC-2022]], rating: very high).
 
-### Ventricular Arrhythmias
-- Chemotherapy-induced sustained VT/VF is relatively rare; higher in advanced metastatic disease. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **Ibrutinib:** Associated with VA **independent of QT prolongation** (ibrutinib may actually shorten QT); enhanced automaticity and triggered activity are proposed mechanisms. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **Anthracyclines:** VA risk is secondary to anthracycline-induced LV systolic dysfunction + electrolyte abnormalities (hypokalemia) rather than direct proarrhythmic drug effect. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **ICD criteria:** Standard primary prevention guidelines apply — LVEF ≤35%, NYHA II–III, life expectancy >1 year (chemotherapy-induced cardiomyopathy is not excluded from ICD indication). ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **CRT in chemotherapy-induced cardiomyopathy — MADIT-CHIC trial:** Single-arm, prospective multicentre study in patients with chemo-induced cardiomyopathy + LVEF ≤35% + LBBB (median QRS 152 ms) on optimal GDMT. CRT produced significant improvement in LVEF, LV volume reduction, LA volume reduction, and HF symptom improvement at 6 months. CRT-pacemaker (not only CRT-D) is appropriate even with life expectancy <1 year for symptom palliation. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
+### QT prolongation
+- **Incidence** reaches **22%** across cancer drug classes; **arsenic trioxide** is highest at **26–93%** in acute promyelocytic leukaemia. Life-threatening arrhythmia remains **rare (<1%)** despite these rates, so interrupting cancer therapy for QT prolongation is a joint oncology, cardiology and patient decision rather than an automatic one ([[sources/arrhythmia-cardio-oncology-aha-2021]], rating: very high).
+- **Mechanisms:** direct potassium channel blockade, and PI3K pathway inhibition by many TKIs, both delaying ventricular repolarisation.
+- **Measurement:** manual calculation in lead II or V5, averaged over 3–5 beats where there is sinus arrhythmia or 10 beats in AF. **Fridericia (QTcF)** is preferred to Bazett in this population because it is more accurate at heart rate extremes. The JT interval can substitute with bundle branch block or ventricular pacing but is difficult to apply clinically.
+- **Monitoring:** no standardised protocol exists — follow drug-label instructions and obtain an ECG after the first dose and after each dose change for novel agents.
+- **Arrhythmic risk threshold:** QTc **>500 ms**, or a change from baseline **>60 ms**.
+- **Acute management:** stop non-essential QT-prolonging drugs, correct potassium and magnesium, give IV magnesium sulfate for torsades, maintain heart rate >100 bpm with isoproterenol or temporary pacing, and use ACLS with lidocaine for refractory cases. See [[concepts/Torsades-de-Pointes]] for general management.
+- **Mexiletine** has emerging evidence for arsenic-induced QT prolongation and recurrent torsades; RCT data for broader cancer use are lacking.
 
-### Bradyarrhythmias and Conduction Disease
+### Ventricular arrhythmia
+- Sustained VT or VF from chemotherapy is relatively rare and more frequent in advanced metastatic disease ([[sources/arrhythmia-cardio-oncology-aha-2021]], rating: very high).
+- **Ibrutinib-associated ventricular arrhythmia occurs independently of QT prolongation** — ibrutinib may in fact shorten the QT interval — and is attributed to enhanced automaticity and triggered activity. The mechanism is not characterised well enough to identify which patients are at risk.
+- **Anthracycline-associated ventricular arrhythmia is secondary** to LV systolic dysfunction and electrolyte abnormality, particularly hypokalaemia, rather than a direct proarrhythmic drug effect.
+- **ICD indications follow standard primary prevention criteria** — LVEF ≤35%, NYHA II–III, life expectancy >1 year. Chemotherapy-induced cardiomyopathy is not excluded from ICD indication.
+- **MADIT-CHIC** (single-arm, prospective, multicentre) studied CRT in chemotherapy-induced cardiomyopathy with LVEF ≤35% and LBBB (median QRS 152 ms) on optimal medical therapy: LVEF improved, LV and LA volumes fell, and symptoms improved at 6 months. CRT-P, not only CRT-D, is appropriate even when life expectancy is under 1 year, for symptom palliation rather than survival.
+
+### Bradyarrhythmia and conduction disease
 
 | Drug | Bradycardia incidence | Notes |
 |---|---|---|
 | Paclitaxel | Up to 30% (asymptomatic sinus) | Reversible; advanced forms atypical |
 | Thalidomide | Up to 40% sinus | Some require pacemaker |
 | 5-Fluorouracil | ~12% symptomatic (one series) | Lower in systematic reviews |
-| Ibrutinib | 2.3% conduction defects | 42% high-grade/complete AV block; 18% fatal |
-| Crizotinib/ceritinib | Common but mild | Rare symptomatic episodes |
-| ICI (nivolumab etc.) | 17% conduction disorders in cardiotoxicity cohort | First manifestation of myocarditis; 80% CV mortality |
+| Ibrutinib | 2.3% conduction defects | 42% high-grade or complete AV block; 18% fatal |
+| Crizotinib, ceritinib | Common but mild | Rare symptomatic episodes |
+| ICI (nivolumab and others) | 17% conduction disorders in a cardiotoxicity cohort | May be the first manifestation of myocarditis |
 
-([[sources/arrhythmia-cardio-oncology-aha-2021]])
+([[sources/arrhythmia-cardio-oncology-aha-2021]], rating: very high)
 
-- **ICI-associated AV block:** High-degree AV block may be the first sign of ICI-related myocarditis (1% overall, 50% mortality); in one series conduction disorders carried 80% vs 16% CV mortality. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **Clinical pearl:** Patients on AV nodal blocking drugs should have prophylactic dose reduction considered before starting bradycardic cancer agents (taxanes, ALK inhibitors, ibrutinib). ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- **Pre-pacemaker assessment:** AHA/ACC/HRS Class I: screen and treat sleep-disordered breathing before pacemaker implantation (SDB commonly causes nocturnal bradycardia reversible with CPAP). ([[sources/sdb-arrhythmia-aha-2022]])
+- **ICI-associated AV block may be the first sign of myocarditis** (about 1% overall, 50% mortality); in one series conduction disorders carried 80% versus 16% cardiovascular mortality. Any new conduction disease in a checkpoint-inhibitor patient should prompt assessment for myocarditis rather than isolated pacing.
+- **Screen for sleep-disordered breathing before implanting** (Class I): nocturnal bradycardia from untreated apnoea reverses with CPAP, so the pacing decision should follow assessment rather than precede it ([[sources/sdb-arrhythmia-aha-2022]], rating: very high).
+- **Reduce AV-nodal blocking drugs pre-emptively** before starting a bradycardic anticancer agent — taxanes, ALK inhibitors or ibrutinib.
 
 ## Contradictions / Open Questions
-- Dedicated prospective studies evaluating true arrhythmia incidence in cancer are lacking — most evidence is retrospective; true incidence is likely underestimated. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- Standard stroke and bleeding risk scores (CHA₂DS₂-VASc, HAS-BLED) are not validated in cancer populations; cancer-specific algorithms are urgently needed. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- Whether early rhythm control (EAST-AFNET 4) provides the same benefit in cancer patients as in the general AF population is unknown — cancer patients were not enrolled. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- Ibrutinib VA independent of QT shortening — the mechanism (enhanced automaticity vs triggered activity) has not been definitively characterised or used to identify high-risk patients. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
-- Prophylactic antiarrhythmic therapy before HSCT has not been tested in RCTs despite correlational data linking pre-existing arrhythmias with post-HSCT mortality. ([[sources/arrhythmia-cardio-oncology-aha-2021]])
+- **True incidence is unknown.** Dedicated prospective studies of arrhythmia in cancer are lacking, most evidence is retrospective, and the reported rates probably underestimate the burden ([[sources/arrhythmia-cardio-oncology-aha-2021]], rating: very high).
+- **BTK inhibitor AF rates differ between statements.** The AHA 2021 statement gives acalabrutinib 4.1%, zanubrutinib 2% and ibrutinib 3.5–16%, while the 2025 ACC guidance gives 5–9%, 3–6% and 3–16% respectively; the two draw on different trial sets and registries, and neither is validated in an unselected cancer population ([[sources/cancer-rx-cv-acc-2025]]).
+- **Early rhythm control is untested in cancer.** EAST-AFNET 4 excluded these patients, so whether its benefit transfers, and how it interacts with a limited cancer prognosis, is unknown.
+- **The mechanism of ibrutinib ventricular arrhythmia is uncharacterised** — enhanced automaticity versus triggered activity has not been established, and no risk-stratification tool follows from it.
+- **Prophylactic antiarrhythmic therapy before HSCT has never been tested in an RCT,** despite correlational data linking pre-existing arrhythmia to post-transplant mortality.
+- **Standard stroke and bleeding scores are not validated in cancer,** and the cancer-specific algorithms repeatedly called for do not yet exist.
 
 ## Connections
-- Related to [[concepts/Cardio-Oncology]]
-- Related to [[concepts/Cancer-Therapy-Related-CV-Toxicity]]
-- Related to [[concepts/Autonomic-Dysfunction-in-Cancer]]
-- Related to [[concepts/Drug-Induced-Arrhythmia]]
-- Related to [[concepts/Torsades-de-Pointes]]
-- Related to [[entities/Atrial-Fibrillation]]
-- Related to [[entities/Heart-Failure]]
-- Related to [[sources/arrhythmia-cardio-oncology-aha-2021]]
-- Related to [[sources/cardio-oncology-drug-aha-2022]] — PK/PD drug interaction tables for antiarrhythmics with cancer drugs
-- Related to [[sources/Cardio-Oncology-ESC-2022]]
-- Related to [[sources/cancer-rx-cv-acc-2025]] — ibrutinib drug interaction tables (diltiazem/amiodarone 6–9× levels; dabigatran contraindicated); pirtobrutinib AF 3.2%; ibrutinib-AF hemodynamic stability algorithm; Factor Xa inhibitors as preferred anticoagulation
+
+**The AF decision itself**
+- [[concepts/AF-Special-Populations]] — rate and rhythm control, TBIP, agent choice and bleeding thresholds in cancer-AF
+
+**Arrhythmia mechanisms and management**
+- [[concepts/Torsades-de-Pointes]] — general management of drug-induced torsades
+- [[concepts/Drug-Induced-Arrhythmia]] — drug-induced arrhythmia outside oncology
+- [[entities/Atrial-Fibrillation]] — the arrhythmia itself
+
+**Cardio-oncology domain**
+- [[concepts/Cardio-Oncology]] — the discipline and care pathways
+- [[concepts/Cancer-Therapy-Related-CV-Toxicity]] — drug profiles, monitoring and ICI myocarditis management
+- [[concepts/Autonomic-Dysfunction-in-Cancer]] — the other neuro-cardiac complication of cancer therapy
+
+**Rhythm devices**
+- [[entities/ICD]] — primary prevention indications applied here unchanged
+- [[concepts/Cardiac-Resynchronization-Therapy]] — the intervention tested in MADIT-CHIC
+- [[entities/Heart-Failure]] — the substrate for most secondary arrhythmia
 
 ## Sources
-- [[sources/Cardio-Oncology-ESC-2022]]
+
+**Arrhythmia in cancer**
 - [[sources/arrhythmia-cardio-oncology-aha-2021]]
-- [[sources/cardio-oncology-drug-aha-2022]]
-- [[sources/sdb-arrhythmia-aha-2022]]
 - [[sources/cancer-rx-cv-acc-2025]]
+
+**Guidelines and drug interactions**
+- [[sources/Cardio-Oncology-ESC-2022]]
+- [[sources/cardio-oncology-drug-aha-2022]]
+
+**Bradycardia and pacing**
+- [[sources/sdb-arrhythmia-aha-2022]]

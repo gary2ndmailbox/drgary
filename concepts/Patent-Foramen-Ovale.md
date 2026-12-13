@@ -3,13 +3,21 @@ dg-publish: true
 title: "Patent Foramen Ovale"
 tags: [patent-foramen-ovale, cryptogenic-stroke, embolic-stroke-of-undetermined-source, pfo-closure, paradoxical-embolism, rope-score, pascal-classification, atrial-fibrillation]
 last_updated: 2026-11-25
+aliases: ["PFO"]
+summary: "A patent foramen ovale (PFO) is a flap of fetal atrial septal tissue that never fused — a tunnel, not a hole — present in about a quarter of adults and harmless in most."
 ---
 
 # Patent Foramen Ovale
 
 **Contents.** [[#Introduction]] · [[#Definition]] · [[#Key Concepts]] · [[#Detection and Anatomy]] · [[#Indication for Closure]] · [[#Indications Beyond Stroke]] · [[#Rationale and Pathophysiology]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
 
-**Detailed pages.** [[concepts/PFO-Detection-and-Anatomy]] · [[concepts/PFO-Closure-Selection]] · [[concepts/PFO-Non-Stroke-Indications]]
+**Detailed pages.**
+
+| Detailed page | Covers |
+|---|---|
+| [[concepts/PFO-Detection-and-Anatomy]] | Shunt detection and anatomical characterisation |
+| [[concepts/PFO-Closure-Selection]] | Who to close after cryptogenic stroke |
+| [[concepts/PFO-Non-Stroke-Indications]] | Migraine, divers and platypnea-orthodeoxia |
 
 ## Introduction
 

@@ -3,6 +3,8 @@ dg-publish: true
 title: "HFrEF — Heart Failure with Reduced Ejection Fraction"
 tags: [heart-failure, HFrEF, classification, pathophysiology, diagnosis, HFimpEF]
 last_updated: 2026-11-25
+aliases: ["Heart Failure with Reduced Ejection Fraction", "Systolic Heart Failure"]
+summary: "HFrEF is the phenotype of heart failure defined by LVEF <50% with symptoms and/or signs — the 2026 ESC guideline moved the boundary up from 40% and absorbed the old HFmrEF band into it."
 ---
 
 # HFrEF — Heart Failure with Reduced Ejection Fraction
@@ -27,7 +29,7 @@ HFrEF is a final common pathway, not a single disease. These are the aetiologica
 | Non-ischaemic myocardial | Dilated cardiomyopathy (DCM) | LV dilatation with systolic dysfunction unexplained by loading or CAD; about 30% monogenic | [[entities/DCM]] |
 | Non-ischaemic myocardial | Arrhythmogenic cardiomyopathy (ACM) | Left-dominant and biventricular forms; desmoplakin/ALVC archetype | [[concepts/Arrhythmogenic-Cardiomyopathy]], [[entities/ARVC]], [[entities/DSP]] |
 | Non-ischaemic myocardial | Peripartum cardiomyopathy | LVEF <45% from late pregnancy to five months postpartum; about 15% carry DCM genes | [[entities/Peripartum-Cardiomyopathy]] |
-| Arrhythmic | Arrhythmia-induced cardiomyopathy (tachycardia, AF, PVC) | Reversible LV dysfunction from tachycardia, AF or frequent PVCs; confirmed by recovery after arrhythmia elimination | [[concepts/Arrhythmia-Induced-Cardiomyopathy]], [[concepts/Tachycardia-Induced-Cardiomyopathy]], [[concepts/AF-Induced-Cardiomyopathy]], [[concepts/PVC-Induced-Cardiomyopathy]] |
+| Arrhythmic | Arrhythmia-induced cardiomyopathy (tachycardia, AF, PVC) | Reversible LV dysfunction from tachycardia, AF or frequent PVCs; confirmed by recovery after arrhythmia elimination | [[concepts/Arrhythmia-Induced-Cardiomyopathy]], [[concepts/Arrhythmia-Induced-Cardiomyopathy]], [[concepts/Arrhythmia-Induced-Cardiomyopathy]], [[concepts/PVC-Induced-Cardiomyopathy]] |
 | Toxic/metabolic | Alcoholic cardiomyopathy | 7–15 drinks/day over 5–15 years; TTN truncating variants raise vulnerability | [[concepts/Alcoholic-Cardiomyopathy]] |
 | Toxic/metabolic | Cancer therapy-related cardiac dysfunction | Anthracycline, HER2-targeted and immune checkpoint injury; graded by LVEF, GLS and biomarkers | [[concepts/Cancer-Therapy-Related-CV-Toxicity]], [[concepts/Cardio-Oncology]] |
 | Infiltrative/storage | ATTR amyloidosis and Fabry disease | Usually HFpEF, but can progress to systolic dysfunction | [[entities/ATTR-Amyloidosis]], [[concepts/Fabry-Cardiomyopathy]] |
@@ -98,8 +100,8 @@ Full detail: [[concepts/HFrEF-Management]].
 - Related to [[entities/DCM]], [[entities/TTN]] and [[entities/LMNA]] — nonischaemic aetiology, reverse remodelling, and ICD with LVEF >35%
 - Related to [[concepts/Electrical-Remodeling]] — the ionic substrate linking reduced EF to arrhythmia and sudden death
 - Related to [[concepts/Cardiorenal-Syndrome]] — MRA hyperkalaemia, diuretic resistance, the eGFR ceilings on quadruple therapy
-- Related to [[entities/ICD]], [[entities/CRT]] and [[concepts/Conduction-System-Pacing]] — device detail beyond the management summary
-- Related to [[concepts/HF-COPD-Comorbidity]] — bisoprolol selection and diagnostic overlap
+- Related to [[entities/ICD]], [[entities/CRT-Devices]] and [[concepts/Conduction-System-Pacing]] — device detail beyond the management summary
+- Related to [[entities/COPD]] — bisoprolol selection and diagnostic overlap
 
 ## Sources
 

@@ -3,6 +3,8 @@ dg-publish: true
 title: "KCNQ1"
 tags: [genetics, ion-channels, channelopathies, potassium-channel]
 last_updated: 2026-05-17
+aliases: ["LQT1 Gene", "IKs Channel"]
+summary: "KCNQ1 is the gene encoding the Kv7.1 α-subunit of the slow delayed rectifier potassium channel (IKs)."
 ---
 
 # KCNQ1
@@ -41,7 +43,7 @@ KCNQ1 is the gene encoding the Kv7.1 α-subunit of the slow delayed rectifier po
 ## Connections
 - Related to [[concepts/ACMG-Secondary-Findings]] — KCNQ1 in cardiovascular ACMG SF group; cause-of-death association in Iceland WGS
 - Related to [[concepts/Cardiac-Action-Potential]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[entities/Long-QT-Syndrome]]
 - Related to [[entities/Short-QT-Syndrome]]
 - Related to [[concepts/Early-Onset-Atrial-Fibrillation]]

@@ -78,8 +78,8 @@ Colchicine, acute myocardial infarction, STEMI, NSTEMI, anti-inflammatory therap
 
 ## Key Concepts Mentioned
 - [[concepts/Colchicine-in-Cardiovascular-Disease]] — primary subject; CLEAR is the largest acute-MI colchicine RCT
-- [[concepts/Inflammation-in-Atherosclerosis]] — biological rationale for anti-inflammatory therapy in ACS
-- [[concepts/Multivessel-PCI-STEMI-Timing]] — context: 95% STEMI population undergoing PCI
+- [[concepts/Atherosclerosis-Pathophysiology|Inflammation in Atherosclerosis]] — biological rationale for anti-inflammatory therapy in ACS
+- [[concepts/Complete-Revascularization]] — context: 95% STEMI population undergoing PCI
 
 ## Key Entities Mentioned
 - [[entities/Acute-Coronary-Syndrome]] — trial population; colchicine as post-MI therapy

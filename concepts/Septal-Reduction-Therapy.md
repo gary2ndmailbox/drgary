@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 title: "Septal Reduction Therapy (SRT)"
-tags: [cardiomyopathy, HCM, surgery, LVOTO, guideline]
+tags: [cardiomyopathy, HCM, surgery, LVOTO, guidelines]
 last_updated: 2026-04-11
 ---
 
@@ -39,6 +39,12 @@ Septal reduction therapy (SRT) encompasses invasive procedures to reduce the int
 - Note: Mavacamten (VALOR-HCM trial) significantly reduced the proportion of patients meeting SRT criteria at 16 and 32 weeks — may serve as a bridge to or substitute for SRT in selected patients. ([[sources/esc-cmp-2023]])
 - **SEQUOIA-HCM (NEJM 2024):** Aficamten reduced SRT eligibility duration by a mean of **78 fewer days** (95% CI −100 to −56) vs placebo over 24 weeks; 49.3% of aficamten patients achieved post-Valsalva LVOTO <30 mmHg vs 3.6% on placebo. Supports role of cardiac myosin inhibitors in deferring or eliminating SRT candidacy. ([[sources/aficamten-sequoiahcm-nejm-2024]], rating: very high)
 
+### SHaRe Registry Outcomes (Braunwald NEJM 2025)
+- In **10,225 patients** with HCM, **18% underwent septal reduction** (75% myectomy, 25% alcohol ablation); median follow-up 6.2 years ([[sources/HCM-NEJM-2025]], rating: very high)
+- **30-day mortality 0.4%**, annual mortality **0.6%**, incident advanced heart failure **1.9%/year**; mortality highest in children and older adults; **repeat septal reduction more frequent after alcohol ablation** than myectomy ([[sources/HCM-NEJM-2025]], rating: very high)
+- **Apical myectomy** should be considered in nonobstructive HCM, apical hypertrophy or apical aneurysm, and as an alternative to transplantation in refractory heart failure ([[sources/HCM-NEJM-2025]], rating: very high)
+- SRT is indicated for NYHA III–IV despite first-line therapy **and a cardiac myosin inhibitor if available**; alcohol ablation remains an option for frail older patients or where myectomy expertise is unavailable, with a higher complete heart block rate but shorter recovery ([[sources/HCM-NEJM-2025]], rating: very high)
+
 ### AHA 2024 — Additional Guidance and Outcome Benchmarks
 - **Required outcome targets at HCM centers (AHA 2024):** 30-day mortality ≤1% (both procedures); 30-day complications ≤5%; symptomatic improvement ≥1 NYHA class >90%; rest/provoked LVOT gradient <50 mmHg >90%. Permanent pacemaker rate: ≤5% (myectomy), ≤10% (ASA). Repeat procedure: ≤3% (myectomy), ≤10% (ASA). ([[sources/HCM-AHA-2024]])
 - **Myectomy vs ASA long-term:** 5-year survival similar between ASA and myectomy; however at **10 years**, survival is lower with ASA compared with extended septal myectomy (ESM). ([[sources/HCM-AHA-2024]])
@@ -63,3 +69,4 @@ Septal reduction therapy (SRT) encompasses invasive procedures to reduce the int
 - [[sources/HCM-AHA-2024]]
 - [[sources/esc-cmp-2023]]
 - [[sources/aficamten-sequoiahcm-nejm-2024]]
+- [[sources/HCM-NEJM-2025]]

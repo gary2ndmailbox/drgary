@@ -6,11 +6,11 @@ source_type: guideline
 Citation: "Zeppenfeld K, Tfelt-Hansen J, de Riva M, et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death. Eur Heart J. 2022;43(40):3997–4126."
 DOI: "https://doi.org/10.1093/eurheartj/ehac262"
 tags:
-  - ventricular-arrhythmia
+  - ventricular-arrhythmias
   - sudden-cardiac-death
   - ICD-risk-stratification
   - catheter-ablation
-  - guideline
+  - guidelines
 rating: very high
 raw_path: raw/VA-SCD-ESC-2022.md
 ---
@@ -197,7 +197,7 @@ Guidelines · Anti-arrhythmic drugs · Cardiac magnetic resonance · Cardiomyopa
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — Class I indication formalized for LQTS
 - [[concepts/HCM-Risk-SCD]] — ICD thresholds refined
 - [[concepts/Late-Gadolinium-Enhancement]] — central risk stratification tool across diseases
-- [[concepts/ARVC-Task-Force-Criteria]] — referenced for ARVC diagnosis
+- [[concepts/ACM-Diagnostic-Criteria]] — referenced for ARVC diagnosis
 - [[concepts/Cascade-Family-Screening]] — systematic evaluation framework
 - [[concepts/LVOTO]] — management referenced for HCM
 

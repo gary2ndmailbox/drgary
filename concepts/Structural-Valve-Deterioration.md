@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Structural Valve Deterioration"
 tags: [valvular-heart-disease, prosthetic-valves]
-last_updated: 2026-05-17
+last_updated: 2026-10-29
 ---
 
 # Structural Valve Deterioration
@@ -48,6 +48,13 @@ Structural valve deterioration (SVD) refers to intrinsic permanent change in a p
 - **Prosthesis-patient mismatch (PPM):** Indexed EOA too small for patient BSA — may lead to persistently elevated gradients post-implantation; severe PPM (iEOA <0.65 cm²/m²) is independently associated with adverse outcomes
 - **Paravalvular leak (PVL):** More common after TAVI than SAVR; haemolysis and HF if severe; transcatheter closure should be considered for suitable PVLs (Class IIa) [[sources/vhd-esc-2025]] `very high`
 
+### Platform Differences in a Small Annulus — SMART
+- In patients with an annulus area ≤430 mm², the self-expanding supraannular valve produced far less haemodynamic dysfunction than the balloon-expandable valve at 12 months: **haemodynamic structural valve dysfunction 3.2% vs 32.2%** (mean gradient ≥20 mmHg), nonstructural valve dysfunction 5.9% vs 18.2%, and a **bioprosthetic-valve dysfunction composite of 9.4% vs 41.6%**. ([[sources/tavr-smart-nejm-2024]], rating: very high)
+- The mechanism is a sizing/design mismatch, not degeneration: mean gradient 7.7 vs 15.7 mmHg, effective orifice area 1.99 vs 1.50 cm², and **moderate or severe prosthesis–patient mismatch at 30 days in 11.2% vs 35.3%** (severe 1.8% vs 7.1%). In a small annulus, a balloon-expandable valve at the largest size that fits leaves a smaller indexed orifice.
+- The components that represent actual valve failure were rare and similar: clinical valve thrombosis 0.3% vs 0.3%, endocarditis 0.6% vs 2.3%, aortic-valve reintervention 0.9% vs 0.6%.
+- **Definitional caveat:** the trial's haemodynamic structural valve dysfunction is an absolute gradient threshold (≥20 mmHg) and does not require a rise from baseline, unlike the 2025 unified definition (increase ≥10 mmHg **and** absolute ≥20 mmHg). In a small annulus a balloon-expandable valve can sit above 20 mmHg from the implant procedure without any deterioration having occurred.
+- See [[concepts/TAVI]] for the full trial.
+
 ### Prosthetic Valve Selection
 - **MHV:** Considered in patients <60 years (aortic) or <65 years (mitral) with long life expectancy and no contraindication to lifelong OAC; Class IIa for estimated long life expectancy
 - **BHV:** Preferred in patients >65 years (aortic) or >70 years (mitral); high bleeding risk, estimated short life expectancy, women planning pregnancy, or where stable INR is unlikely
@@ -59,6 +66,7 @@ Structural valve deterioration (SVD) refers to intrinsic permanent change in a p
 - The optimal management of asymptomatic HALT detected on CCT surveillance is unclear — not all HALT progresses or causes adverse outcomes
 - Valve-in-valve TAVI for surgical BHV degeneration carries risk of high residual gradients (PPM within a ring) — optimal sizing and device selection require further study
 - SVD definitions remain heterogeneous in the literature; the 2025 unified definitions aim to standardise reporting but have not yet been prospectively validated across all valve types and positions
+- **Does a 1-year gradient difference predict later valve failure?** SMART shows a 32-percentage-point difference in a dysfunction composite at 12 months, almost entirely haemodynamic, between two TAVR platforms in small annuli. Two things are unresolved: whether the balloon-expandable absolute gradient threshold (≥20 mmHg, no required rise from baseline) is measuring deterioration or simply the orifice achieved at implantation; and whether patients who leave the procedure with a higher gradient go on to more reintervention and death. Until the 5-year SMART data or a comparable long-term comparison exist, the lower gradient is a valid reason to choose a platform and not yet a proven durability benefit. ([[sources/tavr-smart-nejm-2024]], rating: very high)
 
 ## Connections
 - Related to [[concepts/Valvular-Heart-Disease]]
@@ -70,3 +78,4 @@ Structural valve deterioration (SVD) refers to intrinsic permanent change in a p
 - [[sources/VHD-AHA-2020]]
 - [[sources/vhd-esc-2025]]
 - [[sources/tavr-partner3-5yr-nejm-2023]]
+- [[sources/tavr-smart-nejm-2024]]

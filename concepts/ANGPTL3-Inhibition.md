@@ -85,7 +85,7 @@ Angiopoietin-like protein 3 (ANGPTL3) is a liver-exclusive hepatokine that inhib
 ## Connections
 - Related to [[concepts/Familial-Hypercholesterolemia]] — HoFH: primary approved indication; LDLR-independent mechanism fills unmet need when PCSK9 inhibition is ineffective
 - Related to [[concepts/Lipid-Gene-Therapy]] — CTX310 and VERVE-201 represent clinical-stage ANGPTL3 gene editing
-- Related to [[concepts/Dyslipidemia-Management]] — ANGPTL3 inhibition as emerging strategy for residual ASCVD risk beyond statin/PCSK9i
+- Related to [[concepts/Dyslipidemia]] — ANGPTL3 inhibition as emerging strategy for residual ASCVD risk beyond statin/PCSK9i
 - Related to [[concepts/Hypertriglyceridemia-Management]] — pan-lipid lowering particularly relevant in mixed dyslipidemia/hypertriglyceridemia
 - Related to [[concepts/APOC3-Inhibition]] — parallel TG-lowering pathway; APOC3 inhibition (olezarsen/plozasiran) approved/in late-stage trials for TG lowering vs ANGPTL3 inhibition
 - Related to [[concepts/GWAS-Cardiac-Genetics]] — ANGPTL3 LOF as example of genetics-to-therapeutics pipeline
@@ -93,6 +93,6 @@ Angiopoietin-like protein 3 (ANGPTL3) is a liver-exclusive hepatokine that inhib
 - Related to [[entities/CTX310]] — in vivo CRISPR-Cas9 editing of *ANGPTL3*; primary Phase 1 data now available
 
 ## Sources
-- [[sources/angptl3-inhibition-tcm-2024]] — comprehensive biology, genetics, and trial data review; rating: high
-- [[sources/gene-editing-acc-2026]] — clinical gene editing (CTX310, VERVE-201) for ANGPTL3; rating: very high
-- [[sources/CRISPR-Cas9-NEJM-2025]] — primary Phase 1 trial of CTX310 (CRISPR-Cas9 editing of *ANGPTL3*); rating: high
+- [[sources/angptl3-inhibition-tcm-2024]]
+- [[sources/gene-editing-acc-2026]]
+- [[sources/CRISPR-Cas9-NEJM-2025]]

@@ -101,7 +101,7 @@ The API-CAT trial is the first double-blind RCT specifically addressing **which 
 - Related to [[concepts/Cancer-Therapy-Related-CV-Toxicity]]
 - Related to [[concepts/Cardio-Oncology]]
 - Related to [[concepts/Venous-Thromboembolism-Anticoagulation]] — non-cancer VTE NOAC evidence (COBRRA, HI-PRO) does NOT apply to cancer-associated VTE; cancer was an exclusion criterion in both trials
-- Related to [[concepts/pulmonary-hypertension]]
+- Related to [[concepts/Pulmonary-Hypertension]]
 - Related to [[sources/cardio-oncology-vascular-metabolic-aha-2019]]
 - Related to [[sources/reduced-apixaban-apicat-nejm-2025]]
 

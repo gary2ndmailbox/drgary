@@ -98,7 +98,7 @@ Disease level on NS-iPA governs treatment selection:
 
 ## Connections
 - Related to [[entities/CTEPH]]
-- Related to [[concepts/pulmonary-hypertension]]
+- Related to [[concepts/Pulmonary-Hypertension]]
 - Related to [[concepts/PAH-Risk-Stratification]]
 - Related to [[concepts/Right-Heart-Catheterization]]
 - Related to [[concepts/Acute-PE-Clinical-Categories]]

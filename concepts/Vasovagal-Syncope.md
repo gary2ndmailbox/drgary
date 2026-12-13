@@ -2,7 +2,8 @@
 dg-publish: true
 title: "Vasovagal Syncope (VVS)"
 tags: [vasovagal-syncope, autonomic-dysfunction, orthostatic-intolerance, syncope]
-last_updated: 2026-08-10
+last_updated: 2026-10-15
+aliases: ["VVS", "Reflex Syncope", "Neurocardiogenic Syncope"]
 ---
 
 # Vasovagal Syncope (VVS)
@@ -102,6 +103,7 @@ last_updated: 2026-08-10
 - Midodrine benefit unproven in adequately powered conventional placebo-controlled RCT in adults (POST 4 was ongoing at time of guideline)
 - Fludrocortisone benefit remains borderline — POST 2 trend only, unpublished; pediatric trial favoured placebo
 - Tilt training (clinic-based): possible benefit but insufficient evidence for formal recommendation
+- **Ambulatory cardiac monitoring does not reduce syncope in unexplained syncope, where VVS predominates.** ASPIRED (NEJM 2026; n=2,234 patients with syncope unexplained after ED assessment) randomized 14-day ambulatory ECG monitoring versus standard care and found **no difference in patient-reported syncope episodes at 1 year** (1.37 vs 1.58; IRR 0.89; 95% CI 0.68–1.18) and identical recurrence (27.9% vs 28.6%) — despite tripling detection of clinically significant arrhythmia (22.0% vs 9.0%) and halving time to detection. Reflex syncope is the commonest cause of unexplained syncope and is **not diagnosable by rhythm monitoring**, so the trial's null result is the expected consequence of a population dominated by this mechanism. Practical implication: for a patient with a typical vasovagal history, prolonged monitoring carries a low pre-test probability of a diagnostic arrhythmia and should not be justified by the expectation of fewer syncopal episodes ([[sources/Syncope-ASPIRED-NEJM-2026]] — very high)
 - Positive tilt test as a contraindication to pacing — requires prospective validation
 - Genetic and molecular causes of VVS susceptibility unexplored
 - Two distinct physiologic phenotypes (low-pressure vs normal-pressure) described but not yet used to guide personalised therapy
@@ -122,3 +124,4 @@ last_updated: 2026-08-10
 - [[sources/POTS-IST-VVS-HRS-2015]]
 - [[sources/syncope-aha-acc-hrs-2017]]
 - [[sources/Syncope-Kenny-NEJM-2026]]
+- [[sources/Syncope-ASPIRED-NEJM-2026]]

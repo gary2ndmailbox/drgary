@@ -3,6 +3,7 @@ dg-publish: true
 title: "Fabry Cardiomyopathy"
 tags: [fabry-disease, cardiomyopathy, hypertrophic-cardiomyopathy, lysosomal-storage-disorders]
 last_updated: 2026-04-19
+summary: "Fabry cardiomyopathy is the cardiac manifestation of Anderson–Fabry disease (AFD), resulting from progressive Gb3 glycolipid accumulation in cardiomyocytes, intramyocardial vessels, endocardium, valvular..."
 ---
 
 # Fabry Cardiomyopathy
@@ -100,6 +101,13 @@ Fabry cardiomyopathy is the cardiac manifestation of Anderson–Fabry disease (A
 - **Conduction system:** Sinus bradycardia, chronotropic incompetence (common, worsen HF); AV block (less common, advanced disease).
 - ([[sources/fabry-ehj-2024]], rating: high)
 
+### Conduction Disease and Device Therapy
+
+- **A short PR interval is the earliest conduction finding,** reflecting glycosphingolipid deposition in the AV node region and accessory pathways; it precedes progressive AV block, and conduction tissue fibrosis and infiltration produce more advanced block in later disease. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+- **Six per cent of young patients require a bradyarrhythmia device,** which makes Fabry disease a clinically relevant cause of conduction disease in young adults investigated for unexplained complete heart block.
+- **Device selection when LVEF is ≤35%:** an ICD or CRT-D is preferred over a pacemaker alone, because the pacing indication coexists with a cardiomyopathy carrying SCD risk. The same applies to Danon disease.
+- **LBBB distorts T1 mapping.** Mechanical dyssynchrony produces artefactual T1 values, so endocardial and epicardial contours require manual correction to preserve mapping accuracy.
+
 ### Management of Cardiac Complications
 
 #### General Principles
@@ -156,3 +164,4 @@ Fabry cardiomyopathy is the cardiac manifestation of Anderson–Fabry disease (A
 ## Sources
 - [[sources/fabry-ehj-2024]]
 - [[sources/fabry-pcvd-2025]]
+- [[sources/conduction-disorders-jaha-2025]]

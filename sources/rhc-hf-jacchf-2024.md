@@ -125,27 +125,131 @@ Right heart catheterization; heart failure; hemodynamic assessment; cardiogenic 
 - Fistula evaluation: measure baseline hemodynamics → repeat after 1-minute fistula compression (shown safe); whether predictive of long-term improvement if fistula modified is unknown
 - Fistula takedown/modification → possible cardiac reverse remodeling or improved HF severity in some patients
 
+## Data From Embedded Figures and Tables
+The source PDF presents its figures as images and its tables as typeset grids. After the 2026-10-16 re-conversion, **Tables 1–4 are searchable markdown text** in `raw/RHC-HF-JACCHF-2024.md` (an improvement on the previous conversion, where they were images only), while the **figures remain images** and are transcribed here with their images embedded. The figure-specific data below — the normal ranges, the 2×2 classification cut-offs, the SCAI criteria in full, and the transplant-allocation thresholds — is stated in the running text only partially or not at all.
+
+### Figure 1 — Hemodynamic Classification of Heart Failure Patients
+![](/raw/assets/RHC-HF-JACCHF-2024.pdf-0003-06.png)
+
+A 2×2 classification on **CI 2.2 L/min/m²** and **PCWP 18 mmHg** — the modern cut-offs, not the original Forrester values:
+
+| | **PCWP < 18 mmHg** | **PCWP ≥ 18 mmHg** |
+|---|---|---|
+| **CI ≥ 2.2 L/min/m²** | **"Warm and Dry"** — normal or vasodilatory shock | **"Warm and Wet"** — congestion |
+| **CI < 2.2 L/min/m²** | **"Cold and Dry"** — euvolemic cardiogenic shock or hypovolemic shock | **"Cold and Wet"** — cardiogenic shock |
+
+### Figure 2 — Basics of RHC Hemodynamics: Normal Ranges
+![](/raw/assets/RHC-HF-JACCHF-2024.pdf-0004-04.png)
+
+| Variable | Normal range (mmHg) |
+|---|---|
+| **Right atrium** | **0–6** |
+| **Right ventricle** | Systolic **20–34**; Diastolic **0–6** |
+| **Pulmonary artery** | Systolic **20–34**; Diastolic **8–12**; Mean **≤ 20** |
+| **Pulmonary capillary wedge pressure** | **4–14** |
+
+- The figure also shows representative tracings labelling the **a-wave** (atrial contraction), **v-wave** (venous return into the atria), and the **x- and y-descents**, for both RA pressure and PCWP
+
+### Figure 3 — Examples of Hemodynamic Tracings
+![](/raw/assets/RHC-HF-JACCHF-2024.pdf-0007-05.png)
+
+| Panel | Finding | Interpretation |
+|---|---|---|
+| **A** | Simultaneous LV and RV pressure traces, **constrictive pericarditis** | With **inspiration**, LV systolic pressure falls (the gradient from pulmonary veins to LV decreases → acute LV underfilling and reduced stroke volume) while RV systolic pressure rises (amplified venous return → increased RV stroke volume). **The opposite occurs during expiration.** A respiratory variation of **>30 mmHg** is observed |
+| **B** | PCWP trace with simultaneous ECG (II, III, aVL) | **Severe mitral regurgitation** — **tall v-waves** in the PCWP tracing |
+
+- **This is the tracing evidence for the two commonest interpretive errors**: respiratory variation (panel A) and v-wave inflation of the mean (panel B). Both mandate reading at end-expiration and, where large v-waves are present, reporting the mean PCWP
+
+### Figure 4 — Cardiogenic Shock Classification (SCAI Stages A–E)
+![](/raw/assets/RHC-HF-JACCHF-2024.pdf-7-0.png)
+
+The full haemodynamic and biochemical criteria for each SCAI stage. Note that **the running text states these criteria only in part**; the re-converted markdown carries them but with the columns interleaved, so the image remains the readable source.
+
+| Stage | Criteria |
+|---|---|
+| **A — At risk** | **SBP > 100**; CI **≥ 2.5**; RAP **< 10**; PA saturation ≥ 65%; normal renal function and lactate |
+| **B — Beginning CS** | **SBP < 90** or **MAP < 60** (or ≥ 30 drop from baseline); pulse **≥ 100**; CI **≥ 2.2**; PA sat ≥ 65%; normal lactate; mild renal impairment; elevated BNP |
+| **C — Classic CS** | BP criteria of Stage B **plus drugs/devices to maintain BP above target**; **CI < 2.2**; **PCWP > 15**; **RAP/PCWP ≥ 0.8**; **PAPI ≤ 1.85**; **CPO ≤ 0.6**; **lactate ≥ 2**; > 50% drop in GFR; increased LFTs; elevated BNP |
+| **D — Deteriorating** | Any of Stage C **AND** multiple pressors **OR** a mechanical circulatory support device; **lactate rising and persistently > 2**; deteriorating renal function; worsening LFTs; rising BNP |
+| **E — Extremis** | **No SBP without resuscitation**; **PEA or refractory VT/VF**; hypotension with maximum support; **pH ≤ 7.2**; **lactate ≥ 8**; **base deficit > 10** |
+
+### Figure 5 — Diagnosis of Pulmonary Hypertension
+![](/raw/assets/RHC-HF-JACCHF-2024.pdf-0011-05.png)
+
+Starting from **mean PAP > 20 mmHg**, the three phenotypes separate on PCWP and PVR:
+
+| Phenotype | PCWP | PVR |
+|---|---|---|
+| **Precapillary PH** | **≤ 15 mmHg** | **> 2 WU** |
+| **Isolated postcapillary PH** | **> 15 mmHg** | **≤ 2 WU** |
+| **Combined pre- and postcapillary PH** | **> 15 mmHg** | **> 2 WU** |
+
+### Figure 6 — Assessment of Portal Hypertension
+![](/raw/assets/RHC-HF-JACCHF-2024.pdf-0013-05.png)
+
+A balloon catheter is advanced to wedge in a hepatic vein; when inflated, the pressure obtained reflects **portal venous pressure**, and the clinical state is read from the gradient:
+
+| Hepatic vein pressure | Hepatic vein wedge pressure | Gradient | Clinical condition |
+|---|---|---|---|
+| 6 | 8 | **2** | Normal |
+| 6 | 18 | **12** | Portal hypertension, no venous congestion |
+| 18 | 22 | **4** | Venous congestion, no portal hypertension |
+| 18 | 28 | **10** | Portal hypertension and venous congestion |
+
+- **The gradient between hepatic vein pressure and hepatic venous wedge pressure is normally 2–4 mmHg; a gradient > 5 mmHg reflects portal hypertension.** The four rows are the worked examples that distinguish congestion from portal hypertension when both pressures are elevated
+
+### Central Illustration — Use of Right Heart Catheterization in Heart Failure
+![](/raw/assets/RHC-HF-JACCHF-2024.pdf-0009-05.png)
+
+The paper's summary figure, carrying four distinct threshold sets:
+
+- **Cardiogenic shock** — haemodynamic goals: **CVP 8–12**, **PCWP 15**, **cardiac index > 2.2**. Haemodynamics can indicate the need to escalate care *before* irreversible end-organ damage
+  - **RV shock**: RAP **> 14**, PCWP **< 18**, PAPI **< 1.5**, RAP/PCWP **> 0.6**
+  - **LV shock**: RAP **< 14**, PCWP **> 18**, PAPI **> 1.5**, RAP/PCWP **< 0.6**
+  - **BiV shock**: RAP **> 14**, PCWP **> 18**, PAPI **< 1.5**, RAP/PCWP **variable** (> 0.6 or < 0.6)
+- **Heart failure** — assess the haemodynamic profile when uncertain: **cold vs warm**, **wet vs dry**; identify low-output HF that may need inotropic support and referral for LVAD/transplantation. **Exercise RHC is indicated for patients with suspected HFpEF and normal baseline haemodynamics**
+- **Heart transplantation** — the current U.S. allocation system uses haemodynamic data to prioritise patients with cardiogenic shock: **CI < 1.8 L/min/m²**, **PCWP > 15 mmHg**, **systolic BP < 90 mmHg** → **Status 1–3**. Significant secondary PH is a risk factor for post-transplant RV failure and primary graft dysfunction: **PA systolic > 50 mmHg**, **TPG ≥ 15 mmHg**, **PVR ≥ 3 WU** → **vasodilator challenge**
+- **LVAD** — haemodynamic risk factors for RV failure after LVAD: **RAP/PCWP**, **PAPI**, **RVSWI** → **RV Risk Score**. A haemodynamic **ramp study** optimises speed to lower RAP and PCWP. Late RV failure is a major cause of long-term LVAD morbidity
+- **Core measured variables**: RAP, RVP, PAP, PCWP, CO/CI, plus the derived TPG, PVR, RVSWI, PAPI and CPO
+
+### Tables 1–4 (now text in the markdown)
+- **Table 1 — Common clinical occurrences during RHC**: a mechanism/troubleshooting grid for improper zeroing, overdamping, catheter whip, under-wedged and over-wedged PCWP tracing, significant respiratory variation, MR with tall v-waves, and inaccurate CO by thermodilution and by Fick. **Note that over-wedging "can cause pulmonary artery rupture"** and is characterised by loss of a- and v-waves with loss of respiratory variation
+- **Table 2 — Calculations to obtain during RHC**: every derived variable with its formula and normal range — **TPG = mean PAP − PCWP (< 12)**; **PVR = TPG/CO (< 2)**; **SVR = (MAP − RAP)/CO × 80 (900–1,200 dyne·s/cm⁵)**; **PAPI = (PA systolic − PA diastolic)/RAP (> 2.0)**; **RVSWI = (mean PAP − RAP) × (CI/HR × 1,000) × 0.0136 (> 8 g·m/m²/beat)**; **CPO = (MAP − RAP) × CO / 451 (> 1.0 W)**
+- **Table 3 — Clinical criteria suggesting the need for RHC in chronic HFrEF**
+- **Table 4 — Use of RHC in patients with durable LVAD**: Class I for recurrent HF symptoms (RV failure, device malfunction, inadequate LV unloading) and for heart transplantation evaluation (assess TPG and PVR; reversibility testing if PVR > 3 WUs; serial testing if extended wait-time); Class IIa for ramp study and for myocardial recovery assessment. Based on the 2023 ISHLT MCS guidelines
+
 ## Limitations of the document
 - Narrative state-of-the-art review (not systematic review or meta-analysis); evidence quality not formally graded
 - Many recommendations based on observational data and expert consensus; no CS-specific RCT for RHC (PACCS ongoing)
 - RCT benefit data for RHC in HF hospitalization/survival gaps acknowledged
 - Most exercise hemodynamic protocols from tertiary/specialized centres; not widely generalizable
 - Heart transplant allocation analysis limited to US system (2018 policy)
+- **Figures survive only as images.** All six figures and the Central Illustration are graphics with no selectable text in the PDF, so their content is not searchable in `raw/RHC-HF-JACCHF-2024.md`. All have been read and transcribed into *Data From Embedded Figures and Tables* above — but that transcription is manual, and carries a manual-transcription error risk. **Figure 4's criteria are the worst affected**: the re-converted markdown contains them, but with the SCAI stage columns interleaved into an unreadable jumble, so the image is the only legible source for that figure
+- **72 replacement characters (`�`) remain** in the raw markdown, mostly as list-bullet glyphs inside the re-converted tables. They are cosmetic and do not obscure the data, but they will appear in any verbatim quotation from those tables
 
 ## Key Concepts Mentioned
 - [[concepts/Right-Heart-Catheterization]] — primary topic; pitfalls, normal values, clinical applications
-- [[concepts/Invasive-Hemodynamic-Monitoring-CS]] — CS staging, hemodynamic targets, CPO use
-- [[concepts/pulmonary-hypertension]] — PH phenotyping (IpcPH vs CpcPH), PA vasodilators in HF-PH
+- [[concepts/Cardiogenic-Shock]] — CS staging, hemodynamic targets, CPO use
+- [[concepts/Pulmonary-Hypertension]] — PH phenotyping (IpcPH vs CpcPH), PA vasodilators in HF-PH
 - [[concepts/Pulmonary-Artery-Pulsatility-Index]] — LVAD and CS thresholds
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — invasive exercise hemodynamics in HFpEF
 
 ## Key Entities Mentioned
 - [[entities/HFpEF]] — 1/3 normal resting PCWP; exercise RHC gold standard
 - [[entities/HFrEF]] — RHC for cardiorenal syndrome, inotrope use
-- [[entities/LVAD]] — pre/post RHC protocol, ramp optimization
-- [[entities/Heart-Transplantation]] — mandatory RHC, vasodilator challenge, allocation criteria
+- Left ventricular assist device (LVAD) — pre/post RHC protocol, ramp optimization
+- Heart transplantation — mandatory RHC, vasodilator challenge, allocation criteria
 
 ## Wiki Pages Updated
+
+**2026-10-16 — re-converted, one figure re-attached, all figures transcribed:**
+- `raw/RHC-HF-JACCHF-2024.md` — re-converted with the pinned `pymupdf4llm` engine: headings **2 → 19**, table rows **6 → 34**, lines 3,387 → 648, `meta.json` created (16 pages, sha `3753cf3917ad8ccc`). Fixed by the re-conversion: **364 split-word fragments** (`hemody`/`namic`, `trans`/`plantation`), letter-spaced headers (`J A C C : H E A R T F A I L U R E`), and **publisher XML artifacts** (`(Delta:1_given name)` / `(Delta:1_surname)` leaked from Elsevier markup)
+- `wiki/sources/rhc-hf-jacchf-2024.md` — new *Data From Embedded Figures and Tables* section; Figure 4's image re-attached
+- `wiki/concepts/Right-Heart-Catheterization.md` — normal haemodynamic ranges added
+- `wiki/sourceindex.md`, `wiki/wikiindex.md` — rows refreshed
+
+**Why the re-conversion was kept.** The preview initially looked like a loss — 14 images down to 7 — but the figures were checked individually and the loss was **one figure, not seven**: Tables 1–4 became **searchable text tables** (an improvement), and old images `8-0`/`8-1` were two renderings of the same Central Illustration. Figure 4 (`7-0`, the SCAI classification) was genuinely dropped and **has been re-inserted at its caption**. Token count was 10,188 → 10,173 across the conversion, with 364 of the 390 backup-only words being split-word fragments.
+
 - `wiki/sources/rhc-hf-jacchf-2024.md` — created (this file)
 - `wiki/concepts/Right-Heart-Catheterization.md` — added HF-CS vs AMI-CS distinction, portal hypertension assessment, high-output HF, HFpEF exercise statistics, SCAI targets; source_count updated
 - `wiki/concepts/Invasive-Hemodynamic-Monitoring-CS.md` — added HF-CS vs AMI-CS distinction; source updated

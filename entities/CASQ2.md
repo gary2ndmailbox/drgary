@@ -7,7 +7,7 @@ tags:
   - channelopathies
   - CPVT
   - gene-therapy
-last_updated: 2026-05-10
+last_updated: 2026-10-26
 ---
 
 # CASQ2 (Calsequestrin-2)
@@ -44,6 +44,8 @@ CASQ2 encodes calsequestrin-2 (CSQ2), the principal luminal Ca²⁺ buffer of th
 - CASQ2 is included in the **ACMG Secondary Findings v3.1 list** as a clinically actionable gene (CPVT panel: RYR2, CASQ2, TRDN, TECRL, CALM1). ([[sources/incident-gene-aha-2023]], [[sources/consumer-genetictest-aha-2025]], rating: high)
 - **AHA 2020 genetic testing recommendation:** CASQ2 testing recommended in all CPVT probands; cascade genetic testing in first-degree relatives once a P/LP variant is identified. ([[sources/genetic-test-aha-2020]], rating: high)
 - In the Giudicessi diagnostic scorecard for CPVT pre-test probability, a pathogenic/likely pathogenic result in RYR2, CASQ2, TRDN, or CALM1-3 = **+4 points** (increases CPVT probability); a VUS = 0; a negative result in these genes = **−1 point**. ([[sources/cpvt-jcm-2024]])
+- **Incidental CASQ2 variants are usually heterozygous and non-diagnostic.** In 6,517 clinical WES referrals, CASQ2 accounted for 15.5% of rare CPVT-gene variants, and 8.6% of CASQ2 variants were classified likely pathogenic versus 1.2% of RYR2 variants; however, all likely pathogenic variants were heterozygous, only four individuals carried homozygous VUSs, and CPVT2 is autosomal recessive. A single heterozygous CASQ2 variant — even if reported as likely pathogenic — does not establish CPVT2 without a second hit or functional evidence. ([[sources/cpvt-exome-circep-2017]], rating: high)
+- **Background rate:** 8.8% of unselected WES referrals carried a rare RYR2/CASQ2 variant (97.7% VUS) versus 6.0% of healthy ExAC controls and 60.1% of clinically robust CPVT cases; incidental CASQ2 VUSs should not trigger cascade testing. ([[sources/cpvt-exome-circep-2017]], rating: high)
 
 ### Relationship to TRDN and TECRL
 - **TRDN (triadin):** Anchors CASQ2 to the junctional SR membrane and directly connects it to RYR2. TRDN LOF → reduced RYR2, CASQ2, and junctin protein levels simultaneously → defective excitation-contraction coupling → CPVT phenotype (CPVT5, AR, ClinGen Definitive). ([[sources/genetics-va-fcvm-2022]], rating: medium)
@@ -60,6 +62,9 @@ CASQ2 is the most clinically advanced target for inherited arrhythmia gene thera
 - **Engineered calmodulin delivery via AAV9:** Modified calmodulin protein increased RYR2 refractoriness and prevented arrhythmic events in CASQ2-R33Q model. Mutation-agnostic approach but carries inherent proarrhythmic risk given that calmodulin gene mutations themselves cause severe channelopathies. ([[sources/gene-therapy-arrhythmia-2025]], [[sources/aav-gene-therapy-arrhythmia-hr-2024]])
 - **CaMKII inhibitory peptide (AIP) via AAV9 (Bezzerides 2019):** Mutation-agnostic pathway modulation; suppressed Ca²⁺ dysregulation and arrhythmias in CASQ2 KO mice. ([[sources/gene-therapy-arrhythmia-2025]])
 - **Triadin gene replacement:** Also individually sufficient to eliminate arrhythmia in CASQ2-deficient models — consistent with TRDN-CASQ2 interdependence. ([[sources/aav-gene-therapy-arrhythmia-hr-2024]])
+- **The mechanism depends on how the variant fails.** CASQ2 variants that prevent dimerisation mislocalise and are degraded; variants that preserve dimerisation but block polymerisation are retained in the junctional SR and compromise wild-type protein as a "poison peptide". Overexpression of functional wild-type CASQ2 is therapeutic for the first class; whether it also rescues the dominant-negative class is untested. ([[sources/gene-therapy-arrhythmia-cjca-2026]], rating: high)
+- **The transduction threshold has been measured here.** In *CASQ2* p.D307H mice a transduction rate **above 33%** was required to abolish arrhythmia entirely, though lower rates still prevented sustained VT — one of the few direct preclinical estimates, and consistent with the 30–50% figure predicted by modelling. See [[concepts/Gene-Therapy-Transduction-Threshold]]. ([[sources/gene-therapy-arrhythmia-cjca-2026]])
+- **Human trial — NCT07148089 (Phase Ib).** AAV8-CASQ2 by intravenous injection in ~18 *RYR2*-CPVT1 patients: two adult dose-finding cohorts, then a cohort aged 7–17, with adverse events to 1 year, follow-up to 5 years, and ventricular arrhythmia score on exercise testing at day 180 as the efficacy endpoint. Note the serotype change — the clinical programme uses **AAV8**, while the preclinical CASQ2 work was done with AAV9. ([[sources/gene-therapy-arrhythmia-cjca-2026]], rating: high)
 - See [[concepts/AAV-Gene-Delivery]] for packaging constraints and clinical translation challenges.
 
 ## Contradictions / Open Questions
@@ -80,8 +85,10 @@ CASQ2 is the most clinically advanced target for inherited arrhythmia gene thera
 - Related to [[concepts/Incidental-Cardiovascular-Variants]]
 - Related to [[concepts/Epigenetics-Cardiac-Arrhythmia]]
 - Related to [[concepts/Calmodulinopathy]]
+- Related to [[concepts/Gene-Therapy-Transduction-Threshold]] — the >33% figure measured in this gene
 
 ## Sources
+- [[sources/gene-therapy-arrhythmia-cjca-2026]]
 - [[sources/channelopathies-jaha-2025]]
 - [[sources/cpvt-jcm-2024]]
 - [[sources/arrhythmia-genetics-mgenetik-2025]]
@@ -91,3 +98,4 @@ CASQ2 is the most clinically advanced target for inherited arrhythmia gene thera
 - [[sources/clingen-summary-2026-05-09]]
 - [[sources/aav-gene-therapy-arrhythmia-hr-2024]]
 - [[sources/genetic-test-aha-2020]]
+- [[sources/cpvt-exome-circep-2017]]

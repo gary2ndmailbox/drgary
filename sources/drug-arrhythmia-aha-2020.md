@@ -5,7 +5,7 @@ date_ingested: 2026-04-19
 source_type: consensus
 Citation: "Tisdale JE, Chung MK, Campbell KB, Hammadah M, Joglar JA, Leclerc J, Rajagopalan B; on behalf of the American Heart Association Clinical Pharmacology Committee of the Council on Clinical Cardiology and Council on Cardiovascular and Stroke Nursing. Drug-induced arrhythmias: a scientific statement from the American Heart Association. Circulation. 2020;142:e214–e233."
 DOI: "https://doi.org/10.1161/CIR.0000000000000905"
-tags: [drug-induced-arrhythmias, torsades-de-pointes, QT-prolongation, Brugada-syndrome, arrhythmia-management]
+tags: [drug-induced-arrhythmias, torsades-de-pointes, QT-prolongation, brugada-syndrome, arrhythmia-management]
 rating: very high
 raw_path: raw/Drug-Arrhythmia-AHA-2020.md
 ---

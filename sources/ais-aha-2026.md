@@ -5,7 +5,7 @@ date_ingested: 2026-04-24
 source_type: guideline
 Citation: "Prabhakaran S, et al. 2026 AHA/ASA Guideline for Early Management of Patients With Acute Ischemic Stroke. Stroke. 2026;57:e00–e00."
 DOI: "https://doi.org/10.1161/STR.0000000000000513"
-tags: [acute-ischemic-stroke, endovascular-thrombectomy, thrombolysis, stroke-management, guideline]
+tags: [acute-ischemic-stroke, endovascular-thrombectomy, thrombolysis, stroke-management, guidelines]
 rating: very high
 raw_path: raw/Acute-CVA-AHA-2026.md
 ---

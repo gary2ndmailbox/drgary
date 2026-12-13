@@ -3,6 +3,8 @@ dg-publish: true
 title: "Constrictive Pericarditis"
 tags: [pericarditis, constrictive-pericarditis, cardiac-imaging, heart-failure, pericardiectomy]
 last_updated: 2026-05-27
+aliases: ["Constrictive Pericardial Disease"]
+summary: "Loss of pericardial elasticity causing impaired diastolic ventricular filling, presenting as a heart failure syndrome typically with preserved ejection fraction."
 ---
 
 # Constrictive Pericarditis
@@ -99,4 +101,4 @@ Key distinguishing features from restrictive cardiomyopathy [[sources/pericardit
 - Related to [[entities/Heart-Failure]] — presents as HF with preserved EF
 
 ## Sources
-- [[sources/pericarditis-acc-2025]] — Primary source; 2025 ACC Expert Consensus Statement
+- [[sources/pericarditis-acc-2025]]

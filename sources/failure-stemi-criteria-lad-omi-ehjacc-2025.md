@@ -81,7 +81,7 @@ Acute coronary syndromes, STEMI, OMI, LAD occlusion, STEMI criteria, Electrocard
 - Financial conflicts: key authors have equity in Powerful Medical (Queen of Hearts developer)
 
 ## Key Concepts Mentioned
-- [[concepts/OMI-NOMI-Paradigm]] — central framework; STEMI/NSTEMI replaced by occlusion vs non-occlusion
+- [[entities/Acute-Coronary-Syndrome]] — central framework; STEMI/NSTEMI replacement by occlusion vs non-occlusion
 - [[concepts/ST-T-Changes]] — STEMI criteria inadequacy; hyperacute T-waves; subtle STE; de Winter pattern
 - [[concepts/Hyperacute-T-waves]] — present in 85% of subtle LAD OMI; not defined by amplitude alone; do not evolve to STEMI criteria
 

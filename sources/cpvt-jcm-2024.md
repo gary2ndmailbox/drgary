@@ -20,7 +20,7 @@ raw_path: raw/CPVT-JCM-2024.md
 - **DOI:** https://doi.org/10.3390/jcm13061781
 
 ## Overview
-Comprehensive 2024 narrative review of CPVT covering history, epidemiology, genetics, pathophysiology, diagnosis, prognosis/risk stratification, and the full spectrum of therapeutic interventions. The management section reflects a contemporary paradigm shift: ICD is now a last resort reserved for cases where triple therapy (nadolol + flecainide + LCSD) has failed, supported by international registry data showing worse outcomes in ICD recipients attributable to ICD proarrhythmia. The Giudicessi diagnostic scorecard is presented as a novel pre-test probability tool for CPVT that can reduce the RyR2 VUS rate from 48% to 7%. Gene therapy strategies (CASQ2 AAV replacement, allele-specific RNAi, CRISPR/Cas9) and iPSC-CM platforms are reviewed as future frontiers with outstanding immune response challenges.
+Comprehensive 2024 narrative review of CPVT covering history, epidemiology, genetics, pathophysiology, diagnosis, prognosis/risk stratification, and the full spectrum of therapeutic interventions. The management section reflects contemporary practice: ICD is now a last resort reserved for cases where triple therapy (nadolol + flecainide + LCSD) has failed, supported by international registry data showing worse outcomes in ICD recipients attributable to ICD proarrhythmia. The Giudicessi diagnostic scorecard is presented as a novel pre-test probability tool for CPVT that can reduce the RyR2 VUS rate from 48% to 7%. Gene therapy strategies (CASQ2 AAV replacement, allele-specific RNAi, CRISPR/Cas9) and iPSC-CM platforms are reviewed as future frontiers with outstanding immune response challenges.
 
 ## Keywords
 Catecholaminergic polymorphic ventricular tachycardia; arrhythmias; sudden cardiac death; beta-blockers; flecainide; left cardiac sympathetic denervation; gene therapy; electrophysiology; precision medicine
@@ -132,8 +132,8 @@ Novel pre-test probability tool for CPVT1 (RyR2-mediated CPVT). Integrates:
 - **Complications:** Ptosis, Horner syndrome, harlequin flushing (post-aerobic exercise/emotional excitement), pneumothorax, neuropathic pain — infrequent and usually transient; LCSD improves quality of life in LQTS/CPVT patients who have an ICD
 - Not curative: one-third of patients still experience arrhythmia recurrence; not recommended as standalone therapy
 
-#### §8.3.2 ICD — Paradigm Shift
-- **Historical Class I → now last resort:** Paradigm shift toward reserving ICD for rare cases where nadolol/propranolol + flecainide + LCSD has proven inadequate
+#### §8.3.2 ICD — Restricted Role
+- **Historical Class I → now last resort:** Contemporary consensus reserves ICD for rare cases where nadolol/propranolol + flecainide + LCSD has proven inadequate
 - **Proarrhythmia:** ICD shocks cause catecholamine surge → adrenergic drive → further SR Ca²⁺ release → more VT → more shocks → potentially lethal electrical storm; polymorphic VT and bidirectional VT shocks fail 99%; VF shocks succeed 94%
 - **Meta-analysis (53 studies, 1429 patients; 35% with ICD):** 40% had ≥1 appropriate shock; 21% ≥1 inappropriate shock; 20% electrical storm; 60% (7) deaths attributed to ICD-associated incessant VT
 - **International CPVT registry (136 patients with sentinel SCA):** Adverse outcome (SCD/SCA/syncope/appropriate shock) 47% with ICD vs 15.8% without ICD (confounded: no-ICD group received higher proportion of nadolol/propranolol and more guideline-directed therapy)
@@ -172,12 +172,12 @@ Novel pre-test probability tool for CPVT1 (RyR2-mediated CPVT). Integrates:
 - [[concepts/AAV-Gene-Delivery]] — CASQ2 replacement; CaMKII peptide strategies
 
 ## Key Entities Mentioned
-- [[entities/CPVT]] — comprehensive clinical review; Giudicessi scorecard; ICD paradigm shift; LCSD triple therapy; catheter ablation LV origin data
+- [[entities/CPVT]] — comprehensive clinical review; Giudicessi scorecard; restricted ICD role; LCSD triple therapy; catheter ablation LV origin data
 - [[entities/RYR2]] — hotspot regions; de novo variant severity; penetrance; CNV analysis
 - [[entities/Flecainide]] — 2–3 mg/kg/day dosing; 14-patient RCT; 247-patient multinational cohort; mechanism debate
 - [[entities/CASQ2]] — CPVT2 features; novel neurological manifestations; AAV replacement target
 
 ## Wiki Pages Updated
-- wiki/entities/CPVT.md — Giudicessi diagnostic scorecard; nadolol hazard ratio data; non-adherence data; BB-free strategy; LCSD triple therapy + 63-patient series; ICD paradigm shift meta-analysis + registry data + S-ICD; catheter ablation LV origin finding; ivabradine/verapamil/dantrolene negative data; updated contradictions
+- wiki/entities/CPVT.md — Giudicessi diagnostic scorecard; nadolol hazard ratio data; non-adherence data; BB-free strategy; LCSD triple therapy + 63-patient series; restricted ICD role meta-analysis + registry data + S-ICD; catheter ablation LV origin finding; ivabradine/verapamil/dantrolene negative data; updated contradictions
 - wiki/concepts/Left-Cardiac-Sympathetic-Denervation.md — 63-patient multicenter CPVT series details; triple therapy; RCSD addition; complications; QoL benefit
 - wiki/entities/Flecainide.md — CPVT-specific dosing and trial data (14-patient RCT; 247-patient cohort)

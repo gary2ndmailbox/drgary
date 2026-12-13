@@ -2,7 +2,8 @@
 dg-publish: true
 title: "Semaglutide"
 tags: [GLP-1-receptor-agonist, obesity, heart-failure-preserved-ejection-fraction, cardiovascular-outcomes, weight-management, type-2-diabetes, oral-semaglutide]
-last_updated: 2026-05-25
+last_updated: 2026-11-16
+aliases: ["Ozempic", "Wegovy"]
 ---
 
 # Semaglutide
@@ -33,6 +34,23 @@ Semaglutide is a long-acting glucagon-like peptide-1 (GLP-1) receptor agonist ad
 - **Exploratory:** HF hospitalizations 1 vs 12 (HR 0.08); NT-proBNP fell despite weight loss
 - **Safety:** Serious adverse events 13.3% vs 26.7% (P<0.001); cardiac events 2.7% vs 11.3% (P<0.001); GI AEs led to higher discontinuation in semaglutide arm (35 vs 14 total AE discontinuations)
 ([[sources/semaglutide-stephfpef-nejm-2023]], rating: very high)
+
+### STEP-HFpEF DM — Obesity-HFpEF with Type 2 Diabetes (NEJM 2024)
+- **Population:** 616 patients; HFpEF (LVEF ≥45%), **BMI ≥30**, **type 2 diabetes** (HbA1c ≤10%); 108 sites, 16 countries; 52 weeks; placebo-controlled; 32.8% on SGLT2 inhibitors at baseline ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
+- **Dual primary endpoints:**
+  - **KCCQ-CSS: +13.7 vs +6.4 points; difference +7.3 (95% CI 4.1–10.4); P<0.001**
+  - **Body weight: −9.8% vs −3.4%; difference −6.4 percentage points (95% CI −7.6 to −5.2); P<0.001**
+  ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
+- **Confirmatory secondary:** 6-minute walk distance **+14.3 m** (3.7–24.9; P=0.008); hierarchical composite **win ratio 1.58** (1.29–1.94); CRP **treatment ratio 0.67** (0.55–0.80) ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
+- **Weight loss was ~40% smaller than in STEP-HFpEF (−9.8% vs −13.3%), yet symptom benefit was similar** — the authors argue for mechanisms beyond weight loss (decongestion, vascular/skeletal-muscle/mitochondrial function, epicardial fat, inflammation, insulin resistance) ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
+- **SGLT2 inhibitor interaction (prespecified):** KCCQ benefit **+5.3** (−0.2 to 10.7) with SGLT2i vs **+8.3** (4.5–12.1) without; weight difference **−4.7** vs **−7.2** percentage points — directionally consistent but attenuated in SGLT2i users ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
+- **Adjudicated HF events: 7 vs 18 (HR 0.40; 95% CI 0.15–0.92)** — supportive, not hierarchically tested; NT-proBNP ratio 0.8 (0.7–0.9); HbA1c −0.8 percentage points ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
+- **Safety:** serious adverse events **17.7% vs 28.8% (P=0.002)**; no increase in clinically significant hypoglycaemia or diabetic retinopathy; discontinuation for any AE 10.6% vs 8.2% ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
+
+### 2026 ACC HFpEF Expert Consensus Pathway
+
+- The 2026 ACC HFpEF ECDP recommends semaglutide or tirzepatide for symptomatic HFpEF with BMI ≥30 to improve health status and exercise function and potentially reduce worsening HF events, with exercise and nutritional support to mitigate sarcopenic obesity. ([[sources/HFpEF-ACC-JACC-2026]], rating: very high)
+- The recommendation covers the STEP-HFpEF populations and does not extend to HFpEF with BMI <30; semaglutide's KCCQ benefit remains the largest symptomatic effect of any HFpEF therapy, but no mortality benefit has been shown.
 
 ### Mechanism of Benefit in HFpEF
 - Weight loss with visceral adipose tissue reduction lowers blood volume, pericardial restraint, and ventricular interdependence
@@ -93,7 +111,7 @@ The SELECT trial is the landmark RCT establishing semaglutide MACE benefit in pa
 - **Mechanism of benefit in HFpEF — weight loss vs direct drug effects:** The NT-proBNP reduction despite weight loss suggests a hemodynamic benefit beyond weight loss alone, but the relative contributions of weight loss, anti-inflammatory effects, and direct GLP-1 receptor signaling cannot be disentangled from STEP-HFpEF alone. ([[sources/semaglutide-stephfpef-nejm-2023]], rating: very high)
 - **Obesity paradox contradiction:** STEP-HFpEF demonstrates that intentional pharmacologic weight loss benefits HFpEF patients — directly contradicting observational data suggesting weight loss is associated with worse HF prognosis (the obesity paradox). The distinction between intentional vs. unintentional weight loss is critical: prior negative observational data likely captured cardiac cachexia rather than therapeutic weight loss. ([[sources/semaglutide-stephfpef-nejm-2023]], rating: very high)
 - **Durability beyond 1 year:** No plateau observed at 52 weeks, but long-term data are absent. Whether benefits persist after drug discontinuation is unknown.
-- **Applicability to T2DM population:** STEP-HFpEF excluded patients with diabetes. The ongoing STEP-HFpEF DM trial is evaluating semaglutide in obesity-HFpEF + T2DM with much higher SGLT2i use (32%), which will clarify benefit in the broader obesity-HFpEF population.
+- **Applicability to T2DM population — now answered:** STEP-HFpEF excluded patients with diabetes, but **STEP-HFpEF DM** has since shown consistent benefits in obesity-HFpEF with type 2 diabetes (KCCQ +7.3 points; weight −6.4 percentage points; 6MWD +14.3 m; CRP ratio 0.67), with a favourable safety profile despite 32.8% background SGLT2 inhibitor use. The remaining uncertainty is whether the benefit is smaller in SGLT2i users (KCCQ difference 5.3 vs 8.3 points) and whether the HF-event signal (HR 0.40, 7 vs 18 events) survives a properly powered outcome trial ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
 - **Applicability to HFrEF:** Whether semaglutide benefits patients with HFrEF + obesity remains unknown and is an important unanswered question.
 - **Mortality data (HFpEF):** STEP-HFpEF was underpowered for clinical events (3 vs 4 deaths). The striking reduction in HF hospitalizations (1 vs 12) raises the question of whether longer, powered mortality trials would show survival benefit.
 - **SUMMIT (tirzepatide) achieved hard composite endpoint at 104 weeks — does duration explain the difference from STEP-HFpEF?** STEP-HFpEF ran for 52 weeks with only exploratory HF event data (HR 0.08; 13 events). SUMMIT ran for a median 104 weeks and was powered for and met the composite endpoint (HR 0.62). Both drug and duration may explain the divergence — it remains unknown whether semaglutide over 2 years would demonstrate a similar hard outcome benefit. ([[sources/tirzepatide-hfpef-summit-nejm-2025]], rating: very high)
@@ -115,7 +133,9 @@ The SELECT trial is the landmark RCT establishing semaglutide MACE benefit in pa
 
 ## Sources
 - [[sources/semaglutide-stephfpef-nejm-2023]]
+- [[sources/semaglutide-stephfpef-dm-nejm-2024]]
 - [[sources/tirzepatide-hfpef-summit-nejm-2025]]
 - [[sources/masld-nejm-2025]]
 - [[sources/oral-semaglutide-soul-nejm-2025]]
 - [[sources/weight-mx-acc-2025]]
+- [[sources/HFpEF-ACC-JACC-2026]]

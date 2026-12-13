@@ -98,5 +98,5 @@ AF-induced atrial myocyte death contributes to irreversible replacement fibrosis
 - Related to [[entities/KCNH2]] — dominant-negative KCNH2-G628S used in Amit/Soucek AF trials
 
 ## Sources
-- [[sources/biological-tx-af-hrs-2019]] — systematic review + meta-analysis; 25 preclinical studies; primary source
-- [[sources/gene-therapy-arrhythmia-2025]] — broader gene therapy arrhythmia review; overlapping evidence base
+- [[sources/biological-tx-af-hrs-2019]]
+- [[sources/gene-therapy-arrhythmia-2025]]

@@ -104,7 +104,7 @@ Pulmonary arterial hypertension, sotatercept, early initiation, clinical worseni
 
 ## Key Entities Mentioned
 - [[entities/Sotatercept]] — HYPERION as the fourth major trial in the clinical development program; early-disease evidence
-- [[concepts/pulmonary-hypertension]] — early treatment paradigm shift for group 1 PAH
+- [[concepts/Pulmonary-Hypertension]] — early add-on sotatercept strategy for group 1 PAH
 
 ## Wiki Pages Updated
 - `wiki/sources/sotatercept-hyperion-nejm-2025.md` — created

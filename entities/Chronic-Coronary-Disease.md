@@ -2,10 +2,27 @@
 dg-publish: true
 title: "Chronic Coronary Disease"
 tags: [chronic-coronary-disease, secondary-prevention, coronary-artery-disease, angina, revascularization, guidelines]
-last_updated: 2026-05-20
+last_updated: 2026-12-09
+aliases: ["CCD", "CCS", "Chronic Coronary Syndrome", "Stable CAD"]
+summary: "Stable outpatient coronary artery disease hub covering AHA 2023 risk stratification, GDMT (beta-blocker withdrawal post-MI, antiplatelets, lipids), and links to physiology, imaging, and revascularization spokes."
 ---
 
 # Chronic Coronary Disease (CCD)
+
+**Detailed pages.**
+
+| Detailed page | Covers |
+|---|---|
+| [[entities/Left-Main-Coronary-Disease]] | Left main anatomy, CABG vs PCI (EXCEL/NOBLE), and Heart Team selection |
+| [[concepts/Coronary-Microvascular-Dysfunction]] | INOCA/ANOCA endotypes, CFR/IMR diagnosis, and targeted therapy |
+| [[concepts/Coronary-Vasospasm]] | Epicardial and microvascular spasm provocation and CCB/nitrate therapy |
+| [[concepts/Fractional-Flow-Reserve]] | Hyperemic wire physiology thresholds (≤0.80) and deferral trials |
+| [[concepts/Instantaneous-Wave-Free-Ratio]] | Non-hyperemic pressure ratios (iFR ≤0.89) and DEFINE-FLAIR/iFR-SWEDEHEART |
+| [[concepts/Angiography-Based-Coronary-Physiology]] | Wire-free QFR, vFFR, and FFRangio outcomes |
+| [[concepts/Intracoronary-Imaging-Guided-PCI]] | IVUS/OCT-guided stent optimization |
+| [[concepts/Myocardial-Viability]] | STICH, REVIVED-BCIS2, and viability testing in ischemic cardiomyopathy |
+| [[concepts/Beta-Blocker-Post-MI]] | SMART-DECISION, REDUCE-AMI, and REBOOT beta-blocker evidence |
+| [[concepts/AF-Stable-CAD-Antithrombotic]] | OAC monotherapy de-escalation in AF with stable CAD |
 
 ## Details of the Concept
 Chronic coronary disease (CCD) is an umbrella term for stable outpatient presentations of coronary artery disease. It encompasses patients post-ACS/revascularisation once stabilised, those with ischaemic cardiomyopathy, stable angina syndromes managed medically, coronary vasospasm or microvascular angina (INOCA), and coronary disease detected incidentally on screening. CCD represents a clinical continuum from the acute phase of ACS into long-term outpatient management. Approximately 20.1 million Americans have CCD; it remains the leading cause of death in the US and worldwide despite an ~25% relative decline in CHD death over the past decade.
@@ -47,7 +64,7 @@ Chronic coronary disease (CCD) is an umbrella term for stable outpatient present
 - **Extended DAPT >12 months (up to 3 years) for prior MI + low bleeding COR 2b/A:** PEGASUS-TIMI 54 — ticagrelor 60 mg BID: 16% reduction in CV death/MI/stroke; NNT ~91; increased major bleeding ([[sources/CCS-AHA-2023]], rating: very high)
 - **Low-dose rivaroxaban 2.5 mg BID + aspirin COR 2a/B-R:** High ischaemic risk, low-moderate bleeding, no OAC/DAPT indication — COMPASS trial: composite CV death/stroke/MI 4.1% vs 5.4%; major bleeding higher (3.1% vs 1.9%) ([[sources/CCS-AHA-2023]], rating: very high)
 - See [[concepts/DAPT-Strategies]] for full antiplatelet strategy details ([[sources/CCS-AHA-2023]], rating: very high)
-- **DOAC monotherapy in CCD + AF beyond the early period:** May be considered after 1 year post-PCI (COR 2b/C-LD based on AFIRE). EPIC-CAD (NEJM 2024) now provides the largest standard-dose DOAC RCT evidence: edoxaban monotherapy vs edoxaban + antiplatelet — NACE HR 0.44 (P<0.001), bleeding HR 0.34, ischemic events NS (underpowered). See [[concepts/AF-Stable-CAD-Antithrombotic]]. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high)
+- **DOAC monotherapy in CCD + AF beyond the early period:** May be considered after 1 year post-PCI (COR 2b/C-LD based on AFIRE). EPIC-CAD (n=1,040, standard-dose edoxaban) and ADAPT AF-DES (n=960, DES-specific, clopidogrel comparator) both met their net-benefit endpoints — NACE HR 0.44 and 0.54 respectively — with bleeding reduction driving the result, ischaemic events not significantly different, and stent thrombosis 0.4% in both ADAPT arms. See [[concepts/AF-Stable-CAD-Antithrombotic]]. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high; [[sources/adapt-af-des-nejm-2026]], rating: high)
 
 ### Colchicine
 - **COR 2b/B-R:** 0.5 mg daily for secondary prevention of recurrent ASCVD events
@@ -94,9 +111,9 @@ Chronic coronary disease (CCD) is an umbrella term for stable outpatient present
 - **Beta-blocker de-escalation — partially resolved by SMART-DECISION 2026:** The 2023 CCD guideline flagged this as an evidence gap with multiple RCTs pending. SMART-DECISION (n=2540, NEJM 2026) now provides RCT evidence that discontinuation is noninferior to continuation in stable LVEF ≥40%, no-HF patients ≥1 year post-MI. Remaining open questions: (1) safe timing of discontinuation earlier than 4.7 years post-MI; (2) LVEF 40–49% subgroup — insufficient data; (3) generalisability beyond Korean populations; (4) wide NI margin (1.4) means small risk increases cannot be excluded. Guideline recommendation may be upgraded in future revision. ([[sources/BB-SMARTDECISION-NEJM-2026]], rating: very high; [[sources/CCS-AHA-2023]], rating: very high)
 - **Colchicine: positive LoDoCo2/COLCOT vs neutral CLEAR/CHANCE-3/CONVINCE — net benefit now uncertain:** LoDoCo2 (stable CAD; 31% RRR) and COLCOT (post-MI; 23% RRR) supported colchicine and led to ESC Class IIa and FDA approval. CLEAR (NEJM 2025; n=7,062; 649 events; HR 0.99; P=0.93), CHANCE-3 (ischemic stroke; neutral), and CONVINCE (ischemic stroke; neutral) are three subsequent large RCTs showing no MACE reduction. CLEAR is the largest and most recent post-MI trial. The non-cardiovascular death signal from COPS was not replicated in COLCOT, LoDoCo2, or CLEAR; CLEAR showed numerically lower non-CV deaths in the colchicine arm. A guideline re-evaluation is anticipated; colchicine benefit in stable and acute coronary disease is now uncertain when the full trial evidence is considered. See [[concepts/Colchicine-in-Cardiovascular-Disease]]. ([[sources/colchicine-ami-clear-nejm-2025]], rating: very high; [[sources/CCS-AHA-2023]], rating: very high)
 - **ISCHEMIA late benefit discordance:** No MACE benefit at 3–4 years; but CV mortality reduction at 7 years in invasive arm. Whether this represents a late protective effect or statistical fluctuation is unresolved. ([[sources/CCS-AHA-2023]], rating: very high)
-- **Icosapent ethyl REDUCE-IT mineral oil placebo controversy:** Consistent with [[concepts/Dyslipidemia-Management]] contradiction — ACC/AHA 2023 CCD gives only COR 2b; REDUCE-IT mineral oil may have inflated benefit estimate. ([[sources/CCS-AHA-2023]], rating: very high)
+- **Icosapent ethyl REDUCE-IT mineral oil placebo controversy:** Consistent with [[concepts/Dyslipidemia]] contradiction — ACC/AHA 2023 CCD gives only COR 2b; REDUCE-IT mineral oil may have inflated benefit estimate. ([[sources/CCS-AHA-2023]], rating: very high)
 - **Inclisiran MACE data:** Bempedoic acid and inclisiran listed as COR 2b options — CLEAR Outcomes (bempedoic acid MACE reduction 13%) published after guideline; inclisiran CVOT still ongoing. Future guideline update may upgrade bempedoic acid to COR 2a or higher. ([[sources/CCS-AHA-2023]], rating: very high)
-- **OAC monotherapy in stable CCD + AF — AFIRE vs EPIC-CAD vs guideline COR discordance:** AFIRE (2019) showed rivaroxaban monotherapy noninferior to combination in stable CCD + AF; CCC-AHA 2023 gives this COR 2b/C-LD. EPIC-CAD (2024) now provides the largest and most methodologically rigorous RCT evidence with standard-dose edoxaban (NACE HR 0.44; NNT 10.6; ischemic events NS but underpowered; bleeding HR 0.34). Both trials support OAC monotherapy but neither was powered for ischemic events — a small residual ischemic risk from removing antiplatelet cannot be excluded. EPIC-CAD is East Asian only, potentially limiting generalizability to Western populations with different bleeding propensity. Guideline upgrade to COR 2a or higher is anticipated. See [[concepts/AF-Stable-CAD-Antithrombotic]]. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high; [[sources/CCS-AHA-2023]], rating: very high)
+- **OAC monotherapy in stable CCD + AF — AFIRE, EPIC-CAD, ADAPT AF-DES and the guideline COR:** AFIRE (2019) showed rivaroxaban monotherapy noninferior to combination; the 2023 AHA/ACC guideline gives this COR 2b/C-LD. EPIC-CAD (2024, standard-dose edoxaban: NACE HR 0.44; NNT 10.6) and ADAPT AF-DES (2026, DES-specific: NACE 9.6% vs 17.2%, HR 0.54; stent thrombosis 0.4% in both arms) now give two independent positive trials. None was powered for ischaemic events individually — ADAPT AF-DES had numerically more strokes on monotherapy (5 vs 4) — so a small residual ischaemic cost cannot be excluded. All are East Asian, and ADAPT AF-DES excluded high-bleeding-risk patients, the group most likely to benefit. Guideline upgrade is anticipated but had not occurred at publication. See [[concepts/AF-Stable-CAD-Antithrombotic]]. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high; [[sources/adapt-af-des-nejm-2026]], rating: high; [[sources/CCS-AHA-2023]], rating: very high)
 - **IVUS Class IA recommendation vs 2026 European RCTs:** Both 2024 ESC and 2025 ACC/AHA guidelines give Class IA to IVUS/OCT for complex and left main PCI. Both IVUS-CHIP (complex PCI; N=2020; NEJM 2026) and IVUS-OPTIMAL (left main PCI; N=806; NEJM 2026) failed to show superiority of IVUS guidance over expert angiography-guided PCI at high-volume European centres. These are the most direct contradictions yet to the Class IA recommendation; guideline revision is anticipated. Whether the neutral results reflect European operator expertise or a genuine absence of benefit requires further investigation. ([[sources/ivus-chip-nejm-2026]], rating: high; [[sources/ivus-optimal-nejm-2026]], rating: high; [[sources/ACS-AHA-2025]], rating: very high)
 
 ---
@@ -104,7 +121,7 @@ Chronic coronary disease (CCD) is an umbrella term for stable outpatient present
 ## Connections
 - Related to [[entities/Acute-Coronary-Syndrome]] — CCD is the chronic phase of ACS; same patient continuum
 - Related to [[concepts/DAPT-Strategies]] — antiplatelet management for both acute and chronic coronary phases
-- Related to [[concepts/Dyslipidemia-Management]] — very high risk definition; stepwise LDL-C lowering
+- Related to [[concepts/Dyslipidemia]] — very high risk definition; stepwise LDL-C lowering
 - Related to [[entities/Heart-Failure]] — ischaemic cardiomyopathy; CABG/SGLT2i/beta-blocker management
 - Related to [[entities/Atrial-Fibrillation]] — anticoagulation in CCD + AF; AFIRE trial; EPIC-CAD
 - Related to [[concepts/AF-Stable-CAD-Antithrombotic]] — OAC monotherapy evidence in stable CCD + AF
@@ -123,3 +140,4 @@ Chronic coronary disease (CCD) is an umbrella term for stable outpatient present
 - [[sources/ivus-optimal-nejm-2026]]
 - [[sources/colchicine-ami-clear-nejm-2025]]
 - [[sources/edoxaban-af-cad-nejm-2024]]
+- [[sources/adapt-af-des-nejm-2026]]

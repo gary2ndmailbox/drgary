@@ -5,7 +5,7 @@ date_ingested: 2026-05-30
 source_type: review article
 Citation: "El-Sherif N, Jalife J. Paroxysmal atrioventricular block: are phase 3 and phase 4 block misnomers? Heart Rhythm. 2009."
 DOI: ""
-tags: [paroxysmal-AV-block, His-Purkinje-system, tachycardia-dependent-block, concealed-conduction, atrioventricular-block]
+tags: [paroxysmal-AV-block, his-purkinje-system, tachycardia-dependent-block, concealed-conduction, atrioventricular-block]
 rating: high
 raw_path: raw/PAVB-HR-2009.md
 ---

@@ -5,7 +5,7 @@ date_ingested: 2026-04-15
 source_type: guideline
 Citation: "Hershberger RE, Givertz MM, Ho CY, Judge DP, Kantor PF, McBride KL, Morales A, Taylor MRG, Vatta M, Ware SM. Genetic Evaluation of Cardiomyopathy—A Heart Failure Society of America Practice Guideline. J Card Fail. 2018;24(5):281-302."
 DOI: "https://doi.org/10.1016/j.cardfail.2018.03.004"
-tags: [genetics, cardiomyopathy, guideline, genetic-testing, cascade-family-screening]
+tags: [genetics, cardiomyopathy, guidelines, genetic-testing, cascade-family-screening]
 rating: very high
 raw_path: raw/Genetic-CMP-JCF-2018.md
 ---

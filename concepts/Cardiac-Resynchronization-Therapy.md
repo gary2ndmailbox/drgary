@@ -1,122 +1,170 @@
 ---
 dg-publish: true
 title: "Cardiac Resynchronization Therapy"
-tags: [cardiac-resynchronization-therapy, heart-failure-reduced-EF, biventricular-pacing, QRS-duration, device-therapy]
-last_updated: 2026-05-30
+tags: [cardiac-resynchronization-therapy, heart-failure-reduced-EF, biventricular-pacing, QRS-duration, device-therapy, conduction-system-pacing]
+last_updated: 2026-11-28
+aliases: ["CRT", "Biventricular Pacing"]
+summary: "Cardiac resynchronization therapy is coordinated pacing of both ventricles — or of the conduction system serving them — to correct the mechanical dyssynchrony produced by a ventricular conduction delay in..."
 ---
 
 # Cardiac Resynchronization Therapy
 
+**Contents.** [[#Definition]] · [[#Key Concepts]] · [[#Indications and Patient Selection]] · [[#Outcomes]] · [[#Conduction System Pacing as an Alternative]] · [[#Electrical Measures of Resynchronisation]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+
+**Detailed pages.**
+
+| Detailed page | Covers |
+|---|---|
+| [[concepts/CRT-Indications]] | Three frameworks compared, effect modifiers, AF and upgrade |
+| [[concepts/CRT-Outcomes]] | Five trials, outcome by domain, CRT-P versus CRT-D |
+| [[concepts/CSP-vs-Biventricular-Pacing]] | Biventricular versus conduction system pacing by outcome |
+| [[concepts/Electrical-Resynchronization-Metrics]] | QRS area, activation timing and lead selection |
+
 ## Definition
-Cardiac resynchronization therapy (CRT) delivers coordinated biventricular pacing to correct mechanical dyssynchrony in patients with heart failure, reduced ejection fraction, and wide QRS. Two device forms: CRT-P (pacing only) and CRT-D (pacing + defibrillator). CRT improves cardiac performance without increasing myocardial oxygen demand, triggers LV reverse remodeling, reduces ventricular arrhythmia burden, and extends survival.
+
+Cardiac resynchronization therapy is **coordinated pacing of both ventricles — or of the conduction system serving them — to correct the mechanical dyssynchrony produced by a ventricular conduction delay** in heart failure with reduced ejection fraction. It improves cardiac performance without increasing myocardial oxygen demand, triggers left ventricular reverse remodelling, reduces ventricular arrhythmia burden and extends survival. ([[sources/HF-ESC-2026]], rating: very high) ([[sources/crt-longterm-raft-nejm-2024]], rating: very high)
 
 ## Key Concepts
 
-### Patient Selection Criteria
-- Core indication (Class I in all major guidelines): NYHA II–III, LVEF ≤35%, LBBB morphology with QRS ≥150ms, on optimal medical therapy ≥3 months [[sources/crt-maditcrt-nejm-2009]] (very high) [[sources/crt-carehf-nejm-2005]] (very high)
-- NYHA III/IV + QRS ≥120ms (with echo dyssynchrony if QRS 120–149ms): established in CARE-HF (HR 0.64 for mortality; P<0.002) [[sources/crt-carehf-nejm-2005]] (very high)
-- NYHA I/II + QRS ≥150ms (LBBB): supported by MADIT-CRT (HR 0.66 composite; QRS ≥150ms HR 0.48 vs 130–149ms HR 1.06; P=0.001 interaction) [[sources/crt-maditcrt-nejm-2009]] (very high)
-- NYHA II/III + LVEF ≤30% + QRS ≥120ms: RAFT eligibility criteria; AF and non-LBBB morphology not excluded [[sources/crt-longterm-raft-nejm-2024]] (very high)
-- CRT-D vs CRT-P: COMPANION showed CRT-D significant mortality reduction (HR 0.64; P=0.003); CRT-P borderline trend (HR 0.76; P=0.059); CARE-HF used CRT-P only (7% residual SCD rate) [[sources/crt-companion-nejm-2004]] (very high) [[sources/crt-carehf-nejm-2005]] (very high)
-- 2025 AUC: NYHA II–III + LVEF ≤35% + LBBB + QRS ≥150ms → A(8–9); non-LBBB QRS ≥150ms → A(7); QRS 120–149ms + LBBB → M(5–6) [[sources/icd-crt-auc-2025]] (high)
+- **The core indication is narrow and well evidenced:** symptomatic HFrEF, LVEF ≤35%, LBBB and QRS ≥150 ms on optimal medical therapy — Class I with level A evidence in every major framework. ([[sources/HF-ESC-2026]], rating: very high)
+- **The effect is large by device-therapy standards:** all-cause mortality HR 0.64 over 29.4 months with CRT-P alone (NNT ≈9), and a heart failure hospitalisation reduction that is larger and more consistent than the mortality effect. ([[sources/crt-carehf-nejm-2005]], rating: very high)
+- **The substrate is electrical and the test is the surface ECG.** A left bundle branch block delays lateral wall activation; QRS duration and morphology select patients, and pre-procedural imaging of mechanical dyssynchrony is **COR 3: No Benefit**. Benefit is graded by width rather than by the presence of heart failure: MADIT-CRT gave HR 0.48 at QRS ≥150 ms against 1.06 at 130–149 ms. ([[sources/cardiac-physiologic-pacing-hrs-2023]], rating: very high) ([[sources/crt-maditcrt-nejm-2009]], rating: very high)
+- **Two platforms deliver CRT, and they carry different evidence.** Biventricular pacing — a right ventricular and a coronary sinus lead — is the platform every mortality trial used; conduction system pacing places a His bundle or left bundle branch area lead instead, and its 2026 randomised trials disagree with each other. Guidelines grade the two on different scales for that reason. ([[sources/cardiac-physiologic-pacing-hrs-2023]], rating: very high) ([[sources/CSP-HF-JAMA-2026]], rating: high)
+- **The two device forms answer different questions.** Resynchronisation lowers mortality and hospitalisation; the defibrillator addresses the residual sudden-death risk, which was 7% of CRT-P patients — 35% of all deaths — in CARE-HF. ([[sources/crt-carehf-nejm-2005]], rating: very high)
+- **Response is a spectrum, not a binary.** Symptomatic response, echocardiographic response, LVEF normalisation and survival overlap only partly, roughly 30% of recipients do not benefit, and about one third of conventionally defined LBBB may be pseudo-LBBB that CRT cannot correct. ([[sources/lbbb-evg-ane-2019]], rating: high)
+- **The trials predate modern medical therapy.** ARNi and SGLT2 inhibitors were unavailable during most follow-up, so the incremental effect of CRT on contemporary guideline-directed therapy is unknown. ([[sources/crt-longterm-raft-nejm-2024]], rating: very high)
 
-### Evidence Base: Trial Hierarchy
-- **COMPANION 2004** (NYHA III/IV; 1,520 pts; 16 months): primary composite death/any-cause hosp HR 0.81; CRT-D mortality HR 0.64 (P=0.003) — foundational CRT-D mortality evidence [[sources/crt-companion-nejm-2004]] (very high)
-- **CARE-HF 2005** (NYHA III/IV + dyssynchrony; 813 pts; 29.4 months): primary composite HR 0.63; mortality HR 0.64 — definitive CRT-P mortality trial; NNT≈9 [[sources/crt-carehf-nejm-2005]] (very high)
-- **MADIT-CRT 2009** (NYHA I/II; 1,820 pts; 2.4 years): composite HR 0.66; no mortality difference at 2.4 years; QRS ≥150ms drives benefit; women HR 0.37 — extends CRT to mild HF [[sources/crt-maditcrt-nejm-2009]] (very high)
-- **RAFT 2010** (NYHA II/III; 1,798 pts; 40 months): composite death/HF hosp HR 0.75 (P<0.001); death HR 0.75; confirmed CRT-D benefit in mild-to-moderate HF including AF and non-LBBB patients (parent trial of RAFT Long-Term) [[sources/crt-longterm-raft-nejm-2024]] (very high)
-- **RAFT Long-Term 2024** (1,050 pts from 8 RAFT sites; median 7.7 years all/13.9 years survivors): primary all-cause death acceleration factor 0.80 (95% CI 0.69–0.92; P=0.002); secondary composite AF 0.85 (0.74–0.98); curves converge after 12 years; ~80% mortality at 15 years — longest CRT survival data [[sources/crt-longterm-raft-nejm-2024]] (very high)
+## Indications and Patient Selection
 
-### Mechanisms of Benefit
-- Corrects intraventricular dyssynchrony → restores coordinated ventricular contraction → improves stroke volume and cardiac output without increasing myocardial work [[sources/crt-longterm-raft-nejm-2024]] (very high)
-- LV reverse remodeling: reduction in LV volumes and mass documented by echo core labs in CARE-HF and MADIT-CRT [[sources/crt-carehf-nejm-2005]] (very high) [[sources/crt-maditcrt-nejm-2009]] (very high)
-- Ventricular arrhythmia reduction: CRT reduces VAs in primary (but not secondary) prevention ICD patients (RAFT arrhythmia substudy); LVEF normalisation with CRT reduces VA risk in MADIT-CRT [[sources/crt-longterm-raft-nejm-2024]] (very high)
-- Early mechanistic gains (performance, remodeling, VA reduction) likely explain long-term sustained mortality benefit at 14 years [[sources/crt-longterm-raft-nejm-2024]] (very high)
+Full detail: [[concepts/CRT-Indications]].
 
-### Long-Term Outcomes
-- At 7-year MADIT-CRT extended follow-up: mortality reduction confirmed in LBBB subgroup [[sources/crt-longterm-raft-nejm-2024]] (very high)
-- At 4.4-year CARE-HF extended follow-up: original CRT-P mortality benefit persistent [[sources/crt-carehf-nejm-2005]] (very high)
-- At 13.9-year RAFT Long-Term (survivor follow-up): acceleration factor 0.80 for death sustained; composite event curves begin converging after 12 years; overall 15-year mortality ~80% even with CRT-D [[sources/crt-longterm-raft-nejm-2024]] (very high)
-- Benefit sustained despite AF, non-LBBB morphology, and less-widened QRS — groups known to derive less benefit [[sources/crt-longterm-raft-nejm-2024]] (very high)
+| Scenario (LVEF ≤35%, sinus rhythm) | ESC 2026 | AUC 2025 | HRS 2023 |
+|---|---|---|---|
+| LBBB, QRS ≥150 ms, NYHA II–IV | **I A** | **A(9)** | **1 A** |
+| LBBB, QRS 130–149 ms | IIa C | A(7) | 2a B-R; 1 A with select characteristics |
+| LBBB, QRS 120–129 ms | III A | A(7) | 2a B-R; 1 A with select characteristics |
+| Non-LBBB, QRS ≥150 ms, NYHA III–IV | IIa C | A(7) | 2a A |
+| QRS <120 ms | III A | R(1) | 3: No Benefit |
 
-### QRS Morphology and Duration as Effect Modifiers
-- LBBB + QRS ≥150ms: strongest benefit; Class I indication in all guidelines [[sources/crt-maditcrt-nejm-2009]] (very high)
-- LBBB + QRS 120–149ms: weaker evidence; Class IIa/M in 2025 AUC [[sources/icd-crt-auc-2025]] (high)
-- Non-LBBB (RBBB, NIVCD): substantially reduced or absent benefit; Class IIb/R in most scenarios [[sources/icd-crt-auc-2025]] (high)
-- RAFT included 8.4% RBBB, 12.5% NIVCD, 9.0% paced QRS — yet overall benefit was significant, suggesting true LBBB patients drive a disproportionate signal [[sources/crt-longterm-raft-nejm-2024]] (very high)
-- **RBBB CRT exceptions:** Generally no clinical benefit in RBBB + heart failure; however, RBBB + LAFB (bifascicular block) and RBBB + prolonged PR interval may represent electromechanical substrates where CRT provides benefit (Atwater 2017, Houston 2018) [[sources/rbbb-ccr-2021]] (medium)
+([[sources/HF-ESC-2026]], rating: very high; [[sources/icd-crt-auc-2025]], rating: high; [[sources/cardiac-physiologic-pacing-hrs-2023]], rating: very high)
 
-### True vs Pseudo-LBBB and CRT Non-Responder Problem
-- ~30% of CRT patients do not benefit; approximately 1/3 of conventionally-defined LBBB (QRS ≥120 ms) may be pseudo-LBBB — likely LVH + LAFB combination [[sources/lbbb-evg-ane-2019]] (high)
-- Strauss' strict criteria (QRS ≥140/130 ms men/women + mid-QRS notching/slurring in ≥2 contiguous leads) better identify true LBBB with complete septal block — the mechanism that drives CRT benefit
-- True LBBB criteria (Strauss or PREDICT) associated with better echocardiographic CRT response and lower HF hospitalization than non-true LBBB (Mascioli 2012, Garcia-Seara 2018) [[sources/lbbb-evg-ane-2019]] (high)
-- Controversy: Bertaglia 2017 showed stricter criteria did NOT improve CRT response vs current AHA definition
-- Vectorcardiography (VCG): mid-end conduction delay in QRS loop is pathognomonic of true LBBB; VCG can resolve ambiguous cases [[sources/lbbb-evg-ane-2019]] (high)
-- See [[concepts/LBBB-Criteria]] for full criteria comparison
-- **QRS area from VCG** (Kors regression-derived): non-invasive alternative to intracardiac measurement; outperforms both QRS duration and conventional LBBB morphology for identifying delayed LV lateral wall activation and CRT response (van Deursen 2015, Rad 2016) [[sources/vcg-fronphysiol-2022]] (medium)
-- Combined CMR scar (low focal scar) + high VCG QRS area = highest CRT response rate (Nguyên 2018); myocardial scar adversely affects QRS area and CRT hemodynamic response (Okafor 2020)
+- **The 120–129 ms LBBB band is graded in opposite directions,** so a patient at 125 ms is appropriate under one framework and not recommended under the other.
+- **AF lowers appropriateness by one tier** unless AV junction ablation is performed, which restores it because it guarantees biventricular capture. ([[sources/icd-crt-auc-2025]])
+- **Upgrade is graded differently by each framework:** ESC requires ≥20% RV pacing with QRS ≥150 ms (IIa/B1), the AUC accepts >40% pacing with LVEF ≤50% or a 10-point LVEF fall (A(7)), and pacing-induced cardiomyopathy occurs in 13% of patients pacing only 20–39% of the time. ([[sources/HF-ESC-2026]]) ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
 
-### Concordant vs Discordant LBBB — CRT Prognosis
-- Discordant LBBB (~70%): appropriate ST/T discordance; lower LVEF (~36%), more severe disease, higher BNP, larger LV — derives **greater** CRT benefit [[sources/lbbb-evg-ane-2019]] (high)
-- Concordant LBBB (~28–32%): T-wave concordant with QRS; higher LVEF (~51%), milder disease — derives **less** CRT benefit but has better baseline prognosis
-- Concordant LBBB in MADIT-CRT: CRT prognostic benefit greater in concordant vs discordant subgroup in that registry (Padeletti 2018) — see Contradictions
-- Discordant LBBB associated with more severe CAD and worse prognosis even after CRT-D (Padeletti 2018) [[sources/lbbb-evg-ane-2019]] (high)
+## Outcomes
 
-### Imaging-Based CRT Selection — Beyond ECG Criteria
-- Echocardiographic dyssynchrony markers can identify CRT responders independent of ECG morphology: apical rocking (26%) and septal flash (20%) observed in CRT patients without typical LBBB — majority responded to CRT [[sources/lbbb-europace-2017]] (high)
-- **Septal flash (SF):** Early rapid leftward IVS motion (driven by RV free wall contraction, not active IVS contraction); followed by paradoxical rightward motion; CRT predictor; SF alone in 8.4% of CRT candidates
-- **Apical rocking:** Back-and-forth apex motion from dyssynchronous IVS/lateral activation; CRT predictor; apical rocking alone in 8.6% of CRT candidates; both SF and apical rocking correction by CRT associated with LV reverse remodeling
-- 1/3 of LBBB patients selected for CRT by ECG criteria do not have typical speckle-tracking contraction pattern; ECG-mechanics mismatch independently associated with adverse CRT outcomes [[sources/lbbb-europace-2017]] (high)
-- **Systolic stretch index (SSI) >9.7%:** Sum of posterior-lateral systolic prestretch (pre-ejection) + septal systolic rebound stretch from 2D speckle-tracking radial strain (mid-LV short-axis view); independently predicts favorable CRT outcomes even at **intermediate QRS duration (120–149ms)** — where ECG criteria alone are insufficient for decision-making [[sources/lbbb-europace-2017]] (high)
-- **LV pressure-strain loop area (myocardial work):** Non-invasive tool; septum in LBBB + chronic HF performs net negative work (systolic lengthening); after CRT, proportion of positive septal work increases dramatically — quantifies hemodynamic impact of dyssynchrony [[sources/lbbb-europace-2017]] (high)
-- Additional factors for CRT response prediction beyond ECG: site of latest mechanical activation, extent and location of myocardial scar, LV lead positioning, venous anatomy
-- Nuclear SPECT gated perfusion imaging: phase analysis provides LV dyssynchrony indices; scar extent by LGE-CMR + VCG QRS area = highest CRT response prediction (Nguyên 2018) [[sources/vcg-fronphysiol-2022]] (medium)
+Full detail: [[concepts/CRT-Outcomes]].
 
-### Special Populations
-- Women: disproportionate benefit — MADIT-CRT HR 0.37 vs men HR 0.76; supports broader consideration of CRT in women, possibly at QRS 120–149ms [[sources/crt-maditcrt-nejm-2009]] (very high)
-- Atrial fibrillation: historically excluded from trials; RAFT included 15.7% persistent atrial arrhythmia — overall benefit still significant [[sources/crt-longterm-raft-nejm-2024]] (very high)
-- Non-ischemic CM: COMPANION non-ischemic CRT-D mortality HR 0.50 (P=0.015); CARE-HF included ischemic and non-ischemic [[sources/crt-companion-nejm-2004]] (very high)
+| Trial | n | Comparison | Primary result | Mortality |
+|---|---|---|---|---|
+| COMPANION 2004 | 1,520 | CRT-P or CRT-D vs medical therapy | Composite HR 0.81 / 0.80 | CRT-P HR 0.76 (P=0.059); **CRT-D HR 0.64** |
+| CARE-HF 2005 | 813 | CRT-P vs medical therapy | Composite HR 0.63 | **HR 0.64; NNT ≈9** |
+| MADIT-CRT 2009 | 1,820 | CRT-D vs ICD | HF events HR 0.66 | No difference |
+| RAFT 2010 | 1,798 | CRT-D vs ICD | Death or HF hospitalisation HR 0.75 | HR 0.75 |
+| RAFT Long-Term 2024 | 1,050 | CRT-D vs ICD, long-term extension | Death acceleration factor 0.80 | Same; curves converge after year 12 |
 
-### CRT in AV Block with Borderline LVEF (LVEF 36–50%) — ACC/AHA/HRS 2018 Guideline
-- **Class IIa (B-R [SR])**: In patients with AV block requiring PPM, LVEF 36–50%, and expected ventricular pacing >40% of the time: CRT (or His bundle pacing) preferred over RV pacing — prevents pacing-induced cardiomyopathy ([[sources/bradycardia-acc-aha-hrs-2018]], very high)
-- **Class IIa (B-R)**: LVEF 36–50% + expected ventricular pacing <40%: RV pacing is reasonable over CRT/His (lower risk of pacing-induced dysfunction at <40% pacing burden)
-- Evidence basis: systematic review "Impact of Physiologic Versus Right Ventricular Pacing Among Patients With Left Ventricular Ejection Fraction Greater Than 35%"; RV pacing >40% causes progressive LV dysfunction and adverse remodeling
-- This extends CRT use beyond LVEF ≤35% to an intermediate EF range when the pacing burden is high enough to risk CMP
-- Note: LVEF ≤35% with >40% anticipated ventricular pacing: CRT already addressed in 2013 ACCF/AHA HF guideline (outside scope of 2018 Bradycardia guideline)
+([[sources/crt-companion-nejm-2004]], rating: very high; [[sources/crt-carehf-nejm-2005]], rating: very high; [[sources/crt-maditcrt-nejm-2009]], rating: very high; [[sources/crt-longterm-raft-nejm-2024]], rating: very high)
 
-### Contemporary Considerations
-- Newer GDMT (sacubitril-valsartan/ARNi, SGLT2i): not available during most RAFT Long-Term follow-up; effect of CRT on top of optimal contemporary GDMT uncertain [[sources/crt-longterm-raft-nejm-2024]] (very high)
-- Conduction system pacing (His-bundle pacing, LBBAP): emerging alternative to biventricular CRT for physiological resynchronization; head-to-head trials ongoing [[concepts/Conduction-System-Pacing]]
-- ~80% mortality at 15 years in CRT-D patients underscores that device therapy complements but does not eliminate the natural history of advanced HFrEF
+- **Only CARE-HF tested CRT against medical therapy with mortality as an outcome;** MADIT-CRT and RAFT compared CRT-D with ICD, so their mortality results measure the pacing component against a device that already reduces sudden death.
+- **MADIT-CRT's positive result is a heart failure event reduction,** not a survival benefit, and it stopped early at the ninth of twenty planned analyses.
+- **Benefit persists to 14 years and then attenuates:** at 15 years mortality is about 80% even with CRT-D, so device therapy modifies rather than abolishes the natural history.
+
+## Conduction System Pacing as an Alternative
+
+Full detail: [[concepts/CSP-vs-Biventricular-Pacing]].
+
+| Study | n | Result |
+|---|---|---|
+| HeartSync-LBBP (2026) | 200 | **Left bundle pacing superior**: death or HF hospitalisation 8% vs 28% (HR 0.26), driven by hospitalisation |
+| PhysioSync-HF (2026) | 173 | **CSP inferior**: hierarchical composite OR 2.36 (1.37–4.06); death 12.6% vs 4.7% |
+| LEFT-BUNDLE-CRT (2026) | 176 | Response 94.6% vs 89.7%; non-inferiority not met |
+| Yang 2026 meta-analysis | 976 (9 RCTs) | Death or HF hospitalisation RR 0.70 (0.36–1.36), not significant; strict LBBP RR 0.29 |
+| Chauhan 2026 meta-analysis | 1,201 (11 RCTs) | Mortality RR 0.96; HF hospitalisation RR 0.67 (P=.12) |
+
+([[sources/CSP-CRT-Chen-JAMA-2026]], rating: high; [[sources/CSP-HF-JAMA-2026]], rating: high; [[sources/left-bundle-crt-ehj-2026]], rating: high; [[sources/CSP-CRT-Review-NatureSR-2026]], rating: high; [[sources/CSP-CRT-Europace-2026]], rating: high)
+
+- **The two large randomised trials disagree in direction, and the difference tracks technique and experience.** HeartSync-LBBP reported 98% implant success with confirmed capture at six experienced centres; PhysioSync-HF had 57% of procedures by operators with ≥40 prior cases and 20% deep septal rather than left bundle capture. Both adjudicated endpoints blind, so ascertainment does not explain the gap. ([[sources/CSP-CRT-Chen-JAMA-2026]], rating: high) ([[sources/CSP-HF-JAMA-2026]], rating: high)
+- **Technique matters more than the platform label:** strict left bundle branch pacing reduced the composite (RR 0.29, 0.15–0.55) while LV septal pacing-dominant strategies showed no benefit, and LV septal pacing was indistinguishable from biventricular pacing in a 415-patient three-arm comparison. ([[sources/CSP-CRT-Review-NatureSR-2026]], rating: high) ([[sources/lbbp-lvsp-crt-jaccep-2024]], rating: high)
+- **Observational cohorts still favour CSP on heart failure hospitalisation (HR 0.63 in the propensity-matched I-CLAS cohort), but the advantage does not survive randomisation:** trial-only syntheses are null, and adding observational data to them produces the mortality benefit. ([[sources/iclas-lbbap-crt-hrs-2025]], rating: high) ([[sources/CSP-CRT-Europace-2026]], rating: high)
+- **No guideline recommends it in HFrEF:** ESC 2026 declines for want of a patient-centred randomised trial, HRS 2023 grades it 2a/2b, the AUC rates CSP-CRT M(5–6), and Left vs Left (n=2,136) is the trial that would settle it. ([[sources/HF-ESC-2026]], rating: very high) ([[sources/icd-crt-auc-2025]], rating: high)
+
+## Electrical Measures of Resynchronisation
+
+Full detail: [[concepts/Electrical-Resynchronization-Metrics]].
+
+- **QRS area from the vectorcardiogram** combines QRS duration and morphology, has less than half the measurement variability of QRS duration, and outperforms both for identifying delayed lateral wall activation. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
+- **It guides lead position better than QRS duration does:** lateral and anterolateral sites reduce QRS area most, proximal electrode pairs outperform distal, and ΔQRS duration discriminates between neither. ([[sources/qrs-area-crt-jcm-2021]])
+- **Neither QRS area nor activation-time dispersion is in routine use:** no commercial software computes area from a standard ECG, and current indications remain built on QRS duration and morphology.
 
 ## Contradictions / Open Questions
-- **CRT benefit with newer GDMT:** Original RAFT and MADIT-CRT predate ARNi and SGLT2i; whether LVEF improvement with modern GDMT reduces the population eligible for or benefiting from CRT remains unknown. DANISH caveat in 2025 AUC makes same point for ICD [[sources/crt-longterm-raft-nejm-2024]] (very high) [[sources/icd-crt-auc-2025]] (high)
-- **Convergence of secondary composite curves after 12 years:** RAFT Long-Term shows composite event curves (death/HTx/LVAD) begin converging after year 12, suggesting the relative benefit of CRT-D may attenuate at very long term — mechanism unclear; competing mortality from non-cardiac causes likely [[sources/crt-longterm-raft-nejm-2024]] (very high)
-- **CRT-P vs CRT-D in contemporary practice:** COMPANION showed CRT-D mortality HR 0.64 vs CRT-P borderline trend (P=0.059) at 16 months; CARE-HF showed 7% SCD in CRT-P patients; modern GDMT may reduce SCD risk further, potentially narrowing CRT-D advantage
-- **Non-LBBB CRT benefit:** Persistent controversy about whether QRS ≥150ms non-LBBB patients benefit from CRT; individual patient meta-analysis (Cleland et al. 2013) suggests limited benefit; RAFT included these patients and still showed overall benefit [[sources/crt-longterm-raft-nejm-2024]] (very high)
-- **Strauss strict vs AHA criteria for CRT:** Strauss strict criteria reduce false-positive LBBB by ~1/3 and better identify true LBBB mechanistically — but Bertaglia 2017 found no improvement in CRT response with strict criteria; the paradox is unresolved. True LBBB studies (Mascioli 2012, Garcia-Seara 2018) support strict criteria [[sources/lbbb-evg-ane-2019]] (high)
-- **Concordant/discordant LBBB and CRT benefit direction:** Pérez-Riera 2019 and registry data suggest discordant LBBB (more severe disease) derives greater CRT benefit; however Padeletti/MADIT-CRT data suggest CRT prognostic benefit is greater in concordant subgroup — these findings are not directly contradictory (concordant has better baseline, discordant has more to gain) but create interpretive ambiguity for patient counseling [[sources/lbbb-evg-ane-2019]] (high)
-- **Sex-specific QRS thresholds:** Women may benefit at QRS 120–149ms given MADIT-CRT data; 2025 AUC does not yet formally lower threshold for women [[sources/icd-crt-auc-2025]] (high) [[sources/crt-maditcrt-nejm-2009]] (very high)
-- **Conduction system pacing vs biventricular CRT:** Whether LBBAP or His-bundle pacing provides equivalent or superior resynchronization with fewer leads is under active investigation; no large mortality RCT completed
-- **QRS area vs QRS duration for CRT selection:** Van Deursen 2015 and Rad 2016 show VCG-derived QRS area outperforms QRS duration and LBBB morphology for identifying delayed LV lateral activation — yet current guidelines still rely on QRS duration thresholds; no RCT has validated QRS area-guided CRT selection strategy [[sources/vcg-fronphysiol-2022]] (medium)
+
+- **ESC and the AUC grade LBBB at 120–129 ms in opposite directions.** ESC puts QRS <130 ms without a pacing indication at III/A; the AUC rates LBBB 120–149 ms A(7). No new trial separates them. ([[sources/HF-ESC-2026]], rating: very high; [[sources/icd-crt-auc-2025]], rating: high)
+- **Conduction system pacing versus biventricular pacing remains contested.** Observational cohorts favour CSP on hospitalisation and mortality differences disappear after adjustment; the 2026 randomised trials disagree with each other — one found superiority on hospitalisation, one found inferiority — and trial-only syntheses are null. ([[sources/CSP-CRT-Chen-JAMA-2026]], rating: high) ([[sources/CSP-HF-JAMA-2026]], rating: high)
+- **CRT-P versus CRT-D rests on indirect comparison.** COMPANION's CRT-P mortality result was borderline and CARE-HF's significant with longer follow-up, while CARE-HF still left 7% of CRT-P patients dying suddenly; no trial was powered for the head-to-head comparison. ([[sources/crt-companion-nejm-2004]], rating: very high; [[sources/crt-carehf-nejm-2005]], rating: very high)
+- **MADIT-CRT's entry criterion was wider than its benefit, and it stopped early.** Benefit appeared only at QRS ≥150 ms (HR 0.48 versus 1.06 at 130–149 ms), and stopping at the ninth of twenty planned analyses usually overestimates effects. ([[sources/crt-maditcrt-nejm-2009]], rating: very high)
+- **Non-LBBB benefit is heterogeneous and concentrated where the evidence is weakest.** QRS 130–149 ms non-LBBB is a large population rated M(4–5) with no randomised support and no validated imaging selection. ([[sources/icd-crt-auc-2025]], rating: high)
+- **Imaging dyssynchrony is predictive in studies and prohibited in guidelines.** Septal flash, apical rocking and systolic stretch index predict response, while pre-procedural echocardiographic dyssynchrony is COR 3: No Benefit (A); no trial has compared imaging-based with ECG-based selection. ([[sources/cardiac-physiologic-pacing-hrs-2023]], rating: very high; [[sources/lbbb-europace-2017]], rating: high)
+- **Strict LBBB criteria improve specificity without proven clinical gain.** Strauss criteria and vectorcardiography reduce false-positive LBBB by about a third, yet one direct comparison found no improvement in CRT response. ([[sources/lbbb-evg-ane-2019]], rating: high)
+- **The relative benefit appears to attenuate after about 12 years,** with the RAFT Long-Term composite curves converging; whether late benefit is genuinely smaller, or competing mortality simply dominates, is unresolved. ([[sources/crt-longterm-raft-nejm-2024]], rating: very high)
+- **Modern medical therapy may shrink both the effect size and the eligible population,** since no CRT trial enrolled patients on ARNi or SGLT2 inhibitors. ([[sources/crt-longterm-raft-nejm-2024]], rating: very high)
+- **QRS-area-guided lead placement is mechanistically coherent and clinically untested:** the evidence is a 52-patient acute pooling with a haemodynamic surrogate, and no randomised comparison with anatomy-guided placement exists. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
 
 ## Connections
-- Related to [[concepts/Conduction-System-Pacing]] — emerging alternative resynchronization strategy
-- Related to [[concepts/His-Bundle-Pacing]] — physiological pacing approach
-- Related to [[concepts/Left-Bundle-Branch-Area-Pacing]] — LBBAP as CRT alternative
-- Related to [[concepts/Sudden-Cardiac-Death]] — CRT reduces VA burden; CRT-D adds defibrillation
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy]] — device therapy considerations overlap
-- Related to [[concepts/LBBB-Criteria]] — true vs pseudo-LBBB, Strauss strict criteria, concordant/discordant LBBB prognostic implications
-- Related to [[entities/Vectorcardiography]] — QRS area as superior CRT predictor; VCG transformation methods; combined CMR+VCG for CRT response prediction
+
+- [[entities/CRT-Devices]] — the device: CRT-P and CRT-D, leads, implant, programming and follow-up
+- [[concepts/Conduction-System-Pacing]] — the alternative platform in full
+- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the lead position most CSP-CRT uses
+- [[concepts/LOT-CRT]] — LBBAP plus a coronary sinus lead in IVCD and failed single-site pacing
+- [[concepts/LBBB-Criteria]] — true versus pseudo-LBBB and the criteria that separate them
+- [[concepts/Electrical-Resynchronization-Metrics]] — QRS area and activation timing
+- [[concepts/Pacing-Induced-Cardiomyopathy]] — the mirror-image problem of right ventricular pacing
+- [[concepts/HFrEF-Management]] — CRT as the device step in the treatment pathway
+- [[entities/ICD]] — the defibrillator component of CRT-D
+- [[concepts/Sudden-Cardiac-Death]] — the arrhythmic risk CRT-P leaves behind
+- [[concepts/Secondary-Mitral-Regurgitation]] — functional regurgitation that CRT can reduce
 
 ## Sources
-- [[sources/bradycardia-acc-aha-hrs-2018]] — 2018 ACC/AHA/HRS guideline; CRT in LVEF 36–50% + AV block + expected ventricular pacing >40% (Class IIa)
-- [[sources/crt-companion-nejm-2004]] — COMPANION; NYHA III/IV; CRT-D mortality HR 0.64
-- [[sources/crt-carehf-nejm-2005]] — CARE-HF; NYHA III/IV; CRT-P definitive mortality trial
-- [[sources/crt-maditcrt-nejm-2009]] — MADIT-CRT; NYHA I/II; QRS ≥150ms threshold
-- [[sources/crt-longterm-raft-nejm-2024]] — RAFT Long-Term; 14-year survival; acceleration factor 0.80
-- [[sources/icd-crt-auc-2025]] — 2025 AUC; appropriateness ratings for CRT scenarios
-- [[sources/lbbb-evg-ane-2019]] — Strauss strict criteria, concordant/discordant LBBB, true vs pseudo-LBBB, CRT non-responder problem
-- [[sources/vcg-fronphysiol-2022]] — QRS area (Kors-derived VCG) as superior CRT predictor; combined CMR scar + VCG QRS area
-- [[sources/rbbb-ccr-2021]] — RBBB generally no CRT benefit; exceptions RBBB+LAFB, RBBB+prolonged PR
-- [[sources/lbbb-europace-2017]] — Imaging-based CRT selection; SF, apical rocking, systolic stretch index >9.7%; LV pressure-strain loops; TAVR-induced LBBB; 30% non-responder imaging approach
+
+**Trials**
+- [[sources/crt-companion-nejm-2004]]
+- [[sources/crt-carehf-nejm-2005]]
+- [[sources/crt-maditcrt-nejm-2009]]
+- [[sources/crt-longterm-raft-nejm-2024]]
+
+**Guidelines and appropriateness criteria**
+- [[sources/HF-ESC-2026]]
+- [[sources/icd-crt-auc-2025]]
+- [[sources/cardiac-physiologic-pacing-hrs-2023]]
+- [[sources/bradycardia-acc-aha-hrs-2018]]
+
+**Conduction system pacing and LOT-CRT**
+- [[sources/CSP-CRT-Chen-JAMA-2026]]
+- [[sources/CSP-HF-JAMA-2026]]
+- [[sources/CSP-CRT-Review-NatureSR-2026]]
+- [[sources/CSP-CRT-Europace-2026]]
+- [[sources/left-bundle-crt-ehj-2026]]
+- [[sources/lbbap-crt-jacc-2023]]
+- [[sources/iclas-lbbap-crt-hrs-2025]]
+- [[sources/iclas-hfmref-hrs-2025]]
+- [[sources/lbbp-lvsp-crt-jaccep-2024]]
+- [[sources/longterm-lbbap-circep-2021]]
+- [[sources/melos-lbbap-ehj-2022]]
+- [[sources/scar-csp-jce-2023]]
+- [[sources/mri-lbbap-hrs-2025]]
+- [[sources/lot-crt-circep-2023]]
+- [[sources/lot-crt-circep-2024]]
+- [[sources/lot-crt-hrs-2021]]
+- [[sources/lot-crt-hrs-2025]]
+- [[sources/lot-europace-2026]]
+
+**Conduction delay and selection**
+- [[sources/lbbb-evg-ane-2019]]
+- [[sources/lbbb-europace-2017]]
+- [[sources/rbbb-ccr-2021]]
+- [[sources/vcg-fronphysiol-2022]]
+- [[sources/qrs-area-crt-jcm-2021]]
+- [[sources/crp-lbbap-jice-2023]]
+
+**Pacing-induced cardiomyopathy**
+- [[sources/pacing-induced-cmp-hrs-2014]]

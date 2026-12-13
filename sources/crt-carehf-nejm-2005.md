@@ -103,11 +103,11 @@ At both 3 months and 18 months, CRT group showed:
 - Small crossover: 19 patients in medical group received activated CRT before primary endpoint (5%); additional 31 after endpoint
 
 ## Key Concepts Mentioned
-- [[concepts/Cardiac-Dyssynchrony]] — mechanistic entry criterion; interventricular mechanical delay target
-- [[entities/CRT]] — device and therapy described
+- [[concepts/Cardiac-Resynchronization-Therapy|Cardiac Dyssynchrony]] — mechanistic entry criterion; interventricular mechanical delay target
+- [[entities/CRT-Devices]] — device and therapy described
 
 ## Key Entities Mentioned
-- [[entities/CRT]] — CRT-P device; primary subject of trial
+- [[entities/CRT-Devices]] — CRT-P device; primary subject of trial
 - [[entities/HFrEF]] — population; management context; device therapy section
 
 ## Wiki Pages Updated

@@ -84,8 +84,8 @@ Takotsubo cardiomyopathy, stress cardiomyopathy, apical ballooning, brain–hear
 - **Predominantly European cohort:** Limited generalisability to Asian populations where TTS was first described and may have different phenotype
 
 ## Key Concepts Mentioned
-- [[concepts/Brain-Heart-Axis]] — neuropsychiatric comorbidity and catecholamine excess as central pathophysiological hypothesis
-- [[concepts/Acute-Heart-Failure]] — TTS defined as an acute HF syndrome in the conclusions
+- [[entities/Takotsubo]] — neuropsychiatric comorbidity and catecholamine excess as central pathophysiological hypothesis
+- [[entities/Heart-Failure]] — TTS defined as an acute HF syndrome in the conclusions
 
 ## Key Entities Mentioned
 - [[entities/Takotsubo]] — primary subject; clinical features, predictors, and outcomes from largest registry

@@ -2,7 +2,8 @@
 dg-publish: true
 title: "AAV Gene Delivery"
 tags: [gene-therapy, viral-vectors, cardiac-delivery, channelopathies, gene-editing]
-last_updated: 2026-05-23
+last_updated: 2026-10-26
+summary: "Adeno-associated virus (AAV) vectors are the dominant platform for cardiac gene therapy."
 ---
 
 # AAV Gene Delivery
@@ -36,6 +37,7 @@ Adeno-associated virus (AAV) vectors are the dominant platform for cardiac gene 
 ### Delivery Challenges & Limitations
 
 - **Immune responses — single-dose constraint:** Pre-existing or treatment-induced anti-AAV neutralising antibodies limit efficacy and prevent re-dosing with the same serotype. Mitigations under development: transient immunosuppression, capsid re-engineering, extracellular vesicle shielding — none validated in humans. For chronic cardiac diseases requiring lifelong therapy (HCM, LMNA cardiomyopathy), the single-dose constraint is a major unresolved barrier. ([[sources/gene-therapy-arrhythmia-2025]])
+- **Heterogeneous transduction cuts both ways — 30–50% may be enough for arrhythmia, but clustering is dangerous.** For electrophysiological endpoints, corrected cells suppress uncorrected neighbours through electrotonic coupling, so roughly 30–50% transduction can abolish triggered arrhythmias — far below what structural repair needs. However, where the therapy alters action potential duration, patchy correction increases APD dispersion and can *create* a reentry substrate, and fibrosis raises the number of cells that must be corrected. See [[concepts/Gene-Therapy-Transduction-Threshold]]. ([[sources/gene-therapy-arrhythmia-cjca-2026]], rating: high)
 - **Mosaicism — >70% correction threshold for structural disease:** In vivo cardiac gene editing produces heterogeneous transduction — cells in lower-penetration regions remain unedited. In structural cardiac conditions (DMD, ARVC), >70% phenotypic correction is required to restore function. Below this threshold:
   - Heterogeneous electrophysiological properties between edited/unedited cells → arrhythmia risk
   - Maladaptation in partially corrected tissue → compensatory fibrosis
@@ -64,7 +66,7 @@ Adeno-associated virus (AAV) vectors are the dominant platform for cardiac gene 
 
 ### Clinical Translation
 
-- **Only PKP2 has reached clinical trial for arrhythmia (as of Jan 2024):** Among 22 identified molecular targets, PKP2 gene replacement (ACM — LEXEO/Rocket trial) is the sole arrhythmia target in a clinical trial. SERCA2a entered clinical trial (AskBio Phase 1) for heart failure — not arrhythmia. All remaining 20 targets are preclinical. ([[sources/aav-gene-therapy-arrhythmia-hr-2024]])
+- **Clinical trials are no longer PKP2-only (2026).** As of January 2024, *PKP2* gene replacement was the sole arrhythmia target in a clinical trial, among 22 identified targets. By 2026 there are **five** Phase I/Ib programmes: three *PKP2*-ARVC replacement trials (NCT05885412 AAVrh74, NCT06228924 AAV9, NCT06109181 AAVrh10), an AAV8-*CASQ2* pathway-modulation trial in *RYR2*-CPVT1 (NCT07148089, enrolling adults then ages 7–17), and a subcutaneous siRNA against *PLN* p.R14del (NCT07241104, PULSE). SERCA2a entered clinical trial (AskBio Phase 1) for heart failure — not arrhythmia. ([[sources/gene-therapy-arrhythmia-cjca-2026]], rating: high; [[sources/aav-gene-therapy-arrhythmia-hr-2024]])
 - **Future directions:** Next-generation cardiotropic capsids with enhanced cardiac specificity; antibody-oligonucleotide conjugates; image-guided and magnetically guided delivery systems; extracellular vesicle-shielded vectors to evade pre-existing immunity. ([[sources/gene-therapy-arrhythmia-2025]])
 
 ### Danon Disease — Longest Published AAV Cardiac Follow-Up (RP-A501)
@@ -81,6 +83,7 @@ Adeno-associated virus (AAV) vectors are the dominant platform for cardiac gene 
 - **DMD — innate immune response fatality (clinical trial):** A 27-year-old with advanced DMD died 8 days after receiving AAV-based CRISPR epigenome editing therapy; cause was an innate immune response to the AAV vector that aggravated his baseline poor state of health from advanced disease. ([[sources/gene-editing-acc-2026]] — very high)
 - **First two boys treated with AAV-CRISPR-Cas12:** In a separate DMD clinical trial, the first two boys showed minimal evidence of long-term dystrophin rescue — despite initial expression. ([[sources/gene-editing-acc-2026]] — very high)
 - **ACC 2026 conclusion:** These events highlight the challenges of clinical translation of AAV-based GETs for myocardial and vascular diseases and suggest that ongoing efforts to develop nonviral methods for transient delivery into these tissues will be more fruitful. ([[sources/gene-editing-acc-2026]] — very high)
+- **Three further 2025 deaths, in two programmes.** In May 2025 Rocket Pharmaceuticals reported a death in the pivotal phase 2 trial of AAV9 RP-A501 in Danon disease, potentially related to a newly added C3 inhibitor in the pre-treatment immunosuppressive regimen. In the same period the FDA disclosed **three deaths from acute liver failure** after Sarepta's AAVrh74 therapies for Duchenne and limb-girdle muscular dystrophy. All four events occurred at doses at or above the high-dose range where serious adverse effects are expected (>1 × 10¹⁴ vg/kg), and the authors of the 2026 review read them as dose-selection, capsid-engineering and immunomodulation problems rather than as a verdict on AAV as a platform. ([[sources/gene-therapy-arrhythmia-cjca-2026]], rating: high)
 - **Strategic implication (ACC 2026):** Liver-targeted diseases use LNP (re-dosable; lower immunogenicity; no viral genome; GalNAc ensures hepatic specificity); cardiac-targeted diseases require AAV but must contend with all AAV limitations. LNP modifications for non-liver targets are an active research frontier. ([[sources/gene-editing-acc-2026]] — very high)
 
 ### Pompe Disease — First Human IV AAV9 Clinical Data (GC301)
@@ -103,8 +106,10 @@ Adeno-associated virus (AAV) vectors are the dominant platform for cardiac gene 
 - **Complement-mediated TMA — adults more than children, dose-dependent:** In the Danon RP-A501 trial, adult/adolescent patients showed more robust complement activation than pediatric patients; TMA occurred only in the high-dose adult with low LVEF. The pediatric patients had no serious treatment-related AEs. Whether this reflects immune maturity, dose, LVEF, or residual anti-AAV9 antibody load requires prospective characterisation. ([[sources/aav9-danon-nejm-2025]], rating: high)
 
 ## Connections
+- Part of [[concepts/Gene-Therapy-in-Arrhythmia]] — the parent overview
 - Related to [[concepts/SupRep-Therapy]]
 - Related to [[concepts/Gene-Silencing-Therapy]]
+- Related to [[concepts/Gene-Therapy-Transduction-Threshold]] — how much of the myocardium must be transduced, and why clustering matters
 - Related to [[concepts/CRISPR-Cas9-in-Channelopathies]]
 - Related to [[concepts/Gene-Editing-Risk-Benefit-Framework]]
 - Related to [[concepts/Epigenetics-Cardiac-Arrhythmia]]
@@ -116,10 +121,10 @@ Adeno-associated virus (AAV) vectors are the dominant platform for cardiac gene 
 - Related to [[entities/ARVC]]
 - Related to [[entities/RYR2]]
 - Related to [[entities/SCN5A]]
-- Related to [[entities/Genecradle-Therapeutics]]
 
 ## Sources
 - [[sources/gene-editing-acc-2026]]
+- [[sources/gene-therapy-arrhythmia-cjca-2026]]
 - [[sources/gene-therapy-arrhythmia-2025]]
 - [[sources/gene-editing-cv-tcm-2025]]
 - [[sources/aav-gene-therapy-arrhythmia-hr-2024]]

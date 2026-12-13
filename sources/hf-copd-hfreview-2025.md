@@ -118,7 +118,7 @@ Heart failure · Lung disease · Cardiopulmonary exercise test · Cardiopulmonar
 - CPET VE intercept data based on small studies; external validation across EF spectrum needed
 
 ## Key Concepts Mentioned
-- [[concepts/HF-COPD-Comorbidity]] — bidirectional pathophysiological interaction; epidemiology across EF spectrum; treatment interactions
+- [[entities/COPD]] — bidirectional pathophysiological interaction; epidemiology across EF spectrum; treatment interactions
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — CPET in HF differential diagnosis; VE intercept; VE/VCO2 slope
 - [[concepts/Pulmonary-Hypertension]] — precapillary PH in COPD; mPAP/CO slope >3; RV-PA uncoupling
 

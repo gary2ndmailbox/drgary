@@ -102,7 +102,7 @@ STEMI, multivessel coronary artery disease, nonculprit lesion PCI, instantaneous
 - Race/ethnicity not documented (Dutch law restriction)
 
 ## Key Concepts Mentioned
-- [[concepts/Multivessel-PCI-STEMI-Timing]] — primary topic; iMODERN challenges immediate strategy superiority
+- [[concepts/Complete-Revascularization]] — primary topic; iMODERN challenges immediate strategy superiority
 - [[concepts/Instantaneous-Wave-Free-Ratio]] — iFR defined and applied as the physiologic guide in the intervention arm
 - [[concepts/Intracoronary-Imaging-Guided-PCI]] — nonculprit lesion selection and PCI guidance methods
 - [[concepts/MINOCA]] — stress MRI used to distinguish ischemic perfusion defects from infarction

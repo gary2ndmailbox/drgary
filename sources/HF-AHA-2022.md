@@ -5,7 +5,7 @@ date_ingested: 2026-04-12
 source_type: guideline
 Citation: "Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure. Circulation. 2022;145:e895–e1032."
 DOI: "https://doi.org/10.1161/CIR.0000000000001063"
-tags: [heart-failure, guideline, HFpEF, SGLT2-inhibitors, cardiac-amyloidosis]
+tags: [heart-failure, guidelines, HFpEF, SGLT2-inhibitors, cardiac-amyloidosis]
 rating: very high
 raw_path: raw/HF-AHA-2022.md
 ---

@@ -116,8 +116,8 @@ Marfan syndrome, Ghent nosology, diagnosis, FBN1, mutation, aorta, atenolol, los
 - The fundamental limitation (no external reference standard) is acknowledged but cannot be resolved within the current paradigm
 
 ## Key Concepts Mentioned
-- [[concepts/Marfan-Syndrome]] — primary topic; nosology comparison, prevalence, diagnostic delay, screening tool, Lacro 2014 result
-- [[concepts/Ghent-Nosology]] — comparative analysis of Ghent-1 vs Ghent-2; quality framework
+- [[entities/Marfan-Syndrome]] — primary topic; nosology comparison, prevalence, diagnostic delay, screening tool, Lacro 2014 result
+- [[entities/Marfan-Syndrome]] — comparative analysis of Ghent-1 vs Ghent-2; quality framework
 
 ## Key Entities Mentioned
 - [[entities/FBN1]] — >1,500 mutations; VUS burden; role in diagnostic certainty

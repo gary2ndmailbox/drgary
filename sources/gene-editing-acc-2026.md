@@ -2,25 +2,25 @@
 dg-publish: true
 title: "Gene Editing Therapy in Cardiovascular Disease: 2026 ACC Scientific Statement"
 date_ingested: 2026-05-23
-source_type: consensus
-Citation: "Ambardekar AV, Bhatt A, Hoekstra M, Kelly MA, Musunuru K, Natarajan P. Gene editing therapy in cardiovascular disease: 2026 ACC scientific statement: a report of the American College of Cardiology. J Am Coll Cardiol. 2026;XX:XXX-XXX."
+source_type: scientific statement
+Citation: "Ambardekar AV, Bhatt A, Hoekstra M, Kelly MA, Musunuru K, Natarajan P. Gene editing therapy in cardiovascular disease: 2026 ACC scientific statement: a report of the American College of Cardiology. J Am Coll Cardiol. 2026;88(10):1157-1173."
 DOI: "https://doi.org/10.1016/j.jacc.2026.02.5092"
 tags: [gene-therapy, CRISPR-Cas9, attr-cardiomyopathy, lipid-lowering-therapy, cardiovascular-genetics]
 rating: very high
-raw_path: raw/Gene-Therapy-ACC-2026.md
+raw_path: raw/Gene-Editing-JACC-2026.md
 ---
 
 # Gene Editing Therapy in Cardiovascular Disease: 2026 ACC Scientific Statement
 
 ## Authors, Journal, Affiliations, Type, DOI
 - Authors: Amrut V. Ambardekar MD FACC (Chair), Ami Bhatt MD FACC, Menno Hoekstra PhD, Melissa A. Kelly MS CGC, Kiran Musunuru MD PhD FACC, Pradeep Natarajan MD FACC
-- Journal: Journal of the American College of Cardiology 2026
+- Journal: Journal of the American College of Cardiology 2026;88(10):1157-1173 (8 September 2026)
 - Approved by ACC Clinical Policy Approval Committee March 2026; informed by ACC Heart House Roundtable June 2025
-- Type: ACC Scientific Statement (consensus)
+- Type: ACC Scientific Statement
 - DOI: https://doi.org/10.1016/j.jacc.2026.02.5092
 
 ## Overview
-This 2026 ACC Scientific Statement provides the cardiovascular clinician with a comprehensive overview of gene editing therapy (GET) in CVD — covering the four main editing mechanisms (CRISPR-Cas9, base editing, prime editing, epigenome editing), two delivery platforms (AAV vectors for cardiac; lipid nanoparticles for hepatic), and the clinical trial landscape through December 2025. The most advanced applications are in ATTR-CM and lipid disorders (PCSK9/ANGPTL3/LPA gene editing). No consensus clinical recommendations are issued because GET has not yet progressed beyond clinical trials in cardiovascular medicine. The statement highlights that only ~1% of eligible patients receive guideline-recommended genetic testing, and that AAV-based GET has caused fatalities in DMD trials, underscoring that delivery vehicle choice is the central determinant of safety.
+This 2026 ACC Scientific Statement provides the cardiovascular clinician with a comprehensive overview of gene editing therapy (GET) in CVD — covering the four main editing mechanisms (CRISPR-Cas9, base editing, prime editing, epigenome editing), two delivery platforms (AAV vectors for cardiac; lipid nanoparticles for hepatic), and the clinical trial landscape through December 2025. The most advanced applications are in ATTR-CM and lipid disorders (PCSK9/ANGPTL3/LPA gene editing). No consensus clinical recommendations are issued because GET has not yet progressed beyond clinical trials in cardiovascular medicine. The statement highlights that only ~1% of eligible patients receive guideline-recommended genetic testing, and that an AAV-based GET caused a death in a DMD trial, underscoring that delivery vehicle choice is the central determinant of safety.
 
 ## Keywords
 Gene editing therapy, CRISPR-Cas9, base editing, prime editing, epigenome editing, lipid nanoparticle, adeno-associated virus, ATTR-CM, familial hypercholesterolemia, PCSK9, ANGPTL3, LPA, TTR, nexiguran ziclumeran, MAGNITUDE, VERVE-102, Heart-2 trial, germline, off-target effects, xenotransplantation
@@ -47,8 +47,8 @@ Gene editing therapy, CRISPR-Cas9, base editing, prime editing, epigenome editin
 
 ### In Vivo Delivery
 - **Two delivery platforms: viral vectors (AAV) vs. nonviral (LNP)**
-- **Viral — AAV:** Multiple serotypes with tissue-specific tropism; rarely integrates; persists long-term in organs; cardiotropic serotypes (e.g. AAV9) required for heart delivery
-  - *AAV disadvantages:* Pre-existing neutralizing antibodies limit efficacy; new anti-AAV antibodies prevent re-dosing; require immunosuppression; limited cargo size (~4.7 kb) forces split vectors with higher doses and toxicity; greater cumulative off-target edits; integration at double-strand break sites carries genotoxic risk; AAV9 preferred for myocardial targets
+- **Viral — AAV:** Multiple serotypes with tissue-specific tropism; rarely integrates; persists long-term in organs; a serotype with myocardial tropism is required for heart delivery
+  - *AAV disadvantages:* Pre-existing neutralizing antibodies limit efficacy; new anti-AAV antibodies prevent re-dosing; require immunosuppression; limited cargo size forces split vectors with higher doses and toxicity; greater cumulative off-target edits; integration at double-strand break sites carries genotoxic risk
 - **Nonviral — LNP:** Encapsulates editing payload in lipid sphere; easier large-scale manufacturing; low immunogenicity → re-dosing feasible; naturally accumulates in liver with IV administration; GalNAc conjugation ensures hepatic specificity via asialoglycoprotein receptor binding; prior clinical experience (COVID-19 vaccines, patisiran/vutrisiran)
   - *LNP limitation:* Only hepatically expressed proteins are viable targets — rationale for focus on lipid disorders (PCSK9/ANGPTL3/LPA) and ATTR-CM (TTR, liver-produced)
 - Strategic rule: **AAV for cardiac targets; LNP for liver-targeted disease**
@@ -58,7 +58,7 @@ Gene editing therapy, CRISPR-Cas9, base editing, prime editing, epigenome editin
 - TTR gene knockout appears safe: transgenic TTR-null mice phenotypically normal; ~10-year clinical experience with hepatic TTR silencing (patisiran, inotersen, vutrisiran, eplontersen) in polyneuropathy supports absence of serious consequences (vitamin A supplementation required)
 - Older age of ATTR-CM onset limits germline transmission concern (most patients past reproductive age)
 - **Nexiguran ziclumeran (nex-z / NTLA-2001; Intellia Therapeutics):** LNP-delivered CRISPR-Cas9 TTR knockout; Phase 1 open-label (n=36; 50% NYHA III; 31% ATTRv; median 18 months): mean serum TTR −89% at 28 days, −90% at 12 months, sustained through 24 months; disease stable in 66%; NYHA improved 47%; KCCQ +8 pts; safety: 5 infusion reactions, 2 transient AST elevations, 1 unrelated death (see [[sources/nexz-crispr-attrcm-nejm-2024]])
-- **MAGNITUDE Phase 3 trial (NCT06128629):** Large placebo-controlled RCT testing nex-z for CV events and death in ATTR-CM — **paused October 2025** for concerns about risk of **severe hepatotoxicity in a small percentage of participants, including one death from liver failure**
+- **MAGNITUDE Phase 3 trial (NCT06128629):** Large placebo-controlled RCT testing nex-z for CV events and death in ATTR-CM — new screening and infusion treatments **paused October 2025** for concerns about risk of **severe hepatotoxicity in a very small percentage of participants, including a death**; the statement does not specify the cause of death
 
 ### GET in Lipid Disorders
 - Lipid metabolism genes are excellent LNP-GET targets: hepatic expression + loss-of-function variants confer lower CVD risk (genetic validation of targets)
@@ -96,7 +96,8 @@ Gene editing therapy, CRISPR-Cas9, base editing, prime editing, epigenome editin
 - No clinical practice recommendations — all reviewed applications are still in clinical trials as of December 2025
 - Literature reviewed only to December 2025; rapidly evolving field
 - Writing committee members were unpaid ACC volunteers; no commercial input; but most members have active academic interests in gene therapy
-- MAGNITUDE Phase 3 trial paused after statement writing completion — new hepatotoxicity safety signal not integrated into formal statement recommendations
+- The October 2025 MAGNITUDE pause is reported only as a brief factual note in the ATTR-CM section; the statement does not analyse the hepatotoxicity signal or its implications for LNP-delivered CRISPR as a platform
+- Almost no cardiovascular GET evidence beyond Phase 1; several programs (CTX320, CTX340, VERVE-301) are described from company announcements rather than peer-reviewed data
 
 ## Key Concepts Mentioned
 - [[concepts/CRISPR-Cas9-in-Channelopathies]] — central editing platform
@@ -121,6 +122,8 @@ Gene editing therapy, CRISPR-Cas9, base editing, prime editing, epigenome editin
 - Updated: wiki/concepts/AAV-Gene-Delivery.md — DMD clinical fatal AAV event; AAV-Cas12 DMD long-term failure; LNP vs AAV comparison section
 - Updated: wiki/concepts/Gene-Editing-Risk-Benefit-Framework.md — clinical trial design considerations; genetic testing access crisis; primary prevention GET; germline concerns
 - Created: wiki/concepts/Lipid-Gene-Therapy.md — PCSK9/ANGPTL3/LPA/APOC3/AGT editing trial landscape
+- Updated: wiki/entities/Nexiguran-Ziclumeran.md — MAGNITUDE Phase 3 pause (October 2025)
+- Updated: wiki/concepts/Lipid-Gene-Therapy.md — APOC3 trial identifier (CS-121, NCT07176923)
 - Updated: wiki/sourceindex.md
 - Updated: wiki/wikiindex.md
 - Updated: log.md

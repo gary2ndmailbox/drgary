@@ -96,7 +96,7 @@ Bisoprolol, COPD, beta-blocker, beta1-selective, lung function, FEV1, inflammato
 7. **Low overall RCT quality:** Only 12/35 reported randomisation method; 2/35 blinded; no allocation concealment assessment reported across studies
 
 ## Key Concepts Mentioned
-- [[concepts/HF-COPD-Comorbidity]] — bisoprolol effects in COPD with and without HF; β1-selectivity ratio as mechanistic basis
+- [[entities/COPD]] — bisoprolol effects in COPD with and without HF; β1-selectivity ratio as mechanistic basis
 - [[concepts/Beta-Blocker-Post-MI]] — bisoprolol as preferred cardioselective BB; COPD safety data
 
 ## Key Entities Mentioned

@@ -5,7 +5,7 @@ date_ingested: 2026-05-17
 source_type: original article
 Citation: "Maron MS, Masri A, Nassif ME, et al. Aficamten for Symptomatic Obstructive Hypertrophic Cardiomyopathy. N Engl J Med 2024;390:1849-61."
 DOI: "https://doi.org/10.1056/NEJMoa2401424"
-tags: [hypertrophic-cardiomyopathy, aficamten, cardiac-myosin-inhibitor, obstructive-HCM, randomized-controlled-trial]
+tags: [hypertrophic-cardiomyopathy, aficamten, cardiac-myosin-inhibitors, obstructive-HCM, randomized-controlled-trial]
 rating: very high
 raw_path: raw/Aficamten-SEQUOIAHCM-NEJM-2024.md
 ---

@@ -2,7 +2,8 @@
 dg-publish: true
 title: "Idiopathic Ventricular Fibrillation"
 tags: [channelopathies, inherited-arrhythmias, sudden-cardiac-death, IVF]
-last_updated: 2026-04-11
+last_updated: 2026-11-05
+aliases: ["IVF"]
 ---
 
 # Idiopathic Ventricular Fibrillation (IVF)
@@ -18,6 +19,7 @@ Idiopathic ventricular fibrillation is a diagnosis of exclusion, made after a pa
 - **Management (acute):** ICD or pharmacotherapy with isoproterenol, verapamil, or quinidine for electrical storm or recurrent ICD discharges. ([[sources/channelopathies-jaha-2025]])
 - **Management (chronic):** Quinidine to suppress recurrent ICD discharges/electrical storms. Percutaneous catheter ablation for recurrent IVF with similar PVC morphology unresponsive to pharmacotherapy. ([[sources/channelopathies-jaha-2025]])
 - Ongoing trials: quinidine/verapamil pilot study (NCT05593757); electrophysiological properties of conduction system in apparent IVF (NCT03963271). ([[sources/channelopathies-jaha-2025]])
+- **Athletes:** a survivor of IVF is by definition previously symptomatic, so the 2015 AHA/ACC Task Force 10 statement applies its Class I restriction until evaluation, treatment and three asymptomatic months are complete; only a concealed genotype-positive athlete without a documented event is cleared at Class IIa. ([[sources/competitive-athletes-channelopathies-aha-2015]], rating: high)
 
 - **ESC 2022 guideline recommendations:**
   - IVF diagnosed in SCA survivor, preferably with documented VF, after exclusion of structural, channelopathic, metabolic, or toxicological aetiology: **Class I** (Level B). ([[sources/VA-SCD-ESC-2022]])
@@ -34,7 +36,7 @@ Idiopathic ventricular fibrillation is a diagnosis of exclusion, made after a pa
 
 ## Connections
 - Related to [[concepts/Sudden-Cardiac-Death]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[entities/Early-Repolarization-Syndrome]]
 - Related to [[entities/Brugada-Syndrome]]
 - Related to [[entities/Long-QT-Syndrome]]
@@ -43,3 +45,4 @@ Idiopathic ventricular fibrillation is a diagnosis of exclusion, made after a pa
 ## Sources
 - [[sources/VA-SCD-ESC-2022]]
 - [[sources/channelopathies-jaha-2025]]
+- [[sources/competitive-athletes-channelopathies-aha-2015]]

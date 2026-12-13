@@ -3,6 +3,7 @@ dg-publish: true
 title: "Flecainide"
 tags: [flecainide, antiarrhythmic-drugs, atrial-fibrillation, proarrhythmia, sodium-channel-blockade, CPVT]
 last_updated: 2026-05-07
+aliases: ["Tambocor"]
 ---
 
 # Flecainide

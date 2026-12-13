@@ -3,6 +3,8 @@ dg-publish: true
 title: "Cardio-Oncology"
 tags: [cardio-oncology, cardiovascular-toxicity, cancer, multidisciplinary, clonal-hematopoiesis]
 last_updated: 2026-05-02
+aliases: ["Oncology Cardiology", "CTRCD"]
+summary: "Cardio-oncology is an emerging clinical discipline integrating cardiovascular (CV) medicine, oncology, and haematology to allow patients with cancer to receive the best possible cancer treatments safely..."
 ---
 
 # Cardio-Oncology
@@ -36,7 +38,7 @@ Cardio-oncology is an emerging clinical discipline integrating cardiovascular (C
 - Childhood cancer survivors treated with anthracyclines ≥250 mg/m² doxorubicin-equivalent or mediastinal RT are at highest long-term risk and require protocol-based echocardiographic surveillance. ([[sources/Cardio-Oncology-ESC-2022]])
 
 ### Multimodality Cardiovascular Imaging Framework
-- **Major paradigm shift:** The AHA 2023 Scientific Statement establishes that the historical focus on LVEF alone is insufficient for contemporary cancer therapies. Multimodal imaging spanning echocardiography, CMR, CCT, and nuclear imaging is now the standard. ([[sources/imaging-cardio-oncology-aha-2024]], rating: high)
+- **Multimodal surveillance standard:** The AHA 2023 Scientific Statement establishes that the historical focus on LVEF alone is insufficient for contemporary cancer therapies. Multimodal imaging spanning echocardiography, CMR, CCT, and nuclear imaging is now the standard. ([[sources/imaging-cardio-oncology-aha-2024]], rating: high)
 - **Echocardiography** remains first-line; GLS (absolute <16% or >15% relative decline) is a key marker for subclinical cardiotoxicity even with preserved LVEF.
 - **CMR** is second-line — principally for suspected ICI myocarditis, complex differentials (toxic vs. ischaemic vs. inflammatory), and scar/fibrosis quantification. T1/T2 mapping predicts MACE in ICI-treated patients.
 - **CCT** adds value for ASCVD/CAC risk stratification in cancer survivors and as noninvasive ACS workup for fluoropyrimidine/ICI patients at high bleeding risk.

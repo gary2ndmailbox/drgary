@@ -85,7 +85,7 @@ Cardiac glycosides, digitoxin, digoxin, heart failure and reduced ejection fract
 - Frontiers in Cardiovascular Medicine is a lower-tier journal; no independent replication yet
 
 ## Key Concepts Mentioned
-- [[concepts/Cardiac-Glycosides-in-HFrEF]] — primary concept page for this topic
+- [[entities/Cardiac-Glycosides]] — primary concept page for this topic
 - [[concepts/Iron-Deficiency-in-HF]] — context for GDMT landscape in HFrEF
 - [[concepts/Cardiac-Resynchronization-Therapy]] — device therapy evolution context
 - [[concepts/Pharmacogenomics-in-HF]] — GDMT framework

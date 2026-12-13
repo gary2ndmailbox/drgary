@@ -5,7 +5,7 @@ date_ingested: 2026-05-24
 source_type: guideline
 Citation: "Ganatra S, Barac A, Armenian S, et al. Diagnosis and management of cardiovascular adverse effects of targeted oncology therapies: Bruton's tyrosine kinase, immune checkpoint, and vascular endothelial growth factor inhibitors: 2025 ACC concise clinical guidance. J Am Coll Cardiol. 2026;87(5):654–682."
 DOI: "https://doi.org/10.1016/j.jacc.2025.10.018"
-tags: [cardio-oncology, BTK-inhibitors, immune-checkpoint-inhibitors, VEGF-inhibitors, cardiovascular-toxicity]
+tags: [cardio-oncology, btk-inhibitors, immune-checkpoint-inhibitors, VEGF-inhibitors, cardiovascular-toxicity]
 rating: very high
 raw_path: raw/CancerRx-CV-ACC-2025.md
 ---

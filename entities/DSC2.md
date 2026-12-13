@@ -28,7 +28,7 @@ DSC2 encodes desmocollin-2, one of two cardiac-predominant desmosomal cadherins 
 - Related to [[entities/JUP]]
 - Related to [[entities/ARVC]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- Related to [[concepts/Desmosome]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[sources/ACM-Genotype-Mx-JCE-2024]]
 
 ## Sources

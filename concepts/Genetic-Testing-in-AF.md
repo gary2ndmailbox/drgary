@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Genetic Testing in Atrial Fibrillation"
 tags: [genetic-testing, atrial-fibrillation, genetics, rare-variants]
-last_updated: 2026-04-16
+last_updated: 2026-10-26
+aliases: ["AF Genetics"]
+summary: "Genetic testing in atrial fibrillation refers to the clinical or research-grade sequencing of cardiomyopathy and arrhythmia gene panels in patients with early-onset AF to identify disease-associated..."
 ---
 
 # Genetic Testing in Atrial Fibrillation
@@ -14,6 +16,7 @@ Genetic testing in atrial fibrillation refers to the clinical or research-grade 
 
 ### Epidemiology and Diagnostic Yield
 - **~10% of patients with AF diagnosed before age 66** carry a disease-associated variant on a 145-gene commercial arrhythmia/cardiomyopathy panel — rising to ~17% in those diagnosed before age 30. This is comparable to yields reported in other heritable cardiac conditions where testing is guideline-endorsed. ([[sources/eoaf-jama-2021]] — high)
+- **Prospective yield in a dedicated AF genetics clinic: 20%.** Of 264 patients referred with AF before age 60, 242 completed a cardiomyopathy/arrhythmia panel and 48 (20%) carried a P/LP variant — twice the ~10% from unselected retrospective cohorts. Only 6 of the 48 had a cardiomyopathy or ventricular arrhythmia syndrome diagnosed before referral, so the clinic made the diagnosis rather than confirming it. ([[sources/genetic-eoaf-ehj-2026]], rating: high)
 - **Prospective yield in AF <40 without structural heart disease: 11.6% P/LP, 39.1% VUS.** In 122 patients with AF before age 40 excluding SHD (mean age 31.2 years), P/LP variants were predominantly cardiomyopathy genes: TTN ×4, LMNA ×2, PKP2 ×2, TNNI3 ×1. All 8 familial AF patients who tested harboured at least one variant (3 P/LP, 5 VUS). ([[sources/eoaf-riskfactor-ehj-2026]] — medium)
 - **Structural normalcy at AF presentation does not exclude a cardiomyopathy genotype.** LMNA, TTN, and PKP2 P/LP variants were found in patients with normal CMR — confirming that a cardiomyopathy gene may be active before overt structural disease develops. ([[sources/eoaf-riskfactor-ehj-2026]] — medium)
 - **Cross-disease diagnoses are common.** In a real-world combined cardiomyopathy + arrhythmia panel cohort (n=4,782), 27 of 75 additional diagnoses gained over disease-specific panels (36%) involved an arrhythmia referral indication with a cardiomyopathy gene finding, or vice versa. 10% of EOAF patients harbour variants in cardiomyopathy genes (Yoneda et al.), and 5% of DCM patients carry variants in both ion channel and cardiomyopathy genes (Li et al.). This supports combined panel testing rather than arrhythmia-only testing in AF. ([[sources/genetic-yield-jama-card-2022]] — high)
@@ -51,6 +54,24 @@ Genetic testing should be considered when any of the following are present ([[so
 
 A positive family history of AF in a first-degree relative ≤65 years carries ~2× relative risk of AF in unaffected relatives and is associated with increased arrhythmia recurrence post-ablation and higher likelihood of ICD/pacemaker requirement. A thorough 3-generation family history should be obtained at every new AF diagnosis.
 
+#### Prospective Pre-Test Probability (EHJ 2026, n=242)
+
+The first prospectively measured odds ratios for a positive AF panel, adjusted for age at diagnosis, sex and time to testing: ([[sources/genetic-eoaf-ehj-2026]], rating: high)
+
+| Predictor | OR (95% CI) | P |
+|---|---|---|
+| Prior cardiomyopathy diagnosis | 5.3 (2.1–13.3) | <.001 |
+| Elevated T1 time on CMR | 4.0 (1.5–11.2) | .007 |
+| Infranodal conduction disease (RBBB/LBBB/IVCD) | 3.3 (1.3–8.2) | .011 |
+| Ventricular LGE on CMR | 2.4 (1.0–6.0) | .050 |
+| Normal 12-lead ECG | 0.5 (0.3–1.0) | .042 |
+| Obstructive sleep apnoea | 0.4 (0.2–0.8) | .013 |
+
+- **Family history of AF did not predict a positive result**, nor did AF type or cardioversion count.
+- **HARMS2-AF did not discriminate**: no difference in aggregated clinical risk between genotype-positive and genotype-negative patients (P=.76), so risk-factor burden cannot be used to ration testing.
+- **T1 mapping beat LGE** as a predictor — consistent with T1 detecting diffuse fibrosis that LGE misses.
+- The authors caution that **no single variable is strong enough to gate referral**; a multivariable model is proposed but not derived.
+
 #### Pre-Test Likelihood Factors (EHJ 2024)
 Factors that **increase** pre-test likelihood ([[sources/genetic-eoaf-ehj-2024]] — high):
 - AF onset <45 years; family history of EOAF or cardiomyopathy <65 years
@@ -80,6 +101,18 @@ Factors that **reduce** pre-test likelihood ([[sources/genetic-eoaf-ehj-2024]] �
 - **Proposed workflow:** Early-onset AF → inherited heart disease clinic → genetic counselling → combined cardiomyopathy/arrhythmia panel → results management with cardiology and genetics → cascade family screening if P/LP found. ([[sources/eoaf-jama-2021]] — high)
 - **Interdisciplinary team required:** AF cardiologist, cardiomyopathy cardiologist, cardiovascular geneticist, genetic counsellor, and bioinformatician — particularly important given the complexity of variant interpretation in an atrial phenotype context. ([[sources/genetic-eoaf-ehj-2024]] — high)
 
+### Measured Impact on Management
+
+Genetic testing in AF is usually justified as prognostic. The prospective clinic cohort shows it is also **therapeutic: management changed in 52% of genotype-positive patients** (27 of 52). ([[sources/genetic-eoaf-ehj-2026]], rating: high)
+
+- **Seven new ICDs and two pacemaker-to-ICD upgrades**, from four distinct indications — genetic cardiomyopathy with LVEF <45% plus risk factors; ACM with syncope and ventricular arrhythmia; new HCM with individualised primary prevention; and a pacing indication in a high-ventricular-arrhythmia-risk genotype, where an ICD with pacing capability is preferred.
+- **Anticoagulation beyond the score:** seven patients with a CHA₂DS₂-VA ≤1 were newly diagnosed with HCM or ACM and started on oral anticoagulation. This is the most direct example in the AF literature of a genetic result overriding a conventional thrombotic risk score.
+- **GDMT** started or optimised in genotype-positive patients with any history of LV systolic dysfunction, including TTN carriers whose dysfunction had recovered with rhythm control — the authors treat these as cardiomyopathy rather than arrhythmia-induced dysfunction.
+- **Drug avoidance:** three *SCN5A* carriers advised against Class I antiarrhythmics with fever precautions; one *KCNQ1* carrier advised against QT-prolonging and Class III agents.
+- **Exercise restriction to ≤6 METs** for four ACM participants with desmosomal variants.
+- The change rate tracks syndrome penetrance rather than the mere presence of a variant: 33% in DCM-phenotype patients, 92% in ACM, 100% in HCM.
+- **A gene-elusive overlap syndrome also changes management** — 11% (7 of 22) — so phenotyping has therapeutic value independent of genotype.
+
 ### Genotype-Informed Anticoagulation Considerations
 Standard CHA2DS2-VASc/CHADS-65 frameworks may underestimate stroke risk in certain genetic AF subtypes ([[sources/genetic-af-cjc-2024]] — high):
 - **OAC regardless of CHA2DS2-VASc score:** HCM; certain muscular dystrophies (myotonic dystrophy)
@@ -108,6 +141,8 @@ Standard CHA2DS2-VASc/CHADS-65 frameworks may underestimate stroke risk in certa
 - **VUS in familial AF:** In 5 of 8 familial AF patients who tested positive in the prospective <40 cohort, only a VUS was found — not a P/LP variant. The clinical value of segregation analyses in relatives for VUS reclassification in familial young AF is promising but not standardised. ([[sources/eoaf-riskfactor-ehj-2026]] — medium)
 - **TTN drives cardiomyopathy signal — other pLOF genes may not predict CM progression:** When TTN variants are excluded from the UK Biobank analysis, the association of pLOF variants with cardiomyopathy and HF becomes non-significant. This raises the question of whether PKP2, CTNNA3, KDM5B, and RPL3L pLOF carriers face the same cardiomyopathy surveillance imperative as TTN carriers. Gene-specific surveillance strategies may be more appropriate than a uniform "any pLOF = CM surveillance" approach. ([[sources/Biobank-AF-JAMA-2024]] — high)
 - **5-Criterion JCE 2022 framework broader than AHA 2023 guideline — unvalidated prospectively:** The 5-criterion framework includes SCD family history and ICD family history regardless of patient age — broader than the AHA 2023 Class IIb recommendation limited to AF ≤45 years. Neither framework has been prospectively validated in an outcome-driven study. ([[sources/genetic-af-dxmx-jce-2022]] — medium; [[sources/AF-AHA-2023]] — very high)
+- **The guideline's exclusion criterion is contradicted by the prospective data.** AHA/ACC 2023 offers testing for AF ≤45 years *without obvious risk factors*, and selection frameworks treat classical risk factors as reasons to lower suspicion. But HARMS2-AF risk burden did not differ between genotype-positive and genotype-negative patients (P=.76), and 14% of patients with OSA — the strongest negative predictor — still carried a pathogenic variant. If AF risk factors act as second hits in a genetically susceptible atrium rather than as alternative explanations, then "obvious risk factors" is the wrong exclusion criterion and the guideline is excluding the patients it should be testing. ([[sources/genetic-eoaf-ehj-2026]], rating: high; [[sources/AF-AHA-2023]], rating: very high)
+- **Prognostic test or therapeutic test?** The 52% management-change figure is presented as vindication, but no outcome was measured — seven ICDs, seven anticoagulation starts and a set of drug-avoidance recommendations have not yet been shown to prevent a stroke, an arrhythmic death or a heart-failure admission in this cohort. The case for testing currently rests on the quality of the decisions it enables. ([[sources/genetic-eoaf-ehj-2026]])
 - **Non-European underrepresentation throughout:** Population yield estimates (~10%), OR estimates (OR 7.08), and VUS classification rates are all derived predominantly from European ancestry cohorts. Variant misclassification risk is higher in non-European patients. No genetic testing framework has been validated in non-European AF populations. ([[sources/eoaf-jama-2021]] — high; [[sources/Biobank-AF-JAMA-2024]] — high; [[sources/genetic-eoaf-ehj-2024]] — high)
 
 ## Connections
@@ -122,9 +157,11 @@ Standard CHA2DS2-VASc/CHADS-65 frameworks may underestimate stroke risk in certa
 - Related to [[entities/PKP2]]
 - Related to [[entities/SCN5A]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
-
+- Related to [[entities/ATTR-Amyloidosis]] — a treatable incidental finding on an AF panel
+- Related to [[concepts/CHA2DS2-VA]] — genotype can override the score
 
 ## Sources
+- [[sources/genetic-eoaf-ehj-2026]]
 - [[sources/AF-AHA-2023]]
 - [[sources/Biobank-AF-JAMA-2024]]
 - [[sources/HF-ESC-2021]]

@@ -6,13 +6,15 @@ source_type: guideline
 Citation: "Al-Khatib SM, Stevenson WG, Ackerman MJ, et al. 2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death. J Am Coll Cardiol. 2018;72(14):e91–e220."
 DOI: "https://doi.org/10.1016/j.jacc.2017.10.054"
 tags:
-  - ventricular-arrhythmia
+  - ventricular-arrhythmias
   - sudden-cardiac-death
   - ICD-indications
   - catheter-ablation
-  - guideline
+  - guidelines
 rating: very high
 raw_path: raw/VA-SCD-AHA-2017.md
+raw_duplicates:
+  - raw/SCD-AHA-2017.md
 ---
 
 # 2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death

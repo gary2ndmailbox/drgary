@@ -1,6 +1,6 @@
 ---
 dg-publish: true
-title: "Mechanical Circulatory Support in Cardiogenic Shock"
+title: "Mechanical Circulatory Support in Cardiogenic Shock (JIC 2023)"
 date_ingested: 2026-05-25
 source_type: review article
 Citation: "Nakata J, Yamamoto T, Saku K, Ikeda Y, Unoki T, Asai K. Mechanical circulatory support in cardiogenic shock. J Intensive Care. 2023;11:64."
@@ -133,9 +133,9 @@ Cardiogenic shock, mechanical circulatory support, IABP, VA-ECMO, Impella, ECPEL
 - Risk scores (IABP Shock II/SAVE/ENCOURAGE) acknowledged by authors as incomplete — exclude SCAI staging and new device parameters
 
 ## Key Concepts Mentioned
-- [[concepts/Temporary-Mechanical-Circulatory-Support]] — device selection, escalation, weaning protocols
+- [[concepts/Cardiogenic-Shock]] — device selection, escalation, weaning protocols
 - [[concepts/Cardiogenic-Shock]] — epidemiology, management framework
-- [[concepts/SCAI-Shock-Classification]] — staging and device selection protocol
+- [[concepts/Cardiogenic-Shock]] — staging and device selection protocol
 - [[concepts/ECPELLA]] — combined VA-ECMO + Impella approach
 
 ## Key Entities Mentioned

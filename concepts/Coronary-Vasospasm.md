@@ -3,12 +3,14 @@ dg-publish: true
 title: "Coronary Vasospasm"
 tags: [coronary-vasospasm, MINOCA, vasospastic-angina, coronary-artery-disease]
 last_updated: 2026-04-30
+aliases: ["Vasospastic Angina", "Prinzmetal Angina"]
+summary: "Coronary vasospasm (epicardial coronary vasospasm) is intense vasoconstriction of an epicardial coronary artery resulting in >90% reduction of luminal diameter and compromised myocardial blood flow."
 ---
 
 # Coronary Vasospasm
 
 ## Definition
-Coronary vasospasm (epicardial coronary vasospasm) is intense vasoconstriction of an epicardial coronary artery resulting in >90% reduction of luminal diameter and compromised myocardial blood flow. It may occur spontaneously or in response to drugs/toxins. Prolonged episodes can cause myocardial infarction (MINOCA) and life-threatening arrhythmias. Vasospastic angina is the clinical disorder defined by rest angina and dynamic ST-elevation on ECG attributable to coronary spasm.
+Coronary vasospasm (epicardial coronary vasospasm) is intense vasoconstriction of an epicardial coronary artery resulting in >90% reduction of luminal diameter and compromised myocardial blood flow. It may occur spontaneously or in response to drugs/toxins. Prolonged episodes can cause myocardial infarction (MINOCA) and life-threatening arrhythmias. Under the Fifth Universal Definition (2026) vasospasm is a cause of **primary MI**, not secondary — it was formerly filed under type 2, on the reasoning that it is not atherothrombotic; the new taxonomy instead separates *acute coronary pathology* (which includes vasospasm, SCAD and embolism) from *supply–demand imbalance*. Reported angiographic prevalence is 1%–20%, with an ICD-11 code of BA41._4. ([[sources/5thMI-AHA-2026]], rating: very high) Vasospastic angina is the clinical disorder defined by rest angina and dynamic ST-elevation on ECG attributable to coronary spasm.
 
 ## Key Concepts
 

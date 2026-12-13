@@ -3,9 +3,33 @@ dg-publish: true
 title: "ST-T Changes"
 tags: [electrocardiography, ST-T-changes, myocardial-ischemia, cardiac-electrophysiology, electrolyte-disturbances]
 last_updated: 2026-05-16
+aliases: ["ST Elevation", "ST Depression", "T Wave Inversion", "TWI"]
+summary: "ST-T interpretation is the part of the ECG most often read in isolation and most often misread."
 ---
 
 # ST-T Changes
+
+**Contents.** [[#Introduction]] · [[#Definition]] · [[#Key Concepts]] · [[#Hyperacute T-Waves]] · [[#Wellens Syndrome]] · [[#Sgarbossa Criteria]] · [[#Q-Wave Remodeling]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+
+**Detailed pages.**
+
+| Detailed page | Covers |
+|---|---|
+| [[concepts/Hyperacute-T-waves]] | T/R ratio, symmetry and bulk; de Winter pattern |
+| [[concepts/Wellens-Syndrome]] | Post-ischaemic proximal LAD T-wave warning pattern |
+| [[concepts/Sgarbossa-Criteria]] | Ischaemia in LBBB and paced rhythms |
+| [[concepts/Q-Wave-Remodeling]] | Infarct size, regression and electrical silence |
+
+## Introduction
+
+ST-T interpretation is the part of the ECG most often read in isolation and most often misread. The principles and the four patterns that deserve their own page can be summarised in brief.
+
+- **Primary versus secondary is the first question.** Primary changes come from the myocardium — ischaemia, electrolytes, drugs, tachycardia — and leave the QRS normal; secondary changes follow abnormal depolarisation in LBBB, LVH, pre-excitation, PVCs or pacing.
+- **Measure at J+40 ms against the PR segment,** and compare with the age-, sex- and race-specific limits rather than a universal 0.1 mV rule. ([[sources/ecg-sttu-aha-2009]], rating: high)
+- **Subendocardial ischaemia depresses the ST segment and inverts the T wave; transmural ischaemia elevates it.** The direction of injury current relative to the baseline explains both.
+- **Electrolyte disturbance produces primary changes too,** and hyperkalaemia can mimic infarction with a sine-wave pattern. ([[sources/STT-mechanism-ACA-2026]], rating: medium)
+- **A normal QRS with an abnormal ST-T is the rule that separates ischaemia from the conduction and hypertrophy mimics.**
+- **Occlusion patterns often fail the STEMI threshold,** which is why hyperacute T waves, Wellens, de Winter and terminal QRS distortion are read as warning patterns rather than as variants. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
 
 ## Definition
 ST-T abnormalities are deviations of the ST segment or T-wave morphology from normal on the surface ECG. They are classified as **primary** (repolarization abnormalities — caused by ischemia, electrolytes, drugs, tachycardia) or **secondary** (depolarization abnormalities — caused by LBBB, LVH, pre-excitation, PVCs, pacemaker). This distinction is clinically essential because primary changes imply a primary myocardial process, while secondary changes are a downstream consequence of abnormal depolarization.
@@ -56,13 +80,22 @@ ST-segment spatial vector analysis correlates with occluded artery and occlusion
 
 **Right ventricular infarction (proximal RCA):** V3R/V4R STE ≥0.05 mV (men <30 years: ≥0.1 mV); RV STE is transient — V3R/V4R must be recorded immediately after symptom onset; recommended in all patients with inferior wall ischemia. ([[sources/ecg-ischemia-aha-2009]], rating: very high)
 
-### Wellens Syndrome — Postischemic Proximal LAD T-Wave Pattern
-- **Pattern:** Deeply inverted T waves (>0.5 mV) in V2–V3–V4 (occasionally V5) + significant QT prolongation, occurring in a pain-free state after chest pain, without STE or new Q waves
-- Indicates **severe proximal LAD stenosis with collateral circulation**; identical pattern also occurs after intracranial hemorrhage ("CVA pattern")
-- If unrecognized, high proportion proceed to anterior STEMI from proximal LAD occlusion
-- Stress testing is contraindicated — may precipitate complete occlusion
-- AHA 2009 recommendation: interpret as consistent with severe proximal LAD stenosis or recent intracranial hemorrhage ([[sources/ecg-ischemia-aha-2009]], rating: very high)
-- See [[concepts/Wellens-Syndrome]] for full detail
+**Branch-level localisation relative to the first septal perforator (S1) and first diagonal (D1).** Engelen et al. correlated the acute ECG with the angiographic occlusion site in 100 patients with a first anterior infarction: ([[sources/ECG-LAD-AMI-JACC-1999]], rating: medium)
+
+| Finding | Localises | Performance |
+|---|---|---|
+| ST elevation in aVR (any) | Proximal to S1 | 43% sensitive, 95% specific |
+| Complete RBBB | Proximal to S1 | 14% sensitive, 100% specific |
+| ST depression in V5 | Proximal to S1 | 17% sensitive, 98% specific |
+| ST elevation in V1 ≥2.5 mm | Proximal to S1 | 12% sensitive, 100% specific |
+| Inferior ST depression ≥1.0 mm | Proximal to S1 or D1 | Likelihood ratio 2.1–17.0 by lead |
+| Absence of inferior ST depression | Distal to S1 or D1 | 90% of such patients distal to D1 |
+| Q waves in V4–V6 | Distal to S1 | V6 100% specific, 17% sensitive |
+| Q wave in aVL | Proximal to D1 | 44% sensitive, 85% specific |
+| ST depression in aVL | Distal to D1 | 22% sensitive, 95% specific |
+
+- **The traditional "anteroseptal" label localises poorly:** in 57% of patients with ST elevation in V1–V3 the occlusion was distal to S1, and in 23% distal to the second septal perforator. ([[sources/ECG-LAD-AMI-JACC-1999]])
+- **These criteria are specific rather than sensitive.** Absence of aVR elevation, a V6 Q wave or ST elevation in V1 ≥2.5 mm excludes little, and leads I and aVL did not discriminate (ST elevation present in 83% proximal and 61% distal to D1).
 
 ### Primary ST-T Changes — Electrolyte Disturbances
 
@@ -84,6 +117,7 @@ ST-segment spatial vector analysis correlates with occluded artery and occlusion
 
 ### Secondary ST-T Changes
 Common mechanism across all secondary causes: abnormal (slow, cell-to-cell) endocardium-to-epicardium depolarization → subendocardium repolarizes before subepicardium → reversed repolarization → **discordant ST-T changes relative to QRS complex**.
+- **Cardiac memory is the persistent form:** secondary T-wave changes that outlast the altered activation sequence by hours to days, accumulate with repeated episodes, and are therefore present after the QRS has normalised. See [[concepts/Cardiac-Memory]]. ([[sources/Cardiac-Memory-JACC-1993]], rating: medium)
 
 | Condition | Key ECG Feature | ST-T Change |
 |---|---|---|
@@ -98,21 +132,6 @@ Common mechanism across all secondary causes: abnormal (slow, cell-to-cell) endo
 
 #### LBBB Mechanism
 LV depolarized by RV-to-LV cell-to-cell spread (bypassing Purkinje) → slower spread → subendocardial myocytes repolarize before subepicardial → repolarization direction reversed → discordant T-wave. ([[sources/STT-mechanism-ACA-2026]])
-
-#### Sgarbossa Criteria — Ischemia Detection in LBBB
-LBBB secondary ST-T changes mask ischemic changes; only concordant or excessively discordant ST shifts indicate superimposed ischemia:
-
-| Criterion | Finding | Performance |
-|---|---|---|
-| 1 | Concordant STE ≥1 mm in leads with positive QRS | High specificity, low sensitivity |
-| 2 | Concordant STD ≥1 mm in V1–V3 (leads with dominant S) | High specificity, low sensitivity |
-| 3 (original) | Discordant STE ≥5 mm in leads with negative QRS | Very low specificity and sensitivity |
-| 3 (modified) | Discordant STE:S ratio ≥0.25 in any lead | Improved accuracy; replaces ≥5 mm rule |
-
-- RBBB and fascicular blocks do NOT require Sgarbossa criteria — standard STE thresholds apply
-- LBBB + concordant ST changes = higher 30-day mortality than LBBB + enzyme rise without concordant changes
-- Also applied to ventricular paced rhythms (same secondary ST-T mechanism)
-- ([[sources/ecg-ischemia-aha-2009]], rating: very high); see [[concepts/Sgarbossa-Criteria]] for full detail
 
 #### LVH Mechanism
 Reversal of the normal endocardial/epicardial APD gradient (APD75 reversal); interstitial fibrosis disrupts conduction → repolarization heterogeneity → T-wave inversion. Mechanism not fully established. ([[sources/STT-mechanism-ACA-2026]])
@@ -136,14 +155,7 @@ Standard STEMI ECG criteria (≥1–2.5 mm STE at J-point in ≥2 contiguous lea
 - **de Winter pattern:** upsloping STD in V1–V6 with peaked T-waves ± STE in aVR; signifies proximal LAD occlusion; subset of the hyperacute T-wave category.
 - **Modified Sgarbossa criteria** (concordant STE ≥1 mm, concordant STD ≥1 mm in V1–V3, discordant STE:S ratio ≥0.25): apply when LBBB or ventricular paced rhythm are present.
 - Critically, **serial ECGs do not reliably evolve from subtle patterns to STEMI criteria** in total LAD occlusion: in 16/16 patients with serial ECGs, hyperacute T-waves never progressed to diagnostic STE. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- For the full OMI/NOMI framework see [[concepts/OMI-NOMI-Paradigm]].
-
-### Q-Wave Formation and Regression in Myocardial Infarction
-- Pathological Q waves (ESC/ACCF/AHA/WHF criteria: ≥0.02 s in V2–V3; ≥0.03 s and ≥0.1 mV in I, aVL, V4–V6, II, III, aVF) develop within hours of STEMI onset and represent transmural myocardial loss large enough to generate depolarization vectors directed away from the recording electrode.
-- **Presence of Q waves is determined primarily by infarct size (endocardial extent), not transmurality:** in reperfused STEMI patients, 23% have non-diagnostic ECGs at 1 week despite confirmed LGE-CMR infarction; 44% are non-diagnostic by 5 years due to infarct shrinkage post-PCI. ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
-- A relative infarct size ≥**6.2% of LV mass** at 1 year is the optimal threshold for Q-wave presence (sensitivity 89%, specificity 74%); anterior MIs are reliably detected, while nonanterior (inferior/lateral) MIs are frequently electrically silent. ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
-- **Q-wave regression represents pseudo-normalization:** LGE-CMR confirms persistent irreversible scar even when Q waves have disappeared. Electrically silent MIs carry equivalent prognosis to overt Q-wave MIs. ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
-- See [[concepts/Q-Wave-Remodeling]] for the full framework on post-infarct ECG limitations.
+- For the full OMI/NOMI framework see [[entities/Acute-Coronary-Syndrome]].
 
 ### T-Wave Normal Values and Quantitative Descriptors (AHA/ACCF/HRS 2009)
 - **Normal T-wave polarity in adults ≥20 years**: inverted in aVR; upright or inverted in aVL, III, V1; upright in I, II, V3–V6
@@ -166,21 +178,63 @@ Standard STEMI ECG criteria (≥1–2.5 mm STE at J-point in ≥2 contiguous lea
 - **Inverted U wave in V2–V5 is abnormal**: associated with acute ischemia (transient) and hypertension
 - Abnormal U waves are subtle and frequently overlooked; ECG report should include U wave statements when: U wave is inverted; U wave is merged with T; U wave amplitude exceeds T-wave amplitude ([[sources/ecg-sttu-aha-2009]], rating: high)
 
+## Hyperacute T-Waves
+
+Full detail: [[concepts/Hyperacute-T-waves]].
+
+- **Not defined by amplitude alone:** the T/R ratio discriminates a hyperacute T wave from benign early repolarisation, with excessive symmetry and increased T-wave "bulk" as additional features.
+- **The commonest OMI finding in subtle LAD occlusion** (85% of cases), and the one that serial ECGs rarely evolve past into diagnostic ST elevation. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+- **de Winter morphology** — upsloping ST depression in V1–V6 with peaked T waves ± ST elevation in aVR — is a subset signifying proximal LAD occlusion.
+
+## Wellens Syndrome
+
+Full detail: [[concepts/Wellens-Syndrome]].
+
+- **Pattern:** deeply inverted T waves (>0.5 mV) in V2–V3–V4, occasionally V5, with significant QT prolongation, recorded in a pain-free state after chest pain, without ST elevation or new Q waves. ([[sources/ecg-ischemia-aha-2009]], rating: very high)
+- **It marks critical proximal LAD stenosis with collateral circulation,** and a high proportion proceed to anterior STEMI if unrecognised; stress testing is contraindicated.
+- **The identical pattern occurs after intracranial haemorrhage** ("CVA pattern"), the main non-coronary differential.
+
+## Sgarbossa Criteria
+
+Full detail: [[concepts/Sgarbossa-Criteria]].
+
+LBBB secondary ST-T changes mask ischaemia; only concordant or excessively discordant ST shifts indicate superimposed infarction:
+
+| Criterion | Finding | Performance |
+|---|---|---|
+| 1 | Concordant STE ≥1 mm in leads with positive QRS | High specificity, low sensitivity |
+| 2 | Concordant STD ≥1 mm in V1–V3 (leads with dominant S) | High specificity, low sensitivity |
+| 3 (original) | Discordant STE ≥5 mm in leads with negative QRS | Very low specificity and sensitivity |
+| 3 (modified) | Discordant STE:S ratio ≥0.25 in any lead | Improved accuracy; replaces the ≥5 mm rule |
+
+- **RBBB and fascicular blocks do not require Sgarbossa criteria** — standard ST elevation thresholds apply.
+- **LBBB with concordant ST changes carries higher 30-day mortality** than LBBB with an enzyme rise but no concordant change, and the same criteria are applied to ventricular paced rhythms. ([[sources/ecg-ischemia-aha-2009]], rating: very high)
+
+## Q-Wave Remodeling
+
+Full detail: [[concepts/Q-Wave-Remodeling]].
+
+- **Pathological Q waves** (≥0.02 s in V2–V3; ≥0.03 s and ≥0.1 mV in I, aVL, V4–V6, II, III, aVF) develop within hours of infarction and record depolarisation vectors directed away from the electrode.
+- **Presence tracks infarct size rather than transmurality:** 23% of reperfused STEMI patients have non-diagnostic ECGs at one week despite LGE-confirmed infarction, and 44% by five years as the infarct shrinks. ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
+- **Regression is pseudo-normalisation,** not healing: scar persists on LGE-CMR and electrically silent infarction carries equivalent prognosis to overt Q-wave infarction.
+
 ## Contradictions / Open Questions
 - **LVH strain pattern vs. ischemia overlap:** The strain pattern (ST depression + T inversion in lateral leads) in LVH is mechanistically secondary, but clinically it can coexist with or mask underlying subendocardial ischemia in hypertensive or HCM patients — no validated ECG criteria reliably differentiate the two. ([[sources/STT-mechanism-ACA-2026]])
 - **Sgarbossa original vs. modified discordant criterion:** The original criterion 3 (discordant STE ≥5 mm) was shown in HERO-2 analysis to have very low specificity and sensitivity; it is superseded by the modified criterion (STE:S ratio ≥0.25), yet the AHA 2009 document retains the 5 mm threshold. The modified criterion is not yet formally guideline-endorsed. ([[sources/ecg-ischemia-aha-2009]], rating: very high); ([[sources/STT-mechanism-ACA-2026]])
 - **Injury current theory completeness:** The injury current / diastolic current model of ST changes (TP/PQ baseline shift) is the dominant teaching model, but its quantitative accuracy in human ischemia has been questioned; alternative models exist. ([[sources/STT-mechanism-ACA-2026]])
-- **STEMI criteria inadequacy for occlusion MI:** Standard STEMI STE criteria have only 43% sensitivity for acute coronary occlusion by meta-analysis and miss 38% of total LAD TIMI-0 occlusions on all serial ECGs. Serial ECGs do not reliably evolve to STEMI criteria in subtle OMI. Expert interpretation and AI (PMCardio Queen of Hearts) both achieved 100% sensitivity on the first ECG for all LAD TIMI-0 cases, highlighting that STEMI criteria alone are insufficient gatekeepers for reperfusion. See [[concepts/OMI-NOMI-Paradigm]]. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+- **STEMI criteria inadequacy for occlusion MI:** Standard STEMI STE criteria have only 43% sensitivity for acute coronary occlusion by meta-analysis and miss 38% of total LAD TIMI-0 occlusions on all serial ECGs. Serial ECGs do not reliably evolve to STEMI criteria in subtle OMI. Expert interpretation and AI (PMCardio Queen of Hearts) both achieved 100% sensitivity on the first ECG for all LAD TIMI-0 cases, highlighting that STEMI criteria alone are insufficient gatekeepers for reperfusion. See [[entities/Acute-Coronary-Syndrome]]. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
 - **Hyperacute T-wave definition:** No validated quantitative threshold exists for hyperacute T-waves — the most prevalent OMI ECG finding in subtle cases (85%). The T/R ratio approach has empirical support but no guideline-endorsed cutoff. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+- **The ST measurement baseline is not standardised across settings.** Clinical reading measures at J+40 ms, whereas exercise testing measures at J−60 or J−80 ms when the J-point is not isoelectric; the two conventions are not interchangeable for serial comparison. ([[sources/STT-mechanism-ACA-2026]], rating: medium)
 
 ## Connections
+- Part of [[concepts/ECG]] — the parent overview
 - Related to [[concepts/Cardiac-Action-Potential]]
 - Related to [[concepts/Cardiac-Repolarization]]
 - Related to [[concepts/Torsades-de-Pointes]]
 - Related to [[entities/Atrial-Fibrillation]]
 - Related to [[entities/HCM]]
 - Related to [[entities/Long-QT-Syndrome]]
-- Related to [[concepts/OMI-NOMI-Paradigm]] — OMI ECG findings beyond STEMI criteria; paradigm shift
+- Related to [[entities/Acute-Coronary-Syndrome]] — OMI ECG findings beyond STEMI criteria
 - Related to [[concepts/Hyperacute-T-waves]] — most common OMI ECG finding in subtle cases
 - Related to [[entities/Acute-Coronary-Syndrome]] — clinical context for ischemia-related ST-T changes
 - Related to [[sources/STT-mechanism-ACA-2026]]
@@ -201,4 +255,5 @@ Standard STEMI ECG criteria (≥1–2.5 mm STE at J-point in ≥2 contiguous lea
 - [[sources/ecg-ischemia-aha-2009]]
 - [[sources/ecg-chambers-aha-2009]]
 - [[sources/ecg-bbb-aha-2009]]
+- [[sources/ECG-LAD-AMI-JACC-1999]]
 - [[sources/ecg-technology-aha-2007]]

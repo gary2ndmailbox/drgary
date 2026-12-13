@@ -2,13 +2,13 @@
 dg-publish: true
 title: "Angiography-Based Coronary Physiology"
 tags: [angiography-based-physiology, fractional-flow-reserve, coronary-physiology, intermediate-coronary-lesions, pci-guidance]
-last_updated: 2026-10-15
+last_updated: 2026-11-16
 ---
 
 # Angiography-Based Coronary Physiology
 
 ## Definition
-Angiography-based coronary physiological indices derive a functional assessment of coronary stenosis severity (analogous to fractional flow reserve) directly from coronary angiographic images, using 3D quantitative coronary angiography (QCA) and computational fluid dynamics models, without requiring a pressure wire or pharmacologic hyperemia. The key example validated in randomized trials is vessel fractional flow reserve (vFFR). These tools aim to make physiological guidance universally accessible, shorten procedures, and eliminate wire-related and adenosine-related complications.
+Angiography-based coronary physiological indices derive a functional assessment of coronary stenosis severity (analogous to fractional flow reserve) directly from coronary angiographic images, using 3D quantitative coronary angiography (QCA) and computational fluid dynamics models, without requiring a pressure wire or pharmacologic hyperemia. The examples validated in randomized outcome trials are vessel fractional flow reserve (vFFR, FAST III), FFRangio (ALL-RISE) and, in STEMI, functional coronary angiography (AIR-STEMI); quantitative flow ratio (QFR) failed noninferiority in FAVOR III Europe. These tools aim to make physiological guidance universally accessible, shorten procedures, and eliminate wire-related and adenosine-related complications.
 
 ## Key Concepts
 
@@ -29,6 +29,22 @@ Angiography-based coronary physiological indices derive a functional assessment 
 - **Study-vessel failure:** 4.0% vs 4.6% (NS)
 - **Death:** 2.2% vs 2.3% (NS); **MI:** 2.9% vs 2.4% (NS); **Any revascularization:** 4.2% vs 4.2%
 - **Quality of life (SAQ score at 1 year):** 87.3 vs 86.8 — equivalent
+
+### FFRangio — ALL-RISE (NEJM 2026)
+- **FFRangio** (CathWorks) reconstructs a 3D coronary tree from **three angiographic images** and applies a resistance model to estimate pressure gradients from lumen contours; it requires no pressure wire and no hyperaemic agent, and uses the same **≤0.80** threshold as wire FFR ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **ALL-RISE** randomized 1,930 patients with intermediate stenoses (50–90%) 1:1 to FFRangio or pressure-wire assessment (FFR in 55.5%, non-hyperaemic pressure ratio in 44.5%) at 59 international sites ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **Primary endpoint (death, MI, or unplanned clinically indicated revascularization at 1 year): 6.9% vs 7.1%; HR 0.98 (95% CI 0.70–1.39); difference −0.2 percentage points; upper boundary of the one-sided 97.5% CI 2.1 points, below the 3.5-point margin; P<0.001 for noninferiority** ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **FFRangio classified more lesions as significant (43.0% vs 37.0%)** and led to **more PCI (44.3% vs 35.4% of lesions; OR 1.45; 95% CI 1.24–1.70)** with equivalent clinical outcomes — the same "over-detection" pattern seen with vFFR ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **Workflow advantages:** assessment time 6 vs 8 min; procedural time 39 vs 42 min; fluoroscopy 9 vs 12 min; contrast 100 vs 105 mL (all statistically significant) ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **Safety:** BARC 3/4/5 bleeding 0.7% vs 1.5%; no AKI in the FFRangio arm; periprocedural angiographic complications 1.0% vs 0.5% (NS) ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **Subgroups suggested a vessel interaction** — lower events with FFRangio in LAD lesions and higher in non-LAD lesions — and a possible difference according to whether the comparator used FFR or a non-hyperaemic pressure ratio; the trial was underpowered for these analyses ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- ALL-RISE **differs from FAVOR III Europe**: QFR was not noninferior to FFR, whereas FFRangio was. The authors attribute this to different computational methods and to greater operator interaction and inter-observer variability with QFR (the REPEAT-QFR substudy) ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+
+### FFR-CT — Pre-Procedural Physiological Planning
+
+- **FFR-CT is a different use of physiology from angiography-based indices.** It is derived from coronary CT angiography before the invasive procedure and is used to identify physiologically significant lesions and plan PCI, rather than to assess a lesion during angiography.
+- **P4 used FFR-CT ≤0.80 as an entry criterion** and combined it with anatomical CT planning in a CCTA-guided PCI strategy; that strategy was noninferior to IVUS-guided PCI for target-vessel failure at 12 months (4.1% versus 4.6%) and shortened procedures. ([[sources/CTCA-IVUS-PCI-NEJM-2026]], rating: high)
+- **The trial does not isolate the contribution of FFR-CT** from the rest of the CCTA planning package; whether anatomical CT alone would perform as well is unknown. See [[concepts/CCTA-Guided-PCI]].
 
 ### Key Discordance: vFFR Detects More Functionally Significant Lesions
 - Functionally significant lesions (≤0.80): **40.9% (vFFR) vs 31.3% (FFR)** — a 9 percentage point gap ([[sources/vffr-fastiii-nejm-2026]], rating: very high)
@@ -63,15 +79,23 @@ Angiography-based coronary physiological indices derive a functional assessment 
   - Note the contrast with FAST III's revascularization signal: vFFR treated **more** lesions than wire FFR (45% vs 36%) with identical outcomes, whereas in AIR-STEMI physiology-guided treatment of **fewer** vessels than angiography produced **better** outcomes. The two are compatible — angiography over-treats most, and vFFR sits between angiography and wire FFR — but they mean "angiography-derived physiology" is not a single behaviour, and its calibration relative to both comparators remains unsettled
   - AIR-STEMI used the derived physiology for **two** purposes (lesion selection **and** PCI planning via pullback/stent sizing); which drives the benefit is unknown
 - **Long-term outcomes unknown:** The higher stent burden with vFFR (more lesions treated) may affect long-term stent thrombosis, restenosis, and repeat revascularization beyond 1 year
-- **QFR vs vFFR discordance:** FAVOR III Europe (QFR) and FAST III (vFFR) give different answers. Which angiography-based index is superior remains unresolved and is not directly tested
+- **QFR vs vFFR vs FFRangio — three different answers:** FAVOR III Europe found QFR *not* noninferior to FFR, FAST III found vFFR noninferior, and ALL-RISE found FFRangio noninferior. The divergence is attributed to computational method and operator dependence, but no trial compares the angiography-based indices head to head — so "angiography-derived physiology" is not a single entity ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **More lesions treated without better outcomes — again.** FFRangio classified 43.0% of lesions as significant versus 37.0% with pressure-wire assessment and drove PCI in 44.3% versus 35.4% of lesions, yet 1-year outcomes were identical. Whether this is appropriate treatment of grey-zone lesions or over-stenting is unresolved; ALL-RISE was not powered for longer-term stent outcomes ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **Industry sponsorship in ALL-RISE:** CathWorks funded the trial and participated in site selection, data collection and monitoring, albeit with independent statistical analysis by the Cardiovascular Research Foundation — a conflict that applies to the whole angiography-derived physiology literature ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **Generalizability of FFRangio:** the trial required anatomy amenable to both pressure-wire and FFRangio assessment and mostly enrolled stable patients without biomarker elevation; image quality requirements (three projections ≥30° apart, no table movement) may not be met in all laboratories ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
 - **Generalizability beyond high-volume European centers:** vFFR requires specific training, certification, and accurate angiographic acquisition technique; adoption in lower-volume centers may yield different results
 
 ## Connections
 - Related to [[concepts/Fractional-Flow-Reserve]] — wire-based gold standard comparator; ≤0.80 threshold shared
 - Related to [[concepts/Instantaneous-Wave-Free-Ratio]] — wire-based resting alternative to FFR; no adenosine
-- Related to [[concepts/Multivessel-PCI-STEMI-Timing]] — physiological guidance of nonculprit lesions in ACS context
+- Related to [[concepts/Complete-Revascularization]] — physiological guidance of nonculprit lesions in ACS context
 - Related to [[concepts/NSTEMI-Elderly-Invasive-Strategy]] — invasive physiology guidance in ACS populations
+- Related to [[concepts/Complete-Revascularization]] — physiology-based selection of nonculprit lesions
+- Related to [[concepts/CCTA-Guided-PCI]] — FFR-CT as a pre-procedural planning tool
 
 ## Sources
 - [[sources/vffr-fastiii-nejm-2026]]
-- [[sources/AIR-STEMI-NEJM-2026]] — first randomized outcome evidence for angiography-derived physiology (STEMI, multivessel disease)
+- [[sources/AIR-STEMI-NEJM-2026]]
+- [[sources/ffrangio-allrise-nejm-2026]]
+- [[sources/CompletePCI-Elderly-FIRE-NEJM-2023]]
+- [[sources/CTCA-IVUS-PCI-NEJM-2026]]

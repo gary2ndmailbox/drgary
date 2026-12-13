@@ -85,7 +85,7 @@ Fractional flow reserve; FFR; complete revascularization; multivessel coronary a
 
 ## Key Concepts Mentioned
 - [[concepts/Fractional-Flow-Reserve]] — primary physiologic guidance strategy evaluated
-- [[concepts/Multivessel-PCI-STEMI-Timing]] — FFR vs angiography guidance for nonculprit revascularization in STEMI; timing context
+- [[concepts/Complete-Revascularization]] — FFR vs angiography guidance for nonculprit revascularization in STEMI; timing context
 - [[concepts/Instantaneous-Wave-Free-Ratio]] — related physiologic index validated equivalent to FFR in stable CAD
 
 ## Key Entities Mentioned

@@ -50,7 +50,7 @@ Three ECG findings; each scored as independent criteria:
 - Criterion 3 is replaced by: **ST elevation:S wave depth ratio ≥0.25** in any lead with a negative QRS complex (excessive discordant STE relative to QRS magnitude)
 - Key principle: normal LBBB produces a discordant ST shift that is proportional to (and smaller than) the S wave depth; ischemia produces ST changes that exceed this proportion
 - Also applicable to ventricular paced rhythms
-- Integrated into the OMI ECG recognition framework (see [[concepts/OMI-NOMI-Paradigm]] and [[concepts/ST-T-Changes]])
+- Integrated into the OMI ECG recognition framework (see [[entities/Acute-Coronary-Syndrome]] and [[concepts/ST-T-Changes]])
 
 ![](/raw/assets/LBBB-Europace-2017.pdf-15-0.png)
 ### AHA 2009 Position
@@ -65,8 +65,9 @@ Three ECG findings; each scored as independent criteria:
 - No prospective RCT validating that Sgarbossa-triggered reperfusion decisions improve outcomes vs. standard clinical judgement
 
 ## Connections
+- Part of [[concepts/ST-T-Changes]] — the parent overview
 - Related to [[concepts/ST-T-Changes]] — LBBB secondary ST-T mechanism; ischemia recognition in LBBB
-- Related to [[concepts/OMI-NOMI-Paradigm]] — Sgarbossa modified criteria integrated into OMI recognition toolkit
+- Related to [[entities/Acute-Coronary-Syndrome]] — Sgarbossa modified criteria integrated into OMI recognition toolkit
 - Related to [[concepts/Wellens-Syndrome]] — parallel OMI ECG toolkit for recognizing occlusion beyond STEMI criteria
 - Related to [[concepts/Cardiac-Repolarization]] — LBBB secondary ST-T changes mechanism
 - Related to [[concepts/ECG-Conduction-Disturbances]] — AHA 2009 LBBB criterion 7 as formal basis; full IVCD criteria
@@ -74,4 +75,4 @@ Three ECG findings; each scored as independent criteria:
 ## Sources
 - [[sources/ecg-ischemia-aha-2009]]
 - [[sources/ecg-bbb-aha-2009]]
-- [[sources/lbbb-europace-2017]] — meta-analysis performance (score ≥3: sensitivity 20%, specificity 98%); Selvester and Philips QRS area modifications
+- [[sources/lbbb-europace-2017]]

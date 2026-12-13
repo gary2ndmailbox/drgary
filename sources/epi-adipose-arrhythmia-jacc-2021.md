@@ -5,7 +5,7 @@ date_ingested: 2026-05-01
 source_type: review article
 Citation: "Ernault AC, Meijborg VMF, Coronel R. Modulation of Cardiac Arrhythmogenesis by Epicardial Adipose Tissue. J Am Coll Cardiol. 2021;78(17):1730–1745."
 DOI: "https://doi.org/10.1016/j.jacc.2021.08.037"
-tags: [epicardial-adipose-tissue, arrhythmias, atrial-fibrillation, obesity, electrophysiology]
+tags: [epicardial-adipose-tissue, arrhythmia, atrial-fibrillation, obesity, electrophysiology]
 rating: high
 raw_path: raw/Epi-Adipose-Arrhythmia-JACC-2019.md
 ---

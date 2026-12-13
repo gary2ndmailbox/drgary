@@ -87,7 +87,7 @@ Right ventricular failure, pulmonary arterial hypertension, RV–PA coupling, pr
 ### Disorders of Excessive Afterload
 - **Acute pulmonary embolism:** Classic example of poorly-tolerated acute afterload increase; McConnell's sign (midwall akinesis + apical hypercontractility) on echo; CT-PA preferred diagnostic test
 - **Acute lung injury + PPV:** Positive pressure ventilation can further increase RV afterload
-- **Chronic PH:** See [[concepts/pulmonary-hypertension]] and [[concepts/PAH-Risk-Stratification]]
+- **Chronic PH:** See [[concepts/Pulmonary-Hypertension]] and [[concepts/PAH-Risk-Stratification]]
 
 ### Disorders of Contractility
 - **RV MI:** Right coronary artery occlusion (proximal) compromises RV; clinical triad: hypotension, elevated JVP, clear lungs; inferior ST changes + right-sided leads for diagnosis; urgent reperfusion
@@ -138,11 +138,11 @@ Right ventricular failure, pulmonary arterial hypertension, RV–PA coupling, pr
 - [[concepts/RV-PA-Coupling]] — central mechanistic concept; Ees/Ea thresholds for coupling/uncoupling
 - [[concepts/Right-Ventricular-Failure]] — main subject; mechanisms, diagnosis, treatment
 - [[concepts/Pulmonary-Hypertension]] — major afterload cause of RV failure
-- [[concepts/pulmonary-hypertension]] — Group 1–5 aetiological context
+- [[concepts/Pulmonary-Hypertension]] — Group 1–5 aetiological context
 - [[concepts/Right-Heart-Catheterization]] — key diagnostic tool including RV function surrogates
 
 ## Key Entities Mentioned
-- [[concepts/pulmonary-hypertension]] — leading cause of chronic RV afterload elevation
+- [[concepts/Pulmonary-Hypertension]] — leading cause of chronic RV afterload elevation
 - [[entities/Pulmonary-Embolism]] — classic acute afterload excess cause
 - [[entities/ARVC]] — RV contractility disorder; fibrofatty dysplasia
 - [[entities/Heart-Failure]] — LHF as most common RV failure cause

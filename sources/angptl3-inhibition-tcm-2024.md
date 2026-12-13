@@ -89,13 +89,13 @@ Genetics, Cholesterol, Triglycerides, Coronary artery disease, Monoclonal antibo
 ## Key Concepts Mentioned
 - [[concepts/ANGPTL3-Inhibition]] — central subject of this review
 - [[concepts/Familial-Hypercholesterolemia]] — HoFH as primary approved indication for evinacumab
-- [[concepts/Dyslipidemia-Management]] — ANGPTL3 inhibition as emerging strategy for residual ASCVD risk
+- [[concepts/Dyslipidemia]] — ANGPTL3 inhibition as emerging strategy for residual ASCVD risk
 - [[concepts/Lipid-Gene-Therapy]] — BE3-Angptl3 base editing proof-of-concept predating CTX310
 - [[concepts/Hypertriglyceridemia-Management]] — ANGPTL3 as pan-lipid target including TG
 
 ## Key Entities Mentioned
 - [[entities/Evinacumab]] — anti-ANGPTL3 mAb; FDA/EMA approved HoFH
-- [[entities/Vupanorsen]] — GalNAc-ASO ANGPTL3 inhibitor; discontinued TRANSLATE-TIMI 70
+- [[concepts/ANGPTL3-Inhibition]] — vupanorsen (GalNAc-ASO ANGPTL3 inhibitor; discontinued TRANSLATE-TIMI 70)
 
 ## Wiki Pages Updated
 - Created wiki/sources/angptl3-inhibition-tcm-2024.md

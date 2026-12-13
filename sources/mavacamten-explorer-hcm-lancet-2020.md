@@ -5,7 +5,7 @@ date_ingested: 2026-05-22
 source_type: original article
 Citation: "Olivotto I, Oreziak A, Barriales-Villa R, et al. Mavacamten for treatment of symptomatic obstructive hypertrophic cardiomyopathy (EXPLORER-HCM): a randomised, double-blind, placebo-controlled, phase 3 trial. Lancet. 2020;396(10253):759–769."
 DOI: "https://doi.org/10.1016/S0140-6736(20)31792-X"
-tags: [hypertrophic-cardiomyopathy, mavacamten, LVOT-obstruction, cardiac-myosin-inhibitor, randomized-controlled-trial]
+tags: [hypertrophic-cardiomyopathy, mavacamten, lvot-obstruction, cardiac-myosin-inhibitors, randomized-controlled-trial]
 rating: very high
 raw_path: raw/Mavacamten-HOCM-Lancet-2020.md
 ---

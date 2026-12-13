@@ -2,6 +2,8 @@
 dg-publish: true
 title: "Inclisiran"
 tags: [PCSK9-inhibitors, LDL-cholesterol, siRNA, lipid-lowering-therapy, RNA-therapeutics]
+last_updated: 2026-10-17
+aliases: ["Leqvio"]
 ---
 
 # Inclisiran
@@ -83,5 +85,5 @@ Two parallel Phase 3 RCTs (n=3,178 total; 2,166 person-years inclisiran exposure
 - Related to [[concepts/Familial-Hypercholesterolemia]] — HeFH enrolled; COR 2a add-on therapy
 
 ## Sources
-- [[sources/pcsk9-inhibitors-nrc-2018]] — PCSK9 biology; ORION-1 Phase II preliminary data; mechanism and dosing rationale (very high)
-- [[sources/inclisiran-orion-nejm-2020]] — ORION-10 and ORION-11 Phase 3 RCTs; definitive efficacy (−50–54% LDL-C), safety, and dose-response data (high)
+- [[sources/pcsk9-inhibitors-nrc-2018]]
+- [[sources/inclisiran-orion-nejm-2020]]

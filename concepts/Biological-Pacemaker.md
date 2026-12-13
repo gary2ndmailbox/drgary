@@ -32,7 +32,7 @@ A biological pacemaker is a gene therapy-derived construct that restores intrins
 ## Connections
 - Related to [[concepts/AAV-Gene-Delivery]]
 - Related to [[concepts/iPSC-Derived-Cardiomyocytes]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 
 ## Sources
 - [[sources/gene-therapy-arrhythmia-2025]]

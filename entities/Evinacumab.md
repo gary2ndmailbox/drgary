@@ -2,6 +2,7 @@
 dg-publish: true
 title: "Evinacumab"
 tags: [angptl3, familial-hypercholesterolemia, lipid-lowering-therapy, monoclonal-antibody]
+last_updated: 2026-10-15
 ---
 
 # Evinacumab
@@ -41,7 +42,7 @@ Evinacumab (REGN1500) is a fully human monoclonal antibody targeting ANGPTL3, de
 - Related to [[concepts/Familial-Hypercholesterolemia]] — primary approved indication
 - Related to [[concepts/Lipid-Gene-Therapy]] — ANGPTL3 gene editing (CTX310, VERVE-201) as emerging competitors/alternatives
 - Related to [[entities/CTX310]] — CRISPR-Cas9 ANGPTL3 editing; the CTX310 Phase 1 authors state its lipid reductions are "similar to those observed with evinacumab", making evinacumab the de facto efficacy benchmark for gene editing despite no head-to-head trial
-- Related to [[entities/CRISPR-Therapeutics]] — developer of the gene-editing competitor programme
+- Related to [[entities/CTX310]] — developer of the gene-editing competitor programme
 
 ## Sources
 - [[sources/angptl3-inhibition-tcm-2024]]

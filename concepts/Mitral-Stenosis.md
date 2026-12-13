@@ -3,6 +3,8 @@ dg-publish: true
 title: "Mitral Stenosis"
 tags: [valvular-heart-disease, mitral-stenosis]
 last_updated: 2026-04-22
+aliases: ["MS", "Rheumatic MS"]
+summary: "Mitral stenosis (MS) is obstruction of diastolic flow from the LA to the LV due to structural abnormality of the mitral valve, leading to LA pressure overload, pulmonary congestion, and reduced cardiac output."
 ---
 
 # Mitral Stenosis
@@ -79,7 +81,7 @@ Mitral stenosis (MS) is obstruction of diastolic flow from the LA to the LV due 
 ## Connections
 - Related to [[concepts/Valvular-Heart-Disease]]
 - Related to [[entities/Atrial-Fibrillation]]
-- Related to [[concepts/pulmonary-hypertension]]
+- Related to [[concepts/Pulmonary-Hypertension]]
 - Related to [[concepts/Tricuspid-Regurgitation]]
 - Related to [[concepts/Perioperative-Cardiovascular-Assessment]]
 - Related to [[sources/periop-aha-2024]]

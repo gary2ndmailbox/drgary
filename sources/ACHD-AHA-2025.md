@@ -5,7 +5,7 @@ date_ingested: 2026-04-21
 source_type: guideline
 Citation: "Gurvitz M, Krieger EV, Fuller S, et al. 2025 ACC/AHA/HRS/ISACHD/SCAI guideline for the management of adults with congenital heart disease: a report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2026;153:e115–e251."
 DOI: "https://doi.org/10.1161/CIR.0000000000001402"
-tags: [congenital-heart-disease, guideline, tetralogy-of-fallot, Fontan-circulation, Eisenmenger-syndrome]
+tags: [congenital-heart-disease, guidelines, tetralogy-of-fallot, Fontan-circulation, Eisenmenger-syndrome]
 rating: very high
 raw_path: raw/ACHD-AHA-2025.md
 ---
@@ -178,13 +178,13 @@ Adult congenital heart disease, aortic coarctation, aortic valve stenosis, cardi
 - [[concepts/Tetralogy-of-Fallot]] — new PVR criteria (RVESVi), SCD risk stratification, ablation role
 - [[concepts/Fontan-Circulation]] — annual liver surveillance, antithrombotic upgrade, exercise, transplantation
 - [[concepts/Eisenmenger-Syndrome]] — PAH monotherapy COR 1, dual ERA+PDE5i COR 1, shunt closure COR 3:Harm
-- [[concepts/pulmonary-hypertension]] — PAH-directed therapy in Eisenmenger; PVR thresholds for shunt closure
+- [[concepts/Pulmonary-Hypertension]] — PAH-directed therapy in Eisenmenger; PVR thresholds for shunt closure
 - [[entities/Heart-Failure]] — GDMT, CRT, ICD, MCS in ACHD with systemic LV dysfunction
 - [[concepts/Conduction-System-Pacing]] — physiological pacing in CCTGA; Fontan pacing strategy
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — anticoagulation in Fontan, rhythm control in Eisenmenger and complex ACHD
-- [[concepts/pulmonary-hypertension]] — Eisenmenger PAH therapy, ASD/VSD PH management
+- [[concepts/Pulmonary-Hypertension]] — Eisenmenger PAH therapy, ASD/VSD PH management
 - [[entities/Heart-Failure]] — ACHD HF section (new); GDMT, MCS, transplantation
 
 ## Wiki Pages Updated

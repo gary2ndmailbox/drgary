@@ -180,11 +180,11 @@ Bradycardia, sinus node dysfunction, sick sinus syndrome, atrioventricular block
 - [[concepts/Conduction-System-Pacing]] — His bundle pacing Class IIa/IIb recommendations
 - [[concepts/ECG-Conduction-Disturbances]] — ECG definitions, AV block classification, BBB criteria
 - [[concepts/Cardiac-Resynchronization-Therapy]] — CRT in LVEF 36–50% + high ventricular pacing
-- [[concepts/Tachycardia-Induced-Cardiomyopathy]] — mentioned in tachy-brady context
+- [[concepts/Arrhythmia-Induced-Cardiomyopathy]] — mentioned in tachy-brady context
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — tachy-brady syndrome; AF + symptomatic bradycardia → PPM indication
-- [[entities/CRT]] — physiologic pacing option for LVEF 36–50% with high ventricular pacing burden
+- [[entities/CRT-Devices]] — physiologic pacing option for LVEF 36–50% with high ventricular pacing burden
 - [[entities/Anderson-Fabry-Disease]] — PPM consideration for QRS >110 ms
 - [[entities/ARVC]] — mentioned in context of neuromuscular disease conduction disorders
 

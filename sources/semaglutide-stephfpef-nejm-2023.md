@@ -92,7 +92,7 @@ Heart failure with preserved ejection fraction; obesity; semaglutide; GLP-1 rece
 ## Key Entities Mentioned
 - [[entities/Semaglutide]] — GLP-1 receptor agonist; 2.4mg SC weekly; primary intervention
 - [[entities/Obesity]] — defining comorbidity; BMI ≥30 enrollment criterion
-- [[entities/Kansas-City-Cardiomyopathy-Questionnaire]] — primary outcome instrument
+- Kansas City Cardiomyopathy Questionnaire (KCCQ) — primary outcome instrument
 
 ## Wiki Pages Updated
 - Created: `wiki/sources/semaglutide-stephfpef-nejm-2023.md`

@@ -124,7 +124,7 @@ AHA Scientific Statements, atrial fibrillation, cardiovascular diseases, coronar
 - [[entities/Obesity]] — the primary subject of this statement
 - [[entities/Atrial-Fibrillation]] — obesity-AF epidemiology, epicardial fat mechanism, weight-loss treatment
 - [[entities/Heart-Failure]] — obesity as HF risk factor, obesity paradox in HF
-- [[entities/Coronary-Artery-Disease]] — obesity-CAD pathophysiology, diagnosis, obesity paradox in PCI/CABG
+- [[entities/Chronic-Coronary-Disease|Coronary Artery Disease]] — obesity-CAD pathophysiology, diagnosis, obesity paradox in PCI/CABG
 
 ## Wiki Pages Updated
 - Created: wiki/entities/Obesity.md

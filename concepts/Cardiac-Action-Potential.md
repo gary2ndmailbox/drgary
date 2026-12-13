@@ -3,6 +3,7 @@ dg-publish: true
 title: "Cardiac Action Potential"
 tags: [cardiac-electrophysiology, channelopathies, ion-channels]
 last_updated: 2026-05-01
+summary: "The cardiac action potential (AP) is the sequence of voltage changes across the cardiomyocyte membrane driven by the coordinated opening and closing of ion channels."
 ---
 
 # Cardiac Action Potential
@@ -36,7 +37,7 @@ The cardiac action potential (AP) is the sequence of voltage changes across the 
 - Related to [[concepts/ST-T-Changes]]
 
 ## Connections
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[concepts/Torsades-de-Pointes]]
 - Related to [[concepts/Electrical-Remodeling]]
 - Related to [[entities/Long-QT-Syndrome]]

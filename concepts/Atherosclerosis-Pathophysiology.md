@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Atherosclerosis Pathophysiology"
 tags: [atherosclerosis, inflammation, oxidative-stress, foam-cells, cardiovascular-disease]
-last_updated: 2026-05-24
+last_updated: 2026-11-16
 ---
 
 # Atherosclerosis Pathophysiology
@@ -51,6 +51,14 @@ Atherosclerosis is a chronic inflammatory disease of large and medium-sized arte
 - **PCSK9–CAP1 binding confirmed**: PCSK9 binds CAP1 via the SH3 binding domain on its CRD in human liver/kidney cells → mediates LDL-R endocytosis and lysosomal degradation (same domain as resistin-CAP1 binding)
 - **Unconfirmed hypothesis**: PCSK9's CRD may also bind TLR4 directly (as resistin does), triggering NF-κB in immune cells — this would explain LDL-R-independent inflammatory effects but has NOT been experimentally demonstrated in atherosclerotic plaque cells [[sources/pcsk9-jaha-2022]] (medium)
 
+### Population Imaging of Subclinical Disease
+
+- **The pathological process is detectable long before it is symptomatic.** REACT imaged 16,808 adults aged 18–70 without known ASCVD and found plaque in 57.1%; prevalence was 8.7% in men and 6.7% in women aged 18–29 and rose to near-universality by age 60–70. ([[sources/Silent-Atherosclerosis-NEJM-2026]], rating: high)
+- **Plaque volume increased exponentially with age**, with carotid and coronary plaque volume rising more steeply in men than in women; femoral plaque growth was similar between sexes.
+- **Coronary plaque was often noncalcified in younger adults.** Among participants aged 30–39 with coronary plaque, 41.8% of men and 48.4% of women had a coronary calcium score of 0, consistent with the concept that calcification is a later, partly statin-influenced stage of plaque evolution rather than a prerequisite for atherosclerosis.
+- **Disease was usually systemic rather than isolated to one territory.** Among participants with coronary plaque, 82.0% also had peripheral plaque, and multiterritorial involvement increased with age.
+- The clinical implications — screening, risk-score discordance and the limits of calcium scoring — are on [[concepts/Subclinical-Atherosclerosis]].
+
 ## Contradictions / Open Questions
 - **FOURIER/clinical trial data vs preclinical evidence**: Evolocumab (FOURIER) had no effect on CRP levels by high-sensitivity assay in the clinical trial; no RCT has demonstrated PCSK9 inhibitor-mediated reduction of inflammatory biomarkers independent of LDL-C lowering — fundamentally challenges the clinical relevance of the LDL-R-independent inflammatory mechanism proposed in this review [[sources/pcsk9-jaha-2022]] (medium); [[sources/pcsk9-inhibitors-nrc-2018]] (very high)
 - **Conflicting data on PCSK9 and carotid intima-media thickness**: one study showed positive correlation between plasma PCSK9 and carotid atherosclerosis progression; another showed no correlation between PCSK9 concentration and carotid IMT [[sources/pcsk9-jaha-2022]] (medium)
@@ -59,6 +67,7 @@ Atherosclerosis is a chronic inflammatory disease of large and medium-sized arte
 - **PCSK9-TLR4 direct binding**: the core structural hypothesis has never been tested in atherosclerotic plaque cells; all evidence for PCSK9-TLR4 interaction is indirect (upregulation correlation, not direct binding assay); direct confirmation would substantially strengthen the hypothesis
 
 ## Connections
+- Related to [[concepts/Subclinical-Atherosclerosis]] — population imaging of plaque prevalence, distribution and volume
 - Related to [[concepts/PCSK9-Inhibitors]] — PCSK9's role in plaque biology; LDL-R-independent inflammation hypothesis; structural mechanism via CRD
 - Related to [[concepts/Dyslipidemia-Management]] — LDL-C as primary driver of atherosclerosis initiation; statin and PCSK9i as primary management
 - Related to [[concepts/Clonal-Hematopoiesis]] — CH/CHIP as another inflammatory pathway to ASCVD (TET2→IL-1β/NLRP3)
@@ -66,4 +75,5 @@ Atherosclerosis is a chronic inflammatory disease of large and medium-sized arte
 - Related to [[concepts/GWAS-Cardiac-Genetics]] — Mendelian randomization validates LDL-C as causal ASCVD factor; deprioritises HDL-C and CRP as drug targets despite inflammatory mechanisms
 
 ## Sources
-- [[sources/pcsk9-jaha-2022]] (medium)
+- [[sources/pcsk9-jaha-2022]]
+- [[sources/Silent-Atherosclerosis-NEJM-2026]]

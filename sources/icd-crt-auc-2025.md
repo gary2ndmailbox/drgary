@@ -158,7 +158,7 @@ Ratings apply regardless of GDMT duration given disease-specific arrhythmic mech
 
 ## Key Entities Mentioned
 - [[entities/ICD]] — primary subject; all sections
-- [[entities/CRT]] — Section 9; evidence base and appropriateness ratings
+- [[entities/CRT-Devices]] — Section 9; evidence base and appropriateness ratings
 - [[entities/S-ICD]] — Section 8; PRAETORIAN/UNTOUCHED evidence
 - [[entities/CCM]] — Section 12; all May Be Appropriate; FDA-approved for narrow-QRS HF
 - [[entities/HCM]] — ICD A(8) with ≥1 risk factor; S-ICD A(7)

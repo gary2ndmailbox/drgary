@@ -116,7 +116,7 @@ Long QT syndrome, QT interval, torsades de pointes, beta-blockers, mexiletine, l
 
 ## Key Concepts Mentioned
 - [[concepts/Torsades-de-Pointes]] — primary arrhythmic mechanism in LQTS; degenerates to VF and SCD
-- [[concepts/Schwartz-Score]] — clinical diagnostic probability tool; exercise QTc a key provocation criterion
+- [[entities/Long-QT-Syndrome]] — diagnostic criteria and Schwartz Score; exercise QTc a key provocation criterion
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — cornerstone of triple therapy; 90% ICD shock reduction in electrical storms
 - [[concepts/Cardiac-Repolarization]] — IKs/IKr/INaLate mechanistic basis; repolarisation reserve concept
 - [[concepts/Gene-Silencing-Therapy]] — SupRep mutation-agnostic approach validated in LQT1/LQT2/calmodulinopathy

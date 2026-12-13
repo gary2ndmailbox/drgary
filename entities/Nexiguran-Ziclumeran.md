@@ -2,6 +2,7 @@
 dg-publish: true
 title: "Nexiguran Ziclumeran (Nex-z / NTLA-2001)"
 tags: [gene-therapy, attr-cardiomyopathy, CRISPR-Cas9, TTR-knockdown, lipid-nanoparticle]
+last_updated: 2026-11-28
 ---
 
 # Nexiguran Ziclumeran (Nex-z / NTLA-2001)
@@ -20,9 +21,10 @@ Nexiguran ziclumeran (nex-z, also known as NTLA-2001) is an investigational CRIS
 - **Disease stabilization (post hoc):** 66% had no worsening on any prognostic marker at 12 months; 83% of NYHA I/II vs 47% of NYHA III ([[sources/nexz-crispr-attrcm-nejm-2024]] — high)
 - **Safety:** Treatment-related AEs: infusion-related reactions 14% (1 severe); transient AST/ALT elevations 6% (resolved ~10 days); vitamin A persistently low (expected — TTR transports retinol-binding protein complex); no clinical vitamin A deficiency; thyroid function normal; 1 death unrelated to treatment ([[sources/nexz-crispr-attrcm-nejm-2024]] — high)
 - **Comparator context — TTR knockdown depth:** Nex-z −90% (permanent, one-time) vs vutrisiran −81% (repeat Q12W SC) vs patisiran −87% (repeat Q3W IV); whether deeper knockdown translates to superior clinical outcomes has not been established in ATTR-CM ([[sources/nexz-crispr-attrcm-nejm-2024]], [[sources/vutrisiran-attrcm-heliosb-nejm-2025]], [[sources/patisiran-attrcm-apollob-nejm-2023]])
-- **Phase 3 MAGNITUDE trial:** International randomised, placebo-controlled trial in ATTR-CM (NCT06128629); ongoing ([[sources/nexz-crispr-attrcm-nejm-2024]] — high)
+- **Phase 3 MAGNITUDE trial:** International randomised, placebo-controlled trial in ATTR-CM (NCT06128629), testing CV events and death versus placebo; ongoing, but new screening and infusion treatments were paused in October 2025 over severe hepatotoxicity in a very small percentage of participants, including a death ([[sources/nexz-crispr-attrcm-nejm-2024]] — high; [[sources/gene-editing-acc-2026]] — very high)
 
 ## Contradictions / Open Questions
+- **A Phase 3 hepatotoxicity signal that Phase 1 did not predict:** the 36-patient Phase 1 saw only two transient transaminase elevations, yet MAGNITUDE was paused in October 2025 for severe hepatotoxicity in a very small percentage of participants, including a death — a frequency too low for a Phase 1 cohort to exclude and the central threat to the program's viability ([[sources/gene-editing-acc-2026]] — very high)
 - **Clinical efficacy not yet established:** Phase 1 data shows biomarker and functional stability in most patients at 12 months but lacks a randomised comparator; open-label design introduces bias for all functional outcomes; Phase 3 MAGNITUDE trial is required to confirm clinical benefit. ([[sources/nexz-crispr-attrcm-nejm-2024]])
 - **Deeper TTR knockdown vs better clinical outcomes — not confirmed:** Nex-z achieves −90% TTR suppression, exceeding vutrisiran (−81%) and patisiran (−87%). A positive association between knockdown magnitude and outcomes has been demonstrated in hereditary ATTR polyneuropathy, but this has not been established for ATTR-CM. ([[sources/nexz-crispr-attrcm-nejm-2024]])
 - **Permanent vs reversible knockdown — long-term safety unknown:** Unlike RNAi agents (vutrisiran/patisiran) where TTR suppression reverses within months of stopping, nex-z permanently edits the TTR gene. The long-term safety of lifelong TTR deficiency — including vitamin A transport, thyroid hormone binding, retinal function, and peripheral nerve health — requires the planned 15-year surveillance. ([[sources/nexz-crispr-attrcm-nejm-2024]])

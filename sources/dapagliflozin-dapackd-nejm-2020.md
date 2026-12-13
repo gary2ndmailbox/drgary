@@ -5,10 +5,9 @@ date_ingested: 2026-05-22
 source_type: original article
 Citation: "Heerspink HJL, Stefánsson BV, Correa-Rotter R, et al. Dapagliflozin in Patients with Chronic Kidney Disease. N Engl J Med 2020;383:1436–46."
 DOI: "https://doi.org/10.1056/NEJMoa2024816"
-tags: [sglt2-inhibitors, chronic-kidney-disease, dapagliflozin, cardiorenal-outcomes, randomized-controlled-trial]
+tags: [SGLT2-inhibitors, chronic-kidney-disease, dapagliflozin, cardiorenal-outcomes, randomized-controlled-trial]
 rating: very high
 raw_path: raw/Dapaglifozin-DAPACKD-NEJM-2020.md
-
 ---
 
 # Dapagliflozin in Patients with Chronic Kidney Disease (DAPA-CKD)

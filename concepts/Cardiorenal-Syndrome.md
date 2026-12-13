@@ -3,6 +3,8 @@ dg-publish: true
 title: "Cardiorenal Syndrome"
 tags: [cardiorenal-syndrome, heart-failure, kidney-dysfunction, advanced-heart-failure, LVAD]
 last_updated: 2026-10-15
+aliases: ["CRS", "Cardiorenal"]
+summary: "Cardiorenal syndrome (CRS) refers to the bidirectional pathophysiological interaction between the heart and kidneys, whereby dysfunction of one organ induces or perpetuates dysfunction in the other."
 ---
 
 # Cardiorenal Syndrome
@@ -149,4 +151,4 @@ Cardiorenal syndrome (CRS) refers to the bidirectional pathophysiological intera
 - [[sources/AKI-HF-AHA-2024]]
 - [[sources/cardiorenal-aha-2019]]
 - [[sources/empagliflozin-empakidney-nejm-2025]]
-- [[sources/TRIC-I-HF-NEJM-2026]] — transcatheter tricuspid-valve repair in advanced HF with cardiorenal syndrome; death/HF hospitalization HR 0.40 at 3 years
+- [[sources/TRIC-I-HF-NEJM-2026]]

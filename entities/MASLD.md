@@ -3,12 +3,19 @@ dg-publish: true
 title: "MASLD (Metabolic Dysfunction–Associated Steatotic Liver Disease)"
 tags: [MASLD, metabolic-syndrome, cardiovascular-risk, liver-disease, GLP-1-agonists]
 last_updated: 2026-05-18
+aliases: ["NAFLD", "Fatty Liver Disease"]
 ---
 
 # MASLD (Metabolic Dysfunction–Associated Steatotic Liver Disease)
 
 ## Details
 MASLD (formerly NAFLD) is the most common chronic liver disease, affecting up to 38% of adults worldwide. It is defined by hepatic steatosis plus at least one metabolic syndrome trait (overweight/obesity, abdominal obesity, hypertension, dysglycaemia, or atherogenic dyslipidaemia) in the absence of significant alcohol consumption and other secondary causes. MASH (formerly NASH) is the inflammatory form affecting ~30% of MASLD patients and is the primary driver of progressive fibrosis, cirrhosis, and hepatocellular carcinoma. For cardiologists, MASLD is critical: **cardiovascular disease is the leading cause of death**, and MASLD independently increases CV events, AF, and heart failure risk.
+
+## Key Facts
+
+- **Prevalence:** Affects up to 38% of adults globally and 65% of patients with type 2 diabetes; ~30% progress to inflammatory MASH.
+- **Cardiovascular priority:** Cardiovascular disease is the leading cause of death in MASLD, with independently elevated risk of ASCVD, AF, and heart failure.
+- **Risk stratification:** Fibrosis stage (FIB-4 → elastography) drives both hepatic and cardiovascular prognosis; cardiometabolic therapies (GLP-1 RAs, SGLT2 inhibitors, statins) address shared risk.
 
 ## Epidemiology
 - Up to 38% of the adult population worldwide; 65% prevalence in type 2 diabetes (meta-analysis, ~1.8 million persons). ([[sources/masld-nejm-2025]], rating: high)

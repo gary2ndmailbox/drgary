@@ -108,7 +108,7 @@ SCN5A, Nav1.5, Long QT syndrome, Brugada syndrome, dilated cardiomyopathy, gain-
 - Overlap syndrome section primarily based on one Dutch founder mutation (1795insD) — generalizability to other overlap mutations uncertain
 
 ## Key Concepts Mentioned
-- [[concepts/Ion-Channel-Mutations]] — GOF vs LOF as the determinant of SCN5A phenotype
+- [[concepts/Channelopathies]] — GOF vs LOF as the determinant of SCN5A phenotype
 - [[concepts/Cardiac-Action-Potential]] — INaL, window current, phase 0, plateau
 - [[concepts/Cardiac-Repolarization]] — QT prolongation, late sodium current
 - [[concepts/Electrical-Remodeling]] — downstream consequences of Na⁺/Ca²⁺ overload

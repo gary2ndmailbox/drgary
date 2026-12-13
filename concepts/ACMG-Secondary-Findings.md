@@ -2,7 +2,7 @@
 dg-publish: true
 title: "ACMG Secondary Findings"
 tags: [actionable-genotypes, ACMG-secondary-findings, genetics, population-genomics, genetic-testing]
-last_updated: 2026-05-17
+last_updated: 2026-10-24
 ---
 
 # ACMG Secondary Findings
@@ -72,6 +72,7 @@ Ten genotypes in 10 genes from Iceland identified as potential additions: ([[sou
 - **Treatment attenuation of mortality signal:** The absence of a mortality signal for most CV gene groups may reflect successful treatment (e.g., LDLR/FH on statins, HCM patients on beta-blockers, ICD recipients), making it difficult to estimate untreated lifespan impact from population data that includes treated individuals.
 - **Generalizability — Icelandic founder effects:** Variant frequencies in Iceland are shaped by founder effects not present in other populations; the 4% actionable genotype prevalence may differ meaningfully in diverse-ancestry populations. Non-European ancestry populations have higher VUS rates and different founder variants, making direct extrapolation uncertain. ([[sources/genotype-lifespan-nejm-2023]] — high; [[sources/incident-gene-aha-2023]] — high)
 - **Survival bias (bidirectional):** Participants with the most severe genotype-mediated disease or earliest deaths are the least likely to enroll in research studies — meaning both survival and lifespan-reduction estimates are attenuated in this data.
+- **CPVT genes expose the VUS problem in secondary-findings reporting.** RYR2 and CASQ2 are on the ACMG SF list, yet 8.8% of 6,517 unselected WES referrals carried a rare variant in one of them, **97.7% of which were VUS**; these variants co-localised with healthy control variation rather than CPVT-case variation, and none of 140 variant-positive referrals with low pre-test suspicion had clinical CPVT. The policy to return "known pathogenic" CPVT variants does not justify returning VUSs, and the case for incidental CPVT-gene disclosure in phenotype-negative children is weak. ([[sources/cpvt-exome-circep-2017]], rating: high)
 
 ## Connections
 - Related to [[concepts/Incidental-Cardiovascular-Variants]] — ACMG SF is the most used incidental variant reporting framework
@@ -82,8 +83,9 @@ Ten genotypes in 10 genes from Iceland identified as potential additions: ([[sou
 - Related to [[entities/MYBPC3]] — HCM gene; −2.18 years lifespan; 10.4% cardiomyopathy death
 - Related to [[entities/KCNQ1]] — LQTS gene; cause-of-death association in Iceland registry
 - Related to [[concepts/Familial-Hypercholesterolemia]] — LDLR; −6.47 years lifespan; only FH is CDC Tier 1 CVD gene
-- Related to [[entities/MYL4]] — familial AF gene; proposed for ACMG list expansion
+- MYL4 — familial AF gene; proposed for ACMG list expansion
 
 ## Sources
 - [[sources/genotype-lifespan-nejm-2023]]
 - [[sources/incident-gene-aha-2023]]
+- [[sources/cpvt-exome-circep-2017]]

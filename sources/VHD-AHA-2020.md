@@ -5,7 +5,7 @@ date_ingested: 2026-04-19
 source_type: guideline
 Citation: "Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA guideline for the management of patients with valvular heart disease. Circulation. 2021;143:e72–e227."
 DOI: "https://doi.org/10.1161/CIR.0000000000000923"
-tags: [valvular-heart-disease, guideline, aortic-stenosis, prosthetic-valves, TAVI]
+tags: [valvular-heart-disease, guidelines, aortic-stenosis, prosthetic-valves, TAVI]
 rating: very high
 raw_path: raw/VHD-AHA-2020.md
 ---
@@ -181,7 +181,7 @@ Valvular heart disease, aortic stenosis, aortic regurgitation, bicuspid aortic v
 - [[concepts/Tricuspid-Regurgitation]] — concomitant and isolated surgery indications
 - [[concepts/Mitral-Stenosis]] — rheumatic and calcific MS; PMBC criteria
 - [[concepts/Structural-Valve-Deterioration]] — TTE surveillance schedule; SVD risk factors
-- [[concepts/Heart-Valve-Centre]] — Primary vs Comprehensive Valve Center structure
+- [[concepts/Valvular-Heart-Disease]] — Primary vs Comprehensive Valve Center structure
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — anticoagulation strategy with VHD (CHA2DS2-VASc)

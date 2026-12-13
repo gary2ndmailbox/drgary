@@ -2,6 +2,7 @@
 dg-publish: true
 title: "Vectorcardiography"
 tags: [vectorcardiography, Frank-lead-system, ECG-derived-VCG, QRS-T-angle, cardiac-signal-processing]
+last_updated: 2026-10-19
 ---
 
 # Vectorcardiography
@@ -74,6 +75,7 @@ Since Frank lead system is rarely used clinically, VCG leads are typically deriv
 - Hallmark of LBBB: very wide QRS-T spatial angle (mismatch between QRS and T-wave axes)
 - Frank lead system gold standard for spatial and vertex QRS-T angles in LBBB (Schreurs 2010)
 - QRS area (Kors-derived VCG): non-invasive alternative to intracardiac measurement identifying delayed lateral wall activation; outperforms QRS duration and LBBB morphology for CRT prediction (Rad 2016)
+- **ΔQRS area can be used to choose the LV pacing site:** across 188 pacing sites in 52 patients, **lateral (−48 µVs)** and **anterolateral (−43 µVs)** LV pacing reduced QRS area more than anterior (−13 µVs) or posterior (**+9 µVs**), and the **proximal** quadripolar electrode pair more than the distal (**−39 vs −17 µVs**). Within patients, ΔQRS area correlated with acute **%ΔLVdP/dtmax** (median **R = 0.76, IQR 0.35–0.89**). **ΔQRS duration did not differ by site (p = 0.23)**, showing that the area captures a spatial change that duration misses. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
 - New vs old LBBB: QRS/T vector magnitude ratio and deepest-S/largest-T ratio → 100% sensitivity, 96–68% specificity (Shvilkin 2010; IDT)
 - See [[concepts/LBBB-Criteria]] for true LBBB VCG criteria (mid-end conduction delay)
 
@@ -108,6 +110,7 @@ Since Frank lead system is rarely used clinically, VCG leads are typically deriv
 ## Contradictions / Open Questions
 - **Kors vs IDT for clinical use:** Both achieve >97% accuracy; Kors more consistently matches Frank lead system for QRS-T angle across published studies; IDT is more widely cited in research but IDT is formally derived from a torso model rather than patient data — practical performance difference is small but Kors is preferred where QRS-T angle analysis is the goal
 - **QRS area as CRT predictor:** Van Deursen 2015 and Rad 2016 show QRS area outperforms QRS duration and LBBB morphology for CRT selection — but these are observational studies with small sample sizes; no large RCT confirming QRS area-guided CRT selection strategy
+- **QRS-area-guided LV lead placement is mechanistically plausible but clinically untested:** the acute data come from a **52-patient retrospective pooling** with **%ΔLVdP/dtmax** as endpoint, a surrogate of uncertain relationship to long-term outcome; the within-patient correlation's interquartile range (**0.35–0.89**) shows it would misguide placement in a substantial minority; **no commercial software computes QRS area**, and **no randomised trial** has compared QRS-area-guided with anatomy-guided lead placement. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
 - **IDT in AF:** Guillem 2009 shows IDT introduces significant error for AF f-wave analysis — yet IDT is still commonly used for AF studies in the literature; results of IDT-based AF spatial analysis should be interpreted with caution
 - **Standardization gap:** Despite decades of research, no VCG features have been formally validated or accepted into clinical guidelines — represents a significant unmet need
 
@@ -117,7 +120,9 @@ Since Frank lead system is rarely used clinically, VCG leads are typically deriv
 - Related to [[concepts/ECG-Conduction-Disturbances]] — VCG in LBBB classification; QRS-T angle in conduction disorders
 - Related to [[concepts/HCM-Risk-SCD]] — spatial QRS-T angle for HCM detection and genotype stratification
 - Related to [[concepts/Sudden-Cardiac-Death]] — T-vector beat-to-beat variability as SCD risk marker
+- Related to [[concepts/Electrical-Resynchronization-Metrics]] — QRS area alongside activation-time metrics for resynchronisation assessment
 
 ## Sources
-- [[sources/vcg-fronphysiol-2022]] — comprehensive VCG processing review; transformation methods; disease-specific diagnostic accuracy
-- [[sources/lbbb-evg-ane-2019]] — VCG criteria for true LBBB; mid-end conduction delay; concordant/discordant LBBB
+- [[sources/vcg-fronphysiol-2022]]
+- [[sources/lbbb-evg-ane-2019]]
+- [[sources/qrs-area-crt-jcm-2021]]

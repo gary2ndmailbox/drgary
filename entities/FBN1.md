@@ -2,6 +2,7 @@
 dg-publish: true
 title: "FBN1"
 tags: [marfan-syndrome, fibrillin-1, connective-tissue-disorders, genetics]
+last_updated: 2026-10-17
 ---
 
 # FBN1
@@ -33,11 +34,11 @@ FBN1 is the gene encoding fibrillin-1, located on chromosome 15q21.1. Fibrillin-
 - **Boosting fibrillin-1 expression** as therapeutic strategy is theoretically attractive (supported by genetic modifier data showing severity inversely related to normal allele expression level), but no clinical approach has been developed
 
 ## Connections
-- Related to [[concepts/Marfan-Syndrome]] — primary disease caused by FBN1 mutations
+- Related to [[entities/Marfan-Syndrome]] — primary disease caused by FBN1 mutations
 - Related to [[entities/Loeys-Dietz-Syndrome]] — Loeys-Dietz caused by TGFBR1/TGFBR2 mutations, sharing the same downstream TGF-β pathway dysregulation as FBN1 deficiency
 
 ## Sources
-- [[sources/marfan-lancet-2005]] (high)
-- [[sources/marfan-naturerc-2010]] (medium)
-- [[sources/marfan-cv-clingene-2015]] (high)
-- [[sources/marfan-ghent-aclingene-2015]] (high)
+- [[sources/marfan-lancet-2005]]
+- [[sources/marfan-naturerc-2010]]
+- [[sources/marfan-cv-clingene-2015]]
+- [[sources/marfan-ghent-aclingene-2015]]

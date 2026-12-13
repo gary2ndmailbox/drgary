@@ -1,8 +1,10 @@
 ---
 dg-publish: true
 title: "Hypertrophic Cardiomyopathy Sudden Death Risk (HCM Risk-SCD and HCM Risk-Kids)"
-tags: [sudden-cardiac-death, HCM, diagnostics, risk-stratification, guideline]
+tags: [sudden-cardiac-death, HCM, diagnostics, risk-stratification, guidelines]
 last_updated: 2026-11-20
+aliases: ["HCM SCD Risk", "HCM Risk Calculator"]
+summary: "HCM Risk-SCD is a validated quantitative calculator that returns an individual five-year sudden cardiac death probability for patients with hypertrophic cardiomyopathy aged 16 or over; HCM Risk-Kids is the..."
 ---
 
 # Hypertrophic Cardiomyopathy Sudden Death Risk (HCM Risk-SCD and HCM Risk-Kids)

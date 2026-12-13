@@ -119,7 +119,7 @@ Guidelines • Dyslipidaemia • Lipid-lowering drugs • Low-density lipoprotei
 - Volanesorsen: only EMA-approved (not FDA); small phase III trial (n=66); thrombocytopenia risk limits use
 
 ## Key Concepts Mentioned
-- [[concepts/Dyslipidemia-Management]] — LDL-C targets, bempedoic acid, ACS strategy, dietary supplements
+- [[concepts/Dyslipidemia]] — LDL-C targets, bempedoic acid, ACS strategy, dietary supplements
 - [[concepts/ASCVD-Risk-Assessment]] — SCORE2/SCORE2-OP replacing SCORE; CAC as risk modifier; risk categories
 - [[concepts/Lipoprotein-a]] — Lp(a) >105 nmol/L as risk-enhancing factor COR IIa B
 - [[concepts/Familial-Hypercholesterolemia]] — evinacumab COR IIa B for HoFH ≥5 years
@@ -129,7 +129,7 @@ Guidelines • Dyslipidaemia • Lipid-lowering drugs • Low-density lipoprotei
 
 ## Wiki Pages Updated
 - wiki/sources/lipid-esc-2025.md — created (this file)
-- wiki/concepts/Dyslipidemia-Management.md — updated with ESC 2025 content and ESC vs ACC/AHA contradictions
+- wiki/concepts/Dyslipidemia.md — updated with ESC 2025 content and ESC vs ACC/AHA contradictions
 - wiki/concepts/ASCVD-Risk-Assessment.md — updated with SCORE2/SCORE2-OP framework and ESC risk categories
 - wiki/concepts/Lipoprotein-a.md — updated with ESC Lp(a) threshold (105 nmol/L) and contradiction with ACC/AHA (125 nmol/L)
 - wiki/concepts/Familial-Hypercholesterolemia.md — updated with evinacumab ESC recommendation and age extension (≥5 y)

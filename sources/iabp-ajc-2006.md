@@ -147,7 +147,7 @@ Intra-aortic balloon pump, counterpulsation, cardiogenic shock, hemodynamics, co
 
 ## Key Concepts Mentioned
 - [[concepts/IABP]] — device mechanics, hemodynamics, indications, contraindications, complications
-- [[concepts/Temporary-Mechanical-Circulatory-Support]] — IABP as the foundational tMCS device
+- [[concepts/Cardiogenic-Shock]] — IABP as the foundational tMCS device
 - [[concepts/Cardiogenic-Shock]] — IABP historical use and evidence in AMI-CS
 
 ## Key Entities Mentioned

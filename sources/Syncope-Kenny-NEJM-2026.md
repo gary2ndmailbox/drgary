@@ -7,7 +7,7 @@ Citation: "Kenny RA. Syncope. N Engl J Med 2026;395:582-91."
 DOI: "https://doi.org/10.1056/NEJMcp2517255"
 tags: [syncope, vasovagal-syncope, orthostatic-hypotension, cardiac-syncope, falls-in-elderly, clinical-practice-review]
 rating: high
-raw_path: raw/original/Syncope-NEJM-2026.pdf
+raw_path: raw/Syncope-NEJM-2026.md
 ---
 
 # Syncope — Clinical Practice Review
@@ -145,7 +145,7 @@ Syncope, transient loss of consciousness, cerebral hypoperfusion, reflex syncope
 
 ## Key Entities Mentioned
 - [[entities/ICD]] — cardiac syncope with ventricular arrhythmias
-- [[entities/Implantable-Loop-Recorder]] — 55% diagnostic yield; battery life up to 4 years
+- Implantable loop recorder (ILR) — 55% diagnostic yield; battery life up to 4 years
 
 ## Wiki Pages Updated
 - `wiki/sources/Syncope-Kenny-NEJM-2026.md` — created (this page)

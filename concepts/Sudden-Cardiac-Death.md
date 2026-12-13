@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Sudden Cardiac Death"
 tags: [sudden-cardiac-death, channelopathies, epidemiology, cardiology, circadian-rhythm]
-last_updated: 2026-05-01
+last_updated: 2026-12-09
+aliases: ["SCD", "Sudden Cardiac Arrest", "OHCA", "SCA"]
+summary: "Unexpected cardiovascular death within 1 hour of witnessed symptom onset (or 24h unwitnessed); ~50% of CV deaths, shifting from channelopathies/cardiomyopathies (<50y) to CAD (≥40y)."
 ---
 
 # Sudden Cardiac Death
@@ -11,6 +13,16 @@ last_updated: 2026-05-01
 Sudden cardiac death (SCD) is an unexpected death due to a cardiovascular event occurring within 1 hour of symptom onset (if witnessed) or within 24 hours of last being seen alive (if unwitnessed).
 
 ## Key Concepts
+
+### Age-Stratified Etiology and Risk Summary
+
+| Age Group | Annual Incidence | Dominant Etiologies | Key Prevention / Workup Principle |
+|---|---|---|---|
+| **Infants (<1y)** | — | ~10% of SIDS carry LQTS-causing variants | Neonatal ECG / molecular autopsy; avoid misattribution |
+| **Young (1–35y)** | 1.3–3.2 / 100,000 | Autopsy-negative/SADS (**40%**), CAD (24%), inherited cardiomyopathy (16%, HCM leading in North America) | Structured family screening after SADS; cascade genetic testing |
+| **Adults <50y** | ~10–50 / 100,000 | Inherited channelopathies & nonischemic cardiomyopathies (>50% in referral cohorts) + early CAD | Genotype-specific ICD (*LMNA*, *FLNC*, *PLN*, *DSP*, *RBM20*, *TMEM43*) + HCM Risk-SCD |
+| **Older adults (≥50y)** | ≥200 / 100,000 (8th decade) | **CAD / ACS (75–80%)** and chronic structural heart disease / HF | Bystander CPR + AED (Class I), GDMT, primary/secondary ICD (OHCA survival ~10%, IHCA ~24%) |
+
 - SCD accounts for approximately **50% of all cardiovascular deaths**. The 2017 AHA/ACC/HRS guideline estimates **230,000–350,000 SCD per year** in the US (range <170,000 to >450,000 depending on epidemiological methodology); the 2017 AHA statistics estimated **356,500 out-of-hospital cardiac arrests annually**. ([[sources/va-scd-aha-2017]], rating: very high) (Previous estimate of 250,000–300,000 from [[sources/channelopathies-jaha-2025]])
 - **Out-of-hospital cardiac arrest (OHCA) survival: ~10% overall** (6% when arrest occurs at home; best outcomes from witnessed arrest + bystander CPR + AED + shockable initial rhythm). In-hospital cardiac arrest survival to discharge: ~24%. ([[sources/va-scd-aha-2017]], rating: very high)
 - At least **25% of SCD cases are the first symptomatic cardiac event** ([[sources/va-scd-aha-2017]]); up to half of SCD cases represent the first clinical manifestation of underlying heart disease. ([[sources/channelopathies-jaha-2025]])

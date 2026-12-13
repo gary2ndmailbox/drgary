@@ -78,9 +78,7 @@ ECPELLA (also called ECMELLA) is the combined use of venoarterial extracorporeal
 - **Cardiac reloading vs sustained unloading**: mechanistic disagreement between Mazurek (apoptosis with reloading) and Diakos (metabolic normalization with reloading) — unresolved
 
 ## Connections
-- Related to [[concepts/Temporary-Mechanical-Circulatory-Support]]
 - Related to [[concepts/Cardiogenic-Shock]]
-- Related to [[concepts/SCAI-Shock-Classification]]
 - Related to [[concepts/IABP]]
 - Related to [[concepts/Pulmonary-Artery-Pulsatility-Index]]
 

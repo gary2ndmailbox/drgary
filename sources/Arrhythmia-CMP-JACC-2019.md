@@ -118,8 +118,8 @@ arrhythmia-induced cardiomyopathy; tachycardia-induced cardiomyopathy; atrial fi
 ## Key Concepts Mentioned
 
 - [[concepts/Arrhythmia-Induced-Cardiomyopathy]] — the umbrella concept created by this ingest
-- [[concepts/Tachycardia-Induced-Cardiomyopathy]]
-- [[concepts/AF-Induced-Cardiomyopathy]] — created by this ingest
+- [[concepts/Arrhythmia-Induced-Cardiomyopathy]]
+- [[concepts/Arrhythmia-Induced-Cardiomyopathy]] — created by this ingest
 - [[concepts/PVC-Induced-Cardiomyopathy]]
 - [[entities/Atrial-Fibrillation]]
 - [[concepts/Catheter-Ablation-AF]]
@@ -140,7 +140,7 @@ arrhythmia-induced cardiomyopathy; tachycardia-induced cardiomyopathy; atrial fi
 - [[entities/Amiodarone]]
 - [[entities/Flecainide]]
 - [[entities/ICD]]
-- [[entities/CRT]]
+- [[entities/CRT-Devices]]
 
 ## Wiki Pages Updated
 

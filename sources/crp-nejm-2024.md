@@ -43,11 +43,11 @@ Cardiac rehabilitation, secondary prevention, exercise training, cardiovascular 
 - ECG monitoring used for high-risk arrhythmias but does not improve safety outcomes
 
 ### Benefits
-- Functional capacity: improved exercise capacity [[sources/crp-nejm-2024]]
+- Functional capacity: improved exercise capacity
 - Psychological health: reduced anxiety and depression
 - GDMT adherence: improved medication adherence
 - Risk factor control: improved BP, lipid, glucose, weight targets
-- Hospital readmission: NNT=12 to prevent 1 readmission at 12 months [[sources/crp-nejm-2024]]
+- Hospital readmission: NNT=12 to prevent 1 readmission at 12 months
 - Mortality (observational): 1–2% reduction per session attended (dose-response); NNT=34 at 1 year, NNT=22 at 5 years after PCI
 - Cost savings: ~$2,920 CAD/year savings per CR participant vs non-referred; ICER $1,065–$71,755 per QALY
 - **Contradiction**: Cochrane systematic review of RCTs shows little or no effect on all-cause mortality; benefit clearest in large observational studies — may reflect improved usual care in the contemporary era or healthy-participant bias
@@ -89,8 +89,8 @@ Cardiac rehabilitation, secondary prevention, exercise training, cardiovascular 
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Rehabilitation]] — primary subject; program structure, evidence, and access gaps
-- [[concepts/Secondary-Prevention-CVD]] — overarching framework CR operates within
-- [[concepts/Exercise-in-HCM]] — tangentially relevant; CR exercise principles
+- [[concepts/ASCVD-Risk-Assessment|Secondary Prevention CVD]] — overarching framework CR operates within
+- [[concepts/HCM-Exercise]] — tangentially relevant; CR exercise principles
 
 ## Key Entities Mentioned
 - Mayo Clinic — author's institution; key CR research center

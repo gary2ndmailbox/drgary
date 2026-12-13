@@ -192,7 +192,7 @@ Long QT syndrome, LQTS, LQT1, LQT2, LQT3, KCNQ1, KCNH2, SCN5A, torsades de point
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Repolarization]] — ion channel basis of QT prolongation and TdP generation
 - [[concepts/Torsades-de-Pointes]] — EAD-mediated trigger for VF in LQTS
-- [[concepts/Schwartz-Score]] — primary diagnostic tool; updated with exercise QTc threshold
+- [[entities/Long-QT-Syndrome]] — diagnostic criteria and Schwartz Score, including the exercise QTc threshold
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — management escalation option
 - [[concepts/Drug-Induced-Arrhythmia]] — acquired LQTS often unmasking congenital disease
 - [[concepts/Sex-Differences-in-Channelopathies]] — sex-age risk interaction

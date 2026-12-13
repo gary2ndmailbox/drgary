@@ -88,13 +88,11 @@ Thresholds are context-specific and derived from studies with significant select
 ## Connections
 - Related to [[concepts/Cardiogenic-Shock]]
 - Related to [[concepts/ECPELLA]]
-- Related to [[concepts/Temporary-Mechanical-Circulatory-Support]]
-- Related to [[concepts/Invasive-Hemodynamic-Monitoring-CS]]
-- Related to [[concepts/Right-Heart-Catheterization]]
+- Related to [[concepts/RHC-Haemodynamic-Interpretation]] — how the index is derived and where its thresholds come from
 - Related to [[concepts/Right-Ventricular-Failure]]
 - Related to [[concepts/RV-PA-Coupling]]
 - Related to [[concepts/Pulmonary-Hypertension]]
 
 ## Sources
-- [[sources/papi-ejhf-2020]] (high)
-- [[sources/mcs-jic-2023]] (high)
+- [[sources/papi-ejhf-2020]]
+- [[sources/mcs-jic-2023]]

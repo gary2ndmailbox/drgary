@@ -3,6 +3,7 @@ dg-publish: true
 title: "Vericiguat"
 tags: [heart-failure, HFrEF, soluble-guanylate-cyclase, nitric-oxide-cGMP, pharmacology]
 last_updated: 2026-05-10
+aliases: ["Verquvo", "sGC Stimulator"]
 ---
 
 # Vericiguat
@@ -58,9 +59,12 @@ Phase 3, randomized, double-blind, placebo-controlled (n=5,050; 42 countries; me
 - No significant difference in renal function or electrolyte adverse events
 
 ### Guideline Recommendations
-- **AHA 2022:** COR 2b, LOE B-R — "may be reasonable" for NYHA II–IV HFrEF with recent worsening event despite GDMT. ([[sources/HF-AHA-2022]], rating: very high)
-- **ESC 2021:** Class IIb — may be considered to reduce HF hospitalization or CV death in symptomatic patients. ([[sources/HF-ESC-2021]], rating: very high)
-- Lower recommendation class (2b/IIb) than the four pillars (COR 1/Class I) reflects modest relative benefit and absence of mortality reduction.
+- **ESC 2026: Class IIb, Level B1** — may be considered in symptomatic HFrEF with **LVEF <45%** despite optimal foundational medical therapy, to reduce HFH and CV death. ([[sources/HF-ESC-2026]], rating: very high)
+- **AHA 2022:** COR 2b, LOE B-R — "may be reasonable" for NYHA II–IV HFrEF with recent worsening event despite GDMT. ([[sources/HF-AHA-2022]])
+- Lower recommendation class (IIb/2b) than the foundational drugs reflects modest relative benefit and absence of mortality reduction.
+
+### VICTOR — the confirmatory trial that missed
+VICTOR randomised ambulatory HFrEF patients (LVEF ≤40%) **without** a recent worsening event, on contemporary therapy, to vericiguat or placebo. The primary composite of CV death or HFH was neutral (HR 0.93; 95% CI 0.83–1.04; P=0.22) over a median 18.5 months. CV death was numerically lower (9.6% vs 11.3%; HR 0.83; 0.71–0.97) while HFH was identical (HR 0.95). The guideline's reading is that VICTORIA's high event rate and short follow-up explain why it showed HFH reduction without CV mortality, and that pooled VICTORIA plus VICTOR analyses support benefit across the HFrEF spectrum — but the drug has now failed to reproduce its primary endpoint in a second, better-treated population. ([[sources/HF-ESC-2026]])
 
 ### Key Contraindications / Drug Interactions
 - Systolic BP <100 mmHg (exclusion criterion in VICTORIA)
@@ -73,15 +77,15 @@ Phase 3, randomized, double-blind, placebo-controlled (n=5,050; 42 countries; me
 - **No all-cause mortality benefit:** VICTORIA showed HR 0.95 (P=0.38) for all-cause death. Short median follow-up (10.8 months) may have been insufficient — mortality benefit of other HF drugs typically emerges later. Whether longer follow-up would reveal mortality benefit is unknown. ([[sources/vericiguat-victoria-nejm-2020]], rating: very high)
 - **Unknown incremental benefit over 4-pillar GDMT with SGLT2i:** Trial enrolled 2016–2018 with very few patients on SGLT2i. The modern standard of care includes SGLT2i as a fourth pillar (COR 1A). Whether vericiguat provides additional benefit on top of full 4-pillar therapy (including SGLT2i) is unresolved. ([[sources/vericiguat-victoria-nejm-2020]])
 - **Very elevated NT-proBNP subgroup:** Apparent attenuation of benefit at highest NT-proBNP levels raises the question of whether these patients have HF too advanced for vericiguat to be effective — versus play of chance. Concurrent advanced age and reduced renal function in this subgroup confound interpretation. ([[sources/vericiguat-victoria-nejm-2020]])
-- **sGC stimulation failed in HFpEF (RELAX, VITALITY, SOCRATES):** Related pharmacological approaches targeting the cGMP axis (PDE5i in HFpEF, sGC stimulation in HFpEF) consistently failed. VICTORIA's positive result is specific to **worsening HFrEF** — not a validation of the cGMP axis across all HF phenotypes. See [[concepts/Titin-PTMs]] for context. ([[sources/HF-AHA-2022]])
+- **sGC stimulation failed in HFpEF (RELAX, VITALITY, SOCRATES):** Related pharmacological approaches targeting the cGMP axis (PDE5i in HFpEF, sGC stimulation in HFpEF) consistently failed. VICTORIA's positive result is specific to **worsening HFrEF** — not a validation of the cGMP axis across all HF phenotypes. See [[entities/TTN]] for context. ([[sources/HF-AHA-2022]])
 
 ## Connections
 - Related to [[entities/Heart-Failure]]
 - Related to [[entities/DCM]]
 - Related to [[entities/HFpEF]] — contrast: cGMP-targeting drugs failed in HFpEF
-- Related to [[concepts/Titin-PTMs]] — cGMP-PKG axis and its HFpEF failures contextualise VICTORIA's HFrEF-specific benefit
+- Related to [[entities/TTN]] — cGMP-PKG axis and its HFpEF failures contextualise VICTORIA's HFrEF-specific benefit
 
 ## Sources
+- [[sources/HF-ESC-2026]]
 - [[sources/vericiguat-victoria-nejm-2020]]
 - [[sources/HF-AHA-2022]]
-- [[sources/HF-ESC-2021]]

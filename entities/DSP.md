@@ -2,7 +2,9 @@
 dg-publish: true
 title: "DSP (Desmoplakin)"
 tags: [genetics, arrhythmogenic-cardiomyopathy, ARVC, desmosome]
-last_updated: 2026-05-05
+last_updated: 2026-12-09
+aliases: ["Desmoplakin", "DSP Cardiomyopathy"]
+summary: "DSP encodes desmoplakin, the most abundant protein of the cardiac desmosome and the obligate linker between desmosomal armadillo proteins (PKP2, JUP) and the intermediate filament network (desmin)."
 ---
 
 # DSP (Desmoplakin)
@@ -25,27 +27,30 @@ DSP encodes desmoplakin, the most abundant protein of the cardiac desmosome and 
 
 - **Muller 2025 — DSP-cardiomyopathy (genotype-specific review):** LP/P DSP variants are typically associated with biventricular or left-dominant cardiomyopathy. Rare right precordial TWI; left precordial (V4–V6) TWI with LV disease. "Ring-like" LGE on CMR; reduced LVEF in late stage. VAs frequently RBBB morphology (may also have LBBB). ([[sources/ACM-Genotype-Mx-JCE-2024]], rating: high)
 - **"Hot phases":** Acute episodes of myocardial injury with myocarditis-like symptoms (chest pain, elevated troponin, no CAD) — thought to be immune-mediated. Associated with increased VA risk. No consensus on treatment (conservative/symptomatic vs immunosuppression). ([[sources/ACM-Genotype-Mx-JCE-2024]])
+- **Fibrotic-dominant phenotype classification (AHA 2026):** In the 2026 AHA Scientific Statement on [[concepts/Immune-Mediated-Myocardial-Inflammation]], *DSP*-associated cardiomyopathy is cited as an exemplar of the fibrotic-dominant phenotype (subepicardial LGE with elevated native T1, preserved T2 mapping, minimal biomarker elevation, and absent FDG-PET uptake), in which reversibility is limited and management prioritizes arrhythmia surveillance and ventricular loading optimization rather than escalating immunosuppression. ([[sources/Immune-Mediated-Myocardial-Circ-2026]], rating: high)
 - **Female sex risk factor:** Unlike PKP2-ARVC where male sex is a risk factor, **female sex** is associated with penetrant DSP-cardiomyopathy. Impact of exercise on penetrance is uncertain. ([[sources/ACM-Genotype-Mx-JCE-2024]])
 - **Inadequacy of 2010 TFC for DSP:** 2010 TFC perform poorly in DSP-cardiomyopathy — patients can present with VAs without fulfilling current diagnostic criteria. Padua criteria (2020) yield better diagnostic potential for DSP carriers. ([[sources/ACM-Genotype-Mx-JCE-2024]])
 - **DSP risk calculator (Carrick 2024):** Gene-specific VA risk calculator usable in DSP variant carriers irrespective of clinical phenotype status. ARVC risk calculator (2019) performs poorly in DSP-ARVC. ([[sources/ACM-Genotype-Mx-JCE-2024]])
 - **Exercise in DSP:** The impact of exercise on DSP penetrance is uncertain — in contrast to the established exercise-penetrance relationship in PKP2. ([[sources/ACM-Genotype-Mx-JCE-2024]])
 
 ## Contradictions / Open Questions
-- **FDG-PET mimicking sarcoidosis — diagnostic pitfall with management consequences:** DSP variants can cause recurrent myocarditis-like inflammatory episodes with FDG-PET myocardial uptake, indistinguishable from cardiac sarcoidosis on imaging. The management implications differ significantly — sarcoidosis is treated with corticosteroids, which are not indicated in DSP cardiomyopathy. A misdiagnosis of sarcoidosis in a DSP patient could lead to inappropriate immunosuppression while the true arrhythmogenic risk goes unaddressed with ICD/genotype-guided therapy. ([[sources/esc-cmp-2023]])
+- **FDG-PET mimicking sarcoidosis — diagnostic pitfall with management consequences:** DSP variants can cause recurrent myocarditis-like inflammatory episodes with FDG-PET myocardial uptake, indistinguishable from cardiac sarcoidosis on imaging, whereas AHA 2026 classifies stable *DSP* remodeling as a fibrotic-dominant phenotype (normal T2, minimal FDG activity) where immunosuppression is not warranted. Distinguishing active DSP "hot phases" from chronic fibrotic remodeling or true cardiac sarcoidosis remains a high-stakes clinical challenge, as misdiagnosis risks inappropriate corticosteroid exposure while leaving arrhythmogenic ICD/genotype-guided risk unaddressed. ([[sources/esc-cmp-2023]]; [[sources/Immune-Mediated-Myocardial-Circ-2026]], rating: high)
 - **ARVC Task Force Criteria not designed for DSP-ALVC:** The 2010 ARVC Task Force Criteria are optimized for right-dominant ARVC and have poor sensitivity for left-dominant DSP disease, which lacks the epsilon waves, RVOT findings, and RV structural criteria that drive scoring. Many DSP patients with significant LV arrhythmia risk will be missed by ARVC TFC and require NDLVC-based diagnostic reasoning instead. ([[sources/acm-hrs-2019]], [[sources/esc-cmp-2023]])
 - **ICD threshold in DSP with LVEF >35% — weak evidence base:** The recommendation to consider ICD in DSP/NDLVC patients with LVEF >35% when additional risk factors are present is Class IIa, Level C — the weakest level of evidence. No randomized trial exists and registry data are limited by small cohort size and referral bias. The risk-benefit threshold for ICD in patients with preserved LVEF and DSP variants is therefore poorly calibrated. ([[sources/esc-cmp-2023]])
 
 ## Connections
-- Related to [[concepts/Desmosome]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[entities/ARVC]]
 - Related to [[entities/ALVC]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[entities/PKP2]]
 - Related to [[entities/NDLVC]]
 - Related to [[concepts/Late-Gadolinium-Enhancement]]
+- Related to [[concepts/Immune-Mediated-Myocardial-Inflammation]] — fibrotic-dominant exemplar versus acute inflammatory "hot phases"
 - Related to [[sources/ACM-Genotype-Mx-JCE-2024]]
 
 ## Sources
 - [[sources/ACM-Genotype-Mx-JCE-2024]]
 - [[sources/acm-hrs-2019]]
 - [[sources/esc-cmp-2023]]
+- [[sources/Immune-Mediated-Myocardial-Circ-2026]]

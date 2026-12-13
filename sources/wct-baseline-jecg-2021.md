@@ -67,7 +67,7 @@ Three automated methods from the same group, all using logistic regression on co
 - Extremely narrow scope (baseline comparison only); does not address most WCT differentiation scenarios
 
 ## Key Concepts Mentioned
-- [[concepts/wide-complex-tachycardia]] — primary subject; baseline comparison framework, Pachón criteria details, WCT Formula II
+- [[concepts/Wide-Complex-Tachycardia]] — primary subject; baseline comparison framework, Pachón criteria details, WCT Formula II
 - [[concepts/Fascicular-Ventricular-Tachycardia]] — exception: closely resembles baseline ECG (limits all algorithms including baseline comparison)
 
 ## Key Entities Mentioned

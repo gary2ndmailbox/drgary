@@ -76,8 +76,8 @@ APOC3 (apolipoprotein C-III) is a liver-derived protein that inhibits triglyceri
 ## Connections
 - Related to [[entities/Olezarsen]] — the primary clinically advanced APOC3 ASO
 - Related to [[concepts/Hypertriglyceridemia-Management]] — full clinical management framework
-- Related to [[concepts/Dyslipidemia-Management]] — APOC3 inhibition in context of broader lipid management
+- Related to [[concepts/Dyslipidemia]] — APOC3 inhibition in context of broader lipid management
 - Related to [[concepts/Gene-Silencing-Therapy]] — ASO and siRNA as gene-silencing drug classes
 
 ## Sources
-- [[sources/olezarsen-essence-timi73b-nejm-2025]] — ESSENCE-TIMI 73b Phase 3 RCT; −58–61 pp TG at 6 months; 85–89% TG normalization; APOC3 −62–70%
+- [[sources/olezarsen-essence-timi73b-nejm-2025]]

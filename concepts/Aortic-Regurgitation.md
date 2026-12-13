@@ -3,6 +3,8 @@ dg-publish: true
 title: "Aortic Regurgitation"
 tags: [valvular-heart-disease, aortic-regurgitation]
 last_updated: 2026-04-18
+aliases: ["AR", "Aortic Insufficiency", "AI"]
+summary: "Aortic regurgitation (AR) is retrograde blood flow from the aorta into the LV during diastole, due to incompetent aortic valve leaflets and/or dilatation of the aortic root/ascending aorta."
 ---
 
 # Aortic Regurgitation

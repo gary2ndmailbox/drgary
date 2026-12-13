@@ -3,6 +3,8 @@ dg-publish: true
 title: "AF Staging"
 tags: [atrial-fibrillation, risk-stratification, diagnostics]
 last_updated: 2026-04-12
+aliases: ["AHA AF Stages", "AF Classification"]
+summary: "A 4-stage classification system for atrial fibrillation introduced in the 2023 ACC/AHA/ACCP/HRS Guideline, replacing the prior duration-based taxonomy (paroxysmal/persistent/long-standing persistent/permanent)."
 ---
 
 # AF Staging (AHA 2023 Classification)

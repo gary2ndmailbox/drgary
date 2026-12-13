@@ -91,4 +91,4 @@ The 2020 CCS statement introduced a novel classification framework to address wi
 ## Sources
 - [[sources/POTS-IST-VVS-HRS-2015]]
 - [[sources/pots-ccs-2020]]
-- [[sources/syncope-aha-acc-hrs-2017]] — defines POTS in the syncope context as HR increase ≥30 bpm within 10 min of standing (≥40 bpm in ages 12–19); absence of OH; distinguishes POTS from syncope as separate orthostatic intolerance syndrome; management per HRS 2015 consensus referenced
+- [[sources/syncope-aha-acc-hrs-2017]]

@@ -148,7 +148,7 @@ Chronic coronary disease, secondary prevention, angina, dual antiplatelet therap
 ## Key Concepts Mentioned
 - [[concepts/DAPT-Strategies]] — CCD-phase antiplatelet management; SAPT as default post-6 months; P2Y12 monotherapy; extended DAPT; rivaroxaban low-dose
 - [[concepts/ASCVD-Risk-Assessment]] — PREVENT equations; very high risk definition; risk-based lipid targets
-- [[concepts/Dyslipidemia-Management]] — CCD lipid algorithm; high-intensity statin; ezetimibe; PCSK9 mAb; icosapent ethyl; nonstatin options
+- [[concepts/Dyslipidemia]] — CCD lipid algorithm; high-intensity statin; ezetimibe; PCSK9 mAb; icosapent ethyl; nonstatin options
 - [[concepts/LV-Diastolic-Function]] — HFpEF diagnosis; SGLT2i for HFpEF
 - [[concepts/Right-Heart-Catheterization]] — INOCA endotyping; ischaemic cardiomyopathy haemodynamics
 
@@ -162,6 +162,6 @@ Chronic coronary disease, secondary prevention, angina, dual antiplatelet therap
 - Created: wiki/entities/Chronic-Coronary-Disease.md
 - Updated: wiki/concepts/DAPT-Strategies.md (CCD-phase antiplatelet section)
 - Updated: wiki/entities/Heart-Failure.md (CCD + HF section: CABG/PCI for ischaemic cardiomyopathy, SGLT2i)
-- Updated: wiki/concepts/Dyslipidemia-Management.md (CCD lipid management section)
+- Updated: wiki/concepts/Dyslipidemia.md (CCD lipid management section)
 - Updated: wiki/entities/Acute-Coronary-Syndrome.md (chronic phase transition cross-link)
 - Updated: wiki/sourceindex.md, wiki/wikiindex.md, log.md

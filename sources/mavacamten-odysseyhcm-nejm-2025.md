@@ -5,7 +5,7 @@ date_ingested: 2026-05-16
 source_type: original article
 Citation: "Desai MY, Owens AT, Abraham T, et al. Mavacamten in Symptomatic Nonobstructive Hypertrophic Cardiomyopathy. N Engl J Med 2025;393:961-72."
 DOI: "https://doi.org/10.1056/NEJMoa2505927"
-tags: [hypertrophic-cardiomyopathy, mavacamten, nonobstructive-HCM, cardiac-myosin-inhibitor, clinical-trial]
+tags: [hypertrophic-cardiomyopathy, mavacamten, nonobstructive-HCM, cardiac-myosin-inhibitors, clinical-trial]
 rating: very high
 raw_path: raw/Mavacamten-ODYSSEYHCM-NEJM-2025.md
 ---

@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 title: "Pompe Disease"
-tags: [lysosomal-storage-disorder, gene-therapy, acid-alpha-glucosidase, cardiomyopathy, enzyme-replacement-therapy]
+tags: [lysosomal-storage-disorders, gene-therapy, acid-alpha-glucosidase, cardiomyopathy, enzyme-replacement-therapy]
 last_updated: 2026-05-17
 ---
 
@@ -74,7 +74,6 @@ Pompe disease (glycogen storage disease type II) is a lysosomal glycogen-storage
 ## Connections
 - Related to [[concepts/AAV-Gene-Delivery]]
 - Related to [[concepts/Anderson-Fabry-Disease]] (other lysosomal storage disorder with cardiac involvement)
-- Related to [[entities/Genecradle-Therapeutics]]
 
 ## Sources
 - [[sources/aav9-pompe-nejm-2025]]

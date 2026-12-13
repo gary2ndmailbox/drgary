@@ -131,11 +131,11 @@ ACM, ARVC, cardiac arrest/sudden death, clinical electrophysiology, gene specifi
 
 ## Key Concepts Mentioned
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] — umbrella disease entity; genotype-specific management framework
-- [[concepts/ARVC-Task-Force-Criteria]] — 2010 TFC inadequate for non-PKP2 genotypes; Padua criteria alternative
+- [[concepts/ACM-Diagnostic-Criteria]] — 2010 TFC inadequate for non-PKP2 genotypes; Padua criteria alternative
 - [[concepts/Cascade-Family-Screening]] — 33% yield at baseline + 33% at 4y; new risk-refined algorithm proposed
 - [[concepts/Exercise-Restriction-in-ARVC]] — gene-specific exercise effect; not applicable to PLN
-- [[concepts/Desmosome]] — structural basis; DSG2/DSC2/JUP components
-- [[concepts/Final-Common-Pathway]] — ACM convergence hypothesis
+- [[concepts/Arrhythmogenic-Cardiomyopathy]] — structural basis; DSG2/DSC2/JUP components
+- [[concepts/Arrhythmogenic-Cardiomyopathy]] — ACM convergence hypothesis
 - [[concepts/Sports-Cardiology-SDM]] — 2024 HRS gene-specific exercise recommendations
 - [[concepts/AAV-Gene-Delivery]] — PKP2 fits <5.0 kb; MyoAAV4A variant; local delivery methods
 
@@ -155,7 +155,7 @@ ACM, ARVC, cardiac arrest/sudden death, clinical electrophysiology, gene specifi
 - [[entities/FLNC]] — potential ACM gene; linked to ACM
 
 ## Wiki Pages Updated
-- [[sources/ACM-Genotype-Mx-JCE-2024]] — created
+- `wiki/sources/ACM-Genotype-Mx-JCE-2024.md` — created
 - [[entities/DSG2]] — created
 - [[entities/DSC2]] — created
 - [[entities/JUP]] — created

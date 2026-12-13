@@ -2,6 +2,8 @@
 dg-publish: true
 title: "Evolocumab"
 tags: [PCSK9-inhibitors, LDL-cholesterol, cardiovascular-outcomes, lipid-lowering-therapy, monoclonal-antibody]
+last_updated: 2026-10-17
+aliases: ["Repatha"]
 ---
 
 # Evolocumab
@@ -66,9 +68,9 @@ Response is determined by residual LDLR function [[sources/pcsk9-inhibitors-nrc-
 - Related to [[entities/Alirocumab]] — companion PCSK9 mAb
 - Related to [[entities/Inclisiran]] — siRNA PCSK9 inhibitor
 - Related to [[concepts/Familial-Hypercholesterolemia]] — HoFH/HeFH use
-- Related to [[concepts/PAD-Medical-Therapy]] — major adverse limb event reduction
+- Related to [[entities/Peripheral-Artery-Disease]] — major adverse limb event reduction
 - Related to [[concepts/Dyslipidemia-Management]] — position in treatment algorithm
 
 ## Sources
-- [[sources/pcsk9-inhibitors-nrc-2018]] (very high)
-- [[sources/pcsk9-jaha-2022]] — in vitro antioxidant effect; no CRP reduction in FOURIER; no plaque composition change in imaging study (medium)
+- [[sources/pcsk9-inhibitors-nrc-2018]]
+- [[sources/pcsk9-jaha-2022]]

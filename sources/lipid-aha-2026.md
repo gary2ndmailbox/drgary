@@ -168,7 +168,7 @@ AHA Scientific Statements · anticholesteremic agents · atherosclerosis · card
 - Economic value statements not included due to rapidly evolving drug pricing
 
 ## Key Concepts Mentioned
-- [[concepts/Dyslipidemia-Management]] — core topic; entire guideline addresses evaluation and treatment
+- [[concepts/Dyslipidemia]] — core topic; entire guideline addresses evaluation and treatment
 - [[concepts/ASCVD-Risk-Assessment]] — PREVENT equations, CPR framework, CAC scoring
 - [[concepts/Lipoprotein-a]] — universal measurement recommendation, risk quantification, management
 - [[concepts/Familial-Hypercholesterolemia]] — special management track for LDL-C ≥190 mg/dL
@@ -179,7 +179,7 @@ AHA Scientific Statements · anticholesteremic agents · atherosclerosis · card
 
 ## Wiki Pages Updated
 - `wiki/sources/lipid-aha-2026.md` — created (this file)
-- `wiki/concepts/Dyslipidemia-Management.md` — created
+- `wiki/concepts/Dyslipidemia.md` — created
 - `wiki/concepts/ASCVD-Risk-Assessment.md` — created
 - `wiki/concepts/Lipoprotein-a.md` — created
 - `wiki/concepts/Familial-Hypercholesterolemia.md` — created

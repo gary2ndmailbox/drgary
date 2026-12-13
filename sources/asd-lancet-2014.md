@@ -28,7 +28,7 @@ Atrial septal defect, congenital heart disease, secundum, primum, sinus venosus,
 ## Key Takeaways
 
 ### Incidence and Causes
-- ASD: third most common type of CHD; estimated incidence 56/100,000 livebirths (traditional); ~100/100,000 with modern echocardiographic recognition of silent defects ([[sources/asd-lancet-2014]] — high)
+- ASD: third most common type of CHD; estimated incidence 56/100,000 livebirths (traditional); ~100/100,000 with modern echocardiographic recognition of silent defects
 - Sex distribution by type: ~65–70% of secundum, ~50% of primum, ~40–50% of sinus venosus defects are female
 - Most ASDs are sporadic; modes of inheritance in familial cases: primarily autosomal dominant
 - Gene associations: NKX2-5, GATA4, TBX5, MYH6 (chromosome 14q12); NKX2-5 mutations specifically linked to secundum defects AND AV block

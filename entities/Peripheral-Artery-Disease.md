@@ -1,107 +1,95 @@
 ---
 dg-publish: true
 title: "Peripheral Artery Disease"
-tags: [peripheral-artery-disease, guidelines, revascularization, CLTI, claudication]
+tags: [peripheral-artery-disease, guidelines, revascularization, CLTI, claudication, antithrombotic-therapy, ankle-brachial-index]
+last_updated: 2026-12-09
+aliases: ["PAD", "Peripheral Arterial Disease", "Ankle-Brachial Index", "ABI", "COMPASS Trial", "VOYAGER PAD Trial", "PAD Medical Therapy", "PAD Exercise Therapy"]
+summary: "Lower-extremity atherosclerotic arterial disease; covers ABI/TBI diagnosis, ACC/AHA 2024 vs ESC 2024 GDMT (COMPASS/VOYAGER-PAD), supervised exercise therapy, and links to CLTI and acute limb ischemia."
 ---
 
 # Peripheral Artery Disease
 
-## Details of the Concept
-Lower extremity peripheral artery disease (PAD) is atherosclerotic and thrombotic disease of the aortoiliac, femoropopliteal, and infrapopliteal arterial segments. It is one of the most prevalent cardiovascular diseases globally and is associated with significant morbidity, mortality, functional impairment, and major adverse limb events (MALE). The 2024 ACC/AHA multi-society guideline is the current authoritative management standard. [[sources/PVD-AHA-2024]]
+**Contents.** [[#Details]] · [[#Key Facts]] · [[#Diagnosis and Ankle-Brachial Index]] · [[#Guideline-Directed Medical Therapy]] · [[#Supervised Exercise Therapy]] · [[#Revascularization Strategy]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
 
-### Epidemiology
-- Estimated 10–12 million affected in the United States in individuals >40 years of age
-- Worldwide prevalence estimated at 113–236 million (estimates vary considerably)
-- Prevalence >15% in adults >80 years of age
-- Lifetime risk: ~30% in Black men/women; ~19–22% in White and Hispanic populations — Black patients develop PAD earlier and at higher burden [[sources/PVD-AHA-2024]]
+**Detailed pages.**
 
-### Four Clinical Subsets
-| Subset | Characteristics |
+| Detailed page | Covers |
 |---|---|
-| **Asymptomatic PAD** | 20–59% of objectively confirmed PAD; functional impairment comparable to claudication; increased MACE/mortality |
-| **Chronic symptomatic PAD (claudication)** | Exertional leg pain/fatigue relieved by rest within ~10 min; most common clinically evident subset |
-| **CLTI** | Rest pain, nonhealing wounds/ulcers, or gangrene >2 wk; 1-y mortality 25–35%; 1-y amputation up to 30% → see [[concepts/CLTI]] |
-| **ALI** | Acute hypoperfusion ≤2 wk; 6 Ps (pain, pallor, pulselessness, poikilothermia, paresthesias, paralysis) → see [[concepts/Acute-Limb-Ischemia]] |
+| [[concepts/CLTI]] | Chronic limb-threatening ischemia: WIfI/GLASS staging, BEST-CLI vs BASIL-2, wound care, and amputation |
+| [[concepts/Acute-Limb-Ischemia]] | Acute hypoperfusion (≤2 weeks), Rutherford classification, urgent revascularization |
+
+## Details
+
+Lower-extremity peripheral artery disease (PAD) is atherosclerotic and thrombotic occlusive disease of the aortoiliac, femoropopliteal, and infrapopliteal arteries, affecting 10–12 million US adults >40 years and 113–236 million globally (>15% over age 80). Lifetime risk is ~30% in Black adults versus ~19–22% in White and Hispanic adults. ESC 2024 reframes PAD within **PAAD** (peripheral arterial and aortic disease, Class I/B) to prompt bidirectional screening between PAD and aortic disease. ([[sources/PVD-AHA-2024]], rating: very high; [[sources/AD-PAD-ESC-2024]], rating: very high)
+
+| Clinical Subset | Characteristics |
+|---|---|
+| **Asymptomatic PAD** | 20–59% of objectively confirmed PAD; elevated MACE/mortality and functional decline despite no leg pain |
+| **Chronic symptomatic PAD (claudication)** | Exertional leg pain/fatigue relieved within ~10 min of rest; managed first-line with GDMT + supervised exercise |
+| **CLTI** | Rest pain, nonhealing ulcers, or gangrene >2 weeks; 1-year mortality 25–35%; see [[concepts/CLTI]] |
+| **ALI** | Acute hypoperfusion ≤2 weeks (6 Ps); vascular emergency; see [[concepts/Acute-Limb-Ischemia]] |
 
 ## Key Facts
 
-### Diagnosis
-- **ABI** is the cornerstone diagnostic test: abnormal ≤0.90, borderline 0.91–0.99, normal 1.00–1.40, noncompressible >1.40. Sensitivity 69–79%, specificity 83–99% vs imaging → see [[concepts/Ankle-Brachial-Index]]
-- **TBI ≤0.70** for patients with non-compressible vessels (diabetes/CKD); absolute toe pressure <30 mmHg = severe ischaemia
-- ABI screening: COR 2a for high-risk patients (age ≥65; age 50–64 + risk factors/CKD; <50 + diabetes + risk factor; known polyvascular disease); COR 3:No Benefit for low-risk, asymptomatic individuals [[sources/PVD-AHA-2024]]
-- Imaging (duplex US, CTA, MRA) indicated to plan revascularisation; **COR 3:Harm** for anatomic assessment when revascularisation not being considered [[sources/PVD-AHA-2024]]
+- **Risk amplifiers:** Diabetes (4× PAD odds, 5.48× amputation), ongoing smoking (5-year mortality 40–50% in symptomatic PAD; risk remains >2× for 10–20 years post-cessation), CKD (HR 1.45 MACE; up to 45% prevalence in dialysis with 19% 5-year survival), polyvascular disease (stepwise MACE HR 1.47 → 2.33 → 3.12), microvascular disease (12–22.7× amputation), depression (+13% amputation), and frailty at age ≥75. ([[sources/PVD-AHA-2024]], rating: very high)
+- **Health disparities:** Black patients experience 2–4× higher amputation risk, more CLTI presentations, and lower GDMT/SET uptake; women present 10–20 years later with more atypical symptoms and higher above-knee amputation risk. AHA targets a 20% reduction in nontraumatic amputations by 2030. ([[sources/PVD-AHA-2024]], rating: very high)
 
-### PAD-Related Risk Amplifiers (increase MACE and/or MALE)
-- **Diabetes:** OR for developing PAD up to 4×; HR 1.35 all-cause death; 5.48× increased amputation risk
-- **Ongoing smoking:** 5-y mortality 40–50% in chronic symptomatic PAD; OR 2.4 for developing symptomatic PAD; risk remains >2× elevated for 10–20 years post-cessation
-- **CKD (eGFR <60):** HR 1.45 for cardiovascular death/MI/stroke; up to 25% of CKD patients have PAD
-- **ESKD (dialysis):** up to 45% PAD prevalence; dramatically lower 5-y survival (19% vs 48% post-renal transplant)
-- **Polyvascular disease (≥2 atherosclerotic beds):** stepwise MACE increase (HR 1.47 → 2.33 → 3.12 per additional bed); combination with diabetes gives highest event rate (~60%)
-- **Microvascular disease:** 12–22.7-fold increased amputation risk
-- **Depression:** 13% higher amputation rate; 17% higher mortality (VA population)
-- **Age ≥75:** frailty highly predictive of 30-day post-revascularisation mortality [[sources/PVD-AHA-2024]]
+## Diagnosis and Ankle-Brachial Index
 
-### Guideline-Directed Medical Therapy (GDMT)
+The **ankle-brachial index (ABI)** is the ratio of the higher ipsilateral dorsalis pedis or posterior tibial systolic pressure to the higher left or right brachial systolic pressure (sensitivity 69–79%, specificity 83–99% vs imaging; Class I/B first-line). ([[sources/PVD-AHA-2024]], rating: very high; [[sources/AD-PAD-ESC-2024]], rating: very high)
 
-**Antiplatelet/antithrombotic:**
-- Single antiplatelet therapy (aspirin 75–325 mg/day or clopidogrel 75 mg/day): **COR 1** for symptomatic PAD. Clopidogrel marginally superior to aspirin (CAPRIE)
-- **Rivaroxaban 2.5 mg BID + aspirin 81 mg/day: COR 1A** — reduces both MACE and MALE in symptomatic PAD (COMPASS) and after revascularisation (VOYAGER PAD). Contraindicated if high bleeding risk, prior stroke/intracranial haemorrhage
-- After endovascular revascularisation: DAPT for at least 1–6 months (COR 2a)
-- Full-intensity oral anticoagulation (without separate indication): **COR 3:Harm** [[sources/PVD-AHA-2024]]
+| ABI Value | Interpretation | Next Step |
+|---|---|---|
+| **≤0.90** | Abnormal — PAD confirmed | Start GDMT; supplement with Doppler waveforms/PVR |
+| **0.91–0.99** | Borderline | Exercise treadmill ABI (1–5 min post-exercise, COR 1) if symptomatic |
+| **1.00–1.40** | Normal | Exercise ABI if exertional symptoms; TBI if diabetes/CKD (ESC IIa/B) |
+| **>1.40** | Noncompressible (medial calcification) | **TBI ≤0.70** confirms PAD; toe pressure **<30 mmHg** = severe ischemia |
 
-**Lipid-lowering:**
-- High-intensity statin (atorvastatin 40–80 mg or rosuvastatin 20–40 mg) targeting ≥50% LDL-C reduction: **COR 1A**
-- Statin meta-analysis: MALE risk ↓30%, amputation ↓35%, all-cause death ↓39%
-- Add PCSK9 inhibitor (COR 2a) or ezetimibe (COR 2a) if LDL-C ≥70 mg/dL on maximal statin [[sources/PVD-AHA-2024]]
+- **Screening & localization:** ABI screening is COR 2a in high-risk adults (age ≥65; 50–64 with risk factors/CKD; <50 with diabetes + risk factor; polyvascular disease) and **COR 3: No Benefit** in low-risk asymptomatic adults. ESC 2024 also endorses opportunistic AAA screening in PAD (IIa/B). Segmental pressures + PVR localize anatomic level (COR 2a); duplex US/CTA/MRA are for revascularization planning only (**COR 3: Harm** if revascularization is not contemplated).
+- **CLTI caveat:** Resting ABI is normal (0.90–1.40) in ~25% of CLTI patients; add TBI, TcPO₂ (>30 mmHg predicts healing), or SPP (>40 mmHg) in a warm room. ([[sources/PVD-AHA-2024]], rating: very high)
 
-**Antihypertensive:**
-- Target SBP <130 mmHg, DBP <80 mmHg: COR 1 B-R
-- **ACEi or ARB first-line** (HOPE: ramipril reduced MI/stroke/vascular death by 25% in PAD subgroup): COR 1 B-R [[sources/PVD-AHA-2024]]
+## Guideline-Directed Medical Therapy
 
-**Smoking cessation:**
-- Advise at every visit: **COR 1A**. Pharmacotherapy (varenicline + counselling most effective): COR 1A [[sources/PVD-AHA-2024]]
+| Domain | ACC/AHA 2024 | ESC 2024 (PAAD) | Key Evidence |
+|---|---|---|---|
+| **Single antiplatelet (symptomatic)** | Aspirin 75–325 mg or clopidogrel 75 mg (**COR 1**; clopidogrel marginally superior in CAPRIE) | Aspirin 75–160 mg or clopidogrel (**I/A**; clopidogrel may be preferred IIb/B); no aspirin in isolated asymptomatic PAD (**III/B**) | CAPRIE |
+| **Dual-pathway inhibition** | **Rivaroxaban 2.5 mg BID + aspirin 81 mg (COR 1A)** for symptomatic PAD and post-revascularization (avoid if high bleeding risk or prior stroke/ICH) | **IIa/A** in high ischemic / non-high bleeding risk; **IIa/B** post-revascularization | **COMPASS** (stable CAD/PAD: CV death/MI/stroke 4.1% vs 5.4%; major bleeding 3.1% vs 1.9%, HR 1.70); **VOYAGER-PAD** (post-revasc: ↓MACE + MALE) |
+| **Full-dose OAC / long-term DAPT** | Full OAC without other indication **COR 3: Harm** (WAVE); post-endo DAPT 1–6 mo (COR 2a) | Long-term DAPT (**III/A**), OAC monotherapy (**III/A**), routine ticagrelor (**III/A**) | WAVE |
+| **Lipids** | High-intensity statin ≥50% LDL-C drop (**COR 1A**); add ezetimibe or PCSK9i if LDL-C ≥70 mg/dL (COR 2a) | **LDL-C <1.4 mmol/L (<55 mg/dL) + >50% reduction (I/A)**; escalate via ezetimibe (I/B), PCSK9i (I/A), bempedoic acid (I/B) | Statin meta-analysis (n=138,060): ↓MALE 30%, ↓amputation 35%, ↓death 39%; FOURIER/ODYSSEY MALE HR 0.59–0.63 |
+| **Blood pressure** | Target **<130/80 mmHg** (COR 1); ACEi/ARB first-line (HOPE ↓25% MACE); beta-blockers safe | Target **SBP 120–129 mmHg** (I/A; <140/90 if ≥85y/frail); ACEi/ARB (IIa/B) | HOPE |
+| **Diabetes** | **GLP-1 RA** (liraglutide, semaglutide) + **SGLT2i** (**COR 1A**) | **HbA1c <53 mmol/mol (I/A)**; **SGLT2i & GLP-1 RA Class I/A** regardless of HbA1c | Canagliflozin amputation warning removed 2020 (not replicated in CREDENCE) |
+| **Claudication drugs & prevention** | **Cilostazol COR 1A** (**COR 3: Harm in any HF**); pentoxifylline COR 3: No Benefit; smoking cessation (varenicline + counseling) + flu/COVID vaccines **COR 1A** | Smoking cessation **I/A**; statins for AAA growth (IIa/B) vs TAA (IIb/B) | Chelation/B-vitamins/vitamin D COR 3: No Benefit |
 
-**Diabetes:**
-- GLP-1 agonists (liraglutide, semaglutide) and SGLT-2 inhibitors (canagliflozin, dapagliflozin, empagliflozin): **COR 1A** for T2DM + PAD
-- Canagliflozin amputation signal from CANVAS was not reproduced in CREDENCE or subsequent meta-analysis; black-box warning removed 2020 [[sources/PVD-AHA-2024]]
+([[sources/PVD-AHA-2024]], rating: very high; [[sources/AD-PAD-ESC-2024]], rating: very high; [[sources/CCS-AHA-2023]], rating: very high)
 
-**Leg symptom medications:**
-- **Cilostazol COR 1A** for claudication; **contraindicated in heart failure** of any severity (COR 3:Harm)
-- Pentoxifylline: COR 3:No Benefit [[sources/PVD-AHA-2024]]
+## Supervised Exercise Therapy
 
-### Exercise Therapy
-- **Supervised exercise therapy (SET): COR 1A** — as effective as revascularisation for claudication; minimum 3×/week for 12 weeks; treadmill walking to moderate-severe claudication; Medicare covered
-- Structured community-based/home exercise with behavioural change: **COR 1A** — equally effective alternative
-- SET as **initial treatment option** for functionally limiting claudication before revascularisation: COR 1 B-R
-- Referral rate remains ~2% in the US despite coverage and evidence [[sources/PVD-AHA-2024]]
+- **First-tier therapy for claudication (COR 1A / ESC I/A):** Supervised exercise therapy (SET) is as effective as iliac stenting at 6 and 18 months (CLEVER) and provides additive gain after revascularization (**COR 1A**). Despite Medicare coverage, real-world US referral remains ~2%. ([[sources/PVD-AHA-2024]], rating: very high; [[sources/AD-PAD-ESC-2024]], rating: very high)
+- **Prescription:** Walking to moderate–severe claudication (77–95% HRmax or Borg 14–17), ≥30–45 min/session, ≥3×/week for ≥12 weeks (progressive loading every 1–2 weeks); structured community/home behavioral programs are an effective alternative (**COR 1A** / ESC IIa/A), whereas unstructured advice ("go walk") is only COR 2b.
+- **Sharp boundary:** Lower-limb exercise training is **contraindicated in CLTI with wounds (ESC Class III/C)**.
 
-### Revascularisation
-- **Asymptomatic PAD:** revascularisation to prevent disease progression is **COR 3:Harm**; only reasonable to facilitate other necessary procedures (e.g., TAVR, EVAR)
-- **Claudication:** revascularisation is second-tier after GDMT + exercise; endovascular COR 1A for aortoiliac/femoropopliteal disease; autogenous vein preferred for femoropopliteal bypass (COR 1A)
-- **CLTI:** revascularisation is standard of care; multispecialty team evaluation mandatory before amputation → see [[concepts/CLTI]]
-- **ALI:** vascular emergency; revascularisation COR 1A for salvageable limb → see [[concepts/Acute-Limb-Ischemia]]
+## Revascularization Strategy
 
-### Health Disparities
-- Black patients: 2–4× higher amputation risk; more frequent CLTI presentation; lower revascularisation and GDMT rates; lower SET participation
-- Women: present 10–20 years later with more atypical symptoms; greater risk of above-knee amputation; underrepresented in RCTs
-- Rural patients: greater amputation risk, older, higher comorbidity burden, less health care access
-- PAD National Action Plan: 6 strategic goals; aim of 20% nontraumatic amputation reduction by 2030 (AHA) [[sources/PVD-AHA-2024]]
+- **Asymptomatic PAD:** Revascularization to prevent progression is **COR 3: Harm** / ESC **III/C** (consider only to enable TAVR/EVAR access).
+- **Claudication:** Second-tier only after ≥3 months of GDMT + structured exercise with persistent lifestyle-limiting symptoms; endovascular COR 1A for aortoiliac/femoropopliteal disease (ESC IIa/A drug-eluting femoropopliteal; IIa/B iliac); autogenous vein preferred for femoropopliteal bypass (COR 1A).
+- **CLTI & ALI:** Urgent revascularization is standard of care — see [[concepts/CLTI]] and [[concepts/Acute-Limb-Ischemia]].
 
 ## Contradictions / Open Questions
-- **BEST-CLI vs BASIL-2:** BEST-CLI shows surgical bypass superior for CLTI with adequate saphenous vein (HR 0.68); BASIL-2 shows endovascular superior for infrapopliteal-dominant disease (HR 1.35 favouring endovascular). These contrasting results require individualised decision-making incorporating anatomy, conduit availability, patient risk, and preferences. [[sources/PVD-AHA-2024]]
-- **Rivaroxaban + aspirin bleeding risk:** COMPASS/VOYAGER PAD show significant MACE/MALE benefit but also increased major bleeding. Net clinical benefit varies by patient bleeding risk profile and is not established for all subpopulations (e.g., very elderly, prior stroke). [[sources/PVD-AHA-2024]]
-- **Canagliflozin amputation signal:** CANVAS showed elevated amputation rate; not reproduced in CREDENCE or meta-analysis; FDA removed black-box warning. Ongoing uncertainty in highest-risk PAD subpopulations. [[sources/PVD-AHA-2024]]
-- **Infrapopliteal claudication revascularisation:** effectiveness unknown for both endovascular and surgical approaches (COR 2b C-LD); most evidence comes from CLTI populations. [[sources/PVD-AHA-2024]]
+
+- **COMPASS / VOYAGER-PAD bleeding tradeoff:** Dual-pathway inhibition lowers MACE and MALE but increases major bleeding (COMPASS HR 1.70), and whether starting rivaroxaban immediately post-revascularization versus after initial DAPT is optimal remains unsettled. ([[sources/PVD-AHA-2024]], rating: very high; [[sources/CCS-AHA-2023]], rating: very high)
+- **Aspirin vs clopidogrel default:** ACC/AHA 2024 defaults to aspirin (clopidogrel alternative) whereas ESC 2024 treats both as Class I/A and permits preferring clopidogrel (IIb/B) without a dedicated PAD head-to-head RCT.
+- **BEST-CLI vs BASIL-2 divergence in CLTI:** Bypass won with good saphenous vein (BEST-CLI HR 0.68) whereas endovascular won in infrapopliteal-dominant CLTI (BASIL-2 HR 1.35) — full analysis in [[concepts/CLTI]].
+- **ABI screening mortality benefit & cutoffs:** Trial ABI cutoffs vary (<0.95 to <1.00), and Danish multi-component screening trials showed inconsistent mortality gains; infrapopliteal claudication revascularization also lacks RCT support (COR 2b). ([[sources/PVD-AHA-2024]], rating: very high)
 
 ## Connections
-- Related to [[concepts/CLTI]]
-- Related to [[concepts/Acute-Limb-Ischemia]]
-- Related to [[concepts/Ankle-Brachial-Index]]
-- Related to [[entities/Hypertension]]
-- Related to [[entities/Chronic-Coronary-Disease]] (polyvascular disease overlap)
-- Related to [[entities/Heart-Failure]] (cilostazol contraindicated in HF)
-- Related to [[concepts/Dyslipidemia-Management]]
-- Related to [[concepts/ASCVD-Risk-Assessment]]
+
+- Spokes — [[concepts/CLTI]] and [[concepts/Acute-Limb-Ischemia]]
+- Related to [[entities/Chronic-Coronary-Disease]] and [[concepts/DAPT-Strategies]] — polyvascular disease and COMPASS antithrombotic overlap
+- Related to [[entities/Hypertension]], [[concepts/Dyslipidemia]], and [[concepts/ASCVD-Risk-Assessment]] — shared risk targets
+- Related to [[entities/Heart-Failure]] — cilostazol contraindicated in all HF severities
 
 ## Sources
+
 - [[sources/PVD-AHA-2024]]
+- [[sources/AD-PAD-ESC-2024]]
+- [[sources/CCS-AHA-2023]]

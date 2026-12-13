@@ -7,6 +7,7 @@ tags:
   - channelopathy
   - cardiomyopathy
 last_updated: 2026-04-28
+summary: "Interdisciplinary cardiogenetic centres are specialist clinical units that integrate cardiac electrophysiology, cardiac imaging, clinical genetics, genetic counselling, and an accredited genetic laboratory..."
 ---
 
 # Cardiogenetic Centers

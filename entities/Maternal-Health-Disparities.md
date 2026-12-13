@@ -2,6 +2,7 @@
 dg-publish: true
 title: "Maternal Health Disparities"
 tags: [maternal-health, health-disparities, adverse-pregnancy-outcomes, structural-racism, social-determinants]
+last_updated: 2026-10-15
 ---
 
 # Maternal Health Disparities
@@ -48,7 +49,7 @@ Maternal health disparities refer to the systematic, avoidable differences in ma
 - Optimal strategies for equitable recruitment of individuals without routine health care access (particularly pre-pregnancy) are unknown
 
 ## Connections
-- Related to [[concepts/Prepregnancy-Cardiovascular-Health]] — disparities manifest in prepregnancy CVH metrics
+- Related to [[concepts/Adverse-Pregnancy-Outcomes]] — disparities manifest in prepregnancy CVH metrics
 - Related to [[concepts/Adverse-Pregnancy-Outcomes]] — APO burden disproportionately affects non-Hispanic Black and other underrepresented women
 - Related to [[concepts/Hypertensive-Disorders-of-Pregnancy]] — HDP most severely affects Black and AIAN women
 - Related to [[concepts/Preeclampsia]] — Black race aHR 1.6 for preeclampsia; higher severity and mortality in Black women

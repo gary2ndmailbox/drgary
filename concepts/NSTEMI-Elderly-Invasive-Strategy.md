@@ -2,7 +2,7 @@
 dg-publish: true
 title: "NSTEMI Invasive Strategy in Elderly Patients"
 tags: [nstemi, elderly-patients, invasive-strategy, frailty, coronary-artery-disease]
-last_updated: 2026-05-18
+last_updated: 2026-10-17
 ---
 
 # NSTEMI Invasive Strategy in Elderly Patients
@@ -40,6 +40,12 @@ The question of whether routine invasive management (coronary angiography with i
 - These recommendations are derived predominantly from middle-aged populations; SENIOR-RITA specifically tests applicability to elderly
 - NSTE-ACS + multivessel disease — complete revascularisation Class I/B-R (FIRE trial in elderly, BIOVASC)
 
+#### FIRE (NEJM 2023) — Complete Revascularisation in Elderly MI
+- **Design and population:** 1,445 patients **≥75 years** with STEMI or NSTEMI and multivessel disease after successful culprit PCI; physiology-guided complete revascularisation vs culprit-only; 34 sites in Italy, Spain and Poland ([[sources/CompletePCI-Elderly-FIRE-NEJM-2023]], rating: very high)
+- **Primary composite (death/MI/stroke/ischaemia-driven revascularisation at 1 year): 15.7% vs 21.0%; HR 0.73 (95% CI 0.57–0.93); P=0.01; NNT 19** ([[sources/CompletePCI-Elderly-FIRE-NEJM-2023]], rating: very high)
+- **CV death or MI: 8.9% vs 13.5%; HR 0.64 (0.47–0.88)**; all-cause death **HR 0.70 (0.51–0.96)**; safety composite **22.5% vs 20.4% (P=0.37)** ([[sources/CompletePCI-Elderly-FIRE-NEJM-2023]], rating: very high)
+- **Physiology selected which nonculprit lesions to treat:** only **49.6%** had a significant nonculprit vessel, **50.1%** underwent nonculprit PCI, and **50.9% of assessed vessels were left untreated** — a selective strategy that limits stent burden and DAPT duration in a high-bleeding-risk population ([[sources/CompletePCI-Elderly-FIRE-NEJM-2023]], rating: very high)
+
 ### Interpreting the Neutral Primary Result in SENIOR-RITA
 
 1. **Competing mortality mechanism:** In a population with mean age 82 and Charlson Index 5, non-cardiovascular causes of death are highly prevalent. The invasive strategy can prevent ischaemic MI events but cannot modify non-cardiac trajectories that dominate long-term mortality.
@@ -69,13 +75,16 @@ The question of whether routine invasive management (coronary angiography with i
 - **MI reduction without mortality benefit:** The nonfatal MI reduction (HR 0.75) is consistent across SENIOR-RITA, After Eighty, and the Kotanidis meta-analysis. Yet this does not translate to mortality benefit. It is unclear whether these MI events are prognostically equivalent in elderly patients, or whether they are smaller/demand-type events that do not alter survival. ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
 - **The 50% who receive no revascularisation at angiography:** Understanding why half of elderly NSTEMI patients undergoing angiography are deemed unsuitable for revascularisation — and what their subsequent outcomes are — would inform better patient selection and potentially improve the yield of an invasive strategy. ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
 - **Quality of life as the primary patient-centred outcome:** SENIOR-RITA did not measure QoL as a primary or secondary endpoint. In elderly patients, symptom relief, physical function, and independence may matter more than composite hard events. Future trials should pre-specify QoL as a co-primary endpoint. ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
-- **FIRE trial (elderly NSTEMI + multivessel CAD, complete revascularisation):** Provides complementary evidence that complete revascularisation reduces events in elderly NSTEMI, referenced in AHA 2025 guideline (Class I/B-R for NSTE-ACS + multivessel disease). This does not contradict SENIOR-RITA but addresses a more specific anatomical subgroup.
+- **FIRE vs SENIOR-RITA — complementary, not contradictory, but they answer different questions.** FIRE addressed **which nonculprit lesions to treat** in elderly patients with multivessel disease and found a large benefit for physiology-guided completion (HR 0.73; CV death/MI HR 0.64); SENIOR-RITA addressed **whether to catheterise at all** in an unselected elderly NSTEMI population and was neutral. A patient eligible for FIRE must survive angiography, have a clear culprit and have a treatable nonculprit lesion — a selected subgroup with more to gain. The two results are compatible, and together they suggest the benefit of an invasive strategy in older patients depends on finding actionable anatomy ([[sources/CompletePCI-Elderly-FIRE-NEJM-2023]], rating: very high; [[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
+- **FIRE's benefit is a physiology-guided strategy, not just "more PCI".** Half of assessed nonculprit vessels were left untreated. Extrapolating FIRE to angiography-guided complete revascularisation in elderly patients would treat substantially more vessels than the trial did, with unknown net benefit ([[sources/CompletePCI-Elderly-FIRE-NEJM-2023]], rating: very high)
 
 ## Connections
 - Related to [[entities/Acute-Coronary-Syndrome]] — NSTEMI management framework; NSTE-ACS invasive strategy recommendations
 - Related to [[entities/Frailty-in-Cardiovascular-Disease]] — frailty assessment and rehabilitation in elderly post-MI
-- Related to [[concepts/Multivessel-PCI-STEMI-Timing]] — complete revascularisation in multivessel CAD (adjacent concept for STEMI)
+- Related to [[concepts/Complete-Revascularization]] — complete revascularisation in multivessel CAD (adjacent concept for STEMI)
 - Related to [[concepts/DAPT-Strategies]] — antiplatelet therapy in elderly post-ACS patients (higher bleeding risk)
+- Related to [[concepts/Complete-Revascularization]] — completeness and lesion selection in multivessel MI
 
 ## Sources
 - [[sources/PCI-Elderly-SENIORRITA-NEJM-2024]]
+- [[sources/CompletePCI-Elderly-FIRE-NEJM-2023]]

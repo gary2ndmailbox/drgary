@@ -7,7 +7,7 @@ Citation: "Wazni OM, Chun KRJ, Nair DG, et al. Pulsed Field Ablation as Initial 
 DOI: "https://doi.org/10.1056/NEJMoa2600929"
 tags: [persistent-atrial-fibrillation, pulsed-field-ablation, catheter-ablation, antiarrhythmic-drugs, rhythm-control]
 rating: very high
-raw_path: raw/original/PFA-LPeAF-AVANT-GUARD-NEJM-2026.md
+raw_path: raw/PFA-LPeAF-AVANT-GUARD-NEJM-2026.md
 ---
 
 # Pulsed Field Ablation as Initial Therapy for Persistent Atrial Fibrillation
@@ -109,15 +109,15 @@ Persistent atrial fibrillation, pulsed field ablation, antiarrhythmic drug thera
 - No MRI-based cerebral lesion substudy as performed in ADVENT
 
 ## Key Concepts Mentioned
-- [[concepts/Pulsed-Field-Ablation]] — first persistent AF RCT establishing first-line superiority; stroke safety signal and mitigation
+- [[concepts/PFA-Atrial-Arrhythmias]] — first persistent AF RCT establishing first-line superiority; stroke safety signal and mitigation
 - [[concepts/Catheter-Ablation-AF]] — extends first-line ablation evidence from paroxysmal to persistent AF
-- [[entities/Atrial-Fibrillation]] — persistent AF rhythm control paradigm shift: PFA as initial strategy
+- [[entities/Atrial-Fibrillation]] — persistent AF rhythm control: PFA as initial strategy
 - [[concepts/AF-CARE]] — rhythm control evidence strengthened for persistent AF
 - [[concepts/Antiarrhythmic-Drugs]] — flecainide and sotalol as AAD comparators; amiodarone exclusion as first-line
 
 ## Key Entities Mentioned
-- [[entities/FARAPULSE]] — pentaspline PFA catheter (Boston Scientific) used in trial
-- [[entities/Boston-Scientific]] — trial sponsor and PFA system manufacturer
+- [[concepts/PFA-Atrial-Arrhythmias]] — FARAPULSE pentaspline PFA catheter (Boston Scientific) used in trial
+- Boston Scientific — trial sponsor and PFA system manufacturer
 
 ## Wiki Pages Updated
 List every wiki page touched during this ingest.

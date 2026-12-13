@@ -101,7 +101,7 @@ Atrial fibrillation; class 1C antiarrhythmic; flecainide; proarrhythmia; sinus r
 - [[entities/Amiodarone]] -- comparator in head-to-head cardioversion RCT; DIONYSOS comparator context
 
 ## Wiki Pages Updated
-- Created: [[wiki/sources/flecainide-af-europace-2011]]
+- Created: `wiki/sources/flecainide-af-europace-2011.md`
 - Created: [[wiki/entities/Flecainide]]
 - Updated: [[wiki/entities/Atrial-Fibrillation]]
 - Updated: [[wiki/entities/CPVT]]

@@ -173,7 +173,7 @@ Cardio-oncology, vascular toxicity, venous thromboembolism, cancer-associated th
 - [[concepts/Preeclampsia]] — sFlt-1/VEGF inhibitor parallel mechanism
 
 ## Key Entities Mentioned
-- [[concepts/pulmonary-hypertension]] — bleomycin-associated PAH; cyclophosphamide-associated PAH; dasatinib PAH
+- [[concepts/Pulmonary-Hypertension]] — bleomycin-associated PAH; cyclophosphamide-associated PAH; dasatinib PAH
 
 ## Wiki Pages Updated
 - wiki/sources/cardio-oncology-vascular-metabolic-aha-2019.md (created)

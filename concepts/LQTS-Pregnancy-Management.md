@@ -7,6 +7,7 @@ tags:
   - arrhythmia-management
   - channelopathies
 last_updated: 2026-05-22
+summary: "LQTS during pregnancy presents a paradoxical risk profile: pregnancy is relatively protective due to physiological tachycardia shortening the QT interval, whereas the 9-month postpartum period carries..."
 ---
 
 # LQTS Pregnancy Management
@@ -21,6 +22,8 @@ LQTS during pregnancy presents a paradoxical risk profile: pregnancy is relative
 - The 9-month postpartum period carries a **2.7-fold increased risk of cardiac emergencies** and a **4.1-fold increased risk of life-threatening events** compared to the prepregnancy period (Seth et al. 2007). ([[sources/lqts-pregnancy-medicina-2022]])
 - After 9 months postpartum, risk returns to prepregnancy baseline. ([[sources/lqts-pregnancy-medicina-2022]])
 - Postpartum cardiac events are predominantly reported in LQT2 (KCNH2 mutation carriers), less so in LQT1 and LQT3. ([[sources/lqts-pregnancy-medicina-2022]])
+- **The genotype gap is wide:** postpartum event rates are **<1% in LQT1 versus 16% in LQT2**; there are no LQT3 data. ([[sources/inherited-arrhythmias-nrdp-2020]], rating: very high)
+- **Fetal loss depends on which parent carries the variant:** fetal death is **24.4% when the mother is affected versus 3.4% when the father is**, on top of the 8-fold stillbirth and 2-fold miscarriage excess in LQTS pregnancies. ([[sources/inherited-arrhythmias-nrdp-2020]])
 - Risk of first cardiac event in previously asymptomatic women is also elevated in the postpartum period — not only in those with prior events. ([[sources/lqts-pregnancy-medicina-2022]])
 
 ### Sex Hormones and Arrhythmogenesis
@@ -40,6 +43,8 @@ LQTS during pregnancy presents a paradoxical risk profile: pregnancy is relative
 
 ### Antiarrhythmic Drugs in Pregnancy
 - **Amiodarone: contraindicated** (prolongs QT; fetal growth retardation, premature labour, fetal hypothyroidism). ([[sources/lqts-pregnancy-medicina-2022]])
+- **Atenolol is class D** for intrauterine growth restriction and should not be used in pregnancy; propranolol and nadolol are the preferred agents. ([[sources/inherited-arrhythmias-nrdp-2020]], rating: very high)
+- **Oxytocin can prolong QT.** When clinically indicated it should not be withheld: optimise potassium and magnesium, record an ECG at baseline and 1–2 h after starting, and discontinue if QTc exceeds 500 ms or rises >60 ms from baseline. ([[sources/inherited-arrhythmias-nrdp-2020]])
 - **Mexiletine:** add-on in LQT3; shortens QT by blocking late INa; useful when beta-blockers alone are insufficient. ([[sources/lqts-pregnancy-medicina-2022]])
 - **Ranolazine:** add-on option in select LQT3 with SCN5A-D1790G mutation; variable response — individual biophysical assessment of channel mutant required before use. ([[sources/lqts-pregnancy-medicina-2022]])
 - QT-prolonging antiemetics used in hyperemesis gravidarum — monitor closely; electrolyte disturbances (hypokalemia, hypomagnesemia) compound risk. ([[sources/lqts-pregnancy-medicina-2022]])
@@ -71,6 +76,7 @@ LQTS during pregnancy presents a paradoxical risk profile: pregnancy is relative
 - **Wearable cardioverter defibrillator:** Very limited data in pregnancy (single case report in LQTS1 postpartum); available as option when ICD implantation is not feasible ([[sources/arrhythmia-pregnancy-hrs-2023]])
 
 ### Postpartum Follow-Up
+- **Neonatal ECG is unreliable until after the second week of life**, because the QT is physiologically prolonged for the first 7–10 days; an exception is a neonatal QTc >500 ms, which is diagnostic at any age. Neonatal genetic screening for the familial variant proceeds in parallel, and pre-implantation genetic testing is an option when the variant is known. ([[sources/inherited-arrhythmias-nrdp-2020]], rating: very high)
 - No standardised guideline exists for postpartum surveillance interval.
 - Expert consensus: cardiologist review within first weeks postdelivery, then monthly for 9 months; ECG monitoring; beta-blocker dose adjustment. ([[sources/lqts-pregnancy-medicina-2022]])
 - HRS 2023: continue beta-blockers ≥9 months postpartum; plan active monitoring and delivery birth plan with electrophysiologist and cardio-obstetrics team ([[sources/arrhythmia-pregnancy-hrs-2023]])
@@ -93,4 +99,5 @@ LQTS during pregnancy presents a paradoxical risk profile: pregnancy is relative
 ## Sources
 - [[sources/lqts-pregnancy-medicina-2022]]
 - [[sources/cv-pregnancy-esc-2018]]
-- [[sources/arrhythmia-pregnancy-hrs-2023]] — 2023 HRS Expert Consensus (primary current guideline)
+- [[sources/arrhythmia-pregnancy-hrs-2023]]
+- [[sources/inherited-arrhythmias-nrdp-2020]]

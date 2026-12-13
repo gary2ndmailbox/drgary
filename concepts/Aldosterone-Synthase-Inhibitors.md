@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Aldosterone Synthase Inhibitors"
 tags: [aldosterone-synthase-inhibitor, resistant-hypertension, hypertension, mineralocorticoid, renin-angiotensin-aldosterone-system]
-last_updated: 2026-05-20
+last_updated: 2026-11-26
 ---
 
 # Aldosterone Synthase Inhibitors
@@ -54,6 +54,11 @@ Aldosterone synthase inhibitors (ASIs) are a class of agents that directly block
   - No adrenal insufficiency ([[sources/lorundrostat-advancehtn-nejm-2025]], rating: high)
 - **Launch-HTN (phase 3, uncontrolled + resistant HT, JAMA 2025):** Placebo-corrected SBP −9.1 mmHg (95% CI −13.3 to −4.9) at 6 weeks (primary endpoint) — consistent class effect with baxdrostat. ([[sources/baxdrostat-baxhtn-nejm-2025]], rating: very high)
 
+### Comparative Efficacy — 2026 Network Meta-Analysis
+- **Baxdrostat produced the largest 24-hour SBP reduction of any agent in the network** — **−15.81 mmHg** vs placebo (95% CI −21.79 to −9.82; high CINeMA certainty; SUCRA 98.3%), ahead of spironolactone (−10.43) and darusentan (−7.97). On office SBP it reduced pressure by −8.15 mmHg (high certainty) but ranked behind spironolactone (−11.36) and numerically behind amiloride (−10.22, low certainty). ([[sources/Resistant-HT-JAHA-2026]], rating: high)
+- **Lorundrostat was the only agent with significantly fewer adverse events than placebo** (OR 0.53, 95% CI 0.34–0.82) in the same network; baxdrostat showed no significant difference. Neither carries the antiandrogenic effects of steroidal MRAs. ([[sources/Resistant-HT-JAHA-2026]], rating: high)
+- **By mechanism, ASIs ranked second to MRAs** for both office and 24-hour SBP, ahead of β-blockers and endothelin receptor antagonists — consistent with the class being an add-on rather than a replacement for spironolactone. All of these are indirect estimates; no trial has compared an ASI with an MRA head-to-head. ([[sources/Resistant-HT-JAHA-2026]], rating: high)
+
 ### Comparison: ASIs vs MRAs
 
 | Feature | ASIs (baxdrostat / lorundrostat) | MRAs (spironolactone / eplerenone / finerenone) |
@@ -74,7 +79,7 @@ Aldosterone synthase inhibitors (ASIs) are a class of agents that directly block
 
 ## Contradictions / Open Questions
 - **ADVANCE-HTN (ambulatory BP) vs BaxHTN (office BP) — cross-trial comparison indirect:** ADVANCE-HTN used 24-hour ambulatory SBP as endpoint; BaxHTN used office BP. Ambulatory BP is typically 5–10 mmHg lower than office BP and less susceptible to white-coat effect. Direct quantitative comparison of lorundrostat vs baxdrostat effect sizes is therefore not valid from these two trials. ([[sources/lorundrostat-advancehtn-nejm-2025]], rating: high; [[sources/baxdrostat-baxhtn-nejm-2025]], rating: very high)
-- **No direct MRA comparator in BaxHTN, ADVANCE-HTN, or Launch-HTN:** All ASI trials used placebo comparators; no head-to-head with spironolactone (current COR 1 guideline 4th agent in resistant HT). Whether ASIs are superior, equivalent, or inferior to MRAs for resistant HT remains unknown. ([[sources/baxdrostat-baxhtn-nejm-2025]], rating: very high)
+- **No direct MRA comparator in BaxHTN, ADVANCE-HTN, or Launch-HTN:** All ASI trials used placebo comparators; no head-to-head with spironolactone (current COR 1 guideline 4th agent in resistant HT). Whether ASIs are superior, equivalent, or inferior to MRAs for resistant HT remains unknown. A 2026 network meta-analysis supplies only indirect estimates — baxdrostat ahead of spironolactone on 24-hour SBP (−15.81 vs −10.43 mmHg vs placebo) but behind it on office SBP — which is hypothesis-generating, not a head-to-head answer. ([[sources/baxdrostat-baxhtn-nejm-2025]], rating: very high; [[sources/Resistant-HT-JAHA-2026]], rating: high)
 - **No cardiovascular outcomes data:** Both BaxHTN and Launch-HTN demonstrate BP reduction only; hard cardiovascular outcomes (MI, stroke, mortality) not assessed. Historical evidence supports ~20% CVD risk reduction per 5–10 mmHg SBP reduction, but this has not been proven for ASIs specifically.
 - **HALO neutral vs BaxHTN positive in uncontrolled HT:** Phase 2 HALO (8 weeks) was neutral; BaxHTN (12 weeks, broader population including resistant HT) was positive. Discrepancy may reflect: duration (8 vs 12 weeks), population enrichment, or sample size. The 12-week timeframe now appears important for demonstrating full ASI effect.
 - **Optimal dose:** 1 mg and 2 mg show statistically similar BP reduction (~1 mmHg difference) but 2 mg has meaningfully higher hyperkalemia rates (K>5.5: 11.1% vs 6.1%; intervention for hyperkalemia: 7.9% vs 2.7%). Clinical dose selection needs further guidance, particularly in patients with CKD or concurrent RAASi.
@@ -88,3 +93,4 @@ Aldosterone synthase inhibitors (ASIs) are a class of agents that directly block
 ## Sources
 - [[sources/baxdrostat-baxhtn-nejm-2025]]
 - [[sources/lorundrostat-advancehtn-nejm-2025]]
+- [[sources/Resistant-HT-JAHA-2026]]

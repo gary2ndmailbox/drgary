@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 title: "Mineralocorticoid Receptor Antagonists After Myocardial Infarction"
-tags: [mineralocorticoid-receptor-antagonist, spironolactone, acute-myocardial-infarction, heart-failure, STEMI]
+tags: [mineralocorticoid-receptor-antagonist, spironolactone, acute-myocardial-infarction, heart-failure, stemi]
 last_updated: 2026-08-10
 ---
 
@@ -89,4 +89,4 @@ Mineralocorticoid receptor antagonists (MRAs) — including the steroidal agents
 - Related to [[concepts/Potassium-and-Ventricular-Arrhythmias]] — POTCAST demonstrates K 4.5–5.0 target reduces VA; MRA subgroup effect suggests K-mediated mechanism may partly explain RALES/EPHESUS benefit
 
 ## Sources
-- [[sources/spironolactone-ami-clear-nejm-2025]] — CLEAR (NEJM 2025): largest RCT spironolactone in unselected AMI; negative ITT
+- [[sources/spironolactone-ami-clear-nejm-2025]]

@@ -3,6 +3,8 @@ dg-publish: true
 title: "Non-Dilated Left Ventricular Cardiomyopathy (NDLVC)"
 tags: [cardiomyopathy, sudden-cardiac-death, genetics, multimodality-imaging]
 last_updated: 2026-04-11
+aliases: ["Non-Dilated Left Ventricular Cardiomyopathy"]
+summary: "Non-dilated left ventricular cardiomyopathy (NDLVC) is a newly defined phenotypic category introduced in the 2023 ESC Guidelines, replacing \"hypokinetic non-dilated cardiomyopathy.\" It captures a clinically..."
 ---
 
 # Non-Dilated Left Ventricular Cardiomyopathy (NDLVC)
@@ -50,6 +52,8 @@ Non-dilated left ventricular cardiomyopathy (NDLVC) is a newly defined phenotypi
 - **ESC 2023 NDLVC vs. HRS 2019 ALVC — irreconcilable nomenclature:** ESC 2023 introduced NDLVC as a replacement for ALVC, left-dominant ARVC, and arrhythmogenic DCM within their classification. HRS 2019 retains ALVC as a subtype of ACM. Patients who would be labeled ALVC under HRS 2019 criteria may or may not meet NDLVC criteria (which require non-ischaemic LV scar or isolated hypokinesia) — the definitions do not map cleanly onto each other. ([[sources/esc-cmp-2023]], [[sources/acm-hrs-2019]])
 - **ICD thresholds for LVEF >35% high-risk genotype — ESC 2022 vs. ESC 2023 inconsistency:** ESC CMP 2023 recommends ICD for high-risk genotype (PLN, TMEM43, DES, DSP, LMNA, FLNC, RBM20) + LVEF >35% with additional risk factors (Class IIa, Level C). ESC VA 2022 uses a multi-risk-factor LVEF <50% + ≥2 factors framework. These two guidelines use different thresholds for the same patient population, creating internal ESC inconsistency. ([[sources/esc-cmp-2023]], [[sources/VA-SCD-ESC-2022]])
 - **NDLVC SCD risk out of proportion to LVEF:** The hallmark of NDLVC is that arrhythmic risk is disproportionately high relative to LV systolic function — patients with LVEF >50% may still be at high SCD risk if they carry a high-risk genotype (especially PLN or DSP). Standard LVEF-based ICD criteria underestimate risk in this population, but the evidence base for genotype-guided ICD in NDLVC with preserved EF is largely observational. ([[sources/esc-cmp-2023]])
+- **NDLVC overlaps almost entirely with ALVC, but the two frameworks diagnose it differently.** The 2023 European Task Force criteria diagnose ALVC by tissue characterisation — ring-like subepicardial LGE ≥3 segments — and explicitly reject ESC 2023's approach of classifying LV-dominant disease as NDLVC or DCM by end-diastolic volume. NDLVC also includes patients with LV dysfunction and no scar, whom the ACM criteria would not diagnose at all. ([[sources/acm-european-tf-criteria-rcm-2024]], rating: high)
+- **The same patient can be NDLVC or ALVC depending on the guideline followed.** ESC 2023 requires non-ischaemic scar or isolated hypokinesia and uses LV volume to separate NDLVC from DCM; the European Task Force requires a qualifying LGE pattern and a morpho-functional or structural criterion, and accepts any aetiology. The definitions are not interchangeable, and no study has compared their prognostic performance. ([[sources/esc-cmp-2023]]; [[sources/acm-european-tf-criteria-rcm-2024]])
 
 ## Connections
 - Related to [[entities/DSP]]
@@ -62,10 +66,13 @@ Non-dilated left ventricular cardiomyopathy (NDLVC) is a newly defined phenotypi
 - Related to [[concepts/Late-Gadolinium-Enhancement]]
 - Related to [[concepts/Phenotypic-Approach-to-Cardiomyopathy]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
+- Related to [[concepts/ACM-Diagnostic-Criteria]] — the competing Padua/European TF framework
 - Related to [[concepts/Sudden-Cardiac-Death]]
 - Related to [[concepts/Cascade-Family-Screening]]
 
 ## Sources
 - [[sources/VA-SCD-ESC-2022]]
 - [[sources/acm-hrs-2019]]
+- [[sources/acm-padua-criteria-ijc-2020]]
+- [[sources/acm-european-tf-criteria-rcm-2024]]
 - [[sources/esc-cmp-2023]]

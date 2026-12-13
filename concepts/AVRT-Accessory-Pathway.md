@@ -3,6 +3,8 @@ dg-publish: true
 title: "Atrioventricular Reentrant Tachycardia (AVRT) and Accessory Pathways"
 tags: [supraventricular-tachycardia, accessory-pathway, AVRT, wolff-parkinson-white, pre-excitation]
 last_updated: 2026-05-21
+aliases: ["AVRT", "WPW", "Wolff-Parkinson-White"]
+summary: "An accessory pathway (AP) is an extranodal AV pathway connecting atrial and ventricular myocardium across the AV groove, bypassing the normal AV node–His Purkinje system."
 ---
 
 # Atrioventricular Reentrant Tachycardia (AVRT) and Accessory Pathways

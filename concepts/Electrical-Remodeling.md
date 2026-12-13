@@ -3,6 +3,7 @@ dg-publish: true
 title: "Electrical Remodeling"
 tags: [cardiac-electrophysiology, arrhythmia-mechanisms, ion-channels, electrical-remodeling, channelopathies]
 last_updated: 2026-04-30
+summary: "Electrical remodeling refers to disease-driven, adaptive or maladaptive changes in the density, function, and expression of cardiac ion channels that alter action potential morphology, conduction, and..."
 ---
 
 # Electrical Remodeling

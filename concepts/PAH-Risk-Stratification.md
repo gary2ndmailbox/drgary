@@ -5,7 +5,8 @@ tags:
   - pulmonary-hypertension
   - pulmonary-arterial-hypertension
   - risk-stratification
-last_updated: 2026-05-16
+last_updated: 2026-10-25
+summary: "PAH risk stratification is the systematic, multiparameter assessment of prognosis and treatment-response in pulmonary arterial hypertension, used to guide initial therapy selection and escalation decisions."
 ---
 
 # PAH Risk Stratification
@@ -61,7 +62,8 @@ PAH risk stratification is the systematic, multiparameter assessment of prognosi
 - **Simplified French risk score underperforms in older/comorbid PAH populations:** HYPERION showed significant multicomponent improvement (P=0.003) and REVEAL Lite 2 ≤5 (P=0.04) but the simplified French risk score failed to reach significance — likely because the 6MWD >440m criterion is unachievable for older patients with more comorbidities regardless of drug response; fixed 6MWD thresholds in risk tools may systematically disadvantage older real-world PAH populations ([[sources/sotatercept-hyperion-nejm-2025]], rating: very high)
 
 ## Connections
-- Related to [[concepts/pulmonary-hypertension]] — PAH treatment algorithm by risk tier
+- Related to [[concepts/Pulmonary-Hypertension]] — PAH treatment algorithm by risk tier
+- Related to [[concepts/PAH-Treatment]] — drug selection, combination therapy and escalation detail that sits behind these risk tiers
 - Related to [[entities/CTEPH]] — CTEPH-specific risk stratification
 - Related to [[entities/Sotatercept]] — ZENITH (REVEAL Lite 2 ≥9) and HYPERION (REVEAL Lite 2 ≥6/COMPERA 2.0 ≥2) as evidence-based treatment thresholds
 - Related to [[sources/PHT-ESC-2022]]

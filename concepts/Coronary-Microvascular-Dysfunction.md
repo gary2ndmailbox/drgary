@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Coronary Microvascular Dysfunction"
 tags: [coronary-microvascular-dysfunction, MINOCA, ischemia, coronary-artery-disease]
-last_updated: 2026-04-29
+last_updated: 2026-12-09
+aliases: ["CMD", "MVD", "INOCA", "Microvascular Angina"]
+summary: "Coronary microvascular dysfunction (MVD) is impaired function of coronary microcirculation (vessels <0.5 mm diameter), which accounts for ~70% of coronary resistance in the absence of obstructive CAD."
 ---
 
 # Coronary Microvascular Dysfunction
@@ -34,6 +36,10 @@ Three criteria for impaired coronary flow [[sources/minoca-aha-2019]] (high):
 - Invasive microvascular assessment in MINOCA may not definitively establish MVD as the AMI cause
 - Combined acetylcholine testing (epicardial spasm + microvascular spasm) is the most practical invasive approach
 
+### Immune-Mediated Vascular Phenotype
+- Systemic autoimmune diseases — including systemic lupus erythematosus (SLE), antiphospholipid syndrome, systemic sclerosis, and psoriatic disease — frequently produce a **vascular-dominant** myocardial inflammation phenotype driven by endothelial dysfunction, coronary microvascular impairment, and vasomotor instability in the absence of obstructive CAD ([[sources/Immune-Mediated-Myocardial-Circ-2026]], rating: high).
+- **Multimodal signature:** Preserved LVEF with subtle strain impairment, normal or minimally elevated troponin, preserved or mildly abnormal CMR T1/T2 with minimal LGE, and disproportionately prominent perfusion abnormalities or reduced myocardial flow reserve on quantitative stress CMR or perfusion PET; CCTA with pericoronary adipose tissue attenuation can reveal concurrent coronary vascular inflammation, and invasive acetylcholine provocation differentiates overlapping epicardial vasospasm. Management focuses on endothelial-targeted, vasomotor, anti-atherosclerotic, or pulmonary hypertension-directed therapy rather than reflexive immunosuppression escalation. See [[concepts/Immune-Mediated-Myocardial-Inflammation]].
+
 ### Management
 | Category | Agent | Mechanism |
 |---|---|---|
@@ -62,6 +68,8 @@ Three criteria for impaired coronary flow [[sources/minoca-aha-2019]] (high):
 - Related to [[concepts/MINOCA]] — MVD is one of six mechanistic causes; distinguished from INOCA by presence of infarction biomarkers
 - Related to [[concepts/Coronary-Vasospasm]] — microvascular spasm (subtype of MVD) vs epicardial spasm: differentiated by acetylcholine provocation response; microvascular spasm = symptoms + ECG changes but no >90% epicardial constriction
 - Related to [[concepts/Late-Gadolinium-Enhancement]] — CMR LGE/stress perfusion used to identify myocardial scarring and inducible ischemia in microvascular disease workup
+- Related to [[concepts/Immune-Mediated-Myocardial-Inflammation]] — vascular-dominant autoimmune phenotype characterized by impaired flow reserve and minimal scar
 
 ## Sources
 - [[sources/minoca-aha-2019]]
+- [[sources/Immune-Mediated-Myocardial-Circ-2026]]

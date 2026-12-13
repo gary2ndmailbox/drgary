@@ -3,6 +3,8 @@ dg-publish: true
 title: "Beta-Blocker Therapy After Myocardial Infarction"
 tags: [beta-blockers, myocardial-infarction, secondary-prevention, coronary-artery-disease, noninferiority-trial]
 last_updated: 2026-05-17
+aliases: ["Post-MI Beta Blockers", "REDUCE-AMI", "SMART-DECISION"]
+summary: "The question of whether to initiate, maintain, or discontinue beta-blocker therapy after MI is stratified by left ventricular function."
 ---
 
 # Beta-Blocker Therapy After Myocardial Infarction

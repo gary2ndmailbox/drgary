@@ -3,6 +3,8 @@ dg-publish: true
 title: "Familial Hypercholesterolemia"
 tags: [dyslipidemia, ldl-c, genetics, primary-prevention, ASCVD, guidelines]
 last_updated: 2026-10-15
+aliases: ["FH", "HeFH", "HoFH"]
+summary: "Familial hypercholesterolemia (FH) is a common autosomal codominant genetic disorder characterised by severely elevated LDL-C from birth due to impaired LDL receptor function."
 ---
 
 # Familial Hypercholesterolemia (FH)
@@ -119,7 +121,7 @@ Familial hypercholesterolemia (FH) is a common autosomal codominant genetic diso
 - **Evinacumab COR discordance (HoFH):** ESC 2025 COR IIa B (consider in HoFH ≥5 y not at LDL-C goal on max therapy) vs ACC/AHA 2026 COR 2b (weaker — HoFH with LDL-C ≥100 mg/dL on max statin + ezetimibe + PCSK9 mAb). ESC also extends indication to paediatric patients ≥5 years explicitly [[sources/lipid-esc-2025]] [[sources/lipid-aha-2026]] (both very high)
 
 ## Connections
-- Related to [[concepts/Dyslipidemia-Management]] — FH is the most severe LDL-C disorder requiring most intensive treatment
+- Related to [[concepts/Dyslipidemia]] — FH is the most severe LDL-C disorder requiring most intensive treatment
 - Related to [[concepts/ASCVD-Risk-Assessment]] — PREVENT equations specifically contraindicated in FH
 - Related to [[concepts/Lipoprotein-a]] — elevated Lp(a) common in FH; multiplicative risk if both present
 - Related to [[concepts/DTC-Genetic-Testing]] — LDLR/APOB/PCSK9 in DTC panels; gene-first FH screening cost-effectiveness
@@ -137,8 +139,8 @@ Familial hypercholesterolemia (FH) is a common autosomal codominant genetic diso
 - [[sources/inherited-basis-cad-nejm-2026]]
 - [[sources/lipid-aha-2026]]
 - [[sources/lipid-esc-2025]]
-- [[sources/obicetrapib-broadway-nejm-2025]] — BROADWAY RCT; 17% HeFH; obicetrapib −32.6 pp LDL-C add-on; Lp(a) −33.5%
-- [[sources/angptl3-inhibition-tcm-2024]] — evinacumab clinical trial data (Raal Phase 3; Rosenson Phase 2); LDLR-independent mechanism; siRNA/ASO/gene editing review
-- [[sources/pcsk9-inhibitors-nrc-2018]] — PCSK9 GoF FH genetics; evolocumab HoFH genotype-specific response; FOURIER CVOT; LDL-C cumulative burden concept
-- [[sources/verve102-pcsk9-nejm-2026]] — VERVE-102 Heart-2 Phase 1 NEJM 2026; PCSK9 base editing in HeFH/premature CAD; safety and dose-response data (high)
-- [[sources/CRISPR-Cas9-NEJM-2025]] — CTX310 Phase 1 primary data; 40% of cohort had FH; ANGPTL3 editing is LDLR-independent
+- [[sources/obicetrapib-broadway-nejm-2025]]
+- [[sources/angptl3-inhibition-tcm-2024]]
+- [[sources/pcsk9-inhibitors-nrc-2018]]
+- [[sources/verve102-pcsk9-nejm-2026]]
+- [[sources/CRISPR-Cas9-NEJM-2025]]

@@ -2,13 +2,19 @@
 dg-publish: true
 title: "Peripartum Cardiomyopathy"
 tags: [peripartum-cardiomyopathy, cardiomyopathy, heart-failure, pregnancy, genetics, maternal-health]
-last_updated: 2026-05-17
+last_updated: 2026-10-25
 ---
 
 # Peripartum Cardiomyopathy
 
 ## Details
 Peripartum cardiomyopathy (PPCM) is defined as maternal heart failure with systolic dysfunction (LVEF <45%) developing in the last month of pregnancy or in the first 5 months after delivery, in the absence of known preexisting cardiac dysfunction or other identifiable reversible cause. It is a diagnosis of exclusion. PPCM and dilated cardiomyopathy (DCM) share an overlapping genetic spectrum, with pregnancy acting as an environmental "second hit" in susceptible women; their distinction is diagnostically important but sometimes challenging. [[sources/peripartum-cmp-nejm-2024]] [[sources/cv-pregnancy-aha-2020]]
+
+## Key Facts
+
+- **Definition:** Idiopathic LVEF <45% presenting toward the end of pregnancy or within months postpartum (60–90% occur after delivery, peaking in week 1) after excluding other causes.
+- **Epidemiology:** Complicates ~1 in 2,000 births globally; Black women in the US face 4× higher incidence and slower recovery; co-occurs with preeclampsia in one-third to one-half of cases (aOR 3.3).
+- **Genetic overlap:** Shares sarcomeric/DCM susceptibility (especially *TTN* truncating variants) with pregnancy acting as a second hit; accounts for ~60% of pregnancy-related cardiogenic shock.
 
 ## Epidemiology
 - Complicates ~1 in 2,000 births worldwide; highest rates in Haiti (~1/300) and parts of Nigeria (~1/100) [[sources/peripartum-cmp-nejm-2024]] (rating: high)
@@ -46,6 +52,8 @@ PPCM develops predominantly **after delivery** — temporally discordant with he
 - **Progesterone:** Suppresses cardiac carbohydrate oxidation (PDK4 upregulation), promotes cardiac hypertrophy, may have direct negative-inotropic effects — sensitises myocardium to further insults
 - **Relaxin-2:** Vasculoprotective hormone that is paradoxically **suppressed** in PPCM
 
+**Other hormonal signals:** oestrogen, progesterone and FGF-21 fluctuate sharply peripartum and have been proposed as additional contributors to the metabolic and vascular insult. ([[sources/DCM-Lancet-2023]], rating: very high)
+
 **Other proposed mechanisms (limited evidence):** autoimmunity (anti-troponin I antibodies), microchimerism, inflammation, selenium deficiency (mainly parts of Nigeria)
 
 ## Genetics
@@ -55,6 +63,9 @@ PPCM develops predominantly **after delivery** — temporally discordant with he
 - **FLNC** (filamin C) and **DSP** (desmoplakin): associated with ventricular arrhythmias in DCM; gene-specific arrhythmia risk stratification applies to PPCM carriers
 - Rare presentations: **Danon's disease** (LAMP2) and **Duchenne's muscular dystrophy** (DMD) can present first as PPCM
 - Cascade testing of family members is appropriate when a pathogenic variant is identified
+- **In an international sequencing study of 469 women, over 10% carried *TTNtvs***, associated with a lower ejection fraction than other variants — but with **no difference in timing of PPCM presentation, concomitant preeclampsia, or rate of clinical recovery** among truncating variants. The variant predicts the severity of the initial hit, not the trajectory ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
+- **Genetic counselling and testing are recommended for all women with PPCM** by both the 2025 ESC guideline and the cardio-obstetrics literature — yet in a recent study only **11%** were referred for genetic evaluation. This is the largest implementation gap in the disease: a 1-in-7 diagnostic yield attached to a 1-in-9 referral rate
+- The wider DCM gene list applies — *TTN*, *FLNC*, *DSP*, *MYH6*, *MYH7*, *BAG3* — and the finding of a variant reframes PPCM from an obstetric event to a familial cardiomyopathy requiring cascade screening
 
 ## Management
 
@@ -114,6 +125,11 @@ Contraception must be discussed early and before discharge: [[sources/cv-pregnan
 ## Subsequent Pregnancy
 - Recurrence rate 10–50%; recurrent episodes can be worse (including death)
 - Lack of LV recovery before subsequent pregnancy is associated with worse outcomes but is **not** a strong independent predictor
+- **2025 ESC guideline: subsequent pregnancy discouraged when LV dysfunction persists (LVEF <50%) — but risk of recurrent dysfunction, life-threatening arrhythmia and rarely death continues even when EF has recovered ≥50%.** There is no threshold below which the risk is zero ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
+- **Prospective European data (2025) suggest women with LVEF 40–50% may proceed under careful multidisciplinary monitoring** — a more permissive position than the guideline, and one that affects a large group of partially recovered patients
+- **Recovery status dominates outcome.** In a US retrospective cohort of women with PPCM and a subsequent pregnancy (80% African American), non-recovered LVEF was associated with adverse outcomes in **53% versus 20%** and 5-year all-cause mortality **13.3% versus 3.3%** compared with recovered LVEF
+- **Preconception package before a subsequent pregnancy:** baseline echocardiogram, natriuretic peptide level, clinical assessment, and adjustment of medical therapy
+- **Surveillance during a subsequent pregnancy:** echocardiography and natriuretic peptide at the end of the first trimester, end of the second, 1 month before delivery, after delivery before discharge, 1 month postpartum, and at any point symptoms develop
 - Multidisciplinary monitoring during and after subsequent pregnancy is mandatory
 - Counselling must weigh uncertain risks against the patient's reproductive wishes
 
@@ -125,6 +141,8 @@ Contraception must be discussed early and before discharge: [[sources/cv-pregnan
 - **Anticoagulation threshold:** No consensus on EF cutoff at which to initiate prophylactic anticoagulation in PPCM in the absence of intracardiac thrombus [[sources/cv-pregnancy-aha-2020]]
 - **Future pregnancy risk quantification:** Recurrence risk estimated at 20–50% depending on EF recovery; precise estimation not established [[sources/cv-pregnancy-aha-2020]]
 - **Long-term prognosis:** Very limited data beyond 5 years in this young patient population [[sources/peripartum-cmp-nejm-2024]]
+- **"Recovered" has no agreed definition, and every subsequent-pregnancy rule turns on it.** ESC 2025 draws the line at LVEF <50%; prospective European data suggest 40–50% may proceed; the US cohort shows a 2.7-fold adverse outcome rate in non-recovered women. A patient at exactly 50% satisfies all three rules at once, with different advice from each. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
+- **The genetic recommendation and the referral rate are irreconcilable.** Testing all PPCM patients is guideline-endorsed with a >10% yield, and 89% are not referred. Whether this reflects access, cost, clinicians not regarding PPCM as a genetic disease, or patients declining is untested — and until it is, the recommendation is nominal.
 
 ## Connections
 - Related to [[entities/DCM]] — shared genetic spectrum (TTN, FLNC, DSP, LAMP2, DMD); PPCM as DCM triggered by pregnancy hormones
@@ -137,8 +155,12 @@ Contraception must be discussed early and before discharge: [[sources/cv-pregnan
 - Related to [[entities/TTN]] — most common genetic predisposition (~2/3 of genetic PPCM cases)
 - Related to [[entities/FLNC]] — arrhythmia risk in PPCM
 - Related to [[entities/DSP]] — arrhythmia risk in PPCM
+- Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — PPCM as the genetic cardiomyopathy with the most specific pregnancy rules
+- Related to [[concepts/mWHO-Classification]] — any residual dysfunction = mWHO IV
 
 ## Sources
+- [[sources/DCM-Lancet-2023]]
 - [[sources/peripartum-cmp-nejm-2024]]
 - [[sources/cv-pregnancy-aha-2020]]
 - [[sources/cv-pregnancy-esc-2018]]
+- [[sources/cmp-pregnancy-jaccadv-2026]]

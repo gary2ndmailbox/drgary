@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Intracoronary Imaging-Guided PCI"
 tags: [ivus, oct, intracoronary-imaging, pci, coronary-artery-disease, complex-pci, left-main-pci]
-last_updated: 2026-05-16
+last_updated: 2026-11-16
+aliases: ["IVUS PCI", "OCT PCI"]
+summary: "Intracoronary imaging-guided PCI refers to the use of intravascular ultrasound (IVUS) or optical coherence tomography (OCT) during percutaneous coronary intervention to guide stent selection, sizing..."
 ---
 
 # Intracoronary Imaging-Guided PCI
@@ -28,6 +30,15 @@ Intracoronary imaging-guided PCI refers to the use of intravascular ultrasound (
 - **IVUS-CHIP** (NEJM 2026, N=2020): IVUS-guided vs angiography-guided complex high-risk PCI (CHIP) at 37 European centres — TVF 13.9% vs 11.1%; HR 1.25 (P=0.08); not superior. Stent thrombosis lower with IVUS (0.2% vs 1.0%; HR 0.20). Stent-optimisation criteria met in only 48% of IVUS-guided lesions due to high calcification burden. ([[sources/ivus-chip-nejm-2026]], rating: high)
 - **IVUS-OPTIMAL** (NEJM 2026, N=806): IVUS-guided vs angiography-guided PCI specifically for unprotected left main disease at 28 European centres — patient-oriented composite 33.7% vs 30.9%; HR 1.11 (P=0.40); not superior. No difference across any secondary endpoint. Unexpected stroke signal in IVUS arm (3.0% vs 1.0%; HR 3.11; considered possibly chance). ([[sources/ivus-optimal-nejm-2026]], rating: high)
 
+### CCTA-Guided PCI — The P4 Trial
+
+- **P4 compared a CCTA-guided strategy with IVUS-guided PCI in 1,105 patients** with stable coronary syndrome or stabilized NSTE-ACS, a ≥70% epicardial lesion and FFR-CT ≤0.80. ([[sources/CTCA-IVUS-PCI-NEJM-2026]], rating: high)
+- **Target-vessel failure at 12 months was noninferior:** 4.1% with CCTA guidance versus 4.6% with IVUS guidance (risk difference −0.42 percentage points, 95% CI −2.82 to 1.99; P<0.001 for noninferiority; P=0.73 for superiority).
+- **CCTA guidance shortened procedures and reduced resource use:** median procedure duration 46 versus 63 minutes, contrast volume 150 versus 170 mL and radiation exposure 35.6 versus 38.5 Gy·cm².
+- **The strategy shifts planning upstream:** a structured preprocedural package defined lesion preparation, stent size and landing zones, and intraprocedural 3D CT reconstruction was synchronized with angiography; elective intravascular imaging was prohibited except for bailout.
+- **This is not a comparison of CCTA with angiography.** The comparator was IVUS, and the trial excluded left main disease, prior CABG, BMI ≥35, severe renal impairment and inadequate CT image quality.
+- The strategy and its limitations are on [[concepts/CCTA-Guided-PCI]].
+
 ### Guideline Context (Pre-2026 Evidence)
 - **2024 ESC Chronic Coronary Syndromes Guidelines:** Class IA recommendation for intracoronary imaging (IVUS or OCT) for PCI of anatomically complex lesions including left main disease ([[sources/ACS-AHA-2025]], rating: very high)
 - **2025 ACC/AHA ACS Guidelines:** Class I/A for intracoronary imaging in left main or complex lesion PCI ([[sources/ACS-AHA-2025]], rating: very high)
@@ -46,8 +57,10 @@ Intracoronary imaging-guided PCI refers to the use of intravascular ultrasound (
 - **Stent thrombosis vs hard outcomes:** Both ILUMIEN IV and IVUS-CHIP showed lower stent thrombosis with imaging guidance (HR ~0.20 in IVUS-CHIP) despite no primary composite benefit. Whether reduction in stent thrombosis — a severe but rare complication — justifies universal IVUS use is debated.
 - **OPTIMAL stroke signal:** Stroke was 3× higher in the IVUS arm of OPTIMAL (HR 3.11; 3.0% vs 1.0%); this is unexpected, unexplained, and may be a chance finding given low event numbers, but cannot be dismissed without further data. ([[sources/ivus-optimal-nejm-2026]], rating: high)
 - **Who benefits?** Subgroup analyses suggest possible benefit in lower-volume centres or less-experienced operators; routine IVUS may still add value in lower-expertise settings not represented in these trials.
+- **Pre-procedural CT planning versus intraprocedural imaging.** P4 shows that a CCTA-guided strategy can match IVUS-guided PCI for target-vessel failure while shortening the procedure, but it does not show superiority to angiography or establish that CT can replace intravascular imaging for stent optimization. The two strategies answer different questions: CT plans before instrumentation; IVUS and OCT assess the result after it. ([[sources/CTCA-IVUS-PCI-NEJM-2026]], rating: high)
 
 ## Connections
+- Related to [[concepts/CCTA-Guided-PCI]] — pre-procedural CT planning as an alternative strategy
 - Related to [[entities/Left-Main-Coronary-Disease]] — OPTIMAL trial specifically targets LMCA PCI
 - Related to [[entities/Chronic-Coronary-Disease]] — complex PCI management strategy; IVUS-CHIP enrolled predominantly CCS patients
 - Related to [[entities/Acute-Coronary-Syndrome]] — IVUS/OCT also Class I in ACS complex PCI per 2025 AHA guidelines
@@ -56,4 +69,5 @@ Intracoronary imaging-guided PCI refers to the use of intravascular ultrasound (
 ## Sources
 - [[sources/ivus-chip-nejm-2026]]
 - [[sources/ivus-optimal-nejm-2026]]
+- [[sources/CTCA-IVUS-PCI-NEJM-2026]]
 - [[sources/ACS-AHA-2025]]

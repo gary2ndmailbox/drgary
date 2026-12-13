@@ -86,7 +86,7 @@ STEMI, multivessel coronary artery disease, complete revascularization, immediat
 - Supported by Boston Scientific (manufacturer of Synergy stent), though investigators retained full control of design, analysis, and publication
 
 ## Key Concepts Mentioned
-- [[concepts/Multivessel-PCI-STEMI-Timing]] — primary subject: immediate vs staged nonculprit PCI in STEMI
+- [[concepts/Complete-Revascularization]] — primary subject: immediate vs staged nonculprit PCI in STEMI
 - [[concepts/Intracoronary-Imaging-Guided-PCI]] — FFR and intravascular imaging were optional; low uptake in this trial
 
 ## Key Entities Mentioned

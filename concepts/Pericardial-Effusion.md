@@ -3,6 +3,7 @@ dg-publish: true
 title: "Pericardial Effusion and Cardiac Tamponade"
 tags: [pericarditis, pericardial-effusion, cardiac-tamponade, cardiac-imaging, pericardiocentesis]
 last_updated: 2026-05-27
+aliases: ["Pericardial Fluid"]
 ---
 
 # Pericardial Effusion and Cardiac Tamponade
@@ -122,4 +123,4 @@ last_updated: 2026-05-27
 - Related to [[concepts/Cancer-Therapy-Related-CV-Toxicity]] — malignant pericardial effusion
 
 ## Sources
-- [[sources/pericarditis-acc-2025]] — Primary source; 2025 ACC Expert Consensus Statement
+- [[sources/pericarditis-acc-2025]]

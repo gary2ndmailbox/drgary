@@ -6,6 +6,7 @@ tags:
   - inherited-arrhythmias
   - sudden-cardiac-death
   - LQTS
+last_updated: 2026-10-15
 ---
 
 # Andersen-Tawil Syndrome (LQT7)

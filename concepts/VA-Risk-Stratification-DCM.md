@@ -2,7 +2,9 @@
 dg-publish: true
 title: "VA Risk Stratification in Dilated Cardiomyopathy"
 tags: [dilated-cardiomyopathy, ventricular-arrhythmias, ICD, sudden-cardiac-death, risk-stratification]
-last_updated: 2026-05-14
+last_updated: 2026-10-24
+aliases: ["DCM SCD Risk", "DCM Arrhythmia Risk"]
+summary: "Risk stratification for ventricular arrhythmias (VA) and sudden cardiac death (SCD) in non-ischaemic dilated cardiomyopathy (DCM) is the process of identifying which patients are at high enough arrhythmic..."
 ---
 
 # VA Risk Stratification in Dilated Cardiomyopathy
@@ -14,7 +16,7 @@ Risk stratification for ventricular arrhythmias (VA) and sudden cardiac death (S
 
 ### Annual Event Rate and Baseline Risk
 - The crude annual rate of sustained VA (sustained VT, VF, resuscitated SCD, or appropriate ICD discharge) in DCM is **approximately 4.5%** (meta-analysis, 55 studies, 11,451 patients, mean follow-up 3.7 years). ([[sources/VA-DCM-Sammani-2020]], high)
-- This event rate underscores the importance of ICD consideration in this population. ([[sources/VA-DCM-Sammani-2020]], high)
+- This event rate supports ICD evaluation in this population. ([[sources/VA-DCM-Sammani-2020]], high)
 
 ### Pooled Risk Predictors (Meta-Analysis Data)
 Key pooled hazard ratios from the largest VA-specific DCM meta-analysis (Sammani 2020):
@@ -32,6 +34,21 @@ Key pooled hazard ratios from the largest VA-specific DCM meta-analysis (Sammani
 
 ### Non-Significant Predictors
 - Male sex (trend only), NYHA class, family history of DCM, AF, LBBB, QRS duration, LVEF <30% or <35% as categorical thresholds, signal-averaged ECG, standard biomarkers (BNP, ANP, eGFR). ([[sources/VA-DCM-Sammani-2020]], high)
+- **Left ventricular hypertrabeculation — added to this list at 1,160 patients.** In the largest genotyped DCM cohort, hypertrabeculation was present in 30.5% and carried no arrhythmic signal after adjustment (HR 0.93, 95% CI 0.59–1.48); unadjusted it appeared *protective* (HR 0.64) because hypertrabeculated patients had higher LVEF and less LGE. It should not enter any risk model as a variable. ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[concepts/LV-Hypertrabeculation]].
+
+### What Actually Predicts Major Ventricular Arrhythmia in Genotyped DCM
+
+The Circulation 2026 cohort provides a clean, centrally adjudicated hierarchy (median follow-up 5.1 years, 136 MVA events, 11.7%):
+
+| Predictor | Adjusted HR (95% CI) |
+|---|---|
+| Nuclear envelope genotype (*LMNA*, *FLNC* group) | **4.4 (2.0–9.8)** |
+| LGE present | **3.1 (2.1–4.8)** |
+| LVEF, per 1% decrease | **1.03 (1.01–1.05)** |
+| Hypertrabeculation | 0.93 (0.59–1.48) |
+
+- **Genotype now outranks every imaging variable**, and by a wide margin. This is the strongest single argument for including genotype in DCM risk stratification, and it is consistent with the genotype-specific calculators already endorsed by ESC 2023.
+- For advanced heart failure in the same cohort, the predictors were genotype, LGE, NYHA class and LVEF — the same four variables, without hypertrabeculation. ([[sources/trabeculation-dcm-circ-2026]], rating: high)
 
 ### Diastolic Dysfunction as LVEF-Independent Arrhythmic Risk Predictor
 - Grade III diastolic dysfunction (restrictive pattern) confers **HR 3.52 (95% CI 2.00–6.22; P<0.001)** for arrhythmic death or RCA in ischaemic and dilated cardiomyopathy, independent of LVEF. ([[sources/arrhythmia-diastolic-circep-2020]], rating: medium)
@@ -50,6 +67,13 @@ Key pooled hazard ratios from the largest VA-specific DCM meta-analysis (Sammani
 - **ESC CMP 2023:** Genotype-guided ICD considered in PLN, LMNA, FLNC, RBM20, DES, TMEM43 carriers with LVEF >35% and additional risk factors (NSVT, syncope, LGE). ([[sources/esc-cmp-2023]])
 - **Genotype-specific calculators:** LMNA risk-VTA calculator (lmna-risk-vta.fr); PLN p.Arg14del risk calculator endorsed for ICD decisions in respective mutation carriers. ([[sources/esc-cmp-2023]])
 
+### Review Synthesis — ECG, Programmed Stimulation, Imaging and Genetics (Ebert 2019)
+- **ECG-based markers:** in a meta-analysis of risk tools, T-wave alternans (TWA) and fragmented QRS had the highest odds ratios for arrhythmic events, with TWA the most sensitive; all non-autonomic parameters were significantly associated, but sensitivity (28.8–74.2%) and specificity (36.2–78.4%) are too low for individual decisions. ([[sources/vt-dcm-hrs-2018]], rating: high)
+- **Programmed ventricular stimulation (PVS):** pooled sensitivity 28.8%, specificity 87.1%, PPV 29.2% and NPV 86.9% — useful mainly to exclude risk. QRS prolongation during PVS, reflecting progressive activation delay, predicts inducible polymorphic VT/VF and correlates with long interstitial fibrosis strands rather than focal LGE. ([[sources/vt-dcm-hrs-2018]], rating: high)
+- **Imaging:** LGE-CMR detects fibrosis in 40–50% of DCM; midwall LGE identifies elevated SCD risk at LVEF ≥40%, while absence of LGE may identify low risk even at LVEF ≤35%. Patients without LGE can still have polymorphic VT/VF, especially after out-of-hospital cardiac arrest. ([[sources/vt-dcm-hrs-2018]], rating: high)
+- **Syncope:** event rates in DCM with syncope are similar to those with sustained VT, supporting syncope as a high-risk marker. ([[sources/vt-dcm-hrs-2018]], rating: high)
+- **Genetics:** LMNA carriers with LVEF <45%, non-sustained VT, male sex or non-missense variants are at independent risk; DES and FLNC truncating variants are also associated with arrhythmic risk, though the cohorts are small. ([[sources/vt-dcm-hrs-2018]], rating: high)
+
 ### Future Directions
 - A dedicated DCM-VA risk calculator analogous to HCM Risk-SCD and the ARVC risk model is needed.
 - Such a model should incorporate: younger age, hypertension, prior (non-)sustained VA, LVEF (echo), LV dilatation, LGE, genetic mutations (PLN, LMNA, FLNC), and sex.
@@ -61,9 +85,13 @@ Key pooled hazard ratios from the largest VA-specific DCM meta-analysis (Sammani
 - **Quality of evidence is moderate:** Crude (unadjusted) HRs are pooled; confounder adjustment was limited in most primary studies. The true independent contribution of each risk factor remains uncertain. ([[sources/VA-DCM-Sammani-2020]], high)
 - **Competing risks not modelled:** DCM patients face both arrhythmic death and HF-related death/transplantation. Competing risks modelling may change individual risk estimates substantially. ([[sources/VA-DCM-Sammani-2020]], high)
 - **Diastolic grade III as an additional ICD selection criterion (LVEF >35%):** Current multi-parameter frameworks (LGE, genotype, LVEF, NSVT, syncope) do not incorporate diastolic grading. The Pezawas pilot study (n=210) found 41% cumulative AD/RCA risk in LVEF >35% patients with grade III dysfunction — comparable to conventional high-risk cohorts. The data are insufficient for guideline incorporation, and the pre-2016 diastolic grading criteria limit direct translation. Prospective validation in large cohorts using contemporary ASE diastolic grading is needed. ([[sources/arrhythmia-diastolic-circep-2020]], rating: medium)
+- **Every individual non-invasive marker is too weak to decide alone.** T-wave alternans and fragmented QRS top the odds ratios but have sensitivity of 28.8–74.2% and specificity of 36.2–78.4%; programmed stimulation has a positive predictive value of only 29.2%. How to combine them — and whether any combination beats the current multi-factor rule — remains untested in a prospective DCM cohort. ([[sources/vt-dcm-hrs-2018]], rating: high)
+- **The best-powered DCM cohort to date still cannot tell us how to combine its own predictors.** Genotype and LGE are each strong, adjusted hazard ratios are multiplicative in form but not in biology, and no validated combined calculator exists — the gap identified under Future Directions remains open, now with one more variable (nuclear envelope genotype) that clearly belongs in it. ([[sources/trabeculation-dcm-circ-2026]], rating: high)
+- **A negative LGE-CMR does not exclude an arrhythmogenic substrate.** Whole-heart histology shows that diffuse and patchy fibrosis can be invisible to LGE regardless of the sequence used, and patients without LGE still develop polymorphic VT/VF, particularly after cardiac arrest. Whether T1 mapping closes this gap is unproven. ([[sources/vt-dcm-hrs-2018]], rating: high)
 
 ## Connections
 - Related to [[entities/DCM]]
+- Related to [[concepts/LV-Hypertrabeculation]] — the trait that adds nothing to this model
 - Related to [[entities/LMNA]]
 - Related to [[entities/PLN]]
 - Related to [[entities/FLNC]]
@@ -81,3 +109,5 @@ Key pooled hazard ratios from the largest VA-specific DCM meta-analysis (Sammani
 - [[sources/arrhythmia-diastolic-circep-2020]]
 - [[sources/icd-nicm-danish-nejm-2016]]
 - [[sources/icd-hfref-scdheft-nejm-2005]]
+- [[sources/vt-dcm-hrs-2018]]
+- [[sources/trabeculation-dcm-circ-2026]]

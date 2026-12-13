@@ -69,4 +69,4 @@ Athlete's heart is the set of structural and functional cardiac adaptations to s
 - Related to [[concepts/HCM-Risk-SCD]] — differential diagnosis of athlete's heart vs HCM
 
 ## Sources
-- [[sources/vo2max-jphysiol-2008]] — primary source
+- [[sources/vo2max-jphysiol-2008]]

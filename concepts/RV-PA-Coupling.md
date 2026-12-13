@@ -6,7 +6,8 @@ tags:
   - pulmonary-hypertension
   - RV-PA-coupling
   - hemodynamics
-last_updated: 2026-05-17
+last_updated: 2026-10-15
+summary: "RV–PA coupling describes the mechanical match between right ventricular contractility and pulmonary arterial afterload."
 ---
 
 # RV–PA Coupling
@@ -53,23 +54,27 @@ RV–PA coupling describes the mechanical match between right ventricular contra
 - **FK506 (tacrolimus):** Reduces RV fibrosis via BMP signalling activation + immune modulation in preclinical models
 - **Wnt/β-catenin–FOSL inhibition:** Ameliorates RV remodeling through antifibrotic and metabolic programs
 - **Afterload reduction:** Right ventricle has notable recovery capacity when afterload is reduced (lung transplantation, PAH drug escalation)
+- **Pulmonary-artery denervation (PADN) — proposed mechanism, not yet demonstrated:** transcatheter ablation of the pulmonary arterial sympathetic supply is hypothesised to reverse sympathetic-driven pulmonary vasoconstriction and remodelling, reducing RV afterload and thereby RV–PA uncoupling. In PADN-HF-PH (Group 2 PH, n=264), serial echocardiography at 6 months showed improved biventricular function, lower RV pressures and reduced tricuspid regurgitation — but **no follow-up right heart catheterisation was performed**, so neither Ees/Ea nor PVR was re-measured. The coupling benefit is inferred from imaging and natriuretic peptides rather than demonstrated haemodynamically. See [[concepts/Pulmonary-Artery-Denervation]]. ([[sources/padn-hf-ph-nejm-2026]], rating: high)
 
 ## Contradictions / Open Questions
 - **Linear adaptive-to-maladaptive model does not apply universally:** Some patients show maladaptation early in PH without improving despite therapy; others maintain RV adaptation for years with atypical trajectories. Mechanisms governing individual trajectories are poorly understood. ([[sources/rv-failure-aha-2026]], rating: very high)
 - **TAPSE limitations in advanced disease:** TAPSE often decreases during early remodeling but may remain unchanged in advanced stages, complicating RV function assessment and making it less reliable as a coupling surrogate across all disease stages ([[sources/rv-failure-aha-2026]], rating: very high)
 - **ESC/ERS guidelines lack ongoing risk assessment model incorporating advanced RV imaging:** Current guidelines use imaging metrics for initial diagnosis but do not provide a comprehensive multiparametric model for serial risk stratification in PH — a recognised gap that requires large-scale prospective studies ([[sources/rv-failure-aha-2026]], rating: very high)
 - **Sotatercept's long-term RV effects are unclear:** Sotatercept decreases RV mass and improves RVEF, but the long-term consequences of its direct myocardial effects (beyond pulmonary vascular remodeling) require further study ([[sources/rv-failure-aha-2026]], rating: very high)
+- **PADN's coupling benefit is inferred, not measured.** The stated rationale for pulmonary-artery denervation is interruption of sympathetic drive to the pulmonary vasculature with reduced afterload and restored RV–PA coupling — the coupling construct this page is built on. But PADN-HF-PH performed **no follow-up right heart catheterisation**, so Ees/Ea and PVR were never re-measured; the evidence is echocardiographic plus natriuretic peptides. A trial that reduced clinical worsening without demonstrating a change in the mechanism it proposes leaves that mechanism open, and there is a competing explanation — unblinded endpoint assessment — that the design cannot exclude. ([[sources/padn-hf-ph-nejm-2026]], rating: high)
 
 ## Connections
 - Related to [[concepts/Right-Ventricular-Failure]]
-- Related to [[concepts/pulmonary-hypertension]]
+- Related to [[concepts/Pulmonary-Hypertension]]
 - Related to [[entities/CTEPH]]
 - Related to [[entities/Heart-Failure]]
 - Related to [[concepts/PAH-Risk-Stratification]]
-- Related to [[concepts/Right-Heart-Catheterization]]
+- Related to [[concepts/RHC-Haemodynamic-Interpretation]] — conductance-catheter measurement and the pressure–output slope
 - Related to [[concepts/Late-Gadolinium-Enhancement]]
 - Related to [[entities/HFpEF]]
+- Related to [[concepts/Pulmonary-Artery-Denervation]] — the therapy whose proposed mechanism runs through sympathetic-driven uncoupling
 
 ## Sources
-- [[sources/rvfailure-nejm-2023]] (very high)
-- [[sources/rv-failure-aha-2026]] (very high)
+- [[sources/rvfailure-nejm-2023]]
+- [[sources/rv-failure-aha-2026]]
+- [[sources/padn-hf-ph-nejm-2026]]

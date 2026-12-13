@@ -157,11 +157,11 @@ Supraventricular tachycardia; atrioventricular nodal re-entrant tachycardia; atr
 - [[concepts/Inappropriate-Sinus-Tachycardia]] — IST pathophysiology, ivabradine Class IIa, catheter ablation not recommended
 - [[concepts/POTS]] — diagnostic criteria, non-pharmacological first-line, midodrine/beta-blockers/ivabradine
 - [[concepts/Wide-Complex-Tachycardia]] — ECG criteria favouring VT, default VT assumption, procainamide preferred over amiodarone
-- [[concepts/Tachycardia-Induced-Cardiomyopathy]] — definition, mechanisms, diagnosis, Class I ablation and beta-blockers
+- [[concepts/Arrhythmia-Induced-Cardiomyopathy]] — definition, mechanisms, diagnosis, Class I ablation and beta-blockers
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Flutter]] — CTI ablation I/A; ibutilide/dofetilide I for cardioversion; anticoagulation IIa without AF
-- [[entities/Wolff-Parkinson-White-Syndrome]] — SCD risk stratification, EPS-guided ablation, amiodarone contraindicated in pre-excited AF
+- [[concepts/AVRT-Accessory-Pathway]] — Wolff-Parkinson-White syndrome; SCD risk stratification, EPS-guided ablation, amiodarone contraindicated in pre-excited AF
 
 ## Wiki Pages Updated
 - wiki/sources/svt-esc-2019.md — created (this file)

@@ -3,6 +3,8 @@ dg-publish: true
 title: "Mavacamten"
 tags: [cardiomyopathy, pharmacology, HCM, LVOTO, cardiac-myosin-inhibitors]
 last_updated: 2026-11-20
+aliases: ["Camzyos", "Cardiac Myosin Inhibitor"]
+summary: "Mavacamten is a first-in-class cardiac myosin adenosine triphosphatase (ATPase) inhibitor approved for symptomatic obstructive hypertrophic cardiomyopathy (HCM)."
 ---
 
 # Mavacamten

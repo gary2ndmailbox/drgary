@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Atrial Septal Defect"
 tags: [atrial-septal-defect, adult-congenital-heart-disease, congenital-heart-disease, pulmonary-arterial-hypertension, arrhythmia-management]
-last_updated: 2026-05-28
+last_updated: 2026-10-29
+aliases: ["ASD"]
+summary: "Atrial septal defect (ASD) is a direct communication between the left and right atria, resulting in a left-to-right shunt whose magnitude depends on defect size and relative ventricular compliance."
 ---
 
 # Atrial Septal Defect
@@ -24,6 +26,8 @@ Atrial septal defect (ASD) is a direct communication between the left and right 
 - **Coronary sinus defect (rarest):** Unroofing between coronary sinus and left atrium; strongly associated with persistent left SVC (Raghib syndrome) ([[sources/asd-ehj-2022]] — high)
 - **Common atrium (very rare):** Absent septum primum + septum secundum + AV canal septum; often associated with heterotaxy syndrome ([[sources/asd-lancet-2014]] — high)
 - Distinguished from PFO: PFO is not a true deficiency of atrial septal tissue (tunnel communication); complete anatomical closure occurs in 70–75% of adults; does not require closure for ASD indications ([[sources/asd-ehj-2022]] — high; [[sources/asd-lancet-2014]] — high)
+- **The distinction is not academic — the two lesions have different closure indications and different evidence.** An ASD is closed for shunt-related right-heart volume loading; a PFO is closed for secondary prevention of paradoxical stroke after a cryptogenic event, and only in a selected population. A PFO that is small and not shunting needs no closure at all; an ASD of any size that produces right ventricular enlargement does. ([[sources/pfo-eso-2024]], rating: very high) See [[concepts/Patent-Foramen-Ovale]].
+- **Atrial septal aneurysm is a PFO-associated finding, not an ASD feature** — defined as ≥10 mm excursion of the septum primum from the plane of the atrial septum, and one of the two anatomical criteria that identify PFO patients with the largest treatment effect from closure. ([[sources/pfo-jama-2025]], rating: high)
 
 ### Genetics and Aetiology
 - Most sporadic; genetic syndromes: Down (~80%), Holt-Oram (66% have ASD), Ellis van Creveld (~60%), Noonan (~20%) ([[sources/asd-ehj-2022]] — high; [[sources/asd-lancet-2014]] — high)
@@ -132,6 +136,7 @@ Atrial septal defect (ASD) is a direct communication between the left and right 
 - Closure before age 40 may offer some AF protection; persistent AF unlikely to benefit; paroxysmal AF may improve at lower ages ([[sources/asd-ehj-2022]] — high)
 - **Key management principle — PVI before ASD closure when symptomatic AF present** (freedom from post-closure AF 79% vs 37%); closing ASD first increases complexity of trans-septal access ([[sources/asd-ehj-2022]] — high)
 - **PVI-first criteria** (Okayama University protocol): age <75 years + symptomatic paroxysmal or persistent AF + LA dimension <50 mm; ASD closure scheduled when sinus rhythm persists >3 months after ablation ([[sources/asd-closure-jc-2015]] — high)
+- **Ablation after percutaneous closure is feasible when the sequence is reversed.** Pooled analysis of three single-arm series (64 patients, follow-up 6–22 months): transseptal puncture succeeded in **100%**, with **18.75% puncturing through the device** and the remainder through native septum, all but one under fluoroscopic plus intracardiac echocardiographic guidance. Freedom from AF was 77.7% (95% CI 65.7–86.3), with **no device dislodgement, no residual shunt and no device deformation**. Puncture through the device lengthened total procedure time (237.3 versus 180 min, P=0.004) without changing recurrence (23.07% versus 16.66%; RR 1.18, 0.35–4.00), and was associated with a **4.7% inadvertent epicardial puncture rate** even in high-volume centres. Pooled observation supports safety at least 6 months after implantation, but this is 64 patients across three uncontrolled series and does not overturn the case for ablating before closure where ablation is already planned. ([[sources/af-ablation-asd-device-jce-2020]] — medium)
 - **Permanent AF**: NOT a contraindication to ASD closure; closure resolves L→R shunt and improves symptoms; strict anticoagulation required indefinitely post-closure ([[sources/asd-closure-jc-2015]] — high)
 - Sinus node dysfunction: more prevalent in superior sinus venosus defects ([[sources/asd-ehj-2022]] — high)
 - AV block: more frequent in primum ASDs (inferiorly displaced AV conduction system) ([[sources/asd-ehj-2022]] — high)
@@ -179,6 +184,7 @@ Atrial septal defect (ASD) is a direct communication between the left and right 
 - ASD + PAH: pregnancy risks prohibitive; effective contraception essential ([[sources/asd-ehj-2022]] — high)
 
 ## Contradictions / Open Questions
+- **ASD and PFO closure share a procedure but not an evidence base.** Device closure of a secundum ASD is justified by haemodynamic load and has decades of follow-up; device closure of a PFO is justified by a ~2% absolute reduction in recurrent stroke at two years and has no data beyond five. Both use double-disc occluders, both cause device-related atrial fibrillation, and the two populations are frequently conflated in referral — a patient sent for "ASD/PFO closure" may have either indication, and only one of them is supported by the numbers in their chart. ([[sources/pfo-eso-2024]], rating: very high)
 - **PVR threshold for ASD closure — 5 WU vs 8 WU**: Brida et al. EHJ 2022 cites PVR ≥5 WU as contraindication to closure (per ESC 2020 guidelines); Geva et al. Lancet 2014 cites PVR >8 WU as generally precluding closure (per ACC/AHA 2008 and ESC 2010). The 5 WU threshold represents the more recent and current standard. Clinically significant: a patient with PVR 6–7 WU would be refused closure under ESC 2020 but potentially acceptable under older guidelines. ([[sources/asd-ehj-2022]] — high; [[sources/asd-lancet-2014]] — high)
 - **ASD closure and AF — short-term benefit but long-term attenuation**: Geva 2014 Lancet meta-analysis (26 studies, 1841 surgical + 945 transcatheter) shows OR 0.66 reduction in arrhythmias short-term, but **beneficial effect lost at ≥5 years follow-up**. Brida 2022 EHJ meta-analysis (25 studies) shows percutaneous closure NOT associated with arrhythmia reduction overall. Both support that ASD closure is not an indication for closure based on AF alone. ([[sources/asd-ehj-2022]] — high; [[sources/asd-lancet-2014]] — high)
 - **Treat-and-repair strategy in ASD-PAH**: Long-term benefit of PAH pharmacotherapy followed by closure (treat-and-repair) is unproven. Evidence for benefit is limited and quality is low. ([[sources/asd-ehj-2022]] — high)
@@ -195,16 +201,21 @@ Atrial septal defect (ASD) is a direct communication between the left and right 
 - **BMPR2 variants in ASD-associated PAH — limited data**: BMPR2 is established in IPAH/HPAH, but evidence for its role in ASD-associated PAH specifically is described as "limited" with no quantification. Genetic testing is not part of current ASD-PAH evaluation protocols. ([[sources/asd-japc-2025]] — medium)
 
 ## Connections
+- Related to [[concepts/Patent-Foramen-Ovale]] — PFO is the structural differential, and shares the device but not the evidence
 - Related to [[concepts/ACHD-AP-Classification]] — secundum ASD classified as Anatomic Class I (Simple)
 - Related to [[concepts/Pulmonary-Hypertension]] — ASD-PAH is Group 1 pre-capillary PAH; PVR thresholds guide closure decisions
 - Related to [[concepts/PAH-Risk-Stratification]] — risk stratification determines pharmacotherapy intensity
 - Related to [[entities/Atrial-Fibrillation]] — AF most common arrhythmia; pre-closure ablation strategy critical
+- Related to [[concepts/Catheter-Ablation-AF]] — transseptal access through or around the closure device when AF ablation follows implantation
 - Related to [[concepts/SVT-Management]] — AF management principles apply
 - Related to [[concepts/Intracardiac-Shunts]] — Qp:Qs measurement methods and limitations
 
 ## Sources
-- [[sources/asd-ehj-2022]] — primary source (2022 EHJ state-of-the-art review)
-- [[sources/asd-lancet-2014]] — foundational Lancet Seminar (natural history, spontaneous closure, surgical survival, device complication data)
-- [[sources/asd-closure-jc-2015]] — technical review (cardiac erosion mechanism, difficult ASD closure techniques, elderly PCWP protocol, AF management strategy)
-- [[sources/shunt-nature-sr-2020]] — paediatric Qp/Qs estimation; COstatus ultrasound dilution method-comparison study
-- [[sources/asd-japc-2025]] — brief communication; Qp:Qs limitations (absolute vs relative flow); exercise-induced shunt dynamics; post-closure PAH risk factors
+- [[sources/asd-ehj-2022]]
+- [[sources/pfo-jama-2025]]
+- [[sources/pfo-eso-2024]]
+- [[sources/asd-lancet-2014]]
+- [[sources/asd-closure-jc-2015]]
+- [[sources/shunt-nature-sr-2020]]
+- [[sources/asd-japc-2025]]
+- [[sources/af-ablation-asd-device-jce-2020]]

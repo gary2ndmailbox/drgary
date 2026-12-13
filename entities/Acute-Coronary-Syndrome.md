@@ -1,175 +1,205 @@
 ---
 dg-publish: true
 title: "Acute Coronary Syndrome"
-tags: [acute-coronary-syndrome, STEMI, NSTE-ACS, coronary-artery-disease, antiplatelet-therapy, revascularization, guidelines]
-last_updated: 2026-05-18
+tags: [acute-coronary-syndrome, stemi, nstemi, myocardial-infarction, universal-definition, occlusion-MI, ECG-diagnosis, ICD-11, troponin]
+last_updated: 2026-12-09
+aliases: ["ACS", "STEMI", "NSTEMI", "Heart Attack", "Myocardial Infarction", "OMI"]
+summary: "Clinical spectrum of acute myocardial ischemia (UA, NSTEMI, STEMI) and 2026 Fifth Universal Definition of MI (primary, secondary, procedure-related), alongside the rival OMI/NOMI ECG paradigm."
 ---
 
-# Acute Coronary Syndrome (ACS)
+# Acute Coronary Syndrome
 
-## Details of the Concept
-Acute coronary syndromes (ACS) encompass a clinical spectrum of myocardial ischemia caused by disruption (rupture or erosion) of unstable coronary artery atherosclerotic plaque with associated partial or complete coronary thrombosis. This results in reduced myocardial blood flow and ischemia. ACS includes unstable angina (UA), non–ST-segment elevation myocardial infarction (NSTEMI), and ST-segment elevation myocardial infarction (STEMI). In the US, approximately 805,000 AMIs occur annually (605,000 first events; 200,000 recurrent). The total annual economic burden is approximately $84.9 billion.
+**Contents.** [[#Details]] · [[#Key Facts]] · [[#5th Universal Definition Summary Table]] · [[#The Rival Framework — OMI and NOMI]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
 
----
+**Detailed pages.**
+
+| Detailed page | Covers |
+|---|---|
+| [[concepts/ACS-Management]] | First medical contact, reperfusion timelines, antithrombotics, and secondary prevention |
+| [[concepts/DAPT-Strategies]] | P2Y12 selection, short DAPT, de-escalation, and bleeding-ischemia tradeoffs |
+| [[concepts/Complete-Revascularization]] | Multivessel PCI in STEMI/NSTEMI, lesion selection (FFR/AIR-STEMI), and timing |
+| [[concepts/Beta-Blocker-Post-MI]] | Contemporary post-MI beta-blocker evidence with preserved LVEF (REDUCE-AMI, REBOOT) |
+| [[concepts/MINOCA]] | Working diagnosis of MI with nonobstructive coronary arteries and CMR workup |
+| [[concepts/NSTEMI-Elderly-Invasive-Strategy]] | Routine invasive vs conservative management in older NSTEMI patients |
+| [[concepts/Hyperacute-T-waves]] | HATW score and subtle occlusion ECG recognition |
+| [[concepts/Sgarbossa-Criteria]] | Modified Sgarbossa criteria for OMI in LBBB and ventricular paced rhythms |
+
+## Details
+
+Acute coronary syndromes (ACS) encompass the clinical spectrum of myocardial ischaemia caused by disruption — rupture or erosion — of an unstable coronary atherosclerotic plaque with associated partial or complete coronary thrombosis, producing reduced myocardial blood flow. The spectrum comprises unstable angina (transient ischaemia without myonecrosis), NSTEMI (subendocardial ischaemia, partially occluded artery, elevated troponin) and STEMI (transmural ischaemia, usually completely occluded artery, ST-elevation with elevated troponin). In the US approximately 805,000 AMIs occur annually — 605,000 first events and 200,000 recurrent — at an annual economic burden of approximately $84.9 billion. ([[sources/ACS-AHA-2025]], rating: very high)
+
+ACS is the **clinical presentation**; myocardial infarction is the **pathological event**. The two do not map one-to-one in either direction. Unstable angina is an ACS that is not an MI, and MI after non-cardiac surgery, in sepsis, or as a complication of a cardiac procedure is an MI that is not an ACS. This page therefore covers ACS proper and, because the 2026 classification spans them, the three settings in which MI arises outside it — secondary, procedure-related, and after sudden death. Management from first medical contact to discharge is on [[concepts/ACS-Management]].
+
+MI is diagnosed only where **acute myocardial injury** coexists with a clinical, ECG or imaging picture proving the cell death was ischaemic; no single criterion suffices. ([[sources/5thMI-AHA-2026]], rating: very high)
 
 ## Key Facts
 
-### Definition and Classification
-- Three related clinical conditions along a continuum of severity: (1) Unstable angina — transient ischemia without significant myonecrosis (troponin normal); (2) NSTEMI — subendocardial ischemia, partially occluded artery, elevated troponin; (3) STEMI — transmural ischemia, usually completely occluded artery, ST-elevation on ECG with elevated troponin. ([[sources/ACS-AHA-2025]], rating: very high)
-- **Universal MI Definition Types:** Type 1 (atherothrombotic, plaque disruption) — focus of this guideline; Type 2 (supply/demand imbalance); Types 3–5 (procedure-related or cardiac death). ([[sources/ACS-AHA-2025]], rating: very high)
-- STEMI ECG criteria: ST-elevation ≥1 mm in ≥2 anatomically contiguous leads (J-point); ≥2 mm in men ≥40 y, ≥2.5 mm in men <40 y, ≥1.5 mm in women in V2–V3. ([[sources/ACS-AHA-2025]], rating: very high)
+### 5th Universal definition of MI, OMI vs Not OMI. 
+The Fifth Universal Definition (2026) classifies MI by pathophysiology and clinical setting — primary, secondary, procedure-related — replacing the numerical type 1–5 system that had organised diagnosis since 2007. A second framework, developed in the occlusion-MI literature, argues that MI should instead be split by whether the culprit artery is occluded (OMI) or not (NOMI), abandoning the ECG-based STEMI/NSTEMI axis entirely. The Fifth Universal Definition retains that axis and gives it distinct ICD-11 codes, so both proposals coexist with no stated resolution. The taxonomy is presented below first, then the retained ECG axis, then the rival framework.
 
-### OMI/NOMI Paradigm — Challenging the STEMI/NSTEMI Model
-- An emerging paradigm proposes replacing STEMI/NSTEMI with **Occlusion MI (OMI) vs Non-Occlusion MI (NOMI)**, stratifying by underlying pathophysiology (persistent complete occlusion = OMI) rather than ECG morphology (STE present/absent). ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- STEMI criteria have only **43% sensitivity** for acute coronary occlusion by meta-analysis; **38% of total LAD occlusions (TIMI-0 flow)** never meet STEMI criteria on any serial pre-angiography ECG. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- Among NSTEMI patients, **25–34% have TIMI-0/1 flow** at angiography; this subgroup has nearly twice the mortality of NSTEMI with TIMI ≥2. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- OMI ECG features beyond STE that identify occlusion (in decreasing prevalence in subtle LAD OMI): subtle STE <1mm (85%), hyperacute T-waves (85%), pathologic Q-waves (70%), reciprocal STD (50%), terminal QRS distortion (20%). See [[concepts/OMI-NOMI-Paradigm]] and [[concepts/Hyperacute-T-waves]].
-- Expert ECG interpretation and the PMCardio Queen of Hearts AI model both achieved **100% sensitivity on the first ECG** for all total LAD occlusions, compared to 62% for STEMI criteria (P<0.0001). ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- Patients with LAD occlusion not meeting STEMI criteria had **median door-to-balloon time 97 vs 40 min** (P<0.001) with equivalent infarct size, demonstrating that STEMI criteria failure translates directly into treatment delays without reducing infarct burden. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+### 5th Universal Definition Summary Table
+
+| MI Category (2026 5th UDMI) | Replaces (4th UDMI) | Confirmation Criteria | Key Diagnostic Nuance |
+|---|---|---|---|
+| **Primary MI** | Type 1 + non-atherosclerotic coronary causes + >30d stent/graft failure | Acute myocardial injury + ischemia + angiographic acute coronary pathology (atherothrombosis, SCAD, embolism, vasospasm, >30d ISR/stent thrombosis/graft failure) OR new ischemic RWMA/viability loss | Incorporates SCAD (0.1–4%), vasospasm (1–20%), embolism (0.2–13%), and late (>30d) stent/graft failure |
+| **Secondary MI** | Type 2 | Acute injury + acute supply–demand mismatch trigger (commonest: tachyarrhythmia) + **obstructive CAD (≥70%, or ≥50% flow-limiting) WITHOUT acute plaque pathology** OR new ischemic RWMA/viability loss | 1 in 20 prior type-2 MI had atherothrombosis on systematic angiography (reclassified as Primary MI) |
+| **Procedure-Related MI** | Types 4a, 4b, 4c, 5 (within 30 days) | **30-day window** (was 48 h): angiographic complication + territory-matched RWMA/viability loss, new Q waves, or unexplained deterioration | Old diagnostic 5×/10× biomarker cutoffs abolished; >5× (PCI at 6h) or >35× (CABG at 24h) now only trigger imaging |
+| **MI After Sudden Death** | Type 3 (removed) | Classified clinically or at autopsy/post-mortem CMR+biopsy (>95% sens/spec); no ECG/autopsy → unspecified MI (BA41.Z) | Favors primary MI if age >40, prior CAD, chest pain, or VF without cardiomyopathy/channelopathy |
+
+([[sources/5thMI-AHA-2026]], rating: very high)
+
+### Definition and Clinical Spectrum
+
+- Three related conditions along a continuum of severity: unstable angina — transient ischaemia without significant myonecrosis, troponin normal; NSTEMI — subendocardial ischaemia, partially occluded artery, troponin elevated; STEMI — transmural ischaemia, usually completely occluded artery, ST-elevation with elevated troponin. ([[sources/ACS-AHA-2025]], rating: very high)
+- **STEMI ECG criteria:** ST-elevation ≥1 mm at the J-point in ≥2 anatomically contiguous leads; ≥2 mm in men ≥40 years, ≥2.5 mm in men <40 years, and ≥1.5 mm in women in leads V2–V3. ([[sources/ACS-AHA-2025]], rating: very high)
+- **These criteria are the contested object of the rest of this page.** They define STEMI, gate emergent reperfusion, and — the OMI literature argues — miss a substantial fraction of occlusions. See `### The Rival Framework — OMI and NOMI` below.
 
 ### Epidemiology and Disparities
-- Incidence of MI higher in Black males vs non-Hispanic White males — multifactorial (higher CAD risk factors, less guideline-directed medications, socioeconomic factors). ([[sources/ACS-AHA-2025]], rating: very high)
-- Women present with ACS ~10 years later than men, with greater CVD risk factor burden; more likely to present with non-chest pain symptoms; less likely to receive guideline-directed medical therapy and revascularization. ([[sources/ACS-AHA-2025]], rating: very high)
 
-### Prehospital Assessment
-- 12-lead ECG acquisition and interpretation within 10 minutes of FMC — Class I/B-NR. ([[sources/ACS-AHA-2025]], rating: very high)
-- STEMI: direct EMS transport to PCI-capable hospital; FMC-to-device goal ≤90 min (acceptable ≤120 min if ≤90 min not achievable). ([[sources/ACS-AHA-2025]], rating: very high)
-- Prehospital cath lab activation and advance notification significantly reduce reperfusion time and short/long-term mortality. ([[sources/ACS-AHA-2025]], rating: very high)
+- Incidence of MI is higher in Black males than in non-Hispanic White males — multifactorial, reflecting higher CAD risk factor burden, less guideline-directed medication use and socioeconomic factors. ([[sources/ACS-AHA-2025]], rating: very high)
+- Women present with ACS approximately **10 years later than men**, with a greater CVD risk factor burden; they are more likely to present without chest pain, and less likely to receive guideline-directed medical therapy and revascularisation. ([[sources/ACS-AHA-2025]], rating: very high)
 
-### Diagnosis
-- **hs-cTn preferred** over conventional cTn; serial sampling at 0 and 1–2 h (hs-cTn) or 0 and 3–6 h (conventional); rising/falling pattern + ≥1 value >99th percentile = AMI. ([[sources/ACS-AHA-2025]], rating: very high)
-- Evidence-based clinical decision pathways (CDPs) incorporating delta hs-cTn achieve NPV >99.5% and reduce unnecessary testing in 21–43% of patients. ([[sources/ACS-AHA-2025]], rating: very high)
-- **Risk scores:** GRACE 2.0 (superior to physician assessment for predicting death/MI in STEMI/NSTE-ACS) and TIMI Risk Score are validated tools for risk stratification and guiding invasive strategy timing. ([[sources/ACS-AHA-2025]], rating: very high)
+### Myocardial Injury — Acute and Chronic
 
-### Standard Medical Therapies
-- **Aspirin:** Loading dose 162–325 mg → maintenance 75–100 mg daily — Class I/A. Non-enteric coated, chewed for faster onset. ([[sources/ACS-AHA-2025]], rating: very high)
-- **P2Y12 inhibitors:** Ticagrelor (180 mg load → 90 mg BID) or prasugrel (60 mg load → 10 mg daily) preferred over clopidogrel for PCI — Class I/B-R. Clopidogrel (300–600 mg load → 75 mg daily) is appropriate alternative (Class I). ([[sources/ACS-AHA-2025]], rating: very high)
-  - Prasugrel contraindicated with prior stroke/TIA (Class III: Harm)
-  - Ticagrelor: 10–15% transient dyspnoea; always use with aspirin ≤100 mg daily
-- **Anticoagulation:** UFH standard; bivalirudin COR 1 for STEMI-PCI (BRIGHT-4: post-PCI full-dose infusion 2–4 h reduces death + bleeding vs UFH); fondaparinux must NOT be used alone to support PCI (catheter thrombosis). ([[sources/ACS-AHA-2025]], rating: very high)
-- **Lipid management:** High-intensity statin — Class I/A; add nonstatin agent (ezetimibe, PCSK9 inhibitor, inclisiran, bempedoic acid) if LDL-C ≥70 mg/dL on maximal statin — Class I/A; reasonable if LDL-C 55–69 mg/dL — Class IIa. ([[sources/ACS-AHA-2025]], rating: very high)
-- **Supplemental oxygen:** Only if SpO₂ <90%; routine oxygen in SpO₂ ≥90% NOT recommended — Class III: No Benefit/A (DETO2X-AMI, AVOID trials). ([[sources/ACS-AHA-2025]], rating: very high)
+- **Acute myocardial injury:** a rise and/or fall in cardiac troponin I or T with at least one value above the **sex-specific** 99th percentile upper reference limit. Tachyarrhythmia, but also sepsis, pulmonary embolism, myocarditis and cardiotoxic therapy raise troponin without infarction. ([[sources/5thMI-AHA-2026]], rating: very high)
+- **Non-ischaemic mechanisms** are grouped as inflammation, haemodynamic stress, physiological stress, catecholamine stress, toxicity and trauma; several often coexist in one patient. Troponin elevation does not always mean necrosis — Takotsubo and myocarditis can recover fully.
+- **Chronic myocardial injury:** two or more values above the sex-specific 99th percentile while testing in a **stable** clinical setting, confirmed by identifying a condition associated with cardiac remodelling and excluded where analytical interference or reduced clearance explains it. It is **up to five times more frequent with cTnT than with cTnI**. ([[sources/5thMI-AHA-2026]])
+- **A change of less than 20%** between measurements suggests chronic rather than progressive injury, though the consensus concedes this threshold "is simply based on the analytical imprecision of cardiac troponin assays."
 
-### Reperfusion for STEMI
-- **PPCI preferred** over fibrinolysis; radial approach preferred over femoral — reduces bleeding (51% RRR), vascular complications (62%), all-cause death (24%). ([[sources/ACS-AHA-2025]], rating: very high)
-- FMC-to-device ≤90 min system goal; each 30-minute delay → 7.5% relative increase in 1-year mortality. ([[sources/ACS-AHA-2025]], rating: very high)
-- Fibrinolysis if PCI not available within time window → transfer to PCI centre for angiography within 3–24 h post-fibrinolysis. ([[sources/ACS-AHA-2025]], rating: very high)
+### Primary Myocardial Infarction
 
-### NSTE-ACS Invasive Strategy
-- Intermediate/high-risk: routine invasive approach with intent to revascularize during hospitalization — Class I/A (18% reduction in death/MI, 25% reduction in MI vs selective invasive, collaborative meta-analysis). ([[sources/ACS-AHA-2025]], rating: very high)
-- Immediate invasive (<2 h): refractory angina, hemodynamic/electrical instability — Class I/C-LD. ([[sources/ACS-AHA-2025]], rating: very high)
-- Low-risk: routine or selective invasive approach + noninvasive testing (stress test or CCTA) before discharge — Class I/A. ([[sources/ACS-AHA-2025]], rating: very high)
-- Comatose, stable, no ST-elevation after cardiac arrest: immediate angiography NOT recommended — Class III: No Benefit/A (6 contemporary RCTs). ([[sources/ACS-AHA-2025]], rating: very high)
-- **Elderly NSTEMI (≥75 years) — SENIOR-RITA (NEJM 2024; n=1,518; mean age 82; 32% frail; median 4.1 years):** Invasive strategy (angiography ± revascularisation) vs conservative strategy — **primary composite (CV death or nonfatal MI) neutral** (25.6% vs 26.3%; HR 0.94; P=0.53); nonfatal MI reduced (HR 0.75; P<0.05) but offset by numerically more CV deaths (HR 1.11); early benefit at 1 year (12.8% vs 16.8%) erodes by 5 years (35.4% vs 34.8%); radial access 89.3%; procedural complications <1%; subsequent revascularisation dramatically reduced (3.9% vs 13.7%). See [[concepts/NSTEMI-Elderly-Invasive-Strategy]] for full synthesis including After Eighty, Kotanidis meta-analysis, and clinical interpretation. ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
+- **Likely:** acute myocardial injury plus at least one of symptoms consistent with acute ischaemia, new or presumed-new ischaemic ECG changes, or development of pathological Q waves.
+- **Confirmed** by at least one imaging feature: an acute coronary pathology — atherothrombosis, SCAD, vasospasm, embolism, **or restenosis, stent thrombosis or graft failure more than 30 days from revascularisation** — or a new/presumed-new regional wall motion abnormality and/or absence of viable myocardium in an ischaemic pattern. ([[sources/5thMI-AHA-2026]], rating: very high)
+- **What moved in:** non-atherosclerotic coronary pathology and late stent or graft failure were previously filed as type 2 or types 4/5 and are now primary MI. Reported angiographic frequencies: SCAD **0.1%–4.0%**, coronary embolism **0.2%–13%**, epicardial vasospasm **1%–20%**, in-stent restenosis **1.0%–6.5%**, stent thrombosis **0.6%–0.8%**.
+- **SCAD should be suspected in women under 50** and in pregnancy or the post-partum period. See [[concepts/Coronary-Vasospasm]] and [[concepts/MINOCA]].
+- **MINOCA** is a **working** diagnosis rather than a diagnosis of exclusion: MI is confirmed in only **22%–27%** of patients on cardiac MRI. The AHA 2019 statement framed it as an ischaemic diagnosis with atherosclerotic plaque disruption among its causes; the 2026 definition supersedes that for nomenclature by redefining MINOCA as myocardial *injury* with non-obstructive coronary arteries. See [[concepts/MINOCA]]. ([[sources/5thMI-AHA-2026]], rating: very high; [[sources/minoca-aha-2019]])
+- Where angiography and imaging are unavailable, the diagnosis may rest on biomarkers plus ECG plus clinical criteria, coded as aetiology-unknown (BA41.09/BA41.19).
 
-### Multivessel CAD
-- **Complete revascularization in STEMI:** Recommended — Class I/A; single-procedure multivessel PCI may be preferred over staged — Class IIb/B-R (BIOVASC, MULTISTARS AMI). ([[sources/ACS-AHA-2025]], rating: very high)
-- **MULTISTARS AMI (NEJM 2023):** 840 hemodynamically stable STEMI patients with multivessel CAD; immediate multivessel PCI superior to staged PCI at 1 year (8.5% vs 16.3%; RR 0.52; P<0.001 for both noninferiority and superiority); benefit driven by fewer nonfatal MIs (2.0% vs 5.3%) and unplanned revascularizations (4.1% vs 9.3%) in the first 45 days; death, stroke, and HF hospitalization were similar; does not apply to cardiogenic shock, left main CAD, or CTO. See [[concepts/Multivessel-PCI-STEMI-Timing]]. ([[sources/complete-pci-multistars-ami-nejm-2023]], rating: high)
-- **STEMI + cardiogenic shock:** Culprit-only PCI; routine non-culprit PCI NOT recommended — Class III: Harm/B-R (CULPRIT-SHOCK: higher 30-day death/renal failure with multivessel PCI). ([[sources/ACS-AHA-2025]], rating: very high)
-- **NSTE-ACS + multivessel disease:** Complete revascularization — Class I/B-R (FIRE trial in elderly; BIOVASC); CABG preferred for complex left main/LAD disease, diabetes with multivessel LAD involvement. ([[sources/ACS-AHA-2025]], rating: very high)
+### Secondary Myocardial Infarction
 
-### Cardiogenic Shock
-- Emergency culprit vessel revascularization (PCI or CABG) regardless of time from onset — Class I/B-R. ([[sources/ACS-AHA-2025]], rating: very high)
-- **Microaxial flow pump (Impella):** Class IIa/B-R for selected STEMI + severe/refractory cardiogenic shock — DanGer-SHOCK (26% mortality reduction at 180 days, HR 0.74, NNT=8); selection: SCAI Stage C/D/E, noncomatose, LVEF <45%, adequate peripheral vasculature. ([[sources/ACS-AHA-2025]], rating: very high)
-- **IABP + VA-ECMO:** Routine use NOT recommended — Class III: No Benefit/B-R (IABP-SHOCK II; ECLS-SHOCK; ECMO-CS). ([[sources/ACS-AHA-2025]], rating: very high)
-- See also [[entities/Heart-Failure]] for detailed cardiogenic shock hemodynamics. ([[sources/ACS-AHA-2025]], rating: very high)
+- **Considered** with acute myocardial injury, an alternative acute condition causing supply–demand mismatch, and at least one of symptoms, new ischaemic ECG changes or pathological Q waves; **likely** with known CAD or a clinical suspicion proportionate to the extent of ECG change or troponin elevation.
+- **Confirmed** by either **obstructive CAD — ≥70% stenosis in an epicardial vessel, or ≥50% stenosis that is flow-limiting on physiological assessment — WITHOUT an acute coronary pathology**, or a new/presumed-new regional wall motion abnormality or absence of viable myocardium in an ischaemic pattern. ([[sources/5thMI-AHA-2026]], rating: very high)
+- **The commonest trigger is tachyarrhythmia**, but triggers frequently coexist, so no universal threshold can be set for any of them.
+- **If imaging reveals an acute coronary pathology, the event is reclassified as primary MI.** In a prospective cohort of prior type-2 MI patients undergoing systematic angiography, **1 in 20 had atherothrombosis**.
+- Symptoms are less reliable (fewer report chest pain), ECG changes are more often global, and troponin cannot distinguish ischaemic from non-ischaemic cause.
 
-### Post-ACS Complications
-- **Mechanical complications** (VSR, papillary muscle rupture, free wall rupture): manage at surgical centre; MCS as bridge to surgery; definitive surgical repair preferred; percutaneous options for prohibitive surgical risk. ([[sources/ACS-AHA-2025]], rating: very high)
-- **ICD:** LVEF ≤40% at ≥40 days post-MI + ≥90 days post-revascularization — Class I/A; clinically relevant VA >48 h within 40 days — Class IIa/C-EO; wearable cardioverter-defibrillator (VEST trial) — Class IIb/B-R (missed primary endpoint). ([[sources/ACS-AHA-2025]], rating: very high)
-- **Post-MI pericarditis:** High-dose aspirin + colchicine; glucocorticoids potentially harmful (impaired myocardial healing). ([[sources/ACS-AHA-2025]], rating: very high)
-- **LV thrombus:** Anticoagulation 3 months; DOACs non-inferior to VKA; highest risk with anterior STEMI + LVEF <30%. ([[sources/ACS-AHA-2025]], rating: very high)
+### Procedure-Related Myocardial Infarction
 
-### Long-Term Secondary Prevention (Discharge)
-- **DAPT default:** Aspirin + oral P2Y12 inhibitor ≥12 months in patients not at high bleeding risk — Class I/A. See [[concepts/DAPT-Strategies]] for de-escalation strategies. ([[sources/ACS-AHA-2025]], rating: very high)
-- **ACS + oral anticoagulant:** Aspirin discontinuation 1–4 weeks post-PCI + P2Y12 (preferably clopidogrel) + OAC to reduce bleeding — Class I/B-R. See [[entities/Atrial-Fibrillation]] for triple therapy strategy. ([[sources/ACS-AHA-2025]], rating: very high)
-- **Lipid reassessment:** Fasting lipid panel 4–8 weeks after LLT initiation/adjustment — Class I/C-LD. ([[sources/ACS-AHA-2025]], rating: very high)
-- **Colchicine 0.5 mg daily:** Class IIb/B-R — COLCOT (23% composite MACE reduction at 22 months); noncardiovascular death signal under surveillance. ([[sources/ACS-AHA-2025]], rating: very high)
-  - **CLEAR (NEJM 2025; n=7,062; 95% STEMI; median 3 years; 649 events):** Colchicine 0.5 mg/day vs placebo — **no benefit** (HR 0.99; 95% CI 0.85–1.16; P=0.93); CRP confirmed reduced by 1.28 mg/L (biological effect proven); diarrhea increased (10.2% vs 6.6%); no excess serious infections. This is the largest acute-MI colchicine RCT and directly contradicts COLCOT. Both ESC Class IIa and FDA approval for colchicine in CAD were granted before these data. See [[concepts/Colchicine-in-Cardiovascular-Disease]]. ([[sources/colchicine-ami-clear-nejm-2025]], rating: very high)
-- **Influenza vaccination:** Annual — Class I/A (IAMI trial: reduced CV death/MI/stent thrombosis vs placebo). ([[sources/ACS-AHA-2025]], rating: very high)
-- **Cardiac rehabilitation:** Referral before discharge — Class I/A; home-based CR equivalent for QOL and safety. ([[sources/ACS-AHA-2025]], rating: very high)
-- **Multidomain rehabilitation in elderly/frail post-MI patients:** PIpELINe (NEJM 2025, n=512, median age 80, SPPB 4–9): 12-month multidomain intervention (CV risk factor management + dietary counseling + exercise training) reduced CV death/unplanned CV hospitalization at 1 year (HR 0.57, P=0.01; NNT ≈12.5); HF hospitalization dramatically reduced (HR 0.20); standard CR programs have limited reach in this population — tailored multidomain models are an evidence-based alternative. See [[entities/Frailty-in-Cardiovascular-Disease]]. ([[sources/pipeline-mi-nejm-2025]], rating: very high)
-- LVEF assessment before discharge — Class I/C-LD; repeat at 6–12 weeks if reduced. ([[sources/ACS-AHA-2025]], rating: very high)
+- **Window is 30 days**, explicitly "an arbitrary period," replacing the Fourth Universal Definition's 48 hours for types 4a and 5. Events beyond 30 days are primary MI.
+- **Confirmed** by an angiographic coronary complication (side branch occlusion, iatrogenic dissection, no/slow flow, recoil, stent thrombosis, graft failure, coronary impingement, embolism), imaging showing a new regional wall motion abnormality or loss of viability **in the territory of the artery in which the complication arose**, new pathological Q waves, or unexplained sudden deterioration in a sedated patient. ([[sources/5thMI-AHA-2026]], rating: very high)
+- **Both features are required** where the complication occurs during the index procedure or the procedure is performed in the management of acute MI; either suffices after an initially uncomplicated procedure.
+- **Biomarker magnitude survives only as a "likely" trigger:** a continuing rise above pre-procedural levels at 6 h (>5× URL for intervention) or 24 h (>35× URL for surgery), prompting imaging rather than diagnosing MI. The Fourth Universal Definition's diagnostic 5× and 10× thresholds are abolished.
+- **Peak timing** is 3–12 h after surgery; a later peak at **12–24 h** suggests a procedure-related complication.
 
----
+### Myocardial Infarction After Sudden Death
+
+- **The former type 3 is removed.** Where MI is the likely cause of death, the clinical classification is applied from the setting or from post-mortem findings; features favouring primary MI are age >40, prior CAD, preceding chest pain, and documented VF without known cardiomyopathy or channelopathy.
+- **No ECG and no autopsy → unspecified MI (BA41.Z)**; incomplete evaluation → MI of uncertain aetiology. Post-mortem CT-guided biopsy with CMR has **>95% sensitivity and specificity** for acute MI, but protocols are unstandardised.
+
+### Unstable Angina and Unrecognised Infarction
+
+- **Unstable angina** is considered with new rest or minimal-exertion ischaemia (CCS class 3–4) or sudden intensification **after MI has been excluded by serial troponin**, and remains part of the ACS spectrum with its own code (BA40). Its diagnosis has become progressively rarer with hs-cTn.
+- **Unrecognised MI:** Q waves alone are poorly specific; confirm with imaging, preferably CMR with late gadolinium enhancement. Prevalence is **~1 in 5 people over 70** and **3% of asymptomatic middle-aged individuals**. See [[concepts/Late-Gadolinium-Enhancement]].
+
+### The Retained ECG Axis — STEMI and NSTEMI
+
+- **Both axes coexist.** The pathophysiological taxonomy (primary/secondary/procedure-related) sits alongside the ECG split, with ICD-11 assigning distinct codes to **BA41.0 (STEMI)** and **BA41.1 (NSTEMI)**. ([[sources/5thMI-AHA-2026]], rating: very high)
+- **This was a deliberate choice, not an oversight.** The OMI literature had argued the ECG axis should be abandoned (below); the consensus retained it while noting that up to **1 in 4 patients managed as NSTEMI have an acutely occluded culprit artery**.
+- **Consequence:** the same patient is STEMI by one axis and primary MI by the other, and the two classifications gate different decisions — one drives reperfusion, the other drives coding and aetiological work-up.
+
+### The Rival Framework — OMI and NOMI
+
+The OMI/NOMI (Occlusion Myocardial Infarction / Non-Occlusion Myocardial Infarction) paradigm is a proposed reclassification that replaces the STEMI/NSTEMI framework. Rather than stratifying by the presence of ST-elevation on ECG — a single morphological criterion — it stratifies by the underlying pathophysiology: **OMI = persistent acute coronary occlusion without adequate collateral perfusion, causing imminent and ongoing infarction**. NOMI = non-occlusive ischaemia without complete artery occlusion. The key argument is that ST-elevation is an imperfect surrogate for occlusion and therefore a poor gatekeeper for emergent reperfusion. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+
+### Why STEMI Criteria Fail
+
+- A meta-analysis documented only **43% sensitivity** of traditional STEMI ECG quantitative criteria for acute coronary occlusion. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+- **38% of total LAD occlusions (TIMI-0 flow)** never met STEMI criteria on any serial pre-angiography ECG; serial ECGs did not evolve to STEMI criteria in any of these 20 cases.
+- Sensitivity of STEMI criteria by TIMI flow (all arteries, n=808): TIMI-0 → 49%; TIMI-1 → 35%; TIMI-2 → 29%; TIMI-3 → 27%.
+- Among patients with NSTEMI, **25–34% have TIMI-0/1 flow** at angiography — a subgroup with nearly **twice the mortality** of NSTEMI with TIMI ≥2, despite younger age and fewer comorbidities.
+- Only **64% of definite STEMI have TIMI-0 flow** at angiography; 16–20% have TIMI-3 flow — spontaneous reperfusion during transfer is common.
+- The **LAD territory** is the highest-risk occlusion site because of its larger myocardial territory: LAD OMI produces larger infarcts with higher mortality than occlusion of other epicardial arteries.
+- **Meyers et al. 2025 confirm STEMI criteria sensitivity of 41%** (97% specificity) in an independent 1,395-patient validation cohort — consistent with all prior studies. The HATW score matched this specificity (97%) with 45% sensitivity; combining both yielded 96% specificity and 53% sensitivity. ([[sources/hatw-jacc-advances-2025]], rating: very high)
+
+### OMI Features Beyond ST-Elevation
+
+The following ECG findings, assessed by expert or AI, reliably identify OMI even in the absence of diagnostic STE criteria. Prevalence in 20 subtle LAD OMI cases (TIMI-0, no STEMI criteria): ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+
+| ECG Finding | Prevalence in Subtle LAD OMI |
+|---|---|
+| Subtle STE (<1 mm, not meeting criteria) | 85% |
+| Hyperacute T-waves (incl. de Winter pattern) | 85% |
+| Pathologic Q-waves (with subtle STE) | 70% |
+| Reciprocal STD and/or T-wave inversion | 50% |
+| Terminal QRS distortion | 20% |
+| Inferior STE + aVL STD/T-inversion | 20% |
+| Posterior OMI pattern (STD maximal V2–V4) | 0% |
+| Modified Sgarbossa criteria (LBBB/VPR) | 0% |
+
+- **Hyperacute T-waves** are not defined by amplitude alone; the T/R amplitude ratio is a key feature — anterior OMI T-waves are not taller than normal-variant early repolarisation, but R-waves are smaller, giving an elevated ratio. See [[concepts/Hyperacute-T-waves]].
+- **Terminal QRS distortion:** absence of both J-wave and S-wave in a lead where an S-wave would be expected, preceding any subtle STE.
+- **Posterior OMI:** STD maximal in V1–V4 (formerly "posterior MI") — not seen in the LAD subgroup but an important OMI pattern for circumflex occlusion.
+- **Modified Sgarbossa criteria:** concordant STE ≥1 mm, concordant STD ≥1 mm in V1–V3, or discordant STE:S ratio ≥0.25 — applies where LBBB or ventricular paced rhythm is present. See [[concepts/Sgarbossa-Criteria]].
+
+### Expert, AI and STEMI-Criteria Performance
+
+- Expert OMI interpretation: **100% sensitivity** for all 53 LAD TIMI-0 cases on the first ECG; roughly double the sensitivity of STEMI criteria overall at near-equal specificity. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+- PMCardio Queen of Hearts AI model: **100% sensitivity** for all 53 LAD TIMI-0 cases on the first ECG (P<0.0001 vs STEMI criteria).
+- In the validation cohort the AI model demonstrated **double the sensitivity (67% vs 33%)** of STEMI millimetre criteria for OMI (TIMI-0/1, or TIMI-2/3 with culprit plus intervention) at fixed specificity.
+- See [[entities/PMCardio-Queen-of-Hearts]] for AI model details.
+
+### Clinical Consequences of the STEMI-Only Model
+
+- Patients with LAD occlusion not meeting STEMI criteria had **median door-to-balloon time 97 min vs 40 min** (P<0.001); DBT >90 min in 55% vs 21% (P=0.012). ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+- Despite the longer delays, **infarct size was equivalent**: peak troponin (P=0.52–0.53) and post-angiography ejection fraction (P=0.94) did not differ.
+- 55% of the 20 missed cases had EF <50% post-angiography; there was 1 death during index hospitalisation.
+- The majority of electrocardiographically subtle LAD OMI cases did not undergo timely reperfusion because they lacked diagnostic ST-elevation.
+- **Diagnostic label paradox:** among the 20 STEMI(−) OMI cases, those with DBT <120 min received a "STEMI" discharge diagnosis in 75% of cases, while those with DBT >120 min received "NSTEMI" in 88% — suggesting the label was sometimes shaped retrospectively by how quickly the patient was treated rather than by the ECG.
+
+### Guideline Recognition and the HATW Score
+
+- The 2022 ACC chest pain guideline acknowledged limited STE sensitivity and proposed additional criteria — hyperacute T-waves including de Winter T-waves, posterior MI findings, and LBBB/paced rhythm meeting modified Sgarbossa criteria — but provides no quantitative definition for hyperacute T-waves or posterior MI patterns. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+- The 2024 SCAI expert consensus on managing STEMI patients similarly acknowledged limited STE sensitivity for occlusion.
+- Neither document provides actionable criteria for the most common subtle OMI finding — hyperacute T-waves — leaving most physicians unable to act on the updated guidance.
+- **The HATW score** (Meyers et al. 2025) is the first objective, validated definition: T-wave magnitude (amplitude/QRS amplitude) plus T-wave symmetry, ≥0.7 in 2 contiguous leads → **98.4% specificity, 20.7% sensitivity** in non-STEMI patients; **99.6% specificity, 30.3% sensitivity** using expert chart review as the OMI reference. ([[sources/hatw-jacc-advances-2025]], rating: very high)
+
+### Classification and Coding
+
+- **ICD-11 assigns the taxonomy.** Sixth digits for primary MI run **_.1** atherothrombosis, **_.2** SCAD, **_.3** coronary embolism, **_.4** coronary vasospasm, **_.5** restenosis >30 days, **_.6** stent thrombosis >30 days, **_.7** graft failure >30 days, **_.8** undetermined after angiography, **_.9** unknown without coronary imaging; **_.A** is secondary MI, **_.B** procedure-related percutaneous and **_.C** procedure-related surgical. ([[sources/5thMI-AHA-2026]], rating: very high)
+- **The prior taxonomy never reached the data.** The Fourth Universal Definition plus hs-cTn increased diagnoses of type 1 and type 2 MI by 11% and 22%, yet in two European countries **fewer than 20%** of patients meeting type-2 criteria received an ICD-10 MI code.
 
 ## Contradictions / Open Questions
-- **STEMI criteria vs OMI — the paradigm gap:** Standard STEMI STE criteria miss 38% of total LAD occlusions on all serial ECGs, yet remain the primary gatekeeper for emergent cath lab activation. NSTEMI patients with TIMI-0/1 flow (occluded artery) have nearly twice the mortality of NSTEMI with open arteries — a patient group currently denied immediate reperfusion under the STEMI model. Expert ECG interpretation and AI (PMCardio Queen of Hearts) both achieve 100% sensitivity where STEMI criteria fail, but widespread implementation requires validated quantitative criteria and prospective outcome data for OMI-based activation strategies. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- **Discharge diagnosis paradox:** In patients with confirmed LAD occlusion not meeting STEMI criteria, the discharge diagnosis of STEMI vs NSTEMI correlated with door-to-balloon time rather than actual ECG findings — those treated quickly were labelled STEMI, those treated late were labelled NSTEMI. This suggests diagnostic labels may sometimes be retrospectively influenced by quality metric considerations rather than clinical reality. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- **Ticagrelor monotherapy vs aspirin monotherapy:** Prasugrel monotherapy safety not established post-ACS; aspirin monotherapy after P2Y12 discontinuation carries excess thrombotic risk in STEMI subgroup. Optimal single antiplatelet after DAPT phase in ACS remains debated. ([[sources/ACS-AHA-2025]], rating: very high)
-- **Routine pre-loading of P2Y12 inhibitors in NSTE-ACS:** No RCT benefit for ticagrelor pre-loading before early (<24 h) invasive strategy; prasugrel pre-loading increases bleeding without ischemic benefit. Yet pharmacodynamic delay in STEMI context supports earlier loading — evidence gap for optimal timing. ([[sources/ACS-AHA-2025]], rating: very high)
-- **CLEAR null result vs COLCOT benefit — colchicine in acute MI unresolved:** CLEAR (NEJM 2025; n=7,062; largest AMI colchicine RCT; 649 events; HR 0.99; P=0.93) directly contradicts COLCOT (n=4,745; HR 0.77; P=0.02). Both trials enrolled post-MI patients and used 0.5 mg/day; CLEAR was larger, had more events, and had a longer follow-up but found no benefit. Possible explanations: more intensive contemporary background therapy (complete revascularization, potent antiplatelets, high-intensity statins) in CLEAR; 95% STEMI population; protocol changes mid-trial (twice-daily to once-daily dosing). CLEAR joins CHANCE-3 and CONVINCE as three recent neutral colchicine trials — more recent evidence than COLCOT/LoDoCo2. ESC Class IIa and FDA approval require re-evaluation. See [[concepts/Colchicine-in-Cardiovascular-Disease]]. ([[sources/colchicine-ami-clear-nejm-2025]], rating: very high; [[sources/ACS-AHA-2025]], rating: very high)
-- **Colchicine noncardiovascular death signal — now reversed in CLEAR:** COPS trial showed 8 vs 1 noncardiovascular deaths in colchicine vs placebo arm. COLCOT (larger, longer) did not confirm this. CLEAR (n=7,062) showed numerically *lower* noncardiovascular deaths with colchicine (45 vs higher in placebo) — directionally opposite to the COPS signal. No definitive mechanistic explanation for the COPS finding; unlikely to represent a true risk given CLEAR data. ([[sources/ACS-AHA-2025]], rating: very high; [[sources/colchicine-ami-clear-nejm-2025]], rating: very high)
-- **Microaxial flow pump (Impella) generalizability:** DanGer-SHOCK was conducted at 14 specialised European centres with strict selection criteria; optimal insertion timing, duration of support, and weaning strategy are not defined; real-world limb ischemia and bleeding rates may be higher. ([[sources/ACS-AHA-2025]], rating: very high)
-- **Beta-blocker benefit in NSTE-ACS:** Evidence supporting routine beta-blocker use in NSTE-ACS (as opposed to HFrEF post-ACS) is limited — identified as a future research gap. ([[sources/ACS-AHA-2025]], rating: very high)
-- **Beta-blocker initiation in preserved EF — now resolved:** Beta-Blocker Trialists' Collaboration IPD-MA (NEJM 2026, n=17,801; 5 RCTs) conclusively shows **no benefit** of initiating beta-blockers post-MI in LVEF ≥50% patients without other indications: composite death/MI/HF HR 0.97 (95% CI 0.87–1.07; P=0.54); consistent across all subgroups and all sensitivity analyses. See [[concepts/Beta-Blocker-Post-MI]]. ([[sources/bb-mi-nejm-2026]], rating: very high)
-- **Beta-blocker discontinuation — partially resolved:** SMART-DECISION (NEJM 2026) demonstrates noninferiority of discontinuation in stable LVEF ≥40%/no-HF patients at median 4.7 years post-MI. Key remaining gaps: safe timing earlier than 4.7 years; LVEF 40–49% subgroup; women (only 12.8% enrolled); generalisability outside Korea. See [[concepts/Beta-Blocker-Post-MI]]. ([[sources/BB-SMARTDECISION-NEJM-2026]], rating: very high)
-- **Transition from ACS to chronic coronary syndrome:** The exact timing of this transition is not defined; management implications for de-escalating antithrombotic therapy are individualized and lack RCT data. ([[sources/ACS-AHA-2025]], rating: very high)
-- **Invasive strategy in elderly NSTEMI — SENIOR-RITA vs After Eighty:** SENIOR-RITA (n=1,518; 4.1-year follow-up; neutral primary HR 0.94) contradicts the After Eighty trial (n=457; 18-month follow-up; positive for invasive strategy) — the two largest RCTs in elderly NSTEMI reach opposite conclusions. Era differences, longer follow-up revealing curve convergence, improved background GDMT, and the 50% non-revascularisation rate in the invasive arm all contribute to the neutral result. Current guidelines cannot make a universal recommendation for or against invasive strategy in elderly NSTEMI — shared decision-making informed by frailty, comorbidity, anatomy suitability, and patient preference is recommended. ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
-- **Spironolactone (CLEAR, ITT negative) vs on-treatment trend positive — adherence confound:** The on-treatment analysis in CLEAR shows HR 0.79/0.83 approaching significance despite the ITT being clearly negative (HR 0.91/0.96). The 28% vs 24% discontinuation differential likely diluted the ITT effect. Whether a better-tolerated MRA (eplerenone, finerenone) tested in a lower-dropout trial would show benefit in unselected AMI is an open question not answered by CLEAR. ([[sources/spironolactone-ami-clear-nejm-2025]], rating: very high)
-- **MRA benefit in AMI is EF-dependent — but CLEAR did not collect LVEF:** EPHESUS showed eplerenone benefit in MI+EF<40%; CLEAR tested spironolactone in all comers without LVEF data. The inability to stratify by EF in CLEAR means the Class I eplerenone indication in AMI+HFrEF remains formally unchallenged, but the possible EF-specific effect of spironolactone in CLEAR is unverifiable. ([[sources/spironolactone-ami-clear-nejm-2025]], rating: very high)
-- **SGLT2i context-dependence — established HF vs post-MI prevention:** EMPACT-MI (NEJM 2024) shows empagliflozin does NOT reduce the primary composite of HF hospitalisation or all-cause death when started within 14 days of MI (HR 0.90; P=0.21), despite proven benefit in established HFrEF (EMPEROR-Reduced HR 0.75) and HFpEF (EMPEROR-Preserved HR 0.79). The HF hospitalisation component alone was reduced (HR 0.77), but death — driven by stent thrombosis, arrhythmias, and mechanical complications — was unchanged. The partially stunned/reversible myocardium in a predominantly STEMI population (90% revascularised), combined with non-HF-modifiable deaths, explains the null primary result. Empagliflozin benefit emerges in the established HF state; early post-MI is outside the current benefit zone. ([[sources/empagliflozin-empactmi-nejm-2024]], rating: very high)
 
----
-
-### Long-Term Beta-Blocker Management Post-MI
-- **LVEF <40% or HF:** Beta-blockers are Class I indefinitely — metoprolol succinate, carvedilol, or bisoprolol. ([[sources/ACS-AHA-2025]], rating: very high)
-- **LVEF ≥40%, no HF, stable ≥1 year:** SMART-DECISION (NEJM 2026, n=2,540) shows **discontinuation is noninferior to continuation** (HR 0.80; upper CI 1.13 < NI margin 1.4; P=0.001 for NI) in patients who had received ≥1 year of therapy (median 4.7 years post-MI). No differences in LVEF, quality of life, or serious adverse events. ([[sources/BB-SMARTDECISION-NEJM-2026]], rating: very high)
-- **LVEF ≥50%, no HF, no ongoing indication (angina, arrhythmia, uncontrolled HTN):** Routine initiation or continuation is **not supported** — IPD-MA (NEJM 2026, n=17,801, HR 0.97, P=0.54) provides definitive evidence of no benefit; COR 2b/B-NR (2023 CCD guideline); consistent with SMART-DECISION discontinuation findings. ([[sources/bb-mi-nejm-2026]], rating: very high)
-- **Atrial fibrillation:** Excluded from SMART-DECISION; beta-blockers often retained for rate control in this group.
-- See [[concepts/Beta-Blocker-Post-MI]] for full evidence synthesis including REDUCE-AMI, REBOOT, BETAMI, ABYSS, and SMART-DECISION.
-
-### Mineralocorticoid Receptor Antagonists After Acute MI (CLEAR — Spironolactone)
-- **Guideline-established indication (Class I/A):** Eplerenone is recommended post-MI in patients with **LVEF <40% + HF or diabetes mellitus** — based on EPHESUS (n=6,642; 15% RRR for all-cause mortality; 13% RRR for CV death/HF hospitalisation). ([[sources/ACS-AHA-2025]], rating: very high)
-- **CLEAR (NEJM 2025; n=7,062; 104 centres; 14 countries; median 3 years; 95.1% STEMI):** Spironolactone 25 mg daily vs placebo in **unselected AMI** post-PCI — **both primary endpoints negative:** CV death or new/worsening HF (HR 0.91; P=0.51); MACE composite (HR 0.96; P=0.60). ([[sources/spironolactone-ami-clear-nejm-2025]], rating: very high)
-- **On-treatment analysis (hypothesis-generating):** HR 0.79 and 0.83 for the two primary endpoints, both approaching significance; driven by 28% discontinuation in spironolactone group vs 24% placebo — the highest-adherence population may benefit, but ITT results are definitively neutral.
-- **Safety:** Gynecomastia 2.3% vs 0.5% (P<0.001); hyperkalemia 1.1% vs 0.6%; eGFR −1.8 ml/min/1.73m² at 1 year (modest, no renal hard-outcome excess).
-- **Interpretation:** MRA benefit post-MI is EF- and HF-dependent. CLEAR does not challenge the Class I indication for eplerenone in MI+HFrEF (LVEF <40%), but definitively rules out a benefit of routine spironolactone across all AMI patients. LVEF data not collected in CLEAR — the EF <40% subgroup question remains formally unanswered but is addressed by EPHESUS.
-- See [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] for full evidence synthesis including RALES, EPHESUS, ALBATROSS, and CLEAR.
-
-### SGLT2 Inhibitors After Acute MI (EMPACT-MI)
-- **EMPACT-MI (NEJM 2024; n=6,522; 451 sites; 22 countries; median 17.9 months):** Empagliflozin 10 mg OD within 14 days of MI (LVEF <45% or in-hospital congestion + ≥1 HF enrichment factor) vs placebo — **primary composite of HF hospitalisation or all-cause death: neutral** (8.2% vs 9.1%; HR 0.90; 95% CI 0.76–1.06; P=0.21). ([[sources/empagliflozin-empactmi-nejm-2024]], rating: very high)
-- **HF hospitalisation alone** was significantly reduced (HR 0.77; 95% CI 0.60–0.98); all-cause death was unchanged (HR 0.96; NS); CV death was identical (4.0% both groups; HR 1.03). ([[sources/empagliflozin-empactmi-nejm-2024]], rating: very high)
-- **Exploratory total HF hospitalisations** markedly reduced (148 vs 207; rate ratio 0.67; 95% CI 0.51–0.89) — consistent in direction with established HF trials. ([[sources/empagliflozin-empactmi-nejm-2024]], rating: very high)
-- **Bottom line:** SGLT2i does not prevent de novo HF or death when started early post-MI, even in a high-risk enriched population. Benefit is context-dependent: proven in **established** HF (EMPEROR-Reduced HR 0.75; DAPA-HF HR 0.74) but not in acute post-MI HF *prevention*. Safety profile of empagliflozin was preserved in hospitalised post-MI patients. ([[sources/empagliflozin-empactmi-nejm-2024]], rating: very high)
-- See [[concepts/SGLT2-Inhibitors-in-CKD]] for the mechanistic explanation and broader SGLT2i benefit boundaries.
-
-### Transition to Chronic Coronary Disease
-- Once ACS has been stabilised and the patient is discharged, management transitions to the chronic phase governed by the 2023 AHA/ACC CCD guideline. ([[sources/CCS-AHA-2023]], rating: very high)
-- Key chronic phase considerations not covered by the ACS 2025 guideline: beta-blocker de-escalation (now supported by SMART-DECISION RCT if LVEF ≥40% and stable ≥1 year), extended DAPT vs rivaroxaban low-dose strategy, INOCA if anatomy nonobstructive, CABG benefit for ischaemic cardiomyopathy, SGLT2i/GLP-1 RA integration.
-- See [[entities/Chronic-Coronary-Disease]] for the full chronic phase management framework. ([[sources/CCS-AHA-2023]], rating: very high)
-
----
+- **Sensitivity and specificity are deliberately traded against each other, with no arbitration rule.** Primary criteria prioritise sensitivity to avoid missing an acute coronary pathology; secondary and procedure-related criteria prioritise specificity so the label carries treatment implications. The same patient can therefore be classified differently depending on which setting the clinician assigns, and there is no guidance for the acutely ill patient with both a supply–demand trigger and an incidental non-obstructive plaque. ([[sources/5thMI-AHA-2026]], rating: very high)
+- **Biomarker multiples are condemned and then partly retained — and the two pathways they serve were harmonised without validation.** The 5× and 10× thresholds are called arbitrary, yet 5× (intervention) and 35× (surgery) reappear as "likely" triggers with unknown sensitivity and negative predictive value; the document itself states that further research is required to confirm the prognostic implications are genuinely similar for the percutaneous and surgical criteria.
+- **Procedure-related criteria presuppose troponin measurement many centres do not perform.** EACTS and some guidelines oppose routine pre- and post-procedural troponin while EAPCI supports it, so the apparent incidence of procedure-related MI will vary by centre and by trial.
+- **"Absence of viable myocardium" is physiologically loose as an acute criterion.** Viability loss is an evolving concept framed elsewhere around hibernation and revascularisation benefit, yet here it confirms an acute MI within the same episode; how soon it can be asserted is not specified. See [[concepts/Myocardial-Viability]].
+- **Secondary MI may shrink the diagnosis rather than grow it** — the opposite direction from the Fourth Universal Definition, which expanded MI diagnoses. One supporting study suggests the new criteria reduce the frequency of MI in acute illness while identifying higher-risk patients; no trial has tested outcomes under the new criteria.
+- **The Fifth Universal Definition keeps STEMI/NSTEMI rather than replacing it with OMI/NOMI.** Where the OMI literature argues the ECG split should be abandoned in favour of occlusion status, the 2026 consensus retains it as a legitimate axis, assigns distinct ICD-11 codes (BA41.0 and BA41.1), and makes no mention of OMI as an alternative — while itself noting that up to 1 in 4 patients managed as NSTEMI have an occluded culprit. The wiki holds both proposals with no stated resolution.
+- **No prospective randomised evidence that OMI-based activation beats STEMI-based activation exists.** The published literature documents door-to-balloon delay and equivalent infarct size, but no trial has tested whether switching activation strategy improves mortality or LV function.
+- **Expert and AI specificity is uncharacterised in the key subgroup.** The LAD TIMI-0 sub-study had no non-OMI control group and could not calculate specificity; the full DOMI-ARIGATO cohort showed near-equal specificity for experts and double sensitivity for AI at fixed specificity, but the trade-off remains to be characterised prospectively in real-world data.
+- **Hyperacute T-waves lacked any clinical definition until 2025.** Smith et al. proposed the T/R amplitude ratio; the AI model recognises them via saliency mapping without an explicit computational mechanism; clinicians find this the hardest OMI criterion to apply. The HATW score partially resolves this, but external validation in independent cohorts and diverse populations is still needed. ([[sources/hatw-jacc-advances-2025]], rating: very high)
+- **Discharge diagnosis correlates with door-to-balloon time, not with the ECG.** In patients with confirmed LAD occlusion not meeting STEMI criteria, those treated quickly were labelled STEMI and those treated late NSTEMI — consistent with labels being assigned to satisfy quality metrics rather than to describe pathophysiology.
+- **Conflict of interest in the OMI literature.** Key authors (Meyers, Herman, Smith) hold equity in Powerful Medical, the manufacturer of the Queen of Hearts model. This does not invalidate the finding that expert interpretation alone achieved 100% sensitivity, but the AI performance data should be read in that context.
+- **ICD-11 coding was provisional at publication**, with the codes still under WHO review — yet registries and electronic records are urged to adopt them.
+- **Aging the 99th percentile remains unresolved.** No assay has regulatory approval for age-adjusted thresholds, though 1 in 3 patients over 75 with possible MI have elevated troponin versus 1 in 20 under 50.
 
 ## Connections
-- Related to [[entities/Chronic-Coronary-Disease]] — ACS stabilises into CCD; chronic phase management
-- Related to [[concepts/DAPT-Strategies]] — DAPT duration and bleeding risk management post-ACS and CCD
-- Related to [[entities/Heart-Failure]] — cardiogenic shock, post-MI LV dysfunction, MCS devices
-- Related to [[entities/Atrial-Fibrillation]] — ACS + AF anticoagulation (triple therapy strategy)
-- Related to [[concepts/Dyslipidemia-Management]] — LDL-C targets and statin/nonstatin use in ACS
-- Related to [[concepts/ASCVD-Risk-Assessment]] — secondary prevention context
-- Related to [[concepts/Right-Heart-Catheterization]] — cardiogenic shock hemodynamic assessment
-- Related to [[concepts/OMI-NOMI-Paradigm]] — paradigm shift challenging STEMI/NSTEMI classification
-- Related to [[concepts/Hyperacute-T-waves]] — most common OMI ECG finding missed by STEMI criteria
-- Related to [[concepts/ST-T-Changes]] — mechanism and measurement of ischemia-related ECG changes
-- Related to [[entities/PMCardio-Queen-of-Hearts]] — AI ECG model achieving 100% sensitivity for LAD OMI
-- Related to [[concepts/Beta-Blocker-Post-MI]] — long-term beta-blocker management in stable post-MI survivors
-- Related to [[entities/Frailty-in-Cardiovascular-Disease]] — frailty and physical impairment in elderly post-MI; multidomain rehabilitation evidence
-- Related to [[concepts/Multivessel-PCI-STEMI-Timing]] — immediate vs staged complete revascularization in STEMI with multivessel CAD
-- Related to [[concepts/SGLT2-Inhibitors-in-CKD]] — EMPACT-MI defines the post-MI boundary of SGLT2i benefit
-- Related to [[concepts/Colchicine-in-Cardiovascular-Disease]] — colchicine post-MI; CLEAR null result vs COLCOT benefit
-- Related to [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] — CLEAR spironolactone arm (negative); EPHESUS eplerenone in AMI+HFrEF (positive)
-- Related to [[concepts/NSTEMI-Elderly-Invasive-Strategy]] — SENIOR-RITA trial synthesis; invasive vs conservative strategy in patients ≥75 years
+
+- **Management:** [[concepts/ACS-Management]] — first medical contact, reperfusion, antithrombotic therapy, secondary prevention
+- **Chronic phase:** [[entities/Chronic-Coronary-Disease]] — ACS stabilises into CCD
+- **Mechanisms and MINOCA:** [[concepts/MINOCA]] · [[concepts/Coronary-Vasospasm]]
+- **ECG:** [[concepts/ST-T-Changes]] · [[concepts/Hyperacute-T-waves]] · [[concepts/Sgarbossa-Criteria]] · [[concepts/Wellens-Syndrome]]
+- **AI ECG interpretation:** [[entities/PMCardio-Queen-of-Hearts]]
+- **Imaging:** [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Myocardial-Viability]]
+- **Comorbidity and mimics:** [[entities/Heart-Failure]] · [[concepts/Chronic-Kidney-Disease]] · [[entities/Takotsubo]] · [[concepts/Pericarditis]]
+- **Perioperative context:** [[concepts/Perioperative-Cardiovascular-Assessment]] — MINS and post-operative MI
+- **Special settings:** [[concepts/Cancer-Therapy-Related-CV-Toxicity]] · [[concepts/Aortic-Stenosis]] (procedure-related MI after TAVI) · [[concepts/Cardiopulmonary-Resuscitation]]
 
 ## Sources
+
 - [[sources/ACS-AHA-2025]]
-- [[sources/colchicine-ami-clear-nejm-2025]]
-- [[sources/CCS-AHA-2023]]
+- [[sources/5thMI-AHA-2026]]
 - [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]]
-- [[sources/BB-SMARTDECISION-NEJM-2026]]
-- [[sources/bb-mi-nejm-2026]]
-- [[sources/pipeline-mi-nejm-2025]]
-- [[sources/complete-pci-multistars-ami-nejm-2023]]
-- [[sources/empagliflozin-empactmi-nejm-2024]]
-- [[sources/spironolactone-ami-clear-nejm-2025]]
-- [[sources/PCI-Elderly-SENIORRITA-NEJM-2024]]
+- [[sources/hatw-jacc-advances-2025]]
+- [[sources/minoca-aha-2019]]

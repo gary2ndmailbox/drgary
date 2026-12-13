@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 title: "Epicardial Adipose Tissue Arrhythmogenesis"
-tags: [epicardial-adipose-tissue, arrhythmias, atrial-fibrillation, electrophysiology, obesity]
+tags: [epicardial-adipose-tissue, arrhythmia, atrial-fibrillation, electrophysiology, obesity]
 last_updated: 2026-05-01
 ---
 

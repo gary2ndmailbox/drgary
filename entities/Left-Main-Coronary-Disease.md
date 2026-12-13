@@ -2,6 +2,7 @@
 dg-publish: true
 title: "Left Main Coronary Disease"
 tags: [left-main-pci, coronary-artery-disease, revascularization, ivus, pci, cabg]
+last_updated: 2026-10-15
 ---
 
 # Left Main Coronary Disease (LMCA Disease)

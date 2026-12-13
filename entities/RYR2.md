@@ -3,6 +3,8 @@ dg-publish: true
 title: "RYR2"
 tags: [genetics, calcium-handling, channelopathies, CPVT, RYR2, ryanodine-receptor, variant-interpretation, sudden-cardiac-death]
 last_updated: 2026-10-24
+aliases: ["Ryanodine Receptor 2", "CPVT1 Gene"]
+summary: "RYR2 encodes ryanodine receptor 2 (RyR2), the primary sarcoplasmic reticulum Ca²⁺ release channel in cardiomyocytes."
 ---
 
 # RYR2 (Ryanodine Receptor 2)

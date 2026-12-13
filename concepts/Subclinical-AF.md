@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Subclinical Atrial Fibrillation (SCAF)"
 tags: [subclinical-atrial-fibrillation, atrial-fibrillation, stroke-prevention, cardiac-monitoring, anticoagulation]
-last_updated: 2026-05-25
+last_updated: 2026-10-16
+aliases: ["SCAF", "AHRE", "Device-Detected AF"]
+summary: "Subclinical atrial fibrillation (SCAF) refers to asymptomatic episodes of AF detected by cardiac implantable electronic devices (CIEDs) or wearable monitors that were not previously detected on 12-lead ECG..."
 ---
 
 # Subclinical Atrial Fibrillation (SCAF)
@@ -25,6 +27,7 @@ Subclinical atrial fibrillation (SCAF) refers to asymptomatic episodes of AF det
 ### Relationship with Stroke
 - Meta-analysis (7 studies, n=15,353): SCAF associated with 2.4-fold (95% CI 1.8–3.3) increase in stroke risk; absolute annual rate 1.89 per 100 person-years. ([[sources/subclinical-af-aha-2019]], rating: high)
 - **Dose-dependent relationship:** stroke risk increases with AF episode duration; episodes >24 hours carry the highest risk in ASSERT; short episodes <15–20 seconds not associated with clinical events. ([[sources/subclinical-af-aha-2019]], rating: high)
+  - **The largest pooled dataset does not show this gradient.** The **SOS AF project** pooled individual patient data from 5 prospective studies and **10,016 patients** without permanent AF. Annual stroke risk by AF burden was **0.24%** (0–<5 min), **0.08%** (≥5 min–<1 h), **0.34%** (≥1–<6 h), **0.26%** (≥6–<12 h), **0.30%** (≥12–<23 h) and **0.23%** (≥23 h) — **no monotonic gradient across a >250-fold range, with the lowest burden category nearly the highest risk**. Separately, a case-crossover analysis of 9,850 CIED patients found **no identifiable threshold** when the cutoff was swept from 30 minutes to 6 hours, and **most strokes were temporally dissociated from AF**. Every threshold quoted in this literature — 5 minutes in MOST, 5.5 hours in TRENDS, 6 minutes and 24 hours in ASSERT — was **arbitrarily prespecified rather than empirically derived**. See [[concepts/AF-Burden]]. ([[sources/afburden-aha-2018]], rating: high)
 - ASSERT subanalysis: significant stroke risk only for episodes >17.72 hours.
 - CHA₂DS₂ modifies duration threshold: CHADS₂ ≥2 → even brief episodes >5 minutes increase risk; CHADS₂ = 1 → risk only if AF >24 hours.
 - **AF as risk marker vs. direct cause:** In ASSERT, many strokes were not temporally associated with SCAF episodes — ongoing debate about mechanism. ([[sources/subclinical-af-aha-2019]], rating: high)
@@ -87,6 +90,7 @@ The 2024 ACC Expert Consensus Decision Pathway establishes specific guidance for
   2. **Diluted primary endpoint:** Including CV death (equal in both NOAH arms) in the composite attenuates any stroke-reduction signal
   3. **Different comparator:** NOAH used placebo; ARTESIA used aspirin — aspirin provides partial stroke protection, widening the apparent relative bleeding harm of OAC in ARTESIA, but ARTESIA's larger population detected the net stroke benefit despite this
   4. **Fundamentally different populations:** NOAH allowed any AHRE duration (median 2.8h) with no upper limit; ARTESIA capped at 24h — but the key difference is NOAH enrolled patients with even lower stroke rates than ARTESIA's aspirin arm
+- **SINGLE-AF adds a third point and isolates bleeding risk as the pivot.** In clinical AF at CHA₂DS₂-VASc 1 (men) / 2 (women) with mean HAS-BLED 0.5, major bleeding was ~0.2%/yr and net benefit favoured anticoagulation. In ARTESIA and NOAH-AFNET 6 — device-detected AF at median CHA₂DS₂-VASc 4 — DOAC major bleeding ran at 2.1% and 1.5% per patient-year. Across the three trials the **stroke reduction from anticoagulation is broadly consistent; what varies by an order of magnitude is bleeding.** That makes the bleeding-risk estimate, not the stroke-risk score, the variable most worth getting right when deciding at low scores. ([[sources/single-af-nejm-2026]], rating: high; [[sources/apixaban-scaf-artesia-nejm-2024]], rating: very high; [[sources/edoxaban-ahre-noahafnet6-nejm-2023]], rating: very high)
 
 ### Current Guideline Thresholds (2024)
 - AHA 2023: OAC reasonable for AHRE ≥24 h + CHA₂DS₂-VASc ≥2 (Class IIa/B-NR); may consider for 5 min–24 h + score ≥3 (Class IIb); not recommended for <5 min (Class III) [[sources/AF-AHA-2023]] (very high)
@@ -95,17 +99,20 @@ The 2024 ACC Expert Consensus Decision Pathway establishes specific guidance for
 
 ## Contradictions / Open Questions
 - **ARTESIA vs NOAH-AFNET 6 discordance:** ARTESIA (apixaban vs aspirin; N=4,012; stroke HR 0.63; P=0.007) vs NOAH-AFNET 6 (edoxaban vs placebo; N=2,536; HR 0.81; NS; safety harm HR 1.31) — discordance explained by: NOAH underpowered (184/220 events); NOAH primary endpoint diluted by CV death; different comparators; and most importantly, NOAH's unexpectedly low baseline stroke rate (~1%/yr) suggests AHRE patients without ECG-confirmed AF have a lower embolic risk stratum than ARTESIA's population, making the benefit-harm trade-off with OAC inherently less favourable. Taken together: OAC should be considered for CIED-detected SCAF at high CHA₂DS₂-VASc and manageable bleeding risk; AHRE-only patients (no ECG-confirmed AF) may not benefit [[sources/edoxaban-ahre-noahafnet6-nejm-2023]] (very high) [[sources/apixaban-scaf-artesia-nejm-2024]] (very high)
-- **Whether OAC net benefit holds at lower CHA₂DS₂-VASc scores:** ARTESIA enrolled mean CHA₂DS₂-VASc 3.9; results may not extrapolate to CHA₂DS₂-VASc 2 or 3; AHA/ESC thresholds set conservatively based on pre-ARTESIA data
+- **Whether OAC net benefit holds at lower CHA₂DS₂-VASc scores — partly answered, but in a different population.** ARTESIA enrolled mean CHA₂DS₂-VASc 3.9, so its results may not extrapolate to scores 2–3, and AHA/ESC thresholds were set conservatively on pre-ARTESIA data. **SINGLE-AF (2026)** takes the score question to its floor — CHA₂DS₂-VASc 1 in men / 2 in women — and found benefit (composite 0.5% vs 1.5%; HR 0.31, 0.10–0.94) with major bleeding equal at 0.3% vs 0.5%. **But SINGLE-AF enrolled clinical AF, not device-detected SCAF**, and the two differ in exactly the way that matters: its untreated annual stroke rate (~0.6%) sits between ARTESIA's aspirin arm (1.2%) and ALONE-AF's post-ablation controls (0.1%), and its mean HAS-BLED was 0.5 against a median CHA₂DS₂-VASc of 4 in ARTESIA and NOAH. So SINGLE-AF supports anticoagulation at low scores **when bleeding risk is low and AF is clinically documented**; it does not settle the SCAF threshold question. ([[sources/single-af-nejm-2026]], rating: high)
 - **Whether AF is a direct cause or a risk marker of stroke in SCAF:** ASSERT temporal dissociation data suggest shared atrial substrate rather than direct thromboembolism from SCAF episodes; ARTESIA's stroke reduction with OAC supports direct causation but does not resolve the mechanism debate ([[sources/subclinical-af-aha-2019]])
 - **Consumer-detected vs CIED-detected SCAF:** ARTESIA results apply directly only to implanted CIED-detected SCAF; applicability to Apple Watch, Fitbit, or patch-monitor-detected AF is uncertain — shorter episodes and lower pre-test probability of true AF in consumer settings mean extrapolation requires caution [[sources/apixaban-scaf-artesia-nejm-2024]] (very high)
 - No consensus on minimum AHRE rate threshold for clinical significance; current thresholds vary between 175–220 bpm across studies.
 - False-positive AHREs (~17% in ASSERT) require electrogram review — over-treatment risk without physician review of recordings. ([[sources/subclinical-af-aha-2019]])
 - "Pill-in-pocket" anticoagulation guided by continuous AF monitoring remains exploratory (REACT.COM, IMPACT). ([[sources/subclinical-af-aha-2019]])
+- **The "dose-dependent" characterisation of SCAF and the pooled data disagree.** This page and the 2019 AHA statement describe stroke risk rising with episode duration, but the **SOS AF** pooled analysis of 10,016 patients shows **no monotonic gradient** in annual stroke risk across burden categories (0.24%, 0.08%, 0.34%, 0.26%, 0.30%, 0.23%), and a 9,850-patient case-crossover analysis found **no threshold** at any cutoff from 30 minutes to 6 hours while showing most strokes are temporally dissociated from AF. Both can be true — a transient per-episode risk increase coexisting with no population-level gradient — but the wiki should not present "dose-dependence" as settled. See [[concepts/AF-Burden]]. ([[sources/afburden-aha-2018]], rating: high)
+- **Reducing AF burden does not reliably improve quality of life.** Higher AF burden is **not** necessarily related to lower quality of life, and new-onset AF is associated with worse quality of life than permanent AF; interventions aimed at reducing burden have not translated into better quality of life. This matters for any monitoring strategy justified by burden reduction rather than outcomes. ([[sources/afburden-aha-2018]], rating: high)
 
 ## Connections
 - Related to [[entities/Atrial-Fibrillation]] — clinical AF as downstream outcome; anticoagulation framework
 - Related to [[concepts/CHA2DS2-VA]] — stroke risk stratification applied to SCAF management
 - Related to [[concepts/AF-Staging]] — SCAF maps to Stage 3a paroxysmal AF in AHA staging
+- Related to [[concepts/AF-Burden]] — burden is the quantitative framing of the same device-detected exposure; carries the SOS AF absent-dose–response data
 - Related to [[concepts/AF-CARE]] — comorbidity and stroke prevention pillars apply to SCAF
 - Related to [[concepts/Catheter-Ablation-AF]] — SCAF detection may trigger ablation evaluation
 - Related to [[entities/Heart-Failure]] — bidirectional SCAF-HF association
@@ -116,6 +123,8 @@ The 2024 ACC Expert Consensus Decision Pathway establishes specific guidance for
 - [[sources/AF-ESC-2024]]
 - [[sources/subclinical-af-aha-2019]]
 - [[sources/wearable-cv-nejm-2024]]
-- [[sources/apixaban-scaf-artesia-nejm-2024]] — ARTESIA RCT; apixaban vs aspirin in SCAF ≤24h; stroke HR 0.63 significant; bleeding HR 1.80; net benefit favours OAC at CHA₂DS₂-VASc ~3.9
-- [[sources/edoxaban-ahre-noahafnet6-nejm-2023]] — NOAH-AFNET 6 RCT; edoxaban vs placebo in CIED-detected AHREs; primary composite neutral (HR 0.81); safety harm (HR 1.31); major bleeding HR 2.10; unexpectedly low baseline stroke rate (~1%/yr) is the central finding
-- [[sources/arrhythmia-monitoring-stroke-acc-2024]] — 2024 ACC ECDP; post-stroke AF monitoring stratified framework; CRYSTAL-AF/STROKE-AF/LOOP/PER DIEM trial data; CHASE-LESS and AS5F best-performing risk scores; consumer vs medical-grade device guidance
+- [[sources/apixaban-scaf-artesia-nejm-2024]]
+- [[sources/edoxaban-ahre-noahafnet6-nejm-2023]]
+- [[sources/arrhythmia-monitoring-stroke-acc-2024]]
+- [[sources/single-af-nejm-2026]]
+- [[sources/afburden-aha-2018]]

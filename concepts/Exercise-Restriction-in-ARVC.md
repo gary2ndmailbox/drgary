@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Exercise Restriction in ARVC"
 tags: [ARVC, arrhythmogenic-cardiomyopathy, sudden-cardiac-death, lifestyle]
-last_updated: 2026-05-05
+last_updated: 2026-10-26
 ---
 
 # Exercise Restriction in ARVC
@@ -25,6 +25,8 @@ The evidence-based guideline recommendation limiting competitive and high-intens
 ### Recommendations
 - **COR III: Harm, LOE B-NR** — Individuals with ARVC should NOT participate in competitive or frequent high-intensity endurance exercise. This is associated with increased risk of ventricular arrhythmias and promotion of structural disease progression. ([[sources/acm-hrs-2019]])
 - **COR I, LOE B-NR** — Clinicians should counsel adolescent and adult individuals who are genotype-positive/phenotype-negative for ARVC that competitive or frequent high-intensity endurance exercise is associated with increased likelihood of developing ARVC and ventricular arrhythmias. ([[sources/acm-hrs-2019]])
+- **ESC 2022 Class I, Level B** — High-intensity exercise must be avoided in definite ARVC. ([[sources/VA-SCD-ESC-2022]], rating: very high)
+- **ESC 2022 Class IIb** — Avoidance of high-intensity exercise in phenotype-negative mutation carriers "may be considered." This is a softer stance than HRS 2019 COR I on the same evidence. ([[sources/VA-SCD-ESC-2022]])
 - Reducing exercise after presentation is associated with better arrhythmic outcomes — patients who continued competitive exercise had significantly worse arrhythmic course (North American ARVC Registry, n=108 probands).
 - Among 129 ARVC patients with ICDs, the largest reduction in exercise dose (MET-hours/year) predicted best survival from ICD therapy (Wang et al.).
 
@@ -71,7 +73,7 @@ Activities ≥6 METs are vigorous-intensity and should be avoided or performed v
 
 ## Connections
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- Related to [[entities/ARVC]]
+- Related to [[entities/ARVC]] — disease page; its Exercise and Sport section summarises this page
 - Related to [[entities/PKP2]]
 - Related to [[concepts/Sudden-Cardiac-Death]]
 - Related to [[concepts/Sports-Cardiology-SDM]]

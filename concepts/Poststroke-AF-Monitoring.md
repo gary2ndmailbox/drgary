@@ -3,6 +3,8 @@ dg-publish: true
 title: "Post-Stroke AF Monitoring"
 tags: [atrial-fibrillation, stroke-prevention, cardiac-monitoring, anticoagulation, guidelines]
 last_updated: 2026-05-25
+aliases: ["ESUS AF Monitoring", "Cryptogenic Stroke AF"]
+summary: "Post-stroke AF monitoring refers to the systematic surveillance for atrial fibrillation (AF) after ischemic stroke or TIA, with the goal of identifying occult AF that would change secondary stroke..."
 ---
 
 # Post-Stroke AF Monitoring
@@ -42,6 +44,24 @@ Post-stroke AF monitoring refers to the systematic surveillance for atrial fibri
 - 2021 AHA/ASA guideline: long-term cardiac monitoring Class 2a/B for CS/ESUS
 - 2023 ACC/AHA/ACCP/HRS AF guideline: ICM for stroke/TIA of undetermined cause Class 2a/B; anticoagulation thresholds for AHRE ≥24h + CHA₂DS₂-VASc ≥2 (Class 2a/A); AHRE 5 min–24h + CHA₂DS₂-VASc ≥3 (Class 2b/B); not recommended for <5 min (Class 3/B)
 - **Recommendation:** Prolonged cardiac monitoring (2–4 weeks) should be offered if candidate for anticoagulation; 24–48h monitoring has limited yield; ICM in select higher-risk patients if initial external monitoring unrevealing; anticoagulation for AF ≥5 min + CHA₂DS₂-VASc ≥3 ([[sources/arrhythmia-monitoring-stroke-acc-2024]], very high)
+
+### The PFO Decision Depends on This — and Nobody Agrees How Much Is Enough
+
+In a patient with a cryptogenic stroke and a patent foramen ovale, closure is only appropriate if AF has been adequately excluded. Two credible bodies give very different answers, and the difference changes who gets a device ([[sources/pfo-jama-2025]], rating: high):
+
+| Source | Recommended monitoring before deciding on PFO closure |
+|---|---|
+| AHA/ASA 2021 | **At least 24 hours** after ischaemic stroke |
+| Consortium of 8 European societies | **6 months** in patients at high AF risk (uncontrolled hypertension, diabetes, LVH, left atrial enlargement, heart failure) |
+
+- **ESO 2024 expert consensus** (votes, not evidence): 24-hour telemetry or Holter before closure in patients under 55 (8/9); **ILR for patients over 60** (7/9); continue monitoring to recorder end-of-life in anyone already implanted (8/9); **against systematic device implantation after closure** (8/9); **ILR for recurrent stroke after closure** with negative short-term monitoring (8/9). ([[sources/pfo-eso-2024]], rating: very high)
+- **PFO closure itself causes AF.** New-onset AF is **4.5 times more frequent** after closure in pooled individual-patient data (5.0% vs 1.1%), with **2.4% versus 0.8% occurring beyond day 45** (RR 2.60, 1.44–4.70) and 46% of the excess being transient and confined to the first 45 days. **Venous thromboembolism also rose (1.4% vs 0.5%, RR 2.59)** — an unexplained signal absent from both guidelines. ([[sources/pfo-jama-2021]], rating: very high)
+- **AF after closure is predicted by the same variables that make a PFO unlikely to be causal** — older age, male sex, larger device. Age raises the odds by 1.67 per decade, a 25 mm left disc by 2.67, male sex by 4.78. Post-45-day AF rises 4.41% in PASCAL "unlikely" patients against 0.65% in "probable".
+- **The patients most likely to have had a PFO-related stroke are the least likely to develop device-related AF.** That inverse relationship is the strongest argument for a causal-likelihood instrument and against closing on anatomy or convenience.
+- **The yield of monitoring in PFO patients may be lower, not higher:** across 13,245 patients, AF detection was lower in those with stroke and PFO than without (RR 0.52), and lower in PFOs found on TTE than TOE — suggesting larger PFOs shunt more and fibrillate less. ([[sources/pfo-eso-2024]])
+- **Pooled AF detection with long-term monitoring after closure is 10% (5–15)**, with no recurrent stroke recorded in the monitored cohorts — but there is no control arm, so whether detecting it changes outcome is unknown.
+
+See [[concepts/Patent-Foramen-Ovale]] and [[concepts/PFO-Closure-Selection]] for the treatment decision this monitoring feeds.
 
 ### Anticoagulation Thresholds After Post-Stroke AF Detection
 
@@ -90,6 +110,8 @@ Used to stratify which patients warrant extended/implantable monitoring; helps g
 - Not useful: cognitive impairment post-stroke; cost-limited patients; monitoring for short AF episodes; clinical decision-making without medical-grade confirmation
 
 ## Contradictions / Open Questions
+- **Two credible monitoring durations for the same decision, differing by a factor of 180.** AHA/ASA 2021 says 24 hours is enough to proceed with PFO closure; eight European societies say 6 months in high-risk patients. A 62-year-old with hypertension and left atrial enlargement will be closed after a day of telemetry in one system and monitored for half a year in another — and one of those two patients is being treated for the wrong disease. ([[sources/pfo-jama-2025]], rating: high)
+- **Whether AF detected after a PFO-associated stroke should change management is unresolved.** Prolonged monitoring detects AF in 10% of patients after closure, and AF detected after a stroke carries a *lower* future stroke risk than AF known beforehand (26% lower in one analysis) — which raises the possibility that some of what is found is incidental and does not warrant anticoagulation. ([[sources/pfo-eso-2024]], rating: very high)
 - **Does monitoring actually reduce stroke?** Observational studies show RR 0.29 reduction; RCTs show RR 0.72 (NS). LOOP trial found no stroke reduction despite 3× more AF diagnosed and anticoagulated. Ongoing trials (SAFFO, Find-AF2) needed. ([[sources/arrhythmia-monitoring-stroke-acc-2024]], very high)
 - **Is post-stroke AF the cause of the stroke?** Multiple studies show temporal discordance between AF episodes and stroke timing; subclinical AF ≥5 min occurs equally in older adults with and without stroke — AF may be a risk marker rather than direct cause ([[sources/arrhythmia-monitoring-stroke-acc-2024]], very high)
 - **Anticoagulation threshold for short AF episodes:** OAC benefit for 5 min–24h AF is Class 2b/B — only "may be reasonable"; evidence from ARTESIA/NOAH meta-analysis supports OAC reducing stroke (RR 0.68) but with increased bleeding — net benefit requires individualized SDM ([[sources/arrhythmia-monitoring-stroke-acc-2024]], very high)
@@ -98,6 +120,7 @@ Used to stratify which patients warrant extended/implantable monitoring; helps g
 - **Consumer device accuracy post-stroke:** All major consumer device trials excluded or under-represented elderly/post-stroke patients; performance in this population is uncertain
 
 ## Connections
+- Related to [[concepts/Patent-Foramen-Ovale]] — how much monitoring is enough before attributing the stroke to a PFO
 - Related to [[concepts/Subclinical-AF]] — overlapping anticoagulation thresholds; post-stroke context adds important nuance
 - Related to [[concepts/Atrial-Cardiomyopathy]] — ARCADIA criteria for atrial cardiomyopathy as AF risk predictor; atrial substrate predisposing to both AF and stroke
 - Related to [[concepts/Inter-Atrial-Block]] — P-wave markers predictive of post-stroke AF
@@ -108,3 +131,6 @@ Used to stratify which patients warrant extended/implantable monitoring; helps g
 
 ## Sources
 - [[sources/arrhythmia-monitoring-stroke-acc-2024]]
+- [[sources/pfo-jama-2021]]
+- [[sources/pfo-eso-2024]]
+- [[sources/pfo-jama-2025]]

@@ -3,15 +3,21 @@ dg-publish: true
 title: "Left Cardiac Sympathetic Denervation"
 tags: [surgery, channelopathies, LQTS, CPVT, arrhythmia-management]
 last_updated: 2026-05-16
+aliases: ["LCSD"]
+summary: "Left cardiac sympathetic denervation (LCSD) is a surgical procedure involving thoracoscopic dissection of the lower half of the left stellate ganglion together with the first four thoracic ganglia (T1–T4)."
 ---
 
 # Left Cardiac Sympathetic Denervation
 
 ## Definition
-Left cardiac sympathetic denervation (LCSD) is a surgical procedure involving thoracoscopic dissection of the lower two-thirds of the left stellate ganglion along with upper thoracic ganglia. It disrupts the primary sympathetic input to the heart, reducing catecholamine-driven arrhythmogenesis.
+Left cardiac sympathetic denervation (LCSD) is a surgical procedure involving thoracoscopic dissection of the **lower half of the left stellate ganglion together with the first four thoracic ganglia (T1–T4)**. It disrupts the primary sympathetic input to the heart, reducing catecholamine-driven arrhythmogenesis. ([[sources/inherited-arrhythmias-nrdp-2020]], rating: very high; [[sources/lqts-nejm-2025]], rating: very high)
 
 ## Key Concepts
+- **Rationale and permanence:** LCSD interrupts noradrenaline release from the left cardiac sympathetic nerves, which are quantitatively dominant at the ventricular level, and raises the ventricular fibrillation threshold. Because it is a **preganglionic** denervation, there is no reinnervation and no post-denervation supersensitivity. ([[sources/inherited-arrhythmias-nrdp-2020]], rating: very high)
 - **Indication in LQTS:** Recommended as an additional treatment when β-blockers are insufficient or intolerable. Post-LCSD QTc <500 ms predicts procedural effectiveness; persistent QTc >500 ms post-LCSD indicates elevated SCD risk and ICD candidacy. ([[sources/channelopathies-jaha-2025]])
+- **Broader indications:** LCSD is also indicated for primary prevention in patients who are asymptomatic on beta-blockers but remain high-risk (QTc >500 ms or T-wave alternans), for preventing multiple shocks in patients with an ICD, and for low-risk patients intolerant of beta-blockers. ([[sources/inherited-arrhythmias-nrdp-2020]])
+- **The operation must be complete.** To be effective, LCSD requires section of the lower half of the left stellate ganglion plus T1–T4; the **most common reason for post-LCSD breakthrough events is a suboptimal procedure in which only the left stellate ganglion was removed**. Results are therefore not transferable between centres. ([[sources/inherited-arrhythmias-nrdp-2020]])
+- **Sequential right-sided denervation, never upfront bilateral.** If LCSD fails, right cardiac sympathetic denervation is added to achieve complete bilateral sympathectomy; performing bilateral denervation first is unjustified because it doubles complication risk and removes an important component of adrenergic control. ([[sources/inherited-arrhythmias-nrdp-2020]])
 - **Electrical storm — 90% ICD shock reduction:** In patients with electrical storms (multiple VT/VF episodes requiring appropriate ICD interventions), LCSD reduces the annual incidence of ICD shocks by **90%**, thus preserving quality of life. Clinically significant QTc shortening occurs in most patients post-LCSD, and this shortening is associated with greater long-term protection. ([[sources/lqts-nejm-2025]], rating: very high)
 - **ICD should not be placed without LCSD discussion:** Given the constantly growing number of centres performing LCSD worldwide, there is no longer justification to implant an ICD in patients with recurrent syncope on beta-blockers without first informing them of the pros and cons of LCSD vs ICD. ([[sources/lqts-nejm-2025]])
 - **Indication in CPVT:** Effective antiarrhythmic intervention in patients refractory to pharmacological treatment; reduces proarrhythmogenic sympathetic stimulation. ([[sources/channelopathies-jaha-2025]])
@@ -46,4 +52,5 @@ Left cardiac sympathetic denervation (LCSD) is a surgical procedure involving th
 - [[sources/VA-SCD-ESC-2022]]
 - [[sources/precision-lqts-tcm-2024]]
 - [[sources/cpvt-jcm-2024]]
+- [[sources/inherited-arrhythmias-nrdp-2020]]
 - [[sources/lqts-nejm-2025]]

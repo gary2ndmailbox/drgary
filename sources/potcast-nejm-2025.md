@@ -95,7 +95,7 @@ Potassium, ventricular arrhythmias, ICD, mineralocorticoid receptor antagonist, 
 
 ## Key Entities Mentioned
 - [[entities/ICD]] — trial population exclusively ICD patients; appropriate ICD therapy as primary endpoint component
-- [[entities/Mineralocorticoid-Receptor-Antagonists]] — one arm of the potassium-raising intervention; MRA-mediated potassium rise implicated as partial mechanism behind prior HF landmark trials
+- [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] — one arm of the potassium-raising intervention; MRA-mediated potassium rise implicated as partial mechanism behind prior HF landmark trials
 
 ## Wiki Pages Updated
 - `wiki/sources/potcast-nejm-2025.md` — created (this file)

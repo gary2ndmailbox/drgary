@@ -104,4 +104,4 @@ Referral to a transplant centre ≠ immediate listing. Early referral allows ful
 - Related to [[concepts/PAH-Risk-Stratification]] — REVEAL score and ESC/ERS risk strata drive referral/listing decisions
 
 ## Sources
-- [[sources/PHT-RVsupport-WSPH-2019]] (high)
+- [[sources/PHT-RVsupport-WSPH-2019]]

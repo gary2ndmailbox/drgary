@@ -81,11 +81,11 @@ Hypertriglyceridemia is defined by elevated fasting triglyceride (TG) levels and
 
 ## Connections
 - Related to [[concepts/APOC3-Inhibition]] — mechanism and clinical data for APOC3-targeting therapies
-- Related to [[concepts/Dyslipidemia-Management]] — full lipid management framework including TG section
+- Related to [[concepts/Dyslipidemia]] — full lipid management framework including TG section
 - Related to [[entities/Olezarsen]] — the lead clinical APOC3 ASO
 - Related to [[concepts/ASCVD-Risk-Assessment]] — TG and remnant cholesterol as emerging ASCVD risk factors
 - Related to [[entities/CTX310]] — durable ANGPTL3 editing producing simultaneous LDL-C and TG reduction
 
 ## Sources
-- [[sources/olezarsen-essence-timi73b-nejm-2025]] — ESSENCE-TIMI 73b Phase 3 RCT; olezarsen −58–61 pp TG; 85–89% TG normalization; remnant cholesterol up to −70%
-- [[sources/CRISPR-Cas9-NEJM-2025]] — CTX310 Phase 1: −55.2% TG alongside −48.9% LDL-C at 0.8 mg/kg; simultaneous LDL-C/TG lowering not achieved by existing agents
+- [[sources/olezarsen-essence-timi73b-nejm-2025]]
+- [[sources/CRISPR-Cas9-NEJM-2025]]

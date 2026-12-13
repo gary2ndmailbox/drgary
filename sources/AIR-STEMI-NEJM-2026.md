@@ -111,7 +111,7 @@ The authors set AIR-STEMI against the two prior randomized comparisons of angiog
 
 ## Key Concepts Mentioned
 - [[concepts/Angiography-Based-Coronary-Physiology]] — the technique tested; AIR-STEMI is its **first outcome-based randomized trial** in STEMI, complementing the diagnostic-accuracy evidence from FAST III
-- [[concepts/Multivessel-PCI-STEMI-Timing]] — the clinical question (how to select and when to treat nonculprit lesions); AIR-STEMI supplies the first direct head-to-head of physiology- vs angiography-guided completion
+- [[concepts/Complete-Revascularization]] — the clinical question (how to select and when to treat nonculprit lesions); AIR-STEMI supplies the first direct head-to-head of physiology- vs angiography-guided completion
 - [[concepts/Fractional-Flow-Reserve]] — the physiological index being estimated non-invasively; the ACS guidance question is directly affected
 - [[concepts/Intracoronary-Imaging-Guided-PCI]] — the parallel but distinct question of imaging-guided rather than physiology-guided PCI
 - [[concepts/Coronary-Microvascular-Dysfunction]] — relevant to the reliability of angiography-derived physiology in the acute setting

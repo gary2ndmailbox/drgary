@@ -3,6 +3,7 @@ dg-publish: true
 title: "HCM: Mechanism"
 tags: [hypertrophic-cardiomyopathy, sarcomere, ion-channels, calcium-handling, arrhythmogenesis]
 last_updated: 2026-11-24
+summary: "Hypertrophic cardiomyopathy (HCM) begins with a sarcomeric protein that generates too much force."
 ---
 
 # HCM: Mechanism

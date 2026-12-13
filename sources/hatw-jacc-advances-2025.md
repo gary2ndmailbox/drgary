@@ -76,7 +76,7 @@ acute coronary syndrome, hyperacute T-waves, occlusion myocardial infarction, ST
 
 ## Key Concepts Mentioned
 - [[concepts/Hyperacute-T-waves]] — primary subject; first quantitative definition derived and validated
-- [[concepts/OMI-NOMI-Paradigm]] — HATW score as objective tool within the OMI framework; confirms 41% STEMI sensitivity
+- [[entities/Acute-Coronary-Syndrome]] — HATW score as objective tool within the OMI framework; confirms 41% STEMI sensitivity
 - [[concepts/ST-T-Changes]] — T-wave amplitude vs. magnitude/symmetry distinction
 - [[concepts/Cardiac-Repolarization]] — T-wave morphology physiology underlying HATW features
 
@@ -86,5 +86,5 @@ acute coronary syndrome, hyperacute T-waves, occlusion myocardial infarction, ST
 
 ## Wiki Pages Updated
 - [[concepts/Hyperacute-T-waves]] — added quantitative HATW score definition, derivation/validation performance, updated open questions
-- [[concepts/OMI-NOMI-Paradigm]] — added HATW score evidence, STEMI sensitivity confirmation
+- [[entities/Acute-Coronary-Syndrome]] — added HATW score evidence, STEMI sensitivity confirmation
 - [[entities/PMCardio-Queen-of-Hearts]] — added HATW score measurement role

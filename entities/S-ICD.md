@@ -2,6 +2,9 @@
 dg-publish: true
 title: "Subcutaneous ICD (S-ICD)"
 tags: [implantable-cardioverter-defibrillator, subcutaneous-ICD, sudden-cardiac-death, arrhythmia, heart-failure]
+last_updated: 2026-10-17
+aliases: ["Subcutaneous ICD", "SICD"]
+summary: "The subcutaneous ICD (S-ICD; Boston Scientific EMBLEM) delivers defibrillation via a subcutaneous coil lead (no intracardiac leads) with sensing from three sensing vectors using two subcutaneous electrodes..."
 ---
 
 # Subcutaneous ICD (S-ICD)
@@ -57,4 +60,4 @@ The subcutaneous ICD (S-ICD; Boston Scientific EMBLEM) delivers defibrillation v
 - Related to [[concepts/Conduction-Disorders-in-Young-Adults]] — young patients with long device lifetime benefit most
 
 ## Sources
-- [[sources/icd-crt-auc-2025]] — ACC/AHA/HRS 2025 AUC (primary source; PRAETORIAN and UNTOUCHED data)
+- [[sources/icd-crt-auc-2025]]

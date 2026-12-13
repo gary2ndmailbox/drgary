@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 title: "Right Bundle Branch Block"
-tags: [right-bundle-branch-block, ECG-criteria, ventricular-conduction-delay, bifascicular-block, Brugada-syndrome]
+tags: [right-bundle-branch-block, ecg-criteria, ventricular-conduction-delay, bifascicular-block, brugada-syndrome]
 last_updated: 2026-05-30
 ---
 
@@ -114,6 +114,7 @@ RBBB is an intraventricular conduction disturbance in which impulses fail to tra
 - **Rate-dependent RBBB vs VT:** Rate-dependent RBBB (Ashman phenomenon) can be very difficult to distinguish from sustained VT on a surface ECG without careful analysis of P-QRS relationships; clinical context is essential
 
 ## Connections
+- Part of [[concepts/ECG-Conduction-Disturbances]] — the parent overview
 - Related to [[concepts/ECG-Conduction-Disturbances]] — AHA 2009 RBBB criteria; bifascicular/trifascicular terminology
 - Related to [[entities/Brugada-Syndrome]] — pseudo-RBBB pattern; Chiale maneuver to unmask concealed Brugada
 - Related to [[concepts/Atrioventricular-Block]] — bifascicular block + syncope/HV ≥70 ms → EPS/PPM
@@ -124,6 +125,6 @@ RBBB is an intraventricular conduction disturbance in which impulses fail to tra
 - Related to [[concepts/Fascicular-Blocks]] — masquerading RBBB (LAH concealing RBBB); RBBB + LPFB near-trifascicular block and prognosis
 
 ## Sources
-- [[sources/rbbb-ccr-2021]] — primary RBBB clinical review; epidemiology, anatomy, ECG criteria, causes, prognosis, Brugada differential
-- [[sources/ecg-bbb-aha-2009]] — AHA/ACCF/HRS 2009 formal RBBB criteria
-- [[sources/hemiblock-circ-2007]] — masquerading RBBB phenomenon; RBBB + LPFB prognosis (80-87% MI mortality; 42% complete AV block)
+- [[sources/rbbb-ccr-2021]]
+- [[sources/ecg-bbb-aha-2009]]
+- [[sources/hemiblock-circ-2007]]

@@ -1,8 +1,8 @@
 ---
 dg-publish: true
 title: "OSA Arrhythmogenic Substrate"
-tags: [obstructive-sleep-apnea, atrial-fibrillation, atrial-remodeling, arrhythmogenesis, sleep-disordered-breathing, ventricular-arrhythmia]
-last_updated: 2026-04-29
+tags: [obstructive-sleep-apnea, atrial-fibrillation, atrial-remodeling, arrhythmogenesis, sleep-disordered-breathing, ventricular-arrhythmias]
+last_updated: 2026-11-20
 ---
 
 # SDB Arrhythmogenic Substrate
@@ -37,7 +37,26 @@ The SDB arrhythmogenic substrate describes the complex, dynamic, and multilayere
 ### Dynamic, Cumulative Risk
 - AF risk increases cumulatively: the baseline rises with progressive structural remodeling while acute arrhythmogenic spikes occur with each apnea event.
 - The combined substrate is "complex and dynamic" — the absolute risk varies moment-to-moment (nocturnal peaks during apneic events) and year-to-year (progressive structural baseline). ([[sources/osa-af-jama-2018]])
-- **VARIOSA-AF:** Nights with highest SDB severity had **2× the likelihood of ≥1 hour of AF the following day** vs. nights with lowest SDB severity; AF episodes did not predict respiratory events — SDB → AF directionality confirmed. ([[sources/sdb-arrhythmia-aha-2022]])
+- **VARIOSA-AF:** Nights with highest SDB severity had **2× the likelihood of ≥1 hour of AF the following day** vs. nights with lowest SDB severity; that study did not find AF episodes predicting respiratory events, and read the asymmetry as SDB→AF directionality. **A later, larger device cohort found the reverse direction too, so the asymmetry was a property of that sample rather than of the biology** — see below. ([[sources/sdb-arrhythmia-aha-2022]]; [[sources/ddaf-ddsa-hrs-2026]], rating: medium)
+
+### Bidirectional Day-Level Evidence (ACaSA)
+
+The only dataset to test both directions at day resolution comes from continuous dual-chamber pacemaker telemetry: 218 patients, 112,242 matched patient-days, severe sleep apnea defined as a device respiratory disturbance index **≥20/h** and a device-detected AF episode as **≥6 minutes** of daily burden. ([[sources/ddaf-ddsa-hrs-2026]], rating: medium)
+
+| Pathway | Exposure | Outcome | OR (95% CI) |
+|---|---|---|---|
+| 1 | Previous-day AF burden 6 min–1 h vs <6 min | Incident severe sleep apnea | 1.38 (1.10–1.74) |
+| 1 | Previous-day AF burden 1–12 h | Incident severe sleep apnea | 1.81 (1.52–2.15) |
+| 1 | Previous-day AF burden ≥12 h | Incident severe sleep apnea | **2.52 (1.97–3.22)** |
+| 2 | Severe sleep apnea vs none | Incident AF episode onset | 1.35 (1.10–1.64) |
+| 3 | Severe sleep apnea vs none | **Continuation** of an ongoing AF episode | **2.39 (1.47–3.88)** |
+
+- **The AF→apnoea direction is graded and was previously the less established one:** the absolute probability of a severe apnoea night rose 14.2% → 21.8% → 22.5% → 29.7% across the four burden categories
+- **Sleep apnea acts on both initiation and maintenance of AF**, and more strongly on maintenance — the probability of an ongoing episode continuing into the next day roughly doubled, 7.3% → 14.1%
+- **The effect is short-acting.** Imposing a full-day lag abolished the onset association entirely (OR 0.98, 0.80–1.20; P = .834), which is consistent with a transient autonomic or haemodynamic stressor rather than a durable one
+- **Absolute risks are small at the population level** (0.20% → 0.28% daily for AF onset) but 1.04% → 1.45% in the 82 patients with a history of paroxysmal or persistent AF
+- **The mechanism proposed for AF→apnoea is the reverse of the usual one:** reduced cardiac output, loss of atrial contribution to filling and altered volume status destabilising respiration — which predicts **central** rather than obstructive events, and the device cannot distinguish them
+- Clinical inference offered, untested: untreated sleep apnea may leave ablation patients vulnerable to recurrence, and untreated AF may leave CPAP patients with residual nocturnal instability
 - The proportion of patients with sleep apnea is **greater in more severe AF** (high-frequency paroxysmal or persistent) than less severe (low-frequency paroxysmal), consistent with cumulative substrate accumulation. ([[sources/osa-af-jama-2018]])
 
 ### Circadian Rhythm Mechanisms
@@ -91,6 +110,9 @@ The SDB arrhythmogenic substrate describes the complex, dynamic, and multilayere
 - OSA reduces efficacy of all AF therapies — antiarrhythmic drugs, cardioversion, and catheter ablation — through persistent substrate. ([[sources/osa-af-jama-2018]])
 
 ## Contradictions / Open Questions
+- **The direction of the association is no longer one-way, and the earlier claim that it was one-way came from a single study.** VARIOSA-AF found sleep apnea predicting AF without AF predicting respiratory events; ACaSA then found both, at day resolution and in a larger cohort, with the AF→apnoea pathway graded across four burden categories. Directionality cannot be settled by whichever analysis reports an asymmetry; it requires a design that can measure both sides on the same clock. ([[sources/sdb-arrhythmia-aha-2022]]; [[sources/ddaf-ddsa-hrs-2026]], rating: medium)
+- **The reverse pathway is consistent with both obstruction and central apnoea, and the device cannot tell them apart.** The proposed mechanism — reduced cardiac output, lost atrial contribution to filling, volume shifts — is a recognised trigger for central sleep apnea, and CSA is itself AF-associated in the other direction. If the AF→apnoea signal is largely central, it is not the OSA substrate this page describes but a different, bidirectional loop. ([[sources/ddaf-ddsa-hrs-2026]], rating: medium)
+- **The measurement windows overlap, so the "one-day" precedence is partly an artefact of clock definitions.** The respiratory index is measured from midnight to 05:00 and the AF day also begins at midnight, so an early-morning AF episode can precede the sleep measurement while being scored as the previous day's burden or the same day's outcome depending on the pathway. The 1-day lag analysis that abolished the association is the authors' own recognition of this, and it makes the temporal ordering weaker than the three-step framing suggests. ([[sources/ddaf-ddsa-hrs-2026]], rating: medium)
 - **Acute vs. chronic contribution weighting:** Whether eliminating acute apnea-associated changes via CPAP is sufficient to reverse structural substrate established by years of OSA is unresolved; observational data suggest benefit, but three RCTs have not confirmed this in AF-specific endpoints. ([[sources/osa-af-jama-2018]]; [[sources/sdb-arrhythmia-aha-2022]])
 - **AHI vs. hypoxemic burden:** The optimal metric to quantify OSA severity for arrhythmia risk prediction is unclear. Nocturnal hypoxemic burden (ODI) may better reflect substrate severity than AHI. ([[sources/sdb-arrhythmia-aha-2022]], [[sources/osa-af-jama-2018]])
 - **CSA causality:** The temporal relationship between AF and CSA is bidirectional — AF-induced circulatory delays can produce CSA, making it difficult to separate CSA as a cause vs. consequence of AF. ([[sources/sdb-arrhythmia-aha-2022]])
@@ -99,14 +121,17 @@ The SDB arrhythmogenic substrate describes the complex, dynamic, and multilayere
 
 ## Connections
 - Related to [[entities/Obstructive-Sleep-Apnea]]
-- Related to [[concepts/Sleep-Disordered-Breathing]]
+- Related to [[entities/Obstructive-Sleep-Apnea]]
 - Related to [[entities/Atrial-Fibrillation]]
 - Related to [[concepts/Catheter-Ablation-AF]]
 - Related to [[concepts/AF-CARE]]
 - Related to [[concepts/AF-Staging]]
 - Related to [[concepts/Sudden-Cardiac-Death]]
 - Related to [[entities/Heart-Failure]]
+- Related to [[concepts/Subclinical-AF]] — device-detected AF is the exposure and the outcome in the ACaSA analysis
+- Related to [[concepts/Remote-Patient-Monitoring]] — the telemonitoring that makes day-level bidirectional analysis possible
 
 ## Sources
 - [[sources/osa-af-jama-2018]]
 - [[sources/sdb-arrhythmia-aha-2022]]
+- [[sources/ddaf-ddsa-hrs-2026]]

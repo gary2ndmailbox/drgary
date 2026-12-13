@@ -3,6 +3,8 @@ dg-publish: true
 title: "Anderson-Fabry Disease (AFD)"
 tags: [fabry-disease, lysosomal-storage-disorders, cardiomyopathy, hypertrophic-cardiomyopathy, genetics]
 last_updated: 2026-05-02
+aliases: ["Fabry Disease", "Fabry"]
+summary: "Anderson–Fabry disease (AFD) is a rare X-linked lysosomal storage disorder caused by pathogenic variants in the GLA gene, leading to deficiency or dysfunction of the enzyme alpha-galactosidase A (α-Gal A)."
 ---
 
 # Anderson-Fabry Disease (AFD)
@@ -55,19 +57,9 @@ Anderson–Fabry disease (AFD) is a rare X-linked lysosomal storage disorder cau
 - **Diagnostic delay:** Average 14 years from symptom onset to diagnosis — unchanged in recent registry data. ([[sources/fabry-ehj-2024]], rating: high)
 
 ### Cardiac Involvement — See [[concepts/Fabry-Cardiomyopathy]]
-- HCM genocopy: biventricular concentric hypertrophy with papillary muscle prominence
-- HFpEF dominant HF phenotype: 40% of AFD patients by ESC criteria; 91% of these are HFpEF
-- Coronary microvascular dysfunction; MINOCA (common early presentation, especially females)
-- Arrhythmias: VT, AF, sinus bradycardia, AV conduction disturbances
-- CMR staging: Stage 1 (reduced T1 only) → Stage 2 (LVH + T2/LGE) → Stage 3 (extensive LGE + thinning) → Stage 4 (systolic dysfunction)
-- ([[sources/fabry-ehj-2024]], rating: high)
-
-### Conduction Disorders in Fabry Disease
-- **Short PR interval is an early conduction finding** in AFD, reflecting glycosphingolipid deposition in the AV node region and accessory pathways; this precedes progressive AVB.
-- Conduction tissue fibrosis and infiltration → more advanced AVB in later disease stages.
-- **6% of young patients with Anderson–Fabry disease require bradyarrhythmia devices** — making AFD a clinically relevant cause of conduction disease in young adults evaluated for unexplained CCD. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Device selection for symptomatic bradycardia with LVEF ≤35%:** ICD or CRT-D preferred over pacemaker alone in AFD (and Danon disease), given SCD risk from the underlying cardiomyopathy. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **CMR ECG-gating in Fabry disease:** The presence of LBBB can cause artifacts in T1 mapping due to mechanical dyssynchrony; manual correction of endocardial/epicardial contours required to maintain T1 mapping accuracy. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+- **HCM genocopy:** biventricular concentric hypertrophy with disproportionate papillary muscle prominence — morphologically indistinguishable from sarcomeric HCM without imaging or biochemistry.
+- **HFpEF is the dominant heart-failure phenotype:** 40% of AFD patients meet ESC criteria and 91% of those are HFpEF; coronary microvascular dysfunction with MINOCA is a common early presentation, particularly in women.
+- The cardiac phenotype, CMR staging, diagnostic red flags, conduction disease and cardiac management are set out in full on [[concepts/Fabry-Cardiomyopathy]]. ([[sources/fabry-ehj-2024]], rating: high)
 
 ### Disease-Specific Treatment
 
@@ -90,15 +82,6 @@ Anderson–Fabry disease (AFD) is a rare X-linked lysosomal storage disorder cau
 - Gene therapy (AAV2/6 — isaralgagene civaparvovec): Phase 1/2 (n=13) — supraphysiologic enzyme levels; 5 patients ceased ERT; Phase 3 pending. Safety concern: separate trial on FDA clinical hold (atypical HUS, renal vessel thrombosis)
 - mRNA therapy, siRNA nanoparticle SRT, iPSC-based strategies: preclinical
 - ([[sources/fabry-ehj-2024]], rating: high)
-
-### Cardiac Management (Key Specific Points)
-- **SGLT2 inhibitors — should be considered** for HFpEF (Class I ESC); may also benefit AFD nephropathy
-- **Cardiac myosin inhibitors (mavacamten) — must NOT be used** in AFD (approved only for sarcomeric obstructive HCM)
-- **HCM Risk-SCD calculator — must NOT be used** in AFD (not validated)
-- **Amiodarone — contraindicated** in AFD: interferes with lysosomal function, worsens enzymatic deficiency, impairs ERT/migalastat efficacy
-- **Prefer DOACs over warfarin** to minimise cerebral microbleed risk and warfarin nephropathy
-- ICD primary prevention: consider in massive LVH + extensive LGE, especially with syncope, NSVT, or pacing indication
-- ([[sources/fabry-ehj-2024]], rating: high; [[sources/esc-cmp-2023]], rating: very high)
 
 ### Female Fabry Disease — Reframing as X-Linked Dominant
 - Female patients with AFD should be regarded as **patients, not carriers** — unlike Hunter syndrome (also X-linked lysosomal) where females are genuinely rare.

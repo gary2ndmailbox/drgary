@@ -110,7 +110,7 @@ Pulmonary arterial hypertension, sotatercept, activin signaling, ACTRIIA-Fc, TGF
 - [[concepts/RV-PA-Coupling]] — RV function improvement with sotatercept; cardiac output unchanged despite PVR/mPAP reduction
 
 ## Key Entities Mentioned
-- [[concepts/pulmonary-hypertension]] — WHO group 1 PAH treatment; sotatercept expands beyond vasodilator-based approach
+- [[concepts/Pulmonary-Hypertension]] — WHO group 1 PAH treatment; sotatercept expands beyond vasodilator-based approach
 - [[entities/Sotatercept]] — clinical trial program development; PULSAR → SPECTRA → STELLAR → ZENITH
 
 ## Wiki Pages Updated

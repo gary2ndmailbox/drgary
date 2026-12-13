@@ -5,7 +5,7 @@ date_ingested: 2026-04-29
 source_type: guideline
 Citation: "Mehra R, Chung MK, Olshansky B, Dobrev D, Jackson CL, Kundel V, Linz D, Redeker NS, Redline S, Sanders P, Somers VK; on behalf of the American Heart Association Electrocardiography and Arrhythmias Committee of the Council on Clinical Cardiology; and Stroke Council. Sleep-disordered breathing and cardiac arrhythmias in adults: mechanistic insights and clinical implications: a scientific statement from the American Heart Association. Circulation. 2022;146:e119–e136."
 DOI: "https://doi.org/10.1161/CIR.0000000000001082"
-tags: [sleep-disordered-breathing, atrial-fibrillation, ventricular-arrhythmia, obstructive-sleep-apnea, arrhythmia-management]
+tags: [sleep-disordered-breathing, atrial-fibrillation, ventricular-arrhythmias, obstructive-sleep-apnea, arrhythmia-management]
 rating: very high
 raw_path: raw/Sleep-Disorder-Arrhythmia-AHA-2022.md
 ---
@@ -123,7 +123,7 @@ Sleep-disordered breathing, obstructive sleep apnea, central sleep apnea, Cheyne
 - High night-to-night AHI variability limits single-night assessments.
 
 ## Key Concepts Mentioned
-- [[concepts/Sleep-Disordered-Breathing]] — primary topic; OSA/CSA/CSB definitions, endotypes, diagnostic framework
+- [[entities/Obstructive-Sleep-Apnea]] — primary topic; OSA/CSA/CSB definitions, endotypes, diagnostic framework
 - [[concepts/OSA-Arrhythmogenic-Substrate]] — extended mechanistic framework; circadian, VTA, bradyarrhythmia additions
 - [[concepts/Catheter-Ablation-AF]] — OSA increases AF recurrence post-PVI; CPAP observational benefit
 - [[concepts/AF-CARE]] — SDB management as comorbidity pillar

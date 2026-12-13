@@ -3,6 +3,7 @@ dg-publish: true
 title: "Atrial Flutter"
 tags: [atrial-fibrillation, cardiac-arrhythmias, anticoagulation, supraventricular-tachycardia, catheter-ablation]
 last_updated: 2026-05-21
+aliases: ["AFL"]
 ---
 
 # Atrial Flutter (AFL)

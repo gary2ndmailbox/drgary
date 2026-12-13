@@ -112,8 +112,8 @@ The divergent conclusions are mechanistically coherent: in higher-risk elderly p
 - Open-label design inherent to device trial.
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Atrial-Appendage-Closure]] — NI vs NOAC in NOAC-eligible AF; bleeding superiority; contrasted with CLOSURE-AF in highest-risk population
-- [[concepts/Anticoagulation-in-AF]] — NOAC comparator; LAAO as alternative in eligible patients
+- [[entities/LAAO]] — NI vs NOAC in NOAC-eligible AF; bleeding superiority; contrasted with CLOSURE-AF in highest-risk population
+- [[concepts/NOAC-AF-Management]] — NOAC comparator; LAAO as alternative in eligible patients
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — pLAAO section updated; CHAMPION-AF result added alongside CLOSURE-AF; new contradiction documented

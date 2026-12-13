@@ -7,7 +7,7 @@ tags:
   - ischemic-cardiomyopathy
   - antiarrhythmic-drugs
   - ICD
-last_updated: 2026-05-16
+last_updated: 2026-10-24
 ---
 
 # VT Ablation in Ischemic Cardiomyopathy
@@ -42,6 +42,19 @@ Catheter ablation for ventricular tachycardia (VT) in patients with prior myocar
 - Among patients with VT on baseline antiarrhythmic therapy, ablation + continuation of baseline drugs was superior to escalation of antiarrhythmic drug therapy for a composite of death, ICD shock, or VT storm ([[sources/VA-SCD-ESC-2022]], rating: very high)
 - Together, VANISH and VANISH2 support ablation over drug escalation at multiple stages: whether naive to drugs or already on them
 
+### Earlier Randomised Trials and the Guideline Evidence Base
+| Trial | Population | Comparison | Key result |
+|---|---|---|---|
+| SMASH-VT (2007) | 128 post-MI patients with secondary-prevention ICD | Prophylactic substrate ablation vs medical therapy | Freedom from any appropriate ICD therapy 88% vs 67% (p=0.007); shocks 91% vs 69% (p=0.003); mortality 9% vs 17% (NS) |
+| VTACH (2010) | 107 ischaemic patients with tolerated VT | Ablation before ICD vs ICD alone | Freedom from recurrent VA at 2 years 47% vs 29% (p=0.045); time to recurrence 18.6 vs 5.9 months; mortality 8.5% vs 8.6% |
+| CALYPSO (2015) | Ischaemic ICD patients with prior appropriate therapy | Ablation vs AAD | Terminated after 27 patients; 41% of those failing screening were excluded because of prior AAD use |
+| SMS (2017) | 111 ischaemic patients with unstable VT | Substrate ablation + ICD vs ICD alone | Event-free survival 49.0% vs 52.4% (NS); spontaneous VA episodes 2.8 vs 8.1 (p=0.015) |
+
+- The 2019 consensus recommended ablation over drugs (Class I) for recurrent monomorphic VT in ischaemic heart disease despite chronic amiodarone, and conditionally for several other structural-heart-disease indications. The only recommendation supported by Level A evidence at that time was **Class IIb** for ablation after a first episode of monomorphic VT in ischaemic cardiomyopathy with an ICD; all other recommendations were Level B or C. ([[sources/vt-ablation-jaccep-2019]], rating: high)
+- Substrate targets include late potentials/LAVA, scar homogenisation, scar dechanneling and core isolation; non-inducibility remains the traditional endpoint but is imperfect and was not predictive in the non-ischaemic homogenisation study. ([[sources/vt-ablation-jaccep-2019]], rating: high)
+- Referral is often late: in a tertiary centre, 63% of structural-heart-disease referrals had ≥2 prior VT episodes separated by ≥1 month, and early referral was associated with a lower recurrence risk (HR 0.37, p=0.02). ([[sources/vt-ablation-jaccep-2019]], rating: high)
+- See [[concepts/VT-Ablation]] for the general mapping and technology overview.
+
 ### Substrate Approach and Procedural Standards
 - Ablation performed within 14 days of randomization in VANISH2
 - Standardized approach: VT induction → electroanatomic mapping of the ventricular substrate → radiofrequency delivery to render VT noninducible
@@ -64,8 +77,10 @@ Catheter ablation for ventricular tachycardia (VT) in patients with prior myocar
 - **Generalizability to non-ischemic VT:** VANISH2 restricted to post-MI patients. Non-ischemic cardiomyopathy (DCM, ACM) has different substrate characteristics and ablation outcomes; this evidence cannot be directly extrapolated.
 - **Operator variability:** Ablation outcomes depend heavily on operator/centre experience. VANISH2 was conducted at high-volume centres; real-world ablation outcomes at lower-volume centres may differ.
 - **Long-term amiodarone toxicity underestimated:** Median 4.3-year follow-up may understate cumulative amiodarone toxicity risk (pulmonary, thyroid, neurologic); longer follow-up would likely further widen the safety gap. ([[sources/vt-ablation-vanish2-nejm-2025]], [[sources/amiodarone-pulmonary-clin-chest-2004]])
+- **The guideline evidence base was thin.** Before VANISH2, the only Level A evidence for ablation in ischaemic VT was a Class IIb recommendation for a first episode of monomorphic VT; SMASH-VT, VTACH, VANISH and SMS were mostly Level B, and CALYPSO enrolled only 27 patients. VANISH2 now provides first-line randomised support but has not yet been incorporated into guidelines. ([[sources/vt-ablation-jaccep-2019]], rating: high) ([[sources/vt-ablation-vanish2-nejm-2025]], rating: very high)
 
 ## Connections
+- Part of [[concepts/VT-Ablation]] — the general ablation overview
 - Related to [[concepts/Electrical-Storm]] — ablation is Class I for SMVT-related ES; VANISH2 supports use before drug failure
 - Related to [[concepts/Amiodarone-Pulmonary-Toxicity]] — VANISH2 quantifies real-world pulmonary toxicity (1 death, 7 pulmonary infiltrates/fibrosis in AAD arm over 4.3 years)
 - Related to [[concepts/Catheter-Ablation-AF]] — ablation technology and technique parallels
@@ -76,4 +91,5 @@ Catheter ablation for ventricular tachycardia (VT) in patients with prior myocar
 
 ## Sources
 - [[sources/vt-ablation-vanish2-nejm-2025]]
+- [[sources/vt-ablation-jaccep-2019]]
 - [[sources/VA-SCD-ESC-2022]]

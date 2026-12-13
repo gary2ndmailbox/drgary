@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Antithrombotic Strategy in AF with Stable Coronary Artery Disease"
 tags: [atrial-fibrillation, coronary-artery-disease, anticoagulation, antithrombotic-therapy, edoxaban]
-last_updated: 2026-05-30
+last_updated: 2026-10-29
+aliases: ["AF + CAD Anticoagulation", "AFIRE", "EPIC-CAD"]
+summary: "Patients with atrial fibrillation and concomitant stable coronary artery disease (stable CAD) present an antithrombotic dilemma: AF mandates oral anticoagulation to prevent stroke/systemic embolism, while..."
 ---
 
 # Antithrombotic Strategy in AF with Stable Coronary Artery Disease
@@ -47,18 +49,43 @@ The most definitive RCT to date, using **standard-dose edoxaban** in a broader s
 
 **Key message:** OAC monotherapy markedly reduces net adverse events, driven overwhelmingly by bleeding reduction. Ischemic events appear similar, but the trial was **not powered to detect ischemic differences** — a small excess ischemic risk from dropping the antiplatelet cannot be excluded. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high)
 
+### ADAPT AF-DES — The DES-Specific Trial (2026, NEJM)
+The first monotherapy trial restricted to patients with a **second- or third-generation drug-eluting stent** at least one year earlier, and the first to use clopidogrel rather than aspirin as the comparator antiplatelet.
+
+**Design:** investigator-initiated, open-label, non-inferiority RCT with a prespecified sequential superiority test; 32 centres in South Korea; 960 patients; 12-month follow-up; non-inferiority margin 3.0 percentage points. ([[sources/adapt-af-des-nejm-2026]], rating: high)
+
+**Population:** AF with CHA₂DS₂-VASc ≥2; PCI ≥1 year earlier with a second- or third-generation DES; mean age 71.1 years; 21.4% women; mean CHA₂DS₂-VASc 4.1; mean HAS-BLED 2.7; median 32.8 months from PCI to randomisation; 64.8% had ACS at the index PCI.
+
+**Intervention:** apixaban 5 mg twice daily or rivaroxaban 20 mg daily alone, versus apixaban 5 mg twice daily or rivaroxaban 15 mg daily plus clopidogrel 75 mg daily. Only apixaban and rivaroxaban were used.
+
+| Outcome at 12 months | NOAC alone | NOAC + clopidogrel | Effect |
+|---|---|---|---|
+| Net adverse clinical events | 9.6% | 17.2% | RD −7.6 pp (−11.9 to −3.3); HR 0.54 (0.37–0.77); non-inferior and superior |
+| Major or CRNM bleeding | 5.2% | 13.2% | HR 0.38 (0.24–0.60) |
+| Major bleeding | 2.3% | 6.1% | HR 0.37 (0.18–0.74) |
+| Stent thrombosis | 0.4% | 0.4% | HR 0.99 (0.14–7.02) |
+| Stroke | 1.0% | 0.8% | HR 1.24 (0.33–4.64) |
+| Ischaemic composite (CV death, MI, stent thrombosis, stroke, embolism) | 3.3% | 4.0% | HR 0.84 (0.43–1.63) |
+
+(Table: [[sources/adapt-af-des-nejm-2026]])
+
+**Key message:** same structure as EPIC-CAD — the net benefit is a bleeding benefit, with no stent-thrombosis penalty from dropping clopidogrel beyond one year. A striking secondary observation: **inappropriate NOAC underdosing occurred in 11.3% of the monotherapy group but 29.0% of the combination group**, evidence that clinicians were offsetting the bleeding risk of continued antiplatelet therapy by weakening the anticoagulant. ([[sources/adapt-af-des-nejm-2026]])
+
 ### Mechanism of Net Benefit
 - The bleeding rate with dual antithrombotic therapy (~14%) substantially exceeds the ischemic event rate (~2%) in stable CAD + AF patients. A NACE endpoint will therefore be dominated by bleeding, mathematically favouring the less potent antithrombotic. This is a structural limitation of NACE endpoints. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high)
 - OAC alone is biologically plausible as sufficient therapy: OAC prevents cardioembolic stroke and reduces the thrombin-dependent component of coronary thrombosis; antiplatelet therapy targets ADP/thromboxane pathways, which are most relevant in the immediate post-stent period. Beyond 12 months, these additional pathways contribute less incrementally. ([[sources/CCS-AHA-2023]], rating: very high)
 
-### Current Guideline Recommendations (Pre-EPIC-CAD)
-- 2023 AHA/ACC CCD Guideline: After 1 year post-PCI in patients with AF, **DOAC monotherapy may be considered (COR 2b/C-LD)** — weak recommendation based on AFIRE. ([[sources/CCS-AHA-2023]], rating: very high)
-- EPIC-CAD provides stronger RCT evidence supporting this approach with standard-dose edoxaban in a population that includes medically managed stable CAD — guideline revision to a higher class of recommendation is anticipated.
+### Guideline Position After EPIC-CAD and ADAPT AF-DES
+- 2023 AHA/ACC CCD Guideline: After 1 year post-PCI in patients with AF, **DOAC monotherapy may be considered (COR 2b/C-LD)** — a weak recommendation based on AFIRE. ([[sources/CCS-AHA-2023]], rating: very high)
+- EPIC-CAD and ADAPT AF-DES together give randomised support in the two populations the guidelines describe — stable CAD whether revascularised or medically managed, and DES-treated patients beyond one year — with consistent bleeding-driven net benefit. Guideline revision to a higher class is now supported by two independent trials, though neither has been incorporated into a published guideline. ([[sources/edoxaban-af-cad-nejm-2024]]; [[sources/adapt-af-des-nejm-2026]])
+- **Neither trial supports stopping anticoagulation** in favour of antiplatelet therapy, and neither tested dropping the antiplatelet earlier than 6–12 months.
 
 ### Practical Guidance (Synthesis of Current Evidence)
 - In stable AF + CAD patients beyond 6–12 months from the index event/PCI: OAC monotherapy with a DOAC is a reasonable strategy, particularly when CHA₂DS₂-VASc is elevated and HAS-BLED confers high bleeding risk.
 - Both aspirin and P2Y12 inhibitors appear to have similar bleeding excess when combined with OAC in this stable phase.
 - The antiplatelet component appears to add little ischemic protection in the chronic stable CAD phase when OAC is already on board.
+- **In DES-treated patients beyond one year, the antiplatelet can be stopped without a stent-thrombosis penalty.** Stent thrombosis was 0.4% in both arms of ADAPT AF-DES, and the trial used clopidogrel as the comparator — the contemporary post-PCI antiplatelet. ([[sources/adapt-af-des-nejm-2026]])
+- **Check the anticoagulant dose before accepting a bleeding signal.** Underdosing was nearly three times more common when clopidogrel was continued; some of the excess bleeding in combination arms may be a prescribing behaviour rather than an intrinsic drug effect. ([[sources/adapt-af-des-nejm-2026]])
 - East Asian populations may have higher innate bleeding risk than Western populations — the absolute magnitude of benefit may be smaller in Western populations, but the directional effect is expected to be the same.
 
 ## Contradictions / Open Questions
@@ -67,6 +94,9 @@ The most definitive RCT to date, using **standard-dose edoxaban** in a broader s
 - **Net clinical outcome endpoint bias:** NACE inherently favours the less potent antithrombotic when bleeding events are far more frequent than ischemic events. EPIC-CAD, AFIRE, and OAC-ALONE all used composite endpoints that include bleeding, which by design will reach statistical significance more easily than a pure ischemic endpoint. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high)
 - **AFIRE non-standard dose:** AFIRE used rivaroxaban 10–15 mg vs the globally approved 20 mg/15 mg (renal) dose — the lower Japanese dose reduces bleeding but may also reduce ischemic protection. Direct comparability with EPIC-CAD (standard edoxaban) is limited. ([[sources/CCS-AHA-2023]], rating: very high)
 - **Optimal antithrombotic timing — when to transition from dual to mono:** RCTs have tested the ≥6–12 months threshold (post-PCI or post-ACS). Whether transitioning earlier (e.g., at 3 months) is safe is untested. ([[sources/CCS-AHA-2023]], rating: very high)
+- **A second positive trial does not add ischaemic precision.** ADAPT AF-DES points the same way as EPIC-CAD, but stroke was numerically higher with monotherapy (5 versus 4 events) and the ischaemic composite CI spanned unity; the possibility of a small ischaemic cost is unresolved. ([[sources/adapt-af-des-nejm-2026]])
+- **Both trials are open-label, single-country (South Korean) and East Asian**, where bleeding risk on antithrombotic therapy is higher; the absolute benefit in Western cohorts may be smaller. ([[sources/adapt-af-des-nejm-2026]]; [[sources/edoxaban-af-cad-nejm-2024]])
+- **ADAPT AF-DES does not answer the high-bleeding-risk patient.** Prior intracranial haemorrhage, recent gastrointestinal bleeding, severe anaemia or thrombocytopenia and high bleeding risk were exclusions — the group in which dropping clopidogrel is most attractive. ([[sources/adapt-af-des-nejm-2026]])
 
 ## Connections
 - Related to [[entities/Atrial-Fibrillation]] — OAC indication; ACS and stable CAD antithrombotic sections
@@ -78,5 +108,6 @@ The most definitive RCT to date, using **standard-dose edoxaban** in a broader s
 ## Sources
 - [[sources/noac-ehra-2018]]
 - [[sources/edoxaban-af-cad-nejm-2024]]
+- [[sources/adapt-af-des-nejm-2026]]
 - [[sources/CCS-AHA-2023]]
 - [[sources/ACS-AHA-2025]]

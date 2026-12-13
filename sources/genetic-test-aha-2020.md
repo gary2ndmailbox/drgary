@@ -5,7 +5,7 @@ date_ingested: 2026-04-29
 source_type: consensus
 Citation: "Musunuru K, Hershberger RE, Day SM, Klinedinst NJ, Landstrom AP, Parikh VN, Prakash S, Semsarian C, Sturm AC; on behalf of the American Heart Association Council on Genomic and Precision Medicine et al. Genetic testing for inherited cardiovascular diseases: a scientific statement from the American Heart Association. Circ Genom Precis Med. 2020;13:e000067."
 DOI: "https://doi.org/10.1161/HCG.0000000000000067"
-tags: [genetic-testing, cardiomyopathy, channelopathies, guideline, cascade-family-screening]
+tags: [genetic-testing, cardiomyopathy, channelopathies, guidelines, cascade-family-screening]
 rating: high
 raw_path: raw/Genetic-Test-AHA-2020.md
 ---

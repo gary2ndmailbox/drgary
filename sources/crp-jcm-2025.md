@@ -91,7 +91,7 @@ Cardiac rehabilitation; myocardial infarction; cardiac remodeling; mortality; il
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Rehabilitation]] — central subject; four-phase structure detailed
-- [[concepts/Illness-Perception-in-CR]] — illness perception as a modifiable Phase II adherence determinant
+- Illness perception in cardiac rehabilitation — illness perception as a modifiable Phase II adherence determinant
 
 ## Key Entities Mentioned
 - [[entities/Acute-Coronary-Syndrome]] — primary indication for CR; ACS epidemiology framed as context

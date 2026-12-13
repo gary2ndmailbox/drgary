@@ -3,6 +3,7 @@ dg-publish: true
 title: "Cardiac Repolarization"
 tags: [cardiac-electrophysiology, long-qt-syndrome, short-qt-syndrome, channelopathies, arrhythmia]
 last_updated: 2026-05-01
+summary: "Cardiac repolarization is the restoration of the resting membrane potential in cardiomyocytes following depolarization, mediated by coordinated outward K⁺ currents (IKs, IKr, IK1) that overcome residual..."
 ---
 
 # Cardiac Repolarization
@@ -55,6 +56,7 @@ Cardiac repolarization is the restoration of the resting membrane potential in c
 ### Primary vs Secondary ST-T Classification
 - **Primary ST-T changes** are repolarization abnormalities: myocardial ischemia, electrolyte disturbances (hyperkalemia, hypokalemia), tachycardia, sympathetic activation, and drug effects. In primary changes, the **QRS complex is normal** — the abnormal force originates in the repolarization process itself.
 - **Secondary ST-T changes** are activation (depolarization) abnormalities: LBBB, LVH, pre-excitation, PVCs, pacemaker. In all secondary cases, the mechanism is the same — slow, abnormal endocardium-to-epicardium depolarization → subendocardium repolarizes before subepicardium → reversed repolarization direction → discordant ST-T relative to QRS. ([[sources/STT-mechanism-ACA-2026]], rating: medium)
+- **Cardiac memory is the exception to resolution:** secondary change that persists for hours to days after normal activation resumes, explained experimentally by a pacing-induced fall in the epicardial phase 1 notch that keeps the transmural repolarization gradient reversed. See [[concepts/Cardiac-Memory]]. ([[sources/Cardiac-Memory-JACC-1993]], rating: medium)
 - **Ischemia injury current mechanism:** Partial depolarization of ischemic myocardium creates a voltage gradient at rest; during the TP/PQ period (when normal myocardium is fully repolarized), current flows between ischemic and normal zones. In subendocardial ischemia, this elevates the TP/PQ baseline, making the ST segment (which remains at its true position during AP phase II) appear **depressed**. In transmural ischemia, the baseline is depressed, making ST appear **elevated**. ([[sources/STT-mechanism-ACA-2026]])
 
 ## Contradictions / Open Questions
@@ -71,10 +73,10 @@ Cardiac repolarization is the restoration of the resting membrane potential in c
 ## Connections
 - Related to [[concepts/Cardiac-Action-Potential]]
 - Related to [[concepts/Torsades-de-Pointes]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[concepts/Polygenic-Risk-Score]]
 - Related to [[concepts/Drug-Induced-Arrhythmia]]
-- Related to [[concepts/Schwartz-Score]]
+- Related to [[entities/Long-QT-Syndrome]] — LQTS diagnostic criteria and Schwartz Score
 - Related to [[entities/Long-QT-Syndrome]]
 - Related to [[entities/Short-QT-Syndrome]]
 - Related to [[entities/Brugada-Syndrome]]

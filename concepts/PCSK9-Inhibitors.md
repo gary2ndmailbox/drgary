@@ -3,6 +3,8 @@ dg-publish: true
 title: "PCSK9 Inhibitors"
 tags: [PCSK9-inhibitors, LDL-cholesterol, dyslipidemia, cardiovascular-outcomes, lipid-lowering-therapy]
 last_updated: 2026-05-27
+aliases: ["PCSK9i", "PCSK9"]
+summary: "PCSK9 (proprotein convertase subtilisin/kexin type 9) inhibitors are agents that block the PCSK9 protein, thereby preventing LDL receptor degradation and increasing hepatic LDL-C clearance."
 ---
 
 # PCSK9 Inhibitors
@@ -92,7 +94,7 @@ PCSK9 (proprotein convertase subtilisin/kexin type 9) inhibitors are agents that
 - Related to [[concepts/Familial-Hypercholesterolemia]] — GoF PCSK9 mutations cause FH; PCSK9 mAbs partially effective in HoFH depending on LDLR genotype
 - Related to [[concepts/Dyslipidemia-Management]] — stepwise LDL-C lowering; PCSK9i as third-line after statin + ezetimibe
 - Related to [[concepts/Lipoprotein-a]] — PCSK9 mAbs reduce Lp(a) ~25%; not primary indication but secondary benefit
-- Related to [[concepts/PAD-Medical-Therapy]] — FOURIER PAD subgroup: greatest absolute MACE and limb event benefit
+- Related to [[entities/Peripheral-Artery-Disease]] — FOURIER PAD subgroup: greatest absolute MACE and limb event benefit
 - Related to [[concepts/Lipid-Gene-Therapy]] — inclisiran (siRNA), CRISPR-Cas9, and PCSK9 vaccines as future modalities
 - Related to [[concepts/ASCVD-Risk-Assessment]] — risk stratification determines who derives greatest absolute benefit from PCSK9i
 - Related to [[concepts/ANGPTL3-Inhibition]] — complementary LDL-C lowering mechanism, LDLR-independent; relevant for HoFH
@@ -100,7 +102,7 @@ PCSK9 (proprotein convertase subtilisin/kexin type 9) inhibitors are agents that
 - Related to [[concepts/Atherosclerosis-Pathophysiology]] — PCSK9's role in the plaque inflammatory cycle; TLR4/NF-κB signalling; foam cell formation; Ox-LDL cascade
 
 ## Sources
-- [[sources/pcsk9-inhibitors-nrc-2018]] — primary source (very high)
-- [[sources/pcsk9-jaha-2022]] — LDL-R-independent inflammation; TLR4/NF-κB pathway; PCSK9-resistin CRD structural homology; plaque biology (medium)
-- [[sources/verve102-pcsk9-nejm-2026]] — VERVE-102 PCSK9 base editing Phase 1 NEJM 2026; safety, dose-response, durability data (high)
-- [[sources/inclisiran-orion-nejm-2020]] — ORION-10 and ORION-11 Phase 3 RCTs; inclisiran efficacy (−50–54% LDL-C), safety, dose schedule (high)
+- [[sources/pcsk9-inhibitors-nrc-2018]]
+- [[sources/pcsk9-jaha-2022]]
+- [[sources/verve102-pcsk9-nejm-2026]]
+- [[sources/inclisiran-orion-nejm-2020]]

@@ -87,4 +87,4 @@ Maximal oxygen uptake (VO2max) is the finite rate of maximal oxygen transport fr
 - Related to [[concepts/Pulmonary-Hypertension]] — exercise PH defined by mPAP/CO slope; peak VO2 in PAH risk stratification
 
 ## Sources
-- [[sources/vo2max-jphysiol-2008]] — primary source
+- [[sources/vo2max-jphysiol-2008]]

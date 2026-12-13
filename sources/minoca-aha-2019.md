@@ -123,7 +123,7 @@ Three criteria must all be met:
 - [[concepts/Late-Gadolinium-Enhancement]] — CMRI role in MINOCA diagnosis; LGE to confirm myocardial necrosis and exclude myocarditis
 
 ## Key Entities Mentioned
-- [[entities/SCAD]] — spontaneous coronary artery dissection as MINOCA cause (not yet created)
+- Spontaneous coronary artery dissection (SCAD) — nonatherosclerotic MINOCA cause
 - [[entities/Atrial-Fibrillation]] — tachyarrhythmia-associated supply-demand mismatch as Type 2 MI cause
 
 ## Wiki Pages Updated

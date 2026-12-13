@@ -99,7 +99,7 @@ Hypertrophic cardiomyopathy, atrial fibrillation, catheter ablation, MYBPC3, MYH
 - **Only MYBPC3 and MYH7 studied:** Other HCM-causing genes not represented
 
 ## Key Concepts Mentioned
-- [[concepts/Atrial-Myopathy-in-HCM]] — central mechanism: genetic variants promote primary atrial fibrosis independent of LA pressure
+- [[concepts/HCM-Atrial-Myopathy]] — central mechanism: genetic variants promote primary atrial fibrosis independent of LA pressure
 - [[concepts/Catheter-Ablation-AF]] — PVI-based ablation strategy with additional substrate modification
 - [[concepts/Late-Gadolinium-Enhancement]] — atrial fibrosis is the substrate for AF (electroanatomical surrogate)
 
@@ -116,5 +116,5 @@ Hypertrophic cardiomyopathy, atrial fibrillation, catheter ablation, MYBPC3, MYH
 - `wiki/entities/HCM.md` — updated AF management section with genotype-specific ablation outcomes
 - `wiki/entities/Atrial-Fibrillation.md` — added HCM-genotype atrial myopathy substrate
 - `wiki/concepts/Catheter-Ablation-AF.md` — added HCM-genotype ablation section
-- `wiki/concepts/Atrial-Myopathy-in-HCM.md` — created (new concept page)
+- `wiki/concepts/HCM-Atrial-Myopathy.md` — created (new concept page)
 - `wiki/wikiindex.md` — updated with new source entry

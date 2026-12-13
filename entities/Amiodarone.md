@@ -2,6 +2,9 @@
 dg-publish: true
 title: "Amiodarone"
 tags: [amiodarone, antiarrhythmic-drugs, drug-toxicity, ventricular-arrhythmias, atrial-fibrillation]
+last_updated: 2026-10-15
+aliases: ["Cordarone"]
+summary: "Amiodarone is a benzofuran-derived iodine-rich antiarrhythmic agent classified as class III (potassium channel blockade) but uniquely affecting all four phases of the cardiac action potential."
 ---
 
 # Amiodarone
@@ -155,7 +158,7 @@ See dedicated concept page: [[concepts/Amiodarone-Pulmonary-Toxicity]]
 
 ## Connections
 - Related to [[entities/Dronedarone]] — non-iodinated structural derivative; DIONYSOS head-to-head comparison
-- Related to [[entities/Fabry-Disease]] — contraindicated; impairs lysosomal function and ERT/migalastat efficacy
+- Related to [[entities/Anderson-Fabry-Disease]] — contraindicated; impairs lysosomal function and ERT/migalastat efficacy
 - Related to [[concepts/Fabry-Cardiomyopathy]]
 - Related to [[entities/Atrial-Fibrillation]]
 - Related to [[entities/Heart-Failure]]

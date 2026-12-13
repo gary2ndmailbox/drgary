@@ -69,7 +69,7 @@ Cholesteryl ester transfer protein (CETP) inhibitors block the plasma protein th
 - **Comparison with injectable PCSK9 inhibitors:** PCSK9 mAbs achieve 45–64% LDL-C reduction vs 30% with obicetrapib monotherapy; however PCSK9 mAbs have only 15–30% Lp(a) lowering vs 33.5% with obicetrapib — the two agents have complementary lipid profiles; head-to-head data are absent
 
 ## Connections
-- Related to [[concepts/Dyslipidemia-Management]] — obicetrapib as emerging oral nonstatin LDL-C–lowering agent
+- Related to [[concepts/Dyslipidemia]] — obicetrapib as emerging oral nonstatin LDL-C–lowering agent
 - Related to [[concepts/Familial-Hypercholesterolemia]] — HeFH patients enrolled in BROADWAY; oral add-on option when injectable agents not feasible
 - Related to [[concepts/Lipoprotein-a]] — obicetrapib lowers Lp(a) by 33.5%; contrasts with statins (may raise Lp(a))
 - Related to [[concepts/ASCVD-Risk-Assessment]] — treatment gap between statin and PCSK9 inhibitor use in secondary prevention

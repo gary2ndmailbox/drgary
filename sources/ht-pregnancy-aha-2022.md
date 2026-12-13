@@ -28,7 +28,7 @@ AHA Scientific Statements, cardiovascular diseases, diagnosis, hypertension, pre
 ## Key Takeaways
 
 ### Epidemiology
-- HDP affect 7.5% per pregnancy; per-woman incidence 15.3% — better reflects population at future CVD risk [[sources/ht-pregnancy-aha-2022]] (rating: high)
+- HDP affect 7.5% per pregnancy; per-woman incidence 15.3% — better reflects population at future CVD risk
 - HDP are the 2nd leading cause of global maternal mortality (behind hemorrhage); CVD accounts for up to 50% of all maternal deaths
 - Pregnancy-related stroke hospitalizations increased >60% from 1994 to 2011; HDP-associated stroke rates doubled vs non-HDP
 - Incidence increasing due to advanced maternal age at first pregnancy and rising prevalence of obesity and cardiometabolic risk factors
@@ -160,7 +160,7 @@ AHA Scientific Statements, cardiovascular diseases, diagnosis, hypertension, pre
 - [[concepts/Hypertensive-Disorders-of-Pregnancy]] — central entity of this source; 4 types, epidemiology, immediate/long-term complications
 - [[concepts/Preeclampsia]] — detailed pathophysiology, sFlt-1/VEGF, phenotypes, aspirin prevention
 - [[concepts/Adverse-Pregnancy-Outcomes]] — HDP as the major APO driving long-term CVD
-- [[concepts/Prepregnancy-Cardiovascular-Health]] — preconception health as upstream modifiable risk
+- [[concepts/Adverse-Pregnancy-Outcomes]] — preconception health as upstream modifiable risk
 
 ## Key Entities Mentioned
 - [[entities/Maternal-Health-Disparities]] — maternal mortality ratios; HDP racial burden; implicit bias

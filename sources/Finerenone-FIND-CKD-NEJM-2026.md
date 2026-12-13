@@ -7,7 +7,7 @@ Citation: "Heerspink HJL, Neuen BL, Agarwal R, et al. Finerenone in Persons with
 DOI: "https://doi.org/10.1056/NEJMoa2604625"
 tags: [chronic-kidney-disease, finerenone, mineralocorticoid-receptor-antagonist, non-diabetic-CKD, randomized-controlled-trial]
 rating: very high
-raw_path: raw/original/Finerenone-FIND-CKD-NEJM-2026.pdf
+raw_path: raw/Finerenone-FIND-CKD-NEJM-2026.md
 ---
 
 # Finerenone in Persons with Chronic Kidney Disease without Diabetes

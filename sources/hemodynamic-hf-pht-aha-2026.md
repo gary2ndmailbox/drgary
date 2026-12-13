@@ -195,7 +195,7 @@ AHA Scientific Statements · cardiac catheterization · dyspnea paroxysmal · he
 - [[concepts/RV-PA-Coupling]] — exercise-induced PH; RV adaptation during exercise
 
 ## Key Entities Mentioned
-- [[concepts/pulmonary-hypertension]] — AVT protocols; PH reversibility testing
+- [[concepts/Pulmonary-Hypertension]] — AVT protocols; PH reversibility testing
 - [[entities/Heart-Failure]] — remote monitoring; exercise hemodynamics; LVAD ramp protocols
 - [[entities/CTEPH]] — PAC perioperative guidance
 

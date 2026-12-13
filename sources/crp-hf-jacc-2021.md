@@ -137,7 +137,7 @@ Cardiac rehabilitation; exercise training; heart failure; HF-ACTION; FITT; exerc
 - [[concepts/Cardiac-Rehabilitation-HF]] — comprehensive CR program for HF; main concept generated from this source
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — used for baseline evaluation and exercise prescription development in CR
 - [[concepts/Iron-Deficiency-in-HF]] — nutritional consideration in CR program planning
-- [[concepts/HF-COPD-Comorbidity]] — COPD coexistence affects ET tolerance and prescription
+- [[entities/COPD]] — COPD coexistence affects ET tolerance and prescription
 - [[concepts/CAM-in-Heart-Failure]] — yoga, tai chi mentioned as complementary exercise modalities in CR
 
 ## Key Entities Mentioned

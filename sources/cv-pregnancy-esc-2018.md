@@ -5,7 +5,7 @@ date_ingested: 2026-05-10
 source_type: guideline
 Citation: "Regitz-Zagrosek V, Roos-Hesselink JW, Bauersachs J, et al. 2018 ESC Guidelines for the management of cardiovascular diseases during pregnancy. Eur Heart J. 2018;39(34):3165–3241."
 DOI: "https://doi.org/10.1093/eurheartj/ehy340"
-tags: [pregnancy, guidelines, arrhythmias, PPCM, anticoagulation]
+tags: [pregnancy, guidelines, arrhythmia, PPCM, anticoagulation]
 rating: very high
 raw_path: raw/CV-Pregnancy-ESC-2018.md
 ---
@@ -156,7 +156,7 @@ Pregnancy, cardiovascular disease, modified WHO classification, congenital heart
 - [[entities/CPVT]] — non-selective beta-blockers Class I throughout pregnancy + 40 weeks postpartum
 - [[entities/Long-QT-Syndrome]] — postpartum high-risk period; non-selective beta-blockers; delivery risk tiers
 - [[entities/Atrial-Fibrillation]] — most common arrhythmia in pregnancy; management algorithm
-- [[concepts/pulmonary-hypertension]] — mWHO IV; termination discussed; PAH therapies
+- [[concepts/Pulmonary-Hypertension]] — mWHO IV; termination discussed; PAH therapies
 - [[entities/Heart-Failure]] — acute HF management; contraindicated drugs
 
 ## Wiki Pages Updated

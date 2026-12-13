@@ -5,7 +5,7 @@ date_ingested: 2026-04-25
 source_type: consensus
 Citation: "Hull LE, Aday AW, Bui QM, et al. Direct-to-consumer genetic testing for cardiovascular disease: a scientific statement from the American Heart Association. Circulation. 2025;151:e905–e917."
 DOI: "https://doi.org/10.1161/CIR.0000000000001304"
-tags: [genetic-testing, direct-to-consumer-genetics, polygenic-risk-scores, pharmacogenomics, precision-medicine]
+tags: [genetic-testing, direct-to-consumer-genetics, polygenic-risk-score, pharmacogenomics, precision-medicine]
 rating: high
 raw_path: raw/Consumer-Genetictest-AHA-2025.md
 ---

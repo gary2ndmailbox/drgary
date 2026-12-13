@@ -2,6 +2,7 @@
 dg-publish: true
 title: "Omecamtiv Mecarbil"
 tags: [cardiac-myosin-activator, heart-failure-reduced-EF, systolic-function, omecamtiv-mecarbil, myotrope]
+last_updated: 2026-10-15
 ---
 
 # Omecamtiv Mecarbil

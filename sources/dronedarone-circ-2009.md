@@ -120,7 +120,7 @@ Amiodarone; arrhythmia; atrial fibrillation; dronedarone
 - [[entities/Heart-Failure]] — ANDROMEDA safety signal; ATHENA population overlap
 
 ## Wiki Pages Updated
-- Created: [[wiki/sources/dronedarone-circ-2009]]
+- Created: `wiki/sources/dronedarone-circ-2009.md`
 - Created: [[wiki/entities/Dronedarone]]
 - Updated: [[wiki/entities/Amiodarone]]
 - Updated: [[wiki/entities/Atrial-Fibrillation]]

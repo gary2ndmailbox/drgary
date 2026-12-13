@@ -7,7 +7,7 @@ tags:
   - heritable-cardiovascular-disease
   - variant-interpretation
   - precision-medicine
-last_updated: 2026-05-17
+last_updated: 2026-10-24
 ---
 
 # Incidental Cardiovascular Genetic Variants
@@ -71,6 +71,12 @@ The framework integrates the likelihood that a variant is truly disease-associat
 - Decision to evaluate a VUS within the framework is case-by-case, in partnership with cardiovascular genetics experts
 - Segregation analysis (tracking co-segregation with phenotype across family members) is the most powerful mechanism to reclassify a VUS to LP/P ([[sources/genetic-cmp-jcf-2018]])
 
+### CPVT Gene Background Variation (RYR2/CASQ2)
+- In 6,517 clinical WES referrals, **8.8%** carried a rare RYR2 or CASQ2 variant (**97.7% VUS**), versus **6.0%** of 60,706 ExAC controls and **60.1%** of clinically robust CPVT cases — a signal-to-noise ratio of about **10:1**. ([[sources/cpvt-exome-circep-2017]], rating: high)
+- WES variants co-localised with **control** residues far more often than with CPVT-case residues (**60.4% vs 7.9%**), and only **10.5%** fell within a canonical RyR2 hotspot versus **80.2%** of case variants. ([[sources/cpvt-exome-circep-2017]], rating: high)
+- Among 140 variant-positive paediatric referrals with low pre-test suspicion, **none had clinical CPVT**; the only possible case had syncope plus a family history of sudden death and a likely pathogenic RyR2 variant. ([[sources/cpvt-exome-circep-2017]], rating: high)
+- **Implication:** an incidental CPVT-gene VUS in an asymptomatic patient is unlikely to be a disease marker; it should not trigger cascade testing, and a targeted CPVT panel — not WES — is the preferred test when CPVT is suspected. ([[sources/cpvt-exome-circep-2017]], rating: high)
+
 ### Special Considerations
 
 #### Diverse Populations
@@ -93,6 +99,7 @@ The framework integrates the likelihood that a variant is truly disease-associat
 - **Laboratory inconsistency:** Multiple studies document significant inter-laboratory variability in variant pathogenicity classification for the same variant (Amendola et al. 2016; Bland et al. 2018). The Bayesian framework recommends re-evaluating the laboratory's assessment — but this requires specialist expertise not available in most clinical settings. ([[sources/incident-gene-aha-2023]] — high)
 - **VUS clinical limbo:** The recommendation is to not communicate VUSs from clinical testing and not use them for cascade testing. In practice, probands with inherited cardiomyopathies or channelopathies carry VUSs in the majority of cases — meaning most families cannot access genetic-informed cascade testing despite having a likely heritable condition. ([[sources/incident-gene-aha-2023]] — high; [[sources/genetic-cmp-jcf-2018]] — very high)
 - **Diverse populations and equity:** Non-European ancestry individuals face systematically higher VUS rates, making the Bayesian framework harder to apply meaningfully. This inequality is acknowledged but no specific corrective framework is provided. ([[sources/incident-gene-aha-2023]] — high)
+- **CPVT shows the carrier-rate problem in its clearest form.** 8.8% of unselected WES referrals carry a CPVT-gene variant, while CPVT itself is rare; 97.7% of those variants are VUS and they resemble healthy variation more than case variation. ACMG recommends returning "known pathogenic" CPVT variants, but variant-first disclosure of VUSs in the absence of a phenotype is not supported by these data. ([[sources/cpvt-exome-circep-2017]], rating: high)
 
 ## Connections
 - Related to [[concepts/ACMG-Secondary-Findings]] — the ACMG SF framework is the primary incidental variant reporting policy; population prevalence 4%; lifespan data
@@ -114,3 +121,4 @@ The framework integrates the likelihood that a variant is truly disease-associat
 - [[sources/genetic-cmp-jcf-2018]]
 - [[sources/incident-gene-aha-2023]]
 - [[sources/genotype-lifespan-nejm-2023]]
+- [[sources/cpvt-exome-circep-2017]]

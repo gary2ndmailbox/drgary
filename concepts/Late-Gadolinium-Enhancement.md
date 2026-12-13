@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Late Gadolinium Enhancement (LGE)"
 tags: [multimodality-imaging, cardiomyopathy, diagnostics, sudden-cardiac-death]
-last_updated: 2026-05-01
+last_updated: 2026-12-09
+aliases: ["LGE", "Myocardial Scar CMR", "Cardiac MRI Scar"]
+summary: "Cardiac MRI technique detecting myocardial fibrosis, scar, and infiltration via inversion-recovery T1 sequences; pattern guides cardiomyopathy etiology, ischemic viability, and SCD/ICD risk."
 ---
 
 # Late Gadolinium Enhancement (LGE)
@@ -11,6 +13,18 @@ last_updated: 2026-05-01
 Late gadolinium enhancement (LGE) is a cardiac MRI technique that detects regions of myocardial fibrosis, scarring, or infiltration. Gadolinium contrast accumulates in areas with expanded extracellular matrix (fibrosis) or cell death, appearing as bright signal on inversion-recovery T1-weighted sequences acquired 5–20 minutes post-injection. LGE is distinct from ischaemic scar (subendocardial/transmural) — non-ischaemic LGE has characteristic distribution patterns that carry strong aetiological and prognostic implications in cardiomyopathies.
 
 ## Key Concepts
+
+### Quick-Reference LGE Pattern Matrix
+
+| Condition / Setting | Classic LGE Distribution | Key Clinical / Prognostic Threshold |
+|---|---|---|
+| **Ischemic MI / Viability** | Subendocardial → transmural (coronary territory) | Transmurality >50% → <10% contractile recovery; <25% → >90% recovery (sens 95%, NPV 90%) |
+| **HCM** | Patchy mid-wall in hypertrophied segments & RV insertion points (~65%) | **≥15% LV mass** → 2.32× SCD risk (ICD shared decision-making) |
+| **DCM / NDLVC** | Septal mid-wall (*LMNA*), ring-like subepicardial (*DSP*, *FLNC*, *PLN*), lateral epicardial (dystrophin) | Strongest VA predictor in DCM (**HR 5.55**; LGE + QRS ≥120 ms HR 9.53); guides ICD when LVEF >35% |
+| **ARVC** | Transmural RV + subepicardial/mid-mural LV free wall | Detects LV involvement missed by echo/TFC |
+| **Cardiac Amyloidosis** | Diffuse subendocardial (AL) or transmural (ATTR) with basal predilection | **PSIR mandatory** (myocardium nulls before blood pool); ECV >0.40 rises before LGE |
+| **Anderson-Fabry Disease** | Basal inferolateral mid-wall | **Low native T1** + basal inferolateral LGE (pathognomonic) |
+| **Myocarditis / Sarcoidosis** | Nonischemic subepicardial/mid-wall (basal septum ± inferolateral in sarcoid) | Pair with **T2 mapping or FDG-PET** (LGE alone cannot separate active inflammation from chronic scar) |
 
 ### Diagnostic Role Across Cardiomyopathy Phenotypes
 - **HCM:** LGE present in ~65% of patients; typically patchy mid-wall in areas of hypertrophy and at RV insertion points. Extensive LGE (≥15% of LV mass) is associated with 2.32-fold increased SCD risk and is used in shared decision-making for ICD implantation. ([[sources/esc-cmp-2023]])
@@ -25,7 +39,11 @@ Late gadolinium enhancement (LGE) is a cardiac MRI technique that detects region
 - In HCM, LGE ≥15% LV mass is associated with 2.32-fold increased risk of SCD/aborted SCD/appropriate ICD discharge (meta-analysis, n≈3000). ([[sources/esc-cmp-2023]])
 - In DCM and NDLVC, LGE burden influences ICD threshold decisions — high-risk genotype + LGE is a Class IIa indication for primary prevention ICD even with LVEF >35%. ([[sources/esc-cmp-2023]])
 - **In DCM specifically, LGE is the strongest single VA predictor:** pooled HR 5.55 [4.02–7.67] across 8 studies in the largest VA-specific DCM meta-analysis (n=11,451). All eight pooled studies showed consistent direction of effect. The combination of LGE + QRS ≥120 ms had HR 9.53 [2.84–31.98] in one study, suggesting additive risk. ([[sources/VA-DCM-Sammani-2020]])
+- LGE is present in **40–50%** of DCM; its presence, extent and location predict monomorphic VT irrespective of LVEF, and **midwall LGE** identifies elevated SCD risk even when LVEF is ≥40%. ([[sources/vt-dcm-hrs-2018]], rating: high)
+- **Absence of LGE may identify low arrhythmic risk even at LVEF ≤35%**, but it does not exclude polymorphic VT/VF, particularly after out-of-hospital cardiac arrest. ([[sources/vt-dcm-hrs-2018]], rating: high)
+- **LGE underestimates diffuse fibrosis.** Whole-heart histology shows that high burdens of diffuse and patchy fibrosis can remain undetected regardless of the LGE method; whole-heart T1 mapping is a candidate remedy but is unvalidated for substrate delineation. ([[sources/vt-dcm-hrs-2018]], rating: high)
 - In ARVC, LGE on CMR identifies LV involvement that Task Force Criteria underestimate. ([[sources/esc-cmp-2023]])
+- **LGE beats hypertrabeculation as a prognostic marker in genotyped DCM.** In 1,160 patients, LGE was present in 31.0% and carried adjusted HR **3.1 (2.1–4.8)** for major ventricular arrhythmia, while left ventricular hypertrabeculation — present in 30.5% — carried HR 0.93 (0.59–1.48). Hypertrabeculated patients had *less* LGE (24.7% vs 33.7%), which is why the imaging finding with the more alarming reputation is the one with no prognostic weight. ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[concepts/LV-Hypertrabeculation]].
 
 ### Ischaemic Viability Assessment
 - **Transmural extent of LGE** is the primary CMR viability tool in chronic CAD with LV dysfunction — predicts stepwise decreasing likelihood of segmental contractile recovery after revascularization (Kim et al., NEJM 2000). ([[sources/imaging-viability-aha-2020]], rating: very high)
@@ -65,6 +83,10 @@ Late gadolinium enhancement (LGE) is a cardiac MRI technique that detects region
 - **Ibrutinib cardiotoxicity:** Increased native T1/T2 by CMR was highly predictive of future MACE in haematologic malignancy patients on ibrutinib. ([[sources/ai-cardiooncology-aha-2025]])
 - CMR-derived ECV, native T1/T2, and LGE predict survival outcomes and can guide treatment in cardiac amyloidosis. ([[sources/ai-cardiooncology-aha-2025]])
 
+### Immune-Mediated Myocardial Inflammation — Active Injury vs Chronic Scar
+- **Integrating LGE with T2 mapping and FDG-PET:** Under the 2026 AHA Scientific Statement and revised Lake Louise Criteria (requiring 1 T2-based edema marker and 1 T1-based injury/fibrosis marker), nonischemic LGE must be interpreted alongside edema and metabolic signals because LGE persists after active inflammation resolves ([[sources/Immune-Mediated-Myocardial-Circ-2026]], rating: high). Co-localized T2 elevation or focal 18F-FDG PET uptake with nonischemic LGE indicates active or mixed inflammation, whereas persistent subepicardial, mid-wall, or patchy LGE with normal T2 and absent FDG uptake indicates inactive fibrotic remodeling (e.g., systemic sclerosis, chronic cardiac sarcoidosis, *DSP* cardiomyopathy) that generally does not warrant escalating immunosuppression. See [[concepts/Immune-Mediated-Myocardial-Inflammation]].
+- **CT delayed enhancement alternative:** When CMR is contraindicated or unavailable, late iodine enhancement CT (LIE-CT) and ECV-CT on ECG-gated ≥64-slice, dual-energy, or photon-counting scanners can delineate subepicardial or mid-wall nonischemic injury patterns analogous to LGE, although with lower soft-tissue contrast and inability to reliably separate edema from fibrosis ([[sources/Immune-Mediated-Myocardial-Circ-2026]]).
+
 ## Contradictions / Open Questions
 - **LGE quantification method — no consensus standard:** Multiple LGE quantification methods exist (2-SD, 5-SD, full-width half-maximum, visual). Only the 2-SD method has been validated against necropsy in HCM; other methods are widely used in published studies but produce different absolute LGE values. The ≥15% threshold for elevated SCD risk is inconsistently applicable across methods, yet guidelines apply it without specifying quantification technique. ([[sources/esc-cmp-2023]], [[sources/HCM-AHA-2024]])
 - **Periodic CMR for SCD surveillance — cost and capacity:** AHA 2024 recommends periodic CMR every 3–5 years for longitudinal SCD risk surveillance (Class IIb). ESC 2023 also recommends serial CMR every 2–5 years. In countries with limited CMR capacity or high out-of-pocket costs, systematic implementation is impractical for the majority of HCM patients. The recommendation assumes infrastructure that does not universally exist. ([[sources/HCM-AHA-2024]], [[sources/esc-cmp-2023]])
@@ -75,6 +97,7 @@ Late gadolinium enhancement (LGE) is a cardiac MRI technique that detects region
 - Related to [[sources/imaging-viability-aha-2020]]
 - Related to [[entities/HCM]]
 - Related to [[entities/DCM]]
+- Related to [[concepts/LV-Hypertrabeculation]] — the morphological finding LGE outperforms
 - Related to [[entities/NDLVC]]
 - Related to [[entities/ARVC]]
 - Related to [[entities/Anderson-Fabry-Disease]]
@@ -90,6 +113,7 @@ Late gadolinium enhancement (LGE) is a cardiac MRI technique that detects region
 - Related to [[sources/ai-cardiooncology-aha-2025]]
 - Related to [[concepts/Q-Wave-Remodeling]]
 - Related to [[sources/qwave-mri-jacc-imaging-2012]]
+- Related to [[concepts/Immune-Mediated-Myocardial-Inflammation]] — pairing nonischemic LGE with T2 mapping and FDG-PET to separate active inflammation from chronic scar
 
 ## Sources
 - [[sources/HCM-AHA-2024]]
@@ -100,3 +124,6 @@ Late gadolinium enhancement (LGE) is a cardiac MRI technique that detects region
 - [[sources/imaging-amyloidosis-aha-2021]]
 - [[sources/imaging-viability-aha-2020]]
 - [[sources/qwave-mri-jacc-imaging-2012]]
+- [[sources/vt-dcm-hrs-2018]]
+- [[sources/trabeculation-dcm-circ-2026]]
+- [[sources/Immune-Mediated-Myocardial-Circ-2026]]

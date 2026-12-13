@@ -7,7 +7,7 @@ Citation: "Hausleiter J, Stocker TJ, Geisler T, et al. Tricuspid-valve intervent
 DOI: "https://doi.org/10.1056/NEJMoa2606934"
 tags: [tricuspid-regurgitation, heart-failure, valvular-heart-disease, randomized-controlled-trial, right-heart-failure]
 rating: very high
-raw_path: raw/TRICI-HF-NEJM-2026.md
+raw_path: raw/TRIC-I-HF-DZHK24-NEJM-2026.md
 ---
 
 # Tricuspid-Valve Intervention in Heart Failure
@@ -39,6 +39,13 @@ Tricuspid regurgitation, transcatheter tricuspid-valve repair, tricuspid edge-to
 - Patient selection and enrolment were at **local heart-team discretion**, with no central eligibility committee and no screening of baseline medical treatment
 - Advanced-risk inclusion criterion (prior decompensation within 12 months **or** cardiorenal/cardiohepatic syndrome) was **added to the protocol in July 2023** — i.e. after enrolment had begun
 
+**Eligibility, as specified:**
+- At least severe tricuspid regurgitation on a **five-grade scale** (mild, moderate, severe, massive, torrential) despite medical therapy including **diuretic therapy adjusted to the individual optimal dose for at least 30 days**
+- At advanced risk of future heart-failure events, defined as a **history of decompensation in the previous 12 months** or the presence of **cardiorenal or cardiohepatic syndrome**
+- Cardiorenal syndrome was defined as chronic kidney disease with eGFR <60 ml/min/1.73 m²; cardiohepatic syndrome as elevation of **at least two of three** cholestasis markers (bilirubin, alkaline phosphatase, γ-glutamyltransferase)
+- **All patients underwent preprocedural right heart catheterisation** for haemodynamic characterisation and selection on the basis of previously identified cut-off values
+- Devices were selected by the local heart-valve team from CE-marked options: **PASCAL** and **Cardioband** (both Edwards Lifesciences) and **TriClip** (Abbott)
+
 ### The Two Primary End Points
 - **First primary — hierarchical composite of death from any cause, heart-failure hospitalization, and quality-of-life improvement at 1 year, by win ratio: 2.42 (95% CI 1.76–3.33; P<0.001)**, favouring repair
 - Win-ratio components, expressed as wins among 29,151 patient pairs (repair vs medical therapy):
@@ -47,7 +54,8 @@ Tricuspid regurgitation, transcatheter tricuspid-valve repair, tricuspid edge-to
   - **Quality-of-life improvement:** 11.2% vs 3.2% (difference 8.0 percentage points for repair)
   - **Total wins:** 58.0% vs 23.9% (difference 34.1 percentage points)
 - **Second primary — composite of death from any cause or hospitalization for heart failure through 3 years:** Kaplan–Meier freedom 52.4% (43.2–63.6) with repair vs 21.0% (12.7–34.6) with medical therapy; **HR 0.40 (95% CI 0.29–0.55; P<0.001)**. Events occurred in 79 patients (33.3%) vs 76 (61.8%)
-- The benefit was driven by a lower incidence of **each** component. Mean follow-up 1.6 years
+- The benefit was driven by a lower incidence of **each** component. Mean follow-up 1.6 years (594±323 days with repair vs 567±351 with medical therapy)
+- **Follow-up completeness** was 93.5%, 58.3% and 20.5% of eligible patients at 1, 2 and 3 years respectively — so the 3-year estimates rest on a fifth of the eligible population and widen progressively with time
 - Post hoc analysis: **number needed to treat of 4** to prevent one death or heart-failure hospitalization at 1 year — a magnitude the authors compare favourably with established interventional strategies such as transcatheter repair for secondary mitral regurgitation
 
 ### Secondary End Points (all unadjusted for multiplicity)
@@ -79,6 +87,16 @@ The trial's own footnote states that confidence intervals for secondary end poin
 - 92.0% atrial fibrillation or flutter; 79.3% hypertension; 25.3% diabetes; 46.4% coronary artery disease; median EurSCORE II 4.3%; median TRI-SCORE 4.0
 - TR severity at baseline: severe 50.2%, massive 34.2%, torrential 10.5%
 - **The population is the pivotal difference from earlier trials** — prior-year HF hospitalization 55.0% (TRIC-I-HF) vs **23.8%** (TRILUMINATE Pivotal) vs 40.3% (Tri.Fr); NYHA III/IV 75.0% vs 55.1% vs 42.3%; and 1-year mortality in the medical-therapy arm **17.5% vs 8% vs 5.4%** respectively
+
+### Baseline Medical Therapy and Procedural Characteristics
+- Background therapy for right heart failure: **loop diuretics in 94.2%** (median daily dose 80 mg), **sodium–glucose cotransporter 2 inhibitors in 52.2%**, **mineralocorticoid receptor antagonists in 43.1%**
+- Mean left ventricular ejection fraction **54.3±8.6%** — a population with preserved or only mildly reduced LV function, consistent with TR as the dominant lesion
+- **231 patients underwent transcatheter tricuspid therapy:**
+  - 227 (98.3%) were scheduled for **edge-to-edge repair**; 149 (65.6%) received the **PASCAL** system and 75 (33.0%) the **TriClip** system
+  - 3 (1.3%) underwent transcatheter **annuloplasty**
+  - 1 (0.4%) underwent transcatheter tricuspid-valve **replacement**, a deviation from protocol
+- Devices implanted among edge-to-edge cases: **one in 28.6%, two in 62.1%, three or more in 9.4%**
+- The population enrolled at centres that had performed a mean **176±163** tricuspid procedures before site initiation
 
 ### Safety
 - **Major adverse events within 30 days in 14 patients (5.9%)** in the repair group

@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Obesity"
 tags: [obesity, cardiovascular-disease, metabolic-syndrome, cardiometabolic-risk]
-last_updated: 2026-05-25
+last_updated: 2026-11-16
+aliases: ["Overweight", "Adiposity", "BMI"]
+summary: "Obesity is a chronic, multifactorial disease with complex biological, psychosocial, socioeconomic, and environmental determinants."
 ---
 
 # Obesity
@@ -11,6 +13,12 @@ last_updated: 2026-05-25
 Obesity is a chronic, multifactorial disease with complex biological, psychosocial, socioeconomic, and environmental determinants. WHO/AHA define overweight as BMI ≥25 and <30 kg/m², and obesity as BMI ≥30 kg/m². Asian-specific thresholds are lower (overweight ≥24, obesity ≥28 kg/m² in China). BMI has meaningful limitations: considerable variation by sex, age, and race/ethnicity means BMI alone cannot classify individual body fat or cardiometabolic risk. Waist circumference (WC) and visceral adiposity are independent CVD risk markers that complement BMI assessment.
 
 ---
+
+## Key Facts
+
+- **Diagnostic thresholds:** Overweight BMI ≥25 kg/m² and obesity ≥30 kg/m² (Asian thresholds: ≥24 and ≥28 kg/m²); waist circumference and visceral adiposity refine risk beyond BMI alone.
+- **Cardiovascular burden:** High BMI accounts for ~4.0 million global deaths annually (>2/3 cardiovascular) and directly drives HFpEF, AF, hypertension, and ASCVD.
+- **Therapeutic shift:** ACC 2025 endorses initiating nutrient-stimulated hormone (NuSH) therapies (semaglutide, tirzepatide) in eligible CVD patients without requiring prior lifestyle failure.
 
 ## Epidemiology
 - 603.7 million adults globally had obesity in 2015; prevalence doubled between 1980 and 2015 in 73 countries. An estimated 39–49% of the world population has overweight or obesity. ([[sources/obesity-cv-aha-2021]], rating: very high)
@@ -78,7 +86,7 @@ Obesity is a chronic, multifactorial disease with complex biological, psychosoci
 - Aerobic exercise reduces VAT even without weight loss (~6.1% reduction in meta-analysis). ([[sources/obesity-cv-aha-2021]], rating: very high)
 
 ### NuSH Pharmacotherapy (ACC 2025 Framework)
-The ACC 2025 Expert Consensus Statement formalised a paradigm shift: cardiologists are now expected to prescribe NuSH therapies for eligible obese CVD patients without requiring a failed lifestyle intervention attempt first. ([[sources/weight-mx-acc-2025]], rating: very high)
+The ACC 2025 Expert Consensus Statement updated clinical practice so cardiologists can prescribe NuSH therapies for eligible obese CVD patients without requiring a failed lifestyle intervention attempt first. ([[sources/weight-mx-acc-2025]], rating: very high)
 
 **Weight loss thresholds for CV benefit:**
 - ≥5%: improved triglycerides, fasting glucose, systolic BP; incident disease prevention
@@ -91,6 +99,7 @@ The ACC 2025 Expert Consensus Statement formalised a paradigm shift: cardiologis
 - **Liraglutide (Saxenda):** SCALE trial weight ↓8.0%; LEADER CVOT (T2DM high CV risk, n=9,340): MACE HR 0.87 (95% CI 0.78–0.97) ([[sources/weight-mx-acc-2025]], rating: very high)
 - **Semaglutide (Wegovy):** STEP-1 trial weight ↓14.9%; **SELECT** (CVD + BMI >27 + no T2DM, n=17,604, 3.3yr): MACE HR 0.80 (95% CI 0.72–0.90); weight ↓9.1 kg; HF hospitalization HR 0.79 NS — first MACE benefit in obese CVD patients without diabetes; STEP-HFpEF: KCCQ +7.8 pts + weight ↓10.7 pp in HFpEF ([[sources/weight-mx-acc-2025]], rating: very high; [[sources/semaglutide-stephfpef-nejm-2023]], rating: very high)
 - **Tirzepatide (Zepbound):** SURMOUNT-1 weight ↓20.9%; **SUMMIT** (HFpEF + obesity, n=731, 104 wk): CV death/worsening HF HR 0.62 (P=0.026) — first hard composite outcome benefit in obesity-HFpEF ([[sources/weight-mx-acc-2025]], rating: very high; [[sources/tirzepatide-hfpef-summit-nejm-2025]], rating: very high)
+- **Retatrutide (investigational):** TRIUMPH-1 (n=2,339; obesity without diabetes; 80 wk) weight ↓17.6–25.0% (treatment-regimen) and up to 28.3% (efficacy estimand); reduced knee osteoarthritis pain and apnea–hypopnea events; no cardiovascular outcome data yet ([[sources/Retatrutide-Obesity-NEJM-2026]], rating: very high)
 
 **Practical points:** Compounded NuSH therapies are strongly discouraged. De-escalate antihypertensives and diuretics as weight falls. Long-term continuation is the default plan. See [[concepts/NuSH-Therapies]] for full prescribing framework.
 
@@ -112,6 +121,7 @@ The ACC 2025 Expert Consensus Statement formalised a paradigm shift: cardiologis
 - **CAD risk mediation by traditional risk factors:** ~50% of the obesity–CAD association is explained by hypertension, dyslipidemia, and glucose intolerance, but the residual independent risk remains debated. ([[sources/obesity-cv-aha-2021]], rating: very high)
 - **Medical vs surgical weight loss and CVD:** No randomized controlled trial exists comparing bariatric surgery with optimal medical therapy for MACE as the primary endpoint. ([[sources/obesity-cv-aha-2021]], rating: very high)
 - **Tirzepatide MACE data outside HFpEF pending:** SELECT established semaglutide MACE benefit in non-T2DM CVD patients. Tirzepatide MACE data in non-HFpEF CVD patients without T2DM are awaited from SURMOUNT-MMO (n=15,374; estimated completion 2027). ([[sources/weight-mx-acc-2025]], rating: very high)
+- **Retatrutide's greater weight loss has not been translated into outcome evidence.** TRIUMPH-1 was not powered for cardiovascular events, and the numerical MACE distribution was too small to interpret. Whether the triple agonist's additional weight loss improves cardiovascular outcomes beyond semaglutide and tirzepatide is unknown until TRIUMPH-Outcomes reports. ([[sources/Retatrutide-Obesity-NEJM-2026]], rating: very high)
 
 ---
 
@@ -120,13 +130,14 @@ The ACC 2025 Expert Consensus Statement formalised a paradigm shift: cardiologis
 - Related to [[concepts/GLP-1-Receptor-Agonists]] — drug class; LEADER/SUSTAIN-6/SELECT CVOT data
 - Related to [[entities/Semaglutide]] — SELECT MACE benefit in CVD + obesity without T2DM; STEP-HFpEF
 - Related to [[entities/Tirzepatide]] — SUMMIT HFpEF composite benefit; greatest weight loss of available agents
+- Related to [[entities/Retatrutide]] — triple agonist with greater weight loss but no cardiovascular outcome data
 - Related to [[concepts/Visceral-Adiposity]] — VAT and ectopic fat as CVD risk mechanisms
 - Related to [[concepts/Obesity-Paradox]] — SELECT/SUMMIT data undermine observational paradox for intentional weight loss
 - Related to [[entities/HFpEF]] — obesity as dominant HFpEF phenotype driver
 - Related to [[entities/Heart-Failure]] — obesity as major HF risk factor; de-escalate diuretics on NuSH
 - Related to [[entities/Atrial-Fibrillation]] — obesity-AF epidemiology and epicardial fat mechanism
 - Related to [[concepts/Sudden-Cardiac-Death]] — obesity as most common nonischaemic SCD cause
-- Related to [[concepts/Dyslipidemia-Management]] — metabolic syndrome overlap
+- Related to [[concepts/Dyslipidemia]] — metabolic syndrome overlap
 - Related to [[entities/Hypertension]] — obesity-related RAAS/SNS activation
 - Related to [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]] — EAT arrhythmogenic mechanisms (structural, electrotonic, paracrine)
 - Related to [[sources/epi-adipose-arrhythmia-jacc-2021]] — JACC 2021 EAT state-of-the-art review
@@ -135,3 +146,4 @@ The ACC 2025 Expert Consensus Statement formalised a paradigm shift: cardiologis
 - [[sources/epi-adipose-arrhythmia-jacc-2021]]
 - [[sources/obesity-cv-aha-2021]]
 - [[sources/weight-mx-acc-2025]]
+- [[sources/Retatrutide-Obesity-NEJM-2026]]

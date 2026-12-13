@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 title: "Paroxysmal AV Block"
-tags: [paroxysmal-AV-block, His-Purkinje-system, tachycardia-dependent-block, concealed-conduction, atrioventricular-block]
+tags: [paroxysmal-AV-block, his-purkinje-system, tachycardia-dependent-block, concealed-conduction, atrioventricular-block]
 last_updated: 2026-05-30
 ---
 
@@ -70,4 +70,4 @@ Paroxysmal AV block (PAVB) is the sudden, unexpected development of complete AV 
 - Related to [[concepts/Permanent-Pacing-Indications]] — PAVB with syncope is a clear PPM indication
 
 ## Sources
-- [[sources/PAVB-HR-2009]] — primary source; El-Sherif/Jalife 2009 mechanistic review of PAVB
+- [[sources/PAVB-HR-2009]]

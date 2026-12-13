@@ -132,6 +132,7 @@ Fascicular blocks (hemiblocks) are conduction disturbances involving the anterio
 - **Masquerading RBBB underdiagnosis:** The phenomenon of LAH concealing RBBB is well-documented but likely underrecognized in clinical practice; prevalence of misdiagnosis is unknown; precordial mapping for unmasking is not routine
 
 ## Connections
+- Part of [[concepts/ECG-Conduction-Disturbances]] — the parent overview
 - Related to [[concepts/ECG-Conduction-Disturbances]] — AHA 2009 LAFB and LPFB criteria; broader IVCD classification; deprecated "bifascicular/trifascicular" terminology
 - Related to [[concepts/RBBB]] — masquerading RBBB; RBBB + LAFB bifascicular block prognosis; RBBB + LPH trifascicular disease
 - Related to [[concepts/LBBB-Criteria]] — fascicular blocks as differential diagnosis for LAD (incomplete LBBB vs LAFB); LBBB and fascicular block interaction
@@ -140,5 +141,5 @@ Fascicular blocks (hemiblocks) are conduction disturbances involving the anterio
 - Related to [[concepts/Conduction-Disorders-in-Young-Adults]] — spontaneous VSD closure as LAH cause; LAH peak prevalence in 17–39 year age group
 
 ## Sources
-- [[sources/hemiblock-circ-2007]] — Elizari 2007 seminal review; anatomy, ECG/VCG criteria, masking patterns, epidemiology, LPH prognosis, Lev/Lenègre
-- [[sources/ecg-bbb-aha-2009]] — AHA 2009 LAFB and LPFB formal criteria (axis thresholds, QRS duration limits, deprecated terminology)
+- [[sources/hemiblock-circ-2007]]
+- [[sources/ecg-bbb-aha-2009]]

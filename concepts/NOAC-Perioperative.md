@@ -100,7 +100,18 @@ Three urgency tiers with escalating use of reversal agents:
 - Specific assays: dTT/ECA for dabigatran; anti-FXa chromogenic assay for FXa inhibitors — preferred for urgent decisions
 - No prospectively validated cut-off levels to define 'safe' NOAC level for surgery — threshold guidance is expert opinion ([[sources/noac-ehra-2018]], rating: high)
 
+### Reversal agents and local availability
+
+- **Dabigatran:** idarucizumab 2.5 g IV, two doses each over 10 minutes and no more than 15 minutes apart. Dabigatran is also removable by haemodialysis.
+- **Factor Xa inhibitors (rivaroxaban, apixaban, edoxaban):** andexanet alfa was **not available in Hong Kong at the time of writing**; four-factor prothrombin complex concentrate 2,000 units or 50 units/kg is the alternative. None of the three is dialysable, being highly protein-bound.
+- **General measures:** stop the drug, give tranexamic acid, and consider oral activated charcoal if ingestion was within 2 hours. ([[sources/Handbook-HA-2024]], rating: high)
+
+**Indication dosing, for reference:** apixaban 5 mg BD, reduced to 2.5 mg BD with any two of age ≥80, weight ≤60 kg or creatinine ≥132.6 µmol/L; dabigatran 150 mg BD (75 mg BD if CrCl 15–30); rivaroxaban 20 mg daily with the evening meal (15 mg if CrCl 15–50); edoxaban 60 mg daily (30 mg if CrCl 15–50).
+
+The handbook's interruption timings reproduce the EHRA 2018 tables already on this page — including ≥24 h resumption after a low-bleeding-risk procedure and 48–72 h after a high-risk one — so the two sources agree rather than merely overlapping.
+
 ## Contradictions / Open Questions
+
 - **PAUSE trial (NCT02228798):** referenced as ongoing in 2018 guide; subsequently published (2019) — confirmed simplified standardized interruption without bridging for AF patients on NOACs undergoing elective procedures: 30-day major bleeding 1.35% (apixaban), 0.90% (dabigatran), 1.85% (rivaroxaban); arterial thromboembolism <1% in all groups
 - **Optimal resumption timing:** the 24h/48-72h thresholds are expert consensus without hard clinical outcome data; hemostasis confirmation is the practical guide
 - **NOAC level thresholds for safe surgery:** no validated clinical cut-off values; expert consensus only; PAUSE trial attempted to define this for standard patients but complex cases remain uncertain
@@ -112,4 +123,5 @@ Three urgency tiers with escalating use of reversal agents:
 - Related to [[concepts/Catheter-Ablation-AF]] — ablation-specific periprocedural anticoagulation
 
 ## Sources
-- [[sources/noac-ehra-2018]] — primary source (Topics 12–13)
+- [[sources/noac-ehra-2018]]
+- [[sources/Handbook-HA-2024]]

@@ -1,8 +1,10 @@
 ---
 dg-publish: true
 title: "Antiarrhythmic Drugs"
-tags: [antiarrhythmic-drugs, atrial-fibrillation, ventricular-arrhythmia, pharmacology, proarrhythmia]
+tags: [antiarrhythmic-drugs, atrial-fibrillation, ventricular-arrhythmias, pharmacology, proarrhythmia]
 last_updated: 2026-05-16
+aliases: ["AAD", "AADs", "Vaughan Williams"]
+summary: "Antiarrhythmic drugs (AADs) modify cardiac ion channel function, automaticity, conduction, or refractoriness to suppress or prevent arrhythmias."
 ---
 
 # Antiarrhythmic Drugs
@@ -51,6 +53,8 @@ Antiarrhythmic drugs (AADs) modify cardiac ion channel function, automaticity, c
 - **ATHENA (n=4,628):** 24.2% relative risk reduction in the composite of CV hospitalisation or all-cause death (HR 0.76; p<0.001); stroke reduced 34%; CV death reduced 29%. All-cause mortality HR 0.84 (NS). First AAD to demonstrate morbidity-mortality benefit in a high-risk AF population. ([[sources/dronedarone-circ-2009]] — medium)
 - **ANDROMEDA — mortality hazard in severe HF (TERMINATED):** n=627; excess mortality dronedarone 8.1% vs placebo 3.8% (HR 2.13) in NYHA III/IV + LVEF ≤35%. Mechanism: potent INa blockade (10× more potent than amiodarone) impairs ventricular contractility in the failing myocardium. **Absolute contraindication in NYHA III/IV systolic HF.** ([[sources/dronedarone-circ-2009]] — medium)
 - **Drug interactions:** CYP3A4 inhibitors can increase dronedarone exposure up to 25-fold (contraindicated). Increases digoxin levels 1.7–2.5-fold; simvastatin levels 2–4-fold (myopathy risk). Inhibits tubular creatinine secretion → apparent creatinine elevation not reflecting GFR reduction. ([[sources/dronedarone-circ-2009]])
+- **Pre-approval trial data (2008 review):** DAFNE established **800 mg/day** as the effective rhythm-control dose (55% relative reduction in AF recurrence; higher doses were not better and caused QTc prolongation); EURIDIS/ADONIS showed a **64.1% vs 75.2%** 12-month recurrence rate (HR 0.75) with no thyroid, pulmonary or proarrhythmic events over 12 months; ERATO showed a **−11.7 bpm resting** and **−24.5 bpm exercise** rate reduction in permanent AF; ATHENA showed a **24.2%** reduction in CV hospitalisation or death ([[sources/dronedarone-jce-2008]], rating: medium)
+- **The 2008 review's safety conclusion did not survive subsequent trials:** PALLAS later showed excess cardiovascular events in permanent AF, DIONYSOS showed amiodarone superiority for rhythm control, and ANDROMEDA's mortality excess (8% vs 3.8%) became an absolute contraindication in NYHA III–IV/LVEF ≤35% ([[sources/dronedarone-jce-2008]], rating: medium; [[sources/dronedarone-circ-2009]])
 
 ### General Principles
 
@@ -79,13 +83,14 @@ Antiarrhythmic drugs (AADs) modify cardiac ion channel function, automaticity, c
 - Related to [[concepts/Amiodarone-Induced-Thyroid-Disorders]]
 - Related to [[concepts/Amiodarone-Pulmonary-Toxicity]]
 - Related to [[concepts/Precision-Medicine-LQTS]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 
 - Related to [[concepts/Beta-Blockers]] — overlapping class; sotalol carries both beta-blocking and class III activity
 
 ## Sources
 - [[sources/amiodarone-cvdrug-2020]]
 - [[sources/dronedarone-circ-2009]]
+- [[sources/dronedarone-jce-2008]]
 - [[sources/flecainide-af-europace-2011]]
 - [[sources/icd-hfref-scdheft-nejm-2005]]
 - [[sources/channelopathies-jaha-2025]]

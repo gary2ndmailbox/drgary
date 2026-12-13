@@ -108,7 +108,7 @@ P<0.001 for all four co-primary endpoints
 ## Key Concepts Mentioned
 - [[concepts/PCSK9-Inhibitors]] — inclisiran is the siRNA modality of PCSK9 inhibitor class; mAb comparators evolocumab and alirocumab
 - [[concepts/Lipid-Gene-Therapy]] — inclisiran as the siRNA end of the RNA therapeutics spectrum; contrast with base editing (VERVE-102) for permanent genomic inactivation
-- [[concepts/Dyslipidemia-Management]] — stepwise LDL-C lowering; inclisiran as statin add-on
+- [[concepts/Dyslipidemia]] — stepwise LDL-C lowering; inclisiran as statin add-on
 - [[concepts/Familial-Hypercholesterolemia]] — HeFH enrolled in both trials; COR 2a in FH patients not at goal
 
 ## Key Entities Mentioned

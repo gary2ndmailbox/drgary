@@ -2,7 +2,9 @@
 dg-publish: true
 title: "DAPT Strategies in ACS and CCD"
 tags: [acute-coronary-syndrome, chronic-coronary-disease, antiplatelet-therapy, DAPT, bleeding-risk, secondary-prevention]
-last_updated: 2026-08-10
+last_updated: 2026-10-29
+aliases: ["DAPT", "Dual Antiplatelet Therapy"]
+summary: "Dual antiplatelet therapy (DAPT) refers to the combination of aspirin and an oral P2Y12 receptor inhibitor (clopidogrel, prasugrel, or ticagrelor) used to prevent recurrent atherothrombotic events following..."
 ---
 
 # Dual Antiplatelet Therapy (DAPT) Strategies in ACS and CCD
@@ -81,6 +83,7 @@ Dual antiplatelet therapy (DAPT) refers to the combination of aspirin and an ora
 - **Vorapaxar (PAR-1 inhibitor) (COR 2b/B-R):** Prior MI without stroke/TIA/ICH — reduces CV death/MI/stroke; **COR 3 Harm** if prior stroke/TIA/ICH — increased intracranial haemorrhage. TRAP 2P-TIMI 50: 13% net clinical benefit reduction. ([[sources/CCS-AHA-2023]], rating: very high)
 - **CCD + OAC (elective PCI) (COR 1/B-R):** DAPT 1–4 weeks → clopidogrel + DOAC × 6 months; aspirin for ≤1 month in high thrombotic risk (COR 2a); DOAC monotherapy may be considered after 1 year post-PCI without acute indication (COR 2b/C-LD) — AFIRE: rivaroxaban monotherapy noninferior to rivaroxaban + antiplatelet in CCD + AF >1 year post-revascularisation (non-standard Japanese dose). ([[sources/CCS-AHA-2023]], rating: very high)
 - **EPIC-CAD (NEJM 2024) — definitive RCT for OAC monotherapy in stable CAD + AF:** 1,040 patients; edoxaban 60/30 mg monotherapy vs edoxaban + aspirin/clopidogrel; stable CAD (PCI ≥6 months, ACS ≥12 months, or medically managed); 12 months: NACE **HR 0.44 (P<0.001; NNT 10.6)**; ischemic events similar (NS; underpowered); major + CRNM bleeding **HR 0.34**. First trial using standard-dose edoxaban including medically managed CAD. East Asian only. Supports a stronger evidence base for discontinuing the antiplatelet in the chronic stable phase; guideline COR 2b likely to be upgraded. See [[concepts/AF-Stable-CAD-Antithrombotic]]. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high)
+- **ADAPT AF-DES (NEJM 2026) — DES-specific confirmation:** 960 patients ≥1 year after a second/third-generation DES; apixaban or rivaroxaban alone vs the same NOAC plus clopidogrel; 12 months: NACE **9.6% vs 17.2% (HR 0.54; non-inferior and superior)**, major/CRNM bleeding **5.2% vs 13.2% (HR 0.38)**, stent thrombosis 0.4% in both arms, stroke 1.0% vs 0.8%. Underdosing 11.3% vs 29.0%. Clopidogrel (not aspirin) as comparator; East Asian, open-label. See [[concepts/AF-Stable-CAD-Antithrombotic]]. ([[sources/adapt-af-des-nejm-2026]], rating: high)
 - **No DAPT without ACS/PCI indication (COR 3 No Benefit/A):** Clopidogrel + aspirin not better than aspirin alone for MACE in stable CCD — CHARISMA trial. ([[sources/CCS-AHA-2023]], rating: very high)
 - **NSAIDs (COR 3 Harm/B-R):** Coxibs, diclofenac, ibuprofen increase major vascular events (~37–70%), CV death, and HF risk; moderate-dose celecoxib may be noninferior to naproxen/ibuprofen in arthritis patients at high CV risk (PRECISION trial) but not preferred. ([[sources/CCS-AHA-2023]], rating: very high)
 
@@ -147,4 +150,5 @@ Dual antiplatelet therapy (DAPT) refers to the combination of aspirin and an ora
 - [[sources/ais-aha-2026]]
 - [[sources/periop-aha-2024]]
 - [[sources/edoxaban-af-cad-nejm-2024]]
+- [[sources/adapt-af-des-nejm-2026]]
 - [[sources/DAPT-MVD-NEJM-2026]]

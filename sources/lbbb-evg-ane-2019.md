@@ -5,7 +5,7 @@ date_ingested: 2026-05-30
 source_type: review article
 Citation: "Pérez-Riera AR, Barbosa-Barros R, Daminello-Raimundo R, de Abreu LC, de Almeida MC, Rankinen J, Soler FB, Nikus K. Re-evaluating the electro-vectorcardiographic criteria for left bundle branch block. Ann Noninvasive Electrocardiol. 2019;24(3):e12644."
 DOI: "https://doi.org/10.1111/anec.12644"
-tags: [left-bundle-branch-block, cardiac-resynchronization-therapy, ECG-criteria, vectorcardiography, ventricular-conduction-delay]
+tags: [left-bundle-branch-block, cardiac-resynchronization-therapy, ecg-criteria, vectorcardiography, ventricular-conduction-delay]
 rating: high
 raw_path: raw/LBBB-EVG-ANE-2019.md
 ---

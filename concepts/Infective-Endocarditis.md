@@ -1,8 +1,10 @@
 ---
 dg-publish: true
 title: "Infective Endocarditis"
-tags: [infective-endocarditis, diagnostics, echocardiography, cardiac-surgery, guideline]
+tags: [infective-endocarditis, diagnostics, echocardiography, cardiac-surgery, guidelines]
 last_updated: 2026-04-25
+aliases: ["IE", "Endocarditis", "Duke Criteria"]
+summary: "Infective endocarditis (IE) is a microbial infection of the cardiac endothelium, most commonly involving the heart valves, though it may involve prosthetic material, intracardiac devices, or mural endocardium."
 ---
 
 # Infective Endocarditis
@@ -62,7 +64,26 @@ The Duke criteria (1994) → Modified Duke (2000) → 2023 Duke-ISCVID (most cur
 - IE prophylaxis for at-risk patients undergoing high-risk dental/surgical procedures
 - Critical prevention message: obtain ≥2 blood culture sets before starting any antibiotics to avoid BCNE [[sources/BCNE-AHA-2025]] (rating: high)
 
+### Antibiotic prophylaxis
+
+Prophylaxis is restricted to the **highest-risk** groups, and to dental procedures involving gingival or periapical manipulation or mucosal perforation: prosthetic valve or prosthetic material (including transcatheter valves, annuloplasty rings and clips), durable mechanical circulatory support, previous or recurrent IE, defined congenital heart disease subsets (unrepaired cyanotic CHD; repaired CHD with prosthetic material within 6 months; residual shunt or regurgitation; surgical or transcatheter pulmonary valve), and cardiac transplant recipients with valvulopathy. ([[sources/Handbook-HA-2024]], rating: high)
+
+| Situation | Regimen | Single dose 30–60 min before |
+|---|---|---|
+| Oral route | Amoxicillin | 2 g |
+| Unable to take oral | Ampicillin; or cefazolin / ceftriaxone | 2 g IM/IV; 1 g IM/IV |
+| Penicillin-allergic, oral | Cephalexin; azithromycin or clarithromycin; doxycycline | 2 g; 500 mg; 100 mg |
+| Penicillin-allergic, non-oral | Cefazolin or ceftriaxone | 1 g IM/IV |
+
+(Table: [[sources/Handbook-HA-2024]])
+
+- **Clindamycin is no longer recommended** as an alternative regimen, because of more frequent and severe reactions than the other agents.
+- Cephalosporins are withheld where the penicillin reaction took the form of anaphylaxis, angioedema or urticaria; vancomycin 15–20 mg/kg IV (maximum 2 g) is the substitute.
+- Prophylaxis is **not** recommended for respiratory, gastrointestinal, urogenital, skin or soft-tissue procedures unless performed in the context of established infection — in which case the regimen should cover staphylococci (respiratory, skin) or enterococci (GI/GU).
+
 ## Contradictions / Open Questions
+
+- **The prophylaxis threshold is much narrower than most clinicians assume, and this page's Prevention bullet does not say so.** "At-risk patients" becomes an explicit highest-risk list — prosthetic valve or material, prior IE, defined CHD, transplant valvulopathy — with no role for mitral valve prolapse, rheumatic valve disease, or most native valve disease. ([[sources/Handbook-HA-2024]], rating: high)
 - Empiric antibiotic regimens for BCNE vary substantially between US and European guidelines with no RCT evidence to favour one approach over another [[sources/BCNE-AHA-2025]] (rating: high)
 - Sensitivity of 18F-FDG PET/CT for native valve IE remains poorly defined with one study reporting only 22% sensitivity vs earlier meta-analysis estimates of 76.8% [[sources/BCNE-AHA-2025]] (rating: high)
 - No universally agreed microbial DNA quantification cutoff exists for metagenomic sequencing interpretation in IE [[sources/BCNE-AHA-2025]] (rating: high)
@@ -76,3 +97,4 @@ The Duke criteria (1994) → Modified Duke (2000) → 2023 Duke-ISCVID (most cur
 
 ## Sources
 - [[sources/BCNE-AHA-2025]]
+- [[sources/Handbook-HA-2024]]

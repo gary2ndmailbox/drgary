@@ -2,6 +2,7 @@
 dg-publish: true
 title: "Olezarsen"
 tags: [antisense-oligonucleotide, apolipoprotein-C-III, hypertriglyceridemia, lipid-lowering-therapy]
+last_updated: 2026-10-17
 ---
 
 # Olezarsen
@@ -59,8 +60,8 @@ Olezarsen (formerly AKCEA-APOCIII-LRx / ISIS 703802) is a GalNAc (N-acetylgalact
 ## Connections
 - Related to [[concepts/APOC3-Inhibition]] — class mechanism, genetic evidence, comparator agents
 - Related to [[concepts/Hypertriglyceridemia-Management]] — clinical positioning and treatment algorithm
-- Related to [[concepts/Dyslipidemia-Management]] — role in broader dyslipidemia framework
+- Related to [[concepts/Dyslipidemia]] — role in broader dyslipidemia framework
 - Related to [[concepts/Gene-Silencing-Therapy]] — ASO as a gene-silencing therapeutic modality
 
 ## Sources
-- [[sources/olezarsen-essence-timi73b-nejm-2025]] — ESSENCE-TIMI 73b Phase 3 RCT; primary efficacy and safety data in moderate HTG
+- [[sources/olezarsen-essence-timi73b-nejm-2025]]

@@ -88,7 +88,7 @@ Inherited cardiac arrhythmias; Cardiac ion channel disorders; Cardiogenetics; Lo
 - [[concepts/Cascade-Family-Screening]] — arrhythmia-specific cascade genetic screening, role in cardiogenetic centres
 - [[concepts/Cardiogenetic-Centers]] — interdisciplinary care model introduced
 - [[concepts/Variant-Reclassification]] — >36% reclassification rate across channelopathies
-- [[concepts/Schwartz-Score]] — diagnostic scoring in LQTS and SQTS
+- [[entities/Long-QT-Syndrome]] — LQTS diagnostic criteria and Schwartz Score
 - [[concepts/Shanghai-Score-System]] — diagnostic scoring in BrS
 - [[concepts/Sudden-Cardiac-Death]] — cross-syndrome risk context
 - [[concepts/iPSC-Derived-Cardiomyocytes]] — mentioned as disease model platform

@@ -3,6 +3,7 @@ dg-publish: true
 title: "MYH7 (Beta-Myosin Heavy Chain)"
 tags: [genetics, cardiomyopathy, hypertrophic-cardiomyopathy, atrial-fibrillation, rare-variants]
 last_updated: 2026-04-12
+summary: "MYH7 encodes the β-myosin heavy chain, the predominant myosin isoform in adult ventricular and slow-twitch skeletal muscle."
 ---
 
 # MYH7 (Beta-Myosin Heavy Chain)

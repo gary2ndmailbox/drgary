@@ -127,7 +127,7 @@ cardiac arrhythmias, gene therapy, ion channelopathies, genetic modulation, atri
 * \[\[concepts/Biological-Pacemaker]] — gene-based approach to restore cardiac automaticity
 * \[\[concepts/CRISPR-Cas9-in-Channelopathies]] — first in-vivo RYR2 CRISPR repair; base editing for LQT3
 * \[\[concepts/iPSC-Derived-Cardiomyocytes]] — used for SupRep validation and drug screening
-* \[\[concepts/Ion-Channel-Mutations]] — gain/loss-of-function variants as gene therapy targets
+* \[\[concepts/Channelopathies]] — gain/loss-of-function variants as gene therapy targets
 * \[\[concepts/Left-Cardiac-Sympathetic-Denervation]] — mentioned as conventional comparator to gene therapy
 
 ## Key Entities Mentioned

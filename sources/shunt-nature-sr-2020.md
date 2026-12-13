@@ -95,7 +95,7 @@ Intracardiac shunt, Qp/Qs ratio, indicator dilution, COstatus, transpulmonary ul
 - [[concepts/Atrial-Septal-Defect]] — most common single defect type in cohort; Qp/Qs-guided closure decision context
 
 ## Key Entities Mentioned
-- [[entities/COstatus-Monitor]] — Transonic Systems Inc., Ithaca, NY; novel ultrasound dilution monitor; AV loop design
+- COstatus Monitor — Transonic Systems Inc., Ithaca, NY; novel ultrasound dilution monitor; AV loop design
 
 ## Wiki Pages Updated
 - `wiki/sources/shunt-nature-sr-2020.md` — created (this page)

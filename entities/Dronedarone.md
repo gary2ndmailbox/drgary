@@ -2,7 +2,8 @@
 dg-publish: true
 title: "Dronedarone"
 tags: [dronedarone, antiarrhythmic-drugs, atrial-fibrillation, amiodarone, heart-failure]
-last_updated: 2026-05-07
+last_updated: 2026-10-17
+aliases: ["Multaq"]
 ---
 
 # Dronedarone
@@ -59,6 +60,14 @@ Dronedarone is a non-iodinated benzofuran derivative of amiodarone approved for 
 #### DIONYSOS -- Comparative Efficacy vs Amiodarone
 - n=504 persistent AF; dronedarone 400 mg BID vs amiodarone (600 mg/day x 28 days then 200 mg/day) for minimum 6 months. Primary composite (AF recurrence or premature discontinuation): **dronedarone 73.9% vs amiodarone 55.3%.** Amiodarone significantly superior in sustained efficacy. Dronedarone had more GI adverse events; amiodarone had more cardiac adverse events (bradycardia, QT prolongation). ([[sources/dronedarone-circ-2009]], rating: medium)
 
+### 2008 JCE Review — the Pre-Approval Evidence Base
+- **DAFNE** (n=270 persistent AF): dronedarone **800 mg/day** reduced AF recurrence by **55%** versus placebo (median time to recurrence **60 vs 5.3 days**); 1,200 and 1,600 mg were **not** significantly better, and 1,600 mg caused QTc prolongation and 22.6% discontinuation ([[sources/dronedarone-jce-2008]], rating: medium)
+- **EURIDIS/ADONIS** (n=1,237): dronedarone 400 mg twice daily prolonged median time to AF/AFL recurrence to **116 vs 53 days**; 12-month recurrence **64.1% vs 75.2%** (HR 0.75; P<0.001); no thyroid, pulmonary or proarrhythmic events over 12 months among 828 treated patients; **creatinine rise 2.4% vs 0.2%** ([[sources/dronedarone-jce-2008]], rating: medium)
+- **ERATO** (n=174 permanent AF): added to standard rate control, dronedarone lowered resting ventricular rate by **−11.7 bpm** and exercise rate by **−24.5 bpm** versus placebo, without changing exercise duration ([[sources/dronedarone-jce-2008]], rating: medium)
+- **ATHENA** (n=4,628): **24.2%** reduction in CV hospitalisation or death; CV death **−30%**; all-cause death **−16% (P=0.18, NS)**; arrhythmic death **−45%** (non-prespecified) ([[sources/dronedarone-jce-2008]], rating: medium)
+- **ANDROMEDA** (n=627 of planned 1,000, stopped early): mortality **8% vs 3.8% (P=0.027)** in moderate-to-severe HF; no torsades, so proarrhythmia is an unlikely mechanism; withdrawal of ACE inhibitors/ARBs after creatinine rises was proposed as a contributor ([[sources/dronedarone-jce-2008]], rating: medium)
+- **Preclinical and pharmacological points:** dronedarone is a non-iodinated benzofuran with a half-life of **1–2 days** (amiodarone 30–55 days); its principal metabolite does not accumulate or block T3 receptors; in animal models it was more potent than amiodarone against ischaemia-reperfusion VF and did not prolong QT in complete AV block ([[sources/dronedarone-jce-2008]], rating: medium)
+
 ### Safety Profile Summary
 - **Absent in dronedarone (unlike amiodarone):** thyroid toxicity, pulmonary toxicity, neurological toxicity, corneal microdeposits, skin photosensitivity/hyperpigmentation.
 - **Present:** GI effects (principal adverse effect -- diarrhea 9.7%, nausea 5.3%); bradycardia; QTc prolongation (dose-dependent, but low TdP risk); serum creatinine elevation (tubular, not GFR); rash.
@@ -69,6 +78,8 @@ Dronedarone is a non-iodinated benzofuran derivative of amiodarone approved for 
 - **ATHENA all-cause mortality non-significant:** Despite the impressive composite endpoint reduction, all-cause mortality was not statistically significantly reduced (HR 0.84). The composite benefit was driven primarily by reductions in CV hospitalisation for AF. Whether dronedarone truly reduces mortality in AF patients or primarily reduces hospitalisations remains debated. ([[sources/dronedarone-circ-2009]])
 - **ANDROMEDA mechanism incompletely characterised:** The proposed mechanism for ANDROMEDA mortality (potent INa blockade impairing contractility) is a hypothesis, not confirmed causal data. The confounding role of ACEi/ARB withdrawal in some patients is unresolved. ([[sources/dronedarone-circ-2009]])
 - **Amiodarone superior in DIONYSOS -- practical positioning unclear:** Since amiodarone has greater sustained efficacy in maintaining sinus rhythm and dronedarone has a cleaner extracardiac safety profile, the optimal patient for dronedarone vs amiodarone (beyond the HF contraindication) is not well-defined by these data alone.
+- **The 2008 review's favourable safety framing is superseded.** Laughlin and Kowey describe dronedarone as "efficacious without toxic or proarrhythmic effects and with minimal side effects," a conclusion reached before DIONYSOS showed amiodarone superiority, before PALLAS showed excess cardiovascular events in permanent AF, and before the current label restricted use to paroxysmal/persistent AF. The review's statement that dronedarone "does not significantly prolong QTc" also conflicts with the 1,600 mg/day QTc prolongation seen in DAFNE ([[sources/dronedarone-jce-2008]], rating: medium)
+- **ANDROMEDA was interpreted as a "trend" at the time.** The review calls the excess mortality a "trend toward increased mortality," although the difference was statistically significant (8% vs 3.8%; P=0.027) and terminated the trial — an example of how contemporaneous narrative reviews can understate emerging safety signals ([[sources/dronedarone-jce-2008]], rating: medium)
 
 ## Connections
 - Related to [[entities/Amiodarone]] -- structural parent compound; pharmacological comparator; DIONYSOS direct head-to-head
@@ -79,4 +90,5 @@ Dronedarone is a non-iodinated benzofuran derivative of amiodarone approved for 
 - Related to [[concepts/Antiarrhythmic-Drugs]]
 
 ## Sources
-- Related to [[sources/dronedarone-circ-2009]]
+- [[sources/dronedarone-circ-2009]]
+- [[sources/dronedarone-jce-2008]]

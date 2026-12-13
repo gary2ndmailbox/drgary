@@ -3,12 +3,16 @@ dg-publish: true
 title: "MINOCA"
 tags: [MINOCA, myocardial-infarction, coronary-vasospasm, SCAD, coronary-microvascular-dysfunction]
 last_updated: 2026-04-29
+aliases: ["Myocardial Infarction with Nonobstructive Coronary Arteries"]
+summary: "MINOCA is a working clinical diagnosis applied to patients who meet the criteria for acute myocardial infarction (AMI) but have no obstructive coronary artery disease (stenosis <50% in any major epicardial..."
 ---
 
 # MINOCA (Myocardial Infarction in the Absence of Obstructive Coronary Artery Disease)
 
 ## Definition
-MINOCA is a working clinical diagnosis applied to patients who meet the criteria for acute myocardial infarction (AMI) but have no obstructive coronary artery disease (stenosis <50% in any major epicardial vessel) on angiography and no clinically overt alternate explanation for the presentation. It is an ischemic diagnosis — distinguishing it from myocardial *injury* (nonischemic troponin elevation) — and should prompt active investigation into the specific underlying mechanism.
+MINOCA is a working clinical diagnosis applied to patients who meet the criteria for acute myocardial infarction (AMI) but have no obstructive coronary artery disease (stenosis <50% in any major epicardial vessel) on angiography and no clinically overt alternate explanation for the presentation. It should prompt active investigation into the specific underlying mechanism.
+
+**Nomenclature changed in 2026.** The Fifth Universal Definition redefines MINOCA as "myocardial **injury** with non-obstructive coronary arteries" and frames it explicitly as a *working* diagnosis rather than a final one: most such patients turn out to have a non-coronary cardiac cause (myocarditis, Takotsubo, cardiomyopathy) or a non-cardiac cause such as pulmonary embolism, and MI is the final diagnosis in only **22%–27%** once CMR is applied. The AHA 2019 framing of MINOCA as an ischaemic diagnosis is therefore superseded for nomenclature, though the diagnostic pathway it defined remains in use; a subsequently confirmed MI is reclassified as primary, secondary or procedure-related. ([[sources/5thMI-AHA-2026]], rating: very high)
 
 ## Key Concepts
 
@@ -74,7 +78,7 @@ Stratified propensity analysis, n=9,138, mean follow-up 4.1 years [[sources/mino
 - Related to [[concepts/Coronary-Microvascular-Dysfunction]] — overlapping diagnosis; MINOCA is distinct from INOCA (stable ischemia without infarction)
 - Related to [[concepts/Late-Gadolinium-Enhancement]] — CMR LGE used to confirm necrosis and exclude myocarditis/cardiomyopathy in MINOCA workup
 - Related to [[concepts/Myocardial-Viability]] — wall motion abnormality pattern on imaging is part of MINOCA AMI diagnostic criteria
-- Related to [[entities/SCAD]] — SCAD is a key nonatherosclerotic MINOCA cause; especially in women <50 and in pregnancy
+- Spontaneous coronary artery dissection (SCAD) — key nonatherosclerotic MINOCA cause; especially in women <50 and in pregnancy
 
 ## Sources
 - [[sources/cv-pregnancy-aha-2020]]

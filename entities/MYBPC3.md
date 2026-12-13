@@ -3,13 +3,20 @@ dg-publish: true
 title: "MYBPC3 (Cardiac Myosin Binding Protein C)"
 tags: [genetics, hypertrophic-cardiomyopathy, sarcomere, sudden-cardiac-death, MYBPC3, gene-therapy, cardiomyopathy, DCM]
 last_updated: 2026-05-17
+aliases: ["Myosin Binding Protein C", "HCM Gene"]
+summary: "MYBPC3 encodes cardiac myosin-binding protein C (cMyBP-C), a thick-filament regulatory protein of the cardiac sarcomere that modulates crossbridge cycling, diastolic relaxation, and filament state..."
 ---
 
 # MYBPC3 (Cardiac Myosin Binding Protein C)
 
 **Contents.** [[#Details]] · [[#Key Facts]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
 
-**Detailed pages.** [[concepts/Sarcomere-Biology]] · [[concepts/Haploinsufficiency]]
+**Detailed pages.**
+
+| Detailed page | Covers |
+|---|---|
+| [[concepts/Sarcomere-Biology]] | Sarcomere structure and contractile function |
+| [[concepts/Haploinsufficiency]] | Dosage mechanism in truncating variants |
 
 **Parent.** [[concepts/HCM-Diagnosis-and-Phenotype]] — the HCM diagnosis, genetics and phenotype spoke. Protein-level mechanism is on [[concepts/HCM-Mechanism]].
 

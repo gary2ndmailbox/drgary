@@ -126,7 +126,7 @@ cardiac output, critical care echocardiography, invasive monitoring, noninvasive
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Output-Measurement]] — central concept; all devices reviewed against PAC thermodilution standard
-- [[concepts/Invasive-Hemodynamic-Monitoring-CS]] — PAC revival in cardiac ICUs; mixed shock differentiation
+- [[concepts/Cardiogenic-Shock]] — PAC revival in cardiac ICUs; mixed shock differentiation
 - [[concepts/Right-Heart-Catheterization]] — PAC as gold standard; waveform interpretation pitfalls
 - [[concepts/Right-Ventricular-Failure]] — RV port overlap waveform as earliest indicator of RV decompensation
 - [[concepts/ECPELLA]] — ECMO as contraindication for TPT and pulse contour analysis

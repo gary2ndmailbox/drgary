@@ -3,6 +3,8 @@ dg-publish: true
 title: "ASCVD Risk Assessment"
 tags: [ASCVD, primary-prevention, risk-stratification, dyslipidemia, guidelines]
 last_updated: 2026-11-01
+aliases: ["PREVENT Score", "SCORE2", "ASCVD Risk"]
+summary: "ASCVD (atherosclerotic cardiovascular disease) risk assessment quantifies an individual's probability of experiencing a hard ASCVD event (fatal/nonfatal stroke, nonfatal MI, or CHD death)."
 ---
 
 # ASCVD Risk Assessment
@@ -72,6 +74,19 @@ Coronary artery calcium (CAC) scoring by non-contrast cardiac CT is the primary 
 - Both absolute CAC score AND age-sex-race standardised percentile have prognostic importance
 - Incidental CAC on non-cardiac CT (by visual estimate or validated AI algorithm) should inform LLT decisions (COR 1)
 
+### Imaging versus Risk Scores — The REACT Atlas
+
+- **REACT imaged 16,808 adults aged 18–70 without known ASCVD and found silent atherosclerosis in 57.1%.** Prevalence was 8.7% in men and 6.7% in women aged 18–29, and only 1.9% of men and 8.1% of women aged 60–70 had no plaque in any examined territory. ([[sources/Silent-Atherosclerosis-NEJM-2026]], rating: high)
+- **SCORE2 and imaging capture different information.** A high SCORE2 risk category identified only 0.5% of participants with single-territory disease and 3.8% of those with combined peripheral and coronary disease; high SCORE2 risk was highly specific (99.8%) but had a sensitivity of only 1.9%.
+- **The discordance is greatest in younger adults**, in whom 10-year risk scores are low by construction but plaque may already be present. Imaging detects disease; risk scores estimate the probability of an event over a fixed horizon.
+- **Calcium scoring alone does not exclude early coronary atherosclerosis.** Among participants aged 30–39 with coronary plaque, 41.8% of men and 48.4% of women had a coronary calcium score of 0.
+- The full prevalence atlas and its implications are on [[concepts/Subclinical-Atherosclerosis]].
+
+### Troponin-Based Risk after Myocardial Infarction Is Ruled Out
+
+- **High-sensitivity troponin stratifies risk even when MI is excluded.** In TARGET-CTCA, patients with a maximum troponin above 5 ng/L but below the sex-specific 99th percentile had an intermediate risk of subsequent MI or cardiac death, and were the population in which CTCA was tested. ([[sources/TARGET-CTCA-NEJM-2026]], rating: high)
+- **The trial did not show that CTCA reduces hard events in this group** (7.1% vs 7.3%; adjusted HR 0.95), although it detected obstructive disease in 22.6% and increased preventive therapy. The troponin threshold identifies risk; whether imaging-based management modifies it remains unproven. See [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]].
+
 ### 30-Year Risk and Young Adults
 - 10-year risk estimation is less useful for younger adults due to long latency between risk factor exposure and ASCVD events
 - 30-year risk estimates (available from PREVENT) can guide discussion in adults 30–59 y at low 10-year risk
@@ -132,6 +147,7 @@ Coronary artery calcium (CAC) scoring by non-contrast cardiac CT is the primary 
 - **PREVENT dual-use — lipid vs. hypertension guideline thresholds differ:** The 2026 ACC/AHA lipid guideline uses PREVENT-ASCVD with a ≥10% threshold for initiating high-intensity statin. The 2025 AHA HT guideline uses PREVENT total CVD with a ≥7.5% threshold for initiating antihypertensives at SBP ≥130 mmHg. The same PREVENT tool generates both ASCVD and total CVD outputs — clinicians must use the correct output for each decision context. A patient at 8% total CVD risk may qualify for antihypertensive initiation but not yet for statin intensification. ([[sources/HT-AHA-2025]], rating: very high)
 - **ESC vs ACC/AHA treatment initiation thresholds differ substantially** for moderate-risk primary prevention: ESC recommends pharmacological LLT consideration at LDL-C ≥2.6 mmol/L (100 mg/dL) in moderate risk (COR IIa A); ACC/AHA defines intermediate risk at PREVENT 5–<10% with LDL-C ≥70 mg/dL. Practical implications for who gets treated vary across guidelines
 - **Risk-based eligibility at ≥70 rests substantially on age alone, and the one RCT in that group returned a split verdict.** SCORE2-OP places most people ≥70 in at least a moderate risk category largely *because of their age*, making them eligible for primary-prevention statins — yet STAREE showed that treating them reduces nonfatal cardiovascular events without extending disability-free survival, preventing dementia, or reducing cardiovascular death. **A risk score cannot express that dissociation**: it estimates the probability of events, not whether preventing those events changes survival, cognition or independence. Both the 2024 ESC and the 2026 ACC/AHA lipid guidance predate the trial, so the eligibility threshold in this age band is currently set by a score whose implied treatment benefit has not been confirmed for the outcomes patients most care about. ([[sources/lipid-staree-nejm-2026]], rating: very high)
+- **Risk scores and imaging disagree systematically about who has disease.** In REACT, high SCORE2 risk had a sensitivity of only 1.9% for silent atherosclerosis, and the discordance was greatest in younger adults — the group in which the 30-year horizon matters most. Whether imaging-based detection improves outcomes compared with risk-score-based treatment has not been tested in a randomized trial. ([[sources/Silent-Atherosclerosis-NEJM-2026]], rating: high)
 
 ## Connections
 - Related to [[concepts/Dyslipidemia]] — risk score drives all treatment threshold and intensity decisions
@@ -151,3 +167,5 @@ Coronary artery calcium (CAC) scoring by non-contrast cardiac CT is the primary 
 - [[sources/lipid-esc-2025]]
 - [[sources/lpa-aha-2021]]
 - [[sources/lipid-staree-nejm-2026]]
+- [[sources/Silent-Atherosclerosis-NEJM-2026]]
+- [[sources/TARGET-CTCA-NEJM-2026]]

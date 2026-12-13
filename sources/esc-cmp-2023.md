@@ -5,7 +5,7 @@ date_ingested: 2026-04-11
 source_type: guideline
 Citation: "Arbelo E, Protonotarios A, Gimeno JR, et al. 2023 ESC Guidelines for the management of cardiomyopathies. Eur Heart J. 2023;44(37):3503-3626."
 DOI: "10.1093/eurheartj/ehad194"
-tags: [cardiomyopathy, genetics, sudden-cardiac-death, multimodality-imaging, guideline]
+tags: [cardiomyopathy, genetics, sudden-cardiac-death, multimodality-imaging, guidelines]
 rating: very high
 raw_path: raw/ESC-CMP-2023.md
 ---

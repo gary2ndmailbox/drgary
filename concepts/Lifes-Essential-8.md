@@ -54,10 +54,10 @@ Life's Essential 8 (LE8) is the American Heart Association's updated construct f
 - **Metric prioritization**: which of the 8 metrics is most important to target in specific populations (e.g., reproductive-age women, adolescents) to maximize benefit is not established
 
 ## Connections
-- Related to [[concepts/Prepregnancy-Cardiovascular-Health]] — LE8 is the measurement framework applied to prepregnancy period
+- Related to [[concepts/Adverse-Pregnancy-Outcomes]] — LE8 is the measurement framework applied to prepregnancy period
 - Related to [[concepts/Adverse-Pregnancy-Outcomes]] — all 8 LE8 metrics associate with APO risk
 - Related to [[concepts/ASCVD-Risk-Assessment]] — LE8 is used alongside PREVENT equations in primary prevention
-- Related to [[concepts/Dyslipidemia-Management]] — non-HDL cholesterol metric; LDL-C/non-HDL-C goals
+- Related to [[concepts/Dyslipidemia]] — non-HDL cholesterol metric; LDL-C/non-HDL-C goals
 - Related to [[concepts/Heart-Healthy-Dietary-Patterns]] — diet metric underpinned by 2026 AHA dietary framework
 - Related to [[entities/Maternal-Health-Disparities]] — racial disparities manifest across all LE8 metrics
 

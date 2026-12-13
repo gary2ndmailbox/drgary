@@ -59,7 +59,7 @@ Radiation vasculopathy refers to the spectrum of vascular injuries caused by ion
 - Related to [[concepts/Cardio-Oncology]]
 - Related to [[concepts/Coronary-Vasospasm]]
 - Related to [[concepts/Coronary-Microvascular-Dysfunction]]
-- Related to [[entities/Coronary-Artery-Disease]]
+- Related to [[entities/Chronic-Coronary-Disease|Coronary Artery Disease]]
 
 ## Sources
 - [[sources/cardio-oncology-vascular-metabolic-aha-2019]]

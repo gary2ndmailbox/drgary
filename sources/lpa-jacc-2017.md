@@ -123,11 +123,11 @@ Lipoprotein(a), apolipoprotein(a), oxidized phospholipids, calcific aortic valve
 ## Key Concepts Mentioned
 - [[concepts/Lipoprotein-a]] — central subject; structure, mechanisms, risk quantification, controversies
 - [[concepts/CAVD-Mechanisms]] — CAVS via OxPL and autotaxin pathway; ASTRONOMER data
-- [[concepts/Dyslipidemia-Management]] — Lp(a) management in the context of overall lipid strategy
+- [[concepts/Dyslipidemia]] — Lp(a) management in the context of overall lipid strategy
 - [[concepts/ASCVD-Risk-Assessment]] — Lp(a) as independent residual risk factor
 
 ## Key Entities Mentioned
-- [[entities/Oxidized-Phospholipids]] — OxPL as primary mediator of Lp(a) atherogenicity
+- Oxidized phospholipids (OxPL) — OxPL as primary mediator of Lp(a) atherogenicity
 
 ## Wiki Pages Updated
 - Created wiki/sources/lpa-jacc-2017.md

@@ -82,7 +82,7 @@ Beta-blockers, COPD, exacerbations, metoprolol, beta-blocker safety, BLOCK COPD,
 - **Predominantly US population:** External generalisability uncertain
 
 ## Key Concepts Mentioned
-- [[concepts/HF-COPD-Comorbidity]] — BLOCK COPD provides the definitive RCT evidence that beta-blockers without established indication are harmful in COPD
+- [[entities/COPD]] — BLOCK COPD provides the definitive RCT evidence that beta-blockers without established indication are harmful in COPD
 - [[concepts/Beta-Blocker-Post-MI]] — metoprolol as the archetypal cardioselective BB; COPD-specific contraindication now RCT-confirmed in non-indicated patients
 
 ## Key Entities Mentioned

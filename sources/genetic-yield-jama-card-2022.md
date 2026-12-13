@@ -116,7 +116,7 @@ Cardiomyopathy, arrhythmia, genetic testing, diagnostic yield, hypertrophic card
 - [[entities/HCM]] — highest yield in young patients (40.4% age 19–39)
 
 ## Wiki Pages Updated
-- [[wiki/sources/genetic-yield-jama-card-2022]] (created)
+- `wiki/sources/genetic-yield-jama-card-2022.md` (created)
 - [[wiki/wikiindex]] (updated)
 - [[wiki/concepts/Genetic-Testing-in-Cardiomyopathy]] (updated)
 - [[wiki/concepts/Cascade-Family-Screening]] (updated)

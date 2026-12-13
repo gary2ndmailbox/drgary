@@ -1,144 +1,78 @@
 ---
 dg-publish: true
-title: "Obstructive Sleep Apnea"
-tags: [obstructive-sleep-apnea, atrial-fibrillation, CPAP, sleep-medicine, cardiac-arrhythmias, ventricular-arrhythmia, sleep-disordered-breathing]
-last_updated: 2026-04-29
+title: "Obstructive Sleep Apnea and Sleep-Disordered Breathing"
+tags: [obstructive-sleep-apnea, sleep-disordered-breathing, central-sleep-apnea, atrial-fibrillation, CPAP, cardiac-arrhythmias, ventricular-arrhythmias]
+last_updated: 2026-12-09
+aliases: ["OSA", "Sleep Apnea", "Sleep-Disordered Breathing", "SDB", "Central Sleep Apnea", "CSA", "Cheyne-Stokes Breathing"]
+summary: "Upper-airway obstructive (OSA) and central/Cheyne-Stokes (CSA/CSB) sleep-disordered breathing; drives AF (21–74% prevalence), nocturnal VT/SCD (RR 2.57), sleep bradycardia, and resistant hypertension."
 ---
 
-# Obstructive Sleep Apnea (OSA)
+# Obstructive Sleep Apnea and Sleep-Disordered Breathing
 
-## Details of the Concept
+**Contents.** [[#Details]] · [[#Key Facts]] · [[#SDB Subtypes and Endotypes]] · [[#Diagnosis and Screening]] · [[#Arrhythmia and Cardiovascular Risks]] · [[#Treatment]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
 
-Obstructive sleep apnea is characterized by repetitive partial collapse (obstructive hypopnea) or complete collapse (obstructive apnea) of the upper airway during sleep, generating ongoing inspiratory efforts against an occluded airway. It is the most common clinically significant breathing abnormality during sleep. Distinct from central sleep apnea (CSA), which arises from dysregulation of respiratory control, OSA is mechanically driven by upper airway anatomy and muscle tone. In patients with OSA, episodes of hypopnea typically occur far more frequently than frank apnea; some patients show mixed obstructive and central events in a single night.
+## Details
+
+Sleep-disordered breathing (SDB) affects ~1 billion adults globally and spans **obstructive sleep apnea (OSA)** — repetitive partial (hypopnea) or complete (apnea) upper-airway collapse with inspiratory effort — and **central sleep apnea (CSA)** / **Cheyne-Stokes breathing (CSB)**, driven by ventilatory control instability common in heart failure. OSA and CSA can alternate within the same night via rostral fluid shifts and pulmonary congestion. SDB is an independent driver of atrial fibrillation, ventricular tachyarrhythmia, nocturnal sudden cardiac death, sleep-related bradyarrhythmias, and resistant hypertension. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high; [[sources/osa-af-jama-2018]], rating: high)
 
 ## Key Facts
 
-### Epidemiology
-- General population prevalence: **3–49%** (wide range due to varying AHI thresholds and scoring rule changes in 2012 AASM guidelines). ([[sources/osa-af-jama-2018]], rating: high)
-- Prevalence in AF patients: **21–74%** — substantially higher than in the general population or AF-free controls. ([[sources/osa-af-jama-2018]])
-- Conversely, AF prevalence in OSA patients: ~4.8% (Sleep Heart Health Study) vs. 0.9% in those without sleep apnea. ([[sources/osa-af-jama-2018]])
-- OSA is an **independent predictor of stroke** in AF patients. ([[sources/osa-af-jama-2018]])
-- OSA is associated with new-onset AF after coronary artery bypass grafting and is an independent predictor of postoperative AF after cardiac surgery. ([[sources/osa-af-jama-2018]])
-- At least **50% of patients with severe OSA do not report daytime sleepiness**; this proportion is even higher in those with cardiovascular disease — making symptom-based screening unreliable. ([[sources/osa-af-jama-2018]])
+- **AF prevalence and treatment failure:** OSA is present in **21–74%** of AF patients (5-fold higher odds; HR 2.18 vs 1.49 for obesity), independently predicts stroke, increases post-PVI recurrence by **31%** (untreated OSA + non-PV triggers HR 8.81), and raises 12-month post-cardioversion recurrence (82% untreated vs 42% CPAP). ([[sources/osa-af-jama-2018]], rating: high; [[sources/sdb-arrhythmia-aha-2022]], rating: very high)
+- **Silent presentation:** ≥50% of severe OSA patients (and an even larger share in CVD/AF) report **no daytime sleepiness**; Epworth Sleepiness Scale has only 32% sensitivity in AF. ([[sources/osa-af-jama-2018]], rating: high)
+- **Hypoxic burden outperforms AHI:** Nocturnal hypoxia predicts incident AF (**HR 2.47**) and SCD (mean O₂ <93% **HR 2.93**; nadir <78% **HR 2.60**) better than AHI alone; ODI achieves AUC 0.95 for ruling out AHI ≥15. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
+- **Most common secondary cause of hypertension:** Present in 25–50% of hypertensive patients; screen all resistant hypertension (AHA 2025). ([[sources/HT-AHA-2025]], rating: very high)
+- **Do not pace sleep bradycardia before SDB workup:** ACC/AHA/HRS Class III against pacing isolated nocturnal sinus bradycardia/pauses without SDB evaluation. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
 
-### Pathophysiology of Obstructive Respiratory Events
-- Obstructed inspiration generates **large negative intrathoracic pressure swings (up to −60 mmHg)** → acute atrial distension → shortened atrial refractoriness, conduction slowing, and intra-atrial conduction block. ([[sources/osa-af-jama-2018]])
-- Increases venous return → augmented right atrial and right ventricular preload; OSA-induced hypoxic pulmonary vasoconstriction increases right heart afterload → right atrial and ventricular distension → leftward septal displacement → impairs left ventricular filling → increased left atrial volume loading. ([[sources/osa-af-jama-2018]])
-- **Sympathovagal activation** at end of each apnea: sympathetic surge + vagally mediated bradycardia (diving reflex) → increased premature atrial contractions → AF trigger in vulnerable substrate. ([[sources/osa-af-jama-2018]])
-- High-frequency **deoxygenation-reoxygenation** cycles (analogous to ischemia-reperfusion injury) → reactive oxygen species, vascular inflammation, blood pressure elevation — distinct from the sustained hypoxemia of high altitude or chronic lung disease. ([[sources/osa-af-jama-2018]])
+## SDB Subtypes and Endotypes
 
-### Long-term Structural Remodeling
-- Repetitive OSA → atrial stretch + neurohumoral activation + intermittent hypoxia → **atrial fibrosis and connexin dysregulation** (demonstrated in rat intermittent hypoxia model after 4 weeks). ([[sources/osa-af-jama-2018]])
-- Patients with long-term OSA manifest marked atrial structural changes and conduction abnormalities without changes in atrial refractoriness — a substrate distinct from acute apnea effects. ([[sources/osa-af-jama-2018]])
-- Chronic comorbidities (obesity, hypertension, metabolic syndrome) critically contribute to progressive structural remodeling. ([[sources/osa-af-jama-2018]])
+| Subtype | Mechanism & Definition | Arrhythmia / Cardiac Signature |
+|---|---|---|
+| **OSA** | Upper-airway collapse; AHI ≥5/h with symptoms or ≥15/h regardless of symptoms; negative intrathoracic swings up to −60 mmHg | Acute atrial stretch, sympathovagal surge (diving reflex + end-apnea sympathetic spike), intermittent hypoxia/ROS, chronic atrial fibrosis and connexin dysregulation; midnight–6 AM SCD RR 2.57 |
+| **CSA** | Pontomedullary ventilatory pause when PaCO₂ drops below apneic threshold (>50% central events); no reliable questionnaire | Associated with 5.3–6.5y excess AF risk; bidirectional with HF circulatory delay |
+| **CSA–CSB** | Heightened chemosensitivity in HF with crescendo-decrescendo cycles | Ventricular ectopy peaks during the **hyperpneic** phase (chemostimulation); ASV increases CV mortality in HFrEF (SERVE-HF) |
 
-### Diagnosis and Screening
-- **Sleep study options:**
-  - Level I–II: Full polysomnography (in-lab or out-of-lab) — gold standard
-  - Level III: Portable polygraphy — 79–97% sensitivity, 60–90% specificity vs. PSG
-  - Level IV: Overnight oximetry — 93% sensitivity, 75% specificity
-  - Questionnaires (e.g. Epworth Sleepiness Scale): only 32% sensitivity in AF patients — unreliable for ruling out OSA ([[sources/osa-af-jama-2018]])
-- **Apnea Hypopnea Index (AHI):** Number of apneas and hypopneas per hour; standard severity metric, but has significant limitations (see below).
-- Absence of subjective sleepiness **cannot reliably exclude OSA** in AF patients. ([[sources/osa-af-jama-2018]])
-- Frequent sedative-induced obstructive respiratory events during cardioversion or catheter ablation may suggest underlying OSA. ([[sources/osa-af-jama-2018]])
-- Interdisciplinary collaboration between electrophysiologist/cardiologist and sleep specialist is required. ([[sources/osa-af-jama-2018]])
+- **Temporal electrophysiology:** Immediate (apnea-phase vagal/sympathetic swings, AERP shortening, dynamic QT prolongation, EADs/DADs, PACs) → Subacute (atrial distension, transmural gradient, systemic inflammation) → Chronic (CaMKII Na⁺-channel phosphorylation, connexin loss, atrial/ventricular fibrosis, epicardial fat secretome). Circadian clock genes (*KLF15*, atrial Kv1.5/Kv4.2) and REM sleep timing amplify nocturnal vulnerability. Full EP detail: [[concepts/OSA-Arrhythmogenic-Substrate]]. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high; [[sources/osa-af-jama-2018]], rating: high)
+- **Endotypes:** Heterogeneous drivers — craniofacial/adiposity anatomy, low cortical arousal threshold (poorer CPAP tolerance), weak upper-airway dilator response, high collapsibility, and **elevated loop gain** (common in HF; may respond to supplemental O₂). High heart-rate response to respiratory events predicts incident CVD/HF. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
 
-### Limitations of AHI as a Severity Metric
-- AHI does not capture absolute degree or duration of oxygen desaturation; cannot differentiate short/mild from long/severe desaturation events with the same apnea count. ([[sources/osa-af-jama-2018]])
-- In a cohort of 3,542 adults without AF history, **obesity and magnitude of nocturnal oxygen desaturation** — not AHI — were independent predictors of new-onset AF in patients <65 years (Gami et al.). ([[sources/osa-af-jama-2018]])
-- Nocturnal hypoxemic burden may be a stronger predictor of cardiovascular risk than AHI score. ([[sources/osa-af-jama-2018]])
-- **Oxygen Desaturation Index (ODI):** AUC 0.95 for ruling out moderate-to-severe OSA (AHI ≥15) using overnight oximetry — accessible, validated in AF populations, and may better reflect arrhythmic risk burden than AHI. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
+## Diagnosis and Screening
 
-### Screening Tools in AF
-([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
-- **NABS** (Neck circumference, Age, BMI, Snoring): AUC 0.82 for paroxysmal AF — validated and superior to STOP-BANG (AUC 0.73) for AF-specific OSA screening.
-- No reliable CSA screening questionnaires exist.
-- High night-to-night AHI variability → repeat testing warranted if clinical suspicion persists despite initial negative result.
-- HSAT validated against PSG in AF population — sufficient for most AF patients without major comorbidities; in-lab PSG required for AF + HF (CSA expected), pulmonary hypertension, or neurological disease.
+- **In-lab PSG (Level I–II):** Gold standard; mandatory for AF + HF (CSA/CSB expected), pulmonary hypertension, neurological disease, or treatment-emergent CSA.
+- **Home sleep apnea testing (Level III HSAT):** 79–97% sensitivity, 60–90% specificity; validated in AF without major comorbidities. Overnight oximetry (Level IV / ODI): 93% sensitivity, 75% specificity (AUC 0.95 for AHI ≥15). Repeat testing if suspicion remains high due to night-to-night AHI variability. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high; [[sources/osa-af-jama-2018]], rating: high)
+- **Screening tools in AF:** **NABS** (Neck circumference, Age, BMI, Snoring; AUC 0.82) outperforms **STOP-BANG** (AUC 0.73) and Epworth (32% sensitivity). Frequent sedation-induced obstruction during cardioversion/ablation is a bedside red flag. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
 
-### OSA and Ventricular Arrhythmia / Sudden Cardiac Death
-([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
-- **2-fold higher odds of NSVT** and 50% higher odds of complex ventricular ectopy in SDB.
-- Longitudinal cohort (n=10,701, 5.3y): SCD independently predicted by nocturnal hypoxia — AHI >20 (HR 1.60), mean nocturnal O₂ sat <93% (HR 2.93), nadir O₂ sat <78% (HR 2.60); all P<0.0001.
-- **Nocturnal SCD predilection:** Relative risk 2.57 (95% CI 1.87–3.52) for SCD from midnight to 6AM in OSA; non-OSA SCD distributed uniformly throughout the day.
-- In HFrEF: both OSA and CSA are predictors of sleep-specific lethal VTA.
-- ESC Class IIb recommendation: presence of SDB and hypoxia may be considered a risk factor for SCD; include OSA in SCD risk stratification.
+## Arrhythmia and Cardiovascular Risks
 
-### OSA and Bradyarrhythmias
-([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
-- Bradyarrhythmias are the **most common cardiac arrhythmias during sleep** in SDB: sinus bradycardia, sinus pauses, 1st- and Mobitz I 2nd-degree AV block.
-- Prevalence: nocturnal sinus bradycardia 7.2–40%; 2nd/3rd degree AV block 1.3–13.3%; sinus pauses 3.3–33%.
-- AHI-severity threshold for heart block: none at AHI <60/h; 17.5% at AHI ≥60/h.
-- High prevalence of undiagnosed SDB in pacemaker patients (Garrigue 2007).
-- CPAP eliminated AV block in 12/17 patients; reduced bradycardic events in larger cohorts.
-- **ACC/AHA/HRS guidance:**
-  - Class I: Screen for SDB in documented/suspected sleep-related bradycardia; treat SDB if bradycardia + documented OSA.
-  - Class IIa: Screen for SDB in patients receiving/considered for permanent pacemaker.
-  - Class III: Do not pace for sleep-related sinus bradycardia/pauses unless other indications exist.
-  - 2022 AHA consensus: Assess for SDB before pacemaker placement when feasible for profound nocturnal bradyarrhythmia.
+- **Bidirectional day-level AF link (ACaSA, 218 pacemaker patients, 112,242 patient-days):** Severe device-detected sleep apnea (RDI ≥20/h) preceded AF onset (**OR 1.35**, 1.10–1.64) and doubled episode continuation (**OR 2.39**, 1.47–3.88; 7.3% → 14.1%), while prior-day AF ≥12 h predicted next-night severe apnea (**OR 2.52**, 1.97–3.22). A 1-day lag abolished the onset link (OR 0.98), indicating an acute short-acting stressor; device algorithms cannot separate OSA from HF-driven CSA. ([[sources/ddaf-ddsa-hrs-2026]], rating: medium)
+- **Ventricular arrhythmias & SCD:** 2-fold higher NSVT odds and 50% higher complex ventricular ectopy; longitudinal cohort (n=10,701, 5.3y) linked SCD to AHI >20 (HR 1.60), mean O₂ <93% (HR 2.93), and nadir <78% (HR 2.60), with midnight–6 AM SCD RR 2.57. ESC assigns Class IIb to include SDB/hypoxia in SCD risk stratification. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
+- **Bradyarrhythmias:** Most common nocturnal rhythms in SDB (sinus bradycardia 7.2–40%, sinus pauses 3.3–33%, 2nd/3rd-degree AV block 1.3–13.3% — concentrated at AHI ≥60/h [17.5% vs 0% below 60/h]). CPAP eliminated AV block in 12/17 patients. ACC/AHA/HRS: **Class I** screen/treat SDB in nocturnal bradycardia; **Class IIa** screen before permanent pacing; **Class III** do not pace isolated sleep-related sinus bradycardia/pauses. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
+- **Hypertension (AHA 2025):** Most common secondary cause (25–50% prevalence in HTN); screen all resistant hypertension with STOP-BANG + sleep testing; CPAP improves BP in resistant HTN. See [[entities/Hypertension]]. ([[sources/HT-AHA-2025]], rating: very high)
 
-### OSA Reduces Efficacy of AF Treatment
-- **Antiarrhythmic drugs:** Lower response rate in severe OSA vs. mild OSA. ([[sources/osa-af-jama-2018]])
-- **Cardioversion:** AF recurrence at 12 months: **82%** (OSA, no CPAP) vs. 53% (no OSA) vs. 42% (OSA + CPAP). ([[sources/osa-af-jama-2018]])
-- **Catheter ablation (PVI):** Meta-analyses show **31% greater AF recurrence** after PVI in OSA patients vs. non-OSA. Untreated OSA + non-pulmonary vein triggers predicts PVI failure (HR 8.81). ([[sources/osa-af-jama-2018]])
+## Treatment
 
-### Treatment
-
-#### CPAP — Observational Evidence
-- Observational evidence: CPAP reduces AF recurrence after cardioversion and PVI, with recurrence rates approaching those of non-OSA patients (meta-analysis: OSA without CPAP → 57% greater AF risk vs. non-OSA; CPAP-treated patients had similar risk to non-OSA). ([[sources/osa-af-jama-2018]])
-- CPAP reduces AF progression to permanent AF in registry study (n=10,132; HR 0.66 [95% CI 0.46–0.94]). ([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
-- CPAP benefits strongest in younger, obese, and male patients (meta-regression). ([[sources/osa-af-jama-2018]])
-- **CPAP adherence ~50%** in AF + OSA; self-reported use leads to suboptimal outcome assessment. ([[sources/osa-af-jama-2018]])
-
-#### CPAP — RCT Evidence (All Non-Significant for Primary AF Outcomes)
-([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
-- **SAVE** (n=2,717, 3.7y): No AF reduction in composite cardiovascular outcome; CPAP improved only daytime sleepiness, snoring, mood, and QoL.
-- **Caples** (n=25, ≤1y): No difference in AF recurrence; severely underpowered; 12-lead ECG monitoring only (missed asymptomatic AF).
-- **Traaen** (n=579, 5 mo): CPAP in paroxysmal AF + SA → no significant AF burden reduction; AF burden lower than anticipated (5.6%→4.1% CPAP vs. 5.0%→4.3% control); study underpowered.
-- **Clinical bottom line:** Definitive RCT evidence for CPAP benefit in AF is lacking despite compelling mechanistic and observational data; SDB treatment is recommended as part of integrated lifestyle modification, not as an isolated intervention.
-
-#### Non-CPAP Interventions
-- **Positional therapy / mandibular advancement devices:** For CPAP-intolerant patients with position-dependent OSA. ([[sources/osa-af-jama-2018]])
-- **Phrenic nerve stimulation:** For CSA; reduces central respiratory events by ~50% in initial studies. ([[sources/osa-af-jama-2018]])
-- **Lifestyle:** Weight loss reduces AHI; alcohol consumption increases apnea/hypopnea duration and requires higher CPAP pressure; bariatric surgery reduces incident AF in severely obese patients. ([[sources/osa-af-jama-2018]])
-
-### Professional Society Recommendations
-- **ESC 2016 AF Guidelines:** Interrogate for OSA symptoms; CPAP to reduce AF recurrence (Class IIa, Level B). ([[sources/osa-af-jama-2018]])
-- **HRS/EHRA/ECAS 2017 Ablation Consensus:** Screen for OSA in AF ablation candidates; CPAP treatment "reasonable to perform" (Class IIa, Level B-R). ([[sources/osa-af-jama-2018]])
-- **AHA 2023 AF Guideline:** Sleep apnea treatment listed under lifestyle risk factor modification (LRFM) — Class I level of evidence. ([[sources/AF-AHA-2023]], rating: very high)
-- **AHA 2022 SDB-Arrhythmia Statement — Key consensus statements:** ([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
-  - Screen for OSA in AF, particularly in obesity, hypertension, or predominant nocturnal AF.
-  - Daytime sleepiness has limited utility as AF-specific OSA screening criterion.
-  - In-lab PSG preferred for AF + HF (CSA expected), pulmonary hypertension, or neurological comorbidities.
-  - SDB treatment should be part of multidisciplinary integrated lifestyle modification approach.
-  - For VTA: Screen for SDB/nocturnal hypoxia and consider CPAP/supplemental oxygen in those at SCD risk.
-  - For bradyarrhythmia: Assess for SDB before pacemaker placement when medically feasible.
+- **CPAP observational evidence:** Lowers AF recurrence after cardioversion and PVI toward non-OSA levels (untreated OSA +57% AF risk vs non-OSA) and slows progression to permanent AF (n=10,132; **HR 0.66**, 0.46–0.94); real-world adherence is ~50%. ([[sources/osa-af-jama-2018]], rating: high; [[sources/sdb-arrhythmia-aha-2022]], rating: very high)
+- **CPAP RCT evidence (neutral for primary AF endpoints):** **SAVE** (n=2,717, 3.7y: improved symptoms/QoL only, no CV/AF reduction), **Caples** (n=25, underpowered), and **Traaen** (n=579, 5 mo: AF burden 5.6%→4.1% vs 5.0%→4.3%, NS). Guidelines therefore recommend SDB therapy as part of **integrated lifestyle risk-factor modification** (AHA 2023 Class I; ESC/HRS Class IIa). ([[sources/sdb-arrhythmia-aha-2022]], rating: very high; [[sources/AF-AHA-2023]], rating: very high)
+- **Non-CPAP & lifestyle:** Weight loss and bariatric surgery reduce AHI and incident AF; limit alcohol (prolongs apneas); mandibular advancement or positional therapy for CPAP-intolerant positional OSA; phrenic nerve stimulation reduces CSA events ~50%. ([[sources/osa-af-jama-2018]], rating: high)
 
 ## Contradictions / Open Questions
-- **AHI vs. hypoxemic burden:** AHI is the standard severity metric but may be inferior to nocturnal hypoxemic burden (ODI) for predicting AF, VTA, and SCD risk; no validated alternative metric has been formally adopted in guidelines. ([[sources/osa-af-jama-2018]]; [[sources/sdb-arrhythmia-aha-2022]])
-- **CPAP for AF — observational vs. RCT conflict:** Observational data consistently support CPAP benefit for AF recurrence; however, three RCTs (SAVE, Caples, Traaen) have all failed to demonstrate significant AF benefit — all limited by sample size, monitoring, or short follow-up. This remains the central unresolved tension in the field. ([[sources/sdb-arrhythmia-aha-2022]])
-- **Treatment threshold:** What AHI score (or other metric) should trigger treatment in AF patients is unresolved — the AHI cutoff for AF-relevant OSA has ranged from 5 to 15/h across studies. ([[sources/osa-af-jama-2018]])
-- **Periodic limb movements:** Nocturnal periodic limb movements are associated with prevalent AF, incident AF, and AF progression — whether they should be screened for and treated in AF patients is unresolved. ([[sources/osa-af-jama-2018]])
-- **VTA/bradyarrhythmia treatment threshold:** What level of SDB severity justifies treatment specifically to reduce VTA/SCD/bradyarrhythmia risk (rather than CPAP primarily for symptoms or AF) is unresolved. ([[sources/sdb-arrhythmia-aha-2022]])
-- **SERVE-HF paradox:** ASV reduces CSB in HFrEF but unexpectedly increases cardiovascular mortality; the mechanism is unclear and the benefit-harm balance of addressing CSB-related VTA without ASV is unresolved. ([[sources/sdb-arrhythmia-aha-2022]])
 
-### OSA and Hypertension (2025 AHA HT Guideline)
-- OSA is the **most common secondary cause of hypertension**, with a prevalence of 25–50% among patients with hypertension. ([[sources/HT-AHA-2025]], rating: very high)
-- OSA should be screened for in all patients with resistant hypertension; STOP-Bang questionnaire is the recommended initial screening tool; polysomnography or home sleep testing for confirmation.
-- Treating OSA with CPAP may improve BP control, particularly in patients with resistant hypertension. See [[entities/Hypertension]] for full secondary hypertension screening framework.
+- **Observational vs RCT CPAP gap in AF:** Compelling observational/mechanistic reductions in AF recurrence contrast with three neutral RCTs (SAVE, Caples, Traaen) limited by low adherence, short follow-up, and low baseline AF burden. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
+- **AHI vs hypoxic burden & treatment cutoff:** Optimal diagnostic metric (AHI vs ODI vs hypoxic burden) and AHI threshold (5 vs 15/h) to trigger arrhythmia-directed therapy remain unsettled. ([[sources/osa-af-jama-2018]], rating: high; [[sources/sdb-arrhythmia-aha-2022]], rating: very high)
+- **SERVE-HF paradox:** Adaptive servo-ventilation suppresses CSB in HFrEF yet increases cardiovascular mortality through an unresolved mechanism. ([[sources/sdb-arrhythmia-aha-2022]], rating: very high)
+- **Bidirectional causality & CSA vs OSA:** VARIOSA-AF showed SDB→AF only whereas ACaSA showed both directions at day resolution; whether AF→apnea reflects central hemodynamic apneas cannot be separated by pacemaker sensors. ([[sources/ddaf-ddsa-hrs-2026]], rating: medium)
+- **Endotype-guided therapy & periodic limb movements:** Matching endotypes to CPAP vs O₂ vs neurostimulation, and whether nocturnal periodic limb movements warrant screening/treatment in AF, remain unresolved.
 
 ## Connections
-- Related to [[entities/Atrial-Fibrillation]]
-- Related to [[entities/Hypertension]] (most common secondary HT cause; 25–50% prevalence in hypertension)
-- Related to [[entities/Heart-Failure]] (CSA/CSB in HF; bidirectional relationship)
-- Related to [[concepts/Sleep-Disordered-Breathing]]
-- Related to [[concepts/OSA-Arrhythmogenic-Substrate]]
-- Related to [[concepts/Catheter-Ablation-AF]]
-- Related to [[concepts/AF-CARE]]
-- Related to [[concepts/Sudden-Cardiac-Death]]
+
+- Mechanistic EP spoke — [[concepts/OSA-Arrhythmogenic-Substrate]]
+- Related to [[entities/Atrial-Fibrillation]], [[concepts/Catheter-Ablation-AF]], and [[concepts/AF-CARE]]
+- Related to [[entities/Hypertension]] — commonest secondary cause of hypertension
+- Related to [[entities/Heart-Failure]] — CSA/CSB overlap and SERVE-HF caution
+- Related to [[concepts/Sudden-Cardiac-Death]] — nocturnal SCD risk
 
 ## Sources
+
 - [[sources/AF-AHA-2023]]
 - [[sources/HT-AHA-2025]]
 - [[sources/osa-af-jama-2018]]
 - [[sources/sdb-arrhythmia-aha-2022]]
+- [[sources/ddaf-ddsa-hrs-2026]]

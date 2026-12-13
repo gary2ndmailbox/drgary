@@ -5,9 +5,9 @@ date_ingested: 2026-04-18
 source_type: guideline
 Citation: "Praz F, Borger MA, Lanz J, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease. Eur Heart J. 2025;46(44):4635–4736."
 DOI: "https://doi.org/10.1093/eurheartj/ehaf194"
-tags: [valvular-heart-disease, guideline, TAVI, aortic-stenosis, mitral-regurgitation]
+tags: [valvular-heart-disease, guidelines, TAVI, aortic-stenosis, mitral-regurgitation]
 rating: very high
-raw_path: raw/original/VHD-ESC-2025.pdf
+raw_path: raw/VHD-ESC-2025.md
 ---
 
 # 2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease
@@ -158,21 +158,21 @@ Guidelines · European Society of Cardiology (ESC) · European Association for C
 - [[concepts/Secondary-Mitral-Regurgitation]] — atrial vs ventricular distinction; TEER Class I A
 - [[concepts/Mitral-Stenosis]] — PMC criteria, MAC-related degenerative MS, TMVI
 - [[concepts/Tricuspid-Regurgitation]] — transcatheter treatment upgraded; concomitant TV surgery evidence
-- [[concepts/Heart-Valve-Centre]] — network model; volume-outcome relationship
+- [[concepts/Valvular-Heart-Disease]] — network model; volume-outcome relationship
 - [[concepts/Structural-Valve-Deterioration]] — unified definitions for SVD
 - [[entities/Heart-Failure]] — GDMT in ventricular SMR; cardiogenic shock management
 - [[entities/Atrial-Fibrillation]] — LAAO, surgical ablation, anticoagulation strategy
-- [[concepts/pulmonary-hypertension]] — TR evaluation; TEER contraindicated if severe pre-capillary PH
+- [[concepts/Pulmonary-Hypertension]] — TR evaluation; TEER contraindicated if severe pre-capillary PH
 - [[entities/ATTR-Amyloidosis]] — coexists with AS in elderly; valve intervention still beneficial
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — AF-driven atrial SMR and TR; anticoagulation in VHD
 - [[entities/Heart-Failure]] — ventricular SMR; cardiogenic shock; GDMT optimisation
-- [[concepts/pulmonary-hypertension]] — post-capillary PH in VHD; pre-capillary PH as contraindication to TR intervention
+- [[concepts/Pulmonary-Hypertension]] — post-capillary PH in VHD; pre-capillary PH as contraindication to TR intervention
 - [[entities/ATTR-Amyloidosis]] — co-existing AS; bone scintigraphy screening
 
 ## Wiki Pages Updated
-- Created: [[sources/vhd-esc-2025]]
+- Created: `wiki/sources/vhd-esc-2025.md`
 - Updated: [[wiki/sourceindex]]
 - Updated: [[wiki/wikiindex]]
 - Created: [[concepts/Valvular-Heart-Disease]]
@@ -183,5 +183,5 @@ Guidelines · European Society of Cardiology (ESC) · European Association for C
 - Created: [[concepts/Secondary-Mitral-Regurgitation]]
 - Created: [[concepts/Mitral-Stenosis]]
 - Created: [[concepts/Tricuspid-Regurgitation]]
-- Created: [[concepts/Heart-Valve-Centre]]
+- Created: [[concepts/Valvular-Heart-Disease]]
 - Created: [[concepts/Structural-Valve-Deterioration]]

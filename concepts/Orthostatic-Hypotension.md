@@ -71,7 +71,16 @@ last_updated: 2026-05-23
 - Many symptomatic treatments for neurodegenerative disease worsen OH — balance management of neurodegenerative symptoms against OH control
 - May require neurologist, cardiologist, or autonomic specialist with expertise in these complex patients
 
+### Hospital Authority protocol
+
+- **Bedside measurement:** 5 minutes supine, then blood pressure at 1 and 3 minutes standing; head-up tilt if the active stand is negative.
+- **Screening ratio for neurogenic OH:** a **change in heart rate divided by change in systolic pressure <0.5 beats/min/mmHg** on standing or tilt suggests autonomic dysfunction and warrants formal evaluation.
+- **Non-pharmacological:** salt >10 g/day or 24-hour urinary sodium >170 mmol; fluid 1.5–2.5 L/day; water bolus before standing; physical counter-manoeuvres before standing; abdominal binders or stockings; head of bed elevated to reduce supine hypertension and nocturnal diuresis.
+- **Drugs with doses:** fludrocortisone 50 µg daily, increasing to 300 µg or until mild pedal oedema; midodrine 2.5 mg BD up to 10 mg TDS, contraindicated in severe heart disease, acute kidney injury, urinary retention, phaeochromocytoma and thyrotoxicosis; pyridostigmine 30–60 mg BD/TDS. ([[sources/Handbook-HA-2024]], rating: high)
+
 ## Contradictions / Open Questions
+
+- **Fludrocortisone is first-line in the handbook and Class IIb in the AHA table on this page.** The handbook calls it "first line monotherapy," titrated to 300 µg; the syncope guideline grades it IIb/C-LD, one step below midodrine at IIa/B-R, on the basis that it was not superior to midodrine. Two documents, one drug, opposite ordering — and the page now presents both without resolving them. ([[sources/Handbook-HA-2024]], rating: high; [[sources/syncope-aha-acc-hrs-2017]])
 - Delayed OH: 10-year data show 54% progress to classic OH and 29% 10-year mortality, but management thresholds for delayed OH are not established [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
 - Autonomic evaluation criteria for referral are expert-consensus based (Class IIa, C-LD); no RCTs define which patients most benefit from formal autonomic lab evaluation
 - Supine hypertension is a major treatment complication of volume expansion and vasopressor therapy in neurogenic OH — no consensus on safe BP targets at night vs daytime
@@ -84,3 +93,4 @@ last_updated: 2026-05-23
 
 ## Sources
 - [[sources/syncope-aha-acc-hrs-2017]]
+- [[sources/Handbook-HA-2024]]

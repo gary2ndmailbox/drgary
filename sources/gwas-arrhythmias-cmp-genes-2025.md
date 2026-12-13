@@ -96,7 +96,7 @@ Inherited arrhythmias; inherited cardiomyopathies; GWAS; polygenic risk score; h
 - **Simon 2024**: OR 1.34 per SD for diLQT after high-risk drug exposure (significant in White patients; non-significant in African American/Asian subgroups, likely underpowered)
 
 ### 5. Conclusions and Future Directions
-- Paradigm shift confirmed: inherited arrhythmias and cardiomyopathies exist on a spectrum influenced by rare variants, common variants, environmental exposures, and epigenetic regulation
+- Polygenic architecture confirmed: inherited arrhythmias and cardiomyopathies exist on a spectrum influenced by rare variants, common variants, environmental exposures, and epigenetic regulation
 - PRSs complement rare variant testing, particularly in gene-negative individuals and in carriers with variable expressivity
 - **Challenges**: ancestry-specific performance (most training data European); absolute risk imprecision; non-coding GWAS hit functional validation; no prospective PRS-guided outcome trials yet
 - **Future**: functional validation via hiPSC-CMs and CRISPR; diverse population inclusion in GWASs; longitudinal cohort studies to link polygenic risk with outcomes; multiancestry fine-mapping tools
@@ -130,6 +130,6 @@ Inherited arrhythmias; inherited cardiomyopathies; GWAS; polygenic risk score; h
 - [[entities/Mavacamten]] — mechanism context for inverse HCM-DCM therapeutic hypothesis
 
 ## Wiki Pages Updated
-- [[wiki/sources/gwas-arrhythmias-cmp-genes-2025]] (created)
+- `wiki/sources/gwas-arrhythmias-cmp-genes-2025.md` (created)
 - [[wiki/sourceindex]] (updated)
 - [[wiki/wikiindex]] (updated)

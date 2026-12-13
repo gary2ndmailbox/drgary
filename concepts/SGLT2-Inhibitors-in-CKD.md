@@ -1,8 +1,10 @@
 ---
 dg-publish: true
 title: "SGLT2 Inhibitors in Chronic Kidney Disease"
-tags: [sglt2-inhibitors, chronic-kidney-disease, empagliflozin, cardiorenal-outcomes, nephroprotection]
+tags: [SGLT2-inhibitors, chronic-kidney-disease, empagliflozin, cardiorenal-outcomes, nephroprotection]
 last_updated: 2026-05-22
+aliases: ["SGLT2i CKD"]
+summary: "Sodium–glucose cotransporter 2 (SGLT2) inhibitors block renal proximal tubule glucose reabsorption, causing glycosuria."
 ---
 
 # SGLT2 Inhibitors in Chronic Kidney Disease

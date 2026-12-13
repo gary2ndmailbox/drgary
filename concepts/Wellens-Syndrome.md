@@ -37,7 +37,7 @@ Wellens syndrome (Wellens T-wave pattern, pre-infarction pattern) is a specific 
 
 ### Relationship to OMI Paradigm
 - Wellens pattern = recognized OMI-equivalent ECG finding not captured by standard STEMI criteria
-- Represents one of the high-risk T-wave change patterns that expert interpreters and AI systems (PMCardio Queen of Hearts) use to identify culprit occlusion; see [[concepts/OMI-NOMI-Paradigm]]
+- Represents one of the high-risk T-wave change patterns that expert interpreters and AI systems (PMCardio Queen of Hearts) use to identify culprit occlusion; see [[entities/Acute-Coronary-Syndrome]]
 - The standard STEMI criteria activated pathway fails to capture Wellens patients because ST elevation is absent at the time of presentation
 
 ## Contradictions / Open Questions
@@ -46,8 +46,8 @@ Wellens syndrome (Wellens T-wave pattern, pre-infarction pattern) is a specific 
 - No large multicenter prospective validation using contemporary imaging or hs-troponin; prevalence and reproducibility of pattern recognition in emergency settings is unknown
 
 ## Connections
-- Related to [[concepts/ST-T-Changes]] — T-wave pathology in post-ischemic state
-- Related to [[concepts/OMI-NOMI-Paradigm]] — recognized OMI-equivalent beyond STEMI criteria
+- Part of [[concepts/ST-T-Changes]] — the parent overview
+- Related to [[entities/Acute-Coronary-Syndrome]] — recognized OMI-equivalent beyond STEMI criteria
 - Related to [[concepts/Hyperacute-T-waves]] — complementary acute T-wave pattern in early LAD occlusion
 - Related to [[concepts/Cardiac-Repolarization]] — mechanism of post-ischemic T-wave inversion
 - Related to [[concepts/Sgarbossa-Criteria]] — LBBB ischemia recognition (parallel OMI ECG toolkit)

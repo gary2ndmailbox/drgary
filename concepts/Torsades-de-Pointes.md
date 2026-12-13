@@ -3,6 +3,8 @@ dg-publish: true
 title: "Torsades de Pointes"
 tags: [arrhythmia, channelopathies, LQTS, cardiac-electrophysiology, drug-induced-arrhythmias]
 last_updated: 2026-05-16
+aliases: ["TdP", "Torsades"]
+summary: "Torsades de pointes (TdP) is a polymorphic ventricular tachycardia characterised by a twisting morphology of the QRS complex around the isoelectric baseline on ECG, arising from abnormal prolongation of..."
 ---
 
 # Torsades de Pointes
@@ -68,7 +70,7 @@ Torsades de pointes (TdP) is a polymorphic ventricular tachycardia characterised
 ## Connections
 - Related to [[concepts/Cardiac-Action-Potential]]
 - Related to [[concepts/Sudden-Cardiac-Death]]
-- Related to [[concepts/Schwartz-Score]]
+- Related to [[entities/Long-QT-Syndrome]] — LQTS diagnostic criteria and Schwartz Score
 - Related to [[concepts/Left-Cardiac-Sympathetic-Denervation]]
 - Related to [[concepts/Drug-Induced-Arrhythmia]]
 - Related to [[concepts/Cardiac-Repolarization]]

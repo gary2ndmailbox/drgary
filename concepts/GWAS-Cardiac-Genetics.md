@@ -18,7 +18,7 @@ Genome-wide association studies (GWAS) systematically test hundreds of thousands
 - **Polygenic Risk Score (PRS) construction:** Effect sizes (log-OR or beta) from GWAS for each SNP are summed as a weighted score across individuals. PRS performance is reported as AUC (discrimination), C-statistic, or OR per SD increase in the continuous score. See [[concepts/Polygenic-Risk-Score]] for full methodology. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
 - **Multi-trait analysis (MTAG):** Combines GWAS summary statistics across related traits (e.g., multiple QT-related phenotypes or multi-ancestry DCM cohorts) to increase power — used in Jurgens 2024 DCM PRS. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
 
-### Paradigm Shift: Mendelian Diseases Have Polygenic Architecture
+### Polygenic Architecture of Mendelian Diseases
 - HCM, DCM, BrS, and LQTS were historically modelled as monogenic diseases with high-penetrance rare variants as causative. GWAS has established that common variants contribute substantially to susceptibility and expressivity in all four conditions — challenging the binary genotype-positive/genotype-negative clinical framework. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
 - In BrS, SCN5A is causative in only ~20% of patients; 21 independent GWAS loci explain the majority of remaining familial clustering. In LQTS, common SNPs explain ~15% of susceptibility variance. In HCM and DCM, PRS predicts case status with OR 2.34 and 1.73 per SD, respectively. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
 - Clinical implication: genotype-negative patients are not necessarily "non-genetic" — they may carry a high polygenic burden without a single dominant rare variant. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
@@ -90,7 +90,7 @@ Genome-wide association studies (GWAS) systematically test hundreds of thousands
 ## Connections
 - Related to [[concepts/Polygenic-Risk-Score]]
 - Related to [[concepts/Familial-Hypercholesterolemia]] — GWAS validated PCSK9/LDLR/NPC1L1/ACLY as drug targets; monogenic-polygenic CAD spectrum
-- Related to [[concepts/Dyslipidemia-Management]] — LDL-C, Lp(a), TG as MR-validated causal targets; HDL-C deprioritised
+- Related to [[concepts/Dyslipidemia]] — LDL-C, Lp(a), TG as MR-validated causal targets; HDL-C deprioritised
 - Related to [[concepts/Lipoprotein-a]] — LPA locus; strongest non-LDL CAD GWAS signal
 - Related to [[entities/HCM]]
 - Related to [[entities/DCM]]
@@ -98,7 +98,7 @@ Genome-wide association studies (GWAS) systematically test hundreds of thousands
 - Related to [[entities/Long-QT-Syndrome]]
 - Related to [[entities/NOS1AP]]
 - Related to [[entities/Chronic-Coronary-Disease]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[concepts/Genetic-Testing-in-Cardiomyopathy]]
 - Related to [[concepts/CRISPR-Cas9-in-Channelopathies]]
 

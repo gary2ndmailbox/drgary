@@ -5,7 +5,7 @@ date_ingested: 2026-05-16
 source_type: original article
 Citation: "Garcia-Pavia P, Maron MS, Masri A, et al. Aficamten or Metoprolol Monotherapy for Obstructive Hypertrophic Cardiomyopathy. N Engl J Med 2025;393:949-60."
 DOI: "https://doi.org/10.1056/NEJMoa2504654"
-tags: [hypertrophic-cardiomyopathy, aficamten, obstructive-HCM, cardiac-myosin-inhibitor, beta-blockers]
+tags: [hypertrophic-cardiomyopathy, aficamten, obstructive-HCM, cardiac-myosin-inhibitors, beta-blockers]
 rating: very high
 raw_path: raw/Aficamten-MAPLEHCM-NEJM-2025.md
 ---

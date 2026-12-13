@@ -7,6 +7,8 @@ tags:
   - rhythm-control
   - guidelines
 last_updated: 2026-11-20
+aliases: ["PVI", "AF Ablation"]
+summary: "Catheter ablation for AF (primarily pulmonary vein isolation, PVI) is a percutaneous interventional rhythm control strategy that electrically isolates the pulmonary veins — the dominant source of AF..."
 ---
 
 # Catheter Ablation for Atrial Fibrillation
@@ -73,21 +75,11 @@ Two energy families are in use: non-thermal pulsed field ablation, which now car
 
 Full detail: [[concepts/PFA-Atrial-Arrhythmias]].
 
-- **The two landmark RCTs.** ADVENT (n=607, 30 centres, Bayesian adaptive) met non-inferiority for efficacy (73.3% versus 71.3%; posterior probability >0.999) and safety (2.1% versus 1.5%), and was superior for PV preservation (−0.9% versus −12.0% cross-sectional area); procedures were shorter but fluoroscopy longer. SINGLE SHOT CHAMPION (n=210, all with continuous monitoring) met non-inferiority and formal superiority over cryoballoon (37.1% versus 50.7% recurrence days 91–365; −13.6 pp; P=0.046, borderline), with lower recurrence even during the blanking period (−20.0 pp). ([[sources/pfa-advent-nejm-2023]], rating: very high) ([[sources/pfa-cryo-singleshotchampion-nejm-2025]])
-- **Reconciling the two trials.** ADVENT operators were PFA-naïve, used intermittent Holter monitoring and compared against mixed RF and cryo; SINGLE SHOT CHAMPION operators were experienced, used continuous monitoring and compared against cryoablation alone.
-- **Aggregate evidence.** Five RCTs now exist (ADVENT, SINGLE SHOT CHAMPION, BEAT PAROX-AF, INSIGHT PFA, SPHERE Per-AF): non-inferiority throughout, superiority only in SINGLE SHOT CHAMPION, shorter procedure times in every trial, and no difference in AF burden, quality of life or healthcare utilisation. PULSED AF and PersAFOne confirmed safety and efficacy in paroxysmal and persistent AF. ([[sources/pfa-af-ehra-2026]], rating: very high)
-- **Safety.** More than 500,000 procedures without a single reported oesophageal fistula (thermal incidence 0.025%, mortality 66%), no persistent phrenic nerve injury, no PV narrowing with PFA-only devices, and major adverse events of 0.9–1.9% across MANIFEST-PF, MANIFEST-17K and EU-PORIA. ([[sources/pfa-af-ehra-2026]])
-- **PFA is not a class effect.** Waveform, voltage, pulse duration and geometry differ more between PFA systems than between RF systems; there is no validated lesion-effect marker; dosing minima are manufacturer-defined without dose-response evidence; and no outcome data exist beyond 1 year. Recurrence during the blanking period was 38.1% with PFA versus 58.1% with cryoballoon, and early recurrence predicted late failure in PULSED AF, so a 1-month blanking period may be reasonable after PFA. ([[sources/pfa-af-ehra-2026]])
-- **Limits beyond PVI.** Durability outside the pulmonary veins is poor and no outcome data exist beyond 1 year, so PVI is where PFA is best established; the durability figures are under Lesion sets and targets. ([[sources/pfa-af-ehra-2026]])
+- **The randomised evidence is held on the energy page:** five trials, non-inferiority throughout, superiority only in SINGLE SHOT CHAMPION, shorter procedure times in every trial, and no difference in AF burden, quality of life or healthcare utilisation. Full detail: [[concepts/PFA-Atrial-Arrhythmias]]. ([[sources/pfa-af-ehra-2026]], rating: very high)
+- **Safety is the platform's main claim:** more than 500,000 procedures without a reported oesophageal fistula (thermal incidence 0.025%, mortality 66%), no persistent phrenic nerve injury, no pulmonary vein narrowing with PFA-only devices, and major adverse events of 0.9–1.9% across MANIFEST-PF, MANIFEST-17K and EU-PORIA. ([[sources/pfa-af-ehra-2026]])
+- **PFA is not a class effect,** and durability outside the pulmonary veins is poor; the lesion-by-lesion data are under Lesion sets and targets. ([[sources/pfa-af-ehra-2026]])
 
-**Energy comparison.**
-
-| Energy source                | Characteristics                                                                                                                      | Trial evidence                                                                                                                  | Principal risk                                                                                          |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| Pulsed field                 | Non-thermal electroporation, tissue-selective (spares oesophagus, phrenic nerve, PV walls), ultra-rapid, not contact-force dependent | Five RCTs to 2026: non-inferiority throughout, superiority only in SINGLE SHOT CHAMPION, shorter procedure times in every trial | Coronary vasospasm (prevent with IV nitroglycerin); haemolysis-related AKI (prevent with fluid loading) |
-| Contact-force-guided RF      | Average CF >10 g with ≥80% of ablation time in the target range optimises arrhythmia control                                         | FIRE and ICE: cryoablation non-inferior; 6-RCT meta-analysis: CB2 and CF-RF equivalent for arrhythmia freedom and complications | CF >20 g: atrioesophageal fistula, steam pops, tamponade                                                |
-| Cryoballoon (CB2)            | Shorter procedure time in meta-analysis                                                                                              | As above; POTTER-AF registry: oesophageal fistula more prevalent with RF than cryoenergy                                        | Phrenic nerve palsy                                                                                     |
-| High-power short-duration RF | 45–50 W for 2–10 s                                                                                                                   | Effective with low complication rates, shorter procedures, very low silent cerebral embolism                                    | LAPW adjacent to oesophagus: ≤5 s insufficient for durable lesions                                      |
+**Energy comparison.** Radiofrequency, cryoablation, high-power short-duration RF and pulsed field are compared on [[concepts/Catheter-Ablation]]. Two AF-specific points follow.
 
 - **Modality may affect progression.** One multicentre RCT found PAF-to-persistent progression of 0% with CF-guided RF versus 7% (cryo, 4-minute applications) and 4.3% (cryo, 2-minute), P=0.03. ([[sources/ca-af-ehj-2024]], rating: high)
 - **HPSD caveat.** For left atrial posterior wall adjacent to the oesophagus, ≤5 s at high power is insufficient for durable lesions; oesophageal displacement strategies are required. ([[sources/ca-af-ehj-2024]])
@@ -189,12 +181,14 @@ Left atrial access is the limiting step when the fossa ovalis is covered by an o
 
 ## Connections
 
-- [[concepts/PFA-Atrial-Arrhythmias]] — the energy platform in detail: mechanism, systems, dosing, workflow, trial evidence and safety; this page keeps only the AF-facing summary
+- Part of [[concepts/Catheter-Ablation]] — the parent overview
+- [[concepts/PFA-Atrial-Arrhythmias]] — the atrial evidence in detail: five randomised trials, lesion durability, non-PV targets and the atrial safety profile; this page keeps only the AF-facing summary
+- [[concepts/Pulsed-Field-Ablation]] — the energy platform: mechanism, systems, dosing and workflow
 - [[concepts/Ventricular-PFA]] — the ventricular application of the same energy
 - [[entities/LAAO]] — OPTION: LAAO at the time of ablation as an alternative to indefinite OAC
 - [[concepts/CHA2DS2-VA]] — the stroke-risk score that governs long-term anticoagulation after ablation
-- [[concepts/Tachycardia-Induced-Cardiomyopathy]] — the HFrEF subgroup in which ablation is curative
-- [[concepts/AF-Induced-Cardiomyopathy]] — the AF-specific reversible cardiomyopathy; ablation restores systolic function in selected patients
+- [[concepts/Arrhythmia-Induced-Cardiomyopathy]] — the HFrEF subgroup in which ablation is curative
+- [[concepts/Arrhythmia-Induced-Cardiomyopathy]] — the AF-specific reversible cardiomyopathy; ablation restores systolic function in selected patients
 - [[concepts/AF-CARE]] — the guideline framework surrounding the rhythm-control pathway
 - [[concepts/AF-Staging]] — stage of disease influences when ablation is offered
 - [[concepts/AF-Burden]] — the endpoint used in AVANT GUARD and CASTLE-HTx

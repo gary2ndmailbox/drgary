@@ -3,6 +3,8 @@ dg-publish: true
 title: "Hypertensive Disorders of Pregnancy"
 tags: [hypertensive-disorders-of-pregnancy, maternal-health, preeclampsia, blood-pressure-in-pregnancy, adverse-pregnancy-outcomes]
 last_updated: 2026-05-20
+aliases: ["HDP", "Gestational Hypertension"]
+summary: "Hypertensive disorders of pregnancy (HDP) is an umbrella term encompassing four entities defined by the timing and features of hypertension (BP ≥140/90 mmHg) in relation to 20 weeks' gestation: (1) chronic..."
 ---
 
 # Hypertensive Disorders of Pregnancy
@@ -126,7 +128,7 @@ Sources: [[sources/ht-pregnancy-aha-2022]] (rating: high)
 - NSAIDs for postpartum analgesia: conflicting data on BP effects; caution with extended use
 
 ### Preconception Prevention
-- Prepregnancy CVH optimization (Life's Essential 8) reduces HDP risk — see [[concepts/Prepregnancy-Cardiovascular-Health]]
+- Prepregnancy CVH optimization (Life's Essential 8) reduces HDP risk — see [[concepts/Adverse-Pregnancy-Outcomes]]
 - Prepregnancy obesity has a population attributable fraction for HDP of 26.5–30.3% [[sources/prepregnancy-aha-2023]] (rating: high)
 - Exercise may reduce gestational HT by ~30% and preeclampsia by ~40%; dietary interventions also reduce pregnancy-related weight gain
 - Low-dose aspirin (81–150 mg/day from 12–16 weeks): reduces preeclampsia by 10–20% in high-risk women — see [[concepts/Preeclampsia]]
@@ -151,7 +153,7 @@ Sources: [[sources/ht-pregnancy-aha-2022]] (rating: high)
 ## Connections
 - Related to [[concepts/Preeclampsia]] — the most severe and mechanistically complex HDP subtype
 - Related to [[concepts/Adverse-Pregnancy-Outcomes]] — HDP is the APO most strongly linked to long-term CVD
-- Related to [[concepts/Prepregnancy-Cardiovascular-Health]] — prepregnancy CVH as modifiable HDP determinant
+- Related to [[concepts/Adverse-Pregnancy-Outcomes]] — prepregnancy CVH as modifiable HDP determinant
 - Related to [[entities/Maternal-Health-Disparities]] — disproportionate HDP burden in Black and AIAN women
 - Related to [[entities/Hypertension]] — BP management principles; thresholds in pregnancy context
 - Related to [[entities/Heart-Failure]] — peripartum cardiomyopathy; long-term HF risk post-HDP

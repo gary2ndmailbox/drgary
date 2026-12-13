@@ -48,7 +48,7 @@ CPET integrates exercise testing with real-time analysis of respiratory gas volu
 - **VE/VCO2 slope not useful for distinguishing COPD in HF:** Despite its prognostic value in pure HF, the slope does not differentiate HF from HF+COPD — limiting its diagnostic utility in this context. ([[sources/hf-copd-hfreview-2025]], rating: high)
 
 ## Connections
-- Related to [[concepts/HF-COPD-Comorbidity]] — CPET as the primary diagnostic tool to identify COPD in HF
+- Related to [[entities/COPD]] — CPET as the primary diagnostic tool to identify COPD in HF
 - Related to [[concepts/Cardiac-Rehabilitation-HF]] — CPET used for baseline safety evaluation and exercise prescription in CR programs
 - Related to [[concepts/VO2max]] — physiological basis of peak VO2; Fick equation; parametric limits
 - Related to [[concepts/Athletes-Heart]] — high peak VO2 in endurance athletes explained by large LV EDV and compliance
@@ -59,4 +59,4 @@ CPET integrates exercise testing with real-time analysis of respiratory gas volu
 ## Sources
 - [[sources/hf-copd-hfreview-2025]]
 - [[sources/crp-hf-jacc-2021]]
-- [[sources/vo2max-jphysiol-2008]] — VO2max physiological basis; Fick equation; peak VO2 clinical use
+- [[sources/vo2max-jphysiol-2008]]

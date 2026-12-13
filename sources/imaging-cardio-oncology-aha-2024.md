@@ -5,7 +5,7 @@ date_ingested: 2026-04-28
 source_type: consensus
 Citation: "Addison D, Neilan TG, Barac A, Scherrer-Crosbie M, Okwuosa TM, Plana JC, Reding KW, Taqueti VR, Yang EH, Zaha VG; on behalf of the American Heart Association. Cardiovascular imaging in contemporary cardio-oncology: a scientific statement from the American Heart Association. Circulation. 2023;148:1271–1286."
 DOI: "https://doi.org/10.1161/CIR.0000000000001174"
-tags: [cardio-oncology, cardiovascular-imaging, echocardiography, CMR, cancer-therapy-related-cardiac-dysfunction]
+tags: [cardio-oncology, cardiovascular-imaging, echocardiography, cmr, cancer-therapy-related-cardiac-dysfunction]
 rating: high
 raw_path: raw/Imaging-Cardio-Oncology-AHA-2024.md
 ---

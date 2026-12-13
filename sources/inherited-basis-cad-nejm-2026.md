@@ -137,7 +137,7 @@ Coronary artery disease, familial hypercholesterolemia, GWAS, polygenic risk sco
 - [[concepts/Familial-Hypercholesterolemia]] — monogenic CAD; LDLR/APOB/PCSK9; 2-3× excess risk beyond LDL-C
 - [[concepts/Polygenic-Risk-Score]] — CAD PRS framework; top 5% = 3-5× risk; combined clinical+PRS risk
 - [[concepts/GWAS-Cardiac-Genetics]] — 346 CAD loci; genetics-to-therapeutics pipeline; Mendelian randomization
-- [[concepts/Dyslipidemia-Management]] — LDL-C, TG, Lp(a) as validated causal targets; HDL-C deprioritised by MR
+- [[concepts/Dyslipidemia]] — LDL-C, TG, Lp(a) as validated causal targets; HDL-C deprioritised by MR
 - [[concepts/Lipoprotein-a]] — strongest non-LDL CAD GWAS signal; LPA genetic variation; emerging RNA agents
 
 ## Key Entities Mentioned

@@ -157,8 +157,8 @@ Marfan syndrome, Ghent nosology, FBN1, fibrillin-1, aortic root aneurysm, ectopi
 - No standardised method or universally accepted cut-offs for dural ectasia detection (CT or MRI; local standards apply)
 
 ## Key Concepts Mentioned
-- [[concepts/Marfan-Syndrome]] — primary topic; full revised 2010 diagnostic framework established
-- [[concepts/Ghent-Nosology]] — the 2010 revision of the 1996 Ghent criteria is the main contribution
+- [[entities/Marfan-Syndrome]] — primary topic; full revised 2010 diagnostic framework established
+- [[entities/Marfan-Syndrome]] — the 2010 revision of the 1996 Ghent criteria is the main contribution
 
 ## Key Entities Mentioned
 - [[entities/FBN1]] — primary causative gene; bona fide mutation criteria defined (Box 3)

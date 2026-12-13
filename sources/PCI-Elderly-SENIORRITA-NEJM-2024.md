@@ -82,7 +82,7 @@ NSTEMI, older adults, invasive strategy, conservative strategy, revascularisatio
 
 ## Key Concepts Mentioned
 - [[concepts/NSTEMI-Elderly-Invasive-Strategy]] — primary concept for elderly NSTEMI invasive vs conservative management
-- [[concepts/Frailty-Assessment-Tools]] — Fried Frailty Index and Rockwood Scale used in SENIOR-RITA
+- [[entities/Frailty-in-Cardiovascular-Disease|Frailty Assessment Tools]] — Fried Frailty Index and Rockwood Scale used in SENIOR-RITA
 
 ## Key Entities Mentioned
 - [[entities/Acute-Coronary-Syndrome]] — SENIOR-RITA provides trial data for elderly NSTEMI invasive strategy

@@ -84,7 +84,7 @@ A reversible form of left ventricular (LV) systolic dysfunction caused solely by
 
 ## Connections
 - Part of [[concepts/Arrhythmia-Induced-Cardiomyopathy]] — the parent overview
-- Related to [[concepts/Tachycardia-Induced-Cardiomyopathy]] and [[concepts/AF-Induced-Cardiomyopathy]] — the other AiCM subtypes
+- Related to [[concepts/Arrhythmia-Induced-Cardiomyopathy]] and [[concepts/Arrhythmia-Induced-Cardiomyopathy]] — the other AiCM subtypes
 - Related to [[concepts/PVC-Mapping-Ablation]]
 - Related to [[concepts/OTVA-ECG-Localization]] — non-RVOT sites have higher PVC-CM risk
 - Related to [[entities/DCM]] — reversible DCM mimic; differential diagnosis

@@ -2,6 +2,7 @@
 dg-publish: true
 title: "Rheumatic Heart Disease"
 tags: [rheumatic-heart-disease, valvular-heart-disease, molecular-mechanisms, immunology, global-health]
+last_updated: 2026-10-15
 ---
 
 # Rheumatic Heart Disease (RHD)

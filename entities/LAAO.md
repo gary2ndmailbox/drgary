@@ -2,105 +2,167 @@
 dg-publish: true
 title: "Left Atrial Appendage Occlusion (LAAO)"
 tags: [atrial-fibrillation, stroke-prevention, devices, anticoagulation, interventional-cardiology]
-last_updated: 2026-05-16
+last_updated: 2026-11-16
+aliases: ["LAAC", "Left Atrial Appendage Occlusion", "Left Atrial Appendage Closure", "Watchman"]
+summary: "Percutaneous or surgical exclusion of the left atrial appendage to prevent cardioembolic stroke in atrial fibrillation."
 ---
 
 # Left Atrial Appendage Occlusion (LAAO)
 
 ## Details
 
-Percutaneous or surgical occlusion of the left atrial appendage (LAA) to prevent cardioembolic stroke in atrial fibrillation. The LAA is the source of ~90% of AF-related cardiac thrombi; physical exclusion of the LAA from systemic circulation eliminates the thromboembolic nidus without requiring lifelong systemic anticoagulation. Traditionally advocated for patients with contraindications to oral anticoagulation; the 2026 CHAMPION-AF trial established noninferiority in NOAC-eligible patients and shifted the indication landscape substantially.
+Percutaneous or surgical exclusion of the left atrial appendage to prevent cardioembolic stroke in atrial fibrillation. The LAA is the source of ~90% of AF-related cardiac thrombi, so removing it from the circulation removes the thromboembolic nidus without indefinite systemic anticoagulation. ([[sources/laao-closureaf-nejm-2026]], rating: very high) The organising idea is a trade: a bounded period of procedural and post-implant antithrombotic bleeding risk, bought in exchange for lifelong freedom from anticoagulant bleeding. That trade held for a decade on the strength of trials against warfarin, then failed its first adequate test against contemporary anticoagulation in the highest-risk population. Three randomised trials between 2025 and 2026 reached three different answers in three different risk strata — and the population LAAO was invented for is the one in which it did not work.
 
 ## Key Facts
 
-### Mechanism and Rationale
-- ~90% of AF-related cardiac thrombi form in the LAA; exclusion theoretically eliminates the thromboembolic source without the haemorrhagic risk of systemic anticoagulation.
-- After successful device implantation, short-term antithrombotic therapy (NOAC or DAPT) is used to allow endothelialization of the device, then discontinued — leaving the patient free of long-term anticoagulation.
-- Stroke reduction is a "delayed benefit": early periprocedural and post-implant antithrombotic-related bleeding risk must be outweighed by long-term stroke and bleeding prevention gains. ([[sources/laao-closureaf-nejm-2026]], rating: very high)
+- **Rationale rests on a single anatomical fact.** ~90% of AF-related cardiac thrombi form in the LAA, and occlusion is expected to eliminate that source while leaving systemic haemostasis intact. ([[sources/laao-closureaf-nejm-2026]], rating: very high)
+- **The benefit is deferred; the harm is immediate.** Bleeding is concentrated in the procedural phase and the first six months of post-implant antithrombotic therapy, while stroke prevention accrues only once that therapy is withdrawn — the asymmetry that decided CLOSURE-AF. ([[sources/laao-closureaf-nejm-2026]])
+- **Three trials, three answers.** OPTION: non-inferior with 56% less bleeding after ablation. CHAMPION-AF: non-inferior with bleeding superiority in NOAC-eligible patients. CLOSURE-AF: non-inferiority failed in anticoagulation-unsuitable high-risk patients. ([[sources/laao-option-nejm-2025]]; [[sources/laao-championaf-nejm-2026]], rating: very high)
+- **The divergence is about the population and the post-implant drug, not the device.** Watchman FLX was used in all three trials — in CLOSURE-AF alongside several other permitted devices; what differed was baseline risk (CHA₂DS₂-VASc 3.5 versus 5.2) and whether the patient left on a NOAC or on DAPT.
+- **Surgical closure carries the strongest evidence on this page and percutaneous closure the weakest.** LAAOS III gives surgical closure Class I; percutaneous LAAO sits at Class IIa (AHA) and IIb (ESC), both pre-dating every trial above.
+- **Implantation is reliable; seal and device thrombus are the weak points.** Deployment succeeds in ~98–99% of attempts, but complete seal and device-related thrombus rates depend heavily on the imaging modality used to measure them. ([[sources/laao-option-nejm-2025]])
 
-### Devices
-- **Watchman / Watchman FLX** (Boston Scientific): endovascular plug; most studied device; only device used in CHAMPION-AF; approved for AF stroke prevention with or without contraindication to OAC.
-- **Amulet** (Abbott/St. Jude Medical): lobe-and-disc design; shown non-inferior to Watchman in the Amulet IDE trial; used in CLOSURE-AF.
-- **Amplatzer Cardiac Plug / LAmbre** (LifeTech): alternative devices used at selected CLOSURE-AF sites.
-- **Surgical LAA closure**: ligation or stapling at cardiac surgery; Atriclip device; driven by LAAOS III data. ([[sources/AF-ESC-2024]], [[sources/AF-AHA-2023]], rating: very high)
+## Indications and Guideline Recommendations
 
-### Guideline Recommendations (as of 2026)
-- **Percutaneous LAAO — AHA 2023:** Class IIa/B-NR for AF patients with contraindication to long-term OAC — upgraded from IIb; anticipated downgrade following CLOSURE-AF 2026. ([[sources/AF-AHA-2023]], rating: very high)
-- **Percutaneous LAAO — ESC 2024:** Class IIb/C for patients with contraindications to all OAC options; pending update based on CLOSURE-AF and CHAMPION-AF 2026 results. ([[sources/AF-ESC-2024]], rating: very high)
-- **Surgical LAA closure during cardiac surgery — ESC 2024:** Class I/B as adjunct to OAC — driven by LAAOS III (HR 0.67 for ischaemic stroke/SE over 3.8 years). ([[sources/AF-ESC-2024]], rating: very high)
-- **Surgical LAA closure during cardiac surgery — AHA 2023:** Class I/A as adjunct to OAC. ([[sources/AF-AHA-2023]], rating: very high)
-- **Surgical LAAO during valve surgery — ESC VHD 2025:** Class I/B — extended LAAOS III data to patients with AF undergoing any valve surgery to prevent cardioembolic stroke and systemic thromboembolism. ([[sources/vhd-esc-2025]], rating: very high)
+| Setting | Recommendation | Class | Source |
+|---|---|---|---|
+| Percutaneous LAAO, contraindication to long-term OAC | Is reasonable | IIa / B-NR (AHA 2023) | [[sources/AF-AHA-2023]] |
+| Percutaneous LAAO, contraindication to all OAC | May be considered | IIb / C (ESC 2024) | [[sources/AF-ESC-2024]] |
+| Surgical LAA closure during cardiac surgery | As adjunct to OAC | I / A (AHA 2023); I / B (ESC 2024) | [[sources/AF-AHA-2023]]; [[sources/AF-ESC-2024]] |
+| Surgical LAA closure during any valve surgery with AF | Recommended | I / B (ESC VHD 2025) | [[sources/vhd-esc-2025]] |
+| Surgical LAA closure during endoscopic or hybrid AF ablation | May be considered | IIa / C (ESC 2024) | [[sources/AF-ESC-2024]] |
+| Stand-alone epicardial LAA closure, OAC contraindicated | May be considered | IIb / C (ESC 2024) | [[sources/AF-ESC-2024]] |
+| Atrial secondary MR — MV surgery plus AF ablation plus LAAO | May be considered | IIa (ESC VHD 2025) | [[sources/vhd-esc-2025]] |
 
-### Procedural Outcomes (Watchman FLX — CHAMPION-AF)
-- Implantation attempt success: 98.8% (1,386/1,403 attempts).
-- Effective closure (residual leak ≤3 mm) at 4 months: 98.6% (998/1,012 patients imaged).
-- Pericardial effusion requiring intervention within 30 days: 0.7% (10/1,499 device group).
-- Device-related thrombus at 4 months: 4.8% on CT/TEE (likely overestimated due to COVID-19 era increased CT use detecting benign endothelialization); clinically relevant thrombus (resumed OAC): 1.8%; device thrombus leading to stroke: 2 patients.
-- Note: CT detects subtle hypoattenuated thickening (benign endothelialization) that TEE does not — imaging modality is a key determinant of thrombus rate. ([[sources/laao-championaf-nejm-2026]], rating: very high)
+All rows rating: very high.
 
-### Post-Implant Antithrombotic Strategy
-- **NOAC-based (preferred post-CHAMPION-AF):** NOAC × ~3 months post-implant, then antiplatelet monotherapy or cessation. Used in 85% of CHAMPION-AF device group at discharge. Associated with low early bleeding and superior long-term bleeding profile vs DAPT.
-- **DAPT-based (older approach):** DAPT × 3–6 months post-implant, then single antiplatelet. Used in 79.6% of CLOSURE-AF device group. Associated with higher early bleeding and inferior net outcomes in high-risk elderly patients. ([[sources/laao-closureaf-nejm-2026]], [[sources/laao-championaf-nejm-2026]], rating: very high)
+- **Both percutaneous recommendations are stale.** ESC 2024 (IIb/C) and AHA 2023 (IIa/B-NR) were written before OPTION, CHAMPION-AF and CLOSURE-AF reported; AHA 2023 had already upgraded percutaneous LAAO from IIb to IIa on evidence that predates all three. ([[sources/AF-AHA-2023]], rating: very high)
+- **The two guidelines disagree on the same question** — IIa versus IIb for essentially the same OAC-contraindicated patient — and neither distinguishes NOAC-eligible from NOAC-unsuitable patients, which is now the distinction that matters most.
 
-### Landmark RCT Evidence
+## Devices
 
-| Trial | Population | Comparator | NI result | Key finding |
-|-------|-----------|-----------|-----------|-------------|
-| PROTECT AF | Moderate-risk AF; warfarin-eligible | Warfarin | NI demonstrated | First Watchman RCT; DOAC not available |
-| PREVAIL | Similar to PROTECT AF | Warfarin | NI demonstrated | Confirmed PROTECT AF; DOAC comparator absent |
-| PRAGUE-17 (2022) | Moderate-risk AF (CHA₂DS₂-VASc ~4.7) | NOACs | NI at 4 years | First vs NOAC; smaller n |
-| **OPTION (2025)** | AF ablation patients; CHA₂DS₂-VASc 3.5; HAS-BLED 1.2; n=1,600; 106 sites; 10 countries | OAC (95% NOAC) | **NI demonstrated (P<0.001)** | LAAO superior for non-procedure-related bleeding (HR 0.44); ischemic stroke 1.2% vs 1.3% — very low in both arms |
-| **CLOSURE-AF (2026)** | Highest-risk: CHA₂DS₂-VASc 5.2; HAS-BLED 3.0; OAC unsuitable; n=888 | DOACs (85.1%) | **NI failed (P=0.44)** | LAAO numerically worse; periprocedural + DAPT bleeding negated stroke benefit |
-| **CHAMPION-AF (2026)** | NOAC-eligible: CHA₂DS₂-VASc 3.5; HAS-BLED 1.3; n=3,000 | NOACs | **NI demonstrated (P<0.001)** | LAAO superior for bleeding (HR 0.55); ischaemic stroke numerically higher (3.2% vs 2.2%) |
+| Device | Manufacturer | Design | Trial role |
+|---|---|---|---|
+| Watchman / Watchman FLX | Boston Scientific | Endovascular plug; most studied device | Only device in CHAMPION-AF; used in OPTION and CLOSURE-AF |
+| Amulet | Abbott (St. Jude Medical) | Lobe-and-disc | Used in CLOSURE-AF |
+| Amplatzer Cardiac Plug | Abbott (St. Jude Medical) | Lobe-and-disc predecessor of Amulet | Used at selected CLOSURE-AF sites |
+| LAmbre | LifeTech | Disc-and-umbrella | Bailout option at selected CLOSURE-AF sites |
+| Surgical ligation, stapling or epicardial clip (AtriClip) | — | Surgical exclusion | Concomitant cardiac surgery or stand-alone; driven by LAAOS III |
 
-([[sources/laao-closureaf-nejm-2026]], [[sources/laao-championaf-nejm-2026]], rating: very high)
+Device roles as reported in [[sources/laao-championaf-nejm-2026]], [[sources/laao-closureaf-nejm-2026]] and [[sources/AF-ESC-2024]], all rating: very high.
 
-### OPTION Key Results (2025 — NEJM)
-- Trial-specific context: LAAO performed concomitantly with (40.9%) or sequentially after (59.1%) AF catheter ablation; post-implant antithrombotic: OAC + aspirin 90 days → aspirin alone until 12 months.
-- Primary safety (non-procedure-related major + CRNM bleeding at 36 months): **8.5% vs 18.1%**; HR 0.44 (95% CI 0.33–0.59); **P<0.001 superiority**. 56% relative risk reduction.
-- Primary efficacy (death/stroke/SE at 36 months): **5.3% vs 5.8%**; HR 0.91 (95% CI 0.59–1.39); **P<0.001 noninferiority**.
-- Ischemic stroke: 1.2% vs 1.3% — very low in both arms; no meaningful ischemic stroke excess with LAAO.
-- Hemorrhagic stroke: 0.4% vs 0.4%.
-- Secondary endpoint (ISTH major bleeding incl. procedure-related): 3.9% vs 5.0%; NI met (P<0.001); superiority not met (P=0.28).
-- Device success 98.8%; complete seal 81% at 3m / 79.7% at 12m; device-related thrombus 1.9% at 12m.
-- 84.8% of OAC group maintained anticoagulation throughout; 10.1% of device group still on OAC at 36m. ([[sources/laao-option-nejm-2025]], rating: very high)
+- **Only Watchman FLX has been tested against a NOAC in a large trial**, so CHAMPION-AF and OPTION say nothing about lobe-and-disc devices or surgical closure. ([[sources/laao-championaf-nejm-2026]], rating: very high)
+- **Lobe-and-disc devices interact with pulsed field ablation; plug devices do not.** One-third of patients with an Amulet in situ had aborted left-sided PFA applications from device proximity, so PFA should precede implantation whenever both are planned. See [[concepts/PFA-Atrial-Arrhythmias]]. ([[sources/pfa-af-ehra-2026]], rating: high)
 
-### CHAMPION-AF Key Results (2026 — NEJM)
-- Primary efficacy (CV death/stroke/SE at 3 years): 5.7% (device) vs 4.8% (NOAC); difference 0.9 pp; P<0.001 for NI. **NI demonstrated.** HR 1.20 (95% CI 0.87–1.66) — point estimate favours NOAC.
-- Primary safety (non-procedure-related bleeding at 3 years): 10.9% vs 19.0%; HR 0.55 (95% CI 0.45–0.67); P<0.001 for superiority. **Superiority demonstrated.**
-- Ischaemic stroke/SE: 3.2% vs 2.2% — numerically higher with LAAO (~0.3%/yr absolute excess).
-- Haemorrhagic stroke: 0.4% vs 0.4% — equal.
-- Net clinical benefit (efficacy + bleeding): 15.1% vs 21.8%; HR 0.66 (P<0.001 for NI) — device favoured overall. ([[sources/laao-championaf-nejm-2026]], rating: very high)
+## The Pivotal Trial Landscape
 
-### CLOSURE-AF Key Results (2026 — NEJM)
-- Primary composite (stroke/SE/major bleeding/CV death): 16.8 vs 13.3/100 pt-yr; RMST difference −0.36 years (95% CI −0.70 to −0.01); **P=0.44 for NI — NI not demonstrated.**
-- Stroke: equal (2.6 vs 2.7/100 pt-yr).
-- Major bleeding (BARC ≥3): 7.4 vs 6.2/100 pt-yr — LAAO numerically higher.
-- CV/unexplained death: 9.5 vs 7.7/100 pt-yr — LAAO numerically higher.
-- Post-implant antithrombotic: 79.6% DAPT (dominant early bleeding driver). ([[sources/laao-closureaf-nejm-2026]], rating: very high)
+| Trial | Population | Comparator | Result | Key numbers |
+|---|---|---|---|---|
+| PROTECT AF | Moderate-risk, warfarin-eligible | Warfarin | NI demonstrated | First Watchman RCT; no DOAC comparator |
+| PREVAIL | As PROTECT AF | Warfarin | NI demonstrated | Confirmed PROTECT AF; no DOAC comparator |
+| PRAGUE-17 (2022) | Moderate risk, CHA₂DS₂-VASc ~4.7 | NOAC | NI at 4 years | First trial against a NOAC; small |
+| **OPTION (2025)** | Post-ablation, n=1,600, CHA₂DS₂-VASc 3.5, HAS-BLED 1.2 | OAC (95% NOAC) | NI + bleeding superiority | Bleeding 8.5% vs 18.1%, HR 0.44; death/stroke/SE 5.3% vs 5.8%, HR 0.91 |
+| **CHAMPION-AF (2026)** | NOAC-eligible, n=3,000, CHA₂DS₂-VASc 3.5, HAS-BLED 1.3 | NOAC | NI + bleeding superiority | Efficacy 5.7% vs 4.8%, HR 1.20; bleeding 10.9% vs 19.0%, HR 0.55 |
+| **CLOSURE-AF (2026)** | OAC-unsuitable, high risk, n=888, CHA₂DS₂-VASc 5.2, HAS-BLED 3.0 | DOAC (85.1%) | **NI failed (P=0.44)** | 16.8 vs 13.3/100 patient-yr; RMST difference −0.36 yr |
+
+OPTION data from [[sources/laao-option-nejm-2025]]; CHAMPION-AF from [[sources/laao-championaf-nejm-2026]]; CLOSURE-AF from [[sources/laao-closureaf-nejm-2026]]; all rating very high. Earlier trials as summarised in those sources.
+
+### Trial Design Compared
+
+The three 2025–26 trials differed in nearly every design element, which is why they cannot be pooled mentally.
+
+| Feature | OPTION | CHAMPION-AF | CLOSURE-AF |
+|---|---|---|---|
+| n | 1,600 | 3,000 | 888 |
+| Mean age | 69.6 | 71.7 | 77.9 |
+| CHA₂DS₂-VASc | 3.5 | 3.5 | 5.2 |
+| HAS-BLED | 1.2 | 1.3 | 3.0 |
+| Sites | 106 / 10 countries | 141 / 16 countries | Germany only |
+| Primary efficacy endpoint | Death, stroke or SE at 36 months | CV death, stroke or SE at 3 years | Stroke, SE, major bleeding or CV/unexplained death |
+| NI margin | 5 percentage points (RR 1.5) | 4.8 percentage points (RR 1.4) | HR 1.3 (RMST primary metric) |
+| Device(s) | Watchman FLX | Watchman FLX only | Watchman/FLX, ACP, Amulet, LAmbre |
+| Post-implant antithrombotic | OAC + aspirin 90 days → aspirin to 12 months | NOAC 85.0%, DAPT 12.6% × 3 months | DAPT 79.6% |
+| Follow-up | 36 months | 3 years; 5-year endpoint ongoing | Median 3.0 years (max 6.7) |
+| Funding | Boston Scientific | Boston Scientific | DZHK (non-industry) |
+| Result | NI met; safety superior | NI met; safety superior | NI not met |
+
+([[sources/laao-option-nejm-2025]], [[sources/laao-championaf-nejm-2026]], [[sources/laao-closureaf-nejm-2026]], rating: very high)
+
+## Why CHAMPION-AF and CLOSURE-AF Disagree
+
+Two trials run in the same era over overlapping populations reached opposite conclusions from the same procedure. Three differences account for it.
+
+- **Baseline risk amplifies early harm.** CLOSURE-AF enrolled patients with CHA₂DS₂-VASc 5.2 and HAS-BLED 3.0 — mean age 77.9 — who were anticoagulation-unsuitable by protocol definition (prior BARC ≥3a/3c bleed, eGFR 15–29, or recurrent bleeding). A fixed periprocedural hazard weighs far more heavily when the competing anticoagulation strategy is itself already failing. ([[sources/laao-closureaf-nejm-2026]], rating: very high)
+- **Post-implant antithrombotic therapy decided the bleeding outcome.** 79.6% of CLOSURE-AF device patients received DAPT, and the highest major-bleeding incidence fell in the first six months — exactly the DAPT window. CHAMPION-AF gave 85.0% a NOAC instead, and its bleeding curves diverged only after day 180, favouring the device. See [[concepts/NOAC-AF-Management]].
+- **The non-inferiority margins are not commensurable.** CHAMPION-AF used an absolute 4.8-percentage-point margin set against an anticipated 12% device event rate; the observed rate was 5.7%, so the same absolute margin permitted a relative hazard ratio up to 1.4. CLOSURE-AF fixed the margin in relative terms (HR 1.3) and used restricted mean survival time as the primary metric because proportional hazards did not hold. CLOSURE-AF's medical-therapy event rate also exceeded expectation — 13.3 per 100 patient-years — reflecting a genuinely high-risk population, and the device arm was worse on restricted mean survival throughout, so the test failed despite a nominal margin of HR 1.3.
+
+The practical reading: LAAO is non-inferior to a NOAC in a moderate-risk patient who can take one and is left on one afterwards. It is not a rescue for the patient who cannot.
+
+## Procedural Safety and Imaging
+
+- **Implantation succeeds consistently.** OPTION: 98.8% of attempts (753/762). CHAMPION-AF: 98.8% of attempts (1,386/1,403), with 92.5% of randomised patients actually implanted. CLOSURE-AF: 98.3% implantation, 97.6% technical and 96.4% procedural success. ([[sources/laao-option-nejm-2025]], rating: very high)
+- **Pericardial effusion requiring intervention is uncommon:** 0.3% in OPTION's device arm and 0.7% within 30 days in CHAMPION-AF. ([[sources/laao-championaf-nejm-2026]])
+- **CLOSURE-AF recorded the fullest complication picture:** periprocedural complications in 5.7% of implantations within 7 days, 18 procedural major bleeds, two periprocedural deaths, one device embolisation requiring surgical retrieval, 20 patients with a device leak of whom 3 exceeded 5 mm. ([[sources/laao-closureaf-nejm-2026]])
+- **Seal rates are imaging-dependent, not device-dependent.** OPTION reported complete seal in 81.0% at 3 months and 79.7% at 12 months against ~90% with TEE in PINNACLE FLX, but CT was used in 16% of OPTION patients at 12 months and detects smaller peridevice leaks. ([[sources/laao-option-nejm-2025]], rating: very high)
+- **The same artefact inflates device-related thrombus rates.** OPTION reported 1.9% at 12 months. CHAMPION-AF reported 4.8% at 4 months on CT or TEE, but CT was used in 18.3% and detects benign hypoattenuated endothelialisation that TEE does not; clinically relevant thrombus requiring resumed OAC was 1.8%, and two patients had a device thrombus with stroke. ([[sources/laao-championaf-nejm-2026]])
+
+## Post-Implant Antithrombotic Strategy
+
+| Strategy | Regimen | Where used | Consequence |
+|---|---|---|---|
+| Short anticoagulation, then antiplatelet | NOAC × ~3 months, then antiplatelet monotherapy or cessation | CHAMPION-AF (85.0% at discharge); OPTION used OAC + aspirin 90 days → aspirin to 12 months | Low early bleeding; the strategy under which bleeding superiority was won |
+| DAPT-based | DAPT × 3–6 months, then single antiplatelet | CLOSURE-AF (79.6%); CHAMPION-AF (12.6%) | Higher early bleeding; negated the stroke benefit in high-risk elderly patients |
+| Long-term half-dose DOAC | Rivaroxaban 10 mg daily to ≥12 months after successful 45-day LAAO | HALO-SCE (n=164; Watchman/FLX only) | Lower silent cerebral embolic lesions and better cognitive trajectories than antiplatelet therapy; clinical composite numerically lower but underpowered |
+
+- **Both successful trials kept anticoagulation through endothelialisation and then stopped it.** Only 10.1% of OPTION device patients remained on OAC at 36 months, against 84.8% of the OAC arm who maintained it throughout. ([[sources/laao-option-nejm-2025]], rating: very high)
+- **The regimen, not the device, is the modifiable variable** — which is why trials of periprocedural antithrombotic strategy (ADALA and others) are now the field's open question. ([[sources/laao-closureaf-nejm-2026]])
+- **HALO-SCE extends the question beyond the periprocedural window.** Among 164 patients with successful LAAO confirmed at 45 days, half-dose rivaroxaban 10 mg daily reduced new silent cerebral embolic lesions on serial diffusion-weighted MRI compared with antiplatelet therapy (12.2% versus 31.7%; P=0.005) and was associated with better 12-month MMSE and MoCA trajectories (differences 2.56 and 2.67 points). ([[sources/Half-NOAC-LAAO-EHJ-2026]], rating: medium)
+- **The clinical composite was numerically lower but not significant** (2.4% versus 11.0%; P=0.057), major bleeding occurred in 0% versus 3.7%, and adherence was higher with the simpler rivaroxaban regimen (95.1% versus 85.4%). The trial was powered for the imaging endpoint, not for clinical events.
+- **The result applies to a narrow population:** Watchman or Watchman FLX, no device thrombus or leak ≥3 mm at 45 days, no early major bleeding or thromboembolism, and rivaroxaban 10 mg specifically. It does not define therapy during the first 45 days, and it does not show that lifelong anticoagulation is safe or necessary.
+
+## Surgical LAA Closure
+
+- **LAAOS III is the evidentiary anchor:** surgical LAA closure during cardiac surgery reduced ischaemic stroke or systemic embolism, HR 0.67 over 3.8 years, and drove the Class I recommendations in both major guidelines. ([[sources/AF-ESC-2024]], rating: very high)
+- **Concomitant surgical closure is an adjunct to OAC, not a replacement.** Only stand-alone epicardial closure is framed as filling an anticoagulation gap, and at Class IIb/C — far weaker than the Class I its concomitant counterpart carries.
+- **ESC VHD 2025 extended it to any valve surgery** in patients with AF, and to atrial secondary MR as part of a combined mitral surgery, AF ablation and LAAO strategy. ([[sources/vhd-esc-2025]], rating: very high)
+- **Stand-alone epicardial closure is far weaker evidence** — Class IIb/C with OAC contraindicated, IIa/C during endoscopic or hybrid ablation. ([[sources/AF-ESC-2024]])
+- **Surgical and percutaneous evidence are not interchangeable.** LAAOS III was performed inside an open chest at the time of another operation; its results do not transfer to catheter-based occlusion, and CHAMPION-AF and OPTION say nothing about surgery.
+
+## LAAO and Catheter Ablation
+
+- **OPTION enrolled only post-ablation patients:** ablation preceded randomisation in all cases, either 90–180 days before (sequential, 59.1%) or within 10 days after (concomitant, 40.9%); radiofrequency 59.4%, cryoablation 33.2%; sinus rhythm was restored in 88.1%. ([[sources/laao-option-nejm-2025]], rating: very high)
+- **Outcome differences were not explained by rhythm control** — atrial arrhythmia recurrence was similar between arms, and stroke rates were low in both, consistent with reduced AF burden after ablation. ([[sources/laao-option-nejm-2025]])
+- **Left ventricular ejection fraction ≤30% was excluded**, so OPTION does not support LAAO in the ablation patient with severe LV dysfunction. See [[concepts/Catheter-Ablation-AF]].
+- **Sequencing matters with pulsed field ablation:** perform PFA first and implant afterwards, because a lobe-and-disc occluder in situ distorts the field. ([[sources/pfa-af-ehra-2026]], rating: high)
 
 ## Contradictions / Open Questions
 
-- **OPTION post-implant antithrombotic vs CHAMPION-AF:** OPTION used OAC + aspirin 90 days → aspirin alone (bridge strategy), while CHAMPION-AF used NOAC post-implant. Both achieved NI and bleeding superiority, but the post-implant protocol differences make direct bleeding comparisons across trials imprecise. OPTION's OAC bridge may partially explain its 8.5% non-procedure-related bleeding rate (vs 10.9% in CHAMPION-AF device group), but patient populations differ (post-ablation lower-risk vs general AF). ([[sources/laao-option-nejm-2025]], [[sources/laao-championaf-nejm-2026]], rating: very high)
-- **OPTION complete seal rate (79.7% at 12m) lower than PINNACLE FLX (90%):** Attributed to CT use (16% of OPTION patients at 12m vs TEE-dominant PINNACLE FLX) — CT detects smaller peridevice leaks. Clinical significance uncertain: ischemic stroke rates were equally low in both OPTION groups (1.2% LAAO vs 1.3% OAC). ([[sources/laao-option-nejm-2025]], rating: very high)
-- **CHAMPION-AF (positive) vs CLOSURE-AF (negative) — same procedure, opposite NI conclusions (NEJM 2026):** The divergence is mechanistically coherent but has major guideline implications. CHAMPION-AF (lower-risk, NOAC-eligible, NOAC post-implant) demonstrated NI and bleeding superiority; CLOSURE-AF (highest-risk, OAC-unsuitable, DAPT post-implant) failed NI with device numerically worse. Critical determinants: (1) patient risk profile — higher absolute baseline event rate in CLOSURE-AF amplified periprocedural harm relative to benefit; (2) post-implant antithrombotic strategy — NOAC post-implant (CHAMPION-AF) eliminated DAPT-driven early bleeding that negated LAAO benefit in CLOSURE-AF; (3) NI margin design — absolute (CHAMPION-AF) vs relative HR (CLOSURE-AF). The clinical implication is that LAAO may benefit NOAC-eligible moderate-risk patients, but is non-inferior at best — and potentially harmful — in the highest-risk anticoagulation-unsuitable elderly population for whom it was traditionally most recommended. ([[sources/laao-championaf-nejm-2026]], [[sources/laao-closureaf-nejm-2026]], rating: very high)
-- **Ischaemic stroke signal in CHAMPION-AF:** LAAO showed a numerically higher ischaemic stroke rate (3.2% vs 2.2%; ~0.3%/yr absolute excess) vs NOAC over 3 years. The 5-year primary efficacy endpoint (ischaemic stroke/SE) is pending; this excess may widen over time, potentially affecting the net clinical benefit assessment.
-- **CHAMPION-AF NI margin permissiveness:** The absolute NI margin (4.8 percentage points at 3-year event rate) translates to a permissive relative risk threshold (up to HR 1.4). Given lower-than-expected event rates (5.7% vs anticipated 12%), this NI design may allow a clinically meaningful stroke excess to still pass the NI test.
-- **Optimal post-implant antithrombotic regimen:** NOAC-based post-implant therapy appears superior to DAPT in maintaining bleeding advantage, but the optimal duration and regimen remain undefined; DAPT appears clearly inferior in high-risk elderly patients.
-- **LAAO guideline reclassification pending:** AHA 2023 Class IIa recommendation for OAC-contraindicated patients is directly challenged by CLOSURE-AF and is expected to be downgraded. The role of LAAO in NOAC-eligible patients (historically off-label) is now supported by CHAMPION-AF but requires guideline formalisation. ([[sources/laao-closureaf-nejm-2026]], [[sources/laao-championaf-nejm-2026]], rating: very high)
-- **Device-related thrombus imaging artefact:** The 4.8% device-related thrombus rate in CHAMPION-AF (CT/TEE combined) is likely inflated by COVID-19 pandemic-driven increased CT use, which detects benign hypoattenuated endothelialization. True clinically relevant thrombus rate (resumed OAC) was 1.8%.
+- **LAAO failed in the population it was designed for.** CLOSURE-AF enrolled exactly the anticoagulation-unsuitable patient the guidelines name — CHA₂DS₂-VASc 5.2, HAS-BLED 3.0, mean age 77.9 — and non-inferiority was not demonstrated, with numerically more major bleeding and cardiovascular death. The trial succeeded instead in the NOAC-eligible moderate-risk patient it was not originally indicated for. This inverts the indication logic of a decade. ([[sources/laao-closureaf-nejm-2026]], [[sources/laao-championaf-nejm-2026]], rating: very high)
+- **CHAMPION-AF's non-inferiority is margin-dependent.** The margin is absolute (4.8 percentage points, HR up to 1.4) and was set against an anticipated 12% device event rate that proved to be 5.7%. The HR of 1.20 for the primary efficacy endpoint points the wrong way, so a clinically meaningful stroke excess would still have passed the test. ([[sources/laao-championaf-nejm-2026]])
+- **There is an unresolved ischaemic stroke signal.** CHAMPION-AF recorded 3.2% versus 2.2% for ischaemic stroke or systemic embolism with the device — about 0.3% per year absolute excess — while haemorrhagic stroke was identical at 0.4%. The prespecified 5-year ischaemic stroke endpoint is unreported and could widen this. ([[sources/laao-championaf-nejm-2026]])
+- **Post-implant antithrombotic therapy is undefined and confounds every cross-trial comparison.** Three trials used three protocols — NOAC, OAC plus aspirin bridged to aspirin, and DAPT — so their bleeding rates cannot be compared directly, and no trial has randomised the regimen itself. ([[sources/laao-option-nejm-2025]]; [[sources/laao-closureaf-nejm-2026]])
+- **HALO-SCE challenges the long-term antiplatelet strategy but does not settle it.** The trial is small (n=164), open-label, powered for silent cerebral embolic lesions rather than clinical events, and restricted to Watchman/FLX patients with confirmed successful occlusion and no early complications. The absence of major bleeding in the rivaroxaban arm cannot establish safety, and the clinical composite was not statistically significant. Whether half-dose anticoagulation should be continued lifelong, and whether it applies to other devices or higher-risk patients, remains unresolved. ([[sources/Half-NOAC-LAAO-EHJ-2026]], rating: medium)
+- **Seal and device-thrombus rates are measurement artefacts as much as device properties.** CT detects benign endothelialisation and sub-millimetre leaks that TEE misses, producing a 1.9% versus 4.8% thrombus rate and 79.7% versus 90% seal rate across trials, with unknown clinical meaning for leaks ≤3 mm. ([[sources/laao-option-nejm-2025]]; [[sources/laao-championaf-nejm-2026]])
+- **Generalisability is narrower than the headlines suggest.** CHAMPION-AF tested Watchman FLX only, was industry-sponsored by its manufacturer, and under-represented patients with CHA₂DS₂-VASc ≥5; CLOSURE-AF was conducted entirely in Germany. No trial informs lobe-and-disc devices, surgical closure as an alternative to OAC, or non-White populations. ([[sources/laao-championaf-nejm-2026]]; [[sources/laao-closureaf-nejm-2026]])
+- **Guideline reclassification is pending on both sides.** AHA 2023's IIa for OAC-contraindicated patients is directly challenged by CLOSURE-AF and expected to fall; CHAMPION-AF would justify a recommendation in NOAC-eligible patients that no guideline currently makes. The two guidelines already disagree (IIa versus IIb) on the same question. ([[sources/AF-AHA-2023]]; [[sources/AF-ESC-2024]], rating: very high)
+- **Whether LAAO can replace indefinite anticoagulation after ablation is not settled by OPTION alone.** OPTION showed non-inferiority to 36 months in a population with low absolute stroke rates (1.2% versus 1.3%), which limits the precision of the comparison, and durability of seal beyond 12 months is unknown. ([[sources/laao-option-nejm-2025]], rating: very high)
+- **The mechanism that should make LAAO work is confirmed; the strategy that delivers it is not.** Stroke reduction matched anticoagulation in OPTION and CLOSURE-AF, and LAAOS III demonstrated that anatomical exclusion prevents stroke, so the failures are periprocedural and antithrombotic harms layered on a working principle — but no trial has yet optimised those layers before testing the principle again.
 
 ## Connections
-- Related to [[entities/Atrial-Fibrillation]] — primary indication; LAAO as stroke prevention alternative to anticoagulation
-- Related to [[concepts/Anticoagulation-in-AF]] — LAAO as comparator and potential replacement for long-term OAC
-- Related to [[concepts/AF-CARE]] — Avoid stroke pillar; LAAO as non-pharmacological option
-- Related to [[concepts/Catheter-Ablation-AF]] — OPTION trial: LAAO as post-ablation OAC alternative
-- Related to [[concepts/Left-Atrial-Appendage-Closure]] — mechanistic concept page
+
+- **Primary indication and frameworks:** [[entities/Atrial-Fibrillation]] · [[concepts/AF-CARE]] (Avoid stroke pillar) · [[concepts/CHA2DS2-VA]]
+- **Comparator therapy:** [[concepts/NOAC-AF-Management]]
+- **Procedural context:** [[concepts/Catheter-Ablation-AF]] (OPTION) · [[concepts/PFA-Atrial-Arrhythmias]] (device–energy interaction and sequencing)
+- **Special populations:** [[concepts/AF-Special-Populations]]
+- **Surgical and structural context:** [[concepts/Valvular-Heart-Disease]] · [[concepts/Secondary-Mitral-Regurgitation]]
 
 ## Sources
-- [[sources/laao-option-nejm-2025]] — OPTION: LAAO vs OAC (95% NOAC) in post-ablation AF; NI + non-procedure-related bleeding superiority (HR 0.44); Watchman FLX; rating very high
-- [[sources/laao-championaf-nejm-2026]] — CHAMPION-AF: LAAO vs NOAC in NOAC-eligible AF; NI + bleeding superiority; Watchman FLX; rating very high
-- [[sources/laao-closureaf-nejm-2026]] — CLOSURE-AF: LAAO vs DOAC in highest-risk AF; NI failed; rating very high
-- [[sources/AF-ESC-2024]] — ESC 2024 AF guidelines; pLAAO Class IIb/C; surgical LAA closure Class I/B
-- [[sources/AF-AHA-2023]] — AHA 2023 AF guidelines; pLAAO Class IIa/B-NR; surgical LAA closure Class I/A
-- [[sources/vhd-esc-2025]] — ESC VHD 2025; surgical LAAO during valve surgery Class I/B
+
+- [[sources/AF-AHA-2023]]
+- [[sources/AF-ESC-2024]]
+- [[sources/laao-championaf-nejm-2026]]
+- [[sources/laao-closureaf-nejm-2026]]
+- [[sources/laao-option-nejm-2025]]
+- [[sources/Half-NOAC-LAAO-EHJ-2026]]
+- [[sources/pfa-af-ehra-2026]]
+- [[sources/vhd-esc-2025]]

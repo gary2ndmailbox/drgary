@@ -3,6 +3,8 @@ dg-publish: true
 title: "Supraventricular Tachycardia (SVT) Management"
 tags: [supraventricular-tachycardia, arrhythmia-management, catheter-ablation, antiarrhythmic-drugs, guidelines]
 last_updated: 2026-05-21
+aliases: ["SVT", "Supraventricular Tachycardia"]
+summary: "SVT is an umbrella term for tachycardias (rate >100 bpm at rest) whose mechanism involves tissue from the His bundle or above."
 ---
 
 # Supraventricular Tachycardia (SVT) Management

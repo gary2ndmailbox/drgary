@@ -119,7 +119,7 @@ Genetic testing • Atrial fibrillation • Cardiomyopathy • Rare variants •
 - [[concepts/Genetic-Testing-in-AF]] — framework for testing, gene selection, and clinical integration
 - [[concepts/Cascade-Family-Screening]] — enabled by identification of P/LP variant in proband
 - [[concepts/Variant-Reclassification]] — fluid pathogenicity of variants over time; 7.3% cardiomyopathy variants reclassified 2011–2021
-- [[concepts/Atrial-Myopathy-in-HCM]] — primary atrial myopathy concept, MYL4/RBM20/sarcomere gene mechanisms
+- [[concepts/HCM-Atrial-Myopathy]] — primary atrial myopathy concept, MYL4/RBM20/sarcomere gene mechanisms
 - [[concepts/Cardiogenetic-Centers]] — interdisciplinary team model for implementation
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — cardiomyopathy genetic testing as the comparator framework
 

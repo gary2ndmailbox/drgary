@@ -2,7 +2,9 @@
 dg-publish: true
 title: "KCNH2 (hERG)"
 tags: [genetics, ion-channels, channelopathies, potassium-channel, long-qt-syndrome, short-qt-syndrome, KCNH2, hERG]
-last_updated: 2026-05-10
+last_updated: 2026-12-09
+aliases: ["hERG", "Kv11.1"]
+summary: "KCNH2 (human ether-à-go-go-related gene; also known as hERG) encodes the Kv11.1 alpha-subunit of the rapid delayed rectifier potassium channel (IKr), located on chromosome 7q35-q36."
 ---
 
 # KCNH2 (hERG)
@@ -26,6 +28,7 @@ KCNH2 (human ether-à-go-go-related gene; also known as hERG) encodes the Kv11.1
 ### SQTS1 (Gain-of-Function)
 - **Mechanism:** Gain-of-function KCNH2 mutations accelerate IKr, shortening the action potential plateau and producing QTc <=360 ms. SQTS1 is the most common subtype of Short QT Syndrome. ([[sources/channelopathies-jaha-2025]], rating: high)
 - **Pharmacotherapy:** Quinidine is first-line; it prolongs QTc by IKr blockade and is effective in SQTS1. Amiodarone and sotalol are both IKr blockers but are clinically ineffective in SQTS1 — the gain-of-function mutation alters drug-channel binding kinetics, preventing these agents from exerting their expected effect. This is counter-intuitive and clinically important: reflexive prescription of sotalol or amiodarone for SQTS1 arrhythmias will not work. ([[sources/channelopathies-jaha-2025]])
+- **Inactivation-dependent drug-resistance mechanism:** *KCNH2*-N588K (S5–S6 turret linker) disrupts fast C-type inactivation that allosterically stabilizes open-state binding of methanesulfonanilides at pore residues F656 and Y652, elevating the d-sotalol IC50 20-fold versus 5.8-fold for quinidine and 1.5-fold for disopyramide; combining N588K with outer-pore S631A synergistically abolishes disopyramide block. ([[sources/Gene-Pharmacological-EBioMed-2024]], rating: low — narrative review of heterologous expression and hiPSC-CM studies)
 - See [[entities/Short-QT-Syndrome]] for the full SQTS diagnostic criteria (ESC 2022), Gollob score, and management algorithm.
 
 ### Rare Associations
@@ -52,7 +55,7 @@ KCNH2 (human ether-à-go-go-related gene; also known as hERG) encodes the Kv11.1
 ## Connections
 - Related to [[concepts/Cardiac-Action-Potential]]
 - Related to [[concepts/Cardiac-Repolarization]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[concepts/Torsades-de-Pointes]]
 - Related to [[concepts/iPSC-Derived-Cardiomyocytes]]
 - Related to [[concepts/SupRep-Therapy]]
@@ -72,3 +75,4 @@ KCNH2 (human ether-à-go-go-related gene; also known as hERG) encodes the Kv11.1
 - [[sources/gene-therapy-arrhythmia-2025]]
 - [[sources/modifier-genes-scd-ehj-2018]]
 - [[sources/lqts-jaccep-2022]]
+- [[sources/Gene-Pharmacological-EBioMed-2024]]

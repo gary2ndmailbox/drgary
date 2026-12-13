@@ -5,7 +5,7 @@ date_ingested: 2026-04-25
 source_type: consensus
 Citation: "Wan EY, Rogers AJ, Lavelle M, Marcus M, Stone SA, Ottoboni L, Srivatsa U, Leal MA, Russo AM, Jackson LR 2nd, Crossley GH; on behalf of the American Heart Association. Periprocedural management and multidisciplinary care pathways for patients with cardiac implantable electronic devices: a scientific statement from the American Heart Association. Circulation. 2024;150:e183–e196."
 DOI: "https://doi.org/10.1161/CIR.0000000000001264"
-tags: [cied-management, perioperative-care, leadless-pacemaker, electromagnetic-interference, icd]
+tags: [cied-management, perioperative-care, leadless-pacemaker, electromagnetic-interference, ICD]
 rating: high
 raw_path: raw/Periop-CIED-AHA-2024.md
 ---

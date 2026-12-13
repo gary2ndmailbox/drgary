@@ -5,7 +5,7 @@ date_ingested: 2026-05-18
 source_type: original article
 Citation: "Jolly SS, d'Entremont MA, Pitt B, et al. Routine Spironolactone in Acute Myocardial Infarction. N Engl J Med 2025;392:643-52."
 DOI: "https://doi.org/10.1056/NEJMoa2405923"
-tags: [spironolactone, acute-myocardial-infarction, mineralocorticoid-receptor-antagonist, randomized-controlled-trial, STEMI]
+tags: [spironolactone, acute-myocardial-infarction, mineralocorticoid-receptor-antagonist, randomized-controlled-trial, stemi]
 rating: very high
 raw_path: raw/Spironolactone-AMI-CLEAR-NEJM-2025.md
 ---

@@ -111,7 +111,7 @@ AHA Scientific Statements · biomarkers · heart failure · hypertension, pulmon
 - [[entities/HFpEF]] — RV dysfunction recognised in HFpEF context
 
 ## Key Entities Mentioned
-- [[concepts/pulmonary-hypertension]] — primary disease context; sotatercept updated
+- [[concepts/Pulmonary-Hypertension]] — primary disease context; sotatercept updated
 - [[entities/CTEPH]] — Group 4 PH; RV failure implications
 - [[entities/Heart-Failure]] — RV failure as major determinant of HF outcomes
 

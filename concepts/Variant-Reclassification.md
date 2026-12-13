@@ -7,6 +7,7 @@ tags:
   - cardiomyopathy
   - genetic-testing
 last_updated: 2026-04-28
+summary: "Variant reclassification refers to the process of updating the pathogenicity classification of a previously reported genetic variant (per ACMG/AMP criteria: class 1–5) in light of new evidence."
 ---
 
 # Genetic Variant Reclassification in Cardiovascular Disease

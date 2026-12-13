@@ -120,7 +120,7 @@ Multiple small non-randomised registries and observational studies showed improv
 
 ## Key Concepts Mentioned
 - [[entities/Levosimendan]] — primary subject; substantially updated by this source
-- [[concepts/Vasoactive-Agents-in-CS]] — context for levosimendan as inodilator
+- [[concepts/Cardiogenic-Shock]] — context for levosimendan as inodilator
 - [[concepts/Right-Ventricular-Failure]] — post-LVAD RV failure and levosimendan preconditioning
 
 ## Key Entities Mentioned

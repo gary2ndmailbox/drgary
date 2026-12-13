@@ -124,7 +124,7 @@ Cardiac resynchronisation therapy, biventricular pacing, intraventricular conduc
 - [[concepts/VA-Risk-Stratification-DCM]] — incremental mortality benefit of CRT-D in advanced HF supports ICD component utility
 
 ## Key Entities Mentioned
-- [[entities/CRT]] — primary entity; COMPANION as foundational CRT-D mortality RCT in NYHA III/IV
+- [[entities/CRT-Devices]] — primary entity; COMPANION as foundational CRT-D mortality RCT in NYHA III/IV
 - [[entities/ICD]] — CRT-D component; 36% mortality reduction in NYHA III/IV advanced HF
 - [[entities/HFrEF]] — population; NYHA III/IV; LVEF ≤35%; QRS ≥120ms
 

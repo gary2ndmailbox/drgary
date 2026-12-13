@@ -20,7 +20,7 @@ raw_path: raw/Competitive-Sports-AHA-2025.md
 - **Published:** March 18, 2025
 
 ## Overview
-This is the fifth US-based AHA/ACC expert consensus on competitive sports participation in athletes with cardiovascular disease (CVD), the first since 2015. The document marks a fundamental paradigm shift: away from paternalistic, universal sport restriction toward **shared decision-making (SDM)** as the foundational clinical principle for all athletes with CVD. Organized into 11 sections covering sports classification, preparticipation evaluation, ethics, cardiomyopathies, myocarditis/pericarditis/valvular disease, congenital heart disease, aortopathy, arrhythmias, channelopathies, masters athletes, and additional conditions. Key supporting data include the LIVE-HCM trial (no increased events with vigorous exercise in HCM), multicenter SDM outcome registries showing low breakthrough event rates in athletes with genetic heart conditions, and emerging outcome data on competitive sports safety in LQTS/CPVT under expert supervision.
+This is the fifth US-based AHA/ACC expert consensus on competitive sports participation in athletes with cardiovascular disease (CVD), the first since 2015. The document moves away from paternalistic, universal sport restriction toward **shared decision-making (SDM)** as the foundational clinical principle for all athletes with CVD. Organized into 11 sections covering sports classification, preparticipation evaluation, ethics, cardiomyopathies, myocarditis/pericarditis/valvular disease, congenital heart disease, aortopathy, arrhythmias, channelopathies, masters athletes, and additional conditions. Key supporting data include the LIVE-HCM trial (no increased events with vigorous exercise in HCM), multicenter SDM outcome registries showing low breakthrough event rates in athletes with genetic heart conditions, and emerging outcome data on competitive sports safety in LQTS/CPVT under expert supervision.
 
 ## Keywords
 Athletes, cardiovascular abnormalities, sports, sudden cardiac arrest, shared decision-making, sports cardiology, AHA Scientific Statements
@@ -178,7 +178,7 @@ Athletes, cardiovascular abnormalities, sports, sudden cardiac arrest, shared de
 
 ## Key Concepts Mentioned
 - [[concepts/Sports-Cardiology-SDM]] — foundational framework for all clinical decisions in this statement
-- [[concepts/Exercise-in-HCM]] — HCM no-restriction paradigm reinforced with LIVE-HCM data
+- [[concepts/HCM-Exercise]] — HCM no-restriction paradigm reinforced with LIVE-HCM data
 - [[concepts/Exercise-Restriction-in-ARVC]] — PKP2-specific restriction vs. SDM for non-PKP2 ACM
 - [[concepts/Sudden-Cardiac-Death]] — updated epidemiology; autopsy-negative sudden unexplained death most common in <35 years
 - [[concepts/Late-Gadolinium-Enhancement]] — central to myocarditis return-to-sport and MVP risk stratification
@@ -202,7 +202,7 @@ Athletes, cardiovascular abnormalities, sports, sudden cardiac arrest, shared de
 - `wiki/sourceindex.md` — source entry added
 - `wiki/wikiindex.md` — new concept page entry added
 - `wiki/concepts/Sports-Cardiology-SDM.md` — created
-- `wiki/concepts/Exercise-in-HCM.md` — updated with AHA 2025 SDM data
+- `wiki/concepts/HCM-Exercise.md` — updated with AHA 2025 SDM data
 - `wiki/concepts/Exercise-Restriction-in-ARVC.md` — updated with PKP2 vs. non-PKP2 distinction
 - `wiki/entities/HCM.md` — sports participation section updated
 - `wiki/entities/DCM.md` — sports participation section updated

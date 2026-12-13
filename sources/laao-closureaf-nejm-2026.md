@@ -92,8 +92,8 @@ Left atrial appendage closure, atrial fibrillation, stroke prevention, anticoagu
 - Results apply to Watchman/FLX and Amulet devices — may evolve with device improvements and coatings reducing antithrombotic requirements.
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Atrial-Appendage-Closure]] — percutaneous LAAO strategy; NI failure in highest-risk AF population
-- [[concepts/Anticoagulation-in-AF]] — DOAC vs LAAO comparison
+- [[entities/LAAO]] — percutaneous LAAO strategy; NI failure in highest-risk AF population
+- [[concepts/NOAC-AF-Management]] — DOAC vs LAAO comparison
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — stroke prevention strategy; pLAAO section updated; major contradiction with Class IIa recommendation

@@ -5,10 +5,9 @@ date_ingested: 2026-04-12
 source_type: guideline
 Citation: "Lyon AR, et al. 2022 ESC Guidelines on cardio-oncology developed in collaboration with the European Hematology Association (EHA), the European Society for Therapeutic Radiology and Oncology (ESTRO) and the International Cardio-Oncology Society (IC-OS). Eur Heart J. 2022;43(41):4229–4361."
 DOI: "https://doi.org/10.1093/eurheartj/ehac244"
-tags: [cardio-oncology, cardiovascular-toxicity, heart-failure, atrial-fibrillation, guideline]
+tags: [cardio-oncology, cardiovascular-toxicity, heart-failure, atrial-fibrillation, guidelines]
 rating: very high
 raw_path: raw/Cardio-Oncology-ESC-2022.md
-
 ---
 
 # 2022 ESC Guidelines on Cardio-Oncology

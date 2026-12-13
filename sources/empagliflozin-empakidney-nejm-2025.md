@@ -5,7 +5,7 @@ date_ingested: 2026-05-17
 source_type: original article
 Citation: "The EMPA-KIDNEY Collaborative Group. Long-Term Effects of Empagliflozin in Patients with Chronic Kidney Disease. N Engl J Med 2025;392:777-87."
 DOI: "https://doi.org/10.1056/NEJMoa2409183"
-tags: [sglt2-inhibitors, chronic-kidney-disease, empagliflozin, cardiorenal-outcomes, post-trial-follow-up]
+tags: [SGLT2-inhibitors, chronic-kidney-disease, empagliflozin, cardiorenal-outcomes, post-trial-follow-up]
 rating: very high
 raw_path: raw/Empaglifozin-EMPAKIDNEY-NEJM-2025.md
 ---

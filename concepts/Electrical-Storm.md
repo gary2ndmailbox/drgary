@@ -2,10 +2,12 @@
 dg-publish: true
 title: "Electrical Storm"
 tags:
-  - ventricular-arrhythmia
+  - ventricular-arrhythmias
   - ICD-risk-stratification
   - arrhythmia-management
-last_updated: 2026-05-16
+last_updated: 2026-11-12
+aliases: ["VT Storm", "Arrhythmic Storm"]
+summary: "Electrical storm (ES) is defined as ventricular arrhythmia (VA) that occurs 3 or more times within 24 hours (each episode separated by at least 5 minutes), with each episode requiring termination by an..."
 ---
 
 # Electrical Storm
@@ -21,6 +23,7 @@ Electrical storm (ES) is defined as ventricular arrhythmia (VA) that occurs **3 
 - ES in structural heart disease (SHD) is driven by an unstable arrhythmic substrate (typically post-infarction scar-based re-entry), sympathetic activation, electrolyte disturbances, or ischaemia. ([[sources/VA-SCD-ESC-2022]])
 - In primary electrical diseases, ES is driven by triggered activity: catecholamine-driven DADs in CPVT; short-coupled R-on-T PVCs in IVF/ERS; adrenergic facilitation in BrS. ([[sources/VA-SCD-ESC-2022]])
 - ES in ICD recipients is associated with increased long-term mortality independent of the underlying disease and the number of shocks delivered. ([[sources/VA-SCD-ESC-2022]])
+- **HCM-specific electrical storm:** in a 23-patient multicentre cohort, 78.3% of episodes were monomorphic VT; amiodarone and beta-blockers were often sufficient; radiofrequency ablation was not associated with lower recurrence or better survival; in-hospital mortality was 9% and 26% died over a median 18 months. Five patients (21.7%) had an apical aneurysm. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
 
 ### Acute Management Algorithm (ESC 2022)
 
@@ -80,8 +83,10 @@ Electrical storm (ES) is defined as ventricular arrhythmia (VA) that occurs **3 
 - Role of stellate ganglion blockade vs. LCSD in refractory non-operative setting is unresolved.
 - Timing and selection criteria for emergency catheter ablation in haemodynamically unstable ES remain expert opinion (Level C evidence).
 - **Ablation does not markedly reduce VT storm:** VANISH2 (2025) found catheter ablation as first-line therapy led to a non-significant reduction in VT storm vs antiarrhythmic drugs (HR 0.95; 21.7% vs 23.5%). The primary benefit of ablation was on sub-threshold VT and ICD shocks, not ES episodes. This raises the question of whether ES reduction requires a different approach or endpoint than substrate ablation alone. ([[sources/vt-ablation-vanish2-nejm-2025]])
+- **Ablation in HCM electrical storm is unproven.** The dedicated HCM cohort found no association between ablation and recurrence or survival, whereas HCM-VT ablation cohorts report high acute success in non-storm patients. The difference may reflect storm severity, substrate, epicardial access and single versus multiple procedures. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium; [[sources/hcm-vt-ablation-jacep-2025]], rating: high)
 
 ## Sources
 - [[sources/VA-SCD-ESC-2022]]
 - [[sources/va-scd-aha-2017]]
 - [[sources/vt-ablation-vanish2-nejm-2025]]
+- [[sources/hcm-electrical-storm-jacep-2025]]

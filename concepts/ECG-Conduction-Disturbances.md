@@ -3,9 +3,33 @@ dg-publish: true
 title: "ECG Conduction Disturbances"
 tags: [electrocardiography, bundle-branch-block, intraventricular-conduction, ECG-standardization, ventricular-preexcitation]
 last_updated: 2026-05-30
+summary: "Intraventricular conduction disturbances are read from two numbers and one shape: QRS duration, frontal axis and QRS morphology."
 ---
 
 # ECG Conduction Disturbances
+
+**Contents.** [[#Introduction]] · [[#Definition]] · [[#Key Concepts]] · [[#LBBB Criteria]] · [[#RBBB]] · [[#Fascicular Blocks]] · [[#Inter-Atrial Block]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+
+**Detailed pages.**
+
+| Detailed page | Covers |
+|---|---|
+| [[concepts/LBBB-Criteria]] | Conventional versus Strauss criteria; true versus pseudo-LBBB; CRT implications |
+| [[concepts/RBBB]] | Criteria, epidemiology, prognosis and Brugada mimicry |
+| [[concepts/Fascicular-Blocks]] | LAFB and LPFB criteria, MI masking and trifascicular disease |
+| [[concepts/Inter-Atrial-Block]] | P-wave criteria, Bayes syndrome and atrial cardiomyopathy |
+
+## Introduction
+
+Intraventricular conduction disturbances are read from two numbers and one shape: QRS duration, frontal axis and QRS morphology. The rules and the four branches that carry the detail can be summarised in brief.
+
+- **QRS >110 ms is abnormal and ≥120 ms is complete block.** The preferred measurement is global — earliest onset to latest offset across all leads. ([[sources/ecg-bbb-aha-2009]], rating: high)
+- **Axis shift without QRS widening is a fascicular block,** and it matters because it simulates or conceals infarction and can mask RBBB.
+- **LBBB is the morphology with clinical consequences:** it implies structural disease and drives CRT selection, which is why the criteria themselves are contested.
+- **RBBB is usually benign in a normal heart** but is an independent mortality marker when structural disease is present. ([[sources/rbbb-ccr-2021]], rating: medium)
+- **Pre-excitation is recognised by a short PR, a delta wave and a wide QRS,** and its degree cannot be graded from the surface tracing.
+- **The AHA terminology is deliberately conservative** — "bifascicular" and "trifascicular block" are discouraged in favour of describing each defect separately.
+- **Conduction disease can be intermittent or rate-dependent,** so a normal tracing does not exclude it.
 
 ## Definition
 Intraventricular conduction disturbances (IVCDs) are abnormalities in intraventricular propagation of supraventricular impulses producing changes in QRS shape and/or duration. They may be fixed or intermittent (rate-dependent), structural (necrosis/fibrosis/infiltration/calcification/ischemia) or functional (aberrant conduction during relative refractory period), or due to abnormal AV connections (preexcitation). The 2009 AHA/ACCF/HRS consensus criteria represent the current standard definitions used in automated ECG systems and clinical practice.
@@ -45,12 +69,8 @@ All three of criteria 1–3 must be met; criterion 4 required when pure dominant
 - "rsr'" and "normal rsr'" are **not recommended** terms
 
 ### RBBB Clinical Context
-- Prevalence: 2–3% general population; strongly age/sex-dependent (1% at age 50 → 18% at age 80 in men); incomplete RBBB ~3× more common and less age-associated
-- RBBB can occur as a normal variant in structurally normal hearts (unlike LBBB, which rarely occurs in a normal heart)
-- Initial 30–40 ms of QRS are normal in RBBB → **MI co-diagnosis using Q/R wave criteria is preserved** (unlike LBBB); QSR' in V1–V2 with RBBB = anteroseptal MI
-- Concordant T wave (same direction as terminal QRS) in RBBB = abnormal → ischemia or MI
-- **Pseudo-RBBB differential — Brugada syndrome:** Brugada ECG = pseudo-RBBB (NOT true RBBB); key distinction: wide S wave in I/V6 is **absent** in Brugada (present in true RBBB); ST changes are dynamic and spontaneous; Brugada patients occasionally have true RBBB → Brugada pattern may be **concealed**; **Chiale maneuver** (right apical pacing with timed AV intervals) can unmask the concealed Brugada ECG
-- Isolated RBBB: benign prognosis; no treatment needed; RBBB + CVD = independent predictor of all-cause mortality (multiple prospective studies and meta-analysis)
+- Initial 30–40 ms of QRS are normal in RBBB, so MI co-diagnosis using Q/R wave criteria is preserved — unlike in LBBB.
+- Isolated RBBB in a structurally normal heart is benign; combined with cardiovascular disease it is an independent predictor of all-cause mortality, and Brugada syndrome is the main pseudo-RBBB differential.
 - ([[sources/rbbb-ccr-2021]], rating: medium); see [[concepts/RBBB]] for full clinical detail
 
 ### Complete LBBB Criteria
@@ -66,11 +86,8 @@ All three of criteria 1–3 must be met; criterion 4 required when pure dominant
 - Incomplete LBBB: QRS 110–119 ms + LVH pattern + R-peak time >60 ms in V4/V5/V6 + absent q in I/V5/V6
 
 ### Strauss' Strict LBBB Criteria — "True LBBB"
-- QRS ≥140 ms (men) or ≥130 ms (women), plus QS or rS in V1–V2, plus mid-QRS notching or slurring in ≥2 contiguous leads of V1, V2, V5, V6, I, aVL (Strauss 2011)
-- ~1/3 of conventionally-defined LBBB may be pseudo-LBBB (LVH + LAFB combination); these patients are CRT non-responders
-- Initial r wave ≥1 mm in V1 suggests intact left-to-right septal activation — proposed as exclusion criterion for CLBBB; present in ~28% of conventional LBBB
-- Vectorcardiographic (VCG) confirmation: mid + end conduction delay in the QRS loop is pathognomonic of true LBBB; its absence distinguishes pseudo-LBBB (LVH) from true LBBB
-- Stricter criteria controversy: Mascioli 2012 and Garcia-Seara 2018 support better CRT response with true LBBB; Bertaglia 2017 found no improvement with strict criteria vs AHA definition
+- QRS ≥140 ms in men or ≥130 ms in women, plus QS or rS in V1–V2, plus mid-QRS notching or slurring in ≥2 contiguous leads of V1, V2, V5, V6, I or aVL (Strauss 2011).
+- About one third of conventionally defined LBBB may be pseudo-LBBB (LVH with left anterior fascicular block); vectorcardiography separates the two by a mid-and-end QRS loop delay that is pathognomonic of true LBBB.
 - ([[sources/lbbb-evg-ane-2019]], rating: high); see [[concepts/LBBB-Criteria]] for full detail
 
 ### Concordant vs Discordant LBBB
@@ -140,6 +157,36 @@ Four criteria suggesting full preexcitation (degree of preexcitation cannot be d
 - **Syncope + BBB + HV ≥70 ms or infranodal block at EPS**: permanent pacing recommended (Class I, C-LD) ([[sources/bradycardia-acc-aha-hrs-2018]], very high)
 - AV block definitions adopted from 2009 AHA/ACCF/HRS recommendations (same document source); first-degree AV "block" more accurately termed AV delay
 
+## LBBB Criteria
+
+Full detail: [[concepts/LBBB-Criteria]].
+
+- **Conventional (AHA 2009) criteria:** QRS ≥120 ms with a broad notched or slurred R wave in I, aVL, V5 and V6, absent q waves in I, V5 and V6, and R-peak time >60 ms in V5–V6.
+- **Concordance rules apply:** positive T waves in leads with an upright QRS are acceptable, but depressed ST or negative T in leads with a negative QRS is abnormal — the formal basis of the Sgarbossa criteria. ([[sources/ecg-ischemia-aha-2009]], rating: very high)
+- **Strauss' strict criteria** raise the duration threshold and require notching in two contiguous leads; whether they improve CRT selection over the conventional definition is unresolved. ([[sources/lbbb-evg-ane-2019]], rating: high)
+
+## RBBB
+
+Full detail: [[concepts/RBBB]].
+
+- **Criteria:** QRS ≥120 ms, rsr', rsR' or rSR' in V1–V2, and an S wave in I and V6 that is longer than the R wave or exceeds 40 ms.
+- **Two clinical consequences:** the normal initial 30–40 ms preserves MI co-diagnosis, and the morphology is the one Brugada pattern mimics. ([[sources/rbbb-ccr-2021]], rating: medium)
+
+## Fascicular Blocks
+
+Full detail: [[concepts/Fascicular-Blocks]].
+
+- **LAFB:** axis −45° to −90°, qR in aVL, R-peak time ≥45 ms in aVL and QRS <120 ms; S III deeper than S II is the key confirmatory sign.
+- **LPFB:** axis +90° to +180°, rS in I and aVL, qR in III and aVF; isolated LPFB is extremely rare and nearly always accompanies RBBB.
+- **Their clinical importance is diagnostic interference:** they simulate or conceal infarction and can mask RBBB. ([[sources/hemiblock-circ-2007]], rating: high)
+
+## Inter-Atrial Block
+
+Full detail: [[concepts/Inter-Atrial-Block]].
+
+- **P-wave duration ≥120 ms defines inter-atrial block;** partial block is bimodal and positive in inferior leads, advanced block is biphasic in at least two inferior leads.
+- **Advanced block with a new supraventricular arrhythmia is Bayes syndrome,** and inter-atrial block is a diagnostic criterion for atrial cardiomyopathy. ([[sources/atrial-cmp-esc-2025]], rating: high)
+
 ## Contradictions / Open Questions
 - **"Bifascicular/trifascicular" term persistence:** AHA 2009 recommends against these terms; however they remain in widespread clinical use in guidelines, textbooks, and ACS/HF management literature — a longstanding terminology disconnect
 - **"Brugada pattern" automated labeling:** AHA 2009 recommends against automated reporting of "Brugada pattern" given the 3 ST subtypes and lack of specificity; however most commercial ECG systems continue to flag type 1 Brugada patterns; clinical practice does not follow this recommendation
@@ -148,6 +195,7 @@ Four criteria suggesting full preexcitation (degree of preexcitation cannot be d
 - **Global vs single-lead QRS measurement:** Global measurement (preferred) systematically yields longer QRS durations than single-lead measurements used in most clinical trials establishing treatment thresholds (e.g., CRT QRS ≥150 ms) — measurement method creates implicit discrepancy. AHA 2007 Part I explicitly states that leads perpendicular to the heart vector during onset/offset record isoelectric segments, causing single-lead measurements to miss earliest onset and latest offset; all existing QRS duration criteria require recalibration for global digital measurement. This recalibration has not occurred in published CRT/LBBB criteria ([[sources/ecg-technology-aha-2007]], rating: high)
 
 ## Connections
+- Part of [[concepts/ECG]] — the parent overview
 - Related to [[concepts/Sgarbossa-Criteria]] — LBBB criterion 7 (negative concordance = abnormal) is AHA 2009 formal basis
 - Related to [[concepts/ST-T-Changes]] — secondary ST-T changes in LBBB; concordance principles
 - Related to [[concepts/ECG-Ventricular-Hypertrophy]] — incomplete LBBB requires LVH pattern; LAFB alters LVH voltage criteria
@@ -163,7 +211,7 @@ Four criteria suggesting full preexcitation (degree of preexcitation cannot be d
 ## Sources
 - [[sources/ecg-bbb-aha-2009]]
 - [[sources/ecg-technology-aha-2007]]
-- [[sources/bradycardia-acc-aha-hrs-2018]] — clinical significance of LBBB, alternating BBB, AV block classification
-- [[sources/lbbb-evg-ane-2019]] — Strauss strict criteria, concordant/discordant LBBB, VCG differentiation of true vs pseudo-LBBB
-- [[sources/rbbb-ccr-2021]] — RBBB epidemiology, MI co-diagnosis, Brugada pseudo-RBBB differential, Chiale maneuver, prognosis
-- [[sources/hemiblock-circ-2007]] — LAFB and LPFB: VCG criteria, MI masking/simulation, masquerading RBBB, epidemiology, RBBB+LPH prognosis, Lev/Lenègre disease
+- [[sources/bradycardia-acc-aha-hrs-2018]]
+- [[sources/lbbb-evg-ane-2019]]
+- [[sources/rbbb-ccr-2021]]
+- [[sources/hemiblock-circ-2007]]

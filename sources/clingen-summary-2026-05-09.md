@@ -213,13 +213,13 @@ See [[concepts/ClinGen-Gene-Disease-Validity]].
 - [[entities/Brugada-Syndrome]] — SCN5A only definitive; KCNH2/CACNA1C/ABCC9/SCN10A/TRPM4/SCN3B disputed/refuting
 - [[entities/CPVT]] — definitive: RYR2/CASQ2/TECRL/TRDN; moderate: CALM1/2/3; disputed: PKP2/KCNJ2
 - [[entities/Long-QT-Syndrome]] — definitive: KCNQ1/KCNH2/CALM1/2/3; strong: TRDN; disputed: SCN4B
-- [[concepts/pulmonary-hypertension]] — definitive: BMPR2/CAV1/ATP13A3/EIF2AK4
+- [[concepts/Pulmonary-Hypertension]] — definitive: BMPR2/CAV1/ATP13A3/EIF2AK4
 - [[entities/SCN5A]] — new broad designation: "SCN5A-related cardiac rhythm disorder" (definitive 10/2025)
 - [[entities/PKP2]] — ARVC definitive; DCM and CPVT disputed; BrS disputing
 - [[entities/RYR2]] — CPVT definitive; ARVC refuting; HCM limited; DCM limited
 
 ## Wiki Pages Updated
-- [[wiki/sources/clingen-summary-2026-05-09]] — this page
+- `wiki/sources/clingen-summary-2026-05-09.md` — this page
 - [[wiki/concepts/ClinGen-Gene-Disease-Validity]] — new concept page
 - [[wiki/entities/HCM]] — ClinGen section added
 - [[wiki/entities/DCM]] — ClinGen section added

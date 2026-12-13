@@ -109,7 +109,7 @@ A polygenic risk score (PRS) is an aggregate genetic risk estimate derived by su
 - Related to [[entities/Long-QT-Syndrome]]
 - Related to [[entities/Short-QT-Syndrome]]
 - Related to [[concepts/Drug-Induced-Arrhythmia]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[concepts/Variant-Reclassification]]
 - Related to [[concepts/ASCVD-Risk-Assessment]]
 - Related to [[concepts/DTC-Genetic-Testing]]

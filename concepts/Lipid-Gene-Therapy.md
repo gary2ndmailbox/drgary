@@ -2,7 +2,8 @@
 dg-publish: true
 title: "Lipid Gene Therapy"
 tags: [gene-therapy, lipid-lowering-therapy, PCSK9, familial-hypercholesterolemia, cardiovascular-genetics]
-last_updated: 2026-10-15
+last_updated: 2026-11-28
+summary: "Gene editing therapies (GET) targeting hepatically expressed lipid metabolism genes to achieve durable, potentially one-time reductions in atherogenic lipoproteins."
 ---
 
 # Lipid Gene Therapy
@@ -44,7 +45,7 @@ Gene editing therapies (GET) targeting hepatically expressed lipid metabolism ge
 - LPA encodes apolipoprotein(a), the unique protein component of Lp(a); variation in LPA copy number is the primary determinant of plasma Lp(a) — a strongly atherogenic and thrombogenic lipoprotein not reduced by statins or PCSK9 inhibitors
 
 ### APOC3 Gene Editing (Early Clinical)
-- **CorrectSequence Therapeutics:** Base editing trial for APOC3-directed GET in familial chylomicronemia syndrome (a monogenic severe hypertriglyceridemia due to LOF in lipoprotein lipase/related genes where APOC3 inhibition reduces TG-rich lipoprotein levels) ([[sources/gene-editing-acc-2026]] — very high)
+- **CorrectSequence Therapeutics — CS-121 (Phase 1; NCT07176923):** Base editing trial for APOC3-directed GET in familial chylomicronemia syndrome (a monogenic severe hypertriglyceridemia due to LOF in lipoprotein lipase/related genes where APOC3 inhibition reduces TG-rich lipoprotein levels) ([[sources/gene-editing-acc-2026]] — very high)
 
 ### Angiotensinogen (AGT) Gene Editing — Refractory Hypertension
 - **CTX340 (CRISPR Therapeutics):** LNP-based GET targeting hepatically expressed AGT — master regulator of the renin-angiotensin-aldosterone system; advanced to clinical development for refractory hypertension ([[sources/gene-editing-acc-2026]] — very high)
@@ -74,10 +75,10 @@ Gene editing therapies (GET) targeting hepatically expressed lipid metabolism ge
 - Related to [[entities/Familial-Hypercholesterolemia]] — primary therapeutic target
 - Related to [[entities/ATTR-Amyloidosis]] — parallel LNP-GET application; MAGNITUDE hepatotoxicity precedent
 - Related to [[entities/CTX310]] — first in vivo CRISPR-Cas9 lipid gene-editing product with primary clinical data
-- Related to [[entities/CRISPR-Therapeutics]] — developer of CTX310, CTX320 and CTX340
+- Related to [[entities/CTX310]] — developer of CTX310, CTX320 and CTX340
 
 ## Sources
-- [[sources/verve102-pcsk9-nejm-2026]] — VERVE-102 Heart-2 Phase 1 NEJM 2026; full dose-response data; safety profile; durability to 18 months
+- [[sources/verve102-pcsk9-nejm-2026]]
 - [[sources/gene-editing-acc-2026]]
-- [[sources/angptl3-inhibition-tcm-2024]] — BE3-Angptl3 murine proof-of-concept; ANGPTL3 biology and LDLR-independent mechanism
-- [[sources/CRISPR-Cas9-NEJM-2025]] — CTX310 Phase 1 primary report; first peer-reviewed clinical in vivo CRISPR-Cas9 editing of a lipid gene
+- [[sources/angptl3-inhibition-tcm-2024]]
+- [[sources/CRISPR-Cas9-NEJM-2025]]

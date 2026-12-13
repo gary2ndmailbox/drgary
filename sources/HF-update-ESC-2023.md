@@ -5,7 +5,7 @@ date_ingested: 2026-04-12
 source_type: guideline
 Citation: "McDonagh TA, Metra M, Adamo M, et al. 2023 Focused Update of the 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J. 2023;44(37):3627–3639."
 DOI: "https://doi.org/10.1093/eurheartj/ehad195"
-tags: [heart-failure, HFpEF, SGLT2-inhibitors, guideline, acute-heart-failure]
+tags: [heart-failure, HFpEF, SGLT2-inhibitors, guidelines, acute-heart-failure]
 rating: very high
 raw_path: raw/HF-update-ESC-2023.md
 ---

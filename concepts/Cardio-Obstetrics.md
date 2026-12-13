@@ -2,10 +2,25 @@
 dg-publish: true
 title: "Cardio-Obstetrics"
 tags: [cardio-obstetrics, cardiovascular-disease-in-pregnancy, maternal-health, multidisciplinary-team, peripartum-cardiomyopathy]
-last_updated: 2026-05-22
+last_updated: 2026-12-13
+aliases: ["Pregnancy Heart Team", "CVD in Pregnancy"]
+summary: "Multidisciplinary pregnancy heart team model managing preexisting and acquired CVD from preconception through 1 year postpartum, guided by mWHO risk stratification."
 ---
 
 # Cardio-Obstetrics
+
+**Detailed pages.**
+
+| Detailed page | Covers |
+|---|---|
+| [[concepts/mWHO-Classification]] | Validated maternal cardiovascular risk classes I–IV and event rates |
+| [[concepts/Hypertensive-Disorders-of-Pregnancy]] | Chronic HTN, gestational HTN, preeclampsia, BP targets, and lifelong sequelae |
+| [[concepts/Preeclampsia]] | Placental vs maternal phenotypes, sFlt-1/PlGF, aspirin prevention, acute care |
+| [[concepts/Adverse-Pregnancy-Outcomes]] | Prepregnancy CVH (LE8), preterm birth, SGA, GDM, and fourth-trimester follow-up |
+| [[entities/Peripartum-Cardiomyopathy]] | Late-pregnancy/postpartum HFrEF, genetics (*TTN*), bromocriptine, subsequent pregnancy |
+| [[concepts/Arrhythmia-in-Pregnancy]] | Pregnancy-safe antiarrhythmics, cardioversion, and zero-fluoroscopy ablation |
+| [[concepts/LQTS-Pregnancy-Management]] | Beta-blocker continuation and postpartum LQT2 risk window |
+| [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] | Maternal risk in HCM, DCM, and ACM genotypes |
 
 ## Definition
 Cardio-obstetrics (also called the "pregnancy heart team") is a multidisciplinary clinical model integrating cardiology with obstetric specialties to manage cardiovascular disease (CVD) during pregnancy, delivery, and up to 1 year postpartum. CVD is the leading cause of pregnancy-related mortality in the United States, rising from 7.2 to 17.2 deaths per 100,000 live births between 1987 and 2015. Preconception counseling, antepartum monitoring, peripartum management, and postpartum cardiovascular follow-up are all within the scope of the cardio-obstetrics team.
@@ -58,7 +73,7 @@ Cardio-obstetrics (also called the "pregnancy heart team") is a multidisciplinar
 | Condition | Key Consideration |
 |---|---|
 | PPCM | Bromocriptine adjunctive; prognosis by EF; contraception before discharge |
-| HCM | 23% HF/arrhythmia risk; avoid diuretics aggressively (need preload) |
+| HCM | 23% HF/arrhythmia risk; avoid diuretics aggressively (need preload); **myosin inhibitors contraindicated** — myectomy before conception if LVOTO indicated |
 | Mechanical valves | Warfarin ≤5 mg/d or LMWH (anti-Xa 0.8–1.2); DOACs avoided |
 | Aortopathy | WHO III–IV; echo every 12 weeks to monthly; β-blockers |
 | LQTS | β-blockade throughout pregnancy; high postpartum risk |
@@ -82,10 +97,31 @@ The 2023 HRS Consensus defines the "cardio-obstetrics team" as including — for
 | Medium | Remote events or QTc ≥470 ms | Tertiary centre; IV line; external defibrillator |
 | High | Arrhythmic syncope/CA/sustained VA within 1 year on therapy | Cardiac theatre; arterial line; IV antiarrhythmics; telemetry |
 
+### Genetic Cardiomyopathy — the Preconception Pathway
+
+Carrying a cardiomyopathy variant changes the shape of cardio-obstetric care in three ways that a mWHO class alone does not capture ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium):
+
+- **The decision moves earlier.** Reproductive options — PGT-M with IVF, prenatal diagnosis, or accepting the 50% transmission risk — are only available before conception. A referral at 20 weeks has already closed most of them.
+- **The medication conversion is a procedure, not a prescription.** ACE inhibitors, ARBs, MRAs, SGLT2 inhibitors, ivabradine and vericiguat must all be stopped and replaced with beta-blockers, hydralazine and nitrates — and the switch itself can cause reflex hypertension or decompensation. Symptomatic or severely affected patients may need admission to do it safely.
+- **Device decisions are made before pregnancy or not at all.** An ICD indicated for secondary prevention in ACM should be implanted preconception; the same decision made at 24 weeks carries additional procedural and fetal risk.
+- **The postpartum window is a separate risk period**, not the tail of the pregnancy. Most PPCM presents in the first postpartum month; ACM shows its highest ventricular arrhythmia risk there (HR 13.74 in the NORDIC ARVC Register); and it is the point at which GDMT is restarted around lactation goals.
+
+| Genetic phenotype | Preconception action | mWHO |
+|---|---|---|
+| ACM | Assess for secondary-prevention ICD; stop nothing, continue beta-blockade | II–III |
+| HCM | Myectomy if LVOTO indicated; stop myosin inhibitor | II–III |
+| DCM | Convert GDMT; document pre-pregnancy LVEF (the strongest single predictor) | III (LVEF 30–45%), IV (<30%) |
+| PPCM | Genetic counselling and testing for all; define recovery before another pregnancy | IV if any residual dysfunction |
+| GP/PN | Baseline ECG, Holter, echo; plan by phenotype, not genotype | Not assigned |
+
+See [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] for the full account, including PGT-M eligibility and the surveillance schedule.
+
 ## Contradictions / Open Questions
 - Whether referral to dedicated cardio-obstetrics centres improves hard maternal/fetal outcomes over general obstetric care is not established — most evidence is observational [[sources/cv-pregnancy-aha-2020]] (rating: high)
 - Optimal timing and frequency of antepartum monitoring for lower-risk (WHO Class I–II) conditions is not defined by RCT data
 - Postpartum follow-up duration (beyond 6 weeks) is not standardized; fourth-trimester (12-week) protocols vary by institution
+- **The team model is recommended for a group whose risk no score can measure.** Genotype-positive/phenotype-negative women are assigned no mWHO class at all, yet are the fastest-growing referral group — guidance for them is extrapolated from variant-specific cohorts of 10–30 patients, and the recommendation to convene a Pregnancy Heart Team is made precisely because the risk tools cannot rank them. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
+- **Aspirin for preeclampsia prevention is recommended across cardiomyopathy and explicitly unstudied in the group that now makes up most preconception referrals** — genotype-positive women without a phenotype. ([[sources/cmp-pregnancy-jaccadv-2026]])
 
 ## Connections
 - Related to [[entities/Peripartum-Cardiomyopathy]] — PPCM is the cardiomyopathy most specifically managed by the cardio-obstetrics team
@@ -95,10 +131,12 @@ The 2023 HRS Consensus defines the "cardio-obstetrics team" as including — for
 - Related to [[concepts/LQTS-Pregnancy-Management]] — LQTS-specific arrhythmia risk in pregnancy and postpartum
 - Related to [[entities/Maternal-Health-Disparities]] — racial/ethnic mortality disparities in maternal CVD
 - Related to [[entities/Hypertension]] — antihypertensive management in pregnancy and postpartum
+- Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — the genetic cardiomyopathy pathway
 - Related to [[concepts/Arrhythmia-in-Pregnancy]] — comprehensive arrhythmia management framework (HRS 2023)
 - Related to [[concepts/Fetal-Arrhythmia]] — fetal arrhythmia team coordination
 
 ## Sources
 - [[sources/cv-pregnancy-aha-2020]]
 - [[sources/cv-pregnancy-esc-2018]]
-- [[sources/arrhythmia-pregnancy-hrs-2023]] — 2023 HRS Expert Consensus on arrhythmias in pregnancy
+- [[sources/arrhythmia-pregnancy-hrs-2023]]
+- [[sources/cmp-pregnancy-jaccadv-2026]]

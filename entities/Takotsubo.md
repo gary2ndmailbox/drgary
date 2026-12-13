@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Takotsubo Cardiomyopathy"
 tags: [takotsubo-cardiomyopathy, heart-failure, cardiomyopathy, prognosis, brain-heart-axis]
-last_updated: 2026-05-10
+last_updated: 2026-12-13
+aliases: ["Takotsubo Syndrome", "Broken Heart Syndrome", "Stress Cardiomyopathy", "TTS", "Brain-Heart Axis", "Neurogenic Stunned Myocardium"]
+summary: "Acute reversible LV dysfunction syndrome (89.8% women; 21.8% in-hospital complications matching ACS; 55.8% neuropsychiatric comorbidity); ACEi/ARB improves 1-year survival whereas empirical beta-blockers show no benefit."
 ---
 
 # Takotsubo Cardiomyopathy
@@ -66,6 +68,11 @@ Takotsubo cardiomyopathy (TTS; stress cardiomyopathy; apical ballooning syndrome
   - Empirical beta-blocker use is widespread based on the catecholamine hypothesis, but outcome data do not support it. ([[sources/takotsubo-nejm-2015]], rating: high)
 - **No randomised treatment trials:** All treatment evidence is observational/propensity-adjusted; no prospective RCT data exist for TTS pharmacotherapy.
 
+### Brain-Heart Axis and Pathophysiology
+- **Bidirectional neuro-cardiac link:** Neuropsychiatric disorders affect **55.8%** of TTS vs 25.7% of ACS patients (P<0.001), while 28.5% lack an identifiable trigger — indicating a baseline susceptibility modifier rather than solely an acute trigger. ([[sources/takotsubo-nejm-2015]], rating: high)
+- **Catecholamine hypothesis & neurogenic stunned myocardium:** Acute sympathetic/adrenal catecholamine surge may induce direct myocyte toxicity, microvascular dysfunction, or multivessel spasm, with apical predominance attributed to higher apical β-adrenergic receptor density. Analogous TTS-like LV stunning occurs after acute subarachnoid hemorrhage, ischemic stroke, seizure, or brain injury via sudden hypothalamic-sympathetic activation.
+- **Unproven mechanistic link:** Despite driving empirical beta-blocker prescribing, registry propensity-matched data show no survival or recurrence benefit from beta-blockers. ([[sources/takotsubo-nejm-2015]], rating: high)
+
 ### Diagnostic Criteria (Mayo Clinic)
 Used as registry inclusion criteria (with exceptions):
 1. Transient LV wall-motion abnormality beyond a single epicardial coronary artery territory
@@ -78,14 +85,12 @@ Used as registry inclusion criteria (with exceptions):
 ## Contradictions / Open Questions
 - **Beta-blocker use without evidence:** Beta-blockers are widely prescribed empirically based on the catecholamine hypothesis, yet this registry found no survival benefit after propensity adjustment. 32.5% of patients were on BBs at TTS onset; 29/57 recurrences occurred on BBs. Until an RCT is conducted, empirical beta-blocker use lacks outcome support. ([[sources/takotsubo-nejm-2015]], rating: high)
 - **Physical triggers outnumber emotional — but disease is called "stress cardiomyopathy":** Physical triggers (36%) are more prevalent than emotional triggers (27.7%); nearly 29% have no trigger. The popular narrative of emotional stress as the dominant precipitant is a misconception driven by early case reports. ([[sources/takotsubo-nejm-2015]], rating: high)
-- **Pathophysiology unresolved:** Catecholamine excess, multivessel spasm, microvascular dysfunction, and direct neurogenic myocardial injury (via the [[concepts/Brain-Heart-Axis]]) have all been proposed. No single mechanism has been confirmed, and no proven pathophysiology-directed therapy exists. ([[sources/takotsubo-nejm-2015]], rating: high)
+- **Pathophysiology unresolved:** Catecholamine excess, multivessel spasm, microvascular dysfunction, and direct neurogenic myocardial injury (brain–heart axis) have all been proposed, and whether neuropsychiatric disease is causal or shares an upstream chronic sympathetic substrate remains unknown. ([[sources/takotsubo-nejm-2015]], rating: high)
 - **Recurrence despite beta-blockers:** 29 of 57 recurrences occurred while patients were on beta-blockers — raising questions about whether beta-blockers have any recurrence-preventing effect. ([[sources/takotsubo-nejm-2015]], rating: high)
 
 ## Connections
-- Related to [[entities/Heart-Failure]] — TTS classified as an acute HF syndrome; in-hospital complications = ACS
-- Related to [[concepts/Brain-Heart-Axis]] — neuropsychiatric comorbidity 55.8%; autonomic/catecholamine mechanism hypothesis
-- Related to [[concepts/Acute-Heart-Failure]] — presentation and haemodynamics
-- Related to [[entities/ACS]] — ACS is the principal differential diagnosis; ECG/biomarker differences; matched comparison cohort
+- Related to [[entities/Heart-Failure]] — TTS classified as an acute HF syndrome; in-hospital complications match ACS
+- Related to [[entities/Acute-Coronary-Syndrome]] — principal differential diagnosis; ECG/biomarker differences; matched comparison cohort
 
 ## Sources
 - [[sources/takotsubo-nejm-2015]]

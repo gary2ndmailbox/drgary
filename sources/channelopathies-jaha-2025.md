@@ -85,11 +85,11 @@ cardiac electrophysiology, channelopathies, heart rhythm disorders, inherited ar
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Action-Potential]] — basis for understanding how ion channel mutations produce arrhythmias
-- [[concepts/Ion-Channel-Mutations]] — gain- and loss-of-function mutations underlying all six channelopathies
+- [[concepts/Channelopathies]] — gain- and loss-of-function mutations underlying all six channelopathies
 - [[concepts/Sudden-Cardiac-Death]] — primary outcome these channelopathies cause
 - [[concepts/Torsades-de-Pointes]] — polymorphic VT pattern characteristic of LQTS
 - [[concepts/Bidirectional-Ventricular-Tachycardia]] — hallmark arrhythmia of CPVT
-- [[concepts/Schwartz-Score]] — diagnostic scoring for LQTS and SQTS
+- [[entities/Long-QT-Syndrome]] — LQTS diagnostic criteria and Schwartz Score
 - [[concepts/Shanghai-Score-System]] — diagnostic scoring for BrS and ERS
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — surgical intervention for LQTS and CPVT; thoracoscopic lower 2/3 left stellate ganglion resection
 - [[concepts/iPSC-Derived-Cardiomyocytes]] — disease modeling and drug testing platform
@@ -109,8 +109,8 @@ cardiac electrophysiology, channelopathies, heart rhythm disorders, inherited ar
 - [[entities/KCNQ1]] — LQT1 gene (loss-of-function, 30–35%); slow delayed rectifier IKs; also gain-of-function → SQTS2; homozygous → Jervell and Lange-Nielsen syndrome
 - [[entities/KCNH2]] — LQT2 gene (loss-of-function, 25–30%); IKr rapid delayed rectifier; pore-region variants carry highest event risk; gain-of-function → SQTS1
 - [[entities/KCNJ2]] — LQT7 (Andersen-Tawil syndrome, loss-of-function); also SQTS3 and minor CPVT gene; encodes Kir2.1 inward rectifier
-- [[entities/CACNA1C]] — LQT8 (Timothy syndrome, gain-of-function); loss-of-function in BrS (6.6%), ERS (4.1%), SQTS4; encodes Cav1.2 L-type calcium channel α-subunit
-- [[entities/CALM1]] — LQT14 and CPVT (calmodulinopathy); gain-of-function → abnormal calcium signalling; autosomal sporadic/dominant
+- `CACNA1C` — LQT8 (Timothy syndrome, gain-of-function); loss-of-function in BrS (6.6%), ERS (4.1%), SQTS4; encodes Cav1.2 L-type calcium channel α-subunit
+- `CALM1` — LQT14 and CPVT; gain-of-function → abnormal calcium signalling; autosomal sporadic/dominant. See [[concepts/Calmodulinopathy]]
 
 ## Limitations of the Document
 - The link between specific genetic mutations and SCD risk remains incompletely understood; genotype-phenotype associations are not fully established for several subtypes

@@ -20,7 +20,7 @@ raw_path: raw/Pericarditis-ACC-2025.md
 - DOI: https://doi.org/10.1016/j.jacc.2025.05.023
 
 ## Overview
-This 2025 ACC Concise Clinical Guidance updates diagnostic and management strategies for acute and recurrent pericarditis using a multimodality imaging-guided approach. Novel diagnostic criteria are proposed — pleuritic chest pain (mandatory) plus ≥1 of 5 additional criteria — replacing the prior ESC 2015 framework. A major paradigm shift positions anti-IL-1 agents as the preferred second-line therapy over corticosteroids for recurrent/incessant inflammatory pericarditis. CMR is elevated to a central role for risk stratification, phenotyping, and monitoring with a new LGE grading scale. Pericardial Diseases Centers (PDC) are endorsed as multidisciplinary referral hubs.
+This 2025 ACC Concise Clinical Guidance updates diagnostic and management strategies for acute and recurrent pericarditis using a multimodality imaging-guided approach. Novel diagnostic criteria are proposed — pleuritic chest pain (mandatory) plus ≥1 of 5 additional criteria — replacing the prior ESC 2015 framework. Anti-IL-1 agents are now positioned as the preferred second-line therapy over corticosteroids for recurrent/incessant inflammatory pericarditis. CMR is elevated to a central role for risk stratification, phenotyping, and monitoring with a new LGE grading scale. Pericardial Diseases Centers (PDC) are endorsed as multidisciplinary referral hubs.
 
 ## Keywords
 Pericarditis, pericardial effusion, cardiac tamponade, constrictive pericarditis, cardiac magnetic resonance, interleukin-1, colchicine, NSAIDs, multimodality imaging, recurrent pericarditis
@@ -119,7 +119,7 @@ Pericarditis, pericardial effusion, cardiac tamponade, constrictive pericarditis
 - Avoid early use in acute pericarditis — increases recurrence risk
 - Consider prophylaxis for PCP and osteoporosis if >20 mg/day for ≥1 month
 
-#### Anti-IL-1 Agents — Paradigm shift (preferred over corticosteroids for inflammatory phenotype)
+#### Anti-IL-1 Agents (Preferred Over Corticosteroids for Inflammatory Phenotype)
 - Indicated: recurrent/incessant pericarditis with elevated CRP (>1 mg/dL or >10 mg/L) after failure of first-line therapy and/or corticosteroids
 - May also be considered in acute pericarditis when other therapies contraindicated/ineffective
 - Screen for hepatitis, HIV, tuberculosis before initiation

@@ -95,4 +95,4 @@ The closest ECG mimic is SVT with RBBB + left anterior hemiblock (LAHB) aberranc
 - Related to [[concepts/ECG-Conduction-Disturbances]] — RBBB and LAHB morphological criteria
 
 ## Sources
-- [[sources/lpfvt-svt-circep-2017]] — Michowitz/Belhassen et al. 2017 Circ EP; first systematic ECG characterisation of LPF-VT vs RBBB+LAHB; 4-criterion prediction model; Sn 82.1%/Sp 78.3%; confirms algorithm failures (rating: high)
+- [[sources/lpfvt-svt-circep-2017]]

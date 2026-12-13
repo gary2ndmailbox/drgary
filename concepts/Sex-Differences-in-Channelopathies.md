@@ -45,7 +45,7 @@ Cardiac channelopathies demonstrate marked sex-dependent differences in arrhythm
 - Related to [[entities/CPVT]]
 - Related to [[concepts/LQTS-Pregnancy-Management]]
 - Related to [[concepts/Torsades-de-Pointes]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 
 ## Sources
 - [[sources/channelopathies-jaha-2025]]

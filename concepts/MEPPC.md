@@ -37,7 +37,7 @@ A distinctive cardiac arrhythmia syndrome caused by SCN5A gain-of-function mutat
 
 ## Connections
 - Related to [[entities/SCN5A]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[concepts/PVC-Induced-Cardiomyopathy]]
 - Related to [[entities/DCM]]
 - Related to [[sources/scn5a-jaccep-2018]]

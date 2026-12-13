@@ -110,11 +110,11 @@ Cardiac resynchronization therapy, CRT-D, biventricular pacing, MADIT-CRT, QRS d
 - **Women sex interaction** was a prespecified subgroup but multiple testing; the sex × CRT benefit interaction has been replicated in subsequent meta-analyses
 
 ## Key Concepts Mentioned
-- [[concepts/Cardiac-Dyssynchrony]] — mechanistic target; QRS duration as surrogate
-- [[concepts/LV-Reverse-Remodeling]] — primary mechanism of CRT benefit; echo endpoint
+- [[concepts/Cardiac-Resynchronization-Therapy|Cardiac Dyssynchrony]] — mechanistic target; QRS duration as surrogate
+- [[concepts/CRT-Outcomes|LV Reverse Remodeling]] — primary mechanism of CRT benefit; echo endpoint
 
 ## Key Entities Mentioned
-- [[entities/CRT]] — primary subject; NYHA I/II evidence; QRS threshold
+- [[entities/CRT-Devices]] — primary subject; NYHA I/II evidence; QRS threshold
 - [[entities/HFrEF]] — population; HF prevention; CRT section
 
 ## Wiki Pages Updated

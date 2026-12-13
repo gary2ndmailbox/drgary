@@ -2,6 +2,7 @@
 dg-publish: true
 title: "PMCardio Queen of Hearts"
 tags: [artificial-intelligence-ECG, occlusion-MI, ECG-diagnosis]
+last_updated: 2026-10-15
 ---
 
 # PMCardio Queen of Hearts
@@ -35,11 +36,11 @@ The PMcardio software platform also provides automated ECG feature extraction �
 
 ## Contradictions / Open Questions
 - **Specificity not assessable in this sub-study:** The DOMI-ARIGATO LAD sub-analysis excluded non-OMI patients, so specificity could not be calculated. The full validation study reports specificity at fixed thresholds, but real-world false positive rates for cath lab activations are not reported. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- **Generalisability:** Performance was assessed in a high-risk, enriched academic centre cohort. Real-world performance in community EDs and prehospital settings has not been prospectively validated.
+- **Generalisability:** Performance was assessed in a high-risk, enriched academic centre cohort. Real-world performance in community EDs and prehospital settings has not been prospectively validated. The spectrum effect has since been measured directly for a different AI-ECG model: EchoNext fell from AUC 82.5% in a hospital test cohort to 71.0% in the community-based PREVUE-VALVE study, where structural heart disease prevalence was 7.5% rather than 42.8%, and propensity matching closed only part of the gap ([[sources/AI-ECG-SHD-JACC-2026]], rating: low — single community cohort, different model).
 - **Black box concern:** The AI identifies hyperacute T-waves via saliency mapping, but the exact model architecture and feature weightings are proprietary, limiting independent reproducibility.
 
 ## Connections
-- Related to [[concepts/OMI-NOMI-Paradigm]] — AI as a tool to implement the OMI paradigm
+- Related to [[entities/Acute-Coronary-Syndrome]] — AI as a tool to implement the OMI paradigm
 - Related to [[concepts/Hyperacute-T-waves]] — primary ECG feature identified by saliency mapping
 - Related to [[entities/Acute-Coronary-Syndrome]] — clinical application context
 - Related to [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]]

@@ -110,7 +110,7 @@ Calcium sensitiser, levosimendan, intravenous inotrope, decompensated congestive
 
 ## Key Concepts Mentioned
 - [[entities/Levosimendan]] — primary subject
-- [[concepts/Vasoactive-Agents-in-CS]] — levosimendan as an inodilator
+- [[concepts/Cardiogenic-Shock]] — levosimendan as an inodilator
 - [[concepts/Cardiogenic-Shock]] — context of decompensated HF
 
 ## Key Entities Mentioned

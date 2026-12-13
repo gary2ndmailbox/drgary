@@ -1,8 +1,9 @@
 ---
 dg-publish: true
 title: "LBBB Criteria"
-tags: [left-bundle-branch-block, ECG-criteria, cardiac-resynchronization-therapy, vectorcardiography, ventricular-conduction-delay]
+tags: [left-bundle-branch-block, ecg-criteria, cardiac-resynchronization-therapy, vectorcardiography, ventricular-conduction-delay]
 last_updated: 2026-05-30
+summary: "Left bundle branch block (LBBB) is a conduction disturbance caused by failure of conduction along the anterior, mid, and posterior left fascicles of the His-Purkinje system."
 ---
 
 # LBBB Criteria
@@ -134,6 +135,7 @@ Left bundle branch block (LBBB) is a conduction disturbance caused by failure of
 - **Global vs single-lead QRS measurement:** AHA 2009 global measurement standard yields systematically longer QRS durations than the single-lead measurements used in CRT trials establishing the ≥150 ms threshold — an unresolved calibration discrepancy (see [[concepts/ECG-Conduction-Disturbances]])
 
 ## Connections
+- Part of [[concepts/ECG-Conduction-Disturbances]] — the parent overview
 - Related to [[concepts/ECG-Conduction-Disturbances]] — foundational AHA 2009 LBBB criteria and general conduction disturbance classification
 - Related to [[concepts/Cardiac-Resynchronization-Therapy]] — LBBB morphology is the primary ECG predictor of CRT response; strict vs conventional criteria debate
 - Related to [[concepts/Sgarbossa-Criteria]] — concordant LBBB (negative concordance) as marker of acute coronary occlusion
@@ -141,7 +143,7 @@ Left bundle branch block (LBBB) is a conduction disturbance caused by failure of
 - Related to [[entities/Vectorcardiography]] — VCG as definitive tool for true vs pseudo-LBBB; QRS area as CRT predictor; transformation methods (Kors vs IDT); VCG superiority in LQTS, MI, atrial enlargement
 
 ## Sources
-- [[sources/ecg-bbb-aha-2009]] — AHA/ACCF/HRS 2009 conventional LBBB criteria
-- [[sources/lbbb-evg-ane-2019]] — Strauss strict criteria, concordant/discordant distinction, VCG criteria, CRT non-responder problem
-- [[sources/vcg-fronphysiol-2022]] — QRS area from VCG as stronger CRT predictor; new vs old LBBB VCG discrimination
-- [[sources/lbbb-europace-2017]] — TAVR-induced LBBB (incidence, prognosis); pathophysiology (SF, apical rocking, lateral hypertrophy); echocardiographic CRT predictors (SSI >9.7%, myocardial work); stress testing meta-analysis; Sgarbossa performance data
+- [[sources/ecg-bbb-aha-2009]]
+- [[sources/lbbb-evg-ane-2019]]
+- [[sources/vcg-fronphysiol-2022]]
+- [[sources/lbbb-europace-2017]]

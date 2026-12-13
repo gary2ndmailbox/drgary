@@ -5,7 +5,7 @@ date_ingested: 2026-05-17
 source_type: original article
 Citation: "Ma X, Zhuang L, Ma W, et al. AAV9-Mediated Gene Therapy for Infantile-Onset Pompe's Disease. N Engl J Med. 2025;392(24):2438-2446."
 DOI: "https://doi.org/10.1056/NEJMoa2407766"
-tags: [gene-therapy, pompe-disease, AAV9, lysosomal-storage-disorder, acid-alpha-glucosidase]
+tags: [gene-therapy, pompe-disease, AAV9, lysosomal-storage-disorders, acid-alpha-glucosidase]
 rating: high
 raw_path: raw/AAV9-Pompes-NEJM-2025.md
 ---
@@ -100,7 +100,7 @@ Pompe disease, acid α-glucosidase (GAA), adeno-associated virus serotype 9 (AAV
 - CRIM status — cross-reactive immunologic material; CRIM-negative predicts worse outcomes with ERT
 
 ## Key Entities Mentioned
-- [[entities/Genecradle-Therapeutics]] — manufacturer and study collaborator for GC301
+- Genecradle Therapeutics — manufacturer and study collaborator for GC301
 
 ## Wiki Pages Updated
 - `wiki/sources/aav9-pompe-nejm-2025.md` — created (this file)

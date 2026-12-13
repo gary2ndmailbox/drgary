@@ -114,6 +114,19 @@ Cardiac arrhythmias occurring during gestation and the immediate postpartum peri
 - BrS: no clear increase in arrhythmic risk during pregnancy or postpartum in women; treat fever aggressively; avoid www.brugadadrugs.org contraindicated drugs [[sources/arrhythmia-pregnancy-hrs-2023]]
 - CPVT: maintain beta-blockers; add flecainide if recurrent; management follows non-pregnant recommendations [[sources/arrhythmia-pregnancy-hrs-2023]]
 
+### Inherited Cardiomyopathies in Pregnancy — the Arrhythmic Side
+
+An inherited cardiomyopathy is an arrhythmic diagnosis as much as a structural one, and pregnancy moves the arrhythmic risk in a direction the structural assessment does not predict ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium):
+
+- **ACM:** the third trimester and puerperium are the highest-risk periods. Women who gave birth with previously diagnosed ACM had elevated postpartum ventricular arrhythmia risk — HR 13.74 (95% CI 2.9–63; P=0.001) in the NORDIC ARVC Register — though pregnancy was uneventful for the majority, and the number of prior pregnancies was not associated with arrhythmia risk. 13% of pregnancies in the Johns Hopkins/Dutch registry were complicated by ventricular arrhythmia and 5% by heart failure.
+- **Secondary-prevention ICD should be implanted before conception**, not during pregnancy — HRS 2023 gives this a Class 1 recommendation for ACM with prior ventricular arrhythmia or aborted SCD, and device placement in pregnancy adds procedural and fetal risk. Primary prevention follows the usual thresholds (LVEF ≤35% with NYHA II–III on optimal therapy).
+- **Antiarrhythmic hierarchy in ACM:** beta-blockers first-line; flecainide, sotalol or mexiletine where beta-blockers are contraindicated; **amiodarone only for life-threatening arrhythmia, as a single dose**; catheter ablation 2a if arrhythmia persists despite drugs.
+- **HCM:** pregnancy is well tolerated (maternal mortality 0.2%), but **cardiac myosin inhibitors are absolutely contraindicated for teratogenicity** — which pushes LVOTO management toward myectomy before conception rather than a drug during pregnancy.
+- **DCM:** arrhythmic risk tracks ejection fraction, and the medication conversion that pregnancy demands removes most of the therapy that was controlling it.
+- **Monitoring:** ECG, 24-hour ambulatory ECG and NT-proBNP every 3 months, moving to monthly with reduced LVEF, NYHA III–IV or any change in symptoms; telemetry intrapartum and through the immediate postpartum period, with intrapartum electrolyte optimisation.
+
+See [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] for the structural and reproductive-genetics side.
+
 ## Contradictions / Open Questions
 - **RCT evidence is almost entirely absent** in this field; all drug safety and efficacy data are from registries, retrospective series, and case reports — LOE is predominantly C for most recommendations [[sources/arrhythmia-pregnancy-hrs-2023]]
 - **Optimal anticoagulation strategy for AF in pregnancy is unresolved:** current approach extrapolated from mechanical valve protocols; DOAC superiority in non-pregnant AF cannot be applied [[sources/arrhythmia-pregnancy-hrs-2023]]
@@ -121,6 +134,8 @@ Cardiac arrhythmias occurring during gestation and the immediate postpartum peri
 - **Perimortem C-section timing:** 5-minute goal is rarely achieved in practice; survival reported well beyond this window — suggests goal should be "as soon as possible" rather than a strict cutoff [[sources/arrhythmia-pregnancy-hrs-2023]]
 - **Beta-blocker choice in LQTS breastfeeding:** Nadolol is preferred for rhythm stability but concentrates in breast milk; no RCT comparing nadolol vs propranolol in this specific scenario [[sources/arrhythmia-pregnancy-hrs-2023]]
 - **Fetal arrhythmia pharmacotherapy:** No prospective randomised trial comparing flecainide vs digoxin vs sotalol has been conducted; all data from retrospective non-randomised studies [[sources/arrhythmia-pregnancy-hrs-2023]]
+- **The ACM postpartum hazard ratio is the largest number in the pregnancy literature and the least stable.** HR 13.74 (95% CI 2.9–63) comes from 199 women in a single registry that simultaneously reports pregnancy as uneventful for most — the interval spans an order of magnitude, and no other cohort has reproduced a figure of that size. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
+- **"Amiodarone only as a single dose in life-threatening arrhythmia" has no defined dose, duration or threshold**, in a population where every alternative is also imperfect and the fetal thyroid is at risk throughout.
 
 ## Connections
 - Related to [[concepts/Fetal-Arrhythmia]] — fetal arrhythmia management
@@ -130,7 +145,7 @@ Cardiac arrhythmias occurring during gestation and the immediate postpartum peri
 - Related to [[concepts/Torsades-de-Pointes]] — LQTS/drug-induced TdP in pregnancy
 - Related to [[concepts/Vasovagal-Syncope]] — most common syncope type in pregnancy
 - Related to [[concepts/Inappropriate-Sinus-Tachycardia]] — IST in pregnancy
-- Related to [[concepts/Tachycardia-Induced-Cardiomyopathy]] — from sustained focal AT
+- Related to [[concepts/Arrhythmia-Induced-Cardiomyopathy]] — from sustained focal AT
 - Related to [[entities/Long-QT-Syndrome]] — highest-risk IAS
 - Related to [[entities/Brugada-Syndrome]] — pregnancy management
 - Related to [[entities/CPVT]] — pregnancy management
@@ -138,8 +153,11 @@ Cardiac arrhythmias occurring during gestation and the immediate postpartum peri
 - Related to [[entities/Amiodarone]] — last resort; significant fetal toxicity
 - Related to [[entities/Flecainide]] — preferred for fetal SVT
 - Related to [[concepts/Adverse-Pregnancy-Outcomes]] — arrhythmias increase perinatal complications
+- Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — genetic cardiomyopathy as an arrhythmic diagnosis
+- Related to [[entities/ARVC]] — postpartum ventricular arrhythmia risk
 
 ## Sources
-- [[sources/arrhythmia-pregnancy-hrs-2023]] — 2023 HRS Expert Consensus (primary source)
-- [[sources/cv-pregnancy-aha-2020]] — AHA 2020 Scientific Statement on CVD in Pregnancy
-- [[sources/cv-pregnancy-esc-2018]] — ESC 2018 Guidelines for CVD Management in Pregnancy
+- [[sources/arrhythmia-pregnancy-hrs-2023]]
+- [[sources/cv-pregnancy-aha-2020]]
+- [[sources/cv-pregnancy-esc-2018]]
+- [[sources/cmp-pregnancy-jaccadv-2026]]

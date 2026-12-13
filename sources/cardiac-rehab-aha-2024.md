@@ -106,8 +106,8 @@ cardiac rehabilitation, secondary prevention, cardiovascular diseases, aerobic e
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Rehabilitation]] — primary topic; full framework for CR delivery
-- [[concepts/Dyslipidemia-Management]] — LDL-C targets (<70 / <55 mg/dL) identical to CR risk factor management goals
-- [[concepts/Exercise-in-HCM]] — CR FITT framework provides structured aerobic and strength training principles
+- [[concepts/Dyslipidemia]] — LDL-C targets (<70 / <55 mg/dL) identical to CR risk factor management goals
+- [[concepts/HCM-Exercise]] — CR FITT framework provides structured aerobic and strength training principles
 - [[concepts/Heart-Healthy-Dietary-Patterns]] — dietary pattern goals align with CR nutritional counseling component
 
 ## Key Entities Mentioned
@@ -118,6 +118,6 @@ cardiac rehabilitation, secondary prevention, cardiovascular diseases, aerobic e
 - Created: `wiki/sources/cardiac-rehab-aha-2024.md`
 - Created: `wiki/concepts/Cardiac-Rehabilitation.md`
 - Updated: `wiki/entities/Heart-Failure.md` (added Cardiac Rehabilitation section)
-- Updated: `wiki/concepts/Exercise-in-HCM.md` (added CR framework context)
+- Updated: `wiki/concepts/HCM-Exercise.md` (added CR framework context)
 - Updated: `wiki/wikiindex.md`
 - Updated: `wiki/sourceindex.md`

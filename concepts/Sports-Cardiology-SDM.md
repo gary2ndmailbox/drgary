@@ -2,7 +2,8 @@
 dg-publish: true
 title: "Sports Cardiology and Shared Decision-Making"
 tags: [sports-cardiology, shared-decision-making, sudden-cardiac-death, guidelines]
-last_updated: 2026-04-25
+last_updated: 2026-11-05
+summary: "The contemporary clinical framework governing competitive sports participation decisions for athletes with cardiovascular disease (CVD)."
 ---
 
 # Sports Cardiology and Shared Decision-Making
@@ -12,7 +13,14 @@ The contemporary clinical framework governing competitive sports participation d
 
 ## Key Concepts
 
-### Paradigm Shift: From Restriction to SDM
+### The 2015 Task Force 10 Position
+- **Participation was graded by phenotype, not by athlete values.** Task Force 10 (Ackerman, Zipes, Kovacs, Maron) replaced the post-2005 blanket restriction with a graded scheme: symptomatic athletes restricted until evaluated and treated (Class I); concealed genotype-positive athletes cleared with precautions (Class IIa); manifest BrS, ERS or SQTS and manifest LQTS cleared at Class IIb with disease-specific therapy; and CPVT with exercise-induced ectopy excluded except class IA sports (low static and low dynamic demand) at Class III. ([[sources/competitive-athletes-channelopathies-aha-2015]], rating: high)
+- **The evidence was observational and Level C throughout.** The writing group cited the first cohort of athletes who stayed competitive against advice — 130 with LQTS, of whom one LQT1 athlete had two appropriate ICD therapies across more than 650 athlete-years — and the North American ICD Sports Registry (>340 athletes, zero deaths at a mean 31 months). ([[sources/competitive-athletes-channelopathies-aha-2015]])
+- **An ICD was explicitly not a participation licence.** Treatment was to follow phenotype severity, and the athlete should not be implanted in order to remain an athlete. ([[sources/competitive-athletes-channelopathies-aha-2015]])
+- **Six precautionary measures applied to every participating athlete:** avoid QT-prolonging drugs in LQTS and BrS-aggravating drugs in Brugada; maintain electrolytes and hydration; treat fever and heat illness; carry a personal AED; and establish an emergency action plan. ([[sources/competitive-athletes-channelopathies-aha-2015]])
+- **Diagnostic uncertainty drove the Class I specialist-referral recommendation.** In one series, 40% of LQTS diagnoses made by a heart rhythm specialist were reclassified as normal at a LQTS specialty centre. ([[sources/competitive-athletes-channelopathies-aha-2015]])
+
+### Transition From Universal Restriction to SDM
 - The 2025 AHA/ACC statement explicitly abandons the historical paternalistic model, which held that athletes "cannot make rational decisions." This is described as both ethically unjustified and clinically unsupported. ([[sources/competitive-sports-aha-2025]], rating: very high)
 - **SDM framework:** Two experts meet — the clinician is expert on medical data and clinical implications; the athlete is expert on personal values, ambitions, and risk tolerance. Both work together toward an informed sports participation decision. ([[sources/competitive-sports-aha-2025]])
 - For athletes <18 years: parents/guardians must be included with formal informed consent for the process and outcome. ([[sources/competitive-sports-aha-2025]])
@@ -60,10 +68,20 @@ The contemporary clinical framework governing competitive sports participation d
 - Most athletes with CVD lack access to high-level sports cardiology expertise — demand outpaces supply.
 - Team cardiologist role: critical within the team physician model for cardiac sports eligibility determinations. ([[sources/competitive-sports-aha-2025]])
 
+### Diving — the One Recreational Activity Where a Structural Finding Matters
+
+- **Recreational scuba diving is not competitive sport, and the evidence base is different.** The 2025 AHA sports statement holds that a **PFO is not a contraindication to recreational diving** and that **routine PFO screening is not indicated** in divers. ([[sources/competitive-sports-aha-2025]], rating: very high)
+- **But a PFO raises decompression illness risk approximately fivefold**, because a right-to-left shunt lets nitrogen bubbles bypass the pulmonary filter and enter the arterial circulation.
+- **Closure after a decompression event is not routinely recommended.** SCAI 2022 reviewed three observational studies and found recurrent DCI RR 0.31 (0.08–1.13) — non-significant, non-randomised, with an increase in atrial fibrillation and procedural complications in the closure groups. The panel's recommendation is **against routine closure**, with the alternative being conservative diving measures or cessation. ([[sources/pfo-jscai-2022]], rating: very high)
+- **Acute decompression illness requires immediate hyperbaric oxygen therapy** and referral to a diving medicine specialist — the PFO question follows the acute event, it does not determine its management.
+- **A diver who chooses closure** faces the same post-procedural antiplatelet regimen and the same ~2.4% long-term AF risk as a stroke patient, for an indication where no trial has shown benefit. This is a textbook shared-decision-making scenario in which the clinician's honest position is that the evidence is very weak in both directions.
+
 ## Contradictions / Open Questions
+- **The 2015 statement and the 2025 statement disagree on CPVT.** Task Force 10 makes competitive sport Class III — not recommended — for any CPVT patient with exercise-induced bigeminy, couplets or nonsustained VT, allowing only class IA sports. The 2025 AHA/ACC statement says CPVT participation is reasonable once beta-blocker ± flecainide has normalised the stress test. Neither position rests on outcome data from a CPVT athlete cohort: the 2015 restriction is an inference from mechanism, and the 2025 permission is an inference from LQTS and ICD-registry experience. ([[sources/competitive-athletes-channelopathies-aha-2015]], [[sources/competitive-sports-aha-2025]])
 - **Legal framework for SDM untested:** No established precedent for clinician liability or protection when SDM leads to athlete sports participation followed by SCA. The Knapp vs. Northwestern (1996) ruling upholds physician exclusion decisions but does not address the SDM framework. Simulation studies suggest SDM may decrease lawsuit likelihood after adverse events, but this has not been prospectively validated in sports cardiology. ([[sources/competitive-sports-aha-2025]])
 - **Prospective outcomes data gap:** The Outcomes Registry for Cardiac Conditions in Athletes (ORCCA) is the first long-term repository of young athletes with CVD but is not yet mature. Most recommendations supporting SDM over universal restriction derive from observational and retrospective data. ([[sources/competitive-sports-aha-2025]])
 - **ECG racial disparities unresolved:** The current ECG interpretation criteria disproportionately flag Black athletes as false-positives. While acknowledged, new validated criteria specific to Black athletes do not yet exist — a call to action without a current solution. ([[sources/competitive-sports-aha-2025]])
+- **Diving advice sits outside the SDM framework it appears to belong to.** The AHA statement says a PFO is not a contraindication to diving and that screening is not indicated, while SCAI suggests against closure after a decompression event and offers behavioural restriction as the alternative — neither position has comparative outcome data. A diver with a shunt and two episodes of decompression illness is therefore managed by two guidelines that both decline to recommend anything, which is the practical limit of evidence-based shared decision-making. ([[sources/competitive-sports-aha-2025]], [[sources/pfo-jscai-2022]])
 
 ## Connections
 - Related to [[entities/HCM]]
@@ -73,10 +91,12 @@ The contemporary clinical framework governing competitive sports participation d
 - Related to [[entities/CPVT]]
 - Related to [[entities/Brugada-Syndrome]]
 - Related to [[entities/Atrial-Fibrillation]]
-- Related to [[concepts/Exercise-in-HCM]]
+- Related to [[concepts/HCM-Exercise]]
 - Related to [[concepts/Exercise-Restriction-in-ARVC]]
 - Related to [[concepts/Sudden-Cardiac-Death]]
 - Related to [[concepts/Late-Gadolinium-Enhancement]]
 
 ## Sources
 - [[sources/competitive-sports-aha-2025]]
+- [[sources/competitive-athletes-channelopathies-aha-2015]]
+- [[sources/pfo-jscai-2022]]

@@ -62,7 +62,7 @@ Cerebral embolic protection (CEP) refers to intravascular filter devices deploye
 ## Connections
 - Related to [[concepts/TAVI]] — primary procedural context
 - Related to [[concepts/Aortic-Stenosis]] — underlying disease
-- Related to [[concepts/Stroke-Prevention]] — clinical goal
+- Related to [[entities/Ischemic-Stroke|Stroke Prevention]] — clinical goal
 
 ## Sources
 - [[sources/cep-tavi-bhfprotecttavi-nejm-2025]]

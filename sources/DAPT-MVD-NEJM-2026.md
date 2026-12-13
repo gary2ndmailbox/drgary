@@ -7,7 +7,7 @@ Citation: "Tian J, Wang Z, Wang Y, et al. Extended Dual Antiplatelet Therapy for
 DOI: "https://doi.org/10.1056/NEJMoa2517588"
 tags: [dual-antiplatelet-therapy, multivessel-coronary-artery-disease, percutaneous-coronary-intervention, clopidogrel, randomized-controlled-trial]
 rating: very high
-raw_path: raw/original/Ext-DAPT-NEJM-2026.pdf
+raw_path: raw/Ext-DAPT-NEJM-2026.md
 ---
 
 # Extended Dual Antiplatelet Therapy for Multivessel Coronary Artery Disease
@@ -107,7 +107,7 @@ The trial is distinctive in showing **ischemic benefit without bleeding penalty*
 
 ## Key Concepts Mentioned
 - [[concepts/DAPT-Strategies]] — DAPT-MVD extends evidence for extended clopidogrel-based DAPT in a selected high-ischemic, low-bleeding-risk multivessel CAD population
-- [[concepts/Multivessel-PCI-STEMI-Timing]] — related multivessel CAD interventional strategy
+- [[concepts/Complete-Revascularization]] — related multivessel CAD interventional strategy
 - [[concepts/Fractional-Flow-Reserve]] — related coronary physiology in multivessel disease
 
 ## Key Entities Mentioned

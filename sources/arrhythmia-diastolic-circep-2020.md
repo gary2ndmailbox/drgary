@@ -5,7 +5,7 @@ date_ingested: 2026-05-14
 source_type: original article
 Citation: "Pezawas T, Burger AL, Binder T, Diedrich A. Importance of Diastolic Function for the Prediction of Arrhythmic Death: A Prospective, Observer-Blinded, Long-Term Study. Circ Arrhythm Electrophysiol. 2020;13:e007757."
 DOI: "https://doi.org/10.1161/CIRCEP.119.007757"
-tags: [diastolic-dysfunction, sudden-cardiac-death, risk-stratification, ventricular-arrhythmia, ICD]
+tags: [diastolic-dysfunction, sudden-cardiac-death, risk-stratification, ventricular-arrhythmias, ICD]
 rating: medium
 raw_path: raw/Arrhythmia-Diastolic-CircEP-2020.md
 ---

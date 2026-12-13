@@ -108,7 +108,7 @@ Electrocardiography, ischemia, infarction, STEMI, NSTEMI, ST-segment elevation, 
 - [[concepts/ST-T-Changes]] — ischemia ECG changes; thresholds; coronary localization patterns
 - [[concepts/Wellens-Syndrome]] — deep T-wave inversion pattern for proximal LAD stenosis
 - [[concepts/Sgarbossa-Criteria]] — LBBB + acute MI ECG diagnosis criteria
-- [[concepts/OMI-NOMI-Paradigm]] — the historical STEMI/NSTEMI framework this document codifies
+- [[entities/Acute-Coronary-Syndrome]] — the historical STEMI/NSTEMI framework this document codifies
 
 ## Key Entities Mentioned
 - [[entities/Acute-Coronary-Syndrome]] — clinical context for ischemia/infarction ECG

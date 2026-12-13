@@ -124,10 +124,10 @@ PCSK9, LDL cholesterol, LDL receptor, familial hypercholesterolemia, evolocumab,
 ## Key Concepts Mentioned
 - [[concepts/PCSK9-Inhibitors]] — primary subject of the review
 - [[concepts/Familial-Hypercholesterolemia]] — FH genetics and PCSK9 gain-of-function mutations; HoFH dosing
-- [[concepts/Dyslipidemia-Management]] — LDL-C target debate, PCSK9i place in treatment algorithm
+- [[concepts/Dyslipidemia]] — LDL-C target debate, PCSK9i place in treatment algorithm
 - [[concepts/Lipid-Gene-Therapy]] — inclisiran siRNA, future CRISPR-Cas9 approaches
 - [[concepts/ASCVD-Risk-Assessment]] — high-risk subgroup identification for optimal PCSK9i use
-- [[concepts/PAD-Medical-Therapy]] — FOURIER PAD subgroup: 42% major adverse limb events reduction
+- [[entities/Peripheral-Artery-Disease]] — FOURIER PAD subgroup: 42% major adverse limb events reduction
 - [[concepts/Lipoprotein-a]] — Lp(a) reduced ~25% by PCSK9 mAbs
 
 ## Key Entities Mentioned
@@ -141,7 +141,7 @@ PCSK9, LDL cholesterol, LDL receptor, familial hypercholesterolemia, evolocumab,
 - Created: `wiki/entities/Evolocumab.md`
 - Created: `wiki/entities/Alirocumab.md`
 - Created: `wiki/entities/Inclisiran.md`
-- Updated: `wiki/concepts/Dyslipidemia-Management.md`
+- Updated: `wiki/concepts/Dyslipidemia.md`
 - Updated: `wiki/concepts/Familial-Hypercholesterolemia.md`
 - Updated: `wiki/wikiindex.md`
 - Updated: `wiki/sourceindex.md`

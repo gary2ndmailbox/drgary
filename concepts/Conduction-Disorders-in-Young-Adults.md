@@ -10,6 +10,12 @@ last_updated: 2026-05-02
 ## Definition
 Cardiac conduction disorders (CCDs) in young adults are defined by the Heart Rhythm Society, European Heart Rhythm Association, and Asia Pacific Heart Rhythm Society as unexplained progressive conduction abnormalities in adults aged <50 years, occurring in structurally normal hearts and in the absence of skeletal myopathies. This definition encompasses a heterogeneous group of acquired and hereditary conditions that produce atrioventricular block, bundle branch block, sick sinus syndrome, and intraventricular conduction delay.
 
+## Key Concepts
+
+- **Definition:** Unexplained progressive AV block, bundle branch block, or sinus node disease in adults <50 years without structural heart disease or skeletal myopathy; ~50% remain idiopathic after routine workup.
+- **Non-ischemic predominance:** Unlike older adults, CAD accounts for only 1.4% of AV block in young adults; post-surgical, congenital, infectious (Lyme, Chagas), inflammatory (cardiac sarcoidosis, myocarditis), and genetic causes (*LMNA*, *SCN5A*, *DES*, *NKX2-5*) predominate.
+- **Genetic red flags:** Young-onset conduction disease plus early AF or family history of SCD warrants CMR and cardiomyopathy/arrhythmia gene panel testing before routine pacemaker-only management.
+
 ## Epidemiology
 - CCDs in young adults represent approximately **13% of all conduction disorders**, though this is likely an underestimate due to underrecognition and retrospective study designs. ([[sources/conduction-disorders-jaha-2025]], rating: high)
 - **Danish nationwide study leading causes of AVB in young adults:** post-cardiac surgery (15.3%), congenital AVB (9.0%), cardioinhibitory reflex (5.0%), congenital heart disease (4.2%), post-RF ablation (3.4%), cardiomyopathies (3.0%). Ischemic heart disease accounts for only **1.4%** — markedly less than in older adults. ([[sources/conduction-disorders-jaha-2025]], rating: high)

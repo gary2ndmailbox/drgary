@@ -91,7 +91,7 @@ Obicetrapib, CETP inhibitor, LDL cholesterol, lipoprotein(a), apolipoprotein B, 
 
 ## Key Concepts Mentioned
 - [[concepts/CETP-Inhibitors]] — mechanism class; history of failed predecessors; obicetrapib as next-generation hydrophilic agent
-- [[concepts/Dyslipidemia-Management]] — BROADWAY adds obicetrapib as an emerging oral nonstatin LDL-C–lowering agent
+- [[concepts/Dyslipidemia]] — BROADWAY adds obicetrapib as an emerging oral nonstatin LDL-C–lowering agent
 - [[concepts/Familial-Hypercholesterolemia]] — 17% of BROADWAY population; obicetrapib as oral add-on option in HeFH
 - [[concepts/Lipoprotein-a]] — obicetrapib lowers Lp(a) by 33.5%, unlike statins which may raise it
 
@@ -102,7 +102,7 @@ Obicetrapib, CETP inhibitor, LDL cholesterol, lipoprotein(a), apolipoprotein B, 
 ## Wiki Pages Updated
 - Created `wiki/sources/obicetrapib-broadway-nejm-2025.md`
 - Created `wiki/concepts/CETP-Inhibitors.md`
-- Updated `wiki/concepts/Dyslipidemia-Management.md` — added obicetrapib to nonstatin agents table and emerging oral agents section
+- Updated `wiki/concepts/Dyslipidemia.md` — added obicetrapib to nonstatin agents table and emerging oral agents section
 - Updated `wiki/concepts/Familial-Hypercholesterolemia.md` — added obicetrapib as emerging HeFH oral add-on
 - Updated `wiki/concepts/Lipoprotein-a.md` — added CETP inhibitor Lp(a) lowering data
 - Updated `wiki/sourceindex.md`

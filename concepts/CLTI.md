@@ -1,97 +1,59 @@
 ---
 dg-publish: true
 title: "Chronic Limb-Threatening Ischemia (CLTI)"
-tags: [CLTI, peripheral-artery-disease, revascularization]
-last_updated: 2026-04-24
+tags: [CLTI, peripheral-artery-disease, revascularization, surgical-bypass, endovascular-therapy]
+last_updated: 2026-12-09
+aliases: ["CLTI", "Critical Limb Ischemia", "CLI", "BEST-CLI Trial", "BASIL-2 Trial"]
+summary: "Severe PAD subset with rest pain, ulcers, or gangrene >2 weeks; covers WIfI/GLASS staging, multidisciplinary limb-salvage teams, BEST-CLI vs BASIL-2 revascularization, and wound/amputation care."
 ---
 
 # Chronic Limb-Threatening Ischemia (CLTI)
 
 ## Definition
-CLTI is a severe clinical subset of [[entities/Peripheral-Artery-Disease]] characterised by chronic (>2 weeks) ischaemic rest pain, nonhealing wounds or ulcers, or gangrene attributable to objectively proven arterial occlusive disease. It has replaced the older term "critical limb ischaemia (CLI)" to emphasise the chronic nature and limb-threatening implications. [[sources/PVD-AHA-2024]]
 
-Incidence among patients with known PAD: 11–20%. Historical 1-year mortality: 25–35%; 1-year amputation rate: up to 30%. More recent RCT data report lower rates with active revascularisation. Responsible for most major and minor PAD-related amputations. [[sources/PVD-AHA-2024]]
+Chronic limb-threatening ischemia (CLTI; formerly critical limb ischemia) is the most severe chronic subset of [[entities/Peripheral-Artery-Disease]], defined by >2 weeks of ischemic rest pain, nonhealing wounds/ulcers, or gangrene with objective arterial occlusion. ESC 2024 incorporates hemodynamic thresholds into the definition: **ankle pressure <50 mmHg**, **toe pressure <30 mmHg**, or **TcPO₂ <30 mmHg**. CLTI occurs in 11–20% of PAD patients and historically carries 25–35% 1-year mortality and up to 30% 1-year amputation risk. ([[sources/PVD-AHA-2024]], rating: very high; [[sources/AD-PAD-ESC-2024]], rating: very high)
 
 ## Key Concepts
 
-### Clinical Staging Systems
-- **WIfI (Wound, Ischaemia, foot Infection):** Quantifies wound extent, degree of ischaemia, and severity of foot infection. Correlates with time to wound healing, amputation rate, and amputation-free survival. Used for both clinical staging and quality reporting. [[sources/PVD-AHA-2024]]
-- **GLASS (Global Limb Anatomic Staging System):** Anatomic staging of infrainguinal disease; incorporated into CLTI revascularisation decision-making. [[sources/PVD-AHA-2024]]
-- **Fontaine and Rutherford classifications** are used among vascular specialists to categorise CLTI severity. [[sources/PVD-AHA-2024]]
+### Staging and Diagnostic Assessment
+- **WIfI (Wound, Ischemia, foot Infection):** Quantifies tissue loss, ischemia, and infection to predict wound healing and amputation-free survival. **GLASS (Global Limb Anatomic Staging System)** stages infrainguinal anatomy for revascularization planning; Fontaine/Rutherford classifications remain in vascular use. ([[sources/PVD-AHA-2024]], rating: very high)
+- **Perfusion testing:** Resting ABI is normal (0.90–1.40) in ~25% of CLTI patients (poor concordance with toe pressure). Measure **TBI ≤0.70**, **absolute toe pressure <30 mmHg** (severe ischemia), **TcPO₂ >30 mmHg**, or **SPP >40 mmHg** (predicts healing), plus anatomic imaging (duplex US, CTA, MRA, or angiography; COR 1). ([[sources/PVD-AHA-2024]], rating: very high)
 
-### Diagnostic Approach
-- ABI may be 0.90–1.40 in ~25% of CLTI patients — ABI alone is inadequate for CLTI assessment
-- **TBI ≤0.70** or absolute toe pressure **<30 mmHg** = severe ischaemia and risk of major amputation/poor wound healing
-- TcPO₂ **>30 mmHg** or SPP **>40 mmHg** predicts wound healing
-- Imaging (duplex US, CTA, MRA, or catheter angiography) COR 1 B-NR to determine revascularisation strategy [[sources/PVD-AHA-2024]]
+### Multispecialty Limb-Salvage Team (COR 1 / ESC I/C)
+- Must combine endovascular specialists, vascular surgery, podiatry/orthopedic wound care, and medical care (diabetes, infectious disease, nutrition, rehabilitation) with patient/family partnership. **Mandatory before amputation** except in life-threatening sepsis. ([[sources/PVD-AHA-2024]], rating: very high)
 
-### Multispecialty Care Team (COR 1 B-NR)
-The multispecialty care team for CLTI must include expertise in:
-- Endovascular revascularisation (interventional cardiology, vascular surgery, IR)
-- Surgical revascularisation
-- Wound-healing therapies and foot surgery (podiatry, orthopaedic surgery)
-- Medical evaluation and care (diabetes, infectious disease, nutrition, rehabilitation)
-- Patients and family members are explicitly included as collaborators
+### Revascularization: BEST-CLI vs BASIL-2
 
-**Evaluation by multispecialty team before amputation is mandatory** (except life-threatening sepsis). [[sources/PVD-AHA-2024]]
+Urgent limb-salvage revascularization is **Class I/B** (ESC 2024: "as soon as possible"); eliminate inflow obstruction before distal disease (I/C).
 
-### Revascularisation Strategy
+| Trial | Population | Primary Result | Key Driver & Clinical Takeaway |
+|---|---|---|---|
+| **BEST-CLI** (Cohort 1: adequate single-segment GSV) | CLTI candidates for both bypass and endo (2.7y median f/u) | Death or MALE: **42.6% (bypass) vs 57.4% (endo)**; **HR 0.68 (0.59–0.79), P<0.001** (Cohort 2 without GSV: HR 0.79, P=0.12 NS) | Driven by fewer repeat revascularizations; **conduit availability** (single-segment GSV ≥3 mm, COR 1A) favors surgery in low-risk patients (<5% operative risk, >50% 2y survival) |
+| **BASIL-2** | **Infrapopliteal-dominant** CLTI | Major amputation or death: **53% (endo) vs 63% (bypass)**; adjusted **HR 1.35 (1.02–1.80), P=0.037** favoring endovascular | Driven by **fewer deaths** in the endovascular arm; favors endovascular-first in infrapopliteal disease, absent GSV, or higher surgical risk |
 
-**Goals:** Minimise tissue loss, heal wounds, relieve pain, preserve a functional limb (COR 1 B-R).
+([[sources/PVD-AHA-2024]], rating: very high; [[sources/AD-PAD-ESC-2024]], rating: very high)
 
-**Key RCT evidence — BEST-CLI vs BASIL-2:**
-- **BEST-CLI** (patients with adequate single-segment great saphenous vein; Cohort 1): **Surgical bypass was superior to endovascular revascularisation** — composite death or MALE 42.6% vs 57.4% (HR 0.68 [95% CI 0.59–0.79]; P<0.001) over median 2.7 years. Difference driven by lower repeat revascularisation in bypass group. In Cohort 2 (inadequate saphenous vein), no significant difference (HR 0.79; P=0.12). [[sources/PVD-AHA-2024]]
-- **BASIL-2** (infrapopliteal-dominant disease): **Endovascular was superior to bypass** — major amputation or death 53% vs 63% (adjusted HR 1.35 [95% CI 1.02–1.80]; P=0.037) favouring endovascular. Difference driven by fewer deaths in the endovascular group. [[sources/PVD-AHA-2024]]
+- **Conduit & perfusion:** Perform ultrasound vein mapping before bypass (COR 1); use single-segment GSV ≥3 mm first-line (COR 1A), alternative arm/small saphenous vein second-line, and prosthetic/cadaveric grafts only when no autogenous vein exists (COR 2a). Angiosome-directed direct flow to the wound bed and in-line flow to a named tibial artery improve healing.
+- **Post-revascularization care:** Structured follow-up (ESC I/C) assessing symptoms, hemodynamics, wound healing, and GDMT (including VOYAGER-PAD rivaroxaban 2.5 mg BID + aspirin where bleeding risk permits). **Lower-limb exercise training is contraindicated in CLTI with wounds (ESC Class III/C).**
 
-**Individualisation factors (Table 16):**
-- Anatomy (multilevel CTOs, CFA/profunda involvement → favour surgery; infrapopliteal dominant → favour endovascular)
-- Conduit availability (absent suitable saphenous vein → favour endovascular)
-- Patient comorbidities (high perioperative risk → favour endovascular)
-- Patient preferences
-
-**Conduit for surgical bypass:**
-- Single-segment great saphenous vein (≥3 mm diameter) is preferred for bypass to popliteal or infrapopliteal arteries: **COR 1A** — superior patency to all prosthetic conduits
-- Ultrasound vein mapping before bypass: COR 1 B-R
-- Alternative venous conduits (small saphenous, arm veins): acceptable when GSV unavailable
-- Prosthetic/cadaveric grafts: secondary option when no suitable autogenous vein (COR 2a) [[sources/PVD-AHA-2024]]
-
-**Perfusion strategy:**
-- Direct revascularisation to wound bed (angiosome-directed) associated with lower amputation rates, superior wound healing, shorter time to healing vs indirect revascularisation
-- In-line flow to named infrapopliteal artery still preferred where possible
-- For ischaemic rest pain without tissue loss: address inflow disease first; outflow lesions can be staged [[sources/PVD-AHA-2024]]
-
-### Wound Care and Minimising Tissue Loss
-
-**Pressure offloading:**
-- Nonremovable devices superior to removable for diabetic foot ulcer healing: **COR 1A**
-- Therapeutic footwear for patients with previous diabetic foot ulcers: COR 1 B-R
-- Risk factors for ulcers: previous ulcer/amputation, Charcot deformity, diabetes with poor glycaemic control, CKD/ESKD, peripheral neuropathy, corns/calluses, ongoing smoking [[sources/PVD-AHA-2024]]
-
-**Wound care:** Infection management (debridement, antibiotics) in conjunction with revascularisation is essential. Complete wound healing is the primary goal — the risk of limb-threatening infection persists until full healing.
-
-**"No-option" CLTI patients (no feasible revascularisation):**
-- Spinal cord stimulation: COR 2b — reduces ischaemic pain, may improve walking distance; does not reduce major amputation
-- Intermittent pneumatic compression: COR 2b — may reduce pain and improve wound healing
-- **Percutaneous deep vein arterialization (pDVA/LimFlow):** emerging technique — ALPS study: 78% 24-month limb salvage; PROMISE I: 70% amputation-free survival at 12 months [[sources/PVD-AHA-2024]]
-
-### Amputation for CLTI
-- Multispecialty team should determine most distal level of amputation that heals and preserves maximal function: COR 1 B-NR
-- **Primary amputation** indicated when life-over-limb is prevailing (sepsis, metabolic collapse, irreversible tissue loss): COR 1 C-EO
-- WIfI/GLASS classification tools for objective documentation of no-option status
-- Morbidity and mortality from amputation are high in elderly; mortality increases ~4% per year of age
-- 20% reduction in nontraumatic amputation by 2030 is an explicit AHA advocacy goal [[sources/PVD-AHA-2024]]
+### Wound Care, "No-Option" CLTI, and Amputation
+- **Offloading & infection:** Nonremovable offloading devices outperform removable devices for diabetic foot ulcers (COR 1A); combine timely debridement/antibiotics with revascularization until complete healing.
+- **No-option CLTI:** Spinal cord stimulation (COR 2b, pain relief only), intermittent pneumatic compression (COR 2b), and emerging **percutaneous deep vein arterialization (pDVA/LimFlow)** (ALPS 78% 24-mo limb salvage; PROMISE I 70% 12-mo AFS).
+- **Amputation:** Multispecialty team selects the most distal healing level (COR 1); primary amputation is indicated for life-over-limb emergencies (sepsis, metabolic collapse, irreversible necrosis; COR 1).
 
 ## Contradictions / Open Questions
-- **BEST-CLI vs BASIL-2 contrasting results:** BEST-CLI favours surgery (saphenous vein available, mixed anatomy); BASIL-2 favours endovascular (infrapopliteal dominant). Patient population differences make direct comparison difficult. Individualisation is required; no universal strategy applicable to all CLTI patients. [[sources/PVD-AHA-2024]]
-- **Angiosome-directed revascularisation:** Benefit primarily demonstrated for endovascular therapy in meta-analyses; benefit less clear for surgical bypass in the same analyses. Whether direct angiosome flow is truly superior to indirect via collaterals remains debated. [[sources/PVD-AHA-2024]]
-- **Optimal amputation level:** No RCT evidence to guide selection of the level of amputation that heals in the setting of chronic ischaemia. Comparative studies of transmetatarsal vs Chopart vs Lisfranc vs below-knee amputation are conflicting. [[sources/PVD-AHA-2024]]
+
+- **BEST-CLI vs BASIL-2 divergence:** Contrasting results reflect anatomy and conduit (femoropopliteal + good GSV vs infrapopliteal-dominant disease and perioperative mortality risk); no head-to-head trial has randomized within identical anatomical strata, and operator/center surgical expertise is an unrandomized effect modifier. ([[sources/PVD-AHA-2024]], rating: very high)
+- **Angiosome-directed revascularization:** Observational meta-analyses show clearer benefit for endovascular than surgical bypass; superiority over indirect collateral perfusion remains unproven by RCT.
+- **Optimal amputation level:** No RCT defines optimal amputation level (transmetatarsal vs Chopart/Lisfranc vs below-knee) in chronic ischemia.
 
 ## Connections
-- Related to [[entities/Peripheral-Artery-Disease]]
-- Related to [[concepts/Acute-Limb-Ischemia]]
-- Related to [[concepts/Ankle-Brachial-Index]]
-- Related to [[entities/Heart-Failure]] (CLTI patients often have polyvascular disease and HF)
-- Related to [[entities/Chronic-Coronary-Disease]] (polyvascular disease)
+
+- Part of [[entities/Peripheral-Artery-Disease]] — parent PAD hub (ABI, GDMT, COMPASS/VOYAGER-PAD, exercise)
+- Related to [[concepts/Acute-Limb-Ischemia]] — acute limb emergency
+- Related to [[entities/Heart-Failure]] and [[entities/Chronic-Coronary-Disease]] — polyvascular comorbidity
 
 ## Sources
+
 - [[sources/PVD-AHA-2024]]
+- [[sources/AD-PAD-ESC-2024]]

@@ -3,6 +3,7 @@ dg-publish: true
 title: "Calmodulinopathy"
 tags: [calmodulinopathy, calcium-handling, long-qt-syndrome, CPVT, channelopathies]
 last_updated: 2026-10-26
+summary: "Calmodulinopathy is a rare, severe, predominantly de novo inherited cardiac channelopathy caused by heterozygous mutations in any of the three CALM genes (CALM1, CALM2, CALM3), all encoding identical..."
 ---
 
 # Calmodulinopathy

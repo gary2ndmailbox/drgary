@@ -182,7 +182,7 @@ Drug of choice when uncertain: **procainamide** (prolongs myocardial refractory 
 ## Key Entities Mentioned
 - [[entities/Brugada-Syndrome]] — note: Brugada P is author of 1991 BCT algorithm; distinct from Brugada syndrome
 - [[entities/Flecainide]] — class Ic proarrhythmia; SVT mimicking VT during treatment
-- [[entities/Dofetilide]] — class III IKr blocker; sequential bilateral BBB mechanism
+- [[concepts/Antiarrhythmic-Drugs]] — dofetilide (class III IKr blocker); sequential bilateral BBB mechanism
 
 ## Wiki Pages Updated
 - `wiki/sources/svt-vt-europace-2011.md` (created)

@@ -3,6 +3,8 @@ dg-publish: true
 title: "Drug-Induced Arrhythmia"
 tags: [drug-induced-arrhythmias, arrhythmia-management, pharmacology, QT-prolongation]
 last_updated: 2026-04-19
+aliases: ["Drug-Induced QT Prolongation", "Proarrhythmia"]
+summary: "Drug-induced arrhythmia refers to any cardiac arrhythmia caused or exacerbated by a pharmacological agent."
 ---
 
 # Drug-Induced Arrhythmia

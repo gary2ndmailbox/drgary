@@ -110,12 +110,12 @@ Pulsed field ablation, paroxysmal atrial fibrillation, pulmonary vein isolation,
 - **MRI cerebral lesion signal:** 3/33 PFA vs 0/37 thermal — small substudy; underpowered to conclude on this safety signal; further prospective evaluation needed
 
 ## Key Concepts Mentioned
-- [[concepts/Pulsed-Field-Ablation]] — primary intervention; mechanism (irreversible electroporation), tissue-selectivity, outcomes
+- [[concepts/PFA-Atrial-Arrhythmias]] — primary intervention; mechanism (irreversible electroporation), tissue-selectivity, outcomes
 - [[concepts/Catheter-Ablation-AF]] — broader AF ablation context; energy source comparisons
 - [[concepts/Atrial-Fibrillation]] — target arrhythmia (paroxysmal subtype)
 
 ## Key Entities Mentioned
-- [[entities/Farapulse]] — manufacturer of the pentaspline PFA catheter system (later acquired by Boston Scientific)
+- [[concepts/PFA-Atrial-Arrhythmias]] — the pentaspline PFA catheter system (Farapulse; later acquired by Boston Scientific)
 
 ## Wiki Pages Updated
 - `wiki/sources/pfa-advent-nejm-2023.md` — created (this file)

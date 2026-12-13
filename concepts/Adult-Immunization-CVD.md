@@ -76,10 +76,10 @@ The evidence-based practice of vaccinating adults with cardiovascular disease (C
 ## Connections
 - Related to [[entities/Heart-Failure]] — vaccination as secondary prevention in HF
 - Related to [[entities/Chronic-Coronary-Disease]] — Class I influenza + COVID-19 guideline recommendations
-- Related to [[concepts/Influenza-and-MI]] — 6-fold MI risk with influenza infection
-- Related to [[concepts/Vaccine-Hesitancy-CVD]] — implementation strategies
+- Influenza and acute MI — 6-fold MI risk with influenza infection
+- Vaccine hesitancy in CVD — implementation strategies
 - Related to [[entities/Atrial-Fibrillation]] — COVID-19 vaccination reduces AF risk from COVID-19 infection
 - Related to [[entities/Hypertension]] — note: hypertension alone does NOT qualify for early pneumococcal vaccination
 
 ## Sources
-- [[sources/immunization-acc-2025]] — primary source for all content on this page
+- [[sources/immunization-acc-2025]]

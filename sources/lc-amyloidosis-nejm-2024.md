@@ -103,7 +103,7 @@ AL amyloidosis, immunoglobulin light chain, plasma cell dyscrasia, amyloid fibri
 - Distinction between AL and ATTR can be clinically difficult, especially in Black patients with V122I variant — mass spectrometry not widely available.
 
 ## Key Concepts Mentioned
-- [[concepts/AL-Amyloidosis-Staging]] — Mayo 2004, 2012, European modification, renal staging
+- [[entities/AL-Amyloidosis]] — Mayo 2004, 2012, European modification, renal staging
 - [[concepts/Cardiac-Amyloidosis-Imaging]] — multimodality imaging framework
 - [[entities/ATTR-Amyloidosis]] — differential diagnosis; mass spectrometry distinction; V122I variant
 

@@ -182,15 +182,11 @@ Cardiogenic shock, SCAI staging, microaxial flow pump, DanGer Shock, ECLS-SHOCK,
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiogenic-Shock]] — updated with mortality phenotype data, frailty statistics, VA-ECMO IPD meta-analysis, 10-year DanGer Shock follow-up, eligibility limitation (5%/32%), CULPRIT-SHOCK
-- [[concepts/SCAI-Shock-Classification]] — SCAI stages with specific lactate thresholds per stage; limitation noted: imprecise for individual prognosis
-- [[concepts/Temporary-Mechanical-Circulatory-Support]] — updated with Altshock-2 (HF-CS IABP negative), VA-ECMO retrograde afterload harm, LV venting RCT (transseptal, negative), 4-trial VA-ECMO IPD meta-analysis (negative), 10-year DanGer Shock follow-up, real-world eligibility fractions, levosimendan VA-ECMO weaning failure
+- [[concepts/Cardiogenic-Shock]] — SCAI stages with specific lactate thresholds per stage; limitation noted: imprecise for individual prognosis
+- [[concepts/Cardiogenic-Shock]] — updated with Altshock-2 (HF-CS IABP negative), VA-ECMO retrograde afterload harm, LV venting RCT (transseptal, negative), 4-trial VA-ECMO IPD meta-analysis (negative), 10-year DanGer Shock follow-up, real-world eligibility fractions, levosimendan VA-ECMO weaning failure
 
 ## Key Entities Mentioned
-- [[entities/DanGer-Shock-Trial]] — HR 0.74 at 180 days; 10-year benefit sustained; 5%/32% real-world eligibility
-- [[entities/ECLS-SHOCK-Trial]] — 47.8% vs 49.0% at 30 days; similar at 1 year; 4-trial IPD meta-analysis confirms no benefit
-- [[entities/CULPRIT-SHOCK-Trial]] — culprit-only PCI (45.9%) vs multivessel (55.4%) composite; current revascularization standard
-- [[entities/Altshock-2-Trial]] — IABP in HF-CS; n=101; no benefit for survival or bridge to heart replacement therapy at 60 days
-- [[entities/IABP-SHOCK-II-Trial]] — confirmed negative; no hemodynamic or survival benefit in AMI-CS
+- [[concepts/Cardiogenic-Shock-Trials]] — consolidated randomised evidence: DanGer Shock, ECLS-SHOCK, CULPRIT-SHOCK, Altshock-2 and IABP-SHOCK II
 
 ## Wiki Pages Updated
 - Created wiki/sources/cardiogenic-shock-nejm-2026.md (this file)

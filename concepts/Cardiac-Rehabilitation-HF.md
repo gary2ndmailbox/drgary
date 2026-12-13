@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Cardiac Rehabilitation in Heart Failure"
 tags: [heart-failure, cardiac-rehabilitation, exercise-training, HFrEF, HFpEF, guidelines]
-last_updated: 2026-05-22
+last_updated: 2026-10-26
 ---
 
 # Cardiac Rehabilitation in Heart Failure
@@ -64,12 +64,13 @@ Cardiac rehabilitation (CR) in HF is a physician-supervised, comprehensive, mult
 
 ### Evidence in HFrEF
 - ~15–17% improvement in peak VO2; significant improvements in QOL (including physical and social subscales) ([[sources/crp-hf-jacc-2021]], rating: high)
-- HF hospitalization reduced in meta-analyses; mortality reduction suggested with longer follow-up and among adherent patients
+- A systematic review of 60 trials (n=8,728; mean age 63, mean LVEF 32%) confirmed improved functional capacity and QoL and fewer HF hospitalisations, but **no reduction in death**; HF-ACTION's prespecified adjustment did show reductions in CV death and HF hospitalisation ([[sources/HF-ESC-2026]], rating: very high)
+- HF hospitalisation is reduced in meta-analyses; any mortality benefit appears only in registry and adherence-stratified analyses, not in the pooled randomised data
 - LVEF improvements modest/inconsistent — LVEF should **not** be the primary target or marker of benefit; most patients improve functionally without LVEF change ([[sources/crp-hf-jacc-2021]], rating: high)
 
 ### Evidence in HFpEF
 - Consistent evidence for improved exercise capacity and health-related QOL ([[sources/crp-hf-jacc-2021]], rating: high)
-- Inconsistent findings on LV diastolic function, compliance, and arterial stiffness across trials
+- No significant impact on diastolic function, arterial stiffness or vascular function — earlier reports were inconsistent, and the clinical-event data are too small and too short to assess. ([[sources/HF-ESC-2026]], rating: very high; [[sources/crp-hf-jacc-2021]], rating: high)
 - CMS currently provides no coverage for CR in HFpEF despite evolving evidence
 
 ### Evidence After Acute HF Hospitalization
@@ -85,6 +86,14 @@ Cardiac rehabilitation (CR) in HF is a physician-supervised, comprehensive, mult
 - Stability = no major CV hospitalization/procedure in preceding 6 weeks or planned within 6 months
 - **No coverage for HFpEF** (unchanged at time of publication)
 
+### ESC 2026 Recommendations
+
+- Personalised exercise training within multidisciplinary exercise-based CR is **I B1** for all stable HF patients; training outside CR is **I B2** on a long-term basis. ([[sources/HF-ESC-2026]], rating: very high)
+- CR is **I B1** in LVAD recipients, to improve functional capacity and QoL, and **IIa B1** in decompensated HF as soon as it is safe. ([[sources/HF-ESC-2026]])
+- The 2026 ESC CR guideline grades chronic HFrEF and HFpEF at **I B1**, advanced HF with LVAD or post-transplant at **I B1**, decompensated HF at **IIa B1**, and telerehabilitation or hybrid delivery at **IIa B1**. ([[sources/CRP-ESC-2026]], rating: very high)
+- **Composition:** endurance, resistance and inspiratory muscle training together are the HF-specific template — two-thirds endurance, one-third resistance, with a weekly energy target above 1000 kcal. ([[sources/CRP-ESC-2026]])
+- **Contraindications:** refractory or unstable angina, high-grade arrhythmias, decompensated HF, active thromboembolic disease, and any unstable non-cardiac condition such as active infection, uncontrolled diabetes, end-stage cancer or COPD exacerbation. Training starts only once foundational medical therapy is under way. No major adverse effects were reported across the contributing reviews. ([[sources/HF-ESC-2026]])
+
 ### Future Directions
 - Home-based, telemedicine, and hybrid CR models rapidly expanding (COVID-19 accelerated this)
 - Remove mandatory 6-week CMS wait period; allow concurrent GDMT optimization and CR
@@ -98,11 +107,14 @@ Cardiac rehabilitation (CR) in HF is a physician-supervised, comprehensive, mult
 - **Post-acute HF hospitalization**: EJECTION-HF showed feasibility but not clinical outcome benefit; evidence base is insufficient to guide coverage ([[sources/crp-hf-jacc-2021]], rating: high)
 
 ## Connections
+- Part of [[concepts/Cardiac-Rehabilitation]] — the parent overview
 - Related to [[concepts/Cardiopulmonary-Exercise-Testing]] — CPET used for baseline exercise evaluation and prescription in CR
 - Related to [[concepts/CAM-in-Heart-Failure]] — yoga and tai chi as complementary CR modalities
-- Related to [[concepts/HF-COPD-Comorbidity]] — COPD coexistence affects ET tolerance and prescription
+- Related to [[entities/COPD]] — COPD coexistence affects ET tolerance and prescription
 - Related to [[concepts/Iron-Deficiency-in-HF]] — nutritional assessment is a CR component
 - Related to [[concepts/Cardiac-Resynchronization-Therapy]] — CRT and CR may have synergistic effects in HFrEF
 
 ## Sources
 - [[sources/crp-hf-jacc-2021]]
+- [[sources/HF-ESC-2026]]
+- [[sources/CRP-ESC-2026]]

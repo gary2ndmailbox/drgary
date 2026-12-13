@@ -123,13 +123,13 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; Cascade family screening; Catheter ab
 
 ## Key Concepts Mentioned
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] — umbrella framework redefined in this document
-- [[concepts/ARVC-Task-Force-Criteria]] — diagnostic system for ARVC
-- [[concepts/Final-Common-Pathway]] — unifying pathogenetic hypothesis
+- [[concepts/ACM-Diagnostic-Criteria]] — diagnostic system for ARVC
+- [[concepts/Arrhythmogenic-Cardiomyopathy]] — unifying pathogenetic hypothesis
 - [[concepts/Exercise-Restriction-in-ARVC]] — dose-dependent exercise-penetrance relationship
-- [[concepts/Desmosome]] — primary structural pathology in ARVC
+- [[concepts/Arrhythmogenic-Cardiomyopathy]] — primary structural pathology in ARVC
 - [[concepts/Cascade-Family-Screening]] — systematic family evaluation framework
 - [[concepts/Sudden-Cardiac-Death]] — key outcome; ARVC accounts for up to 20% of SCD in young
-- [[concepts/Ion-Channel-Mutations]] — SCN5A overlap with ACM
+- [[concepts/Channelopathies]] — SCN5A overlap with ACM
 - [[concepts/Cardiac-Action-Potential]] — disrupted by desmosomal dysfunction via Nav1.5
 
 ## Key Entities Mentioned

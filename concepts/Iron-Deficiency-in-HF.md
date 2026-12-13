@@ -3,12 +3,16 @@ dg-publish: true
 title: "Iron Deficiency in Heart Failure"
 tags: [iron-deficiency, heart-failure, HFrEF, intravenous-iron, ferric-carboxymaltose]
 last_updated: 2026-05-17
+aliases: ["IV Iron HF", "Ferric Carboxymaltose"]
+summary: "Iron deficiency (ID) in heart failure is defined as ferritin <100 ng/mL (absolute ID) OR ferritin 100–300 ng/mL with transferrin saturation (TSAT) <20% (functional ID)."
 ---
 
 # Iron Deficiency in Heart Failure
 
 ## Definition
-Iron deficiency (ID) in heart failure is defined as ferritin <100 ng/mL (absolute ID) OR ferritin 100–300 ng/mL with transferrin saturation (TSAT) <20% (functional ID). This definition has been used consistently across major trials (CONFIRM-HF, AFFIRM-AHF, HEART-FID) and current guidelines. An emerging view favors TSAT <20% alone as a more clinically predictive criterion (bone marrow-validated studies), and more recent scientific statements highlight that ferritin-based definitions may over-diagnose ID in inflammatory states (ferritin is an acute-phase reactant).
+Iron deficiency (ID) in heart failure is defined as ferritin <100 ng/mL (absolute ID) OR ferritin 100–300 ng/mL with transferrin saturation (TSAT) <20% (functional ID). This definition has been used consistently across major trials (CONFIRM-HF, AFFIRM-AHF, HEART-FID) and the 2021 ESC guideline.
+
+**The 2026 ESC guideline endorses TSAT <20% alone**, on the grounds that the ferritin-based definition does not reliably identify absolute or functional deficiency, admits patients who are probably iron replete, and that ferritin is highly inflammation-sensitive. TSAT <20% is more sensitive and more specific, is associated with higher mortality independently of HF phenotype, and better identifies IV iron responders. The same guideline concedes the awkward consequence: every trial supporting the IV iron recommendation enrolled by the old definition, so the new definition is endorsed without trial evidence. ([[sources/HF-ESC-2026]], rating: very high)
 
 ## Key Concepts
 
@@ -51,6 +55,7 @@ Iron deficiency (ID) in heart failure is defined as ferritin <100 ng/mL (absolut
 - Related to [[concepts/Cardiorenal-Syndrome]] — CKD affects iron metabolism and ferritin interpretation
 
 ## Sources
+- [[sources/HF-ESC-2026]]
 - [[sources/HF-ESC-2021]]
 - [[sources/HF-update-ESC-2023]]
 - [[sources/HF-AHA-2022]]

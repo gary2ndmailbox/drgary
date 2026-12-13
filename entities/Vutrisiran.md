@@ -2,6 +2,7 @@
 dg-publish: true
 title: "Vutrisiran (AMVUTTRA)"
 tags: [RNA-interference, siRNA, attr-cardiomyopathy, amyloidosis, gene-silencing]
+last_updated: 2026-10-15
 ---
 
 # Vutrisiran (AMVUTTRA)

@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Renal Denervation"
 tags: [hypertension, resistant-hypertension, renal-denervation, catheter-based-therapy, sympathetic-nervous-system]
-last_updated: 2026-05-20
+last_updated: 2026-10-15
+aliases: ["RDN"]
+summary: "Renal denervation (RDN) is a catheter-based procedure that ablates the renal sympathetic nerves to reduce blood pressure by suppressing sympathetic outflow to the kidney."
 ---
 
 # Renal Denervation
@@ -131,14 +133,17 @@ Three main RDN systems have been studied ([[sources/rnd-aha-2024]], rating: high
 - **Reinnervation in humans:** Animal models show reinnervation with persistent effect; human durability data limited to registry observational data
 - **Responder identification:** No clinical or biomarker predictor reliably identifies prospective responders
 - **Cost-effectiveness:** Unknown vs generic pharmacotherapy, which is now very low cost
+- **This field is now the reference precedent for every other denervation claim — including pulmonary-artery denervation.** The SYMPLICITY sequence (positive unblinded trials, then a neutral sham-controlled trial in HTN-3) established that **procedural denervation trials cannot be interpreted without a sham control**, and that early unblinded effect sizes are unreliable. **PADN-HF-PH (2026) then repeated the pattern** in group 2 pulmonary hypertension: a positive open-label trial without sham control (clinical worsening HR 0.49, P=0.006) in a condition with no alternative therapy, with a confirmatory sham-controlled trial now running (NCT07214376). The renal-denervation experience is the reason to withhold conclusions from PADN-HF-PH on its own. See [[concepts/Pulmonary-Artery-Denervation]]. ([[sources/padn-hf-ph-nejm-2026]], rating: high)
 
 ## Connections
 - Related to [[entities/Hypertension]] (primary disease entity; RDN as adjunctive treatment)
 - Related to [[concepts/ASCVD-Risk-Assessment]] (resistant hypertension as high CVD risk state)
 - Related to [[concepts/Cuffless-BP-Monitoring]] (BP monitoring approach in RDN candidates)
 - Related to [[sources/HT-AHA-2025]] (2025 AHA hypertension guideline: RDN COR 2b)
+- Related to [[concepts/Pulmonary-Artery-Denervation]] — the same procedural-denervation concept applied to the pulmonary circulation; this page's sham-control history is the standard against which PADN-HF-PH must be read
 
 ## Sources
 - [[sources/ht-esc-2024]]
 - [[sources/HT-AHA-2025]]
 - [[sources/rnd-aha-2024]]
+- [[sources/padn-hf-ph-nejm-2026]]

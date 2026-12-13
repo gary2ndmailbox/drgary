@@ -1,23 +1,28 @@
 ---
 dg-publish: true
 title: "Heart Failure"
-tags: [heart-failure, HFrEF, HFpEF, classification, guideline, decompensated-heart-failure]
-last_updated: 2026-11-25
+tags: [heart-failure, HFrEF, HFpEF, classification, guidelines, decompensated-heart-failure]
+last_updated: 2026-12-09
+aliases: ["HF", "CHF", "Congestive Heart Failure"]
+summary: "Clinical syndrome of congestion or impaired perfusion due to structural/functional cardiac disease; covers ESC 2026 (HFrEF <50% vs HFpEF ≥50%) vs AHA 2022 classification, A–D staging, and cross-EF SGLT2i/MRA pillars."
 ---
 
 # Heart Failure
 
-**Contents.** [[#Details]] · [[#Key Facts]] · [[#Detailed Pages]] · [[#Classification]] · [[#Pathophysiology]] · [[#Diagnosis]] · [[#Advanced heart failure]] · [[#Special populations]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+**Contents.** [[#Details]] · [[#Key Facts]] · [[#Classification]] · [[#Pathophysiology]] · [[#Diagnosis]] · [[#Advanced heart failure]] · [[#Special populations]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
 
-**Detailed pages.** [[entities/HFrEF]] · [[entities/HFpEF]] · [[concepts/HFrEF-Management]] · [[concepts/HFpEF-Management]] · [[concepts/Decompensated-HF-Management]]
+**Detailed pages.**
 
-| Spoke | Role | Covers |
+| Detailed page | Role | Covers |
 |---|---|---|
-| [[entities/HFrEF]] | Phenotype | LVEF <50%, eccentric remodelling, HFimpEF, diagnosis |
-| [[entities/HFpEF]] | Phenotype | LVEF ≥50%, diagnostic scores, ASE algorithm, latent HFpEF |
-| [[concepts/HFrEF-Management]] | Therapy | Four pillars, devices, revascularisation, drugs to avoid |
-| [[concepts/HFpEF-Management]] | Therapy | SGLT2i and MRA, obesity-HFpEF, iron, aetiology-specific therapy |
-| [[concepts/Decompensated-HF-Management]] | Acute care | Four categories, decongestion, in-hospital initiation, six-week window |
+| [[entities/HFrEF]] | Phenotype | LVEF <50% (ESC 2026), eccentric remodeling, HFimpEF, diagnosis |
+| [[entities/HFpEF]] | Phenotype | LVEF ≥50%, H2FPEF/HFA-PEFF scores, ASE algorithm, latent HFpEF |
+| [[concepts/HFrEF-Management]] | Therapy | Four pillars (~73% mortality reduction), devices, sequencing, drugs to avoid |
+| [[concepts/HFpEF-Management]] | Therapy | SGLT2i + MRA (Class I/A), obesity-HFpEF incretins, iron, etiology-specific therapy |
+| [[concepts/Decompensated-HF-Management]] | Acute care | Four ESC 2026 categories, natriuresis-guided decongestion, STRONG-HF 6-week window |
+| [[concepts/Diuretic-Resistance]] | Acute care | Sequential nephron blockade (acetazolamide, thiazides), natriuretic response |
+| [[concepts/Iron-Deficiency-in-HF]] | Comorbidity | Diagnostic cutoffs and IV ferric carboxymaltose/derisomaltose trials |
+| [[concepts/Cardiogenic-Shock]] | Critical care | SCAI staging, MCS selection, CULPRIT-SHOCK, DanGer Shock |
 
 ## Details
 
@@ -31,51 +36,6 @@ Two drugs are foundational across the syndrome: SGLT2 inhibitors and MRAs are Cl
 - **Hospitalisation averages once per year,** and 63% of admissions are for non-cardiovascular causes; AF, BMI, HbA1c and eGFR are the key predictors. ([[sources/HF-ESC-2021]])
 - **SGLT2 inhibitors and MRAs are Class I, Level A across the ejection-fraction spectrum.** The HFpEF MRA recommendation rests on a pooled TOPCAT and FINEARTS-HF analysis rather than a positive spironolactone trial. ([[sources/HF-ESC-2026]], rating: very high; [[sources/finerenone-hfpef-fineartshf-nejm-2024]])
 - **HF is the leading indication for cardiac transplantation in adults,** and advanced HF is defined by therapeutic refractoriness rather than by EF alone. ([[sources/HF-ESC-2021]]; [[sources/HF-AHA-2022]])
-
-## Detailed Pages
-
-### HFrEF
-
-Full detail: [[entities/HFrEF]].
-
-- **Definition and mechanism.** LVEF <50% with symptoms and/or signs; reduced contractility, eccentric dilatation and neurohormonal activation, with aldosterone escape as the basis for MRA benefit.
-- **Scale.** About 60% of outpatient HF; one-year mortality around 20% and five-year mortality 53–67%.
-- **HFimpEF.** An absolute LVEF rise of ≥10% to above 40%; treatment continues indefinitely because 40% relapse within six months of withdrawal.
-- **Electrical substrate.** Ionic remodelling raises arrhythmic risk independently of LVEF, which is why ICD therapy is disease-specific rather than generic.
-
-### HFpEF
-
-Full detail: [[entities/HFpEF]].
-
-- **Definition.** LVEF ≥50%, never previously below 50%, plus structural or functional abnormality and raised natriuretic peptides; diagnosis is probabilistic rather than a single measurement.
-- **Diagnosis.** H2FPEF and HFA-PEFF scores, the ASE 2025 stepwise algorithm, exercise echocardiography and invasive provocation for latent HFpEF.
-- **Mechanism.** Comorbidity-driven microvascular inflammation, fibrosis and cardiomyocyte stiffness, with obesity, atrial myopathy, titin changes, ATTR amyloidosis and TET2 clonal haematopoiesis as distinct contributors.
-- **Therapy.** Two foundational drugs and no mortality benefit; every positive trial improved hospitalisation, symptoms or both.
-
-### HFrEF Management
-
-Full detail: [[concepts/HFrEF-Management]].
-
-- **Four pillars.** SGLT2i, MRA, beta-blocker and ACE-I/ARNI/ARB each Class I, together reducing estimated all-cause mortality by about 73%.
-- **Beyond the pillars.** Sequencing and titration, ivabradine, vericiguat, hydralazine–nitrate, digoxin and iron; drugs to avoid.
-- **Devices and procedures.** ICD, CRT, TEER and revascularisation in ischaemic cardiomyopathy.
-
-### HFpEF Management
-
-Full detail: [[concepts/HFpEF-Management]].
-
-- **Two pillars.** SGLT2i and MRA at Class I/A; beta-blockers are not foundational and are the inverse of the HFrEF recommendation.
-- **Phenotype-specific therapy.** Incretins in obesity-HFpEF, iron and anaemia, and aetiology-specific treatment for ATTR and Fabry disease.
-- **Congestion.** Diuretics for symptom control, with no mortality endpoint behind them.
-
-### Decompensated HF Management
-
-Full detail: [[concepts/Decompensated-HF-Management]].
-
-- **Four categories.** Decompensated left-sided HF, decompensated right-sided HF, acute pulmonary oedema and cardiogenic shock; patients migrate between them.
-- **Decongestion.** Intravenous loop diuretic Class I/A, with response measured by urine sodium ≥70 mEq/L at 2 hours or urine output ≥100 mL/h over the first 6 hours.
-- **Adjuncts and weak recommendations.** Acetazolamide or hydrochlorothiazide IIa/B1, urinary-sodium-guided titration IIb/B1, vasodilators and inotropes IIb/C, routine opiates III/C.
-- **In-hospital initiation.** SGLT2i after stabilisation I/B1 and rapid pre-discharge up-titration with six-week follow-up I/B2; STRONG-HF reduced readmission or death at 180 days from 23.3% to 15.2%.
 
 ## Classification
 
@@ -243,7 +203,7 @@ Diagnose by transferrin saturation <20% or serum ferritin <100 μg/L. Applies to
 - Cardio-oncology — [[concepts/Cardio-Oncology]] and [[concepts/Cancer-Therapy-Related-CV-Toxicity]]
 - Perioperative care — [[concepts/Perioperative-Cardiovascular-Assessment]]
 - Precision medicine — [[concepts/Pharmacogenomics-in-HF]] and [[concepts/Gut-Microbiome-in-HF]]
-- Devices and drugs — [[entities/ICD]], [[entities/CRT]], [[entities/Vericiguat]], [[entities/Sacubitril-Valsartan]] and [[entities/Cardiac-Glycosides]]
+- Devices and drugs — [[entities/ICD]], [[entities/CRT-Devices]], [[entities/Vericiguat]], [[entities/Sacubitril-Valsartan]] and [[entities/Cardiac-Glycosides]]
 - Other syndromes — [[entities/Takotsubo]], [[concepts/CAM-in-Heart-Failure]] and [[concepts/Myocardial-Viability]]
 
 ## Sources

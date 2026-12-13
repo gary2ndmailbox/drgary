@@ -79,6 +79,14 @@ After revascularisation, identify the underlying cause:
 ### Risk Factors for ALI
 Among symptomatic PAD patients: previous lower extremity revascularisation, atrial fibrillation, and lower ABI values are independently associated with increased ALI incidence. [[sources/PVD-AHA-2024]]
 
+### ESC 2024 — timing, fasciotomy and post-reperfusion therapy
+
+- **Urgent assessment by an experienced vascular clinician comes first (I/C)**, then revascularisation, with imaging only where it does not delay treatment. With a neurological deficit, revascularisation is urgent and imaging is recommended to guide it (I/C); without one, timing is case-by-case within hours of imaging. ([[sources/AD-PAD-ESC-2024]], rating: very high)
+- **Analgesia is recommended as soon as possible** (I/C) — pain control is part of the pathway, not an adjunct.
+- **Monitor for compartment syndrome after revascularisation and perform fasciotomy** (I/C). Reperfusion injury, not the initial ischaemia, is what costs the limb in a proportion of cases.
+- **Establish the cause** — thrombosis versus embolisation — because it determines long-term therapy (I/C).
+- **After revascularisation, if not anticoagulated for another reason, DAPT or rivaroxaban 2.5 mg twice daily plus aspirin 100 mg should be considered (IIa/C).** Heparin on confirmation of diagnosis is now only IIb/C, a downgrade from earlier practice.
+
 ## Contradictions / Open Questions
 - **CDT vs surgical thromboembolectomy:** Four RCTs show equivalent limb salvage but higher bleeding with thrombolysis. Several of these RCTs included relatively chronic ischaemia (>2 wk), limiting applicability to acute presentations. No recent large RCT comparing modern pharmacomechanical devices to surgery. [[sources/PVD-AHA-2024]]
 - **Timing of adjunctive culprit lesion revascularisation:** Role of immediate vs staged adjunctive revascularisation after successful CDT is not defined by RCT evidence. [[sources/PVD-AHA-2024]]
@@ -87,7 +95,8 @@ Among symptomatic PAD patients: previous lower extremity revascularisation, atri
 - Related to [[entities/Peripheral-Artery-Disease]]
 - Related to [[concepts/CLTI]]
 - Related to [[entities/Atrial-Fibrillation]] (major embolic source for ALI)
-- Related to [[concepts/Ankle-Brachial-Index]]
+- Related to [[entities/Peripheral-Artery-Disease]]
 
 ## Sources
 - [[sources/PVD-AHA-2024]]
+- [[sources/AD-PAD-ESC-2024]]

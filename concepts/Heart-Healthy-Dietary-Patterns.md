@@ -3,6 +3,8 @@ dg-publish: true
 title: "Heart-Healthy Dietary Patterns"
 tags: [cardiovascular-prevention, dietary-control, nutrition-guidelines, ultraprocessed-foods, primary-prevention]
 last_updated: 2026-05-28
+aliases: ["Mediterranean Diet", "DASH Diet", "Cardiac Diet"]
+summary: "Heart-healthy dietary patterns are overall patterns of food and beverage intake associated with reduced cardiovascular disease morbidity and mortality."
 ---
 
 # Heart-Healthy Dietary Patterns
@@ -136,7 +138,7 @@ Heart-healthy dietary patterns are overall patterns of food and beverage intake 
 - Related to [[concepts/Metabolic-Syndrome]] — comparative dietary pattern evidence for MetS prevention and treatment
 - Related to [[concepts/Hypertension-HMOD]] — sodium, potassium, DASH and MedDiet BP evidence; first-line non-pharmacological management
 - Related to [[concepts/Blood-Pressure-Target-T2DM]] — dietary BP management in T2DM; DASH and MedDiet as adjunctive strategies
-- Related to [[concepts/Dyslipidemia-Management]] — fat quality and LDL-C reduction; plant protein substitution for red meat
+- Related to [[concepts/Dyslipidemia]] — fat quality and LDL-C reduction; plant protein substitution for red meat
 - Related to [[concepts/ASCVD-Risk-Assessment]] — dietary patterns as primary prevention modifiers
 - Related to [[entities/Heart-Failure]] — DASH in HFpEF; sodium management; omega-3 adjunct therapy
 - Related to [[entities/Atrial-Fibrillation]] — alcohol dose-dependent AF risk; fish oil supplement → increased AF risk

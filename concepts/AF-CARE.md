@@ -3,6 +3,8 @@ dg-publish: true
 title: "AF-CARE Framework"
 tags: [atrial-fibrillation, guidelines, management-framework]
 last_updated: 2026-05-30
+aliases: ["ESC AF-CARE", "AF Management Pillars"]
+summary: "AF-CARE is the structured management framework introduced in the 2024 ESC Guidelines for atrial fibrillation, replacing the 2020 ABC (Anticoagulation, Better symptom management, Cardiovascular risk factor..."
 ---
 
 # AF-CARE Framework

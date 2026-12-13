@@ -8,6 +8,8 @@ tags:
   - right-heart-catheterization
   - right-ventricular-remodeling
 last_updated: 2026-10-15
+aliases: ["RV Failure", "RVF", "Right Heart Failure"]
+summary: "Right ventricular (RV) failure is a clinical syndrome of inadequate right ventricular output relative to venous return, arising from abnormalities of preload, afterload, contractility, or lusitropy — or any..."
 ---
 
 # Right Ventricular Failure
@@ -73,6 +75,7 @@ Right ventricular (RV) failure is a clinical syndrome of inadequate right ventri
 - Eccentricity index (AP/SL ratio >1) = RV overload; septal flattening in diastole = volume overload; in systole = pressure overload
 - Dilated IVC without inspiratory collapse = elevated RAP
 - 4D echo: RVEF and volumetric RV–PA coupling surrogate (SV/ESV ratio)
+- **Acute PE uses a different, lower TAPSE threshold.** General assessment takes **≥17 mm as normal**, whereas the 2026 AHA/ACC acute PE guideline (its Table 4) sets **TAPSE <1.6 cm as abnormal** for RV dysfunction in acute PE — leaving **16–17 mm in a gray zone where the two thresholds read as disagreeing**. That guideline specifies cut-offs for RV EDD (**>30 mm**), RV basal EDD (**>42 mm**), RV/LV ratio (**>0.9**), tricuspid systolic velocity (**>2.6 m/sec**) and tissue-Doppler evidence of PH (**pulmonary acceleration time <90 ms** or **RV/atrial gradient >30 mm Hg**), and requires that all eight RV parameters be reported together because **accuracy improves when more than one is abnormal**. Its cut-offs are adapted from ASE right-heart guidance and are therefore general norms rather than PE-validated. Full table on [[entities/Pulmonary-Embolism]]. ([[sources/acute-pe-aha-2026]], rating: very high)
 
 #### Cardiac MRI
 - Reference standard for RV size, RVEF, and mass
@@ -107,14 +110,14 @@ Right ventricular (RV) failure is a clinical syndrome of inadequate right ventri
 #### Disorders of Excessive Afterload
 - **Acute PE:** Prototype of acute, poorly-tolerated afterload surge; McConnell's sign (midwall RV free wall akinesis + apical hypercontractility); CT-PA preferred; see [[entities/Pulmonary-Embolism]]
 - **Acute lung injury + PPV:** Positive pressure ventilation magnifies RV afterload in ALI
-- **Chronic PH Groups 1–5:** See [[concepts/pulmonary-hypertension]] and [[concepts/pulmonary-hypertension]]
+- **Chronic PH Groups 1–5:** See [[concepts/Pulmonary-Hypertension]] and [[concepts/Pulmonary-Hypertension]]
 
 #### Disorders of Contractility
 - **RV MI:** Proximal RCA occlusion; triad: hypotension, elevated JVP, clear lungs; inferior ST changes + right-sided ECG leads; urgent reperfusion ([[sources/rvfailure-nejm-2023]], rating: very high)
 - **Myocarditis:** Usually bilateral; isolated RV myocarditis rare
 - **Post-surgical RV dysfunction:** Common after cardiac surgery and LVAD implantation (altered septal geometry, loss of LV contribution to RV, free wall anchoring effect)
 - **Left heart failure:** Most common cause of RV failure; LHF → chronic preload increase + same myopathic process affects RV; RV involvement worsens prognosis significantly ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **ARVC:** Fibrofatty dysplasia of RV → impaired contractility and RV failure; 2010 Task Force Criteria [[concepts/ARVC-Task-Force-Criteria]]; sarcoidosis can mimic ARVC
+- **ARVC:** Fibrofatty dysplasia of RV → impaired contractility and RV failure; 2010 Task Force Criteria [[concepts/ACM-Diagnostic-Criteria]]; sarcoidosis can mimic ARVC
 - **Systemic sclerosis–PAH:** Unique depressed sarcomere function → worse outcomes than idiopathic PAH
 - **Atrial fibrillation:** Reduces RA emptying fraction and reservoir function → exacerbates RV failure physiology; commonly co-exists ([[sources/rvfailure-nejm-2023]], rating: very high)
 
@@ -165,21 +168,22 @@ Right ventricular (RV) failure is a clinical syndrome of inadequate right ventri
 ## Connections
 - Related to [[concepts/RV-PA-Coupling]]
 - Related to [[concepts/Pulmonary-Hypertension]]
-- Related to [[concepts/pulmonary-hypertension]]
 - Related to [[concepts/PAH-Risk-Stratification]]
 - Related to [[concepts/Right-Heart-Catheterization]]
 - Related to [[concepts/Balloon-Pulmonary-Angioplasty]]
-- Related to [[concepts/ARVC-Task-Force-Criteria]]
+- Related to [[concepts/ACM-Diagnostic-Criteria]]
 - Related to [[concepts/ECLS-in-PH]] — VA-ECMO/PA-LA as bridge to transplant; awake ECMO; RVAD contraindicated in PAH
 - Related to [[concepts/Lung-Transplantation-PAH]] — RV recovery post-transplant; perioperative ECMO strategy
 - Related to [[entities/Pulmonary-Embolism]]
+- Related to [[concepts/Acute-PE-Clinical-Categories]] — PE's A–E categories rest on RV dysfunction assessment; Table 4 cut-offs differ from the general thresholds above
 - Related to [[entities/ARVC]]
 - Related to [[entities/Heart-Failure]]
 - Related to [[entities/HFpEF]]
 
 ## Sources
-- [[sources/rvfailure-nejm-2023]] (very high)
-- [[sources/rv-failure-aha-2026]] (very high)
-- [[sources/papi-ejhf-2020]] (high)
-- [[sources/PHT-RVsupport-WSPH-2019]] (high)
-- [[sources/TRIC-I-HF-NEJM-2026]] — first RCT showing that relieving TR/RV volume overload changes hard outcomes (death/HF hospitalisation HR 0.40 at 3 years)
+- [[sources/rvfailure-nejm-2023]]
+- [[sources/rv-failure-aha-2026]]
+- [[sources/papi-ejhf-2020]]
+- [[sources/PHT-RVsupport-WSPH-2019]]
+- [[sources/TRIC-I-HF-NEJM-2026]]
+- [[sources/acute-pe-aha-2026]]

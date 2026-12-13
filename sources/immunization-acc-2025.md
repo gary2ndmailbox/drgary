@@ -115,15 +115,11 @@ Cardiovascular disease, immunization, vaccination, influenza, pneumococcal, COVI
 
 ## Key Concepts Mentioned
 - [[concepts/Adult-Immunization-CVD]] — core framework of this source; vaccine-specific evidence and recommendations in CVD
-- [[concepts/Influenza-and-MI]] — 6-fold acute MI risk with influenza; IAMI trial
-- [[concepts/Vaccine-Hesitancy-CVD]] — framework for addressing hesitancy in cardiovascular practice
+- Influenza and acute MI — 6-fold acute MI risk with influenza; IAMI trial
+- Vaccine hesitancy in CVD — framework for addressing hesitancy in cardiovascular practice
 
 ## Key Entities Mentioned
-- [[entities/Influenza-Vaccine]] — annual vaccination; Class I Level A in chronic coronary disease
-- [[entities/Pneumococcal-Vaccine]] — PCV20/PCV21 preferred; CVD qualifies for early vaccination
-- [[entities/COVID-19-Vaccine]] — annual updated formulation; mRNA myocarditis risk context
-- [[entities/RSV-Vaccine]] — one-time vaccination; protein subunit GBS risk
-- [[entities/Zoster-Vaccine]] — Shingrix 2-dose regimen; 8-year CV benefit
+- [[concepts/Adult-Immunization-CVD]] — influenza (annual; Class I Level A in chronic coronary disease), pneumococcal (PCV20/PCV21 preferred), COVID-19 (annual updated formulation), RSV (one-time; protein subunit GBS risk) and zoster (Shingrix 2-dose; 8-year CV benefit)
 - [[entities/Heart-Failure]] — vaccination recommendations for HF patients
 - [[entities/Chronic-Coronary-Disease]] — Class I recommendation for influenza + COVID-19 vaccination
 

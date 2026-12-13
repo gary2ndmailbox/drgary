@@ -88,7 +88,7 @@ Asymptomatic aortic stenosis; transcatheter aortic valve replacement (TAVR/TAVI)
 - [[concepts/Structural-Valve-Deterioration]] — long-term valve durability concern
 
 ## Key Entities Mentioned
-- [[entities/Edwards-Lifesciences]] — trial funder and device manufacturer (SAPIEN 3/3 Ultra)
+- Edwards Lifesciences — trial funder and device manufacturer (SAPIEN 3/3 Ultra)
 
 ## Wiki Pages Updated
 - Created `wiki/sources/tavi-earlytavr-nejm-2025.md`

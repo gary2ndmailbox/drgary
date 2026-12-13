@@ -121,7 +121,7 @@ Danon disease, LAMP2B, LAMP2, AAV9, gene therapy, RP-A501, hypertrophic cardiomy
 - [[concepts/Danon-Disease]] — LAMP2 LOF, hypertrophic cardiomyopathy, natural history, WPW, gene therapy
 
 ## Key Entities Mentioned
-- [[entities/Rocket-Pharmaceuticals]] — sponsor of RP-A501 development and trial
+- Rocket Pharmaceuticals — sponsor of RP-A501 development and trial
 
 ## Wiki Pages Updated
 - `wiki/sources/aav9-danon-nejm-2025.md` — created (this file)

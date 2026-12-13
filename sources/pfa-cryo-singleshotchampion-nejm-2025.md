@@ -104,7 +104,7 @@ Pulsed field ablation, cryoballoon ablation, paroxysmal atrial fibrillation, pul
 - Two high-volume Swiss centers with experienced operators — limited generalizability to lower-volume settings
 
 ## Key Concepts Mentioned
-- [[concepts/Pulsed-Field-Ablation]] — primary intervention; first RCT to show superiority of PFA over cryoablation
+- [[concepts/PFA-Atrial-Arrhythmias]] — primary intervention; first RCT to show superiority of PFA over cryoablation
 - [[concepts/Catheter-Ablation-AF]] — clinical context: PVI for paroxysmal AF; blanking period concept challenged
 
 ## Key Entities Mentioned

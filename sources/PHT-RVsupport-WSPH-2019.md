@@ -136,10 +136,9 @@ Pulmonary hypertension, right heart failure, intensive care, extracorporeal memb
 - [[concepts/Pulmonary-Hypertension]] — PAH natural history, treatment context, transplant role
 
 ## Key Entities Mentioned
-- [[entities/Dobutamine]] — inotrope for RV failure; most widely used
-- [[entities/Milrinone]] — PDE3 inhibitor; alternative inotrope
+- [[concepts/Cardiogenic-Shock]] — dobutamine (inotrope for RV failure; most widely used) and milrinone (PDE3 inhibitor; alternative inotrope)
 - [[entities/Levosimendan]] — animal model data more favourable than dobutamine; clinical data lacking in PH-specific setting
-- [[entities/Vasopressin]] — preferred vasopressor; pulmonary vasodilatory properties at low doses
+- [[concepts/Cardiogenic-Shock]] — vasopressin (preferred vasopressor; pulmonary vasodilatory properties at low doses)
 
 ## Wiki Pages Updated
 - `wiki/sources/PHT-RVsupport-WSPH-2019.md` — created

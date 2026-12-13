@@ -86,10 +86,10 @@ Beta-blockers; myocardial infarction; preserved ejection fraction; metoprolol; b
 ## Key Concepts Mentioned
 - [[concepts/Beta-Blocker-Post-MI]] — directly tested; primary evidence source for preserved-EF stratum
 - [[concepts/Antiarrhythmic-Drugs]] — beta-blockers as antiarrhythmic class; role in LVEF <40% HF
-- [[concepts/OMI-NOMI-Paradigm]] — STEMI vs NSTEMI population mix (35.2% STEMI); evolving MI classification
+- [[entities/Acute-Coronary-Syndrome]] — STEMI vs NSTEMI population mix (35.2% STEMI); evolving MI classification
 
 ## Key Entities Mentioned
-- [[entities/SWEDEHEART]] — Swedish registry used for outcome ascertainment and follow-up
+- SWEDEHEART — Swedish registry used for outcome ascertainment and follow-up
 - [[entities/Acute-Coronary-Syndrome]] — index event population; PCI performed in 95.5%
 - [[concepts/Beta-Blockers]] — metoprolol (beta-1 selective); first choice in the trial
 - [[concepts/Beta-Blockers]] — bisoprolol (beta-1 selective); alternative in the trial

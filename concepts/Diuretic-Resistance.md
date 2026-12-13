@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Diuretic Resistance"
 tags: [diuretic-resistance, heart-failure, kidney-dysfunction, cardiorenal-syndrome]
-last_updated: 2026-05-14
+last_updated: 2026-11-20
+aliases: ["Loop Diuretic Resistance", "Sequential Nephron Blockade"]
+summary: "Diuretic resistance is defined as the attenuation of the maximal diuretic effect that ultimately limits sodium and chloride excretion despite increasing doses of loop diuretics."
 ---
 
 # Diuretic Resistance
@@ -43,6 +45,19 @@ Diuretic resistance is defined as the attenuation of the maximal diuretic effect
 - **Key exclusion:** SGLT2 inhibitors were excluded (both act proximally; no combination data exist). Results apply to patients with established chronic loop diuretic therapy — not de novo HF.
 - First large RCT to demonstrate that proximal tubular blockade enhances decongestion in ADHF. Supports natriuresis (not just urine output) as a clinically meaningful diuretic response metric.
 
+### Natriuresis-Guided Diuretic Therapy — PUSH-AHF
+
+The only randomized test of whether measuring natriuresis and acting on it changes decongestion. ([[sources/push-ahf-natmed-2023]], rating: high)
+
+- **The protocol:** 310 patients with acute heart failure requiring intravenous loop diuretics, randomized to **spot urinary sodium measured at 2, 6, 12, 18, 24 and 36 hours** with escalation when **urinary sodium <70 mmol/L and/or diuresis <150 mL/h** in a still-congested patient, versus standard care. Baseline dose was set from eGFR and the outpatient dose; escalation ran from an additional bolus (double, maximum 5 mg bumetanide) → **hydrochlorothiazide 25 mg** → **acetazolamide or an SGLT2 inhibitor** → ultrafiltration
+- **The first primary endpoint was met:** 24-hour natriuresis **409 ± 178 vs 345 ± 202 mmol** (difference **63 mmol, 95% CI 18–109; P = 0.0061**); 48-hour natriuresis 653 vs 575 mmol (difference 78, 10–145; P = 0.0241)
+- **The second primary endpoint was not:** death or heart-failure rehospitalisation at 180 days **31% vs 31%** (HR **0.92, 0.62–1.38; P = 0.6980**). The trial was powered to detect only a hazard ratio of 0.49 and the observed event rate was lower than the 38% assumed
+- **Diuresis rose in parallel** — 24-hour output 3,900 vs 3,330 ml (difference 534 ml, 160–908; P = 0.0053), 48-hour 6,655 vs 5,915 ml (P = 0.0140) — but **weight loss did not differ at any time point** (24 h median −1.2 vs −0.4 kg; P = 0.1103), which is the surrogate the trial was designed to replace
+- **It cost roughly double the diuretic and caused no renal harm.** Cumulative in-hospital dose was **26 mg vs 15 mg bumetanide** (P < 0.0001); doubling of creatinine at 48 hours occurred in 1% vs 1%, true worsening renal function 1% vs 1%, worsening heart failure 6% vs 9%. Hypokalaemia was numerically more frequent (23% vs 15%; P = 0.0849)
+- **The effect ended when the protocol ended:** at 72 hours natriuresis was no longer significantly different (832 vs 746 mmol; P = 0.0706), consistent with the algorithm stopping at 36 hours
+- **Most of the escalation was driven by the sodium threshold rather than diuresis** — 128 of 150 (85%) had treatment intensified in the first 36 hours, and response was most often inadequate at **12 hours, when 58% were below target**
+- **The interpretation the authors offer:** individualising escalation to those measured as under-responding achieves the decongestion of a high-dose strategy without the transient renal deterioration DOSE produced when high doses were given to everyone
+
 ### RAAS Activation and Diuretics ([[sources/cardiorenal-aha-2019]], rating: very high)
 - Follow-up analysis of DOSE-AHF and CARRESS-HF: high-dose loop diuretic therapy did NOT result in greater RAAS activation than low-dose therapy
 - Ultrafiltration, paradoxically, caused greater plasma renin activity increase than stepwise pharmacological care
@@ -55,6 +70,8 @@ Diuretic resistance is defined as the attenuation of the maximal diuretic effect
 - Whether diuretics promote renal injury in severe baseline CKD (stage 4–5) remains uncertain ([[sources/cardiorenal-aha-2019]], rating: very high)
 - Hypochloremia as a therapeutic target in diuretic resistance has not been prospectively validated
 - **Acetazolamide improves decongestion but not hard outcomes:** ADVOR demonstrated a significant improvement in decongestion (RR 1.46) and shorter hospital stay, but the composite of death or HF rehospitalization at 3 months was not significantly reduced (HR 1.07; 29.7% vs 27.8%). The trial was likely underpowered for hard outcomes (n=519; 3-month follow-up). Whether faster/more complete decongestion translates into mortality or readmission benefit requires a larger, longer trial. This creates a tension: decongestion is a Class I goal in guidelines, and residual congestion predicts poor outcomes — but it remains unproven that pharmacologically accelerating decongestion via acetazolamide improves hard outcomes beyond what standard loop diuretics achieve. ([[sources/acetazolamide-acutehf-nejm-2022]], rating: high)
+- **Natriuresis-guided therapy improves the surrogate and not the outcome — and the trial could not have shown otherwise.** PUSH-AHF raised 24-hour natriuresis by 63 mmol and 24-hour diuresis by 534 ml with no difference in death or rehospitalisation at 180 days (HR 0.92; 31% vs 31%). It was powered for a hazard ratio of 0.49 in a population with a lower event rate than assumed, so the negative result is uninformative about a true effect of realistic size — but it means the guideline recommendation (Class IIb) rests entirely on a surrogate that has never been shown to be a valid treatment target. The weight-loss data sharpen the point: the intervention moved sodium and water without moving weight, and neither moved outcomes. ([[sources/push-ahf-natmed-2023]], rating: high; [[sources/acetazolamide-acutehf-nejm-2022]], rating: high)
+- **A 36-hour protocol cannot test a 180-day endpoint.** The natriuresis advantage had disappeared by 72 hours because the algorithm stopped at 36. Whether sustained natriuresis-guided therapy until euvolemia would affect rehospitalisation is untested — the authors say so themselves, and a combined analysis with ESCALATE (NCT04481919) is planned. ([[sources/push-ahf-natmed-2023]], rating: high)
 - **Acetazolamide + SGLT2i combination is untested:** SGLT2i were excluded from ADVOR. Both agents act on the proximal tubule but via different mechanisms (NHE3 vs SGLT2; 60% vs 5% of proximal Na⁺ load). Whether combining them provides additive decongestion benefit or excess risk (metabolic acidosis, volume depletion) is unknown. This is clinically relevant given SGLT2i are now Class I for HFrEF/HFpEF. ([[sources/acetazolamide-acutehf-nejm-2022]], rating: high)
 
 ## Connections
@@ -62,7 +79,9 @@ Diuretic resistance is defined as the attenuation of the maximal diuretic effect
 - Related to [[entities/Heart-Failure]]
 - Related to [[entities/HFpEF]]
 - Related to [[sources/acetazolamide-acutehf-nejm-2022]] — ADVOR RCT; first large trial of proximal tubular blockade in ADHF
+- Related to [[concepts/Decompensated-HF-Management]] — where the natriuresis-guided recommendation now carries its trial data
 
 ## Sources
 - [[sources/cardiorenal-aha-2019]]
 - [[sources/acetazolamide-acutehf-nejm-2022]]
+- [[sources/push-ahf-natmed-2023]]

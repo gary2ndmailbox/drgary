@@ -5,7 +5,7 @@ date_ingested: 2026-04-11
 source_type: review article
 Citation: "Shen H, Dong S-Y, Ren M-S and Wang R (2022) Ventricular arrhythmia and sudden cardiac death in hypertrophic cardiomyopathy: From bench to bedside. Front. Cardiovasc. Med. 9:949294."
 DOI: "https://doi.org/10.3389/fcvm.2022.949294"
-tags: [hypertrophic-cardiomyopathy, sudden-cardiac-death, ventricular-arrhythmia, calcium-homeostasis, ion-channel-remodeling]
+tags: [hypertrophic-cardiomyopathy, sudden-cardiac-death, ventricular-arrhythmias, calcium-homeostasis, ion-channel-remodeling]
 rating: high
 raw_path: raw/HCM-VA-FCVMed-2022.md
 ---

@@ -16,6 +16,8 @@ Modifier genes are genetic factors capable of modifying — in either direction 
 - Modifier genes may be intragenic (coding or noncoding variants within the same gene as the primary mutation), involve ion channel subunit or regulatory proteins, modulate autonomic tone and adrenergic responsiveness, or lie in intergenic genomic regions. ([[sources/modifier-genes-scd-ehj-2018]], rating: high)
 - Rare variants (ultra-rare <1/20,000 to uncommon) have larger individual effect sizes; common variants (>1% allele frequency) have smaller per-variant effects but are more tractable for GWAS-based discovery. Genetic modifiers can exist at any population frequency. ([[sources/modifier-genes-scd-ehj-2018]])
 - LQTS is the model disorder for modifier gene research: well-defined phenotype (QT interval + hard cardiac endpoints), prevalence ~1/2,000, and availability of large founder populations carrying identical primary mutations. ([[sources/modifier-genes-scd-ehj-2018]])
+- **The founder-mutation phenotype proves modifiers exist.** In the South African KCNQ1-A341V population, carriers of the same variant show a QTc distribution extending into the normal male range (<440 ms). If the mutation alone determined repolarisation, the values would cluster uniformly above the threshold; the spread is direct evidence for additional genetic and non-genetic modifiers. ([[sources/inherited-arrhythmias-nrdp-2020]], rating: very high)
+- **Modifiers are both genetic and non-genetic.** Age, sex and possibly tissue features such as fibrosis modify expression, and the net effect of the mutation plus all modifiers determines the ECG defect and arrhythmic risk. ([[sources/inherited-arrhythmias-nrdp-2020]])
 
 ### Intragenic Modifiers
 - **KCNH2-K897T:** Common coding variant on the allele opposite to a primary KCNH2 LOF mutation converted asymptomatic latent LQTS to symptomatic disease with cardiac arrest; co-expression in vitro demonstrated markedly reduced IKr. Also aggravates LQT1: in Finnish KCNQ1-G589D carriers, K897T associated with longer QTc during maximal exercise. Subsequently associated with life-threatening arrhythmias post-AMI — modifier effects generalise across disease contexts. ([[sources/modifier-genes-scd-ehj-2018]])
@@ -63,4 +65,5 @@ Modifier genes are genetic factors capable of modifying — in either direction 
 - Related to [[sources/modifier-genes-scd-ehj-2018]]
 
 ## Sources
+- [[sources/inherited-arrhythmias-nrdp-2020]]
 - [[sources/modifier-genes-scd-ehj-2018]]

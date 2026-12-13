@@ -110,7 +110,7 @@ LDL cholesterol targeting, secondary prevention, atherosclerotic cardiovascular 
 - **PCSK9i use minimal** (2.3% intensive vs 0.9% conventional at 3 years) — does not reflect current practice in high-resource settings where PCSK9i are more widely accessible
 
 ## Key Concepts Mentioned
-- [[concepts/Dyslipidemia-Management]] — direct evidence for <55 vs <70 mg/dL target comparison in secondary prevention; first RCT validating the stricter guideline target
+- [[concepts/Dyslipidemia]] — direct evidence for <55 vs <70 mg/dL target comparison in secondary prevention; first RCT validating the stricter guideline target
 - [[concepts/ASCVD-Risk-Assessment]] — secondary prevention population; ASCVD definition used for enrolment
 
 ## Key Entities Mentioned
@@ -119,6 +119,6 @@ LDL cholesterol targeting, secondary prevention, atherosclerotic cardiovascular 
 
 ## Wiki Pages Updated
 - `wiki/sources/intensive-ldl-ezpave-nejm-2026.md` — created
-- `wiki/concepts/Dyslipidemia-Management.md` — Ez-PAVE RCT evidence added; contradiction added; source added; source_count 4→5
+- `wiki/concepts/Dyslipidemia.md` — Ez-PAVE RCT evidence added; contradiction added; source added; source_count 4→5
 - `wiki/sourceindex.md` — new entry added
-- `wiki/wikiindex.md` — Dyslipidemia-Management concept entry updated
+- `wiki/wikiindex.md` — Dyslipidemia concept entry updated

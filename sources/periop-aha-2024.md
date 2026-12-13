@@ -5,7 +5,7 @@ date_ingested: 2026-04-22
 source_type: guideline
 Citation: "Thompson A, Fleischmann KE, Smilowitz NR, et al. 2024 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM guideline for perioperative cardiovascular management for noncardiac surgery. Circulation. 2024;150:e351–e442."
 DOI: "https://doi.org/10.1161/CIR.0000000000001285"
-tags: [perioperative-medicine, noncardiac-surgery, cardiovascular-risk, guideline, anticoagulation]
+tags: [perioperative-medicine, noncardiac-surgery, cardiovascular-risk, guidelines, anticoagulation]
 rating: very high
 raw_path: raw/Periop-AHA-2024.md
 ---
@@ -320,7 +320,7 @@ AHA Scientific Statements · anesthetics · biomarkers · cardiac · preoperativ
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — perioperative AF management; new-onset POAF stroke risk
 - [[entities/Heart-Failure]] — HF perioperative risk; SGLT2i discontinuation; GDMT continuation
-- [[concepts/pulmonary-hypertension]] — perioperative PH management; continue PAH therapies
+- [[concepts/Pulmonary-Hypertension]] — perioperative PH management; continue PAH therapies
 - [[entities/HCM]] — avoid LVOT aggravating factors; vasopressors preferred over inotropes
 - [[entities/Chronic-Coronary-Disease]] — perioperative revascularisation thresholds
 

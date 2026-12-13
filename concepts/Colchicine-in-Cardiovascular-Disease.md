@@ -74,7 +74,7 @@ Colchicine is an ancient anti-inflammatory alkaloid that inhibits neutrophil act
 - **Canakinumab vs colchicine:** CANTOS (canakinumab IL-1β inhibitor) showed 15% RRR in ischemic events post-MI but excess fatal infections. Methotrexate showed no MACE benefit. ARTEMIS (ziltivekimab, 10,000 patients) is ongoing and targets a different inflammatory pathway. Divergent results across anti-inflammatory strategies highlight that the inflammatory hypothesis for MACE reduction has not been uniformly validated.
 
 ## Connections
-- Related to [[concepts/Inflammation-in-Atherosclerosis]] — biological rationale for anti-inflammatory therapy
+- Related to [[concepts/Atherosclerosis-Pathophysiology|Inflammation in Atherosclerosis]] — biological rationale for anti-inflammatory therapy
 - Related to [[concepts/Clonal-Hematopoiesis]] — colchicine explored as TET2-CH targeted therapy
 - Related to [[entities/Acute-Coronary-Syndrome]] — post-MI colchicine use; CLEAR, COLCOT
 - Related to [[entities/Chronic-Coronary-Disease]] — stable ASCVD colchicine use; LoDoCo2
@@ -82,6 +82,6 @@ Colchicine is an ancient anti-inflammatory alkaloid that inhibits neutrophil act
 - Related to [[entities/Atrial-Cardiomyopathy]] — colchicine used for pericarditis management post-MI
 
 ## Sources
-- [[sources/colchicine-ami-clear-nejm-2025]] — CLEAR trial (NEJM 2025): largest AMI colchicine RCT; null result
-- [[sources/ACS-AHA-2025]] — ACS 2025 guideline: COR IIb for colchicine post-ACS (COLCOT evidence)
-- [[sources/CCS-AHA-2023]] — CCD 2023 guideline: COR 2b for colchicine in stable ASCVD; LoDoCo2, CONVINCE data
+- [[sources/colchicine-ami-clear-nejm-2025]]
+- [[sources/ACS-AHA-2025]]
+- [[sources/CCS-AHA-2023]]

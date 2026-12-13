@@ -2,6 +2,8 @@
 dg-publish: true
 title: "Sotatercept"
 tags: [sotatercept, pulmonary-arterial-hypertension, activin-signaling, TGF-beta-superfamily, biologic-therapy]
+last_updated: 2026-10-25
+aliases: ["Winrevair"]
 ---
 
 # Sotatercept
@@ -88,7 +90,8 @@ Sotatercept (brand name: Winrevair) is a first-in-class activin signaling inhibi
 - **Simplified French risk score failed (HYPERION secondary endpoint):** Despite significant multicomponent improvement and REVEAL Lite 2 ≤5 being achieved, the simplified French risk score (requiring 6MWD >440m) was not significantly different — likely because HYPERION's older, more comorbid population had lower walking capacity at baseline, creating a ceiling effect on achieving the 440m threshold. This suggests risk tools with fixed 6MWD thresholds may underperform in older PAH cohorts ([[sources/sotatercept-hyperion-nejm-2025]], rating: very high)
 
 ## Connections
-- Related to [[concepts/pulmonary-hypertension]] — PAH treatment; mechanism complementary to vasodilators; ZENITH and STELLAR within PAH treatment algorithm
+- Related to [[concepts/Pulmonary-Hypertension]] — PAH overview; mechanism complementary to vasodilators
+- Related to [[concepts/PAH-Treatment]] — sotatercept's place in the Group 1 treatment sequence and its unresolved first-line role
 - Related to [[concepts/PAH-Risk-Stratification]] — REVEAL Lite 2 ≥9 as high-risk threshold; sotatercept as the evidence-based treatment for this tier
 - Related to [[concepts/RV-PA-Coupling]] — RV function improvement with sotatercept; cardiac output dissociation
 

@@ -108,7 +108,7 @@ Cardiac output, thermodilution, indicator dilution, pulmonary artery catheter, t
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Output-Measurement]] — comprehensive review of all indicator-dilution CO methods
-- [[concepts/Invasive-Hemodynamic-Monitoring-CS]] — PAC-guided monitoring; CO measurement limitations in CS
+- [[concepts/Cardiogenic-Shock]] — PAC-guided monitoring; CO measurement limitations in CS
 - [[concepts/Right-Heart-Catheterization]] — thermodilution CO technique; sources of error in PAC-based CO
 
 ## Key Entities Mentioned

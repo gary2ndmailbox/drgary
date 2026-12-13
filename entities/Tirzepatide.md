@@ -2,7 +2,8 @@
 dg-publish: true
 title: "Tirzepatide"
 tags: [GLP-1-receptor-agonist, GIP-receptor-agonist, obesity, heart-failure-preserved-ejection-fraction, weight-management]
-last_updated: 2026-05-25
+last_updated: 2026-11-16
+aliases: ["Mounjaro", "Zepbound"]
 ---
 
 # Tirzepatide
@@ -71,6 +72,17 @@ Tirzepatide is a long-acting dual agonist of glucose-dependent insulinotropic po
 | Hard HF composite | **HR 0.62 (P=0.026)** | Exploratory (HR 0.08; 13 events only) |
 | Baseline NT-proBNP | <200 pg/mL median | Higher (~2×) |
 
+### 2026 ACC HFpEF Expert Consensus Pathway
+
+- The 2026 ACC HFpEF ECDP recommends semaglutide or tirzepatide for symptomatic HFpEF with BMI ≥30 to improve health status and exercise function and potentially reduce worsening HF events, alongside exercise and nutritional support to preserve muscle mass. ([[sources/HFpEF-ACC-JACC-2026]], rating: very high)
+- The recommendation is limited to BMI ≥30; the document does not extend incretin therapy to HFpEF patients with lower BMI, and it flags sarcopenic obesity as an emerging concern.
+- Tirzepatide's position rests on SUMMIT's coprimary composite (HR 0.62), but the ECDP acknowledges that the number of HF events was small and that the mortality signal remains unconvincing.
+
+### Retatrutide — The Triple Agonist Comparator
+
+- Retatrutide adds glucagon receptor agonism to GIP and GLP-1 agonism and produced mean weight reductions of 17.6–25.0% at 80 weeks in TRIUMPH-1, exceeding tirzepatide's phase 3 weight loss. ([[sources/Retatrutide-Obesity-NEJM-2026]], rating: very high)
+- Retatrutide has not been tested in HFpEF, and TRIUMPH-1 was not powered for cardiovascular outcomes; the comparison with tirzepatide is therefore indirect and based on weight and cardiometabolic endpoints rather than HF events. See [[entities/Retatrutide]].
+
 ### Ongoing CVOT Trials (ACC 2025 CCG)
 - **SURPASS-CVOT (NCT04255433):** Tirzepatide up to 15 mg vs dulaglutide 1.5 mg in T2DM + CVD (BMI ≥25 kg/m²); n=13,299 enrolled; primary endpoint: MACE (CV death/MI/stroke); estimated completion 2025; head-to-head GLP-1 RA comparison ([[sources/weight-mx-acc-2025]], rating: very high)
 - **SURMOUNT-MMO (NCT05556512):** Tirzepatide 15 mg vs placebo in CVD or high CV risk + BMI ≥27 kg/m² (without T2DM requirement); n=15,374 enrolled; estimated completion 2027; will establish tirzepatide MACE data comparable to SELECT for semaglutide ([[sources/weight-mx-acc-2025]], rating: very high)
@@ -91,8 +103,11 @@ Tirzepatide is a long-acting dual agonist of glucose-dependent insulinotropic po
 - Related to [[concepts/Visceral-Adiposity]] — epicardial fat reduction; GIP receptor expression in epicardial adipocytes
 - Related to [[concepts/Obesity-Paradox]] — SUMMIT extends refutation to hard cardiovascular outcomes
 - Related to [[entities/MASLD]] — SYNERGY-NASH phase 2b: MASH resolution 56–62%; fibrosis reduction 51–55%
+- Related to [[entities/Retatrutide]] — the triple agonist with greater weight loss but no HFpEF outcome data
 
 ## Sources
 - [[sources/tirzepatide-hfpef-summit-nejm-2025]]
 - [[sources/masld-nejm-2025]]
 - [[sources/weight-mx-acc-2025]]
+- [[sources/HFpEF-ACC-JACC-2026]]
+- [[sources/Retatrutide-Obesity-NEJM-2026]]

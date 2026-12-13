@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Fractional Flow Reserve (FFR)"
 tags: [fractional-flow-reserve, coronary-physiology, coronary-artery-disease, pci-guidance, acute-coronary-syndrome]
-last_updated: 2026-10-15
+last_updated: 2026-10-17
+aliases: ["FFR"]
+summary: "Fractional flow reserve (FFR) is a pressure wire-based physiologic index measuring the ratio of maximum achievable coronary flow distal to a stenosis to the theoretical maximum without the stenosis..."
 ---
 
 # Fractional Flow Reserve (FFR)
@@ -63,6 +65,13 @@ Fractional flow reserve (FFR) is a pressure wire-based physiologic index measuri
 - The higher lesion detection rate with vFFR reflects its reliance on assumed geometric flow rather than actual measured hyperemic flow — angiography-based tools do not account for microvascular resistance, demand, or patient-specific hyperemia responses
 - See [[concepts/Angiography-Based-Coronary-Physiology]] for full detail including FAVOR III Europe vs FAST III comparison
 
+### FFRangio vs Pressure-Wire Physiology — ALL-RISE Trial
+- **Design:** 1,930 patients with intermediate stenoses (50–90%), 59 international sites, 1:1 **FFRangio** (angiography-derived FFR, no wire or hyperaemic agent) versus pressure-wire assessment (FFR or a non-hyperaemic pressure ratio); 1-year follow-up; 3.5 percentage-point noninferiority margin ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **Primary endpoint (death/MI/unplanned clinically indicated revascularization at 1 year): 6.9% vs 7.1%; HR 0.98 (95% CI 0.70–1.39); difference −0.2 percentage points; upper one-sided 97.5% CI 2.1 points; P<0.001 for noninferiority** ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- FFRangio classified **43.0% vs 37.0%** of lesions as significant and led to **more PCI (44.3% vs 35.4% of lesions; OR 1.45)** with equivalent outcomes — the same direction as vFFR in FAST III ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- Assessment was faster (6 vs 8 min), with shorter procedural time (39 vs 42 min), less fluoroscopy (9 vs 12 min) and less contrast (100 vs 105 mL) ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- Unlike QFR in FAVOR III Europe, FFRangio met noninferiority; the trial cannot establish *why* one angiography-derived index succeeds where another fails ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+
 ### Guideline Positions — FFR in ACS
 - **ESC 2023 ACS Guidelines:** Angiographic severity is the primary basis for nonculprit PCI in STEMI; functional invasive evaluation "may be considered" — not mandated; functional evaluation recommended for nonculprit lesions in NSTEMI
 - **AHA/ACC 2025 ACS Guidelines:** FFR "may be useful" to guide nonculprit PCI for intermediate stenoses in STEMI (Class IIa); complete revascularization remains Class I recommendation (without mandating FFR)
@@ -74,11 +83,14 @@ Fractional flow reserve (FFR) is a pressure wire-based physiologic index measuri
 - **FIRE trial contradiction (NEJM 2023):** Physiology-guided complete revascularization in elderly STEMI/NSTEMI (≥75yr) showed 36% lower CV death/MI at 1 year — directly contradicts FULL REVASC's neutral result at 4.8 years. Key differences: older/sicker FIRE population, multiple physiology tools (not FFR alone), shorter follow-up, and different composite endpoint dynamics
 - **Optimal FFR threshold in ACS:** The ≤0.80 cutoff was established in stable CAD; whether a lower threshold (e.g., ≤0.75) would improve specificity in the ACS setting and avoid the vulnerable-plaque problem remains unexplored
 - **vFFR detects more lesions than FFR (FAST III):** vFFR classified 40.9% vs 31.3% of lesions as functionally significant, driving a 9 pp higher revascularization rate (45% vs 36%) with equivalent outcomes. Whether this indicates vFFR better identifies prognostically relevant lesions, or systematically over-detects, adding stents without benefit, is unresolved — prespecified cost-effectiveness analysis pending ([[sources/vffr-fastiii-nejm-2026]], rating: very high)
+- **FFRangio repeats the pattern (ALL-RISE):** a higher significant-lesion rate (43.0% vs 37.0%) and more PCI (44.3% vs 35.4% of lesions) with identical 1-year outcomes. Two independent angiography-derived indices now show the same "more lesions, same outcomes" behaviour, which may be a class effect of geometry-based flow modelling rather than a defect of one product — but whether the extra stents help or harm beyond 1 year is untested ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **Which angiography-derived index to use is unresolved:** QFR failed noninferiority (FAVOR III Europe), while vFFR (FAST III) and FFRangio (ALL-RISE) succeeded. No trial compares them head to head, and the explanations offered — computational method, operator dependence, image quality — are hypotheses rather than demonstrated mechanisms ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
 
 ## Connections
-- Related to [[concepts/Angiography-Based-Coronary-Physiology]] — wire-free alternative; vFFR noninferior to FFR (FAST III, NEJM 2026)
+- Related to [[concepts/Angiography-Based-Coronary-Physiology]] — wire-free alternatives; vFFR (FAST III) and FFRangio (ALL-RISE) noninferior to FFR, QFR (FAVOR III Europe) not
+- Related to [[concepts/Complete-Revascularization]] — FFR-guided nonculprit lesion selection in MI
 - Related to [[concepts/Instantaneous-Wave-Free-Ratio]] — resting pressure-wire alternative to FFR
-- Related to [[concepts/Multivessel-PCI-STEMI-Timing]] — FFR vs angiography guidance in STEMI nonculprit decisions
+- Related to [[concepts/Complete-Revascularization]] — FFR vs angiography guidance in STEMI nonculprit decisions
 - Related to [[concepts/PCI-Before-TAVI]] — FFR threshold used in NOTION-3 trial
 - Related to [[concepts/Myocardial-Viability]] — physiologic vs imaging approaches to assessing myocardial significance
 
@@ -86,4 +98,6 @@ Fractional flow reserve (FFR) is a pressure wire-based physiologic index measuri
 - [[sources/ffrpci-mi-fullrevasc-nejm-2024]]
 - [[sources/PCI-TAVI-NOTION3-NEJM-2024]]
 - [[sources/vffr-fastiii-nejm-2026]]
-- [[sources/AIR-STEMI-NEJM-2026]] — first outcome RCT of angiography-derived physiology for nonculprit lesion selection and PCI planning in STEMI
+- [[sources/AIR-STEMI-NEJM-2026]]
+- [[sources/ffrangio-allrise-nejm-2026]]
+- [[sources/CompletePCI-Elderly-FIRE-NEJM-2023]]

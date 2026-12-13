@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Adverse Pregnancy Outcomes"
 tags: [adverse-pregnancy-outcomes, maternal-health, prepregnancy-cardiovascular-health, hypertensive-disorders-of-pregnancy, gestational-diabetes]
-last_updated: 2026-04-28
+last_updated: 2026-12-13
+aliases: ["APO", "APOs", "Prepregnancy Cardiovascular Health", "Preconception CVH"]
+summary: "Four major pregnancy complications (HDP, preterm birth, SGA, GDM) affecting ~1 in 5 US births; rooted in unfavorable prepregnancy Life's Essential 8 CVH and serving as lifelong maternal and offspring CVD risk enhancers."
 ---
 
 # Adverse Pregnancy Outcomes
@@ -10,7 +12,7 @@ last_updated: 2026-04-28
 ## Definition
 Adverse pregnancy outcomes (APOs) is a composite term encompassing four major pregnancy complications — hypertensive disorders of pregnancy (HDP: gestational hypertension and preeclampsia), preterm birth (<37 weeks), small-for-gestational-age (SGA) birth, and gestational diabetes mellitus (GDM) — that are associated with significant maternal morbidity and mortality, and with increased long-term cardiovascular risk in both the birthing individual and offspring. Approximately 1 in 5 births in the United States is complicated by at least one APO.
 
-## Key Facts
+## Key Concepts
 
 ### Epidemiology
 - ~1 in 5 births in the US is complicated by an APO; rates have increased significantly over the past decade, with HDP rates nearly doubling [[sources/prepregnancy-aha-2023]] (rating: high)
@@ -69,11 +71,11 @@ Adverse pregnancy outcomes (APOs) is a composite term encompassing four major pr
 - Prepregnancy BMI more strongly associated with offspring CVD risk factors in adolescence than gestational weight gain
 - Children of mothers who had prepregnancy lifestyle intervention had better LV structure/function at 6 years (small study, conflicting evidence)
 
-### Prevention Strategies
-- Prepregnancy CVH optimization is the primary evidence-supported preventive strategy
-- Treating pregestational hypertension from early pregnancy reduces HDP/preterm birth/SGA (CHAP trial)
-- No large RCTs yet demonstrate that comprehensive prepregnancy CVH interventions reduce APO rates
-- Postpartum transitional care clinics and lifestyle programs after APOs show promise for subsequent pregnancy risk reduction but are unevaluated for hard outcomes
+### Prepregnancy Cardiovascular Health and Multilevel Prevention
+- **Prepregnancy CVH baseline (AHA Life's Essential 8):** <1% of reproductive-age adults meet all ideal metrics (mean women's LE8 score 68.1/100; <50% favorable on abbreviated 4-factor metrics), and prepregnancy CVH declined across all demographic groups from 2011–2019. Because ~50% of pregnancies are unintended, individual preconception clinics alone cannot reach the at-risk population. ([[sources/prepregnancy-aha-2023]], rating: high)
+- **Periconceptional biology:** Maternal obesity enriches follicular fluid/oocyte lipids (ER stress, ROS, mitochondrial injury) during oocyte maturation and implantation, programming abnormal spiral artery remodeling long before clinical APOs appear.
+- **Evidence and trade-offs:** Treating mild chronic hypertension from early pregnancy reduces HDP, preterm birth, and SGA (**CHAP trial**); pre-pregnancy bariatric surgery lowers GDM (OR 0.21) and HDP (OR 0.38) but increases SGA (OR 2.18); hydrophilic statins (pravastatin) remain investigational; no large RCT yet tests comprehensive prepregnancy CVH programs (PICOTS pragmatic trial proposed).
+- **Multilevel strategy:** Pair individual lifestyle/weight/BP care and fourth-trimester transitional clinics with community health workers (*promotoras*), digital tools, and policy access to continuous insurance and preconception care. ([[sources/prepregnancy-aha-2023]], rating: high)
 
 ## Contradictions / Open Questions
 - **Causal vs. epiphenomenon**: whether APOs are on the causal pathway CVH → APO → CVD or are epiphenomena of shared underlying risk remains unresolved; this distinction matters for intervention design [[sources/prepregnancy-aha-2023]] (rating: high)
@@ -81,8 +83,7 @@ Adverse pregnancy outcomes (APOs) is a composite term encompassing four major pr
 - **SGA paradox**: bariatric surgery dramatically reduces HDP/GDM but increases SGA — suggesting competing mechanisms of benefit/harm in the same intervention
 
 ## Connections
-- Related to [[concepts/Prepregnancy-Cardiovascular-Health]] — poor prepregnancy CVH is the primary modifiable risk factor
-- Related to [[concepts/Lifes-Essential-8]] — CVH metrics that predict APO risk
+- Related to [[concepts/Lifes-Essential-8]] — measurement framework applied to prepregnancy CVH and APO risk
 - Related to [[concepts/Hypertensive-Disorders-of-Pregnancy]] — HDP is the APO most strongly linked to long-term CVD
 - Related to [[concepts/Preeclampsia]] — the most severe HDP subtype driving long-term maternal CVD risk
 - Related to [[entities/Maternal-Health-Disparities]] — APO rates disproportionately high in non-Hispanic Black women

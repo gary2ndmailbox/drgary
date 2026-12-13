@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Beta-Blockers"
 tags: [beta-blockers, heart-failure, myocardial-infarction, COPD, antiarrhythmic-drugs]
-last_updated: 2026-10-15
+last_updated: 2026-11-26
 ---
 
 # Beta-Blockers
@@ -26,6 +26,7 @@ Beta-adrenergic receptor antagonists competitively block catecholamine binding a
 - **Rate control in atrial fibrillation** and suppression of ventricular arrhythmia, including as an adjunct in electrical storm
 - **Hypertension:** no longer first-line for uncomplicated hypertension in most guidelines, though retained for specific compelling indications (post-MI, HFrEF, migraine, aortic disease)
 - **Aortic dissection, long QT syndromes (as adjunct), thyrotoxicosis, and perioperative use** in selected patients
+- **Resistant hypertension with predominantly elevated diastolic pressure (hypothesis):** a 2026 network meta-analysis of 30 RCTs ranked bisoprolol highest for office DBP (−6.24 mmHg vs placebo; high CINeMA certainty) and propranolol highest for 24-hour DBP (−8.90 mmHg; very-low-certainty, 95% CI −17.28 to −0.52), while neither was near the top for systolic pressure. Different molecules and measurement methods mean this is not a class-wide diastolic effect; the authors frame it as a signal for sympathetic-driven phenotypes. ([[sources/Resistant-HT-JAHA-2026]], rating: high)
 
 ### Where Class Benefit Is Now Questioned — Post-MI with Preserved EF
 Detailed on [[concepts/Beta-Blocker-Post-MI]]; the class-level position is:
@@ -51,14 +52,15 @@ Detailed on [[concepts/Beta-Blocker-Post-MI]]; the class-level position is:
 - Related to [[concepts/Antiarrhythmic-Drugs]] — sotalol bridges both classes; beta-blockers are adjunctive in electrical storm
 - Related to [[entities/HFrEF]] — carvedilol, bisoprolol, metoprolol succinate and nebivolol have mortality benefit
 - Related to [[entities/Atrial-Fibrillation]] — rate control and concomitant therapy
-- Related to [[concepts/HF-COPD-Comorbidity]] — the respiratory-safety question in patients with both conditions
+- Related to [[entities/COPD]] — the respiratory-safety question in patients with both conditions
 - Related to [[concepts/Cardiac-Resynchronization-Therapy]] — beta-blocker optimisation in device patients
 - Related to [[entities/Acute-Coronary-Syndrome]] — secondary prevention context
 
 ## Sources
-- [[sources/bb-mi-reduceami-nejm-2024]] — REDUCE-AMI: no benefit in LVEF ≥50% post-MI; rating: very high
-- [[sources/bb-mi-nejm-2026]] — IPD meta-analysis of five trials (n=17,801); rating: very high
-- [[sources/bb-mi-abyss-nejm-2024]] — ABYSS: noninferiority not demonstrated for interruption; rating: very high
-- [[sources/BB-SMARTDECISION-NEJM-2026]] — SMART-DECISION: discontinuation noninferior; rating: very high
-- [[sources/metoprolol-block-copd-nejm-2019]] — BLOCK COPD: metoprolol harmful in COPD without cardiac indication; rating: high
-- [[sources/bisoprolol-copd-jcopd-2023]] — bisoprolol COPD meta-analysis (35 RCTs, n=3,269); rating: medium
+- [[sources/bb-mi-reduceami-nejm-2024]]
+- [[sources/bb-mi-nejm-2026]]
+- [[sources/bb-mi-abyss-nejm-2024]]
+- [[sources/BB-SMARTDECISION-NEJM-2026]]
+- [[sources/metoprolol-block-copd-nejm-2019]]
+- [[sources/bisoprolol-copd-jcopd-2023]]
+- [[sources/Resistant-HT-JAHA-2026]]

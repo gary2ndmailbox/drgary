@@ -93,10 +93,10 @@ Cardiac repolarization, long-QT syndrome, short-QT syndrome, genome-wide associa
 - [[concepts/Cardiac-Repolarization]] — central topic; T-wave physiology, EAD mechanisms, re-entry substrate
 - [[concepts/Torsades-de-Pointes]] — TdP initiation/perpetuation mechanism, focal-to-reentry transition
 - [[concepts/Cardiac-Action-Potential]] — ion currents and regional APD heterogeneity
-- [[concepts/Ion-Channel-Mutations]] — ClinGen curation of LQTS/SQTS genes
+- [[concepts/Channelopathies]] — ClinGen curation of LQTS/SQTS genes
 - [[concepts/Polygenic-Risk-Score]] — PRS for LQTS susceptibility and QTc modulation
 - [[concepts/Drug-Induced-Arrhythmia]] — drug-induced LQTS, repolarization reserve
-- [[concepts/Schwartz-Score]] — Tpeak-to-T-end as diagnostic parameter
+- [[entities/Long-QT-Syndrome]] — diagnostic criteria and Schwartz Score; Tpeak-to-T-end as a diagnostic parameter
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — referenced as invasive therapy for high-risk LQTS
 
 ## Key Entities Mentioned

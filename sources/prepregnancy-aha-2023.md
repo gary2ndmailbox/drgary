@@ -88,7 +88,7 @@ AHA Scientific Statements, cardiovascular diseases, pregnancy, pregnancy complic
 - Observational evidence predominantly; residual confounding limits attribution of APOs to specific CVH metrics
 
 ## Key Concepts Mentioned
-- [[concepts/Prepregnancy-Cardiovascular-Health]] — central thesis: prepregnancy period as critical CVH optimization window
+- [[concepts/Adverse-Pregnancy-Outcomes]] — central thesis: prepregnancy period as critical CVH optimization window
 - [[concepts/Adverse-Pregnancy-Outcomes]] — HDP, preterm birth, SGA, GDM; all associated with prepregnancy CVH
 - [[concepts/Lifes-Essential-8]] — updated AHA CVH construct (diet, PA, sleep, smoking, BMI, BP, cholesterol, glucose)
 - [[concepts/ASCVD-Risk-Assessment]] — life-course framework for primordial prevention

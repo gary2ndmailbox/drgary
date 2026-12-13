@@ -102,28 +102,178 @@ Right heart catheterization, Acute heart failure, Chronic heart failure, Cardiac
 - Non-invasive PAWP: 4D-flow CMR (r=0.94 with invasive PAWP); lung B-lines (AUC 0.73 for PAWP >15 mmHg); left atrial strain (AUC 0.9); mitral/tricuspid valve opening time difference (moderate sensitivity, high specificity)
 - Pulmonary arterial compliance (PAC = stroke volume/pulmonary pulse pressure): PAC ≥3.0 mL/mmHg associated with improved survival in PH; early decrease may identify risk for right heart failure before PVR rises
 
+## Data From Embedded Figures
+The source PDF renders its graphical abstract and all six figures as **images, not selectable text**, so their content is not machine-readable in `raw/RHC-HF-EHJ-2025.md`. Each has been read and transcribed below, with the image embedded alongside so the visual and the data are both available. Several of these carry haemodynamic cut-offs that the running text states only in part — notably the full six-phenotype chronic HF table (Figure 3), the two LV sub-branches of acute HF (Figure 4), and the complete SCAI stage values with lactate thresholds (Figure 5).
+
+### Graphical Abstract — RHC Across the HF Spectrum
+![](/raw/assets/RHC-HF-EHJ-2025.pdf-0001-09.png)
+
+Direction of change in haemodynamic variables by ventricle and scenario (↑ increased, ↓ decreased, → unchanged):
+
+| Ventricle | Acute heart failure | Cardiogenic shock | Chronic heart failure |
+|---|---|---|---|
+| **Left** | PAWP ↑, CI → | PAWP ↑, CI ↓, PAPI ↓ | PAWP ↑, CI → |
+| **Right** | PAWP →, CI ↓, RAP ↑, RVSWI ↓ | PAWP →, CI ↓, RAP ↑, RVSWI ↓, RAP:PAWP ↑ | PAWP →, CI ↓, RAP ↑, PVR ↑ |
+| **Bi-ventricular** | PAWP ↑, CI ↓, RAP ↑, RAP:PAWP ↑ | PAWP ↑, CI ↓, RAP ↑, RAP:PAWP ↑ | PAWP ↑, CI ↓, RAP ↑, RAP:PAWP ↑ |
+
+- **Advanced heart failure:** LVAD candidacy (PAWP ↑, CI ↓) → invasive ramp test (reduce RAP and PAWP) → cardiac recovery assessment (confirmed normal haemodynamics) → outcome post-LVAD (RVSWI ↓, PAPI ↓, RAP ↑, RAP:PAWP ↑)
+- **Heart transplantation:** HTX candidacy — potentially prohibitive PH → vasodilator challenge, diuresis, vasoactive therapies, LVAD → *acceptable haemodynamics* (→ list) or *palliative care*. Post-HTX: diagnostic work-up of **grade 3 cardiac allograft vasculopathy** → RAP:PAWP ↑ → re-transplantation?
+- **Additive tools:** exercise testing, fluid challenge, passive leg raise, RV–PA coupling
+- **Important considerations:** contextualising haemodynamics with the patient's presentation as a whole; methodology (respiratory swings, zero reference, body position); timing of RHC; patient volume status
+- **Future considerations:** novel non-invasive tools; novel parameters
+
+### Figure 1 — RHC Waveform Patterns (six panels)
+![](/raw/assets/RHC-HF-EHJ-2025.pdf-0003-09.png)
+
+| Panel | Finding | Pressure scale |
+|---|---|---|
+| **A** | Normal PA wave | 0–30 mmHg |
+| **B** | Normal RA and PAWP wave — **a, c and v waves** identified in both | 0–15 mmHg |
+| **C** | **Severe mitral regurgitation** — PAWP with large **V-waves** | 0–75 mmHg |
+| **D** | **Correct wedging** — the PA trace transitions to a PAWP trace | 0–30 mmHg |
+| **E** | **Overwedging due to balloon overinflation** — PA to overwedging; pressure is too high and the trace loses its typical shape | 0–80 mmHg |
+| **F** | **Large respiratory swings during hyperventilation** — PAWP varies markedly between expiration and inspiration | 0–20 mmHg, * = end-expiration |
+
+- The panels are the visual basis for the page's waveform rules: correct wedging requires visible A- and V-waves and PAWP ≤ diastolic PAP (panels A, B, D); large V-waves mandate using **mean** PAWP (panel C); overinflation (panel E) and respiratory swing (panel F) are the two commonest artefacts that produce a *falsely high* PAWP
+
+### Figure 2 — The Central Role of PAWP in Chronic Heart Failure
+![](/raw/assets/RHC-HF-EHJ-2025.pdf-0004-02.png)
+
+**How RHC technique determines the PAWP value — "significantly influences PAWP":**
+
+| RHC factor | Recommendation |
+|---|---|
+| Position | Supine |
+| Zero reference | Midthoracic (= left atrium) |
+| Respiratory pressure tracing | End-expiration (without breathing-holding manoeuvre); average ~3–4 respiratory cycles in obesity, COPD, exercise |
+| Cardiac cycle | End-diastole |
+| Volume status | Overloaded? Post-diuresis? |
+| No or unplausible PAWP | Complete occlusion? Over-wedged? Consider direct LVEDP measurement |
+
+**Clinical thresholds — "contextualising PAWP in the whole clinical profile":**
+
+| Category | PAWP | PVR |
+|---|---|---|
+| **Normal** | **< 12–13 mmHg**, dependent on sex | — |
+| **Isolated post-capillary PH** | **> 15 mmHg** | **≤ 2 WU** |
+| **Combined pre- and post-capillary PH** | **> 15 mmHg** | **> 2 WU** |
+
+- **Grey zone: PAWP 12–15 mmHg, up to 18 mmHg at rest**
+
+**Latent HFpEF — "possible early diagnosis":**
+
+| Provocation | Threshold | Interpretation |
+|---|---|---|
+| Exercise testing | **Peak PAWP > 25 mmHg** | **Diagnostic of HFpEF** |
+| Exercise testing | **PAWP/CO slope > 2 WU** | Suggestive of HFpEF |
+| Fluid challenge (500 mL saline) | **PAWP > 18 mmHg** | Suggestive of HFpEF |
+| Passive leg raise | **PAWP ≥ 19 mmHg** | Suggestive of HFpEF |
+
+**Therapy:** treat HFpEF, HFrEF and valvular heart disease according to current guidelines. **Pulmonary vasodilators are not recommended in PAWP > 15 mmHg outside clinical trials** — stated in the figure as *"Pulmonary vasodilators only in PAWP ≤ 15 mmHg!"*
+
+### Figure 3 — Chronic Heart Failure: RHC Variables by Phenotype
+![](/raw/assets/RHC-HF-EHJ-2025.pdf-0008-02.png)
+
+The fullest version of this classification in the paper, and the source of the page's chronic-HF criteria. **Six phenotypes** across two rows of data:
+
+| | Isolated left: mild | Isolated left: moderate–severe | Isolated right: mild | Isolated right: moderate–severe | Left side with right heart predominant | Biventricular |
+|---|---|---|---|---|---|---|
+| **Etiology** | HFrEF, HFpEF, aortic or mitral valve disease, obstructive hypertrophic cardiomyopathy | *(as left)* | Pulmonary vascular disease (PAH, CTEPH, PH associated with chronic lung disease) | *(as right)* | HFrEF, HFpEF, aortic or mitral valve disease, obstructive hypertrophic cardiomyopathy | **Cardiac amyloidosis, obstructive hypertrophic cardiomyopathy, pericardial disease** |
+| **mPAP** | > 20 mmHg | **> 25 mmHg** | > 20 mmHg | **> 25 mmHg** | **> 35 mmHg** | > 20 mmHg |
+| **PAWP** | > 15 mmHg | > 15 mmHg | ≤ 15 mmHg | ≤ 15 mmHg *(may be mildly elevated in very severe cases but < 18 mmHg)* | > 15 mmHg | > 15 mmHg |
+| **PVR** | ≤ 2 WU | **> 2–3 WU, but usually < 5 WU** | > 2 WU | **> 3 WU** | **> 5 WU** *(may be lower after diuresis)* | > 2 WU |
+| **RAP** | ± RAP increase | ± RAP increase | normal | **> 8 mmHg** | **> 14 mmHg** | **disproportionally elevated; RAP/PAWP > 0.5** |
+| **CI** | normal (≥ 2.5 L/min/m²) | normal or slightly decreased | normal (≥ 2.5 L/min/m²) | **< 2.0 L/min/m²** | **< 2.0 L/min/m²** | **< 2.0 L/min/m²** |
+
+### Figure 4 — Acute Heart Failure: RHC Variables by Phenotype
+![](/raw/assets/RHC-HF-EHJ-2025.pdf-0012-02.png)
+
+Acute HF → RHC → three branches, with the **LV branch splitting into two sub-phenotypes** — a distinction the running text does not make:
+
+| Branch | Sub-phenotype | PAWP | CI | Systolic BP | Other | Profile |
+|---|---|---|---|---|---|---|
+| **LV failure** | Acute decompensation (LV dysfunction + systemic water retention) | **> 15 mmHg** | **< 2.5 or ≥ 2.5 L/min/m²** | normal to low | — | **wet and warm OR dry and cold** |
+| **LV failure** | **Acute pulmonary oedema** (LV dysfunction + fluid redistribution to lungs) | **> 15 or ≤ 15\* mmHg** | **≥ 2.5 L/min/m²** | **> 90 mmHg** | — | **wet and warm** |
+| **Isolated RV failure** | — | **< 18 mmHg** | < 2.5 L/min/m² | **< 90 mmHg** | **RAP > 8 mmHg** | **dry and cold OR wet and cold** |
+| **Biventricular** | — | **> 15 mmHg** | < 2.5 L/min/m² | **< 90 mmHg** | **RAP > 8 mmHg; RAP:PAWP > 0.5** | **wet and cold** |
+
+\* May be normal with low CI.
+
+### Figure 5 — Shock: RHC Variables by Phenotype, Including SCAI Stages
+![](/raw/assets/RHC-HF-EHJ-2025.pdf-0013-02.png)
+
+The most granular shock table in the paper, and the source for the page's shock criteria. All values are measured by RHC.
+
+| Phenotype | RAP | PAWP | CI (L/min/m²) | MAP | SVRi | Profile | Lactate |
+|---|---|---|---|---|---|---|---|
+| **Isolated right ventricular** | **> 14 mmHg** (RAP:PAWP **≥ 0.8**) | < 18 mmHg | **< 2.2** | < 60 mmHg | increased | — | — |
+| Cardiogenic **Stage A — At risk** | ≤ 10 mmHg | ≤ 15 mmHg | ≥ 2.5 | ≥ 60 mmHg | normal | warm and dry | normal |
+| **Stage B — Beginning** | > 10 mmHg | > 15 mmHg | ≥ 2.5 | ≥ 60 mmHg | normal | warm and wet | normal |
+| **Stage C — Classic** | > 10 mmHg | > 15 mmHg | **< 2.5** | < 60 mmHg | increased | cold and wet | **≥ 2 mmol/L** |
+| **Stage D — Deteriorating** | > 10 mmHg | > 15 mmHg | **< 2.2** | < 60 mmHg | **decreased** | cold and wet | **≥ 2 mmol/L** |
+| **Stage E — Extremis** | > 10 mmHg | **> 20 mmHg** | **< 1.8** | < 60 mmHg | **decreased** | cold and wet | **≥ 8 mmol/L** |
+| **Vasodilatory** (septic, allergic) | — | **≤ 15 mmHg** | **≥ 2.5** | — | **decreased** | warm and dry | — |
+| **Mixed shock** | — | **> 15 mmHg** | **< 2.2 or ≥ 2.2** | — | decreased or normal | warm or cold and wet | — |
+
+- Isolated RV shock additionally carries **low RVSWI**, and the RV column is distinguished by a **RAP:PAWP ≥ 0.8** with a *normal-to-low* PAWP
+- The figure supplies the **lactate thresholds** for SCAI stages C–E (≥ 2, ≥ 2 and ≥ 8 mmol/L respectively) and the **vasodilatory/mixed shock comparator columns**, neither of which appears in the running text
+
+### Figure 6 — Management of PH in Adult HTX Candidates
+![](/raw/assets/RHC-HF-EHJ-2025.pdf-0015-02.png)
+
+Escalation ladder for a positive vasodilator challenge, with each step's failure triggering the next:
+
+**HTX candidate → RHC → potentially prohibitive PH?** (**sPAP ≥ 50 mmHg AND [TPG ≥ 15 mmHg or PVR ≥ 3 WU]**)
+
+1. **Acute vasodilator challenge** (e.g. nitroprusside, milrinone) → if *no change* →
+2. **Diuresis + continuous vasoactive therapies + haemodynamic monitoring** → if *no change* →
+3. **Trial of temporary mechanical circulatory support** → if *no change* →
+4. **Durable LVAD** (if appropriate) → if *no change* →
+5. **Palliative care**
+
+Any step that succeeds leads to **list for transplant**, gated on: **TPG ≤ 12–15 mmHg and PVR ≤ 2.5–3 WU AND maintained systolic BP > 85 mmHg**
+
+**LVAD-phase haemodynamic targets — three distinct phases:**
+
+| Phase | Assessment | Target |
+|---|---|---|
+| **Prior LVAD implantation** | RV haemodynamics — 1–2 weeks prior in stable patients, or preoperatively in ICU | **RAP ≤ 12–15 mmHg; RAP/PAWP < 0.6** |
+| **After LVAD implantation** | Invasive ramp test — optimise LVAD speed and medical therapy; detect malfunctions | **RAP < 12 mmHg + PAWP < 18 mmHg** |
+| **Prior LVAD explantation** | Cardiac recovery — normal haemodynamics in a series of lowered or off-pump trials | **CI > 2.6 L/min/m²; RAP < 10 mmHg; PAWP < 13 mmHg** |
+
 ## Limitations of the document
 - State-of-the-art review — no original primary data; synthesises observational evidence and guidelines from different eras
 - Most cardiogenic shock data associating RHC with outcome benefit is observational; RCT (NCT05485376) ongoing
 - Clinical thresholds across scenarios are derived from heterogeneous studies; no single universal threshold exists for many parameters (e.g. PVR for prohibitive PH)
 - Vasodilator testing in HTX candidacy: conflicting data on survival benefit; one US study found no benefit with positive vasodilator test
 - PAWP zone of uncertainty (12–18 mmHg) lacks validation for fluid challenge provocative testing
+- **Figures and graphical abstract survive only as images.** The PDF typesets them as graphics with no selectable text, so their content is not searchable in `raw/RHC-HF-EHJ-2025.md`. All seven have been read and transcribed into the *Data From Embedded Figures* section above — but that transcription is manual, and carries a manual-transcription error risk that programmatic extraction would not. Several tables in that section also show values the running text states only partially or not at all (the six-phenotype chronic HF table, the two LV sub-branches of acute HF, the SCAI lactate thresholds, and the vasodilatory/mixed shock comparator columns), so the figures are load-bearing rather than illustrative
 
 ## Key Concepts Mentioned
 - [[concepts/Right-Heart-Catheterization]] — central subject of the review
-- [[concepts/pulmonary-hypertension]] — classification framework; pre/post-capillary PH; PVR thresholds
+- [[concepts/Pulmonary-Hypertension]] — classification framework; pre/post-capillary PH; PVR thresholds
 - [[entities/Heart-Failure]] — acute, chronic, advanced HF haemodynamic thresholds
 - [[entities/HFpEF]] — diagnosis via exercise RHC, fluid challenge, passive leg raise; PAWP zone of uncertainty
 
 ## Key Entities Mentioned
 - [[entities/Heart-Failure]] — RHC across all HF phenotypes
-- [[concepts/pulmonary-hypertension]] — PH classification; treatment implications
+- [[concepts/Pulmonary-Hypertension]] — PH classification; treatment implications
 - [[entities/CTEPH]] — mentioned in context of pre-capillary PH differential
 
 ## Wiki Pages Updated
+
+**Original ingest (2026-04-19):**
 - `wiki/sources/rhc-hf-ehj-2025.md` — created
 - `wiki/sourceindex.md` — updated
 - `wiki/wikiindex.md` — updated (new concept page)
 - `wiki/concepts/Right-Heart-Catheterization.md` — created
 - `wiki/entities/Heart-Failure.md` — updated (RHC section)
 - `wiki/concepts/pulmonary-hypertension.md` — updated (PAWP methodology and thresholds)
+
+**2026-10-16 — source-file repair and figure transcription (no `--force` re-conversion):**
+- `wiki/sources/rhc-hf-ehj-2025.md` — new *Data From Embedded Figures* section; all 7 figures transcribed and embedded
+- `wiki/concepts/SCAI-Shock-Classification.md` — RHC-derived haemodynamic values per SCAI stage; the SVRi distinction between stages C and D; vasodilatory, mixed and isolated-RV shock comparator columns; source added
+- `wiki/entities/HFpEF.md` — new *Latent HFpEF — Invasive Haemodynamic Provocation* subsection; source added
+- `wiki/sourceindex.md`, `wiki/wikiindex.md` — rows refreshed
+
+**Why no re-conversion was performed.** A full `pymupdf4llm` re-conversion was **tested and rejected**: the preview produced only **3 images** from pages 1–2 against the 8 on disk, with **zero name overlap** — it would have orphaned and lost **five data figures**, including the chronic-HF classification table (Figure 3, page 8) and the figures on pages 12, 13 and 15. The existing file was repaired in place instead: the **8 image links** were rewritten from `C:/drgarywiki/raw/assets/…` to `/raw/assets/…` (now portable and all resolving), and **25 ligature corruptions** were corrected (`confrm`→`confirm`, `fuid`→`fluid`, `flling`→`filling`, `insuffcient`→`insufficient`, `low-fow`→`low-flow`, `fuoroscopy`→`fluoroscopy`, `fbrillation`→`fibrillation`, `signifcantly`→`significantly`, and others). Token count was **unchanged at 13,173** through both repairs, confirming no content was lost. Backup: `~/cardiologywiki-backups/RHC-HF-EHJ-2025.md.pre-reconvert-20261016`.

@@ -2,7 +2,7 @@
 dg-publish: true
 title: "NuSH Therapies"
 tags: [NuSH-therapy, GLP-1-receptor-agonist, GIP-receptor-agonist, obesity-management, cardiovascular-prevention]
-last_updated: 2026-05-25
+last_updated: 2026-11-16
 ---
 
 # NuSH Therapies (Nutrient-Stimulated Hormone Therapies)
@@ -20,7 +20,7 @@ Nutrient-stimulated hormone (NuSH) therapies is the term introduced in the 2025 
 ### Eligibility
 - BMI ≥30 kg/m² OR BMI ≥27 kg/m² with weight-related comorbidity ([[sources/weight-mx-acc-2025]], rating: very high)
 - Lifetime high BMI (not current BMI) may be used — consistent with chronic disease management framework ([[sources/weight-mx-acc-2025]], rating: very high)
-- Patients should NOT be required to "try and fail" lifestyle intervention before pharmacotherapy, per ACC 2025 CCG — a paradigm shift from prior guidelines ([[sources/weight-mx-acc-2025]], rating: very high)
+- Patients should NOT be required to "try and fail" lifestyle intervention before pharmacotherapy, per ACC 2025 CCG, departing from prior guidelines ([[sources/weight-mx-acc-2025]], rating: very high)
 - Lifestyle interventions should always be offered alongside NuSH therapies ([[sources/weight-mx-acc-2025]], rating: very high)
 
 ### Approved Agents and Weight Loss Efficacy
@@ -29,8 +29,11 @@ Nutrient-stimulated hormone (NuSH) therapies is the term introduced in the 2025 
 | Liraglutide (Saxenda) | GLP-1 RA | 3 mg SC daily | −8.0% | SCALE (56 wk) |
 | Semaglutide (Wegovy) | GLP-1 RA | 2.4 mg SC weekly | −14.9% | STEP-1 (68 wk) |
 | Tirzepatide (Zepbound) | Dual GLP-1/GIP RA | 15 mg SC weekly | −20.9% | SURMOUNT-1 (72 wk) |
+| Retatrutide (investigational) | Triple GIP/GLP-1/glucagon RA | 12 mg SC weekly | −25.0% (treatment-regimen); −28.3% (efficacy) | TRIUMPH-1 (80 wk) |
 
-([[sources/weight-mx-acc-2025]], rating: very high)
+([[sources/weight-mx-acc-2025]], rating: very high; [[sources/Retatrutide-Obesity-NEJM-2026]], rating: very high)
+
+- **Retatrutide is not yet approved** and is included here because it defines the upper bound of the class's weight-loss efficacy. Its cardiovascular outcomes are unknown; TRIUMPH-Outcomes is ongoing.
 
 ### Weight Loss Thresholds for CV Outcomes
 - ≥5%: improved triglycerides, fasting glucose, systolic BP; prevention of incident disease
@@ -42,6 +45,7 @@ Nutrient-stimulated hormone (NuSH) therapies is the term introduced in the 2025 
 - **Semaglutide (SUSTAIN-6, T2DM high CV risk):** MACE HR 0.74 (95% CI 0.58–0.95)
 - **Semaglutide (SELECT, CVD + BMI >27 + no T2DM, n=17,604, 3.3yr):** MACE HR 0.80 (95% CI 0.72–0.90) — **first MACE benefit in obesity + CVD without diabetes**; HF hospitalization HR 0.79 NS
 - **Tirzepatide (SUMMIT, HFpEF + obesity, n=731, 104 wk):** CV death/worsening HF HR 0.62 (95% CI 0.41–0.95) — **first hard composite outcome benefit in obesity-HFpEF**; KCCQ +6.9 pts ([[sources/weight-mx-acc-2025]], rating: very high)
+- **Retatrutide (TRIUMPH-1, obesity without diabetes, n=2,339, 80 wk):** weight −17.6% to −25.0% (treatment-regimen) with improvements in knee osteoarthritis pain, apnea–hypopnea index, blood pressure, lipids, insulin and hsCRP; **no cardiovascular outcome data** and the trial was not powered for MACE ([[sources/Retatrutide-Obesity-NEJM-2026]], rating: very high)
 
 ### Safety Profile (Class)
 - Primary adverse effects: GI (nausea, diarrhea, vomiting, abdominal pain, constipation) — dose-related; mitigated by slow titration
@@ -76,10 +80,12 @@ Nutrient-stimulated hormone (NuSH) therapies is the term introduced in the 2025 
 - **SURPASS-CVOT (tirzepatide vs dulaglutide in T2DM + CVD):** ongoing — tirzepatide CVOT primary endpoint data pending ([[sources/weight-mx-acc-2025]], rating: very high)
 - **Duration of therapy and weight regain:** Obesity is a chronic disease; no plateau seen in RCTs. Long-term data beyond 4 years are limited. Weight regain after discontinuation is the expected natural history ([[sources/weight-mx-acc-2025]], rating: very high)
 - **Access and affordability:** NuSH therapies cost ~$8,000–$15,000/year in the US; not covered by Medicare for obesity alone. Whether coverage gaps drive compounding risks and outcomes disparities is a systemic unresolved issue ([[sources/weight-mx-acc-2025]], rating: very high)
+- **Triple agonism raises the ceiling but not the evidence base.** Retatrutide produces weight loss approaching bariatric surgery, but its cardiovascular safety is unproven, dysesthesia is a new dose-dependent signal, and the optimal dose strategy may be treat-to-target rather than maximum tolerated. The class's outcome evidence remains concentrated in semaglutide and tirzepatide. ([[sources/Retatrutide-Obesity-NEJM-2026]], rating: very high)
 
 ## Connections
 - Related to [[entities/Semaglutide]] — GLP-1 RA; SELECT, STEP-HFpEF, SUSTAIN-6, SOUL
 - Related to [[entities/Tirzepatide]] — dual GIP/GLP-1 RA; SUMMIT, SURMOUNT-1, SURMOUNT-MMO ongoing
+- Related to [[entities/Retatrutide]] — triple GIP/GLP-1/glucagon RA; TRIUMPH-1
 - Related to [[concepts/GLP-1-Receptor-Agonists]] — broader drug class including dulaglutide, exenatide
 - Related to [[entities/Obesity]] — primary indication; chronic disease framework
 - Related to [[entities/HFpEF]] — obesity-HFpEF phenotype; STEP-HFpEF and SUMMIT data
@@ -88,3 +94,4 @@ Nutrient-stimulated hormone (NuSH) therapies is the term introduced in the 2025 
 
 ## Sources
 - [[sources/weight-mx-acc-2025]]
+- [[sources/Retatrutide-Obesity-NEJM-2026]]

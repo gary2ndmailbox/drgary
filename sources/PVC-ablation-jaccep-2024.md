@@ -125,7 +125,7 @@ Catheter ablation; mapping; premature ventricular complexes; ventricular arrhyth
 ## Key Concepts Mentioned
 - [[concepts/PVC-Induced-Cardiomyopathy]] — central indication; ABC-VT risk score; reversibility with ablation
 - [[concepts/PVC-Mapping-Ablation]] — comprehensive mapping and ablation technique review
-- [[concepts/Pulsed-Field-Ablation]] — emerging PFA modality for ventricular arrhythmias
+- [[concepts/Ventricular-PFA]] — emerging PFA modality for ventricular arrhythmias
 - [[concepts/Late-Gadolinium-Enhancement]] — CMR detects concealed structural disease in 16% of apparently idiopathic PVCs
 - [[concepts/Electrical-Storm]] — PVC-triggered VF (short-coupled VF) context
 

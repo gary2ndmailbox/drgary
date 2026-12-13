@@ -5,7 +5,7 @@ date_ingested: 2026-05-17
 source_type: original article
 Citation: "Butler J, Jones WS, Udell JA, et al. Empagliflozin after Acute Myocardial Infarction. N Engl J Med 2024;390:1455-66."
 DOI: "https://doi.org/10.1056/NEJMoa2314051"
-tags: [empagliflozin, acute-myocardial-infarction, sglt2-inhibitors, heart-failure-prevention, randomized-controlled-trial]
+tags: [empagliflozin, acute-myocardial-infarction, SGLT2-inhibitors, heart-failure-prevention, randomized-controlled-trial]
 rating: very high
 raw_path: raw/Empaglifozin-EMPACTMI-NEJM-2024.md
 ---

@@ -3,6 +3,7 @@ dg-publish: true
 title: "ClinGen Gene-Disease Validity Framework"
 tags: [genetics, gene-disease-validity, clingen, variant-classification, precision-medicine]
 last_updated: 2026-05-09
+summary: "The ClinGen Gene-Disease Validity Framework is a standardized, semi-quantitative method for assessing the strength of evidence supporting a gene-disease relationship."
 ---
 
 # ClinGen Gene-Disease Validity Framework
@@ -82,7 +83,7 @@ Disease-specific expert panels in cardiovascular medicine:
 - Related to [[entities/Brugada-Syndrome]]
 - Related to [[entities/CPVT]]
 - Related to [[entities/Long-QT-Syndrome]]
-- Related to [[concepts/pulmonary-hypertension]]
+- Related to [[concepts/Pulmonary-Hypertension]]
 
 ## Sources
 - [[sources/genetic-test-aha-2020]]

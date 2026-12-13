@@ -164,18 +164,14 @@ Daily echo (POCUS minimum), chest X-ray as needed, daily shock team assessment.
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiogenic-Shock]] — central subject; SUSPECT CS mnemonic; SCAI staging; Recognize/Rescue framework
-- [[concepts/SCAI-Shock-Classification]] — A–E staging for severity; prognostic implications; Stage B highest risk of escalation
-- [[concepts/Temporary-Mechanical-Circulatory-Support]] — device selection principles; DanGer Shock; IABP-SHOCK II; ECLS-SHOCK; weaning
-- [[concepts/Invasive-Hemodynamic-Monitoring-CS]] — PAC; congestion profiles; PAPi; PACCS trial
-- [[concepts/Vasoactive-Agents-in-CS]] — norepinephrine; dobutamine vs milrinone (DOREMI); pharmacology table
+- [[concepts/Cardiogenic-Shock]] — A–E staging for severity; prognostic implications; Stage B highest risk of escalation
+- [[concepts/Cardiogenic-Shock]] — device selection principles; DanGer Shock; IABP-SHOCK II; ECLS-SHOCK; weaning
+- [[concepts/Cardiogenic-Shock]] — PAC; congestion profiles; PAPi; PACCS trial
+- [[concepts/Cardiogenic-Shock]] — norepinephrine; dobutamine vs milrinone (DOREMI); pharmacology table
 - [[concepts/Pulmonary-Artery-Pulsatility-Index]] — PAPi definition; RV failure marker; thresholds for AMI-CS and pre-LVAD
 
 ## Key Entities Mentioned
-- [[entities/DanGer-Shock-Trial]] — microaxial flow pump in STEMI-CS; first positive tMCS RCT; 12.7% absolute mortality reduction at 180 days
-- [[entities/IABP-SHOCK-II-Trial]] — IABP in AMI-CS; no mortality benefit at 30 days or 6 years
-- [[entities/ECLS-SHOCK-Trial]] — VA-ECMO in AMI-CS; no 30-day mortality reduction
-- [[entities/DOREMI-Trial]] — dobutamine vs milrinone in CS; no difference in primary composite endpoint
-- [[entities/PACCS-Trial]] — ongoing RCT of early PAC in HF-CS
+- [[concepts/Cardiogenic-Shock-Trials]] — consolidated randomised evidence: DanGer Shock, IABP-SHOCK II, ECLS-SHOCK, DOREMI and PACCS
 
 ## Wiki Pages Updated
 - Created wiki/sources/cardiogenic-shock-acc-2025.md (this file)

@@ -101,7 +101,7 @@ Inotropes; Levosimendan; Palliative care; Advanced heart failure
 
 ## Key Concepts Mentioned
 - [[entities/Levosimendan]] — primary subject; real-world destination therapy outcomes and LEVO-D score
-- [[concepts/Vasoactive-Agents-in-CS]] — inotrope context
+- [[concepts/Cardiogenic-Shock]] — inotrope context
 
 ## Key Entities Mentioned
 - LEVO-D Score — novel 5-variable prediction tool for levosimendan response

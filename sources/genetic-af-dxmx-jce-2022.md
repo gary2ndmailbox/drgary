@@ -108,7 +108,7 @@ Additional considerations:
 - [[concepts/Early-Onset-Atrial-Fibrillation]] — primary clinical focus; 10% yield; 5-criterion selection framework
 - [[concepts/Genetic-Testing-in-AF]] — patient selection, clinical integration, limitations
 - [[concepts/Catheter-Ablation-AF]] — 4q25 SNPs and ablation outcomes; mechanism of non-PV trigger formation
-- [[concepts/Atrial-Myopathy-in-HCM]] — TTNtv in familial AF with no structural change; atrial myopathy concept
+- [[concepts/HCM-Atrial-Myopathy]] — TTNtv in familial AF with no structural change; atrial myopathy concept
 
 ## Key Entities Mentioned
 - [[entities/TTN]] — TTNtv in 25% familial DCM; AF preceding structural cardiomyopathy; no LV dysfunction at AF diagnosis in familial AF cohort

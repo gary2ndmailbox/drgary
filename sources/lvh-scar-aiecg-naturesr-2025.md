@@ -84,18 +84,18 @@ Left ventricular scar, Hypertrophic cardiomyopathy, Machine learning, Explainabl
 - SHAP uses a linear importance model — does not reveal inter-feature nonlinear relationships
 
 ## Key Concepts Mentioned
-- [[concepts/AI-ECG-HCM-Scar]] — the primary concept page for this paper
+- [[concepts/HCM-AI-ECG-Scar]] — the primary concept page for this paper
 - [[concepts/HCM-Risk-SCD]] — LGE-MRI scar burden (>15% LV mass) as SCD risk factor; XplainScar as potential non-invasive adjunct
 - [[concepts/ECG-Ventricular-Hypertrophy]] — ECG abnormalities in HCM context
 - [[concepts/ST-T-Changes]] — T wave inversion in apical HCM scar
 
 ## Key Entities Mentioned
-- [[entities/XplainScar]] — the ML framework described in this paper
+- XplainScar — the ML framework described in this paper
 - [[entities/HCM]] — hypertrophic cardiomyopathy
 
 ## Wiki Pages Updated
 - Created: `wiki/sources/lvh-scar-aiecg-naturesr-2025.md`
-- Created: `wiki/concepts/AI-ECG-HCM-Scar.md`
+- Created: `wiki/concepts/HCM-AI-ECG-Scar.md`
 - Updated: `wiki/concepts/HCM-Risk-SCD.md` — added XplainScar as novel AI-ECG scar detection method
 - Updated: `wiki/sourceindex.md`
 - Updated: `wiki/wikiindex.md`

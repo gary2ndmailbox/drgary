@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Remote Patient Monitoring in Cardiovascular Medicine"
 tags: [wearable-digital-health, remote-patient-monitoring, heart-failure, atrial-fibrillation, cardiovascular-monitoring]
-last_updated: 2026-05-17
+last_updated: 2026-11-26
 ---
 
 # Remote Patient Monitoring in Cardiovascular Medicine
@@ -40,6 +40,7 @@ Remote patient monitoring (RPM) uses remotely collected and transmitted health d
 
 ### Implantable Device Remote Monitoring
 - Remote monitoring of CIEDs (pacemakers, ICDs, insertable cardiac monitors) is well-established; detects arrhythmias, pacing burden changes, lead failure, and battery depletion
+- **ICMs can track a dynamic ECG phenotype, not only rhythm.** In 59 patients with a drug-induced type 1 Brugada pattern, a long-sensing-vector ICM transmitting up to six subcutaneous ECG recordings daily documented spontaneous type 1 patterns in **49%** within a median 21.6 months, with **3.4%** of 50,666 recordings positive overall and **7.4% at night**. ([[sources/ICM-BrS-HRS-2026]], rating: low — single-centre feasibility study; visual single-reader adjudication, no comparator)
 - CardioMEMS implantable pulmonary artery pressure sensor: detects early HF worsening via PA pressure (surrogate for LV filling pressure); CHAMPION trial demonstrated reduced HF hospitalisations ([[sources/wearable-cv-nejm-2024]], rating: high)
 - Hub model for CIED monitoring (established since 1990s) is the template for RPM hub model
 
@@ -71,3 +72,4 @@ Remote patient monitoring (RPM) uses remotely collected and transmitted health d
 
 ## Sources
 - [[sources/wearable-cv-nejm-2024]]
+- [[sources/ICM-BrS-HRS-2026]]

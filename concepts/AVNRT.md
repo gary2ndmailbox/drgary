@@ -3,6 +3,8 @@ dg-publish: true
 title: "Atrioventricular Nodal Reentrant Tachycardia (AVNRT)"
 tags: [supraventricular-tachycardia, AVNRT, catheter-ablation, arrhythmia-management, arrhythmia-mechanisms]
 last_updated: 2026-05-21
+aliases: ["AV Nodal Reentrant Tachycardia"]
+summary: "AVNRT is the most common SVT."
 ---
 
 # Atrioventricular Nodal Reentrant Tachycardia (AVNRT)

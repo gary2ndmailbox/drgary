@@ -2,84 +2,110 @@
 dg-publish: true
 title: "Constrictive Pericarditis vs Restrictive Cardiomyopathy"
 tags: [pericardial-disease, restrictive-cardiomyopathy, hemodynamics, cardiac-catheterization, right-heart-failure]
-last_updated: 2026-04-20
+last_updated: 2026-10-30
 ---
 
 # Constrictive Pericarditis vs Restrictive Cardiomyopathy
 
 ## Definition
-The differentiation of constrictive pericarditis (CP) from restrictive cardiomyopathy (RCM) is one of the most challenging diagnostic problems in cardiology. Both conditions present with right-sided heart failure, elevated and equalized diastolic pressures across all four cardiac chambers, and a dip-and-plateau ("square root sign") pattern on ventricular pressure tracings. The distinction is critical because CP is surgically curable (pericardiectomy) while RCM is not.
+
+Constrictive pericarditis and restrictive cardiomyopathy both produce right-sided heart failure, raised and equalised diastolic pressures across all four chambers, and a dip-and-plateau ventricular tracing. What separates them is where the constraint sits: a rigid pericardium in one, a stiff myocardium in the other. The distinction is pursued because it changes treatment — pericardiectomy can relieve the first, while the second is managed medically and may progress to transplantation — although, as the contradictions below record, that fork is less absolute than it was once taught.
 
 ## Key Concepts
 
 ### Aetiology and Context
-- Common causes of CP in the modern era: previous cardiac surgery, chest radiation (often with mixed myo-pericardial disease), viral pericarditis, and idiopathic — patients who have had both radiation and prior surgery frequently have a combination of pericardial and myocardial disease [[sources/hemodynamics-circ-2012]] `high`
-- RCM causes: amyloidosis (most common in adults), haemochromatosis, sarcoidosis, endomyocardial fibrosis, Fabry disease, glycogen storage disorders [[sources/rhc-hf-ehj-2025]] `high`
 
-### Clinical Presentation
-- Both: signs of biventricular failure, elevated JVP with Kussmaul sign, pulsus paradoxus (more prominent in tamponade than CP), peripheral oedema, ascites
-- CP: early diastolic knock (rapid filling sound); pericardial calcification on imaging (not always present)
-- RCM: biatrial enlargement, elevated BNP/NT-proBNP, more severe pulmonary hypertension typical
+- **Constrictive pericarditis** in contemporary practice follows previous cardiac surgery, mediastinal radiation, viral pericarditis or occurs idiopathically; where tuberculosis is endemic it is the commonest cause. Patients with both radiation and previous surgery frequently have pericardial and myocardial disease together. ([[sources/hemodynamics-circ-2012]], rating: high)
+- **Restrictive cardiomyopathy** is most often amyloidosis in adults, followed by haemochromatosis, sarcoidosis, endomyocardial fibrosis, Fabry disease and the glycogen storage disorders. ([[sources/rhc-hf-ehj-2025]], rating: high)
+- The disease-specific detail is on [[concepts/Constrictive-Pericarditis]] and [[entities/RCM]]; this page covers only what distinguishes them.
 
-### Echocardiographic Differentiation
-- CP: septal bounce (interventricular septal motion reversal with respiration); mitral E velocity varies >25% with respiration; tissue Doppler e' relatively preserved (>8 cm/s) despite high E/e' (annulus reversus)
-- RCM: no septal bounce; no respiratory variation in mitral E velocity; markedly reduced e' (<8 cm/s) reflecting myocardial disease; prominent hepatic venous diastolic flow reversal during expiration
-- CMR: pericardial thickening >3–4 mm and/or enhancement supports CP; myocardial fibrosis/LGE supports RCM [[sources/rhc-hf-ehj-2025]] `high`
+### Clinical Clues
 
-### Cardiac Catheterization — Haemodynamic Criteria
+- Both present with biventricular failure, a raised jugular venous pressure with a Kussmaul sign, peripheral oedema and ascites. Pulsus paradoxus is more prominent in tamponade than in constriction.
+- **Constriction:** an early diastolic knock, and pericardial calcification on imaging — though calcification is absent in many patients.
+- **Restriction:** biatrial enlargement, higher natriuretic peptide levels, and more severe pulmonary hypertension are typical.
 
-#### Old Criteria (Low Specificity — Rarely Sufficient Alone)
-- Absolute PA pressure elevation, ratio of RVEDP to RVSP, and difference between LVEDP and RVEDP were all used historically but have low specificity and are rarely diagnostic in an individual patient [[sources/hemodynamics-circ-2012]] `high`
-- Both CP and RCM share: early rapid filling (prominent y-descent), dip-and-plateau morphology, equalization of diastolic pressures (RVEDP = LVEDP within ~5 mmHg), and elevation of RAP:PAWP ≥0.5 [[sources/rhc-hf-ehj-2025]] `high`
+### Echocardiography and CMR
 
-#### Current Criteria — Respiratory Ventricular Interaction
-The key discriminating finding is whether ventricular filling is **discordant** or **concordant** during the respiratory cycle:
+- **Constriction:** respirophasic septal shift, an E-wave-predominant mitral inflow varying more than 25% with respiration, a preserved or raised medial mitral annular e′ velocity (>8 cm/s) despite a high E/e′ — the pattern called **annulus reversus**, in which medial e′ exceeds lateral — a dilated inferior vena cava, and hepatic vein end-diastolic expiratory reversal with a reversal-to-forward velocity ratio of at least 0.8. ([[sources/pericarditis-acc-2025]], rating: very high)
+- **Restriction:** no septal shift, no respiratory variation in inflow, and a markedly reduced e′ (<8 cm/s) reflecting myocardial disease rather than an external constraint.
+- **Cardiac magnetic resonance** adds pericardial thickness and enhancement in constriction — T2-STIR and LGE marking active inflammation in the transient form — and myocardial LGE in a distribution matching the underlying cause in restriction. ([[sources/pericarditis-acc-2025]]; [[sources/rhc-hf-ehj-2025]])
 
-**Constrictive Pericarditis — Ventricular Discordance:**
-- The rigid pericardium dissociates intrathoracic from intracardiac pressure transmission
-- During inspiration: intrathoracic pressure falls but cardiac pressure is not transmitted → the driving pressure from pulmonary veins to LV decreases → ↓ LV filling → ↓ LV systolic pressure
-- The fixed total cardiac volume within the rigid pericardium means ↓ LV filling simultaneously **enhances RV filling** (ventricular interaction enhanced)
-- Result: During inspiration, RV pressure **rises** while LV pressure **falls** — **discordance** [[sources/hemodynamics-circ-2012]] `high`
+### The Two Phenotypes Side by Side
 
-**Restrictive Cardiomyopathy — Ventricular Concordance:**
-- No pericardial constraint; intrathoracic-intracardiac pressure coupling is preserved
-- During inspiration: both LV and RV filling pressures fall together
-- Result: Both LV and RV pressures **fall** during inspiration — **concordance** [[sources/hemodynamics-circ-2012]] `high`
+| Feature | Constrictive pericarditis | Restrictive cardiomyopathy |
+|---|---|---|
+| Typical cause | Previous cardiac surgery, radiation, viral pericarditis, idiopathic; tuberculosis where endemic | Amyloidosis, haemochromatosis, sarcoidosis, endomyocardial fibrosis, Fabry disease |
+| Mitral annular e′ | Normal or raised (>8 cm/s) | Reduced (<8 cm/s) |
+| Annulus pattern | Reversus: medial > lateral | Normal: lateral > medial |
+| Cardiac magnetic resonance | Pericardial thickening and enhancement; LGE and T2-STIR in transient disease | Myocardial LGE in a pattern matching the cause |
+| Catheter — respiratory behaviour | **Discordant:** right ventricular pressure rises as left falls in inspiration | **Concordant:** both fall in inspiration |
+| Catheter — shared findings | Raised and equalised diastolic pressures; right atrial to wedge ratio >0.5 | The same |
 
-**Practical measurement (high-fidelity manometer-tipped catheters preferred):**
-- Simultaneous RV and LV pressure tracings during spontaneous respiration
-- Measure the systolic pressure area under the curve over multiple respiratory cycles
-- CP: discordance index (RV area increases as LV area decreases) reliably differentiates from RCM [[sources/rhc-hf-ehj-2025]] `high`
+([[sources/pericarditis-acc-2025]], rating: very high; [[sources/hemodynamics-circ-2012]], rating: high)
 
-#### Volume Loading
-- In diuretic-treated patients with relatively normal diastolic pressures, volume loading may be needed to unmask the classic haemodynamic findings of both conditions [[sources/hemodynamics-circ-2012]] `high`
+### Shared Haemodynamic Findings
 
-#### Severe Right Heart Failure Caveat
-- Severe RV systolic/diastolic dysfunction or severe TR can produce elevated equalized diastolic pressures and mild respiratory discordance — can mimic CP
-- Careful examination of LV and RV diastolic pressure respiratory changes helps differentiate these conditions from true constrictive pericarditis [[sources/hemodynamics-circ-2012]] `high`
+- Both conditions show early rapid filling with a prominent y-descent, dip-and-plateau morphology, equalisation of diastolic pressures (right and left ventricular end-diastolic pressures within about 5 mmHg) and a right atrial to wedge ratio of 0.5 or more. ([[sources/rhc-hf-ehj-2025]], rating: high)
+- Absolute pulmonary artery pressures, the ratio of right ventricular end-diastolic to systolic pressure, and the left-right ventricular end-diastolic difference were all used historically, but each has low specificity and none is diagnostic in an individual patient. ([[sources/hemodynamics-circ-2012]])
 
-### Cardiac Tamponade vs Constrictive Pericarditis
-- Tamponade: **blunted early diastolic rapid filling** (x-descent prominent, y-descent absent or blunted); intracardiac volume compression by pericardial fluid dominates
-- CP: **prominent y-descent** = rapid early diastolic filling due to high driving pressure followed by abrupt cessation (rigid pericardium)
-- **Effusive-constrictive pericarditis:** after pericardiocentesis, diastolic pressures remain elevated AND prominent y-descent (early rapid filling) emerges → indicates underlying pericardial constriction → requires pericardiectomy [[sources/hemodynamics-circ-2012]] `high`
+### The Discriminating Finding — Ventricular Interaction
 
-### Management
-- **CP:** Pericardiectomy is curative in suitable patients; results best with complete decortication; post-radiation cases have worse outcomes due to mixed myocardial damage
-- **RCM:** Treat underlying cause where possible (e.g., ERT/chaperone therapy for Fabry, ATTR stabilisers for amyloidosis); symptom management; often progresses to cardiac transplantation
+The question is whether ventricular filling is **discordant** or **concordant** across the respiratory cycle. ([[sources/hemodynamics-circ-2012]], rating: high)
+
+- **In constriction,** the rigid pericardium dissociates intrathoracic from intracardiac pressure. Inspiration lowers intrathoracic pressure without transmitting it to the heart, so the gradient driving flow from the pulmonary veins to the left ventricle falls and left ventricular filling falls with it. Because total cardiac volume is fixed within the pericardium, the blood the left ventricle does not take is available to the right — ventricular interaction is enhanced, and right ventricular pressure *rises* as left ventricular pressure *falls*. That is discordance.
+- **In restriction,** there is no pericardial constraint and intrathoracic-to-intracardiac coupling is preserved, so both ventricles fill less during inspiration and both pressures fall together. That is concordance.
+
+### Measuring the Discordance
+
+- **Use high-fidelity manometer-tipped catheters** and record simultaneous right and left ventricular tracings during spontaneous respiration. ([[sources/rhc-hf-ehj-2025]], rating: high)
+- The **systolic area index** — the area under the systolic pressure curve, integrated across several respiratory cycles — formalises the comparison: in constriction the right ventricular area increases as the left ventricular area decreases, and this separates constriction from restriction more reliably than the absolute pressures do.
+
+### Volume Loading and the Mimics
+
+- **Volume loading may be needed to unmask the findings.** In a diuretic-treated patient whose diastolic pressures have been normalised, the classic haemodynamics of either condition may not appear until volume is restored. ([[sources/hemodynamics-circ-2012]], rating: high)
+- **Severe right heart failure is the important mimic.** Severe right ventricular systolic or diastolic dysfunction, or severe tricuspid regurgitation, can raise and equalise diastolic pressures and produce a mild degree of respiratory discordance, imitating constriction. Careful examination of how left and right ventricular diastolic pressures change with respiration is what separates the mimic from true constrictive physiology. ([[sources/hemodynamics-circ-2012]])
+
+### Constrictive Pericarditis vs Cardiac Tamponade
+
+| Feature | Cardiac tamponade | Constrictive pericarditis |
+|---|---|---|
+| x-descent | Prominent | Prominent |
+| y-descent | Absent or blunted | Prominent — rapid early filling, abruptly arrested |
+| Early diastolic filling | Blunted by pericardial fluid | Rapid, then abruptly limited by the pericardium |
+
+([[sources/hemodynamics-circ-2012]], rating: high)
+
+- **Effusive-constrictive pericarditis** is recognised at the table: after pericardiocentesis the diastolic pressures remain elevated *and* a prominent y-descent emerges, indicating constriction beneath the effusion. The treatment is pericardiectomy, not further drainage. ([[sources/hemodynamics-circ-2012]])
+
+### Management — Where the Distinction Leads
+
+- **Constriction:** anti-inflammatory therapy for 3–6 months in the transient form, and radical pericardiectomy at an experienced centre in the chronic form. Transient and chronic disease, imaging and surgical technique are on [[concepts/Constrictive-Pericarditis]]. ([[sources/pericarditis-acc-2025]], rating: very high)
+- **Restriction:** treat the underlying disease where a specific therapy exists — enzyme replacement or chaperone therapy in Fabry disease, stabilisers in transthyretin amyloidosis — and manage congestion; progression may require transplantation. See [[entities/RCM]] and [[entities/ATTR-Amyloidosis]].
 
 ## Contradictions / Open Questions
-- Mixed pericardial and myocardial disease (common after radiation or prior surgery) can present with intermediate haemodynamics — neither pure discordance nor concordance; diagnosis requires integration of CMR, haemodynamics, and clinical context [[sources/hemodynamics-circ-2012]] `high`
-- No large RCT defines the optimal diagnostic workup strategy (catheterization vs CMR vs combined)
-- The threshold discordance ratio for diagnosing CP at catheterization varies by institutional method; high-fidelity catheters required for reliable tracings
+
+- **Mixed pericardial and myocardial disease produces intermediate physiology.** This is common after radiation or previous surgery: the patient shows neither pure discordance nor pure concordance, and the diagnosis cannot be made from the catheter alone. It requires CMR, the haemodynamics and the clinical context read together. ([[sources/hemodynamics-circ-2012]], rating: high)
+- **The hepatic vein sign is reported inconsistently.** The ACC pericarditis statement places end-diastolic *expiratory* reversal with a reversal-to-forward ratio of at least 0.8 in constriction, and that is the only assignment the ingested sources support; other accounts give the same sign to restriction, or reverse the inspiratory and expiratory assignment. Until the timing is settled, the sign carries less weight than the respiratory ventricular interaction. ([[sources/pericarditis-acc-2025]], rating: very high)
+- **"Constriction is curable and restriction is not" is too clean.** Transient inflammatory constriction resolves with anti-inflammatory therapy over 3–6 months without surgery, so not every constrictive picture needs pericardiectomy — and the decision to wait is made on imaging evidence of inflammation rather than on haemodynamics. ([[sources/pericarditis-acc-2025]])
+- **No trial defines the optimal work-up.** Whether to proceed to catheterisation, to CMR, or to combine them has never been tested against an outcome; the choice reflects local availability and the degree of diagnostic uncertainty.
+- **The discordance threshold varies by institutional method.** The systolic area index and the various respiratory-discordance ratios are not standardised across laboratories, which is part of why high-fidelity catheters are insisted upon rather than optional. ([[sources/rhc-hf-ehj-2025]], rating: high)
 
 ## Connections
-- Related to [[concepts/Right-Heart-Catheterization]]
-- Related to [[entities/RCM]]
-- Related to [[entities/Heart-Failure]]
-- Related to [[entities/ATTR-Amyloidosis]]
-- Related to [[entities/Anderson-Fabry-Disease]]
-- Related to [[concepts/pulmonary-hypertension]]
+
+- [[concepts/Constrictive-Pericarditis]] — transient versus chronic disease, imaging and pericardiectomy
+- [[entities/RCM]] — restrictive cardiomyopathy in depth
+- [[concepts/Cardiac-Tamponade]] — the other filling obstruction, and the y-descent that separates them
+- [[concepts/Pericarditis]] — the inflammatory process that precedes constriction
+- [[concepts/RHC-Clinical-Applications]] — where the ratio and respiratory behaviour are used clinically
+- [[concepts/RHC-Haemodynamic-Interpretation]] — how simultaneous pressures are measured and read
+- [[entities/Heart-Failure]] — the syndrome both conditions present with
+- [[entities/ATTR-Amyloidosis]] — the commonest cause of restrictive cardiomyopathy in adults
+- [[entities/Anderson-Fabry-Disease]] — an infiltrative cause with specific therapy
+- [[concepts/Pulmonary-Hypertension]] — the post-capillary picture both can produce
 
 ## Sources
+
 - [[sources/hemodynamics-circ-2012]]
+- [[sources/pericarditis-acc-2025]]
 - [[sources/rhc-hf-ehj-2025]]

@@ -117,7 +117,7 @@ exons, humans, incidence, phenotype, treatment outcome
 - [[entities/Flecainide]] — most common add-on antiarrhythmic; mechanism debate (Na⁺ channel vs direct RYR2 inhibition)
 
 ## Wiki Pages Updated
-- [[sources/RYR2-CPVT-CircEP-2025]] — created
+- `wiki/sources/RYR2-CPVT-CircEP-2025.md` — created
 - [[entities/RYR2]] — updated with domain-specific age of onset, 263-variant catalog, structural mechanisms, variant-specific treatment data
 - [[entities/CPVT]] — updated with 964-patient database statistics, median onset, variant-specific therapeutic data
 - [[wiki/sourceindex]] — updated

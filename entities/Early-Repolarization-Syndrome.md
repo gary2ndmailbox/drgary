@@ -2,7 +2,8 @@
 dg-publish: true
 title: "Early Repolarization Syndrome"
 tags: [channelopathies, inherited-arrhythmias, sudden-cardiac-death, ERS]
-last_updated: 2026-04-11
+last_updated: 2026-11-05
+aliases: ["ERS", "Early Repolarization"]
 ---
 
 # Early Repolarization Syndrome (ERS)
@@ -20,6 +21,7 @@ Early repolarization syndrome is a channelopathy defined by the presence of earl
 - **High-risk features:** Inferolateral ERP with horizontal/downsloping ST segments, recurrent syncope, family history of SCD — may benefit from ILR or EPS. ([[sources/channelopathies-jaha-2025]])
 - **Management:** ICD for survivors of sudden cardiac arrest. Pharmacotherapy: quinidine (suppresses Ito-driven VF), isoproterenol (restores epicardial AP dome via Ca²⁺ channel current), PDE-III inhibitors — cilostazol/milrinone (inhibit Ito, augment ICa,L, reverse phase 2 reentry). ([[sources/channelopathies-jaha-2025]])
 - **Emerging:** VF Mapping trial (NCT03764592): noninvasive electrocardiographic imaging to identify VF substrates for ablation in BrS/ERS. ARumenamide-787 shows promise for J-wave syndromes. ([[sources/channelopathies-jaha-2025]])
+- **Athletes:** concealed ERS is cleared at **Class IIa** for all competitive sport, and post-arrest or electrocardiographically evident ERS at **Class IIb** after disease-specific treatment and three months asymptomatic (2015 AHA/ACC Task Force 10). ([[sources/competitive-athletes-channelopathies-aha-2015]], rating: high)
 
 - **ESC 2022 guideline recommendations:**
   - ERP defined as J-point elevation ≥1 mm in ≥2 adjacent inferior and/or lateral ECG leads: **Class I**. ([[sources/VA-SCD-ESC-2022]])
@@ -44,7 +46,7 @@ Early repolarization syndrome is a channelopathy defined by the presence of earl
 - Related to [[concepts/Cardiac-Action-Potential]]
 - Related to [[concepts/Shanghai-Score-System]]
 - Related to [[concepts/Sudden-Cardiac-Death]]
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[entities/Brugada-Syndrome]]
 - Related to [[entities/Short-QT-Syndrome]]
 - Related to [[entities/Idiopathic-Ventricular-Fibrillation]]
@@ -53,3 +55,4 @@ Early repolarization syndrome is a channelopathy defined by the presence of earl
 ## Sources
 - [[sources/VA-SCD-ESC-2022]]
 - [[sources/channelopathies-jaha-2025]]
+- [[sources/competitive-athletes-channelopathies-aha-2015]]

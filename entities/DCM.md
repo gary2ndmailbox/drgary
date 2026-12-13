@@ -2,226 +2,140 @@
 dg-publish: true
 title: "Dilated Cardiomyopathy (DCM)"
 tags: [cardiomyopathy, genetics, sudden-cardiac-death, heart-failure]
-last_updated: 2026-05-10
+last_updated: 2026-12-13
+aliases: ["Dilated Cardiomyopathy", "IDCM"]
+summary: "Left ventricular dilatation with systolic dysfunction unexplained by loading conditions or CAD; ~30% monogenic (TTN, LMNA, FLNC, RBM20, BAG3, SCN5A, DSP, PLN), managed with HFrEF GDMT and genotype-informed ICD/VT strategies."
 ---
 
 # Dilated Cardiomyopathy (DCM)
 
+**Contents.** [Details](#details) · [Diagnosis](#diagnosis) · [Causes and Mimics](#causes-and-mimics) · [Genetics](#genetics) · [Genetic Testing](#genetic-testing) · [Hypertrabeculation — a Trait, Not a Prognosis](#hypertrabeculation--a-trait-not-a-prognosis) · [Management, Arrhythmias, Sports, and Pregnancy Overview](#management-arrhythmias-sports-and-pregnancy-overview) · [Contradictions / Open Questions](#contradictions--open-questions) · [Connections](#connections) · [Sources](#sources)
+
+**Detailed pages.**
+
+| Detailed page | Covers |
+|---|---|
+| [[concepts/DCM-Management-and-Devices]] | Four-pillar GDMT, TRED-HF, genotype LVRR, Sammani VA predictors, ICD thresholds, NICM VT ablation, sports, pregnancy, and gene therapy |
+| [[concepts/VA-Risk-Stratification-DCM]] | Dedicated ventricular arrhythmia and SCD risk stratification beyond LVEF |
+| [[concepts/Genetic-Testing-in-Cardiomyopathy]] | Panel design, cascade screening, and variant interpretation across cardiomyopathies |
+| [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy]] | Substrate mapping, anteroseptal vs inferolateral scar, and epicardial access |
+| [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] | Maternal mWHO tiers, medication switches, and obstetric coordination |
+| [[concepts/LV-Hypertrabeculation]] | Diagnostic criteria, genetic distribution, and absence of independent prognostic or embolic risk |
+
 ## Details
-Dilated cardiomyopathy (DCM) is defined as LV dilatation and global or regional systolic dysfunction not explained solely by abnormal loading conditions (hypertension, valve disease, congenital heart disease) or coronary artery disease. Prevalence in adults is 0.036–0.400%. DCM is the leading indication for cardiac transplantation. Pharmacological management follows standard heart failure guidelines; ICD decisions are increasingly genotype-informed.
+
+Dilated cardiomyopathy (DCM) is defined as left ventricular dilatation with global or regional systolic dysfunction not explained solely by abnormal loading conditions (hypertension, valve disease, congenital heart disease) or coronary artery disease; right ventricular involvement may coexist but is not required ([[sources/esc-cmp-2023]], rating: very high). Adult prevalence is 0.036–0.400%, and DCM is the leading indication for cardiac transplantation. Roughly 30% of patients carry a monogenic cause; the remainder reflect non-genetic insults (viral myocarditis, autoimmunity, alcohol, anthracyclines or trastuzumab, metabolic disease, peripartum cardiomyopathy, and tachycardia-induced cardiomyopathy) often acting on inherited susceptibility under a "second-hit" model. Pharmacological therapy follows HFrEF guidelines, whereas ICD, VT ablation, and exercise decisions are increasingly genotype-informed.
 
 ## Key Facts
 
 ### Diagnosis
-- LV dilatation + systolic dysfunction (regional or global). Right ventricular involvement may be present but is not required. ([[sources/esc-cmp-2023]])
-- "Isolated left ventricular dilatation" with normal EF does not fulfill DCM criteria but may represent early DCM. ([[sources/esc-cmp-2023]])
-- Non-genetic causes include: viral myocarditis, autoimmune, toxic (alcohol, anthracyclines, trastuzumab), metabolic, peripartum, and tachycardia-induced CMP. ([[sources/esc-cmp-2023]])
-- CMR is recommended at baseline; key CMR findings — lateral wall epicardial LGE suggests dystrophinopathy; subepicardial/midwall LGE at basal septum ± inferolateral extension suggests sarcoidosis; apical transmural LGE suggests Chagas disease. ([[sources/esc-cmp-2023]])
-- NT-proBNP/BNP and high-sensitivity troponin T carry diagnostic, prognostic, and therapeutic monitoring value. ([[sources/esc-cmp-2023]])
-- **Pinto 2016 diagnostic criteria for at-risk relatives:** First-degree relatives require ECG + echocardiogram from childhood; annually through adolescence; every 2–3 years in adults. **Major criteria:** LVEF 45–50% OR LVEDD >2 SD above normal + ≥5 mm below classic DCM threshold. **Minor criteria (≥2 = Probable):** LBBB or AV conduction block; VAs >100/24h or NSVT ≥120 bpm; regional wall motion abnormality; LGE on CMR; EMB abnormalities; positive cardiac autoantibodies. **Categories:** Definite (LVEF <45% + LVEDD >2SD+5mm); Probable (LVEF 45–50% alone OR ≥2 minor criteria); Possible (1 major OR 1 minor — warrants closer follow-up). ([[sources/dcm-precision-hfreview-2022]], rating: high)
+- **Core criteria and early phenotypes:** LV dilatation with global or regional systolic dysfunction unexplained by abnormal loading or CAD; isolated LV dilatation with normal LVEF does not fulfill DCM criteria but may signify early disease. **Hypokinetic non-dilated cardiomyopathy (HNDCM)** (ESC 2022) exhibits wall-motion abnormality without classic dilatation and is managed identically to DCM for VA/SCD risk. ([[sources/esc-cmp-2023]], rating: very high; [[sources/VA-SCD-ESC-2022]], rating: very high)
+- **Baseline CMR and biomarkers:** NT-proBNP/BNP and high-sensitivity troponin T assist diagnosis, prognosis, and monitoring; baseline CMR LGE patterns narrow etiology ([[sources/esc-cmp-2023]]):
+
+| CMR pattern | Suggests |
+|---|---|
+| Lateral wall epicardial LGE | Dystrophinopathy |
+| Subepicardial/midwall LGE at the basal septum ± inferolateral extension | Sarcoidosis |
+| Apical transmural LGE | Chagas disease |
+
+- **Pinto 2016 criteria for at-risk relatives** (ECG and echo from childhood, annually through adolescence, then every 2–3 years in adults; [[sources/dcm-precision-hfreview-2022]], rating: high):
+
+| Category | Criteria |
+|---|---|
+| Major | LVEF 45–50% OR LVEDD >2 SD above normal plus ≥5 mm below the classic DCM threshold |
+| Minor (≥2 = probable) | LBBB or AV conduction block; VAs >100/24 h or NSVT ≥120 bpm; regional wall motion abnormality; LGE on CMR; EMB abnormalities; positive cardiac autoantibodies |
+| Definite | LVEF <45% plus LVEDD >2 SD + 5 mm |
+| Probable | LVEF 45–50% alone OR ≥2 minor criteria |
+| Possible | 1 major OR 1 minor (warrants closer follow-up) |
+
+### Causes and Mimics
+- **Non-genetic insults and second-hit model:** viral myocarditis, autoimmune disease, toxins (alcohol, anthracyclines, trastuzumab), metabolic disease, peripartum cardiomyopathy, and tachycardia-induced cardiomyopathy frequently unmask genetic predisposition; *TTN* truncating variants (*TTN*tv) are enriched in alcoholic (13.5%) and cancer-therapy-induced cardiomyopathy. ([[sources/esc-cmp-2023]], rating: very high)
+- **Mitochondrial DCM:** nuclear- and mtDNA-encoded genes (*TAFAZZIN* / Barth syndrome, *DNAJC19* / DCMA, *TWNK/C10orf2*, *MGME1*, OXPHOS complex I/III/IV deficiencies) are **absent from standard DCM panels**. Order whole-genome sequencing first-line when maternal inheritance, multisystem disease, elevated lactate, hearing loss, or diabetes coexist; mitochondrial HCM can also progress to DCM. See [[concepts/Mitochondrial-Cardiomyopathy]] and [[concepts/Heteroplasmy]]. ([[sources/mitochondrial-cv-aha-2025]], rating: very high)
+- **Peripartum cardiomyopathy (PPCM):** presents in the last month of pregnancy through 5 months postpartum (risk factors: African ancestry, multiparity, hypertensive disorders of pregnancy, advanced maternal age). ~15% carry loss-of-function DCM variants at frequencies matching DCM cohorts; *FLNC* and *DSP* carry comparable VA risk, and *LAMP2* (Danon) or *DMD* may present first as PPCM. See [[entities/Peripartum-Cardiomyopathy]]. ([[sources/DCM-Lancet-2023]], rating: very high; [[sources/peripartum-cmp-nejm-2024]], rating: high)
 
 ### Genetics
-- Genetic yield: ~30% of DCM patients carry a monogenic cause. ([[sources/esc-cmp-2023]])
-- Most common genes: TTN (truncating variants, ~25% familial / ~18% sporadic), LMNA, RBM20, MYH7, SCN5A, and others.
-- **ClinGen Gene-Disease Validity for DCM (2026-05-09):** Definitive DCM genes: TTN, LMNA, MYH7, SCN5A, DES, FLNC, BAG3, RBM20, TNNC1, TNNT2. Strong DCM genes: TNNI3 (both AD and AR), VCL, CAMK2D. Moderate: TPM1, BAG5 (AR). Limited: CSRP3, DSG2, SGCD, CDH2, MYH6, ANKRD1. **Disputed: PKP2** (disputing 05/30/2025) — a major ARVC gene that does NOT have confirmed DCM causation by ClinGen. MYBPC3 has only limited DCM evidence (03/04/2026) despite being the #1 HCM gene. See [[concepts/ClinGen-Gene-Disease-Validity]] and [[sources/clingen-summary-2026-05-09]]. ([[sources/clingen-summary-2026-05-09]], rating: high)
-- Key genotype–phenotype associations:
-  - LMNA [[LMNA]]: conduction disease/AF precede cardiomyopathy; highest malignant VA risk; specific ICD risk calculator (lmna-risk-vta.fr).
-  - RBM20 : severe phenotype, biventricular involvement.
-  - SCN5A [[SCN5A]]: overlap with channelopathy phenotype. First linked to DCM in 2004 (D1275N mutation). >20 SCN5A mutations now associated; >90% missense. Age-dependent penetrance. **Conduction defects (AV block, bundle branch block) precede DCM onset by 15–20 years** — a key diagnostic clue in unexplained IDCM. Arrhythmias in >90% of cases (AF, SSS, PVCs, VT). Three pathomechanisms proposed: (1) direct structural disruption of intercalated disc/cytoskeletal interactions or cation-leak-induced Ca²⁺ overload; (2) conduction-defect-mediated dyssynchrony → DCM; (3) long-lasting arrhythmia → tachycardia-induced CMP (reversible in MEPPC/R222Q). Standard HF therapy + avoid sodium channel blockers; paradoxical Na-channel blocker use (hydroquinidine/flecainide) in selected patients with high PVC burden, no significant conduction defects, and no CMR fibrosis. ([[sources/scn5a-jaccep-2018]], rating: high)
-  - MYBPC3: **second highest frequency** of disease-causing mutations in European multi-centre DCM cohort (38/294, 13%; Haas et al. 2014). Both missense and truncating mutations; phenotypic overlap with HCM and LVNC. The South Asian 25-bp intron 32 deletion (4% population prevalence, 6.99x HF risk) also produces DCM and restrictive CMP in addition to HCM. ([[sources/mybpc3-gene-2015]], rating: medium)
-  - TTN [[TTN]]: most common; peripartum CMP association (10% carry TTNtv). Higher rate of LV reverse remodeling (up to 70%) but also higher risk of atrial and ventricular tachyarrhythmias. ([[sources/esc-cmp-2023]], [[sources/HF-ESC-2021]])
-- TTNtv associated with alcoholic CMP (13.5% prevalence) and cancer therapy-induced CMP. ([[sources/esc-cmp-2023]])
-- "Second hit theory": genetic predisposition + environmental trigger (alcohol, pregnancy, chemotherapy) drives phenotypic expression. ([[sources/esc-cmp-2023]])
+Whole-cohort monogenic yield is **~30%** ([[sources/esc-cmp-2023]]); a pre-ClinGen 2018 review estimated nearly 40% in familial DCM across >50 genes, with ~13% carrying ≥2 variants (associated with worse prognosis) ([[sources/genetics-dcm-ccreports-2018]], rating: medium).
 
-### GWAS and Polygenic Risk
-- **Inverse HCM-DCM risk loci (Tadros et al.):** Several GWAS loci at MYBPC3, ALPK3, and FHOD3 show opposing effect directions for HCM vs. DCM — the same SNP allele that increases HCM susceptibility has the opposite allele increasing DCM susceptibility. This biologically confirms that HCM (sarcomere stiffness/hypercontractility) and DCM (sarcomere insufficiency/hypocontractility) represent opposite poles of a shared contractility-gene axis. **Therapeutic implication:** mavacamten (reduces myosin cross-bridge engagement; approved for HCM) and omecamtiv mecarbil (increases myosin cross-bridge formation; in development for DCM) pharmacologically target opposing ends of this same axis. See [[entities/HCM]] and [[concepts/GWAS-Cardiac-Genetics]]. ([[sources/gwas-arrhythmias-cmp-genes-2025]], rating: high)
-- **Jurgens 2024 DCM PRS — multi-ancestry validation:** Multi-ancestry GWAS + MTAG-derived PRS validated in three populations: **OR 1.73 (European)**, **1.61 (African)**, and **1.34 (Admixed-American)** per SD increase in PRS for DCM case status. This is the most ancestry-diverse cardiac PRS validation for any cardiomyopathy to date and demonstrates that DCM polygenic risk architecture generalises across ancestries better than most cardiac GWAS. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- **BAG3 p.C151R common variant modifier:** A common low-frequency BAG3 variant (p.C151R) is associated with DCM risk with an effect size larger than typical GWAS SNPs — occupying the intermediate spectrum between common and rare variants. Operates as a modifier in addition to, and independent of, rare TTN/LMNA pathogenic variants. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
+**ClinGen gene-disease validity for DCM** (2026-05-09; [[sources/clingen-summary-2026-05-09]], rating: high):
 
-### Mitochondrial DCM
-- Several nuclear-encoded and mtDNA-encoded mitochondrial gene variants cause DCM; **not included in standard DCM panels** — a negative panel does not exclude a mitochondrial cause. ([[sources/mitochondrial-cv-aha-2025]], rating: very high)
-- Key nuclear-encoded mitochondrial genes causing DCM:
-  - *TAFAZZIN* (Barth syndrome, X-linked): DCM + hypertrabeculation + LQT + WPW; often presents in infancy; may stabilise by age 5–6; mean life expectancy 40 y
-  - *DNAJC19* (DCMA syndrome, AR): DCM + ataxia + LQT; most deaths by 15 months
-  - *TWNK/C10orf2* (mtDNA depletion, AD): DCM, SCD, PVCs
-  - *MGME1* (mtDNA depletion, AR): DCM
-  - OXPHOS complex deficiencies (complex I, III, IV; >30 nuclear genes, AR): DCM in the context of multisystem disease (Leigh syndrome phenotype)
-- DCM may arise secondarily after mitochondrial HCM progresses to systolic dysfunction. ([[sources/mitochondrial-cv-aha-2025]])
-- WGS is recommended as first-line for suspected mitochondrial DCM; clinical clues include maternal inheritance, multisystemic features, elevated serum lactate, hearing loss, or diabetes. ([[sources/mitochondrial-cv-aha-2025]])
-- See [[concepts/Mitochondrial-Cardiomyopathy]] and [[concepts/Heteroplasmy]] for full detail.
+| Evidence tier | Genes |
+|---|---|
+| Definitive | *TTN*, *LMNA*, *MYH7*, *SCN5A*, *DES*, *FLNC*, *BAG3*, *RBM20*, *TNNC1*, *TNNT2* |
+| Strong | *TNNI3* (AD and AR), *VCL*, *CAMK2D* |
+| Moderate | *TPM1*, *BAG5* (AR) |
+| Limited | *CSRP3*, *DSG2*, *SGCD*, *CDH2*, *MYH6*, *ANKRD1*, *MYBPC3* (since 2026-03-04) |
+| Disputed | *PKP2* (disputing classification 2025-05-30) |
 
-### Management
-- Pharmacological treatment follows **ESC 2021 HF Guidelines**: four-pillar therapy — ACEi/ARNI + beta-blocker + MRA + **SGLT2 inhibitors** (dapagliflozin or empagliflozin; Class I regardless of diabetes status). SGLT2i reduces CV death and worsening HF. ([[sources/esc-cmp-2023]], [[sources/HF-ESC-2021]])
-- **ESC 2021 minimum genetic panel for DCM/HNDC (Class I for all patients):** TTN, LMNA, MYH7 (MHC), TNNT, troponin-C, MYPC, RBM20, PLN, SCN5a, BAG3, actin alpha cardiac muscle, nexilin, tropomyosin-1, vinculin. Additional large panels may be considered for clear familial history or structural phenotype, by preference combined with family segregation analysis. ([[sources/HF-ESC-2021]])
-- **TRED-HF:** Withdrawal of medical therapy in non-ischaemic DCM achieving partial/complete LVEF recovery (>40%) led to relapse in 44% within 6 months, with early LV remodelling changes even in non-relapsers — supports long-term continuation of medical therapy even after EF normalisation. ([[sources/HF-ESC-2021]])
-- **Genotype-specific LVRR:** ~40% of DCM patients achieve significant LVRR with OMT + device therapy; process requires 6 months–2 years. **TTN** pathogenic variants associated with **higher likelihood of LVRR** (Verdonshot et al.; confirmed by dal Ferro et al.). **LMNA, FLNC, DES, DMD**, and other cytoskeletal/Z-disk gene variants associated with **lower LVRR rates** (dal Ferro et al.). ([[sources/dcm-precision-hfreview-2022]], rating: high)
-- **"Apparent healing phenomenon":** ~15% of DCM patients normalise LV size and function under OMT and maintain normal function at 10-year follow-up. However, **5% deteriorate again by 15 years** (progressive HF, transplantation, or ICD requirement). Lifelong therapy and follow-up required even after apparent LV normalisation. ([[sources/dcm-precision-hfreview-2022]], rating: high)
-- Anticoagulation and rate/rhythm control for AF as per standard guidelines.
-- ICD primary prevention: LVEF ≤35% after ≥3 months of OMT (as per HF guidelines, Class I/IIa, Level A).
-- **Genotype-guided ICD thresholds:** ICD should be considered in LMNA, PLN, FLNC, RBM20, DES, TMEM43 variants even with LVEF >35% in the presence of additional risk factors (NSVT, syncope, LGE, male sex). ([[sources/esc-cmp-2023]])
-- Cardiac transplantation and LVAD for end-stage HF refractory to medical therapy. ([[sources/esc-cmp-2023]])
-- **IV iron supplementation (ESC 2023 update):** In HFrEF (and HFmrEF) with iron deficiency (transferrin saturation <20% OR serum ferritin <100 μg/L):
-  - To improve symptoms and QoL: **Class I, Level A** *(upgraded from Class IIa in 2021 ESC HF guidelines)*. ([[sources/HF-update-ESC-2023]])
-  - Ferric carboxymaltose or ferric derisomaltose to reduce HF hospitalization risk: **Class IIa, Level A**. ([[sources/HF-update-ESC-2023]])
-- **Post-discharge strategy (STRONG-HF, ESC 2023):** Intensive oral HF therapy up-titration pre-discharge + close follow-up visits (congestion, BP, HR, NT-proBNP, K+, eGFR) in first 6 weeks after HF hospitalization — **Class I, Level B** to reduce HF rehospitalization or death. ([[sources/HF-update-ESC-2023]])
+*PKP2* is disputed for DCM despite being the primary ARVC gene (prompting phenotype re-evaluation for ARVC/ALVC), and *MYBPC3* holds only Limited DCM evidence; see [[concepts/ClinGen-Gene-Disease-Validity]].
 
-### SCD Prevention
-- SCD risk varies substantially by genotype; LMNA, FLNC, and RBM20 carry the highest risk.
-- Gene-specific risk calculators: LMNA risk-VTA calculator; PLN p.Arg14del risk calculator. ([[sources/esc-cmp-2023]])
-- ICD for secondary prevention (cardiac arrest, haemodynamically compromised sustained VT): Class I. ([[sources/esc-cmp-2023]])
+**Genotype-phenotype associations**
 
-### VA Risk Predictors — Meta-Analysis Data (Sammani 2020)
-- Annual event rate of sustained VA in non-ischaemic DCM: **4.5%** (55 studies, 11,451 patients). ([[sources/VA-DCM-Sammani-2020]])
-- Pooled hazard ratios for sustained VA:
-  - LGE presence: HR 5.55 [4.02–7.67] — **strongest single predictor** ([[sources/VA-DCM-Sammani-2020]])
-  - Prior sustained VA: HR 4.15 [1.32–13.02] ([[sources/VA-DCM-Sammani-2020]])
-  - Hypertension: HR 1.95 [1.26–3.00] ([[sources/VA-DCM-Sammani-2020]])
-  - LVEF per 10% decrease (echo only): HR 1.45 [1.19–1.78] — significant; but non-significant when CMR and echo are pooled ([[sources/VA-DCM-Sammani-2020]])
-  - LV dilatation (LVEDV or LVESV per 10 mL/m²): HR 1.10 — small but significant ([[sources/VA-DCM-Sammani-2020]])
-  - Younger age (per 10-year increase): HR 0.82 [0.74–1.00] — protective ([[sources/VA-DCM-Sammani-2020]])
-- Non-pooled signals: nsVT (9/14 studies significant), TWA (HR 6.5), PLN/LMNA/FLNC mutations. ([[sources/VA-DCM-Sammani-2020]])
-- LVEF categorical cutoffs (<30%, <35%) non-significant in pooled analysis; LVEF alone is insufficient for risk stratification. ([[sources/VA-DCM-Sammani-2020]])
-- See [[concepts/VA-Risk-Stratification-DCM]] for full detail.
+| Gene | Key features | Clinical implication |
+|---|---|---|
+| *TTN* | Most common monogenic cause (15–25% of DCM); A-band *TTN*tv OR 49.8 vs central I-band low-PSI OR 1.5. Triple mechanism: haploinsufficiency, late truncated-protein toxicity (up to 50% of titin pool, younger transplant), and progressive PQC failure (UPS inhibition and CRISPR rescue hiPSC-CMs). | Highest reverse-remodeling rate (~70%), but elevated atrial/ventricular tachyarrhythmia risk; enriched in PPCM, alcoholic, and anthracycline CMP. ([[sources/TTN-CVResearch-2022]], rating: high; [[sources/esc-cmp-2023]]) |
+| *LMNA* | Conduction disease and AF precede cardiomyopathy; highest malignant VA risk. ([[entities/LMNA]]) | Gene-specific ICD calculator (lmna-risk-vta.fr). ([[sources/esc-cmp-2023]]) |
+| *RBM20* | Splicing regulator of *TTN*, *MYH7*, *TNNT2*; 1–5% of familial DCM; high penetrance, AF, rapidly progressive biventricular HF. | Behaves like *LMNA*; no gene-specific calculator. See [[entities/RBM20]]. ([[sources/esc-cmp-2023]]; [[sources/genetics-dcm-ccreports-2018]]) |
+| *SCN5A* | >20 mutations, >90% missense (first D1275N); conduction disease precedes DCM by 15–20 years; >90% have arrhythmia (AF, SSS, PVCs, VT) via intercalated-disc disruption, cation-leak Ca²⁺ overload, dyssynchrony, or tachycardia-induced CMP (reversible in MEPPC/R222Q). | Standard HF therapy; avoid sodium-channel blockers except paradoxical hydroquinidine/flecainide in high PVC burden without conduction disease or fibrosis. ([[sources/scn5a-jaccep-2018]], rating: high) |
+| *MYBPC3* | 13% (38/294) in Haas 2014 European cohort; overlap with HCM/LVNC; South Asian 25-bp intron 32 deletion (4% prevalence, 6.99× HF risk) also causes DCM/RCM. | Only Limited ClinGen DCM validity despite leading HCM role. ([[sources/mybpc3-gene-2015]], rating: medium) |
+| *FLNC* | Truncating variants saturate ubiquitin-proteasome and autophagy → Z-disc proteostasis failure → myofibril disintegration. | High VA risk, low reverse remodeling; exercise restriction even if phenotype-negative. ([[sources/DCM-Lancet-2023]], rating: very high) |
+| *PLN* | R14del impairs Ca²⁺ handling; PLN aggregation precedes fibrosis; unfolded-protein response in hiPSC-CMs. | Treatment-resistant HF and arrhythmia; gene-specific risk calculator. ([[sources/esc-cmp-2023]]) |
+| *BAG3* | Haploinsufficiency disrupts Z-discs, HSP70 autophagy, and mitochondria, lowering myofilament force. | High penetrance after age 40. ([[sources/DCM-Lancet-2023]]) |
+| *DSP* | Truncating variants disrupt intercalated junctions and Na/Ca handling; plakoglobin release suppresses Wnt/β-catenin → adipogenesis/fibrosis; inferior subepicardial LGE. | ~30% present with chest pain, troponin release, and ECG changes mimicking myocarditis. ([[sources/DCM-Lancet-2023]]) |
+| Sarcomere (*MYH7*, *TPM1*, *TNNT2*) | Haploinsufficiency elevates metabolic demand, shifts substrate to glucose, and causes oxidative/mitochondrial stress → eccentric remodeling. | — ([[sources/DCM-Lancet-2023]]) |
 
-### TTNtv-DCM — Molecular Pathomechanisms
-- TTNtv are the most common genetic cause of DCM (15–25% of DCM cohorts). Also most common genetic predisposition in peripartum, alcoholic, and anthracycline-induced CMP. ([[sources/TTN-CVResearch-2022]], rating: high)
-- **Location-dependent risk:** A-band TTNtv → **OR 49.8** for DCM (prevalence 10.74% vs. control 0.24%). Central I-band TTNtv in low-PSI exons → OR 1.5 (near-population risk). Risk is proportional to the percentage of cardiac transcripts that include the truncated exon. ([[sources/TTN-CVResearch-2022]], rating: high)
-- **Triple pathomechanism (Fomin et al., Sci Transl Med 2021):**
-  1. **Titin haploinsufficiency** (lifelong): reduced wt-titin protein content → fewer sarcomeres per unit area → chronic contractile deficiency.
-  2. **Truncated protein toxicity** (late-onset): tr-titin proteins stably expressed in adult TTNtv-DCM hearts (up to 50% of total titin pool); sequestered in cytoplasmic aggregates (not incorporated into sarcomeres). Higher tr-titin content correlates with younger age at transplantation.
-  3. **PQC deregulation** (progressive): UPS overwhelmed and downregulated (including reduced MuRF1); increased autophagy as partial compensation. Nonsense-mediated decay of TTNtv mRNA is NOT a prominent feature in adult hearts. ([[sources/TTN-CVResearch-2022]], rating: high)
-- **Therapeutic proof-of-concept:** In TTNtv hiPSC-CMs: UPS inhibition increased wt-titin and improved contractility (despite raised tr-titin). **CRISPR/Cas9 correction** of TTNtv fully normalized wt-titin, eliminated tr-titin, and restored contractility — strongest proof-of-concept for gene correction in TTNtv-DCM. ([[sources/TTN-CVResearch-2022]], rating: high)
+- **GWAS and polygenic risk:** loci at *MYBPC3*, *ALPK3*, and *FHOD3* show **opposing effect directions for HCM and DCM**, placing HCM (sarcomere stiffness; mavacamten) and DCM (sarcomere insufficiency; omecamtiv mecarbil) on opposite ends of one contractility axis. The **Jurgens 2024 DCM PRS** validated across ancestries (OR 1.73 European, 1.61 African, 1.34 Admixed-American per SD), and low-frequency ***BAG3* p.C151R** acts as an independent modifier. See [[concepts/GWAS-Cardiac-Genetics]] and [[concepts/Polygenic-Risk-Score]]. ([[sources/gwas-arrhythmias-cmp-genes-2025]], rating: high)
 
-### HFSA 2018 — Genetic Testing Yield and Gene-Specific Guidance
-- Overall genetic yield in DCM: ~10–40% in familial DCM; ~10–25% in isolated (non-familial) DCM ([[sources/genetic-cmp-jcf-2018]] — very high)
-- TTN truncating variants (TTNtv) are the most common genetic finding (10–20% of DCM). Interpretation is challenging: TTNtv frequency in the general population, non-segregating cases, and population-level LV function decrements suggest some TTNtv may function as risk alleles rather than fully penetrant pathogenic variants ([[sources/genetic-cmp-jcf-2018]] — very high)
-- LMNA is the second most common DCM cause (~5.5%); gene-specific early ICD consideration before LVEF <35% (Guideline 9 of HFSA 2018) ([[sources/genetic-cmp-jcf-2018]] — very high)
-- BAG3 (chaperone regulator) and RBM20 (RNA splicing) each account for ~2% of DCM and represent novel molecular mechanisms; adding TTN and BAG3 to DCM panels increases yield by >10% ([[sources/genetic-cmp-jcf-2018]] — very high)
-- For peripartum cardiomyopathy: rare variants in DCM genes are found; TTNtv rates are similar to the DCM population — a genetic evaluation should be considered ([[sources/genetic-cmp-jcf-2018]] — very high)
-- Genetic testing in mothers of Duchenne/Becker muscular dystrophy patients is important: carrier females may develop DCM in the 3rd–5th decade ([[sources/genetic-cmp-jcf-2018]] — very high)
-- Multigene panel testing is the standard of care for DCM; all HCM and ARVC genes should be included in DCM panels owing to gene/phenotype overlap ([[sources/genetic-cmp-jcf-2018]] — very high)
+### Genetic Testing
 
-### EHJ 2024 — EOAF Genetic Yield Comparable to Non-Familial DCM
-- **Diagnostic yield in EOAF (~10%) matches non-familial DCM:** The genetic yield of broad cardiomyopathy/arrhythmia panel testing in EOAF patients is ~10% — comparable to the ~10% yield in non-familial (sporadic) DCM. By contrast, familial DCM yields ~50% and mean DCM yield averages ~19%. This parallel supports a Class IB-equivalent justification for genetic testing in EOAF, yet ESC guidelines currently carry only a Class IIb (ACC/AHA) recommendation for AF <45 years — while DCM carries a Class IB recommendation. ([[sources/genetic-eoaf-ehj-2024]], rating: high)
-- **Cardiomyopathy genes dominate the EOAF P/LP landscape:** In the largest EOAF genetic study (Yoneda et al., n=1293), DCM-associated genes accounted for 7.2% of all EOAF patients, HCM genes 3.3%, and ARVC genes 2.9% of EOAF patients — reinforcing the DCM–EOAF genetic overlap and the rationale for including DCM genes in any EOAF panel. ([[sources/genetic-eoaf-ehj-2024]])
+| Guideline | Recommendation | Class | Source |
+|---|---|---|---|
+| ESC 2021 HF | Minimum DCM panel in all patients: *TTN*, *LMNA*, *MYH7*, *TNNT2*, *TNNI3*, *MYBPC3*, *RBM20*, *PLN*, *SCN5A*, *BAG3*, *ACTC1*, *NEXN*, *TPM1*, *VCL* | I | [[sources/HF-ESC-2021]] (very high) |
+| ESC 2022 VA/SCD | *LMNA*, *PLN*, *RBM20*, *FLNC* in DCM/HNDCM with AV conduction delay <50 years OR family history of DCM/HNDCM or SCD <50 years | I | [[sources/VA-SCD-ESC-2022]] (very high) |
+| ESC 2022 VA/SCD | Apparently sporadic DCM/HNDCM at young age or with inherited-etiology features | IIa | [[sources/VA-SCD-ESC-2022]] |
+| ESC 2022 VA/SCD | ECG + echo in first-degree relatives if index <50 years, inherited features, or familial DCM/HNDCM or premature unexpected SD | I | [[sources/VA-SCD-ESC-2022]] |
+| AHA 2022 HF | Genetic counseling and testing reasonable in selected nonischemic cardiomyopathy | 2a | [[sources/HF-AHA-2022]] (very high) |
+| AHA 2022 HF | Genetic screening and counseling for first-degree relatives of genetic cardiomyopathy | 1 | [[sources/HF-AHA-2022]] |
 
-### Lancet 2023 Seminar — Molecular Pathomechanisms and Future Therapy
+Expected yield is **10–40%** in familial DCM (some cohorts ~50%) and **10–25%** in isolated DCM (pooled mean ~19%; ESC 2023 ~30%): *TTN* 10–20%, *LMNA* 5.5%, *BAG3* and *RBM20* ~2% each (adding *TTN* and *BAG3* increases yield >10%). Include HCM and ARVC genes for overlap, consider testing in PPCM and Duchenne/Becker carrier mothers (DCM in 3rd–5th decade), and note that some *TTN*tv behave as incomplete-penetrance risk alleles ([[sources/genetic-cmp-jcf-2018]], rating: very high). In early-onset AF (n=1,293), cardiomyopathy/arrhythmia panels yield ~10% P/LP (DCM genes 7.2%, HCM 3.3%, ARVC 2.9%) ([[sources/genetic-eoaf-ehj-2024]], rating: high). See [[concepts/Genetic-Testing-in-Cardiomyopathy]] and [[concepts/Cascade-Family-Screening]].
 
-#### Gene-Specific Molecular Mechanisms
-- **DSP (Desmoplakin):** Truncating LP/P variants disrupt intercalated junctions and Na/Ca channel handling. Plakoglobin is released from the desmosome complex → dislocates to cytosol and nucleus → downregulates canonical Wnt/β-catenin pathway → adipogenesis, fibrogenesis, and myocyte apoptosis. CMR: inferior sub-epicardial LGE pattern. Approximately 30% of DSP-related ACM presents with chest pain, troponin release, and ECG changes mimicking acute myocarditis. ([[sources/DCM-Lancet-2023]], rating: very high)
-- **FLNC (Filamin-C):** Truncating LP/P variants saturate the ubiquitin-proteasome and autophagy pathways → impair Z-disc proteostasis → separation of FLNC from Z-discs → myofibril disintegration. ([[sources/DCM-Lancet-2023]], rating: very high)
-- **PLN (Phospholamban):** PLN LP/P variants impair calcium handling; PLN protein aggregation is an early manifestation preceding cardiac dysfunction and fibrosis (confirmed in R14del zebrafish and mice models). Unfolded protein response is activated in PLN-R14del hiPSC-CMs. PLN-R14del-DCM is prone to treatment-resistant HF and arrhythmias. ([[sources/DCM-Lancet-2023]], rating: very high)
-- **BAG3:** BAG3 protein maintains sarcomere integrity, autophagy, apoptosis, and mitochondrial function. Haploinsufficiency → disrupted Z-discs + enhanced apoptosis sensitivity in cardiac and skeletal myocytes + disrupted HSP70-mediated autophagy + impaired sarcomeric protein turnover → reduced myofilament maximal force-generating capacity. High penetrance in patients >40 years. ([[sources/DCM-Lancet-2023]], rating: very high)
-- **Sarcomere genes generally (MYH7, TPM1, TNNT2):** Sarcomere haploinsufficiency → increased metabolic demand + shift toward glucose utilisation + oxidative and mitochondrial stress → hypertrophic cardiomyocyte growth + eccentric cardiac remodelling. ([[sources/DCM-Lancet-2023]], rating: very high)
+### Hypertrabeculation — a Trait, Not a Prognosis
+Left ventricular hypertrabeculation is present in **~30% of DCM** by fractal-dimension or Petersen criteria and adds **no independent prognostic risk** after adjusting for genotype, LGE, NYHA class, and LVEF (embolism HR 1.50, 95% CI 0.75–3.00; MVA HR 0.93, 0.59–1.48; advanced HF HR 0.82, 0.43–1.57) ([[sources/trabeculation-dcm-circ-2026]], rating: high). It clusters in benign genotypes (motor sarcomeric 57%, *TTN* 38%, genotype-negative 33%) and is rare in malignant ones (nuclear envelope 5% including *LMNA* 1/20, cytoskeleton/Z-disk 7%). **Do not anticoagulate for hypertrabeculation alone:** 5.1-year embolism was 3.2% without excess in hypertrabeculated patients, even in sinus rhythm with LVEF ≤40% (HR 1.89, 0.66–5.46); AF (HR 3.26) and lower LVEF (HR 1.04 per 1% drop) drove risk. See [[concepts/LV-Hypertrabeculation]].
 
-#### REALM-DCM — LMNA Pathway Therapy Failure
-- Phase 3, placebo-controlled REALM-DCM trial tested p38α-MAPK inhibitor (PF-07265803/ARRY-371797) in symptomatic LMNA-DCM — showed no benefit. Highlights the complexity of LMNA pathophysiology: LMNA controls nuclear function in cardiomyocytes, fibroblasts, endothelial, and inflammatory cells simultaneously; cardiac transcriptomes show enrichment of both cardiomyocyte survival transcripts and reactive fibrosis transcripts. Single-pathway inhibition is insufficient. ([[sources/DCM-Lancet-2023]], rating: very high)
+### Management, Arrhythmias, Sports, and Pregnancy Overview
+Full detail: [[concepts/DCM-Management-and-Devices]].
 
-#### Peripartum Cardiomyopathy
-- Defined as cardiomyopathy in last month of pregnancy or within 5 months of delivery, without another cause. Risk factors: African ancestry, multiparity, pre-eclampsia/hypertensive disorders of pregnancy, advanced maternal age.
-- Pathophysiology: "multiple hits" — insufficient vascular/metabolic cardiac adaptation + rapid hormonal fluctuations (prolactin, oestrogen, progesterone, FGF-21) + genetic predisposition (TTNtv in ~10%) + acquired triggers (pre-eclampsia, autoimmune, myocarditis). ([[sources/DCM-Lancet-2023]], rating: very high)
-- **Vasculohormonal model (Arany NEJM 2024):** Prolactin cleavage to a cardiotoxic 16-kDa fragment (cathepsin D) + placental sFlt-1 (VEGF decoy receptor, also mechanistically central to preeclampsia) together cause cardiac vascular rarefaction and damage in genetically susceptible women. sFlt-1 explains the epidemiologic link between PPCM and preeclampsia/multiple gestations. ([[sources/peripartum-cmp-nejm-2024]], rating: high)
-- **Shared genetic spectrum with DCM:** ~15% of PPCM patients carry loss-of-function variants in DCM genes — with nearly identical variant frequencies as DCM cohorts — supporting the concept that PPCM and DCM share a genetic substrate and differ primarily in the nature of the environmental "second hit" (pregnancy hormones vs. alcohol, chemotherapy, etc.). ([[sources/peripartum-cmp-nejm-2024]], rating: high)
-- **Gene-specific arrhythmia risk in PPCM:** FLNC and DSP variants (associated with VA risk in DCM) likely confer similar arrhythmia risk in PPCM; LAMP2 (Danon's disease) and DMD (Duchenne's) variants can first present as PPCM. ([[sources/peripartum-cmp-nejm-2024]], rating: high)
-- **Bromocriptine** (prolactin suppression) is under investigation in the REBIRTH RCT (NCT05180773; n=200; expected 2026); wearable defibrillator preferred over ICD given frequent cardiac recovery. ([[sources/peripartum-cmp-nejm-2024]], rating: high)
-- Outcomes range from complete recovery to transplantation. Genetic counselling and TTNtv testing recommended. See [[entities/Peripartum-Cardiomyopathy]] for full detail. ([[sources/DCM-Lancet-2023]], [[sources/peripartum-cmp-nejm-2024]])
-
-#### Sport and Exercise Thresholds
-- Low-to-moderate intensity recreational exercise: integral part of DCM management.
-- Contraindications for high-intensity exercise and competitive sports (shared decision-making required): LVEF <45%; unexplained syncope; extensive cardiac fibrosis at CMR or biopsy; high-risk genotype (LMNA, FLNC); frequent VT on Holter or exercise testing. ([[sources/DCM-Lancet-2023]], rating: very high)
-- **Exercise echocardiography for DCM vs athletic heart differentiation:** Inability to increase LVEF >11% OR peak LVEF >63% has **>80% sensitivity and >90% specificity for DCM** in athletes — superior to combined ECG + BNP + 24h-Holter + CMR (which fails to detect >30% of mild DCM in athletes with endurance training). ([[sources/dcm-precision-hfreview-2022]], rating: high)
-- **2020 ESC Sports Cardiology — criteria for high-intensity/competitive sports eligibility in DCM:** May be considered in asymptomatic individuals IF ALL of: LVEF 45–50%; no frequent or complex VAs on Holter or exercise testing; absence of LGE on CMR; ability to increase LVEF 10–15% during exercise; no high-risk genotype (LMNA or FLNC). **LMNA or FLNC carriers: high-intensity exercise prohibited even in phenotype-negative (gene+/phenotype−) individuals** — stronger than the general DCM restriction. ([[sources/dcm-precision-hfreview-2022]], rating: high)
-
-### AHA/ACC 2025 Sports Statement — DCM-Specific Guidance
-- **Genotype+/phenotype-:** Competitive sports participation **reasonable**. ([[sources/competitive-sports-aha-2025]], rating: very high)
-- **Clinical DCM:** Competitive sports participation **reasonable to consider** after comprehensive expert SDM; effect of vigorous exercise on DCM progression and SCA risk is unknown. ([[sources/competitive-sports-aha-2025]])
-- **LMNA variants:** Close surveillance warranted — preliminary evidence suggests higher cumulative lifetime exercise exposure is associated with lower LVEF in LMNA-DCM. Exercise restriction should be individualized for LMNA carriers; competitive sports participation requires particular caution and longitudinal surveillance. ([[sources/competitive-sports-aha-2025]])
-- **EF <40% or symptomatic DCM:** Higher risk — athletes should be explicitly informed of elevated risk before choosing to continue competitive sports. ([[sources/competitive-sports-aha-2025]])
-- ICD should NOT be implanted solely to enable competitive sports participation. ([[sources/competitive-sports-aha-2025]])
-- See [[concepts/Sports-Cardiology-SDM]] for full SDM framework.
-
-#### Gene Therapy Pipeline
-- **AAV9-LAMP2B (Danon disease, NCT03882437):** Phase 1 single-dose IV gene replacement therapy; preliminary results show efficacy without prohibitive toxicity — first proof-of-concept for AAV gene therapy in a monogenic cardiomyopathy. ([[sources/DCM-Lancet-2023]], rating: very high)
-- **PLN antisense oligonucleotides (ASO):** In PLN-R14del mice, PLN-ASO prevented PLN protein aggregation, reduced cardiac dysfunction, and improved survival rate. ([[sources/DCM-Lancet-2023]], rating: very high)
-- **CRISPR-Cas9:** Can overcome frameshift variants and restore gene product functionality. Currently in phase 3 for sickle cell disease ex vivo (NCT05329649); in vivo cardiac application awaits cardiac-specific delivery and minimal off-target effects. ([[sources/DCM-Lancet-2023]], rating: very high)
-- When to initiate gene therapy — balancing benefit vs. risk of adjunctive therapies — remains an open question.
-
-### AHA 2022 — Genetic Testing and HFimpEF in DCM Context
-- **Genetic testing (COR 2a, LOE B-NR):** Referral for genetic counseling and testing is reasonable in select patients with nonischemic cardiomyopathy to identify conditions guiding treatment for patients and family members. ([[sources/HF-AHA-2022]], rating: very high)
-- **Genetic testing COR 1:** First-degree relatives of patients with genetic/inherited cardiomyopathy should have genetic screening and counseling. ([[sources/HF-AHA-2022]], rating: very high)
-- **ICD for high-risk genotypes (COR 2a):** LMNA/C, desmosomal proteins, phospholamban, and FLNC — ICD consideration even with LVEF >35% or <3 months GDMT. ([[sources/HF-AHA-2022]], rating: very high)
-- **HFimpEF — continue GDMT (COR 1, LOE B-R):** Even when LVEF normalises, withdrawal of GDMT in non-ischaemic DCM leads to 40% relapse within 6 months. Only 50% of patients can successfully withdraw treatment. Aligns with TRED-HF findings already cited from ESC sources. ([[sources/HF-AHA-2022]], rating: very high)
-- **Four-pillar AHA 2022 GDMT for DCM/HFrEF:** ARNi/ACEi/ARB (COR 1A) + beta-blocker (COR 1A) + MRA (COR 1A) + SGLT2i (COR 1A). Consistent with ESC 2021; AHA 2022 also provides explicit NNTs and relative risk reductions (Table 15). ([[sources/HF-AHA-2022]], rating: very high)
-
-### ESC 2022 — HNDCM Phenotype and Multi-Risk-Factor ICD Threshold
-- **HNDCM (Hypokinetic Non-dilated Cardiomyopathy):** New phenotype formalized in ESC 2022 — wall motion abnormalities without LV dilatation meeting classic DCM criteria. Managed identically to DCM for VA/SCD purposes. ([[sources/VA-SCD-ESC-2022]])
-- **Genetic testing (Class I):** LMNA, PLN, RBM20, FLNC in DCM/HNDCM with AV conduction delay <50 years OR family history of DCM/HNDCM or SCD <50 years. ([[sources/VA-SCD-ESC-2022]])
-- **Genetic testing for risk stratification (Class IIa):** Consider in apparently sporadic DCM/HNDCM at young age or with features of inherited aetiology. ([[sources/VA-SCD-ESC-2022]])
-- **Multi-risk-factor ICD threshold (Class IIa):** ICD in DCM/HNDCM with LVEF <50% AND ≥2 risk factors: syncope, LGE on CMR, inducible SMVT at PES, pathogenic mutations in LMNA, PLN, FLNC, or RBM20. ([[sources/VA-SCD-ESC-2022]])
-- **Standard ICD threshold (Class IIa, downgraded from Class I):** DCM/HNDCM + NYHA II–III + LVEF ≤35% after ≥3 months OMT. ([[sources/VA-SCD-ESC-2022]])
-- **Haemodynamically tolerated SMVT in DCM/HNDCM: ICD Class IIa.** ([[sources/VA-SCD-ESC-2022]])
-- **LMNA mutation carriers:** Competitive sports and high-intensity exercise NOT recommended: **Class III**. ([[sources/VA-SCD-ESC-2022]])
-- Family screening: First-degree relatives of DCM/HNDCM patient should have ECG + echocardiogram if index patient diagnosed <50 years or has suggestive inherited features, or family history of DCM/HNDCM or premature unexpected SD: **Class I**. ([[sources/VA-SCD-ESC-2022]])
+Pharmacological management follows four-pillar HFrEF GDMT (ACEi/ARNI, beta-blocker, MRA, SGLT2i; ESC 2026 elevates SGLT2i and MRA to Class I A across symptomatic HF and defines iron deficiency by TSAT <20% alone) with lifelong continuation even after LVEF recovery (TRED-HF: 44% 6-month relapse upon withdrawal). Roughly 40% achieve reverse remodeling (highest in *TTN*, lowest in *LMNA*/*FLNC*/*DES*/*DMD*). For SCD prevention, LGE on CMR (HR 5.55) outperforms categorical LVEF alone; primary-prevention ICD sits at Class IIa for LVEF ≤35% (ESC 2022) and Class IIa/2a for higher-LVEF high-risk genotypes (*LMNA*, *PLN*, *FLNC*, *RBM20*, *DES*, *TMEM43*). NICM VT ablation requires epicardial access in 32–63% of cases. Competitive sport follows shared decision-making (AHA/ACC 2025) versus strict *LMNA*/*FLNC* restriction (ESC 2022), while DCM carries the highest maternal risk among inherited cardiomyopathies (39% MACE; LVEF <30% mWHO IV). ([[sources/esc-cmp-2023]]; [[sources/VA-SCD-ESC-2022]]; [[sources/HF-ESC-2026]], rating: very high)
 
 ## Contradictions / Open Questions
-- **Dual Class IIa ICD thresholds within ESC 2022 itself:** Two simultaneous Class IIa indications with meaningfully different LVEF cutoffs — the standard threshold (LVEF ≤35%, NYHA II–III, ≥3 months OMT) and the multi-risk-factor threshold (LVEF <50% + ≥2 risk factors including high-risk genotype). A patient with LVEF 40% and an LMNA mutation could be a Class IIa candidate under either threshold with no guidance on which applies. ([[sources/VA-SCD-ESC-2022]])
-- **ESC 2022 vs. ESC CMP 2023 on ICD threshold for high-risk genotypes:** ESC CMP 2023 recommends ICD for LMNA, FLNC, RBM20, DES, TMEM43 carriers with LVEF >35% and additional risk factors (broadly), citing the genotype-specific risk calculators. ESC VA 2022 uses the multi-risk-factor LVEF <50% + ≥2 factors framework specifically. The two guidelines overlap but do not use identical criteria for the same patient population. ([[sources/VA-SCD-ESC-2022]], [[sources/esc-cmp-2023]])
-- **Standard DCM ICD threshold downgraded from Class I to Class IIa** between 2015 and 2022 ESC guidelines, reflecting uncertainty from the DANISH trial showing no all-cause mortality benefit of ICD in DCM — yet Class I for CAD + same LVEF/NYHA criteria was maintained. The distinction remains controversial. ([[sources/VA-SCD-ESC-2022]])
-- **PKP2 disputed for DCM by ClinGen (05/30/2025):** PKP2 is definitively established as the primary ARVC gene but ClinGen's GCEP disputes its role in causing isolated DCM (disputing classification 05/30/2025). Clinicians receiving "PKP2-positive, DCM" reports should consider whether the underlying phenotype is actually ARVC/ALVC rather than true DCM. MYBPC3, despite being the most common HCM gene, has only "limited" evidence for DCM — caution warranted when interpreting MYBPC3 variants in DCM patients. ([[sources/clingen-summary-2026-05-09]], rating: high)
-- **New DCM-definitive genes (ClinGen 2026):** DES, FLNC, TNNC1, TNNT2, and CAMK2D (strong) have been upgraded to definitive or strong DCM evidence in recent ClinGen curations (2025–2026), expanding the actionable DCM gene list beyond the traditional TTN/LMNA/RBM20/MYH7/SCN5A core. Importantly, TNNI3 now has strong evidence for both autosomal dominant AND autosomal recessive DCM. ([[sources/clingen-summary-2026-05-09]], rating: high)
+- **Monogenic yield denominators differ:** ESC 2023 quotes ~30% (all-comers) while a 2018 review quotes ~40% (familial DCM); citing either without denominator distorts interpretation of a negative panel. ([[sources/esc-cmp-2023]]; [[sources/genetics-dcm-ccreports-2018]])
+- ***TTN*tv — Mendelian cause vs risk allele:** high population frequency and occasional non-segregation indicate some *TTN*tv act as risk alleles rather than fully penetrant mutations, leaving surveillance thresholds unsettled. ([[sources/genetic-cmp-jcf-2018]])
+- **Panel shifts and disputed genes:** ClinGen disputes *PKP2* (2025-05-30) and grades *MYBPC3* as Limited (2026-03-04) for DCM, while elevating *DES*, *FLNC*, *TNNC1*, *TNNT2*, *CAMK2D*, and AD/AR *TNNI3* to Definitive/Strong. ([[sources/clingen-summary-2026-05-09]])
+- **Hypertrabeculation taxonomy and anticoagulation:** AHA labels it a primary cardiomyopathy whereas ESC 2023 defines it as a phenotypic trait; contemporary embolic risk (~0.5/100 patient-years; 57% AF-driven) refutes routine prophylactic anticoagulation, though negative genotype-interaction testing is underpowered in malignant genotypes (*LMNA*/Z-disc) where hypertrabeculation rarely occurs. ([[sources/trabeculation-dcm-circ-2026]], rating: high)
+- Management, ICD threshold, reverse-remodeling, sports, and gene-therapy controversies are detailed in [[concepts/DCM-Management-and-Devices]].
 
 ## Connections
-- Related to [[entities/Heart-Failure]]
-- Related to [[entities/TTN]]
-- Related to [[entities/LMNA]]
-- Related to [[entities/FLNC]]
-- Related to [[entities/PLN]]
-- Related to [[entities/NDLVC]]
-- Related to [[concepts/Phenotypic-Approach-to-Cardiomyopathy]]
-- Related to [[concepts/Late-Gadolinium-Enhancement]]
-- Related to [[concepts/Sudden-Cardiac-Death]]
-- Related to [[concepts/Cascade-Family-Screening]]
-- Related to [[concepts/VA-Risk-Stratification-DCM]]
-- Related to [[sources/HF-ESC-2021]]
-- Related to [[sources/HF-AHA-2022]]
-- Related to [[concepts/Genetic-Testing-in-Cardiomyopathy]]
-- Related to [[sources/genetic-cmp-jcf-2018]]
-- Related to [[sources/genetic-eoaf-ehj-2024]]
-- Related to [[sources/TTN-CVResearch-2022]]
-- Related to [[concepts/Titin-Isoform-Switch]]
-- Related to [[concepts/Titin-PTMs]]
-- Related to [[sources/DCM-Lancet-2023]]
-- Related to [[concepts/Sports-Cardiology-SDM]]
-- Related to [[sources/competitive-sports-aha-2025]]
-- Related to [[concepts/Mitochondrial-Cardiomyopathy]]
-- Related to [[entities/MYBPC3]]
-- Related to [[sources/mybpc3-gene-2015]]
-- Related to [[concepts/Heteroplasmy]]
-- Related to [[sources/mitochondrial-cv-aha-2025]]
-- Related to [[sources/scn5a-jaccep-2018]]
-- Related to [[concepts/MEPPC]]
-- Related to [[concepts/GWAS-Cardiac-Genetics]]
-- Related to [[concepts/Polygenic-Risk-Score]]
-- Related to [[sources/gwas-arrhythmias-cmp-genes-2025]]
-- Related to [[concepts/ClinGen-Gene-Disease-Validity]]
-- Related to [[sources/clingen-summary-2026-05-09]]
-- Related to [[sources/dcm-precision-hfreview-2022]]
+- Detailed management: [[concepts/DCM-Management-and-Devices]]
+- **Phenotype and overlap:** [[entities/Heart-Failure]] · [[entities/HFrEF]] · [[entities/NDLVC]] · [[entities/Peripartum-Cardiomyopathy]] · [[entities/HCM]] (inverse contractility axis) · [[entities/ARVC]] (*PKP2* dispute) · [[concepts/Mitochondrial-Cardiomyopathy]] · [[concepts/Heteroplasmy]]
+- **Genetics and testing:** [[entities/TTN]] · [[entities/LMNA]] · [[entities/FLNC]] · [[entities/PLN]] · [[entities/RBM20]] · [[entities/MYBPC3]] · [[entities/SCN5A]] · [[concepts/ClinGen-Gene-Disease-Validity]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Cascade-Family-Screening]] · [[concepts/GWAS-Cardiac-Genetics]] · [[concepts/Polygenic-Risk-Score]] · [[concepts/MEPPC]]
+- **Arrhythmia and devices:** [[concepts/VA-Risk-Stratification-DCM]] · [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy]] · [[concepts/Epicardial-VT-Ablation]] · [[concepts/VT-Management]] · [[entities/ICD]] · [[concepts/Sudden-Cardiac-Death]] · [[concepts/Late-Gadolinium-Enhancement]]
+- **Pregnancy and lifestyle:** [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] · [[concepts/mWHO-Classification]] · [[concepts/Cardio-Obstetrics]] · [[concepts/Sports-Cardiology-SDM]] · [[concepts/LV-Hypertrabeculation]] · [[concepts/Phenotypic-Approach-to-Cardiomyopathy]]
 
 ## Sources
 - [[sources/DCM-Lancet-2023]]
+- [[sources/genetics-dcm-ccreports-2018]]
+- [[sources/trabeculation-dcm-circ-2026]]
 - [[sources/HF-AHA-2022]]
 - [[sources/HF-ESC-2021]]
-- [[sources/HF-update-ESC-2023]]
+- [[sources/HF-ESC-2026]]
 - [[sources/TTN-CVResearch-2022]]
-- [[sources/VA-DCM-Sammani-2020]]
 - [[sources/VA-SCD-ESC-2022]]
 - [[sources/clingen-summary-2026-05-09]]
-- [[sources/competitive-sports-aha-2025]]
+- [[sources/dcm-precision-hfreview-2022]]
 - [[sources/esc-cmp-2023]]
 - [[sources/genetic-cmp-jcf-2018]]
 - [[sources/genetic-eoaf-ehj-2024]]
 - [[sources/gwas-arrhythmias-cmp-genes-2025]]
 - [[sources/mitochondrial-cv-aha-2025]]
 - [[sources/mybpc3-gene-2015]]
+- [[sources/peripartum-cmp-nejm-2024]]
 - [[sources/scn5a-jaccep-2018]]
-- [[sources/dcm-precision-hfreview-2022]]

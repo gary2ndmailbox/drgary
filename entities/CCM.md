@@ -2,6 +2,7 @@
 dg-publish: true
 title: "Cardiac Contractility Modulation (CCM)"
 tags: [cardiac-contractility-modulation, heart-failure, HFrEF, narrow-QRS, device-therapy]
+last_updated: 2026-10-17
 ---
 
 # Cardiac Contractility Modulation (CCM)
@@ -52,10 +53,10 @@ All CCM scenarios rated **May Be Appropriate (M 4–5)** — no scenario reaches
 
 ## Connections
 - Related to [[entities/ICD]] — CCM and ICD are often implanted concurrently in LVEF ≤35% patients; different devices and mechanisms
-- Related to [[entities/CRT]] — CCM is the device option for patients NOT eligible for CRT (narrow QRS); explicitly complementary populations
+- Related to [[entities/CRT-Devices]] — CCM is the device option for patients NOT eligible for CRT (narrow QRS); explicitly complementary populations
 - Related to [[entities/Heart-Failure]] — CCM fills a gap for symptomatic HFrEF with narrow QRS not amenable to CRT
 - Related to [[entities/HFpEF]] — LVEF 25–45% overlaps lower HFmrEF range; CCM studies excluded preserved EF
 - Related to [[concepts/Pharmacogenomics-in-HF]] — beta-adrenergic receptor signalling as CCM mechanism
 
 ## Sources
-- [[sources/icd-crt-auc-2025]] — ACC/AHA/HRS 2025 AUC (primary source; FIX-HF-5C data)
+- [[sources/icd-crt-auc-2025]]

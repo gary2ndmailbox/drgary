@@ -2,6 +2,8 @@
 dg-publish: true
 title: "Sacubitril–Valsartan (ARNI)"
 tags: [heart-failure, HFrEF, HFpEF, sacubitril-valsartan, angiotensin-neprilysin-inhibition]
+last_updated: 2026-11-16
+aliases: ["Entresto", "ARNI"]
 ---
 
 # Sacubitril–Valsartan (ARNI)
@@ -48,6 +50,7 @@ Sacubitril–valsartan (brand name: Entresto; formerly LCZ696) is an angiotensin
 - **ESC 2023:** Not specifically recommended for HFpEF; SGLT2 inhibitors received Class I, Level A.
 - **ESC 2021:** Listed as having no convincing evidence in HFpEF.
 - The PARAGON-HF result provided sufficient signal to shift guideline language toward COR 2b in selected patients (lower EF, women) but did not meet the bar for a strong recommendation.
+- **The 2026 ACC HFpEF expert consensus pathway gives ARNI a larger role than the guidelines.** It calls sacubitril-valsartan reasonable in women or patients with LVEF ≤57%, particularly when additional blood pressure control is needed, with ARBs as the fallback when ARNI is contraindicated or unaffordable. This is a consensus recommendation built on a subgroup signal, not a new randomized result. ([[sources/HFpEF-ACC-JACC-2026]], rating: very high)
 
 ### COPD+HFpEF — Dual Cardiac and Pulmonary Mechanisms (Mechanistic)
 - In the COPD+HFpEF comorbid population, sacubitril/valsartan (ARNI) may offer dual benefit through cardiac and pulmonary mechanisms — no dedicated RCT exists; evidence is mechanistic and from PARAGON-HF subgroup data. ([[sources/copd-hfpef-eschf-2025]], rating: high)
@@ -66,15 +69,17 @@ Sacubitril–valsartan (brand name: Entresto; formerly LCZ696) is an angiotensin
 - **Run-in exclusion:** Sequential double run-in (enalapril then LCZ696) excluded ~12% of patients with adverse events (cough, hypotension, hyperkalemia, renal dysfunction), enriching the randomized population for tolerators of both drugs — reduces external validity and likely inflates observed tolerability vs unselected real-world patients. ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
 - **EF boundary problem:** PARAGON-HF enrolled LVEF ≥45%; the subgroup signal at LVEF 45–57% overlaps with HFmrEF, blurring whether ARNI benefits HFpEF proper or only the low-EF boundary. Subsequent DELIVER trial (dapagliflozin) showed SGLT2i benefit across the full LVEF spectrum, potentially relegating ARNI to a specific HFpEF niche.
 - **ATTR amyloidosis:** At higher EF (>57%), ATTR amyloid cardiomyopathy may account for reduced ARNI responsiveness — a confounding population not systematically excluded.
+- **The ECDP's broader ARNI recommendation is not a new trial result.** The 2026 ACC pathway extends ARNI to women and LVEF ≤57% on the basis of PARAGON-HF subgroups, while ESC 2026 keeps it at IIb/C. The disagreement is about how much weight to place on an exploratory subgroup, not about the primary result.
 
 ## Connections
 - Related to [[entities/HFpEF]] — primary evidence source; COR 2b basis
 - Related to [[entities/Heart-Failure]] — approved pillar therapy in HFrEF; investigational in HFpEF
-- Related to [[concepts/pulmonary-hypertension]] — HFmrEF EF boundary relevant to PARAGON-HF subgroup
+- Related to [[concepts/Pulmonary-Hypertension]] — HFmrEF EF boundary relevant to PARAGON-HF subgroup
 - Related to [[sources/HF-AHA-2022]] — COR 2b recommendation context
 - Related to [[sources/HF-ESC-2021]] — failed to reduce morbidity/mortality in HFpEF (pre-PARAGON-HF)
 
 ## Sources
-- [[sources/arni-paradigm-hf-nejm-2014]] — PARADIGM-HF RCT (HFrEF; primary evidence for Class I recommendation)
-- [[sources/arni-paragon-hf-nejm-2019]] — PARAGON-HF RCT (HFpEF; basis for COR 2b; primary endpoint negative P=0.06)
-- [[sources/copd-hfpef-eschf-2025]] — Meta-analysis; ARNI dual cardiac+pulmonary mechanisms in COPD+HFpEF
+- [[sources/arni-paradigm-hf-nejm-2014]]
+- [[sources/arni-paragon-hf-nejm-2019]]
+- [[sources/copd-hfpef-eschf-2025]]
+- [[sources/HFpEF-ACC-JACC-2026]]

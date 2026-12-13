@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Atrial Cardiomyopathy"
 tags: [atrial-cardiomyopathy, atrial-fibrillation, heart-failure, atrial-fibrosis, electrocardiography]
-last_updated: 2026-05-17
+last_updated: 2026-10-26
+aliases: ["AtCM", "Atrial Myopathy"]
+summary: "Atrial cardiomyopathy (AtCM) is defined as \"electrical and mechanical dysfunction of the atria, resulting from underlying pathological changes that lead to atrial enlargement or atrial fibrosis, with the..."
 ---
 
 # Atrial Cardiomyopathy (AtCM)
@@ -86,6 +88,13 @@ The 'common soil hypothesis' proposes that shared stressors — ageing, cardio-m
 - Prior monogenic links to the CORIN/ANP pathway: heterozygous *CORIN* missense variants → hypertension/preeclampsia; *NPPA* (ANP precursor) frameshift → familial AF (NEJM 2008)
 - Therapeutic implications: soluble corin infusion in knockout mice transiently restores the ANP axis; amiloride (ENaC blocker) targets the downstream sodium retention mechanism [[sources/corin-acmp-nejm-2023]] (rating: medium)
 
+### Atrial Standstill — the End-Stage of the Fibrotic Spectrum
+
+- Atrial standstill is the extreme manifestation of fibrotic atrial cardiomyopathy (EHRAS classes II–III): diffuse atrial myocardial disease producing complete electrical and mechanical silence, with failure of atrial capture at maximal pacing output. ([[sources/atrial-standstill-hrs-2026]], rating: medium)
+- **Three molecular pathways reach it by three different histologies** — *SCN5A* ± *GJA5* (putatively class I; altered electrophysiology with architecture preserved), homozygous *NPPA* (class II; interstitial fibrosis), and *EMD*/*LMNA* (class III with fatty infiltration). ([[sources/atrial-standstill-hrs-2026]])
+- **Homozygous *NPPA* p.Arg150Gln** produces a genuine primary atrial dilated cardiomyopathy — biatrial dilatation to giant volumes (RA up to 744 mL), progression to standstill, and preserved LVEF of 54–74% over 37 years. Heterozygous *NPPA* frameshifts instead raise ANP and cause familial AF without dilatation. ([[sources/atrial-standstill-hrs-2026]])
+- **Management diverges sharply from the graded AtCM framework:** standstill is not managed by comorbidity control but by permanent pacing, anticoagulation at diagnosis regardless of risk score, and genotype-specific ICD decisions. See [[concepts/Atrial-Standstill]].
+
 ### Role of Right Heart and Comorbidities
 - Right heart dysfunction may contribute to LA myopathy via enhanced left-to-right atrial interaction and heightened pericardial constraint — the concept of 'disproportionate LA myopathy' in HFpEF
 - Tricuspid regurgitation causing RV volume overload may also lead to HFpEF and atrial myopathy
@@ -106,6 +115,8 @@ The 'common soil hypothesis' proposes that shared stressors — ageing, cardio-m
 - **AtCM diagnostic framework is not yet clinically validated:** No prospective trial has tested whether diagnosing AtCM earlier changes outcomes
 - **Atrial LGE quantification:** No standardised acquisition/post-processing protocol; variable results across centres; LA LGE ≥10–15% threshold not validated in large prospective cohorts
 - **Gender differences:** Women have higher prevalence of LA low-voltage zones than men at diagnosis, suggesting earlier/more advanced AtCM at presentation; sex-specific cut-offs, thresholds, and mechanisms are understudied ([[sources/atrial-cmp-esc-2025]], rating: high)
+- **Is atrial standstill an entity or the end of the AtCM spectrum?** The EHRAS framework implies a spectrum, and atrial standstill is its most extreme point. Yet standstill also behaves as a recognisable syndrome with uniform diagnostic criteria (absent P waves, absent atrial electrograms, pacing failure), a discrete genetic differential, and a management pathway — pacing and anticoagulation — that the graded AtCM framework does not generate. The practical resolution offered in the recent review — syndrome for diagnosis and anticoagulation, spectrum for device and family decisions — is a workable compromise rather than a settled classification. ([[sources/atrial-standstill-hrs-2026]], rating: medium)
+- **Do the three histological routes to standstill actually converge?** *SCN5A*-related standstill is proposed to be a purely electrical "exit block" with preserved tissue architecture (putatively EHRAS class I), but this has never been confirmed histologically. If the atrium turns out to be structurally diseased in *SCN5A* disease too, the clean three-pathway model loses its only non-fibrotic example. ([[sources/atrial-standstill-hrs-2026]])
 
 ## Connections
 - Related to [[concepts/Atrial-Failure]] — end-stage AtCM
@@ -115,10 +126,14 @@ The 'common soil hypothesis' proposes that shared stressors — ageing, cardio-m
 - Related to [[concepts/Late-Gadolinium-Enhancement]] — atrial fibrosis detection
 - Related to [[concepts/AF-CARE]] — comorbidity management parallels
 - Related to [[concepts/AF-Staging]] — AtCM framework predates AF staging
-- Related to [[concepts/Atrial-Myopathy-in-HCM]] — specific genetic subset of AtCM
+- Related to [[concepts/HCM-Atrial-Myopathy]] — specific genetic subset of AtCM
 - Related to [[concepts/Subclinical-AF]] — pre-AF stage, early detection
 - Related to [[entities/CORIN]] — monogenic cause of isolated primary LA cardiomyopathy via ANP pathway loss
+- Related to [[concepts/Atrial-Standstill]] — the end-stage of the fibrotic spectrum, with its own management pathway
+- Related to [[entities/NPPA]] — homozygous loss of ANP causing primary atrial dilated cardiomyopathy
+- Related to [[entities/EMD]] — fibro-fatty atrial replacement (EHRAS III) with the highest standstill rate
 
 ## Sources
 - [[sources/atrial-cmp-esc-2025]]
 - [[sources/corin-acmp-nejm-2023]]
+- [[sources/atrial-standstill-hrs-2026]]

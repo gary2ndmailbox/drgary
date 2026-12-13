@@ -3,6 +3,8 @@ dg-publish: true
 title: "Lipoprotein(a)"
 tags: [dyslipidemia, ASCVD, lipoprotein-a, primary-prevention, risk-stratification]
 last_updated: 2026-05-23
+aliases: ["Lp(a)", "Lpa"]
+summary: "Lipoprotein(a) is an LDL-like particle with a single apolipoprotein(a) [apo(a)] strand covalently bound to its ApoB-100 component."
 ---
 
 # Lipoprotein(a) [Lp(a)]
@@ -149,7 +151,7 @@ Lipoprotein(a) is an LDL-like particle with a single apolipoprotein(a) [apo(a)] 
 - See [[concepts/CAVD-Mechanisms]] for full CAVD molecular pathway
 
 ## Connections
-- Related to [[concepts/Dyslipidemia-Management]] — Lp(a) measurement and management are integrated into the overall lipid guideline
+- Related to [[concepts/Dyslipidemia]] — Lp(a) measurement and management are integrated into the overall lipid guideline
 - Related to [[concepts/ASCVD-Risk-Assessment]] — Lp(a) ≥125 nmol/L is a key risk enhancer in CPR Framework
 - Related to [[concepts/Familial-Hypercholesterolemia]] — elevated Lp(a) is common in FH (ascertainment bias); doubles risk on top of FH
 - Related to [[concepts/CAVD-Mechanisms]] — Lp(a) as causal driver of CAVD initiation via oxidised phospholipids and autotaxin
@@ -159,6 +161,6 @@ Lipoprotein(a) is an LDL-like particle with a single apolipoprotein(a) [apo(a)] 
 - [[sources/lipid-esc-2025]]
 - [[sources/lpa-aha-2021]]
 - [[sources/vhd-mechanism-aha-2024]]
-- [[sources/obicetrapib-broadway-nejm-2025]] — BROADWAY RCT; CETP inhibitor lowers Lp(a) −33.5%
-- [[sources/lpa-jacc-2017]] — Tsimikas 2017 JACC: structure/mechanisms, 9 controversies, ASTRONOMER data, AIM-HIGH/JUPITER/LIPID HR quantification, statin effect analysis (3,896 pts), >50% reduction threshold hypothesis, IONIS-APO(a)-LRx
-- [[sources/lpa-molecules-2023]] — Lampsas et al. 2023 Molecules: detailed thrombogenicity mechanisms (GPIIb/IIIa RGD; TF/TFPI; PAI-1; fibrin competition); endothelial dysfunction (Rho/ROCK; EPC impairment; FMD data); decorin 2-part binding; smaller isoform effects; neointimal hyperplasia; treatment review (niacin only approved option; PCSK9i 26.7% pooled data)
+- [[sources/obicetrapib-broadway-nejm-2025]]
+- [[sources/lpa-jacc-2017]]
+- [[sources/lpa-molecules-2023]]

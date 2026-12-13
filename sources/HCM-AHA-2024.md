@@ -5,7 +5,7 @@ date_ingested: 2026-04-11
 source_type: guideline
 Citation: "Ommen SR, Ho CY, Asif IM, et al. 2024 AHA/ACC/AMSSM/HRS/PACES/SCMR guideline for the management of hypertrophic cardiomyopathy: a report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines. Circulation. 2024;149:e1239–e1311."
 DOI: "https://doi.org/10.1161/CIR.0000000000001250"
-tags: [hypertrophic-cardiomyopathy, guideline, sudden-cardiac-death, cardiac-myosin-inhibitors, septal-reduction-therapy]
+tags: [hypertrophic-cardiomyopathy, guidelines, sudden-cardiac-death, cardiac-myosin-inhibitors, septal-reduction-therapy]
 rating: very high
 raw_path: raw/HCM-AHA-2024.md
 ---
@@ -222,7 +222,7 @@ AHA Scientific Statements · athlete · atrial fibrillation · cardiac myosin in
 - [[concepts/Septal-Reduction-Therapy]] — invasive LVOTO treatment; updated outcome benchmarks
 - [[concepts/Late-Gadolinium-Enhancement]] — CMR-based fibrosis marker; ≥15% LV mass = ↑SCD risk
 - [[concepts/Cascade-Family-Screening]] — clinical + genetic screening of first-degree relatives
-- [[concepts/Exercise-in-HCM]] — updated exercise and sports participation framework
+- [[concepts/HCM-Exercise]] — updated exercise and sports participation framework
 
 ## Key Entities Mentioned
 - [[entities/HCM]] — primary subject
@@ -242,12 +242,12 @@ AHA Scientific Statements · athlete · atrial fibrillation · cardiac myosin in
 - **Alcohol septal ablation — long-term survival:** 5-year survival similar to myectomy; 10-year data suggests lower survival with ASA vs ESM. Conflicting data from large registries.
 
 ## Wiki Pages Updated
-- [[sources/HCM-AHA-2024]] (this file — created)
+- `wiki/sources/HCM-AHA-2024.md` (this file — created)
 - [[entities/HCM]] (updated: AHA 2024 clinical criteria, risk factors, exercise paradigm, valsartan)
 - [[entities/Mavacamten]] (updated: Class I AHA 2024, pregnancy contraindication, REMS, discontinuation rule)
 - [[concepts/LVOTO]] (updated: AHA 2024 step 3 algorithm, verapamil contraindication rule)
 - [[concepts/HCM-Risk-SCD]] (updated: AHA 2024 major risk factor approach, pediatric tools, apical aneurysm as Class IIa)
 - [[concepts/Septal-Reduction-Therapy]] (updated: AHA 2024 outcome benchmarks, indication criteria, ASA long-term data)
-- [[concepts/Exercise-in-HCM]] (created: new exercise/sports paradigm)
+- [[concepts/HCM-Exercise]] (created: new exercise/sports paradigm)
 - [[wiki/index]] (updated)
 - `log.md` (updated — not a wiki page, so not a wikilink)

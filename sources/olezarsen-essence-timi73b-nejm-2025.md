@@ -92,7 +92,7 @@ Hypertriglyceridemia; apolipoprotein C-III; olezarsen; antisense oligonucleotide
 
 ## Key Concepts Mentioned
 - [[concepts/APOC3-Inhibition]] — central mechanism of action; olezarsen selectively silences hepatic APOC3 mRNA
-- [[concepts/Dyslipidemia-Management]] — hypertriglyceridemia management; ASO/siRNA as emerging drug class for APOC3 inhibition
+- [[concepts/Dyslipidemia]] — hypertriglyceridemia management; ASO/siRNA as emerging drug class for APOC3 inhibition
 - [[concepts/Hypertriglyceridemia-Management]] — moderate HTG with elevated CV risk as primary target population; olezarsen as first phase 3-proven agent
 
 ## Key Entities Mentioned
@@ -103,6 +103,6 @@ Hypertriglyceridemia; apolipoprotein C-III; olezarsen; antisense oligonucleotide
 - Created `wiki/concepts/APOC3-Inhibition.md`
 - Created `wiki/concepts/Hypertriglyceridemia-Management.md`
 - Created `wiki/entities/Olezarsen.md`
-- Updated `wiki/concepts/Dyslipidemia-Management.md` — expanded hypertriglyceridemia section with ESSENCE-TIMI 73b data
+- Updated `wiki/concepts/Dyslipidemia.md` — expanded hypertriglyceridemia section with ESSENCE-TIMI 73b data
 - Updated `wiki/sourceindex.md`
 - Updated `wiki/wikiindex.md`

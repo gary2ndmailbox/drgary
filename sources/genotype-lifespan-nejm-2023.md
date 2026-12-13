@@ -86,7 +86,7 @@ ACMG secondary findings, actionable genotypes, whole-genome sequencing, life spa
 - [[entities/MYBPC3]] — 10.4% cardiomyopathy-related death (OR 14.04); −2.18 years lifespan; Icelandic founder mutation; cardiomyopathy as primary (not composite) death mechanism
 - [[entities/KCNQ1]] — listed as cause-of-death associated gene in Icelandic Death Registry analysis
 - [[concepts/Familial-Hypercholesterolemia]] — LDLR actionable variant (c.694+2T→C): −6.47 years lifespan; only 1 of 7 CDC Tier 1 genes associated with CV mortality that is a non-cancer gene
-- [[entities/MYL4]] — early-onset familial AF gene; proposed for ACMG list; shorter lifespan in carriers
+- MYL4 — early-onset familial AF gene; proposed for ACMG list; shorter lifespan in carriers
 
 ## Wiki Pages Updated
 - Created: `wiki/sources/genotype-lifespan-nejm-2023.md`

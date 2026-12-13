@@ -7,10 +7,10 @@ last_updated: 2026-05-26
 
 # Levosimendan
 
-## Definition
+## Details
 Levosimendan is a pyridazinone-dinitrile derivative inodilator (pro-drug) administered intravenously for acute decompensated and advanced heart failure, and increasingly studied in cardiogenic shock. It operates via a triple mechanism: calcium sensitisation of the myofilaments via troponin C binding, vasodilation via vascular KATP channel opening, and cardioprotective/organ-protective effects via mitochondrial KATP channel opening. Its active metabolite OR-1896 has an ~80h half-life, extending pharmacodynamic effects 10–14 days beyond the infusion.
 
-## Key Concepts
+## Key Facts
 
 ### Mechanism of Action — Quadruple
 1. **Calcium sensitisation** (inotropic): binds to cardiac troponin C (cTnC) at the N-terminal domain in a calcium-dependent manner (high affinity during systole, low during diastole); stabilises the calcium-induced conformational change → enhances actin-myosin cross-bridge formation without altering cycling rate, ATP consumption, or diastolic function; calcium decay occurs before peak contraction, so relaxation is not impaired [[sources/levosimendan-drugs-2001]] (medium) [[sources/levosimendan-jcm-2022]] (high) [[sources/levosimendan-ecr-2024]] (medium)
@@ -79,7 +79,7 @@ Levosimendan is a pyridazinone-dinitrile derivative inodilator (pro-drug) admini
 ### VA-ECMO Weaning
 - **Mixed evidence**: multiple studies and meta-analyses found higher weaning success and reduced 28–30 day mortality in the levosimendan group (levosimendan patients had longer ECMO duration) [[sources/levosimendan-ecr-2024]] (medium)
 - **Observational cohort (n=200)**: no significant difference in weaning failure rate — primary contradicting signal [[sources/levosimendan-ecr-2024]] (medium)
-- **Dedicated weaning RCT**: failed primary weaning endpoint — see [[concepts/Vasoactive-Agents-in-CS]]
+- **Dedicated weaning RCT**: failed primary weaning endpoint — see [[concepts/Cardiogenic-Shock]]
 - **Temporary VAD adjuvant**: immediate levosimendan post-VAD implantation → improved MAP, reduced lactate, improved O₂/FiO₂, improved systolic function and PA pressure → higher weaning rate + lower 6-month mortality vs control [[sources/levosimendan-ecr-2024]] (medium)
 
 ### Levosimendan Pre-LVAD Implantation
@@ -126,15 +126,13 @@ Levosimendan is a pyridazinone-dinitrile derivative inodilator (pro-drug) admini
 - **Dosing strategy vs protocol-specified RCTs**: LEVO-D shows no superiority of any strategy (bailout/fixed/sine die) or dose level — contradicts the implicit assumption that protocol-driven frequent dosing (e.g. LION-HEART 6 × 6h every 2 weeks) is necessary; a flexible bailout approach may suffice in real-world destination therapy [[sources/levosimendan-eschf-2023]] (high)
 
 ## Connections
-- Related to [[concepts/Vasoactive-Agents-in-CS]]
 - Related to [[concepts/Cardiogenic-Shock]]
 - Related to [[concepts/Right-Ventricular-Failure]]
-- Related to [[concepts/Invasive-Hemodynamic-Monitoring-CS]]
 - Related to [[concepts/Right-Heart-Catheterization]]
 - Related to [[concepts/ECPELLA]]
 
 ## Sources
-- [[sources/levosimendan-drugs-2001]] (medium)
-- [[sources/levosimendan-jcm-2022]] (high)
-- [[sources/levosimendan-ecr-2024]] (medium)
-- [[sources/levosimendan-eschf-2023]] (high)
+- [[sources/levosimendan-drugs-2001]]
+- [[sources/levosimendan-jcm-2022]]
+- [[sources/levosimendan-ecr-2024]]
+- [[sources/levosimendan-eschf-2023]]

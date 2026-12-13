@@ -138,7 +138,7 @@ Lipoprotein(a), Lp(a), genetic variations, atherosclerotic disease, cardiovascul
 - [[concepts/ASCVD-Risk-Assessment]] — Lp(a) as independent residual CV risk factor
 
 ## Key Entities Mentioned
-- [[entities/Oxidized-Phospholipids]] — dose-dependent pro/anti-inflammatory role at high/low Lp(a) levels
+- Oxidized phospholipids (OxPL) — dose-dependent pro/anti-inflammatory role at high/low Lp(a) levels
 
 ## Wiki Pages Updated
 - Created wiki/sources/lpa-molecules-2023.md

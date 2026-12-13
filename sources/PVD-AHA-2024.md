@@ -156,18 +156,18 @@ Acute limb ischemia, angioplasty, ankle-brachial index, anticoagulation, antipla
 - Cost-value analysis not systematically performed
 
 ## Key Concepts Mentioned
-- [[concepts/Ankle-Brachial-Index]] — cornerstone diagnostic test for PAD; ABI classification system; TBI for non-compressible vessels
+- [[entities/Peripheral-Artery-Disease]] — cornerstone diagnostic test for PAD; ABI classification system; TBI for non-compressible vessels
 - [[concepts/CLTI]] — definition, WIfI/GLASS staging, revascularisation strategy (BEST-CLI/BASIL-2), multispecialty care
 - [[concepts/Acute-Limb-Ischemia]] — Rutherford classification, 4–6 h ischaemia window, revascularisation algorithm
-- [[concepts/PAD-Exercise-Therapy]] — SET as initial treatment for claudication; CLEVER trial; community-based programs
-- [[concepts/PAD-Medical-Therapy]] — rivaroxaban + aspirin; high-intensity statin; ACEi/ARB; GLP-1/SGLT-2i; cilostazol
+- [[entities/Peripheral-Artery-Disease]] — SET as initial treatment for claudication; CLEVER trial; community-based programs
+- [[entities/Peripheral-Artery-Disease]] — rivaroxaban + aspirin; high-intensity statin; ACEi/ARB; GLP-1/SGLT-2i; cilostazol
 
 ## Key Entities Mentioned
 - [[entities/Peripheral-Artery-Disease]] — the primary disease entity; 10–12 million affected in the US; 113–236 million worldwide
-- [[entities/COMPASS-Trial]] — rivaroxaban 2.5 mg BID + aspirin reduces MACE and MALE in stable CVD including PAD
-- [[entities/VOYAGER-PAD-Trial]] — rivaroxaban 2.5 mg BID + aspirin reduces MACE/MALE after PAD revascularisation
-- [[entities/BEST-CLI-Trial]] — surgical bypass superior to endovascular for CLTI with adequate saphenous vein
-- [[entities/BASIL-2-Trial]] — endovascular superior to bypass for infrapopliteal-dominant CLTI
+- [[entities/Peripheral-Artery-Disease]] — rivaroxaban 2.5 mg BID + aspirin reduces MACE and MALE in stable CVD including PAD
+- [[entities/Peripheral-Artery-Disease]] — rivaroxaban 2.5 mg BID + aspirin reduces MACE/MALE after PAD revascularisation
+- [[concepts/CLTI]] — surgical bypass superior to endovascular for CLTI with adequate saphenous vein
+- [[concepts/CLTI]] — endovascular superior to bypass for infrapopliteal-dominant CLTI
 
 ## Wiki Pages Updated
 - wiki/sources/PVD-AHA-2024.md (created)

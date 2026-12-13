@@ -3,6 +3,8 @@ dg-publish: true
 title: "Decompensated Heart Failure Management"
 tags: [heart-failure, decompensated-heart-failure, acute-heart-failure, diuretics, pulmonary-oedema, decongestion, guidelines]
 last_updated: 2026-11-25
+aliases: ["ADHF", "Acute Heart Failure", "AHF"]
+summary: "The 2026 ESC guideline replaced \"acute heart failure\" with \"decompensated heart failure\" — acute or gradual onset of symptoms and signs severe enough to require urgent attention — and divided it into four..."
 ---
 
 # Decompensated Heart Failure Management
@@ -114,7 +116,7 @@ What belongs here is the **recognition step**: decompensated heart failure becom
 - **Decongestion mechanism:** [[concepts/Diuretic-Resistance]] · [[concepts/Cardiorenal-Syndrome]]
 - **Right-sided disease:** [[concepts/Right-Ventricular-Failure]]
 - **Precipitants and mimics:** [[entities/Acute-Coronary-Syndrome]] · [[entities/Atrial-Fibrillation]] · [[concepts/Aortic-Stenosis]] · [[concepts/Tricuspid-Regurgitation]] · [[concepts/Pulmonary-Hypertension]]
-- **Pharmacology:** [[entities/Sacubitril-Valsartan]] · [[entities/Finerenone]] · [[concepts/SGLT2-Inhibitors-in-CKD]] · [[concepts/Cardiac-Glycosides-in-HFrEF]]
+- **Pharmacology:** [[entities/Sacubitril-Valsartan]] · [[entities/Finerenone]] · [[concepts/SGLT2-Inhibitors-in-CKD]] · [[entities/Cardiac-Glycosides]]
 - **After discharge:** [[concepts/Cardiac-Rehabilitation-HF]] · [[concepts/Remote-Patient-Monitoring]]
 
 ## Sources

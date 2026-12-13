@@ -2,6 +2,9 @@
 dg-publish: true
 title: "Loeys-Dietz Syndrome"
 tags: [marfan-syndrome, connective-tissue-disorders, aortic-aneurysm, tgf-beta-signaling, genetics]
+last_updated: 2026-12-13
+aliases: ["LDS", "Aneurysm-Osteoarthritis Syndrome", "AOS", "SMAD3 Aortopathy"]
+summary: "Autosomal dominant TGF-beta-pathway aortopathy (TGFBR1, TGFBR2, SMAD3/LDS3) causing arterial tortuosity and aggressive aneurysms throughout the arterial tree that dissect at smaller diameters than Marfan syndrome."
 ---
 
 # Loeys-Dietz Syndrome
@@ -29,6 +32,7 @@ Loeys-Dietz syndrome (LDS) is an autosomal dominant aortic aneurysm syndrome cau
 - **Valvular disease:** ~20–30% of LDS patients have valvular disease vs unaffected controls (Attias 2009 Circulation); not seen in MFS at comparable prevalence [[sources/marfan-cv-clingene-2015]] (high)
 - **Cardiac dysfunction:** single case report of cardiac dysfunction in LDS secondary to microvascular coronary artery disease (Eckman 2009 Circ Heart Fail) [[sources/marfan-cv-clingene-2015]] (high)
 - **Arterial tortuosity:** arterial tortuosity is a principal feature alongside craniofacial features and TAA; TAA can involve medium-sized arteries including cerebral arteries, further complicating surgical timing [[sources/marfan-cv-clingene-2015]] (high)
+- **Aneurysm-Osteoarthritis Syndrome (LDS Type 3 / *SMAD3*):** Autosomal dominant heterozygous inactivating *SMAD3* mutations (first described by van de Laar et al., 2011–2012) produce aortic aneurysms, arterial tortuosity, LDS-like craniofacial features, and **early-onset osteoarthritis** (distinguishing feature absent in classic LDS/MFS), with the same paradoxical postnatal upregulation of aortic TGF-β signaling. ([[sources/marfan-cv-clingene-2015]], rating: high)
 
 ## Contradictions / Open Questions
 - **Mechanism paradox:** How receptor loss-of-function leads to enhanced TGF-β signalling in the aortic wall is not fully explained; compensatory upregulation of alternative pathway signalling is hypothesised
@@ -36,10 +40,10 @@ Loeys-Dietz syndrome (LDS) is an autosomal dominant aortic aneurysm syndrome cau
 - **TGFBR2 mutations and "Marfan-like" phenotype:** Mizuguchi et al. (2004) described TGFBR2 mutations apparently causing classic MFS features, but absence of ectopia lentis, normal height, and high non-penetrance suggest these are better classified as LDS or atypical MFS
 
 ## Connections
-- Related to [[concepts/Marfan-Syndrome]] — critical differential diagnosis; shared TGF-β pathway dysregulation
+- Related to [[entities/Marfan-Syndrome]] — critical differential diagnosis; shared TGF-β pathway dysregulation
 - Related to [[entities/FBN1]] — contrasting genetic cause; convergent TGF-β signalling
 
 ## Sources
-- [[sources/marfan-lancet-2005]] (high)
-- [[sources/marfan-naturerc-2010]] (medium)
-- [[sources/marfan-cv-clingene-2015]] (high)
+- [[sources/marfan-lancet-2005]]
+- [[sources/marfan-naturerc-2010]]
+- [[sources/marfan-cv-clingene-2015]]

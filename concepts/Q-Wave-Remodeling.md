@@ -49,6 +49,7 @@ Post-infarction Q-wave remodeling refers to the progressive regression (loss) of
 - **ECG confounders (LBBB, LVH, paced rhythm):** Excluded from the Florian 2012 validation cohort — Q-wave remodeling in the presence of these confounders is unstudied
 
 ## Connections
+- Part of [[concepts/ST-T-Changes]] — the parent overview
 - Related to [[concepts/Late-Gadolinium-Enhancement]] — LGE-CMR as reference standard for MI detection; pseudo-normalization concept
 - Related to [[concepts/ST-T-Changes]] — Q-wave criteria (ESC/ACCF/AHA/WHF); ECG interpretation in ischemia
 - Related to [[concepts/Myocardial-Viability]] — transmural LGE extent, scar persistence, viability thresholds

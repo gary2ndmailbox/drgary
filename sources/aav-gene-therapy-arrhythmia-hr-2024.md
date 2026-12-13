@@ -5,7 +5,7 @@ date_ingested: 2026-05-09
 source_type: review article
 Citation: "Mundisugih J, Kumar S, Kizana E. Adeno-associated virus–mediated gene therapy for cardiac tachyarrhythmia: A systematic review and meta-analysis. Heart Rhythm. 2024;21(6):939–949."
 DOI: "https://doi.org/10.1016/j.hrthm.2024.02.001"
-tags: [gene-therapy, AAV-vectors, atrial-fibrillation, ventricular-arrhythmia, channelopathies]
+tags: [gene-therapy, AAV-vectors, atrial-fibrillation, ventricular-arrhythmias, channelopathies]
 rating: medium
 raw_path: raw/AAV-Genetherapy-Arrhythmia-HR-2024.md
 ---

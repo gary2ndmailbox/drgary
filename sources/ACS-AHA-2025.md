@@ -5,7 +5,7 @@ date_ingested: 2026-04-21
 source_type: guideline
 Citation: "Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the management of patients with acute coronary syndromes. Circulation. 2025;151:e771–e862."
 DOI: "https://doi.org/10.1161/CIR.0000000000001309"
-tags: [acute-coronary-syndrome, STEMI, antiplatelet-therapy, revascularization, guidelines]
+tags: [acute-coronary-syndrome, stemi, antiplatelet-therapy, revascularization, guidelines]
 rating: very high
 raw_path: raw/ACS-AHA-2025.md
 ---
@@ -146,7 +146,7 @@ Acute coronary syndrome, angina unstable, anticoagulants, aspirin, atrial fibril
 ## Key Concepts Mentioned
 - [[concepts/DAPT-Strategies]] — dual antiplatelet therapy duration and de-escalation strategies
 - [[concepts/ASCVD-Risk-Assessment]] — secondary prevention LDL targets
-- [[concepts/Dyslipidemia-Management]] — LDL-C targets and nonstatin agents in ACS
+- [[concepts/Dyslipidemia]] — LDL-C targets and nonstatin agents in ACS
 - [[concepts/Right-Heart-Catheterization]] — cardiogenic shock hemodynamic assessment
 
 ## Key Entities Mentioned
@@ -159,6 +159,6 @@ Acute coronary syndrome, angina unstable, anticoagulants, aspirin, atrial fibril
 - wiki/concepts/DAPT-Strategies.md (created)
 - wiki/entities/Heart-Failure.md (updated — DanGer-SHOCK, IABP/ECMO no benefit)
 - wiki/entities/Atrial-Fibrillation.md (updated — ACS + AF anticoagulation)
-- wiki/concepts/Dyslipidemia-Management.md (updated — ACS LDL targets cross-link)
+- wiki/concepts/Dyslipidemia.md (updated — ACS LDL targets cross-link)
 - wiki/wikiindex.md (updated)
 - wiki/sourceindex.md (updated)

@@ -2,7 +2,9 @@
 dg-publish: true
 title: "Heart Failure with Preserved Ejection Fraction (HFpEF)"
 tags: [heart-failure, HFpEF, echocardiography, diastolic-function, classification, diagnosis]
-last_updated: 2026-11-25
+last_updated: 2026-12-09
+aliases: ["Heart Failure with Preserved Ejection Fraction", "Diastolic Heart Failure"]
+summary: "HFpEF is defined by HF symptoms and/or signs, LVEF ≥50% that has never previously been below 50%, and objective evidence of cardiac structural or functional abnormality consistent with diastolic dysfunction..."
 ---
 
 # Heart Failure with Preserved Ejection Fraction (HFpEF)
@@ -27,19 +29,20 @@ HFpEF is a syndrome of several diseases sharing a preserved ejection fraction. T
 |---|---|---|---|
 | Hypertensive/metabolic | Hypertensive heart disease | Chronic pressure load, LV hypertrophy and arterial stiffening; the commonest substrate | [[entities/Hypertension]] |
 | Hypertensive/metabolic | Obesity-metabolic phenotype | Concentric remodelling, RV dysfunction, pericardial restraint and epicardial fat; H2FPEF weights obesity heavily | [[entities/Obesity]], [[concepts/Metabolic-Syndrome]], [[entities/Type-2-Diabetes]] |
-| Arrhythmic | Arrhythmia-associated cardiomyopathy | AF or frequent ectopy contributing to filling-pressure rise; classic AiCM causes reduced EF, so in HFpEF this is usually AF/atrial myopathy rather than reversible systolic dysfunction | [[concepts/Arrhythmia-Induced-Cardiomyopathy]], [[concepts/AF-Induced-Cardiomyopathy]] |
+| Arrhythmic | Arrhythmia-associated cardiomyopathy | AF or frequent ectopy contributing to filling-pressure rise; classic AiCM causes reduced EF, so in HFpEF this is usually AF/atrial myopathy rather than reversible systolic dysfunction | [[concepts/Arrhythmia-Induced-Cardiomyopathy]], [[concepts/Arrhythmia-Induced-Cardiomyopathy]] |
 | Infiltrative/storage | Amyloidosis | ATTR accounts for 5–13% of HFpEF; AL is the other form; diagnosis changes therapy | [[entities/ATTR-Amyloidosis]], [[entities/AL-Amyloidosis]] |
 | Infiltrative/storage | Fabry and Danon disease | Lysosomal storage with an HFpEF-dominant cardiac phenotype; enzyme or gene therapy | [[concepts/Fabry-Cardiomyopathy]], [[concepts/Danon-Disease]] |
 | Sarcomeric | Hypertrophic cardiomyopathy | Preserved-EF HCM; SCD risk and myosin inhibitors make it a separate pathway | [[entities/HCM]] |
 | Valvular | Valvular/post-capillary disease | Aortic stenosis or mitral regurgitation raising filling pressures; treat the valve | [[concepts/Aortic-Stenosis]], [[concepts/Mitral-Regurgitation]], [[concepts/Secondary-Mitral-Regurgitation]] |
 | Pulmonary vascular | PH-HFpEF | Post-capillary PH in ≥50%; no approved pulmonary vasodilator | [[concepts/Pulmonary-Hypertension]] |
 | Microvascular | Coronary microvascular dysfunction | Microvascular inflammation and ischaemia; overlaps MINOCA | [[concepts/Coronary-Microvascular-Dysfunction]], [[concepts/MINOCA]] |
+| Inflammatory | Immune-mediated myocardial inflammation | Chronic low-grade parainflammation, microvascular dysfunction, and interstitial fibrosis without overt myocyte necrosis (systemic autoimmune disease, cardiac sarcoidosis) | [[concepts/Immune-Mediated-Myocardial-Inflammation]] |
 | High-output | High-output heart failure | Anaemia, thyrotoxicosis, arteriovenous fistula or cirrhosis; preserved EF with high output | [[concepts/RHC-Clinical-Applications]] |
 | Toxic | Cancer therapy-related cardiac dysfunction | Anthracycline, HER2-targeted and immune checkpoint injury; can be preserved-EF | [[concepts/Cancer-Therapy-Related-CV-Toxicity]] |
-| Comorbidity | COPD-HFpEF overlap | 70% of COPD with HF is HFpEF; beta-blockers are not foundational | [[concepts/HF-COPD-Comorbidity]], [[entities/COPD]] |
+| Comorbidity | COPD-HFpEF overlap | 70% of COPD with HF is HFpEF; beta-blockers are not foundational | [[entities/COPD]], [[entities/COPD]] |
 | Comorbidity | CKD/cardiorenal phenotype | Volume intolerance and eGFR thresholds that limit therapy | [[concepts/Chronic-Kidney-Disease]], [[concepts/Cardiorenal-Syndrome]] |
 
-Constrictive pericarditis is a mimic rather than an HFpEF phenotype; exclude it with [[concepts/Constrictive-Pericarditis]] before accepting the diagnosis. There is no dedicated hypertensive heart disease or high-output HF page, so those rows point to the hypertension entity and the RHC clinical applications page; myocarditis and cardiac sarcoidosis have no pages and are omitted.
+Constrictive pericarditis is a mimic rather than an HFpEF phenotype; exclude it with [[concepts/Constrictive-Pericarditis]] before accepting the diagnosis. There is no dedicated hypertensive heart disease or high-output HF page, so those rows point to the hypertension entity and the RHC clinical applications page; immune-mediated myocardial inflammation (including autoimmune cardiomyopathy and cardiac sarcoidosis) is covered on [[concepts/Immune-Mediated-Myocardial-Inflammation]] ([[sources/Immune-Mediated-Myocardial-Circ-2026]], rating: high).
 
 ## Key Facts
 
@@ -64,7 +67,7 @@ Constrictive pericarditis is a mimic rather than an HFpEF phenotype; exclude it 
 ## Epidemiology
 
 - Nearly half of all HF in population samples is HFpEF, and patients are older and more often female (mean onset 77 years, 55% female). Comorbidities — hypertension, obesity, T2DM, CKD, AF — are near-universal and drive the pathophysiology. ([[sources/HF-ESC-2026]], rating: very high)
-- **COPD** is present in 14–34% of HFpEF cohorts and independently raises hospitalisation (RR 1.66) and mortality (RR 1.62). **Obesity** is more strongly associated with HFpEF than HFrEF (overweight +38%, class 1 obesity +56%), and adipose tissue clears BNP. See [[concepts/HF-COPD-Comorbidity]] and [[entities/Obesity]]. ([[sources/copd-hfpef-eschf-2025]], rating: high; [[sources/obesity-cv-aha-2021]], rating: very high)
+- **COPD** is present in 14–34% of HFpEF cohorts and independently raises hospitalisation (RR 1.66) and mortality (RR 1.62). **Obesity** is more strongly associated with HFpEF than HFrEF (overweight +38%, class 1 obesity +56%), and adipose tissue clears BNP. See [[entities/COPD]] and [[entities/Obesity]]. ([[sources/copd-hfpef-eschf-2025]], rating: high; [[sources/obesity-cv-aha-2021]], rating: very high)
 
 ## Pathophysiology
 
@@ -87,7 +90,7 @@ Mechanical atrial dysfunction — impaired LA reservoir strain, elevated LAVi �
 
 ### Cardiomyocyte stiffness
 
-Increased passive stiffness arises from extracellular matrix and intrinsic sarcomeric changes. Titin contributes through isoform shift, phosphorylation (N2Bus hypophosphorylation plus PEVK hyperphosphorylation, with cGMP-PKG signalling impaired) and acetylation via reduced SIRT1. The therapeutic corollary has been negative: RELAX, VITALITY and SOCRATES all failed. Full mechanism: [[concepts/Titin-PTMs]] and [[concepts/Titin-Isoform-Switch]]. ([[sources/TTN-CVResearch-2022]], rating: high)
+Increased passive stiffness arises from extracellular matrix and intrinsic sarcomeric changes. Titin contributes through isoform shift, phosphorylation (N2Bus hypophosphorylation plus PEVK hyperphosphorylation, with cGMP-PKG signalling impaired) and acetylation via reduced SIRT1. The therapeutic corollary has been negative: RELAX, VITALITY and SOCRATES all failed. Full mechanism: [[entities/TTN]] and [[entities/TTN]]. ([[sources/TTN-CVResearch-2022]], rating: high)
 
 ### Clonal haematopoiesis
 
@@ -182,10 +185,10 @@ When resting echocardiography is non-diagnostic, right heart catheterisation wit
 - Related to [[entities/Atrial-Fibrillation]] — different NT-proBNP thresholds apply in AF
 - Related to [[concepts/Right-Heart-Catheterization]] — exercise and fluid-challenge provocation for latent HFpEF
 - Related to [[concepts/Pulmonary-Hypertension]] and [[concepts/Pulmonary-Artery-Denervation]] — PH-HFpEF has no pharmacological therapy
-- Related to [[entities/ATTR-Amyloidosis]], [[concepts/Fabry-Cardiomyopathy]], [[concepts/Titin-PTMs]] and [[concepts/Clonal-Hematopoiesis]] — infiltrative and genetic causes, sarcomeric stiffness, the TET2 inflammatory axis
+- Related to [[entities/ATTR-Amyloidosis]], [[concepts/Fabry-Cardiomyopathy]], [[entities/TTN]], [[concepts/Clonal-Hematopoiesis]] and [[concepts/Immune-Mediated-Myocardial-Inflammation]] — infiltrative, genetic, sarcomeric, TET2, and chronic low-grade immune-inflammatory pathways
 - Related to [[entities/Obesity]], [[concepts/Visceral-Adiposity]] and [[concepts/Obesity-Paradox]] — the obesity-HFpEF phenotype and the paradox weight loss refutes
-- Related to [[concepts/HF-COPD-Comorbidity]] and [[entities/COPD]] — the highest-prevalence comorbidity and the beta-blocker argument
-- Related to [[concepts/Cardiopulmonary-Exercise-Testing]], [[concepts/Sleep-Disordered-Breathing]] and [[concepts/Cardiorenal-Syndrome]] — exercise limitation and treatable comorbidity
+- Related to [[entities/COPD]] and [[entities/COPD]] — the highest-prevalence comorbidity and the beta-blocker argument
+- Related to [[concepts/Cardiopulmonary-Exercise-Testing]], [[entities/Obstructive-Sleep-Apnea]] and [[concepts/Cardiorenal-Syndrome]] — exercise limitation and treatable comorbidity
 
 ## Sources
 
@@ -205,3 +208,4 @@ When resting echocardiography is non-diagnostic, right heart catheterisation wit
 - [[sources/fabry-ehj-2024]]
 - [[sources/copd-hfpef-eschf-2025]]
 - [[sources/padn-hf-ph-nejm-2026]]
+- [[sources/Immune-Mediated-Myocardial-Circ-2026]]

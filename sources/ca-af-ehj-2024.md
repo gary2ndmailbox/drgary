@@ -178,7 +178,7 @@ Atrial fibrillation, catheter ablation, pulsed-field ablation, quality of life, 
 
 ## Key Concepts Mentioned
 - [[concepts/Catheter-Ablation-AF]] — main subject of review
-- [[concepts/Pulsed-Field-Ablation]] — major emerging ablation technology
+- [[concepts/PFA-Atrial-Arrhythmias]] — major emerging ablation technology
 - [[concepts/AF-CARE]] — broader AF management framework
 - [[concepts/CHA2DS2-VA]] — stroke risk scoring referenced in anticoagulation context
 - [[concepts/AF-Staging]] — classification used to guide ablation decisions

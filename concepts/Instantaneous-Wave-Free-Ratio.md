@@ -3,6 +3,8 @@ dg-publish: true
 title: "Instantaneous Wave-Free Ratio (iFR)"
 tags: [ifr-guided-pci, coronary-physiology, fractional-flow-reserve, coronary-artery-disease, stemi]
 last_updated: 2026-05-19
+aliases: ["iFR", "NHPR"]
+summary: "iFR is a resting pressure-wire index that measures the ratio of distal coronary pressure to aortic pressure during a specific diastolic period (the \"wave-free period\") when microvascular resistance is..."
 ---
 
 # Instantaneous Wave-Free Ratio (iFR)
@@ -44,7 +46,7 @@ iFR is a resting pressure-wire index that measures the ratio of distal coronary 
 - **Ideal cutoff in STEMI:** The ≤0.89 threshold was validated in stable CAD; optimal iFR threshold in acute STEMI may differ given altered physiology
 
 ## Connections
-- Related to [[concepts/Multivessel-PCI-STEMI-Timing]] — iFR used as guidance modality in iMODERN
+- Related to [[concepts/Complete-Revascularization]] — iFR used as guidance modality in iMODERN
 - Related to [[concepts/Intracoronary-Imaging-Guided-PCI]] — physiologic and imaging guidance are complementary tools in PCI decision-making
 - Related to [[entities/Chronic-Coronary-Disease]] — iFR primarily validated in stable/chronic CAD settings
 

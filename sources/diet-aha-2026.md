@@ -97,7 +97,7 @@ AHA Scientific Statements, cardiovascular diseases, diet, food, nutrition policy
 
 ## Key Concepts Mentioned
 - [[concepts/Heart-Healthy-Dietary-Patterns]] — the 9-feature AHA framework summarized in this source
-- [[concepts/Dyslipidemia-Management]] — dietary fat quality (saturated vs. unsaturated) and LDL-C reduction
+- [[concepts/Dyslipidemia]] — dietary fat quality (saturated vs. unsaturated) and LDL-C reduction
 - [[concepts/ASCVD-Risk-Assessment]] — diet as a primary prevention lifestyle modifier
 
 ## Key Entities Mentioned
@@ -107,7 +107,7 @@ AHA Scientific Statements, cardiovascular diseases, diet, food, nutrition policy
 
 ## Wiki Pages Updated
 - Created: [[wiki/concepts/Heart-Healthy-Dietary-Patterns]]
-- Updated: [[wiki/concepts/Dyslipidemia-Management]]
+- Updated: [[wiki/concepts/Dyslipidemia]]
 - Updated: [[wiki/entities/Atrial-Fibrillation]]
 - Updated: [[wiki/entities/Heart-Failure]]
 - Updated: [[wiki/wikiindex]]

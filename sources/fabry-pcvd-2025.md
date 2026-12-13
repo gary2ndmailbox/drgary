@@ -40,31 +40,27 @@ Anderson-Fabry disease, Diastolic Dysfunction, Lysosomes, Mitochondria, Gb3, Lys
 #### Gb3 Accumulation and Cellular Damage
 - Under physiological conditions, Gb3 is hydrolysed by GLA in lysosomal degradation. Without GLA, Gb3 disrupts lipid raft microdomains and triggers inflammation, oxidative stress, and apoptosis.
 - Classic Fabry: <1% enzymatic function; atypical: >1% with delayed single-organ onset.
-- Lyso-Gb3 (deacylated form) is a biomarker of diastolic dysfunction and cardiac involvement. ([[sources/fabry-pcvd-2025]], rating: medium)
+- Lyso-Gb3 (deacylated form) is a biomarker of diastolic dysfunction and cardiac involvement.
 
 #### Oxidative Stress and Inflammatory Signalling
 - Gb3 increases ROS production → oxidative damage to cardiomyocytes and cardiac fibroblasts.
 - **Specific pathway:** Gb3 binds TLR4 in peripheral blood mononuclear cells → triggers Notch1 signalling → activates NF-κB pathway → sustained pro-inflammatory cytokine production.
 - Inflammation correlates with elevated cytokines and oxidative stress in cardiac tissue.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 #### Pro-Fibrotic Signalling
 - TGF-β and CTGF (connective tissue growth factor) are upregulated by Gb3 accumulation → activate cardiac fibroblasts → interstitial fibrosis → adverse myocardial remodelling → diastolic dysfunction.
 - Elevated Lyso-Gb3 also implicated in fibrotic pathway activation.
 - Crosstalk between endothelial cells and cardiomyocytes fosters pro-fibrotic environment.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 #### Mitochondrial Dysfunction and Impaired Autophagy
 - Impaired autophagy is a key process in Fabry disease — reduces clearance of damaged organelles and proteins (critical in energy-demanding cardiac tissue). Demonstrated by the Santulli group.
 - Autophagic dysfunction → accumulation of toxic substrates → further oxidative stress (vicious cycle).
 - Impaired autophagy → cardiac hypertrophy; also linked to **necroptosis** in cardiomyocytes → cell death and cardiac injury.
 - Gb3 engages apoptotic pathways independently.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 #### Microvascular Dysfunction
 - Gb3 deposition in vascular smooth muscle and endothelial cells → impaired vasodilation → altered perfusion → myocardial ischaemia in absence of significant epicardial disease.
 - Contributes to angina and HF even without obstructive CAD.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 ### Histological Features of Fabry Cardiomyopathy
 
@@ -73,7 +69,6 @@ Anderson-Fabry disease, Diastolic Dysfunction, Lysosomes, Mitochondria, Gb3, Lys
 - These intracellular vacuoles reduce effective contractile mass.
 - Similar deposits identified in other tissues, but cardiac implications are most critical.
 - Gb3 deposits, despite being visible in cardiac lysosomes, represent only a **minimal percentage of total cardiac mass** in Fabry patients.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 #### Interstitial Fibrosis
 - Results from imbalance between matrix degradation and synthesis, driven by TGF-β and CTGF upregulation.
@@ -81,7 +76,6 @@ Anderson-Fabry disease, Diastolic Dysfunction, Lysosomes, Mitochondria, Gb3, Lys
 - Extensive fibrosis predisposes to arrhythmogenic events.
 - **Established fibrosis may not be fully reversible** — early intervention is critical.
 - Fibrosis is an important **prognostic marker**: increased fibrosis → poorer outcomes, greater adverse cardiovascular event risk.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 ### Biomarkers in Fabry Cardiomyopathy
 
@@ -91,18 +85,15 @@ Anderson-Fabry disease, Diastolic Dysfunction, Lysosomes, Mitochondria, Gb3, Lys
 - Remains elevated even in late-onset phenotypes — useful for early diagnosis and ongoing monitoring.
 - Measured by mass spectrometry.
 - **Utility is Fabry-specific** — not a screening tool in general LVH (which may be hypertensive or aortic).
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 #### Established Cardiac Biomarkers
 - **NT-proBNP:** Elevated in AFD associated with LVH; indicates HF risk; useful for early detection of evolving cardiac dysfunction.
 - **High-sensitivity cardiac troponin (hs-cTn):** Elevated levels indicate myocardial injury; correlate with severity of cardiac impairment; guides treatment decisions.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 #### Emerging Biomarkers
 - **microRNAs:** Gaining interest as non-invasive markers of cardiovascular pathology in AFD; involved in disease mechanisms.
 - **miR-17:** Demonstrated by the Santulli group to be a major regulator of the **Warburg effect in skeletal muscle** of Fabry patients — links to fatigue mechanism (see below).
 - Additional lipid metabolites under investigation as markers of disease variability.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 ### Clinical Presentation
 
@@ -115,7 +106,6 @@ Anderson-Fabry disease, Diastolic Dysfunction, Lysosomes, Mitochondria, Gb3, Lys
 - **Key finding (Santulli group):** Fatigue in AFD results primarily from **alterations in skeletal muscle energy metabolism** (miR-17/Warburg effect), **not** from cardiac failure — a counterintuitive finding with management implications.
 - Other QoL burdens: neuropathic pain, GI disturbances, depression, thermoregulatory abnormalities; QoL scores lower than general population across multiple domains.
 - QoL deficits persist even on ERT or chaperone therapy → need for psychosocial support and comprehensive symptom management.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 #### Female Fabry Disease — Reframing as X-Linked Dominant
 - Two X-linked lysosomal enzyme deficiency diseases: Fabry and Hunter syndrome. Unlike Hunter, females with Fabry disease are **patients, not carriers**.
@@ -123,7 +113,6 @@ Anderson-Fabry disease, Diastolic Dysfunction, Lysosomes, Mitochondria, Gb3, Lys
 - Females can require **cardiac transplantation** in severe cases.
 - **Mean age of death in female Fabry patients: 55.4 years** — a major mortality burden largely underappreciated.
 - Female patients often face delayed access to treatment due to underdiagnosis from phenotypic spectrum breadth.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 ### Diagnosis
 
@@ -150,35 +139,30 @@ Anderson-Fabry disease, Diastolic Dysfunction, Lysosomes, Mitochondria, Gb3, Lys
 - ERT limitations: high immunogenicity → anti-drug antibodies (ADAs) in many patients; cardiac cell resistance to available therapies limits HF efficacy; >$200,000/year cost.
 - ERT does not completely reverse fibrotic changes or restore normal cardiac function in advanced disease.
 - **Elfabrio (pegunigalsidase alfa):** Newer PEGylated ERT with extended half-life, elevated activity, reduced ADA inhibitory effects; approved; trials ongoing for biweekly vs. monthly dosing.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 #### Chaperone Therapy (Migalastat)
 - Oral competitive inhibitor; stabilises misfolded GLA for amenable variants.
 - High bioavailability, good immunological tolerance; favourable outcomes in cardiorenal parameters even in classical Fabry disease.
-- **Limitation:** Effective only in patients with misfolded mutant GLA forms and only in early-to-mid stage disease. ([[sources/fabry-pcvd-2025]], rating: medium)
+- **Limitation:** Effective only in patients with misfolded mutant GLA forms and only in early-to-mid stage disease.
 
 #### Substrate Reduction Therapy (SRT)
 - Lucerastat, Venglustat (glucosylceramide synthase inhibitors), Eliglustat (Gaucher-approved).
 - Cross blood-brain barrier — potential neurological benefit.
 - **Not effective in patients with very low residual enzyme activity** — relies on residual clearance capacity.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 #### Gene Therapy and CRISPR
 - **Lentiviral (AVR-RD-01):** Autologous CD34+ HSC transduction; initial GLA restoration; differences not statistically significant at 5 years; expression persisted ≤18 months; no leukemogenic transformation; minimal side effects.
 - **AAV serotype trials (ST-920-201, FLT190, 4D-310, AMT191):** Decreased Gb3 and elevated GLA in preliminary results; some patients developed atypical haemolytic uraemic syndrome.
 - **CRISPR:** Silencing A4GALT (Gb3 synthase gene) → rescues nephropathic phenotype in iPSC-derived kidney organoids and vasculopathy in iPSC-derived endothelial cells. Significant therapeutic potential.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 #### Adjunctive Cardiac Therapies
 - ACE inhibitors, ARBs, beta-blockers, diuretics used to optimise cardiac function and QoL alongside ERT.
 - ICD warranted for severe arrhythmias or significant cardiac events.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 ### Animal Models — A Critical Limitation
 - **GLA-KO rodents have no cardiac phenotype** — compensatory upregulation of α-galactosidase B (NAGA/GALB) and galactosidase Beta 1 (GLB1), which can metabolise Gb3, prevents accumulation.
 - Other transgenic models (overexpressing mutated GLA or Gb3 synthase under β-actin promoter) do not reproduce human disease pathophysiology — no cardiac phenotype.
 - **Major research bottleneck:** No animal model fully recapitulates Fabry cardiomyopathy — limits preclinical drug development and mechanistic validation.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
 
 ## Limitations of the Document
 - Systematic review methodology, but quality of individual underlying studies for major claims (particularly the ERT/LGE meta-analysis) is not detailed in the main text.

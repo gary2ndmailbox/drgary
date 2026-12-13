@@ -1,14 +1,22 @@
 ---
 dg-publish: true
 title: "Genetic Testing in Cardiomyopathy"
-tags: [genetics, cardiomyopathy, genetic-testing, guideline]
-last_updated: 2026-05-02
+tags: [genetics, cardiomyopathy, genetic-testing, guidelines]
+last_updated: 2026-10-28
+aliases: ["Cardiomyopathy Genetics", "CMP Genetic Testing"]
+summary: "Genetic testing in cardiomyopathy refers to the systematic application of DNA sequencing — primarily multigene panel testing — to identify disease-causing variants in patients with HCM, DCM, ARVC, RCM, or..."
 ---
 
 # Genetic Testing in Cardiomyopathy
 
 ## Definition
 Genetic testing in cardiomyopathy refers to the systematic application of DNA sequencing — primarily multigene panel testing — to identify disease-causing variants in patients with HCM, DCM, ARVC, RCM, or LVNC phenotypes. Its goals are to establish a molecular aetiology, inform prognosis, guide gene-specific management, and enable cascade testing of at-risk family members.
+
+## Key Concepts
+
+- **Multigene panel standard:** ESC 2023 assigns Class I to genetic testing in all cardiomyopathy probands to establish molecular etiology, enable cascade family screening, and identify phenocopies (*GLA*, *TTR*, *PRKAG2*, *LAMP2*).
+- **Gene-specific risk:** High-risk arrhythmic genotypes (*LMNA*, *FLNC*, *RBM20*, *PLN*, *DSP*, *TMEM43*) warrant early ICD consideration before LVEF drops below 35%.
+- **Cascade value:** Genotype-negative relatives can be safely discharged from lifelong serial imaging, making family testing cost-effective across HCM, DCM, and ACM.
 
 ## Indications and Testing Strategy
 
@@ -29,6 +37,11 @@ Genetic testing in cardiomyopathy refers to the systematic application of DNA se
 - Genetic testing is recommended at the time of a new cardiomyopathy diagnosis; it can be conducted at any time after diagnosis ([[sources/genetic-cmp-jcf-2018]] — very high)
 - Retesting is appropriate if test sensitivity has meaningfully increased (suggested threshold: 5–10% improvement); particularly relevant for DCM as new genes (TTN, BAG3) have been added ([[sources/genetic-cmp-jcf-2018]] — very high)
 - Variant reclassification should prompt re-contact of affected families; periodic re-evaluation every 2–3 years is Class I per AHA 2024 HCM guideline ([[sources/HCM-AHA-2024]] — high)
+
+### DCM and HNDCM — ESC 2022 Triggers
+- **Class I:** test LMNA, PLN, RBM20 and FLNC in DCM/HNDCM with AV conduction delay before age 50, or with family history of DCM/HNDCM or SCD before age 50 ([[sources/VA-SCD-ESC-2022]] — very high)
+- **Class IIa:** consider testing in apparently sporadic DCM/HNDCM presenting at a young age or with features of inherited aetiology ([[sources/VA-SCD-ESC-2022]] — very high)
+- **Family screening (Class I):** first-degree relatives of a DCM/HNDCM proband should have ECG and echocardiography if the index patient was diagnosed before age 50, has features of inherited disease, or there is family history of DCM/HNDCM or premature unexplained sudden death ([[sources/VA-SCD-ESC-2022]] — very high)
 
 ### How to Test — Multigene Panels
 - **Multigene panel testing is the current standard of care** — recommended over serial single-gene testing due to genetic heterogeneity of cardiomyopathies, improved efficiency, and cost reduction ([[sources/genetic-cmp-jcf-2018]] — very high)
@@ -52,6 +65,7 @@ Genetic testing in cardiomyopathy refers to the systematic application of DNA se
 
 - ESC 2023 reports ~40–60% HCM yield and ~30% DCM yield, consistent with HFSA 2018 estimates ([[sources/esc-cmp-2023]] — very high)
 - Early-onset AF: genetic testing of cardiomyopathy/arrhythmia panel yields P/LP variants in ~10% overall; TTN most common, but DCM genes (LMNA, PKP2) predominate ([[sources/eoaf-jama-2021]] — high)
+- **EOAF yield mirrors non-familial DCM:** the ~10% panel yield in EOAF is comparable to sporadic DCM (10–25%), below familial DCM (~50%; mean DCM yield ~19%). In the largest EOAF cohort (n=1293), DCM genes explained 7.2% of patients, HCM genes 3.3% and ARVC genes 2.9%. ([[sources/genetic-eoaf-ehj-2024]] — high)
 
 ### Real-World Diagnostic Yield — Combined Cardiomyopathy + Arrhythmia Panel (JAMA Cardiology 2022)
 A large real-world cohort study (n=4,782) using a no-charge sponsored combined panel (up to 150 genes; Invitae Corporation) with broad inclusion criteria (any level of clinical suspicion) provides the most comprehensive yield data across all cardiomyopathy and arrhythmia subtypes ([[sources/genetic-yield-jama-card-2022]] — high):
@@ -108,7 +122,7 @@ A large real-world cohort study (n=4,782) using a no-charge sponsored combined p
 - GLA (Fabry disease): HCM phenocopy; cardiac variant presents ≥40 yr; low native T1 on CMR; ERT is disease-modifying especially for males
 - PRKAG2: non-lysosomal glycogen accumulation + WPW + heart block
 - GAA (Pompe disease): infantile HCM; enzyme assay mandatory in any infant with HCM; ERT time-critical
-- See [[entities/Fabry-Disease]], [[concepts/Fabry-Cardiomyopathy]], and [[entities/ATTR-Amyloidosis]] for full detail.
+- See [[entities/Anderson-Fabry-Disease]], [[concepts/Fabry-Cardiomyopathy]], and [[entities/ATTR-Amyloidosis]] for full detail.
 
 ## Cascade and Postmortem Testing
 
@@ -172,16 +186,10 @@ A large real-world cohort study (n=4,782) using a no-charge sponsored combined p
 
 ## Extended Indications
 
-### Genetic Testing for Arrhythmic Disorders — AHA 2020 Recommendations
-- Disease-specific gene panels for arrhythmic disorders (per HRS/EHRA 2011 + ClinGen 2019–2020 curations): ([[sources/genetic-test-aha-2020]] — high)
-  - Long-QT syndrome: KCNQ1, KCNH2, SCN5A (3 definitively causal for typical LQTS per ClinGen 2020); additionally CALM1, CALM2, CALM3, TRDN for atypical LQTS
-  - Short-QT syndrome: KCNH2, KCNQ1, KCNJ2
-  - Brugada syndrome: SCN5A only (ClinGen 2019 evaluated 21 candidate genes; only SCN5A has definitive evidence; results for other genes should NOT inform clinical management)
-  - CPVT: RYR2, CASQ2
-- Genetic testing NOT indicated for isolated type 2 or type 3 Brugada ECG patterns (these are not diagnostic for Brugada syndrome and do not constitute an independent indication for testing)
-- Genetic testing NOT routinely recommended for atrial fibrillation per HRS/EHRA 2011; evolving evidence may support testing in early-onset AF or AF with cardiomyopathy gene variants
-- Out-of-hospital cardiac arrest survivors: genetic testing only when specific clinical suspicion for cardiomyopathy or channelopathy; not indicated as routine workup for all survivors
-- Postmortem genetic testing: collect tissue samples; select panels guided by autopsy findings and surviving family members' clinical results; cascade testing recommended if a causal variant is identified ([[sources/genetic-test-aha-2020]] — high)
+### Genetic Testing for Arrhythmic Disorders
+- **The channelopathy framework has its own page** — indications by syndrome, ClinGen-curated panels, yields, VUS handling, molecular autopsy and cascade: see [[concepts/Genetic-Testing-in-Arrhythmias]]. ([[sources/genetic-test-aha-2020]] — high)
+- **The overlap with cardiomyopathy testing is not trivial.** In 4,782 patients on a combined cardiomyopathy–arrhythmia panel, 10.9% of positive results would have been missed by a disease-specific panel, and 36% of those gains were arrhythmia↔cardiomyopathy mismatches. ([[sources/genetic-yield-jama-card-2022]] — high)
+- **Arrhythmia genes already sit on cardiomyopathy panels:** *SCN5A* and *DES* in DCM, *FLNC* and *PLN* in ACM/DCM, and *RYR2* on some ARVC panels although ClinGen refutes it for that phenotype — panel composition, not phenotype alone, decides which findings are actionable. ([[sources/genetic-test-aha-2020]]; [[sources/clingen-summary-2026-05-09]])
 
 ### Genetic Testing for HTAD — AHA 2020 Recommendations
 - ClinGen 2018 (Renard et al.): 11 genes with definitive/strong evidence for heritable thoracic aortic aneurysm and dissection (HTAD): ACTA2, COL3A1, FBN1, MYH11, SMAD3, TGFB2, TGFBR1, TGFBR2, MYLK, LOX, PRKG1 ([[sources/genetic-test-aha-2020]] — high)
@@ -214,9 +222,10 @@ A large real-world cohort study (n=4,782) using a no-charge sponsored combined p
 - Related to [[entities/MYH7]]
 - Related to [[entities/PKP2]]
 - Related to [[entities/ATTR-Amyloidosis]]
-- Related to [[entities/Fabry-Disease]]
+- Related to [[entities/Anderson-Fabry-Disease]]
 - Related to [[concepts/Fabry-Cardiomyopathy]]
 - Related to [[concepts/Genetic-Testing-in-AF]]
+- Related to [[concepts/Genetic-Testing-in-Arrhythmias]]
 - Related to [[concepts/DTC-Genetic-Testing]]
 - Related to [[concepts/Mitochondrial-Cardiomyopathy]]
 - Related to [[concepts/Heteroplasmy]]
@@ -243,6 +252,7 @@ A large real-world cohort study (n=4,782) using a no-charge sponsored combined p
 - [[sources/eoaf-jama-2021]]
 - [[sources/esc-cmp-2023]]
 - [[sources/genetic-cmp-jcf-2018]]
+- [[sources/genetic-eoaf-ehj-2024]]
 - [[sources/genetic-test-aha-2020]]
 - [[sources/genetic-yield-jama-card-2022]]
 - [[sources/mitochondrial-cv-aha-2025]]

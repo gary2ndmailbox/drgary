@@ -115,7 +115,7 @@ Atrial cardiomyopathy • Atrial fibrosis • Heart failure • Atrial fibrillat
 - [[concepts/Left-Atrial-Strain]] — LASr <23% threshold; primary imaging marker for AtCM
 - [[concepts/Late-Gadolinium-Enhancement]] — atrial fibrosis detection via CMR-LGE; limited by resolution
 - [[entities/HFpEF]] — AtCM/atrial failure predicts outcomes independently of AF in HFpEF
-- [[concepts/Atrial-Myopathy-in-HCM]] — primary atrial myopathy as subset of AtCM
+- [[concepts/HCM-Atrial-Myopathy]] — primary atrial myopathy as subset of AtCM
 - [[concepts/AF-CARE]] — referenced for comorbidity management parallels
 - [[concepts/AF-Staging]] — AtCM framework extends beyond current AF staging
 

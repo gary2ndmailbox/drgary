@@ -124,7 +124,7 @@ Marfan syndrome, FBN1, fibrillin-1, aortic aneurysm, TGF-beta, connective tissue
 - **Pregnancy:** aortic root <4 cm = low risk; valve-sparing procedure preferred before pregnancy; warfarin contraindicated (fetal demise/embryopathy); LMWH safer but risk of prosthetic valve thrombosis; close obstetric + cardiac monitoring mandatory
 
 ### New Developments (as of 2005)
-- Paradigm shift: MFS is postnatal acquired tissue pathology from regulatory (TGF-β) not purely structural failure
+- Mechanistic reappraisal: MFS is postnatal acquired tissue pathology from regulatory (TGF-β) signaling rather than purely structural failure
 - Most manifestations (except ectopia lentis) implicate dysregulated TGF-β activity
 - Mouse models suggest postnatal modification possible with TGF-β antagonists
 
@@ -137,7 +137,7 @@ Marfan syndrome, FBN1, fibrillin-1, aortic aneurysm, TGF-beta, connective tissue
 - Genotype-phenotype correlations limited; >90% private mutations make molecular prediction difficult
 
 ## Key Concepts Mentioned
-- [[concepts/Marfan-Syndrome]] — primary subject of this source
+- [[entities/Marfan-Syndrome]] — primary subject of this source
 - [[entities/FBN1]] — causative gene; molecular genetics
 - [[entities/Loeys-Dietz-Syndrome]] — important differential diagnosis, shared TGF-β pathway
 

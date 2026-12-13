@@ -1,6 +1,6 @@
 ---
 dg-publish: true
-title: "Mechanical Circulatory Support in Cardiogenic Shock"
+title: "Mechanical Circulatory Support in Cardiogenic Shock (EHJ 2014)"
 date_ingested: 2026-05-25
 source_type: review article
 Citation: "Werdan K, Gielen S, Ebelt H, Hochman JS. Mechanical circulatory support in cardiogenic shock. Eur Heart J. 2014;35(3):156–167."
@@ -117,8 +117,8 @@ MCS should NOT be a last resort in CSMI; it should be considered early in the di
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiogenic-Shock]] — MODS vs hemodynamics as mortality predictor; cardiac power output; CS definition
-- [[concepts/Temporary-Mechanical-Circulatory-Support]] — IABP, TandemHeart, Impella, VA-ECMO device framework and early evidence
-- [[concepts/Invasive-Hemodynamic-Monitoring-CS]] — cardiac power output/index; CI limitations as sole prognostic target
+- [[concepts/Cardiogenic-Shock]] — IABP, TandemHeart, Impella, VA-ECMO device framework and early evidence
+- [[concepts/Cardiogenic-Shock]] — cardiac power output/index; CI limitations as sole prognostic target
 
 ## Key Entities Mentioned
 - IABP-SHOCK II Trial — definitive negative IABP RCT; central reference

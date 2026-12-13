@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 title: "Epigenetics of Cardiac Arrhythmia"
-tags: [epigenetics, ventricular-arrhythmia, non-coding-RNA, DNA-methylation, channelopathies]
+tags: [epigenetics, ventricular-arrhythmias, noncoding-RNA, DNA-methylation, channelopathies]
 last_updated: 2026-05-09
 ---
 
@@ -48,7 +48,7 @@ Epigenetic regulation of arrhythmia-susceptibility genes involves heritable chan
 - **KCNQ1OT1 imprinting and LQTS sex predominance — unresolved:** KCNQ1OT1 regulation theoretically explains why KCNQ1-LQTS appears autosomal dominant (biallelic KCNQ1 expression in adult heart), yet clinical evidence of maternal transmission distortion and female predominance persists. Whether this represents incomplete epigenetic tissue specificity, residual imprinting in specific cardiac cell types, or a separate sex-hormone regulatory mechanism is not resolved. ([[sources/genetics-va-fcvm-2022]])
 
 ## Connections
-- Related to [[concepts/Ion-Channel-Mutations]]
+- Related to [[concepts/Channelopathies]]
 - Related to [[concepts/Cardiac-Action-Potential]]
 - Related to [[concepts/GWAS-Cardiac-Genetics]]
 - Related to [[concepts/AAV-Gene-Delivery]]

@@ -3,6 +3,8 @@ dg-publish: true
 title: "Myocardial Viability"
 tags: [myocardial-viability, ischemic-cardiomyopathy, cardiac-imaging, coronary-revascularization, late-gadolinium-enhancement]
 last_updated: 2026-05-11
+aliases: ["Viability Testing", "Hibernating Myocardium"]
+summary: "Myocardial viability, at the cellular level, refers to cardiomyocytes that are alive, defined by intact cellular, metabolic, and microscopic contractile function."
 ---
 
 # Myocardial Viability

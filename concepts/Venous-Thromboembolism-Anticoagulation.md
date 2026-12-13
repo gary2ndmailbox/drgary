@@ -47,6 +47,21 @@ The **COBRRA** trial (n=2,760; PROBE design; 32 centres; Canada/Australia/Irelan
 - **Provoked VTE** (surgery, trauma, immobility): 3 months anticoagulation; low recurrence risk (~2–3%/year) after stopping → no extended therapy in guidelines
 - **Unprovoked VTE:** High recurrence risk (~6–10%/year) → extended/indefinite anticoagulation recommended
 
+#### The ESC 2019 Recurrence-Risk Categorisation — a Third Framework
+ESC 2019 abandoned the provoked/unprovoked binary **explicitly**: it *avoids the terms "unprovoked" and "idiopathic"* and instead categorises the index event's risk factor by estimated risk of long-term recurrence (its Table 11). This is a graded taxonomy rather than a binary, and it predates HI-PRO's challenge by six years. ([[sources/acute-pe-esc-2019]], rating: very high)
+
+| Estimated long-term recurrence | Risk factor category for index PE | Examples |
+|---|---|---|
+| **Low (<3%/yr)** | Major transient/reversible factors, >10-fold increased risk | Surgery with general anaesthesia >30 min; hospitalisation |
+| **Intermediate (3–8%/yr)** | Transient/reversible factors with ≤10-fold risk; non-malignant persistent risk factors; **no risk factor** | Minor surgery (GA <30 min); admission <3 days with acute illness; inflammatory bowel disease; active autoimmune disease |
+| **High (>8%/yr)** | — | **Active cancer**; ≥1 previous VTE episode without a major transient/reversible factor; **antiphospholipid antibody syndrome** |
+
+- **"No risk factor" sits in the intermediate tier (3–8%/yr), not the high tier.** This is a notable departure from the common assumption that unprovoked VTE carries 6–10%/yr — on the ESC taxonomy the high tier is reserved for active cancer, previous VTE, and APS. ([[sources/acute-pe-esc-2019]], rating: very high)
+- **Duration recommendations built on that taxonomy**: therapeutic anticoagulation **≥3 months for all patients** (Class I/A); **discontinue after 3 months** for a first PE from a major transient/reversible factor (I/B); **indefinite duration** for recurrent VTE unrelated to a major transient/reversible factor (I); **indefinite VKA for APS** (I/B); extended indefinite anticoagulation **should be considered** for a first PE with no identifiable risk factor (**IIa/A**), a persistent risk factor other than APS (**IIa/C**), or a minor transient/reversible risk factor (**IIa/C**). Reduced-dose apixaban 2.5 mg b.i.d. or rivaroxaban 10 mg o.d. should be considered **after 6 months** of therapeutic anticoagulation (IIa) — the same agents and doses the later trials validated. ([[sources/acute-pe-esc-2019]], rating: very high)
+- **Thrombophilia testing** (antiphospholipid antibodies and lupus anticoagulant) may be considered in patients with VTE at a young age (e.g. <50 years) and no otherwise identifiable risk factor, especially when it occurs against a background of thrombosis. ([[sources/acute-pe-esc-2019]], rating: very high)
+- **Bleeding-risk anchors**: ~3%/year major bleeding on VKAs in cohorts more than 15 years old; in extended-treatment phase III trials, major bleeding may reach ~1% while clinically relevant non-major bleeding reaches as high as 6%. ([[sources/acute-pe-esc-2019]], rating: very high)
+- **Cancer-specific duration** (ESC 2019): LMWH should be considered for the **first 6 months over VKAs** (IIa/A); edoxaban (IIa/B) or rivaroxaban (IIa/C) are alternatives **only outside gastrointestinal cancer**; extended anticoagulation beyond 6 months should be considered **indefinitely or until the cancer is cured** (IIa/B). ([[sources/acute-pe-esc-2019]], rating: very high)
+
 #### The HI-PRO Challenge to the Binary
 (**[[sources/Apixaban-VTE-HIPRO-NEJM-2025]]**, rating: high)
 
@@ -90,11 +105,16 @@ HI-PRO (n=600; double-blind; Brigham and Women's Hospital; 12-month extension af
 - **Which enduring risk factors matter most:** HI-PRO enrolled a heterogeneous enduring-risk population (obesity, autoimmune, lung disease, ASCVD); subgroup analyses were underpowered; it is unknown whether all confer equivalent recurrence risk
 - **Aspirin co-administration:** ~20% of HI-PRO patients were on low-dose aspirin; discontinuation may reduce CRNMB without affecting VTE protection
 
+- **The recurrence rate assigned to "no risk factor" differs materially by source.** This page's standard-guidance framing puts unprovoked VTE at **~6–10%/year**; the ESC 2019 taxonomy places "no risk factor" in the **intermediate tier at 3–8%/year** and reserves the high tier (>8%/year) for active cancer, previous VTE, and APS. The bands overlap but the central estimates differ, and the thresholds were derived from different cohort eras. Which figure is quoted changes how strongly extended anticoagulation is justified to a patient, so the provenance should travel with the number. ([[sources/acute-pe-esc-2019]], rating: very high)
+- **The vocabulary itself is contested.** ESC 2019 deliberately **avoids "unprovoked" and "idiopathic"**, describing the index event's risk factor instead; this page, HI-PRO, and AHA/ACC 2026 all use the provoked/unprovoked binary as their organising frame. The ESC position is that the binary is the source of the imprecision HI-PRO later exposed — but because the trial literature is written in binary terms, mapping between vocabularies is unavoidable when applying results. ([[sources/acute-pe-esc-2019]], rating: very high)
+- **ESC 2019 predates the extended-phase dose-reduction trials it anticipated.** Its IIa recommendation for reduced-dose apixaban or rivaroxaban after 6 months was made on the basis of the same phase III extension programmes later analysed by AMPLIFY-EXT, EINSTEIN-CHOICE and API-CAT — so it is an early guideline endorsement of a practice subsequently confirmed, not an independent validation. ([[sources/acute-pe-esc-2019]], rating: very high)
+
 ## Connections
 - Related to [[concepts/Cancer-Associated-VTE]] — cancer VTE excluded from both trials; has separate DOAC evidence (API-CAT, Caravaggio)
 - Related to [[concepts/Acute-PE-Clinical-Categories]] — acute management precedes anticoagulation choice decisions
 - Related to [[concepts/Pulmonary-Hypertension]] — chronic thromboembolic PH as long-term sequela of VTE (CTEPH)
 
 ## Sources
-- [[sources/NOAC-VTE-COBRRA-NEJM-2026]] — head-to-head apixaban vs rivaroxaban bleeding RCT (very high)
-- [[sources/Apixaban-VTE-HIPRO-NEJM-2025]] — extended apixaban in provoked VTE + enduring risk (high)
+- [[sources/NOAC-VTE-COBRRA-NEJM-2026]]
+- [[sources/Apixaban-VTE-HIPRO-NEJM-2025]]
+- [[sources/acute-pe-esc-2019]]

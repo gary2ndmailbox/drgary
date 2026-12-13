@@ -113,14 +113,14 @@ angiotensin receptor blockers (ARBs), calcium channel blockers, cardiomyopathy, 
 - Pulmonary artery dilation mechanism acknowledged as unexplained
 
 ## Key Concepts Mentioned
-- [[concepts/Marfan-Syndrome]] — primary focus; Ghent 2010, MVP, DCM mechanosignaling, two-pathway TAA model, all management
+- [[entities/Marfan-Syndrome]] — primary focus; Ghent 2010, MVP, DCM mechanosignaling, two-pathway TAA model, all management
 - TGFβ signalling — canonical/non-canonical pathways
 - Aortic stiffness and dissection risk
 
 ## Key Entities Mentioned
 - [[entities/FBN1]] — structural protein; RGD sequence; force-transmitting role; circulating fragment biomarkers; SSS/WMS/AD fibrillinopathies
 - [[entities/Loeys-Dietz-Syndrome]] — LDS; valvular disease 20-30%; LDS cardiac dysfunction case report
-- [[entities/Aneurysm-Osteoarthritis-Syndrome]] — new entity; SMAD3 mutations; AOS features
+- [[entities/Loeys-Dietz-Syndrome]] — new entity; SMAD3 mutations; AOS features
 
 ## Wiki Pages Updated
 - Created `wiki/sources/marfan-cv-clingene-2015.md`

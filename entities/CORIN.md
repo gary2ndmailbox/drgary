@@ -2,6 +2,7 @@
 dg-publish: true
 title: "CORIN"
 tags: [natriuretic-peptides, atrial-cardiomyopathy, genetics, hypertension, atrial-fibrosis]
+last_updated: 2026-10-15
 ---
 
 # CORIN

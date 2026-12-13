@@ -2,6 +2,7 @@
 dg-publish: true
 title: "Frailty in Cardiovascular Disease"
 tags: [frailty, elderly, cardiovascular-disease, physical-function, secondary-prevention]
+last_updated: 2026-10-15
 ---
 
 # Frailty in Cardiovascular Disease
@@ -83,7 +84,7 @@ Frailty is a multidimensional syndrome of reduced physiological reserve and incr
 - Related to [[entities/Acute-Coronary-Syndrome]] — post-MI frailty prevalence and secondary prevention context
 - Related to [[entities/Heart-Failure]] — HF hospitalization heavily reduced in frail post-MI patients; parallel with REHAB-HF trial
 - Related to [[entities/Peripheral-Artery-Disease]] — PAD subgroup did not benefit from multidomain rehabilitation (PIpELINe HR 1.06)
-- Related to [[concepts/PAD-Exercise-Therapy]] — exercise therapy context for PAD patients
+- Related to [[entities/Peripheral-Artery-Disease]] — exercise therapy context for PAD patients
 - Related to [[concepts/NSTEMI-Elderly-Invasive-Strategy]] — SENIOR-RITA; frailty and safety of invasive management in elderly NSTEMI
 
 ## Sources

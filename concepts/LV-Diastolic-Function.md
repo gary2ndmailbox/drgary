@@ -2,7 +2,8 @@
 dg-publish: true
 title: "LV Diastolic Function"
 tags: [echocardiography, diastolic-function, heart-failure, HFpEF]
-last_updated: 2026-05-14
+last_updated: 2026-10-17
+summary: "LV diastolic function encompasses LV relaxation (the active, energy-dependent process of LV pressure decline after systole) and LV chamber stiffness (the passive property resisting filling)."
 ---
 
 # LV Diastolic Function
@@ -11,6 +12,14 @@ last_updated: 2026-05-14
 LV diastolic function encompasses LV relaxation (the active, energy-dependent process of LV pressure decline after systole) and LV chamber stiffness (the passive property resisting filling). Diastolic dysfunction is defined echocardiographically by a combination of reduced e' velocity (impaired relaxation) and markers of elevated LV filling pressures and structural remodeling. ([[sources/echo-hfpef-ase-2025]], rating: very high)
 
 ## Key Concepts
+
+### Mechanistic Basis — Relaxation, Recoil and Stiffness (Nagueh 2020)
+- Diastolic function has three determinants — **myocardial relaxation, early diastolic recoil and chamber stiffness** — which together set LV filling pressure. Echocardiographic surrogates map onto each: **e′, SR_IVR and SR_E** for relaxation; **LV untwisting rate** for recoil; **deceleration time and A-wave transit time** for chamber stiffness ([[sources/lvdiastolic-echo-jaccimaging-2020]], rating: high)
+- **Cellular relaxation** depends on calcium uptake by SERCA2a (regulated by phospholamban); SERCA2a expression is reduced in heart failure, slowing relaxation. **Titin** isoforms determine passive tension and recoil — **N2BA/N2B is increased in HFrEF** (more compliant, reduced restoring forces), whereas **N2B predominates in HFpEF** (stiffer, preserved recoil) ([[sources/lvdiastolic-echo-jaccimaging-2020]], rating: high)
+- **e′ is the most feasible, reproducible and prognostically validated relaxation index.** Its preload dependence differs by relaxation state: with normal relaxation the transmitral gradient affects e′, whereas with impaired relaxation LA pressure has little effect because e′ is delayed until LV diastolic pressure equals or exceeds LA pressure. This is why **E/e′ estimates filling pressure in myocardial disease but not in normal hearts** ([[sources/lvdiastolic-echo-jaccimaging-2020]], rating: high)
+- **E/e′ thresholds:** average **<8 = normal LVFP**; **>14 = elevated LVFP**. E/e′ should not be used in constrictive pericarditis (annulus reversus), moderate/severe MAC, mitral stenosis, severe primary MR with normal EF, prosthetic mitral valve, or when septal e′ is reduced by **LBBB/pacing** — in the latter, combine with LA volume and PASP ([[sources/lvdiastolic-echo-jaccimaging-2020]], rating: high)
+- **E/SR_IVR** relates directly to mean wedge pressure and was more accurate than E/e′ in segmental dysfunction and normal EF — an alternative when e′ is unreliable, though limited by image quality and lack of standardisation ([[sources/lvdiastolic-echo-jaccimaging-2020]], rating: high)
+- **LA reservoir strain** correlates inversely with wedge pressure and LVEDP irrespective of EF and tracks diastolic grade; **LA stiffness** (E/e′ ÷ LA strain) is increased in HFpEF and relates to pulmonary artery pressure and vascular resistance. LA strain is confounded by reduced LV systolic function and is not validated in AF, MAC or mitral valve disease ([[sources/lvdiastolic-echo-jaccimaging-2020]], rating: high)
 
 ### Invasive Hemodynamic Reference Standards
 - LV relaxation time constant τ >48 ms = impaired relaxation (load-dependent) ([[sources/echo-hfpef-ase-2025]], rating: very high)
@@ -152,6 +161,8 @@ Additional finding: LV mass index >115 g/m² (men) or >95 g/m² (women) after ex
 - **LARS age-dependence and EF-dependence:** LARS has highest LAP estimation accuracy in patients with reduced LVEF; in normal EF patients it can be normal despite elevated LAP (especially if GLS >18%). This means LARS is most useful precisely in the patients where clinical diagnosis of HFpEF is already clearest, and least useful in the more ambiguous preserved EF group. ([[sources/echo-hfpef-ase-2025]], rating: very high)
 - **E/e' grey zone (8–14) remains unresolved:** Despite replacing the 2016 4-variable algorithm, a substantial grey zone persists for E/e' ratio between 8–14 where LAP is indeterminate. The 2025 update adds LARS and supplemental parameters to resolve this but accuracy in the grey zone remains moderate. ([[sources/echo-hfpef-ase-2025]], rating: very high)
 - **Age-specific prognostic thresholds only validated for >65 years:** The ARIC study data providing prognostically relevant diastolic measurements covers only adults >65 years. For younger patients, the 2025 guidelines use normal range cutoffs rather than outcomes-based thresholds, creating potential misclassification in younger individuals. ([[sources/echo-hfpef-ase-2025]], rating: very high)
+- **E/e′ — defended in 2020, constrained in 2025.** The 2020 review argues that studies reporting poor E/e′ accuracy in HFpEF are small and methodologically flawed, and that E/e′ remains useful in myocardial disease. The 2025 ASE guideline retains E/e′ as a primary variable but adds LA reservoir strain and demotes LAVi, reflecting an updated evidence appraisal. The disagreement is not about physics but about how much weight to place on imperfect correlation in heterogeneous populations ([[sources/lvdiastolic-echo-jaccimaging-2020]], rating: high; [[sources/echo-hfpef-ase-2025]], rating: very high)
+- **2016 versus 2025 algorithm — the four-parameter rule is now historical.** The 2020 review describes the 2016 ASE/EACVI approach using e′, average E/e′, TR velocity and LAVi with a majority rule. The 2025 update replaces this with a stepwise algorithm based on reduced e′ plus LAP markers, and demotes LAVi to a supplemental variable because it tracks chronic rather than acute pressure and has many non-diastolic causes. Clinicians following the older algorithm may label patients differently ([[sources/lvdiastolic-echo-jaccimaging-2020]], rating: high; [[sources/echo-hfpef-ase-2025]], rating: very high)
 - **Diastolic grade III as an arrhythmic risk marker vs. current LVEF-centric ICD guidelines:** Pezawas et al. (2020, n=210, 7-year follow-up) found grade III diastolic dysfunction independently predicted arrhythmic death regardless of LVEF (HR 3.52), with the LVEF >35% subgroup facing 41% cumulative AD/RCA risk at 8 years — comparable to ICD-eligible LVEF ≤35% patients. Current ICD guidelines do not incorporate diastolic grading. Whether grade III dysfunction should complement LVEF thresholds for primary prevention ICD decisions requires large prospective validation. ([[sources/arrhythmia-diastolic-circep-2020]], rating: medium)
 
 ## Connections
@@ -160,7 +171,7 @@ Additional finding: LV mass index >115 g/m² (men) or >95 g/m² (women) after ex
 - Related to [[entities/HCM]]
 - Related to [[entities/ATTR-Amyloidosis]]
 - Related to [[entities/Atrial-Fibrillation]]
-- Related to [[concepts/pulmonary-hypertension]]
+- Related to [[concepts/Pulmonary-Hypertension]]
 - Related to [[concepts/Valvular-Heart-Disease]]
 - Related to [[concepts/VA-Risk-Stratification-DCM]] — diastolic grade III as LVEF-independent arrhythmic risk predictor
 - Related to [[entities/ICD]] — diastolic grading as candidate additional primary prevention criterion
@@ -170,3 +181,4 @@ Additional finding: LV mass index >115 g/m² (men) or >95 g/m² (women) after ex
 ## Sources
 - [[sources/echo-hfpef-ase-2025]]
 - [[sources/arrhythmia-diastolic-circep-2020]]
+- [[sources/lvdiastolic-echo-jaccimaging-2020]]

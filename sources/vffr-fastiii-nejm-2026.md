@@ -89,7 +89,7 @@ Vessel fractional flow reserve, vFFR, fractional flow reserve, FFR, angiography-
 - [[concepts/Angiography-Based-Coronary-Physiology]] — vFFR as the intervention tested; validated noninferior to FFR in this source
 - [[concepts/Fractional-Flow-Reserve]] — comparator strategy; ≤0.80 threshold; adenosine/pressure-wire requirements
 - [[concepts/Instantaneous-Wave-Free-Ratio]] — resting alternative to FFR (iFR); not directly tested but contextually related
-- [[concepts/Multivessel-PCI-STEMI-Timing]] — ACS context for physiological assessment
+- [[concepts/Complete-Revascularization]] — ACS context for physiological assessment
 
 ## Key Entities Mentioned
 - Pie Medical Imaging — developer and software licensor of vFFR system; provided funding (unrestricted grant) and training

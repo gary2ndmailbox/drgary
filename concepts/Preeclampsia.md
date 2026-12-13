@@ -75,7 +75,7 @@ Preeclampsia is a hypertensive disorder of pregnancy defined by new-onset hypert
 - **Dietary interventions:** 44-RCT meta-analysis — reduce gestational weight gain and improve pregnancy outcomes
 - **Pravastatin:** experimental evidence promising (pilot trial); fetal safety concern; growing consensus that hydrophilic statins may be safe but unproven [[sources/prepregnancy-aha-2023]] (rating: high)
 - **Metformin:** reduces sFlt-1/soluble endoglin in endothelial tissue; senomorphic mechanism; clinical studies suggest reduction in gestational HT in GDM and possible preeclampsia prevention
-- **Prepregnancy CVH optimization:** preconception health as upstream prevention — see [[concepts/Prepregnancy-Cardiovascular-Health]]
+- **Prepregnancy CVH optimization:** preconception health as upstream prevention — see [[concepts/Adverse-Pregnancy-Outcomes]]
 
 ### Diagnosis and BP Management
 - Two BP readings ≥140/90 mmHg ≥4 hours apart after 20 weeks + proteinuria and/or organ damage
@@ -127,7 +127,7 @@ Preeclampsia survivors carry markedly elevated lifetime CVD risk independently o
 ## Connections
 - Related to [[concepts/Hypertensive-Disorders-of-Pregnancy]] — preeclampsia is the most severe HDP subtype
 - Related to [[concepts/Adverse-Pregnancy-Outcomes]] — preeclampsia is associated with all other APOs (preterm birth, SGA, GDM)
-- Related to [[concepts/Prepregnancy-Cardiovascular-Health]] — prepregnancy CVH directly influences preeclampsia risk
+- Related to [[concepts/Adverse-Pregnancy-Outcomes]] — prepregnancy CVH directly influences preeclampsia risk
 - Related to [[entities/Maternal-Health-Disparities]] — Black race aHR 1.6 for preeclampsia; higher severity and mortality
 - Related to [[entities/Heart-Failure]] — peripartum cardiomyopathy aOR 3.3; long-term HF risk aHR 2.1
 - Related to [[entities/Hypertension]] — preeclampsia as strongest predictor of future hypertension (OR 11.6)

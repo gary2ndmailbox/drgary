@@ -28,7 +28,7 @@ AHA Scientific Statements; ambulatory blood pressure monitoring; blood pressure;
 ## Key Takeaways
 
 ### Mechanisms of Cuffless BP Measurement
-- Cuffless devices measure BP via cardiac/pulsatility sensors (no inflatable cuff): two output types — continuous beat-to-beat, or intermittent (>30 s apart) ([[sources/cuffless-bp-aha-2026]], rating: high)
+- Cuffless devices measure BP via cardiac/pulsatility sensors (no inflatable cuff): two output types — continuous beat-to-beat, or intermittent (>30 s apart)
 - **Pulse Arrival Time (PAT):** elapsed time from R-wave (ECG) to distal pulse (PPG/tonometry); requires 2 sensors; embeds preejection period (PEP), which is highly variable with stress, activity, age, hydration, and vasoactive drugs — making PAT-based devices susceptible to error independent of BP
 - **Pulse Transit Time (PTT):** proximal-to-distal propagation time; inversely related to BP but confounded by smooth muscle contraction; PTT ≠ PAT
 - **PPG sensors:** most common; measure blood volume oscillations via reflected/transmitted light; accuracy degraded by melanin (skin tone bias), cold temperatures (vasoconstriction), obesity (skin thickness), vessel stiffness, and sensor contact pressure; lowest fidelity at back-of-wrist (popular site)

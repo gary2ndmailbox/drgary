@@ -60,7 +60,8 @@ The first validated quantitative definition (Meyers et al. 2025) defines HATWs b
 - **de Winter T-waves not fully captured:** The 2-variable HATW score does not optimally identify de Winter T-waves (which feature ST depression in leads with hyperacute T-waves). A 3-variable score incorporating ST-segment depression is under development. ([[sources/hatw-jacc-advances-2025]], rating: very high)
 
 ## Connections
-- Related to [[concepts/OMI-NOMI-Paradigm]] — hyperacute T-waves are the most common OMI ECG finding in subtle cases
+- Part of [[concepts/ST-T-Changes]] — the parent overview
+- Related to [[entities/Acute-Coronary-Syndrome]] — hyperacute T-waves are the most common OMI ECG finding in subtle cases
 - Related to [[concepts/ST-T-Changes]] — mechanism of T-wave changes in ischaemia; de Winter pattern
 - Related to [[entities/PMCardio-Queen-of-Hearts]] — AI model that reliably identifies hyperacute T-waves via saliency mapping
 - Related to [[entities/Acute-Coronary-Syndrome]] — clinical context for hyperacute T-waves

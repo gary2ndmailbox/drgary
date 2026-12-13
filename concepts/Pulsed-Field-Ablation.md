@@ -1,83 +1,186 @@
 ---
 dg-publish: true
 title: "Pulsed-Field Ablation"
-tags: [atrial-fibrillation, catheter-ablation, ablation-technology, ventricular-arrhythmias]
-last_updated: 2026-08-01
+tags: [pulsed-field-ablation, electroporation, catheter-ablation, ablation-technology, atrial-fibrillation, ventricular-tachycardia]
+last_updated: 2026-11-28
+aliases: ["PFA"]
+summary: "Pulsed-field ablation delivers high-voltage, short-duration electrical pulses to create irreversible electroporation of myocardium."
 ---
 
-# Pulsed-Field Ablation (PFA)
+# Pulsed-Field Ablation
+
+**Contents.** [[#Introduction]] · [[#Definition]] · [[#Key Concepts]] · [[#Mechanism and Tissue Selectivity]] · [[#Device Classification]] · [[#Platforms]] · [[#Energy Delivery and Dosing]] · [[#Workflow and Training]] · [[#Atrial Application]] · [[#Ventricular Application]] · [[#Dual-Energy Platforms]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+
+**Detailed pages.**
+
+| Detailed page | Covers |
+|---|---|
+| [[concepts/PFA-Atrial-Arrhythmias]] | Atrial trials, lesion durability, non-PV targets and safety |
+| [[concepts/Ventricular-PFA]] | Depth ceiling, ventricular data and devices |
+| [[entities/Sphere-9]] | Dual-energy lattice-tip platform |
+
+## Introduction
+
+Pulsed-field ablation delivers high-voltage, short-duration electrical pulses to create irreversible electroporation of myocardium. The technology, its platforms and its two applications can be summarised in brief.
+
+- **It is the first ablation energy that does not work by heating or freezing tissue,** and the first in two decades to change the safety ceiling of atrial procedures: more than 500,000 pentaspline procedures have been performed without a reported atrio-oesophageal fistula. ([[sources/pfa-af-ehra-2026]], rating: very high)
+- **Tissue selectivity is relative, not absolute:** myocardium is more susceptible than oesophagus, phrenic nerve and vessel wall, but every cell can be electroporated at sufficient field strength. ([[sources/pfa-af-ehra-2026]])
+- **Five randomised trials show non-inferiority to thermal energy in atrial fibrillation,** with shorter procedure times throughout and formal superiority in one. ([[sources/pfa-af-ehra-2026]])
+- **The depth ceiling defines the ventricular problem:** monopolar delivery plateaus at 6–8 mm regardless of waveform or catheter, which is enough for atrium and not for the left ventricular wall. ([[sources/pfa-af-ehra-2026]])
+- **"PFA" is not a class effect.** Waveform, voltage, pulse duration and geometry differ more between PFA systems than between radiofrequency systems, and parameters are rarely disclosed. ([[sources/pfa-af-ehra-2026]])
+- **Dual-energy catheters now deliver radiofrequency and electroporation from one tip,** which makes the energy choice intraprocedural rather than a choice of platform. ([[sources/sphere9-linear-durability-hrs-2026]], rating: medium)
 
 ## Definition
-Pulsed-field ablation (PFA) is a non-thermal catheter-based energy modality that uses high-voltage electrical pulses to achieve irreversible electroporation of cardiac cell membranes. Unlike radiofrequency or cryoablation, PFA is tissue-selective — cardiac myocytes are preferentially susceptible — and does not cause coagulative necrosis, conferring specific safety advantages for adjacent non-cardiac structures (oesophagus, phrenic nerve, pulmonary vein walls).
+
+Pulsed-field ablation is the delivery of **high-voltage, microsecond-to-nanosecond electrical pulses that exceed the transmembrane potential of the cell membrane and irreversibly permeabilise it**, killing the cell without relying on thermal injury. The field is strongest at the electrode and decays rapidly with distance; the poorly conductive lipid bilayer amplifies the transmembrane field (~0.5 V over 5 nm ≈ 10⁸ MV/m) until nanoscale pores form, admitting water and reactive oxygen species, oxidising lipids and damaging transmembrane proteins. ([[sources/pfa-af-ehra-2026]], rating: very high)
 
 ## Key Concepts
 
-### Mechanism and Core Advantages
-- **Tissue selectivity:** Cardiac myocytes are selectively susceptible to electroporation fields; adjacent oesophagus, phrenic nerve, and PV walls are spared ([[sources/ca-af-ehj-2024]], rating: high)
-- **No coagulative necrosis:** Eliminates risk of PV stenosis — a recognized complication of RF ablation ([[sources/ca-af-ehj-2024]])
-- **Ultra-rapid application:** Significantly shorter procedure time compared with RF point-by-point ablation ([[sources/ca-af-ehj-2024]])
-- **Not contact-force dependent:** Does not require the CF monitoring needed for RF ablation ([[sources/ca-af-ehj-2024]])
+### Mechanism and Tissue Selectivity
 
-### Clinical Evidence
-- **ADVENT trial (PAF) — first RCT:** PFA non-inferior to conventional thermal ablation (RF or cryoballoon) for the composite primary efficacy endpoint (freedom from treatment failure: 73.3% PFA vs 71.3% thermal; between-group difference 2.0 pp; 95% BCI −5.2 to 9.2; posterior probability of NI >0.999) at 1 year; 607 patients; 30 US centers; Bayesian noninferiority design ([[sources/pfa-advent-nejm-2023]], rating: very high)
-- **ADVENT primary safety:** Serious adverse events 2.1% PFA vs 1.5% thermal (posterior probability of NI >0.999); one procedure-related death (catheter manipulation, not PFA energy); persistent phrenic nerve paralysis in 2 cryoballoon patients, 0 in PFA ([[sources/pfa-advent-nejm-2023]], rating: very high)
-- **ADVENT PV stenosis — PFA superior:** Mean PV cross-sectional area change −0.9% (PFA) vs −12.0% thermal (posterior probability of superiority >0.999); RF subgroup −19.5%; cryo subgroup −3.3%; no clinical PV stenosis in either arm ([[sources/pfa-advent-nejm-2023]], rating: very high)
-- **ADVENT procedure time:** PFA shorter total procedure time (105.8 vs 123.1 min) but greater fluoroscopy use (21.1 vs 13.9 min); PVI success comparably high (99.6% vs 99.8%) ([[sources/pfa-advent-nejm-2023]], rating: very high)
-- **ADVENT cerebral lesion signal:** 3/33 (9.1%) PFA patients had asymptomatic MRI-detected cerebral lesions within 48h vs 0/37 thermal — small substudy, underpowered; single clinical stroke occurred in RF arm ([[sources/pfa-advent-nejm-2023]], rating: very high)
-- **SINGLE SHOT CHAMPION (PAF) — first RCT with superiority signal:** PFA (Farapulse pentaspline) vs cryoabloon (Arctic Front) in 210 patients with symptomatic paroxysmal AF; all patients received implantable cardiac monitor for continuous rhythm monitoring; PFA met noninferiority AND formal superiority (37.1% vs 50.7% recurrence days 91–365; difference −13.6 pp; 95% CI −26.9 to −0.3; P<0.001 NI, P=0.046 superiority); per-protocol: 37.1% vs 51.7% (−14.6 pp; P<0.001 NI); adjusted HR 0.66 (95% CI 0.43–1.01) ([[sources/pfa-cryo-singleshotchampion-nejm-2025]], rating: high)
-- **SINGLE SHOT CHAMPION procedure time:** PFA 55 min vs cryo 73 min (difference −18.3 min; 95% CI −25.1 to −11.6); fluoroscopy similar (14.6 vs 15.1 min) ([[sources/pfa-cryo-singleshotchampion-nejm-2025]], rating: high)
-- **SINGLE SHOT CHAMPION troponin:** High-sensitivity troponin day 1: 1920±954 ng/L (PFA) vs 1114±419 ng/L (cryo); +823 ng/L with PFA — supports hypothesis of broader ablation zone with PFA ("PV ablation" vs "PV isolation") ([[sources/pfa-cryo-singleshotchampion-nejm-2025]], rating: high)
-- **SINGLE SHOT CHAMPION blanking period:** Recurrence also lower with PFA during blanking period (days 1–90): −20.0 pp (95% CI −33.2 to −6.8); arrhythmia burden days 1–90: −2.4 pp (95% CI −4.5 to −0.3); suggests less procedural inflammation with PFA — consistent with rare pericarditis post-PFA; challenges traditional use of 90-day blanking period ([[sources/pfa-cryo-singleshotchampion-nejm-2025]], rating: high)
-- **SINGLE SHOT CHAMPION safety:** Safety composite (tamponade, phrenic nerve palsy, vascular complications, stroke/TIA, atrioesophageal fistula, death within 30 days): 1/105 PFA (1 stroke) vs 2/105 cryo (2 tamponades); no atrioesophageal fistula, no PV stenosis, no phrenic nerve palsy in either group ([[sources/pfa-cryo-singleshotchampion-nejm-2025]], rating: high)
-- **SINGLE SHOT CHAMPION repeat ablation:** Numerically more repeat procedures in PFA arm (16 vs 10; rate ratio 1.60; 95% CI 0.76–3.37) — not statistically significant but worth monitoring in longer follow-up ([[sources/pfa-cryo-singleshotchampion-nejm-2025]], rating: high)
-- **PULSED AF and PersAFOne:** Confirmed safety and efficacy in both PAF and persistent AF; adjunctive LAPW ablation demonstrated feasible ([[sources/ca-af-ehj-2024]])
-- **European real-world all-comer registry:** Safe and effective for PVI and additional extra-PV lesions (mostly LAPW) in an unselected AF population ([[sources/ca-af-ehj-2024]])
-- **AVANT GUARD (Persistent AF, first-line) — first persistent AF RCT:** International multicenter RCT (n=310 randomized; 2:1 PFA vs AAD) in previously untreated persistent AF; PFA (PVI + posterior wall ablation with pentaspline FARAWAVE catheter) vs antiarrhythmic drug therapy; all patients received insertable cardiac monitor (LUX-Dx) for continuous rhythm monitoring; **treatment success at 12 months: 56% PFA vs 30% AAD** (HR for treatment failure 0.46; 95% CI 0.33–0.65; P<0.001); between-group difference 26 pp (95% CI 14–38) ([[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]], rating: very high)
-- **AVANT GUARD burden:** Median AF burden at 12 months: 0% (PFA) vs 0.2% (AAD); mean difference −6.5 pp; asymptomatic AT/AF ≥1h: 30% PFA vs 46% AAD; symptomatic AT/AF ≥30s: 2% vs 3% ([[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]], rating: very high)
-- **AVANT GUARD safety signal — stroke:** Primary safety endpoint met (5.1% SAEs vs 12% performance goal) but 6 procedure-related strokes (2%) observed, including 1 air embolization from deflectable sheath; all NIHSS <5 with clinical improvement/full recovery; trial temporarily paused → protocol modifications (mandatory TEE/CT <24h for LA thrombus, uninterrupted OAC ≥4 weeks, ACT ≥350s, exclude CHA₂DS₂-VASc ≥4) → 0 strokes after pause; safety pre-pause 6% vs post-pause 3% ([[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]], rating: very high)
-- **AVANT GUARD procedural:** Mean procedure time 85±32 min; LA dwell time 51±20 min; 45±11 applications for PVI + 25±9 for posterior wall ablation; CTI ablation in 8.2% ([[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]], rating: very high)
-- **AVANT GUARD population:** Older and sicker than prior first-line AF ablation trials (mean age 68, CHA₂DS₂-VASc 2.6, HTN 65%, DM 23%, sleep apnea 24%); 80% first persistent AF diagnosis <1 year; generalizable to real-world clinical practice ([[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]], rating: very high)
-- **MANIFEST-PF retrospective registry:** Adjunctive LAPWI with PFA not beneficial at 12 months; criticised for small sample (131 patients/24 centres), unverified lesion durability, variable operator protocol, and inconsistent arrhythmia monitoring ([[sources/ca-af-ehj-2024]])
+- **Reversible electroporation precedes cell death.** Permeability rises across an area larger than the eventual lesion, rendering it unexcitable and collapsing bipolar electrogram amplitude, but resealing restores excitability within minutes and unpredictably — which is why "stunned" conducting tissue, dormant conduction and recovering lesions occur.
+- **Selectivity is relative.** The correct characterisation is that PFA is **tissue-selective, contact-dependent, minimally thermal and voltage-dependent**, not "cardioselective".
+- **It is not purely non-thermal.** At the catheter–tissue interface current density is highest, tissue heats according to duty cycle, and the endothelium may be injured thermally; blood conducts better than myocardium, so the field extends into the blood pool and electroporates blood cells — the mechanism of dose-dependent haemolysis.
+- **Healing differs from thermal ablation.** Electroporation is a membrane phenomenon that leaves the extracellular matrix intact; transient microvascular constriction and oedema occur, but preserved microcirculation allows faster lesion maturation.
 
-### Safety Profile
-- **No PV stenosis:** Absence of coagulative necrosis eliminates this classic RF complication ([[sources/ca-af-ehj-2024]])
-- **No oesophageal injury or phrenic nerve palsy:** Core advantage; documented across multiple studies ([[sources/ca-af-ehj-2024]])
-- **Coronary vasospasm:** Risk when energy is delivered adjacent to coronary artery; effectively attenuated by prophylactic nitroglycerin administration ([[sources/ca-af-ehj-2024]])
-- **Acute kidney injury (AKI):** Secondary to intravascular haemolysis; dose-dependent on number of PFA applications; preventable by planned peri-procedural fluid infusion ([[sources/ca-af-ehj-2024]])
-- **Pulmonary hypertension:** PFA prevents worsening of pulmonary hypertension (unlike RF) in AF patients with baseline stiff left atrial syndrome ([[sources/ca-af-ehj-2024]])
-- **Thromboembolic events:** TIA 0.8% (IMPULSE/PEFCAT I/II); stroke 0.39%, TIA 0.11% (MANIFEST-PF); AVANT GUARD: 2% stroke rate (6/257) with pentaspline catheter in older persistent AF population, reduced to 0% after protocol modifications (mandatory TEE/CT, uninterrupted OAC ≥4 weeks, ACT ≥350s, CHA₂DS₂-VASc exclusion ≥4) ([[sources/ca-af-ehj-2024]], [[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]])
+| Ablation method | Cell damage | Microvasculature | Extracellular matrix | Healing |
+|---|---|---|---|---|
+| Radiofrequency | Indiscriminate protein denaturation | Thrombogenic, indiscriminate thermal damage | Coagulation | Delayed, from periphery |
+| Cryoablation | Crystal formation, membrane damage, osmotic imbalance | Clogged and damaged | Preserved | Delayed, from periphery |
+| Pulsed field | Membrane lipid oxidation and protein damage | Preserved, with transient hypoperfusion and increased permeability | Preserved | Facilitated by preserved microcirculation |
 
-### Gaps and Future Directions
-- Longer-term safety data are still absent ([[sources/ca-af-ehj-2024]])
-- Optimal role of adjunctive ablation beyond PVI in persistent AF with PFA requires dedicated RCTs ([[sources/ca-af-ehj-2024]])
-- Applicability in all-comer AF populations and full characterisation of rare side effects (AKI, coronary vasospasm) require large-scale trials ([[sources/ca-af-ehj-2024]])
+(Table: [[sources/pfa-af-ehra-2026]])
 
-### Ventricular PFA (Emerging)
-- PFA has been used for ventricular arrhythmias (PVCs and VT) but experience remains limited; no large published series ([[sources/PVC-ablation-jaccep-2024]], rating: high)
-- Tissue selectivity (cardiomyocyte-specific) and minimal heat generation are theoretically advantageous for ventricular use: reduced risk of steam pops, char formation, and thromboembolism compared with RF ([[sources/PVC-ablation-jaccep-2024]])
-- No specific ventricular PFA outcome data available at time of 2024 review; characterised as "emerging" ([[sources/PVC-ablation-jaccep-2024]])
+- **The depth ceiling defines the boundary with ventricular work:** contemporary platforms create atrial lesions easily but reach only 6–8 mm in thicker tissue irrespective of waveform or catheter design.
+
+### Device Classification
+
+The consensus classification uses the largest dimension in contact with tissue, replacing "single-shot", "wide-area focal" and "lattice-tip":
+
+| Class | Definition | Former terms |
+|---|---|---|
+| **Regional** | Contact dimension **>12 mm** | Circumferential PVI catheter; single-shot |
+| **Large-tip focal** | **>4 to ≤12 mm** | Wide-area focal; lattice-tip (Affera); Omnipulse |
+| **Focal** | **≤4 mm** | Conventional focal; large/intermediate footprint |
+
+Functionally the systems split three ways: circumferential or large-area devices for rapid pulmonary vein isolation (simplest, best safety data); large-footprint catheters integrated with 3D mapping (adaptable to linear and ventricular lesions, but mapping-dependent); and contact-force radiofrequency catheters repurposed to deliver PFA (versatile and familiar, but point-by-point). ([[sources/pfa-af-ehra-2026]])
+
+### Platforms
+
+| System (manufacturer) | Architecture | Size, diameter | Mode | Amplitude | Delivery |
+|---|---|---|---|---|---|
+| Farapulse (Boston Scientific) | Pentaspline, over the wire | 12 F, 31/35 mm | Bipolar biphasic | 1.8–2.0 kV/µs | 2.5 s; ≥8 per PV advised |
+| PulseSelect (Medtronic) | Circular array, over the wire | 9 F, 25 mm | Bipolar biphasic | 1.5 kV/µs | 4–5 s; ≥8 per PV advised |
+| Varipulse (Biosense Webster) | Variable-loop circular | 8.5 F, 25–35 mm | Bipolar biphasic | 1.8 kV/µs | ~22 s per ablation (3 applications); 4 per PV |
+| Volt (Abbott) | Basket, impedance contact sensing | 13 F, 28 mm | Bipolar biphasic | 1.5–1.8 kV/µs | ~20 s, 10 R-wave-gated bursts |
+| Globe PF (Kardium) | Spherical array | 16 F, 30 mm | Bipolar biphasic | 1.7 kV/µs | 2 s per train, 2–6 trains |
+| Sphere 360 (Medtronic) | Spherical array | 8 F, 34 mm | Monopolar biphasic | 1.3–2.0 kV/µs | 5–6 s; 4 per PV |
+| Sphere-9 (Medtronic) | Lattice tip, 3D integrated, dual energy | 8 F, 9 mm | Monopolar biphasic | 2 kV/µs | 4 s |
+| Omnypulse (Biosense Webster) | Large-tip focal, 3D integrated | 7.5 F, 12 mm | Bipolar biphasic | 1.2–1.5 kV/µs | Up to 12 applications |
+| Faraflex (Boston Scientific) | Large-tip focal, 3D integrated | 8 F, 9 mm | Monopolar/bipolar | 2 kV/µs | 2.5 s |
+| QuickShot (CardioFocus) | Large-tip focal | 8.5 F, 10 mm | Monopolar biphasic | 3.5 kV/µs | 3 s (QS) / 6.8 s (QS+) |
+| Farapoint (Boston Scientific) | RF-style focal | 8 F | Bipolar biphasic | 1.4–2.0 kV/µs | 2.5 s |
+| Centauri (CardioFocus) | RF-style focal, contact force sensing | 8 F | Monopolar biphasic | 19–25 A/µs | 3–7 s by current |
+| STSF Dual Energy (Biosense Webster) | RF-style focal, CF sensing, dual energy | 8 F | Monopolar biphasic | 1.0–1.5 kV/µs | Up to 24 applications |
+| TactiFlex Dual Energy (Abbott) | RF-style focal, CF sensing, dual energy | 8 F | Monopolar biphasic | 1.9–2.2 kV/µs | ~5 s (2.2 kV) / ~10 s (1.9 kV) |
+
+Adagio, Lotos, nsPFA, Optishot and Arga systems are in development; no complete list is possible because devices change continuously, and **waveform parameters are rarely disclosed**, which the writing committee names as a barrier to comparison. ([[sources/pfa-af-ehra-2026]])
+
+### Energy Delivery and Dosing
+
+- The dose is set by **amplitude (typically 500–3000 V), pulse duration (ns–µs), pulse number, repetition frequency and waveform**; these determine the cellular effect and the lesion's size and shape.
+- **Bipolar delivery and biphasic waveforms** reduce charge build-up and skeletal muscle stimulation; **monopolar delivery and monophasic waveforms create deeper lesions.**
+- Irrigation alters thermal management, not the primary mechanism.
+- **ECG gating has been abandoned in most atrial platforms,** because biphasic pulses proved minimally arrhythmogenic in large studies.
+- Dosing is manufacturer-defined as a minimum number of applications per vein, and the evidence behind those minima is weak: clinical studies have **not shown a clear association between application number and long-term durability**. DOPPIO (NCT07021313) is testing escalation.
+
+(All: [[sources/pfa-af-ehra-2026]])
+
+### Workflow and Training
+
+- **Anaesthesia.** Early monophasic systems required general anaesthesia for skeletal muscle capture; biphasic waveforms allow deep sedation. More than 80% of MANIFEST-PF procedures (>17,000 patients) were performed under deep sedation, and in EU-PORIA sedation was associated with shorter skin-to-skin and fluoroscopy times, identical serious adverse events and essentially identical 1-year freedom from AF/AT (~74%). No randomised evidence favours general anaesthesia.
+- **Imaging.** Pre-procedural CT or MRI characterises pulmonary vein anatomy; fluoroscopy-only workflows shorten procedure time at the cost of radiation dependence; 3D mapping makes lesion overlap assessable, the practical determinant of durable lesion sets; intracardiac echocardiography is not inferior to transoesophageal echocardiography for excluding appendage thrombus and reduces radiation and procedure time.
+- **Contact.** Coaxial antral alignment, never deep in the vein. PFA is less forgiving of intermittent contact than radiofrequency, because ultra-short delivery has no thermal latency and proximity must exist at the instant of delivery.
+- **Endpoint.** Durable entrance and exit block remain the universal endpoint; adenosine has low yield, and a standard waiting time adds little.
+- **Training.** Procedures should be led by physicians with recognised electrophysiology certification, in centres providing structured team education and registry participation. The pathway is didactic biophysics and device specifics → simulators or animal models → supervised practice with a proctor, which prevents unsafe extrapolation from radiofrequency or cryoballoon experience. Acute pulmonary vein isolation is reproducible after few procedures, but the real curve continues through ablation beyond the veins, redo procedures and non-PV arrhythmias.
+
+(All: [[sources/pfa-af-ehra-2026]], rating: very high)
+
+### Safety Themes
+
+- **Tissue selectivity does not mean the absence of collateral injury.** Coronary vasospasm occurs with cavotricuspid, mitral isthmus and epicardial delivery; haemolysis-related kidney injury is dose- and voltage-dependent; transient conduction-system effects occur near the AV node.
+- **The oesophageal fistula signal is the field's strongest safety claim,** and the atrial page carries the registry denominators.
+- **Device interactions are real but uncommon:** lobed atrial appendage occluders can distort the field and abort left-sided applications, and isolated cases of generator reset or leadless-pacemaker interference have been reported.
+- **Silent cerebral events occur in about 14%,** below radiofrequency and cryoballoon, and should not be attributed to electroporation alone.
+
+## Atrial Application
+
+Full detail: [[concepts/PFA-Atrial-Arrhythmias]].
+
+| Trial | Design | Result |
+|---|---|---|
+| ADVENT | Pentaspline vs thermal, n=607 | Non-inferior efficacy and safety; superior PV preservation |
+| SINGLE SHOT CHAMPION | Pentaspline vs cryoballoon, n=210 | Non-inferior and formally superior (P=0.046) |
+| BEAT PAROX-AF | Pentaspline vs RF, n=289 | Non-inferior |
+| INSIGHT PFA | Nanosecond biphasic vs RF, n=287 | Non-inferior |
+| SPHERE Per-AF | Lattice-tip dual-energy vs RF, persistent, n=420 | Non-inferior |
+
+([[sources/pfa-af-ehra-2026]], rating: very high)
+
+- **Atrial fibrillation is where the technology is established:** five randomised trials, more than 500,000 procedures and no reported oesophageal fistula.
+- **Durability outside the pulmonary veins is the limitation,** and the atrial page sets out the lesion-by-lesion data.
+
+## Ventricular Application
+
+Full detail: [[concepts/Ventricular-PFA]].
+
+- **The depth ceiling is the whole problem:** 6–8 mm monopolar, with bipolar, high-voltage focal and dual-energy strategies added to reach deeper.
+- **Every ventricular PFA dataset is single-arm and short,** with freedom from recurrence of 72–82% at 3–6 months in populations with a high proportion of prior failed ablation.
+- **Depth strategies add conduction-system and coronary risk,** including complete heart block within 1 cm of the aortic cusp in preclinical bipolar delivery.
+
+([[sources/pfa-af-ehra-2026]], rating: very high; [[sources/avaar-registry-europace-2025]], rating: high; [[sources/lattice-tip-preclinical-circep-2024]], rating: medium)
+
+## Dual-Energy Platforms
+
+Full detail: [[entities/Sphere-9]].
+
+- **One catheter, one generator, two energies.** A single tip switches between radiofrequency and high-voltage pulsed-field trains under unified power management, with impedance, temperature and voltage feedback.
+- **The rationale is complementarity:** PFA for thin-walled structures, radiofrequency for thicker myocardium and where coronary spasm is a concern, and combined PF+RF on one trajectory ("lesion stacking") for greater depth. Named systems are the Affera Sphere-9 and the ThermoCool SmartTouch SF Dual Energy with TRUPULSE.
+- **Durability data are lesion-specific rather than energy-specific,** and the atrial and ventricular evidence for the same catheter comes from separate non-randomised series. ([[sources/pfa-af-ehra-2026]], rating: very high)
 
 ## Contradictions / Open Questions
-- MANIFEST-PF found no benefit of adjunctive LAPWI with PFA at 12 months, in contrast to RF/cryo-based meta-analyses showing benefit; methodological limitations of MANIFEST-PF make the negative result uncertain ([[sources/ca-af-ehj-2024]])
-- Optimal lesion set beyond PVI in persistent AF with PFA is unresolved; no dedicated RCT yet completed ([[sources/ca-af-ehj-2024]])
-- Long-term durability of PFA lesions (vs RF or cryo) not yet established; ADVENT and SINGLE SHOT CHAMPION both limited to 1-year follow-up ([[sources/pfa-advent-nejm-2023]], [[sources/pfa-cryo-singleshotchampion-nejm-2025]])
-- **Asymptomatic cerebral lesions signal:** 3/33 (9.1%) PFA vs 0/37 thermal in the ADVENT MRI substudy; underpowered to draw conclusions; mechanism unclear (thromboembolic vs air/debris); requires dedicated prospective evaluation ([[sources/pfa-advent-nejm-2023]])
-- Both ADVENT and SINGLE SHOT CHAMPION results apply to the pentaspline catheter (Farapulse) only; not generalizable to other PFA platforms ([[sources/pfa-advent-nejm-2023]], [[sources/pfa-cryo-singleshotchampion-nejm-2025]])
-- **PFA superiority signal (SINGLE SHOT CHAMPION) vs noninferiority only (ADVENT):** SINGLE SHOT CHAMPION showed P=0.046 for superiority — borderline; driven partly by continuous ICM monitoring and operator experience; needs replication in a larger confirmatory RCT ([[sources/pfa-cryo-singleshotchampion-nejm-2025]], [[sources/pfa-advent-nejm-2023]])
-- **Blanking period necessity for PFA:** Lower early recurrence in SINGLE SHOT CHAMPION PFA arm suggests reduced procedural inflammation with PFA; whether the 90-day blanking period is needed for PFA specifically requires prospective evaluation ([[sources/pfa-cryo-singleshotchampion-nejm-2025]])
-- **Repeat ablation numerically higher with PFA:** SINGLE SHOT CHAMPION: 16 vs 10 repeat ablations (PFA vs cryo; rate ratio 1.60; NS) — could reflect higher recurrence detection rate with ICM in PFA patients who had more aggressive re-intervention, or a real PVI durability signal; requires longer follow-up ([[sources/pfa-cryo-singleshotchampion-nejm-2025]])
-- **PFA stroke risk in older persistent AF populations:** AVANT GUARD found a 2% stroke rate (6/257) in an older (mean age 68), sicker persistent AF population — higher than prior PFA studies (ADVENT: 0.6% stroke in thermal arm; MANIFEST-17K: 0.1%). Protocol modifications eliminated further strokes, but the relative contribution of patient factors vs procedural factors is unclear (only 29% of patients treated after the pause). The 5.1% overall SAE rate was below the 12% performance goal, indicating acceptable overall safety, but stroke risk mitigation protocols (TEE/CT, uninterrupted OAC, ACT ≥350s, CHA₂DS₂-VASc exclusion) should be considered for higher-risk persistent AF patients ([[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]])
-- **Posterior wall ablation with PFA:** AVANT GUARD performed PVI + posterior wall ablation universally, differing from the PVI-only approach of ADVENT. Whether posterior wall ablation adds efficacy or risk with PFA specifically is unresolved — CAPLA (RF: no LAPWI benefit) may not apply to PFA ([[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]])
-- **Long-term outcomes:** Both SINGLE SHOT CHAMPION and AVANT GUARD are limited to 1-year follow-up; long-term durability of PFA lesions in both paroxysmal and persistent AF populations unknown ([[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]], [[sources/pfa-cryo-singleshotchampion-nejm-2025]])
+
+- **"Cardioselective" was wrong.** Early claims have given way to tissue-selective, contact-dependent and minimally thermal; phrenic capture, coronary spasm, haemolysis and conduction-system injury are all recognised field effects. ([[sources/pfa-af-ehra-2026]], rating: very high)
+- **The zero-fistula claim has no denominator.** Absence in more than 500,000 voluntary registry and survey procedures cannot establish a true rate of zero, and the writing committee says so. ([[sources/pfa-af-ehra-2026]])
+- **No validated lesion marker exists.** Contact force, impedance drop and temperature predict radiofrequency lesions; no PFA variable predicts irreversible transmurality, so durability cannot be confirmed at delivery. ([[sources/pfa-af-ehra-2026]])
+- **Dosing minima are arbitrary.** Application-number thresholds are manufacturer-defined without dose-response evidence; DOPPIO is the first direct test. ([[sources/pfa-af-ehra-2026]])
+- **Platform heterogeneity undermines the class claim.** More than a dozen systems with undisclosed waveforms and no cross-vendor standardisation mean that "PFA" trials are largely platform trials, and results may not transfer. ([[sources/pfa-af-ehra-2026]])
+- **Dual-energy systems are adopted ahead of their evidence.** The rationale is complementarity, but no trial compares dual-energy with single-energy PFA, and the atrial and ventricular data for the same catheter come from separate non-randomised series. ([[sources/sphere9-linear-durability-hrs-2026]], rating: medium) ([[sources/lattice-tip-vt-europace-2024]], rating: medium)
+- **Anaesthesia practice is evidence-free.** Sedation dominates and registry comparisons favour it, but no randomised trial has compared sedation with general anaesthesia. ([[sources/pfa-af-ehra-2026]], rating: very high)
+- **Device compatibility is documented case by case.** Lobed appendage occluders can interrupt delivery in one third of applications, and generator resets have been reported near CIED leads — guidance rests on small series. ([[sources/pfa-af-ehra-2026]])
+- **The ventricular depth problem has no accepted solution.** Bipolar, high-voltage focal and dual-energy approaches each reach deeper tissue in small studies, and none has been compared with another in a trial. ([[sources/lattice-tip-preclinical-circep-2024]], rating: medium)
 
 ## Connections
-- Related to [[concepts/Catheter-Ablation-AF]]
-- Related to [[entities/Atrial-Fibrillation]]
-- Related to [[sources/ca-af-ehj-2024]]
+
+- [[concepts/PFA-Atrial-Arrhythmias]] — atrial fibrillation and flutter: trials, lesion sets, non-PV targets and the atrial safety profile
+- [[concepts/Ventricular-PFA]] — ventricular delivery, depth strategies and the AVAAR registry
+- [[entities/Sphere-9]] — the dual-energy lattice-tip catheter
+- [[concepts/Catheter-Ablation]] — the discipline-level overview and the atrial-versus-ventricular contrast
+- [[concepts/Catheter-Ablation-AF]] — where PFA sits among ablation strategies for AF
+- [[concepts/VT-Ablation]] — the ventricular branch that PFA is trying to enter
+- [[concepts/Late-Gadolinium-Enhancement]] — imaging lesion extent after ablation
+- [[entities/ICD]] — device interaction during delivery
+- [[entities/LAAO]] — occluder geometry and field distortion
 
 ## Sources
-- [[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]]
+
+- [[sources/pfa-af-ehra-2026]]
 - [[sources/pfa-advent-nejm-2023]]
 - [[sources/pfa-cryo-singleshotchampion-nejm-2025]]
-- [[sources/PVC-ablation-jaccep-2024]]
-- [[sources/ca-af-ehj-2024]]
+- [[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026]]
+- [[sources/sphere9-linear-durability-hrs-2026]]
+- [[sources/avaar-registry-europace-2025]]
+- [[sources/pfa-vt-circ-2025]]
+- [[sources/lattice-tip-preclinical-circep-2024]]
+- [[sources/lattice-tip-vt-europace-2024]]
+- [[sources/pfa-vt-case-series-jacep-2023]]

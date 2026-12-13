@@ -111,13 +111,13 @@ Percent change in ANGPTL3 was measured at 30 days; lipid biomarker changes are r
 - [[concepts/CRISPR-Cas9-in-Channelopathies]] — same editing platform, different target organ and delivery route (LNP to liver, not AAV to myocardium)
 - [[concepts/Familial-Hypercholesterolemia]] — 40% of the enrolled population; the eventual target indication
 - [[concepts/Hypertriglyceridemia-Management]] — −55.2% triglycerides at the highest dose; addresses the limited effectiveness of existing oral TG therapies
-- [[concepts/Dyslipidemia-Management]] — context for where durable gene editing might sit relative to statins, ezetimibe, PCSK9 inhibitors and siRNA
+- [[concepts/Dyslipidemia]] — context for where durable gene editing might sit relative to statins, ezetimibe, PCSK9 inhibitors and siRNA
 - [[concepts/APOC3-Inhibition]] — parallel hepatically-targeted TG-lowering pathway
 
 ## Key Entities Mentioned
 - [[entities/CTX310]] — the investigational drug product itself
 - [[entities/Evinacumab]] — anti-ANGPTL3 monoclonal antibody; efficacy benchmarks directly comparable to CTX310 in this trial
-- [[entities/CRISPR-Therapeutics]] — sponsor and developer of CTX310 (also CTX320 for Lp(a), CTX340 for AGT)
+- [[entities/CTX310]] — sponsor and developer of CTX310 (also CTX320 for Lp(a), CTX340 for AGT)
 - [[concepts/Familial-Hypercholesterolemia]] — enrolled population and primary future indication
 
 ## Wiki Pages Updated

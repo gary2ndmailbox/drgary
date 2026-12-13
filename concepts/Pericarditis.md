@@ -3,6 +3,8 @@ dg-publish: true
 title: "Pericarditis"
 tags: [pericarditis, inflammation, cardiac-imaging, anti-IL1, guidelines]
 last_updated: 2026-05-27
+aliases: ["Acute Pericarditis", "Recurrent Pericarditis"]
+summary: "Inflammation of the pericardium presenting with characteristic pleuritic chest pain (sharp, relieved by sitting up/leaning forward), which may be accompanied by pericardial friction rub, ECG changes..."
 ---
 
 # Pericarditis
@@ -86,7 +88,7 @@ ACC 2025 novel diagnostic criteria [[sources/pericarditis-acc-2025]] (very high)
 - **Exercise restriction**: ≥1 month, max HR <100 bpm, until clinical remission
 - For autoimmune pericarditis: treat underlying autoimmune disease first
 
-#### Second-Line Hierarchy (Paradigm Shift 2025)
+#### Second-Line Hierarchy (ACC 2025 Update)
 For recurrent/incessant pericarditis after failure of first-line therapy [[sources/pericarditis-acc-2025]] (very high):
 - **Inflammatory phenotype (elevated CRP)**: Anti-IL-1 agents now preferred over corticosteroids
   - Anakinra 1–2 mg/kg/day up to 100 mg; >12 months; LOE A
@@ -127,4 +129,4 @@ For recurrent/incessant pericarditis after failure of first-line therapy [[sourc
 - Related to [[concepts/Clonal-Hematopoiesis]] — IL-1β/inflammasome dysregulation common mechanism
 
 ## Sources
-- [[sources/pericarditis-acc-2025]] — Primary source; 2025 ACC Expert Consensus Statement
+- [[sources/pericarditis-acc-2025]]

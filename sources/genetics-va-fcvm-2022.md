@@ -5,7 +5,7 @@ date_ingested: 2026-05-09
 source_type: review article
 Citation: "Wang M and Tu X (2022) The Genetics and Epigenetics of Ventricular Arrhythmias in Patients Without Structural Heart Disease. Front. Cardiovasc. Med. 9:891399."
 DOI: "https://doi.org/10.3389/fcvm.2022.891399"
-tags: [ventricular-arrhythmia, inherited-arrhythmias, epigenetics, channelopathies, genetics]
+tags: [ventricular-arrhythmias, inherited-arrhythmias, epigenetics, channelopathies, genetics]
 rating: medium
 raw_path: raw/Genetics-VA-FCVM-2022.md
 ---
@@ -164,7 +164,7 @@ gene, pathogenesis, non-structural ventricular arrhythmias with genome, ventricu
 
 ## Key Concepts Mentioned
 - [[concepts/Epigenetics-Cardiac-Arrhythmia]] — entire epigenetics section: miR-19b, U1 snRNA/KCNH2 splicing, H558R methylation, KCNQ1OT1 imprinting, KChIP2/H3K4me3, HEY2 regulation, SCN10A 3D enhancer loop
-- [[concepts/Ion-Channel-Mutations]] — comprehensive Table 2 gene reference across all ion channel classes
+- [[concepts/Channelopathies]] — comprehensive Table 2 gene reference across all ion channel classes
 - [[concepts/GWAS-Cardiac-Genetics]] — BrS polygenic GWAS (SCN5A-SCN10A/HEY2); NOS1AP-IVT association; KCNH2 locus GWAS enhancer
 
 ## Key Entities Mentioned

@@ -53,7 +53,7 @@ Plasma potassium level exerts a direct effect on cardiac excitability and arrhyt
 
 ## Connections
 - Related to [[entities/ICD]] — trial population; appropriate ICD therapy as primary endpoint component
-- Related to [[entities/Mineralocorticoid-Receptor-Antagonists]] — one mechanism to raise potassium; POTCAST raises hypothesis that K-raising, not exclusively aldosterone blockade, explains part of MRA benefit in HF
+- Related to [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] — one mechanism to raise potassium; POTCAST raises hypothesis that K-raising, not exclusively aldosterone blockade, explains part of MRA benefit in HF
 - Related to [[concepts/Cardiac-Action-Potential]] — electrophysiological basis (IKr/IK1 effects of hypokalemia; APD prolongation; EAD risk)
 - Related to [[concepts/Cardiac-Repolarization]] — potassium directly modulates repolarization reserve and QT interval
 - Related to [[concepts/ST-T-Changes]] — hypokalemia ECG pattern (U waves, T flattening, apparent QT prolongation)
@@ -61,4 +61,4 @@ Plasma potassium level exerts a direct effect on cardiac excitability and arrhyt
 - Related to [[concepts/Bidirectional-Ventricular-Tachycardia]] — context of disease-specific arrhythmia triggered by low potassium (especially CPVT)
 
 ## Sources
-- [[sources/potcast-nejm-2025]] — POTCAST RCT; HR 0.76 primary composite; first RCT of potassium targeting in ICD patients (rating: very high)
+- [[sources/potcast-nejm-2025]]

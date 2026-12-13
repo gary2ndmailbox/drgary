@@ -108,7 +108,7 @@ Obstructive sleep apnea, atrial fibrillation, CPAP, arrhythmogenic substrate, at
 ## Key Entities Mentioned
 - [[entities/Obstructive-Sleep-Apnea]] — primary entity; OSA pathophysiology, diagnosis, and treatment
 - [[entities/Atrial-Fibrillation]] — primary co-entity; OSA reduces AF treatment efficacy
-- [[entities/CPAP]] — therapeutic entity; observational benefit on AF recurrence
+- [[entities/Obstructive-Sleep-Apnea]] — CPAP therapy; observational benefit on AF recurrence
 
 ## Wiki Pages Updated
 - `wiki/sources/osa-af-jama-2018.md` — created (this file)

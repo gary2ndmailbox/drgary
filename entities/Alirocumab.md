@@ -2,6 +2,8 @@
 dg-publish: true
 title: "Alirocumab"
 tags: [PCSK9-inhibitors, LDL-cholesterol, cardiovascular-outcomes, lipid-lowering-therapy, monoclonal-antibody]
+last_updated: 2026-10-17
+aliases: ["Praluent"]
 ---
 
 # Alirocumab
@@ -46,4 +48,4 @@ Alirocumab (brand: Praluent; Regeneron/Sanofi) is a fully human monoclonal IgG1 
 - Related to [[concepts/Dyslipidemia-Management]] — position in treatment algorithm
 
 ## Sources
-- [[sources/pcsk9-inhibitors-nrc-2018]] (very high)
+- [[sources/pcsk9-inhibitors-nrc-2018]]

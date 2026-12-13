@@ -62,7 +62,7 @@ ECG, supraventricular tachycardia, ventricular tachycardia, wide complex tachyca
 - No new primary data
 
 ## Key Concepts Mentioned
-- [[concepts/wide-complex-tachycardia]] — primary subject; algorithm taxonomy, limitations, automated methods
+- [[concepts/Wide-Complex-Tachycardia]] — primary subject; algorithm taxonomy, limitations, automated methods
 - [[concepts/ECG-Conduction-Disturbances]] — BBB morphology as SVT mimic in WCT algorithms
 - [[concepts/Fascicular-Ventricular-Tachycardia]] — diagnostic challenge for all WCT algorithms
 

@@ -2,6 +2,9 @@
 dg-publish: true
 title: "Bicuspid Aortic Valve"
 tags: [valvular-heart-disease, bicuspid-aortic-valve, congenital-heart-disease, genetics, aortic-stenosis]
+last_updated: 2026-10-29
+aliases: ["BAV"]
+summary: "Bicuspid aortic valve is the most common congenital valve malformation (prevalence ~1.5%), resulting from fusion or absence of valve leaflet progenitors during cardiac development."
 ---
 
 # Bicuspid Aortic Valve (BAV)
@@ -43,11 +46,22 @@ Bicuspid aortic valve is the most common congenital valve malformation (prevalen
 - Management remains surgical/transcatheter:
   - TAVI for BAV stenosis at high surgical risk: Class IIb B (ESC 2025) if anatomy suitable per Heart Team [[sources/vhd-esc-2025]] (very high)
   - See [[concepts/Aortic-Stenosis]] and [[concepts/TAVI]] for full clinical management
+  - **Device-trial evidence is thin in BAV.** SMART, the only head-to-head randomised comparison of TAVR platforms in small annuli, explicitly allowed bicuspid valves — unlike PARTNER 3 and most device RCTs — but did not report a bicuspid subgroup, so which platform performs better in BAV stenosis specifically remains untested. ([[sources/tavr-smart-nejm-2024]], rating: very high)
 
 ### Knowledge Gaps
 - Are there preserved developmental pathways mediating congenital valve disease that could be targeted before birth or in infancy?
 - Does the pattern of calcification in BAV-related AS differ from trileaflet calcific AS?
 - Most cases have unidentified genetic basis — large-scale rare variant studies in diverse populations needed
+
+### Aortopathy — thresholds and surveillance
+
+- **Aortic dilatation affects >50% of BAV patients**, and the phenotype matters. Two distinct patterns: the **ascending phenotype (70–75%)**, associated with cusp fusion, and the **root phenotype (15–20%)**, associated with aortopathy out of proportion to valve disease and a stronger family history. ([[sources/AD-PAD-ESC-2024]], rating: very high)
+- **Repair thresholds differ by phenotype in the ESC guideline:** ≥55 mm at any level (I/B), **≥50 mm for the root phenotype (I/B)**, and **>52 mm for the ascending phenotype in low surgical risk (IIa/B)**. ACC/AHA sets ≥55 mm (I), 5.0–5.4 cm with an additional risk factor (IIa), and ≥4.5 cm at concomitant valve surgery (IIa). ([[sources/AD-AHA-2022]], rating: very high)
+- **An area-to-height ratio ≥10 cm²/m is an indication** (IIa/B) — important in small patients, who are over-represented among those dissecting below the diameter threshold.
+- **Surveillance begins at 4.0 cm and continues lifelong** (I), at an interval set by diameter and growth rate. After isolated aortic valve surgery, the ascending aorta still needs follow-up.
+- **Growth ≥0.3 cm in one year is an intervention trigger** in BAV, half the sporadic threshold.
+- **First-degree relatives:** TTE screening is recommended where there is root-phenotype aortopathy or isolated aortic regurgitation (I), and should be considered for all BAV patients (IIa) — BAV heritability is high even when no single gene is found.
+- **Genetic testing is not indicated for isolated BAV**; it is reserved for syndromic features, a family history of aortic disease, aneurysms elsewhere, and may be considered in the root phenotype.
 
 ## Contradictions / Open Questions
 - The biological mechanism driving the 3–4× male predominance (beyond X-chromosome inactivation gene dosage hypothesis) is not established [[sources/vhd-mechanism-aha-2024]] (very high)
@@ -61,5 +75,8 @@ Bicuspid aortic valve is the most common congenital valve malformation (prevalen
 - Related to [[sources/vhd-mechanism-aha-2024]]
 
 ## Sources
+- [[sources/AD-AHA-2022]]
+- [[sources/AD-PAD-ESC-2024]]
 - [[sources/vhd-esc-2025]]
 - [[sources/vhd-mechanism-aha-2024]]
+- [[sources/tavr-smart-nejm-2024]]

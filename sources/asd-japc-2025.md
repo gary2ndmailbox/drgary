@@ -83,7 +83,7 @@ Atrial septal defect, pathophysiology, unresolved questions
 - No dedicated entity pages required for this source
 
 ## Wiki Pages Updated
-- [[wiki/sources/asd-japc-2025]] — created
+- `wiki/sources/asd-japc-2025.md` — created
 - [[wiki/wikiindex]] — updated
 - [[wiki/sourceindex]] — updated
 - [[concepts/Atrial-Septal-Defect]] — new section on Qp:Qs limitations, exercise physiology, PAH predictors; new open questions

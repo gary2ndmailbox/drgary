@@ -1,117 +1,71 @@
 ---
 dg-publish: true
-title: "Chronic Obstructive Pulmonary Disease (COPD)"
-tags: [COPD, heart-failure, comorbidities, pulmonary-disease, prognosis]
-last_updated: 2026-05-21
+title: "Chronic Obstructive Pulmonary Disease (COPD) and Heart Failure"
+tags: [COPD, heart-failure, comorbidities, cardiopulmonary-interaction, HFpEF, HFrEF]
+last_updated: 2026-12-09
+aliases: ["COPD", "HF-COPD Comorbidity", "HF-COPD"]
+summary: "Bidirectional cardiopulmonary comorbidity affecting ~13–33% of HF patients (especially HFpEF), driving RR 1.62 mortality and requiring euvolemic spirometry and phenotype-specific beta-blocker selection."
 ---
 
-# Chronic Obstructive Pulmonary Disease (COPD)
+# Chronic Obstructive Pulmonary Disease (COPD) and Heart Failure
 
 ## Details
-COPD is a chronic inflammatory airway disease characterised by persistent, largely irreversible airflow limitation due to airway and alveolar abnormalities, usually caused by significant exposure to noxious particles or gases (principally tobacco smoke). It is one of the leading causes of morbidity and mortality worldwide and is among the most important non-cardiac comorbidities in heart failure — particularly in HFpEF.
+
+COPD is a chronic inflammatory airway disease characterized by persistent airflow limitation, usually secondary to tobacco smoke or noxious particle exposure. In cardiology, COPD and heart failure (HF) form a high-risk bidirectional syndrome: COPD affects 13% of European HF registries (up to one-third across hospital/HFpEF cohorts), while 11–21% of COPD patients have comorbid HF (~70% HFpEF). Each condition amplifies the other's symptoms, confounds diagnostic biomarkers and spirometry, and alters pharmacotherapy. ([[sources/hf-copd-hfreview-2025]], rating: high; [[sources/copd-hfpef-eschf-2025]], rating: high)
 
 ## Key Facts
 
-### Epidemiology in Heart Failure
-- COPD is present in approximately one-third of the entire HF population. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- COPD is more prevalent in HFpEF than in other HF phenotypes — European HF registry: COPD in **16% of HFpEF** vs 12% HFmrEF vs 11% HFrEF. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- COPD prevalence in HFpEF: **14–34% in hospital cohorts**, **16% in RCTs**, and **14–34% in community/outpatient cohorts**. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- Among COPD patients: HF prevalence 11.1–21.1%; **70% of COPD patients with HF have HFpEF phenotype**. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- COPD+HFpEF: outcomes dominated by COPD (AECOPD); COPD+HFrEF: higher HF-specific hospitalisation and mortality. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- Shared risk factors between COPD and HFpEF: age, smoking, environmental pollution, systemic inflammation, and oxidative stress. ([[sources/copd-hfpef-eschf-2025]], rating: high)
+### Epidemiology and Prognostic Impact
+- **Prevalence by phenotype:** European HF registry shows COPD in 16% of HFpEF, 12% of HFmrEF, and 11% of HFrEF (hospital/community HFpEF cohorts range 14–34%; RCTs 16%). Among COPD patients with HF, **70% have HFpEF**. ([[sources/hf-copd-hfreview-2025]], rating: high; [[sources/copd-hfpef-eschf-2025]], rating: high)
+- **Prognosis in HFpEF (meta-analysis, n=18,602; 11 adjusted studies):** COPD independently increases all-cause hospitalization (**RR 1.66**, 95% CI 1.47–1.87), HF hospitalization (**RR 1.64**, 1.44–1.87), all-cause mortality (**RR 1.62**, 1.34–1.95), CV mortality (**RR 1.59**, 1.30–1.93), and post-discharge mortality (**RR 2.57**, 1.34–4.93). ([[sources/copd-hfpef-eschf-2025]], rating: high)
+- **Divergent event drivers:** COPD+HFpEF outcomes are dominated by acute COPD exacerbations (AECOPD) and ER visits, whereas COPD+HFrEF carries higher HF-specific hospitalization and mortality. Over 10 years, CV mortality in COPD+HF has not declined. ([[sources/hf-copd-hfreview-2025]], rating: high)
 
-### Prognostic Impact on HFpEF (Meta-analysis, n=18,602)
-- COPD is an **independent prognostic risk factor** in HFpEF — association persists after pooling adjusted RRs from 11 studies. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- **All-cause hospitalization:** RR 1.66 (95% CI 1.47–1.87; P<0.00001; I²=0%) ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- **All-cause mortality:** RR 1.62 (95% CI 1.34–1.95; P<0.00001; I²=75%) ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- **Cardiovascular-related mortality:** RR 1.59 (95% CI 1.30–1.93; P<0.00001; I²=0%) ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- **Post-discharge all-cause mortality:** RR 2.57 (95% CI 1.34–4.93; P<0.01) — especially elevated ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- **HF-caused hospitalization:** RR 1.64 (95% CI 1.44–1.87; P<0.00001; I²=29%) ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- **Composite hospitalization or mortality:** RR 1.84 (95% CI 1.35–2.51; P<0.001; I²=82%) ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- Compared to HFrEF+COPD: HFpEF+COPD has higher COPD exacerbation, ER visit, and long-term hospitalization rates; HFrEF+COPD has higher HF hospitalization and death rates ([[sources/copd-hfpef-eschf-2025]], rating: high)
+### Bidirectional Pathophysiology
+- **How COPD aggravates HF (preload failure + RV afterload):** In severe COPD (n=2,816), emphysema extent correlates linearly with lower LVEDV, stroke volume, and cardiac output; >50% of COPD patients without known CVD have Grade II diastolic dysfunction. Dynamic hyperinflation raises intrathoracic pressure and flattens the diaphragm, impairing venous return and biventricular preload, while precapillary pulmonary hypertension (mPAP/CO slope >3) raises RV afterload and uncouples RV-PA mechanics. Systemic inflammation drives coronary microvascular dysfunction, arterial stiffness, concentric LV remodeling, and fibrosis (HFpEF paradigm), compounded by hypoxia/bronchodilator-induced tachycardia and accelerated atherosclerosis. ([[sources/hf-copd-hfreview-2025]], rating: high; [[sources/copd-hfpef-eschf-2025]], rating: high)
+- **How HF aggravates COPD:** Elevated left atrial pressure and pulmonary congestion cause bronchial mucosal engorgement and bronchial hyperreactivity; exercise-induced interstitial edema impairs alveolar gas diffusion and worsens V/Q mismatch and dead-space ventilation; HF-related ventilatory restriction, chemoreceptor hyperventilation, and shared skeletal/respiratory muscle cachexia compound dyspnea. ([[sources/hf-copd-hfreview-2025]], rating: high)
 
-### Pathophysiological Links to HFpEF
-- COPD augments risk of left ventricular diastolic dysfunction (LVDD), which is a recognised precursor of HFpEF. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- Bidirectional relationship: elevated LV filling pressures worsen during COPD exacerbations → increased hospitalization frequency; conversely, COPD promotes diastolic dysfunction progression. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- COPD → systemic pro-inflammatory status → coronary microvascular endothelial inflammation → cardiomyocyte hypertrophy + interstitial fibrosis (Paulus/Tschöpe HFpEF paradigm): COPD activates the same pathway as other HFpEF comorbidities. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- Hypoxia and COPD medications (bronchodilators) → tachycardia → shortened diastolic filling period → worsened HFpEF physiology. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- Bronchial obstruction + elevated end-expiratory pressure + reduced pulmonary venous anatomy → decreased venous return → reduced LV preload; pericardial constraint further impairs LV function. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- Higher atherosclerosis risk in COPD → increased ischemic heart disease → additional mortality pathway. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- Patients with COPD+HFpEF show greater arterial stiffness, pulsatile load, concentric LV geometry, and more LV fibrosis than single-disease patients. ([[sources/copd-hfpef-eschf-2025]], rating: high)
+### Diagnostic Challenges and Workup
+- **Spirometry:** Performed in only ~30% of HF patients with suspected COPD, leading to ~30% false-positive and ~30% missed diagnoses. Airway obstruction in decompensated HF is dynamic and normalizes in **50%** of patients once euvolemic; conversely, chronic HF restriction reduces FEV1 and FVC proportionally (10–20%), masking obstruction. Always perform spirometry when **stable and euvolemic**; use **body plethysmography (TLC + RV)** second-line because pulmonary congestion does not alter air trapping. ([[sources/hf-copd-hfreview-2025]], rating: high)
+- **Natriuretic peptides (NPs):** Retain high negative predictive value for ruling out HFrEF even during AECOPD, but both PPV and NPV are degraded in HFpEF+COPD (elevated baseline NPs in stable COPD; normal resting NPs in exercise-only HFpEF). ([[sources/hf-copd-hfreview-2025]], rating: high)
+- **CPET:** VE/VCO2 slope fails to separate HF from HF+COPD, whereas an elevated **VE intercept (VEint ≥2.6–4.07 L/min)** reflects primary dead-space ventilation and identifies comorbid COPD across the EF spectrum. ([[sources/hf-copd-hfreview-2025]], rating: high)
 
-### Diagnostic Challenges in HFpEF+COPD
-- Spirometry can produce false-positive COPD results in HFpEF: pulmonary oedema, bronchial mucosal oedema, and reduced lung CO diffusion can mimic obstructive pattern. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- Spirometry performed in only **~30% of HF patients** with suspected COPD — leading to ~30% misdiagnosis (false-positive COPD) and ~30% undetected airflow limitation (false-negative). ([[sources/hf-copd-hfreview-2025]], rating: high)
-- Airway obstruction in HF is a dynamic phenomenon — normalises in **50% of patients** when spirometry is repeated under stable, euvolemic conditions. Spirometry should **not** be performed during active congestion. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- Chronic HF → restrictive pattern: proportional FEV1/FVC reduction (10–20%) can pseudo-normalise obstruction → underdiagnosis of COPD. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- **Body plethysmography** (TLC + RV measurement) as second-line when spirometry is inconclusive — pulmonary congestion does not affect air trapping, improving COPD-HF discrimination. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- **NP testing in COPD+HFpEF:** NP are elevated in stable COPD without HF (false positives); a significant subset of HFpEF has exercise-only congestion with normal resting NP (false negatives). Both PPV and NPV are impaired — COPD is an important confounder for NP interpretation in HFpEF. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- **CPET:** VE/VCO2 slope does not differentiate HF from HF+COPD. **VE intercept (VEint ≥2.6–4.07 L/min)** reflects higher dead-space load (primary in COPD; secondary in HF) and has emerged as a promising CPET tool to identify COPD as an HF comorbidity across the full EF spectrum. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- Increased arterial stiffness and pulsatile load (Jain et al. 2021) are potential discriminating indicators for early diagnosis of comorbid COPD+HFpEF. ([[sources/copd-hfpef-eschf-2025]], rating: high)
+### Phenotype-Specific Pharmacotherapy
 
-### Treatment Implications
+| Clinical scenario | Beta-blocker strategy | Evidence & rationale |
+|---|---|---|
+| **HFrEF + COPD** | **Class I/A** — prefer β1-selective (**bisoprolol** first-line; nebivolol if hypoxic/low DLCO; metoprolol second-line) | Bisoprolol (~14:1 β1/β2 selectivity vs ~2:1 metoprolol) reduces mortality, HFH, and AECOPD; Feng 2023 meta-analysis (35 RCTs, n=3,269, mostly open-label Chinese trials) showed FEV1 +0.46 L and ↓IL-6/IL-8/CRP. Avoid carvedilol (reduces FEV1/FVC and DLCO) unless exaggerated VE/VCO2 (low dose, monitor PFTs). |
+| **HFpEF + COPD** | **Not recommended** — discontinue existing beta-blocker unless non-HF indication (AF rate, angina) | Worsens chronotropic incompetence and exercise capacity. |
+| **HFimpEF + COPD** | Individualize based on obstruction severity and symptoms | Limited data on safe withdrawal after LVEF normalization >50%. |
+| **COPD without cardiac indication** | **Do not initiate (harm)** | **BLOCK COPD (NEJM 2019, n=532, metoprolol ER vs placebo):** stopped early for futility/safety; time to first exacerbation HR 1.05 (P=0.66), **hospitalization for exacerbation HR 1.91 (1.29–2.83)**, very severe exacerbation RR 3.71, worse dyspnea (SOBQ +4.80) and CAT (+1.47), numerical deaths 11 vs 5. |
 
-**Beta-Blockers in HFrEF+COPD (Class I, Level A):**
-- β-blockers strongly recommended; **β1-selective blockers preferred** — neutral effect on FEV1 and airway reactivity; do not change FEV1 response to β-agonists. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- **Bisoprolol** reduces mortality and incidence of both HF and COPD exacerbations in a dose-dependent manner — superior to carvedilol and metoprolol. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- **Bisoprolol's mechanistic advantage:** β1/β2 receptor selectivity ratio ~14:1 (vs ~2:1 for metoprolol) — minimises β2-mediated bronchoconstriction; additionally reduces airway inflammation (↓neutrophil chemotaxis, ↓mucin, ↓IL-6/IL-8/CRP, ↓endothelin-1) and may upregulate β2-AR sensitivity to bronchodilators. ([[sources/bisoprolol-copd-jcopd-2023]], rating: medium)
-- **Bisoprolol meta-analysis (Feng 2023; 35 RCTs; n=3,269):** FEV1 +0.46 L, FVC +0.20 L, FEV1% +0.64pp (all p<0.001); inflammatory markers IL-6, IL-8, CRP all significantly reduced; no increase in adverse events (RR 0.83; p=0.38). Subgroup analyses showed improvement in both COPD+HF and COPD-alone groups. *Caveat: 32/35 studies Chinese, predominantly unblinded, non-placebo controls, high heterogeneity (I²=66–95%).*  ([[sources/bisoprolol-copd-jcopd-2023]], rating: medium)
-- Carvedilol (non-selective β1/β2): reduces FEV1/FVC ratio and DLCO vs bisoprolol — should be avoided in COPD unless exaggerated VE response present (low dose, monitor PFTs). ([[sources/hf-copd-hfreview-2025]], rating: high)
-- Agent selection algorithm:
-  - Hypoxia or reduced DLCO → **nebivolol or bisoprolol**
-  - Exaggerated VE/VCO2 → **carvedilol** (low dose; repeat PFTs after titration)
-  - Frequent AECOPD → **bisoprolol** preferred; metoprolol second choice ([[sources/hf-copd-hfreview-2025]], rating: high)
+([[sources/hf-copd-hfreview-2025]], rating: high; [[sources/metoprolol-block-copd-nejm-2019]], rating: high; [[sources/bisoprolol-copd-jcopd-2023]], rating: medium)
 
-**Beta-Blockers in COPD WITHOUT Established Indication (BLOCK COPD Trial — Definitive RCT Evidence):**
-- **BLOCK COPD (NEJM 2019; n=532; extended-release metoprolol vs placebo; moderate-severe COPD; no prior MI ≤36mo, no HFrEF):** No benefit on time to first exacerbation (202 vs 222 days; HR 1.05; P=0.66) — trial stopped early for futility and safety. ([[sources/metoprolol-block-copd-nejm-2019]], rating: high)
-- Metoprolol **significantly increased** hospitalisation for exacerbation (HR 1.91; 95% CI 1.29–2.83) and very severe exacerbations (HR 3.71). ([[sources/metoprolol-block-copd-nejm-2019]], rating: high)
-- More deaths in metoprolol group (11 vs 5; HR 2.18; NS but directionally concerning); 7 vs 1 COPD-attributed deaths. ([[sources/metoprolol-block-copd-nejm-2019]], rating: high)
-- Metoprolol worsened dyspnea (SOBQ +4.80 pts at day 336, exceeding MCID of 5 pts) and COPD symptom burden (CAT +1.47 pts at day 336) — despite no change in FEV1 or 6-minute walk distance. ([[sources/metoprolol-block-copd-nejm-2019]], rating: high)
-- More discontinuations in metoprolol group (11.2% vs 6.1%), mainly due to increased respiratory symptoms. ([[sources/metoprolol-block-copd-nejm-2019]], rating: high)
-- **Clinical implication:** Beta-blockers should NOT be initiated in COPD patients without an established indication (post-MI, HFrEF, AF rate control). The observational literature suggesting benefit was confounded.
-
-**Beta-Blockers in HFpEF+COPD:**
-- β-blockers **not recommended** in HFpEF (potentially detrimental via chronotropic incompetence exacerbation); even more so in COPD. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- Existing β-blockers should be **discontinued** in HFpEF+COPD (unless required for non-HF indication: angina, AF) to improve functional capacity. ([[sources/hf-copd-hfreview-2025]], rating: high)
-
-**Bronchodilators:**
-- Evidence-based COPD treatment (LABA/LAMA) should continue regardless of HF status — CV harm evidence is conflicting and largely driven by retrospective confounding. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- **LAMA+ICS** may be preferred over LABA alone for HF patients newly diagnosed with COPD. ([[sources/hf-copd-hfreview-2025]], rating: high)
-
-**SGLT-2 Inhibitors (Dual Benefit):**
-- ESC 2023 Class I, Level A in HFpEF; additionally, SGLT2i may reduce incident COPD and severe COPD exacerbations. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- Mechanism for COPD benefit: glucosuric effect → ↓serum glucose → ↓endogenous CO2 production → facilitates CO2 clearance in COPD patients with CO2 retention. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-
-**ARNI — Sacubitril/Valsartan (Potential Dual Benefit):**
-- Sacubitril (neprilysin inhibitor) → ↑natriuretic peptide bioavailability → vasodilation + ↓pulmonary artery smooth muscle cell proliferation — potentially beneficial for pulmonary circulation in COPD. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- Sacubitril induces bronchodilation by stimulating acetylcholine release from bronchial epithelial cells. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- Valsartan + sacubitril together → ↓LV extracellular matrix remodelling: valsartan suppresses myocardial remodelling (guanine nucleotide-binding protein inhibition); sacubitril prevents myocardial cell death (PTEN inhibition). ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- No dedicated RCT for ARNI in COPD+HFpEF — evidence is mechanistic and from PARAGON-HF subgroups. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-
-**Self-management:**
-- Smoking cessation, nutrition, vaccination recommended for all COPD+HFpEF patients. ([[sources/copd-hfpef-eschf-2025]], rating: high)
+- **Bronchodilators:** Continue evidence-based LABA/LAMA therapy regardless of HF status (retrospective CV harm signals reflect confounding); **LAMA+ICS** is preferred over LABA alone in newly diagnosed HF+COPD. Reducing dynamic hyperinflation improves cardiac filling. ([[sources/hf-copd-hfreview-2025]], rating: high)
+- **SGLT2 inhibitors (Class I/A in HFpEF and HFrEF):** May confer dual benefit by lowering incident COPD and severe exacerbations (glucosuria lowers endogenous CO2 production). ([[sources/copd-hfpef-eschf-2025]], rating: high)
+- **ARNI (sacubitril/valsartan):** Mechanistically favorable for pulmonary vasculature and bronchial tone (PARAGON-HF subgroups), though no dedicated COPD+HFpEF RCT exists. ([[sources/copd-hfpef-eschf-2025]], rating: high)
+- **Self-management:** Smoking cessation, vaccination, and nutrition are foundational in all patients.
 
 ## Contradictions / Open Questions
-- **BLOCK COPD vs prior observational studies — resolved contradiction:** Multiple observational studies and meta-analyses (e.g., Etminan 2012: COPD death RR 0.69; Du 2014: all-cause death RR 0.72) suggested beta-blockers reduce exacerbation risk and mortality in COPD. BLOCK COPD (NEJM 2019; RCT; n=532) directly refutes this for patients **without** an established beta-blocker indication: no benefit on time to first exacerbation (HR 1.05; P=0.66) and significantly increased hospitalisation risk (HR 1.91). The observational benefit was likely due to immortal time bias and residual confounding (sicker patients less likely to receive BBs). The contradiction is resolved: BBs without indication are harmful in moderate-severe COPD. ([[sources/metoprolol-block-copd-nejm-2019]], rating: high; vs prior observational data)
-- **Bisoprolol meta-analysis (Feng 2023) vs BLOCK COPD — active contradiction:** Feng 2023 (35 RCTs; n=3,269) shows bisoprolol improves FEV1, FVC, exercise tolerance, and reduces IL-6/IL-8/CRP in COPD, with effects independent of HF status — suggesting bisoprolol may be beneficial even in COPD without cardiac disease. BLOCK COPD (NEJM 2019; n=532; metoprolol) showed clear harm (hospitalisation HR 1.91). The contradiction may reflect a genuine drug-class difference: bisoprolol β1/β2 selectivity ~14:1 vs metoprolol ~2:1; bisoprolol's anti-inflammatory properties. However, the Feng meta-analysis is predominantly low-quality Chinese RCTs, unblinded, non-placebo-controlled — BLOCK COPD remains the higher-quality evidence. Two ongoing RCTs (ISRCTN10497306; NCT03917914) will provide prospective bisoprolol-specific data. **Current guidance: do not extrapolate BLOCK COPD harm signal to bisoprolol; do not use Feng 2023 to justify bisoprolol in COPD without cardiac indication pending RCT data.** ([[sources/bisoprolol-copd-jcopd-2023]], rating: medium; [[sources/metoprolol-block-copd-nejm-2019]], rating: high)
-- **No RCT of LABA vs LAMA in COPD+HF for HF-specific safety outcomes:** All bronchodilator safety data are retrospective with major confounders (AECOPD/HFH misdiagnosis, indication bias, lack of COPD severity stratification). A dedicated RCT remains the most important evidence gap in this field. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- **VE intercept thresholds not yet validated:** The promising VEint threshold (≥2.6–4.07 L/min) for identifying COPD in HF is based on small studies; prospective external validation across the EF spectrum is needed. ([[sources/hf-copd-hfreview-2025]], rating: high)
-- **Spirometry-based vs clinical COPD diagnosis in HFpEF:** Most included studies relied on clinical records rather than spirometry. Spirometry in active HF can be confounded by congestion — treatment of HF can normalize spirometry. True COPD prevalence in HFpEF is uncertain; clinical diagnosis may overestimate or underestimate. No subgroup analysis by diagnosis method was possible in this meta-analysis due to data limitations. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- **HFpEF vs HFmrEF definition heterogeneity:** Berry et al. defined HFpEF as LVEF>40%, including HFmrEF patients. This was the primary heterogeneity source and was excluded in sensitivity analyses. The COPD risk burden may differ between true HFpEF (LVEF≥50%) and HFmrEF (LVEF 40–49%). ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- **No RCT evidence for SGLT2i or ARNI specifically in COPD+HFpEF:** The dual-benefit hypothesis for both drug classes in this comorbid population is supported by mechanistic evidence and single-disease trial data, but no dedicated RCT in COPD+HFpEF exists. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- **Cardioprotective drugs less effective in HFpEF vs HFrEF:** Hospitalization and mortality in HFpEF are more often driven by non-CV reasons; cardioprotective drugs proven in HFrEF have generally not shown equivalent benefit in HFpEF. This makes the COPD+HFpEF population pharmacologically underserved. ([[sources/copd-hfpef-eschf-2025]], rating: high)
+
+- **BLOCK COPD vs prior observational studies (resolved):** Prior meta-analyses suggesting beta-blockers reduce COPD mortality/exacerbations were confounded by immortal-time and healthy-user bias. BLOCK COPD (NEJM 2019) proved metoprolol increases severe exacerbations (HR 1.91) in moderate-to-severe COPD without cardiac indication, without altering the Class I HFrEF indication. ([[sources/metoprolol-block-copd-nejm-2019]], rating: high)
+- **Bisoprolol (Feng 2023) vs BLOCK COPD (metoprolol) — active contradiction:** Feng 2023 (35 RCTs, n=3,269) reported improved FEV1 (+0.46 L) and lower inflammatory markers even in COPD without HF, potentially reflecting bisoprolol's ~14:1 β1 selectivity versus metoprolol (~2:1). Because 32/35 trials were unblinded non-placebo Chinese studies (I² 66–95%), BLOCK COPD remains stronger evidence; await prospective bisoprolol RCTs (ISRCTN10497306, NCT03917914) before prescribing bisoprolol without a cardiac indication. ([[sources/bisoprolol-copd-jcopd-2023]], rating: medium; [[sources/metoprolol-block-copd-nejm-2019]], rating: high)
+- **No RCT of LABA vs LAMA for HF-specific safety:** All bronchodilator CV safety data are retrospective and confounded by AECOPD/HFH misclassification. ([[sources/hf-copd-hfreview-2025]], rating: high)
+- **Unvalidated diagnostic cutoffs:** Disease-specific NP thresholds for COPD+HFpEF do not exist, VEint cutoffs (2.6–4.07 L/min) need external validation, and spirometry-confirmed prevalence differs from registry coding. ([[sources/hf-copd-hfreview-2025]], rating: high; [[sources/copd-hfpef-eschf-2025]], rating: high)
+- **No dedicated COPD+HFpEF RCT for SGLT2i or ARNI:** Dual-organ benefits remain mechanistic or subgroup-derived, and non-CV events continue to drive HFpEF+COPD morbidity. ([[sources/copd-hfpef-eschf-2025]], rating: high)
 
 ## Connections
-- Related to [[entities/HFpEF]] — COPD is an independent prognostic risk factor; shared pathophysiology via microvascular inflammation; β-blockers contraindicated in HFpEF+COPD
-- Related to [[entities/Heart-Failure]] — COPD present in ~one-third of all HF patients
-- Related to [[entities/HFrEF]] — β-blockers Class I in HFrEF+COPD; bisoprolol preferred; reduces HF and COPD exacerbations
-- Related to [[entities/Sacubitril-Valsartan]] — potential dual cardiac+pulmonary benefit via neprilysin inhibition and bronchodilation
-- Related to [[concepts/LV-Diastolic-Function]] — COPD augments LVDD risk; bidirectional relationship with COPD exacerbations
-- Related to [[concepts/Coronary-Microvascular-Dysfunction]] — shared pathophysiological pathway in HFpEF
-- Related to [[concepts/HF-COPD-Comorbidity]] — full bidirectional pathophysiology and treatment algorithm
-- Related to [[concepts/Cardiopulmonary-Exercise-Testing]] — VE intercept as COPD identifier in HF; CPET as diagnostic tool
+
+- Related to [[entities/HFpEF]] — dominant HF phenotype in COPD (70%); independent risk factor; avoid beta-blockers
+- Related to [[entities/HFrEF]] — beta-blockers Class I; bisoprolol preferred over carvedilol
+- Related to [[entities/Heart-Failure]] — present in ~13–33% of HF patients
+- Related to [[entities/Sacubitril-Valsartan]] — potential dual cardiopulmonary effects
+- Related to [[concepts/LV-Diastolic-Function]] and [[concepts/Coronary-Microvascular-Dysfunction]] — shared HFpEF remodeling pathways
+- Related to [[concepts/Cardiopulmonary-Exercise-Testing]] — VE intercept discriminator
+- Related to [[concepts/Pulmonary-Hypertension]] — RV afterload and mPAP/CO slope >3
+- Related to [[concepts/Beta-Blocker-Post-MI]] — beta-blocker selection in post-MI patients with COPD
 
 ## Sources
+
 - [[sources/copd-hfpef-eschf-2025]]
 - [[sources/hf-copd-hfreview-2025]]
 - [[sources/metoprolol-block-copd-nejm-2019]]

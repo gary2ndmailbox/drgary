@@ -113,7 +113,7 @@ Marfan syndrome, FBN1, fibrillin-1, TGF-beta, losartan, echocardiography, dural 
 - Dilated cardiomyopathy association described as controversial (some studies positive, some negative) — not definitively resolved
 
 ## Key Concepts Mentioned
-- [[concepts/Marfan-Syndrome]] — primary subject; updated with new data from this review
+- [[entities/Marfan-Syndrome]] — primary subject; updated with new data from this review
 - [[entities/FBN1]] — mutation count updated; exon 24–32 correlation added
 - [[entities/Loeys-Dietz-Syndrome]] — subclassification into Type I vs II added
 

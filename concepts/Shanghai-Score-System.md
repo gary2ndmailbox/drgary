@@ -1,7 +1,7 @@
 ---
 dg-publish: true
 title: "Shanghai Score System"
-tags: [diagnostics, channelopathies, Brugada-syndrome, early-repolarization-syndrome]
+tags: [diagnostics, channelopathies, brugada-syndrome, early-repolarization-syndrome]
 last_updated: 2026-04-30
 ---
 
@@ -33,7 +33,7 @@ The Shanghai Score System is a point-based diagnostic framework used to assess t
 - **Ajmaline false-positive rate:** Despite ajmaline being the preferred SCB for provocation, a ~8% false-positive challenge rate was reported in BrS families (Tadros et al.), and up to 27% of AVNRT patients showed positive tests (Hasdemir et al.). Standardisation of SCB protocols (dose, stopping criteria) is lacking — the threshold that defines a "positive" test needs further validation. ([[sources/brs-jaccep-2022]])
 
 ## Connections
-- Related to [[concepts/Schwartz-Score]]
+- Related to [[entities/Long-QT-Syndrome]] — LQTS diagnostic criteria and Schwartz Score
 - Related to [[entities/Brugada-Syndrome]]
 - Related to [[entities/Early-Repolarization-Syndrome]]
 - Related to [[concepts/Pharmacological-Provocation-Testing]]

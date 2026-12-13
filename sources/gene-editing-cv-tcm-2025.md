@@ -132,9 +132,9 @@ A clinical decision framework comparing gene editing to existing standard of car
 - [[entities/PKP2]] — ARVC; mosaicism concern in heterogeneous editing
 - [[entities/ATTR-Amyloidosis]] — TTR gene editing candidate
 - [[entities/Familial-Hypercholesterolemia]] — LDLR/PCSK9/ANGPTL3 editing
-- [[concepts/pulmonary-hypertension]] — BMPR2 gene delivery in HPAH
+- [[concepts/Pulmonary-Hypertension]] — BMPR2 gene delivery in HPAH
 
 ## Wiki Pages Updated
-- [[wiki/sources/gene-editing-cv-tcm-2025]] (created)
+- `wiki/sources/gene-editing-cv-tcm-2025.md` (created)
 - [[wiki/sourceindex]] (updated)
 - [[wiki/wikiindex]] (updated)

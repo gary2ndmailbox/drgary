@@ -100,14 +100,14 @@ Heart failure; reduced ejection fraction; soluble guanylate cyclase; cyclic GMP;
 
 ## Key Concepts Mentioned
 - [[entities/HFpEF]] — trial context (HFrEF focused; contrasted against HFpEF)
-- [[concepts/Titin-PTMs]] — cGMP-PKG axis mentioned as therapeutic pathway (RELAX, VITALITY, SOCRATES trials cited in context)
+- [[entities/TTN]] — cGMP-PKG axis mentioned as therapeutic pathway (RELAX, VITALITY, SOCRATES trials cited in context)
 
 ## Key Entities Mentioned
 - [[entities/Heart-Failure]] — primary subject; vericiguat as 5th add-on therapy in worsening HFrEF
 - [[entities/Vericiguat]] — drug entity; full VICTORIA trial data
 
 ## Wiki Pages Updated
-- [[wiki/sources/vericiguat-victoria-nejm-2020]] — created
+- `wiki/sources/vericiguat-victoria-nejm-2020.md` — created
 - [[wiki/sourceindex]] — entry added
 - [[entities/Vericiguat]] — created
 - [[entities/Heart-Failure]] — source_count updated; vericiguat entry enriched with primary VICTORIA data

@@ -80,6 +80,7 @@ Five criteria determine whether gene editing is clinically justified for a given
 - **Does an irreversible therapy need a higher evidentiary bar than a reversible one?** CTX310's durability, its principal claimed advantage, is unproven at 60–90 days, while its risks are permanent. The framework currently treats "durability" as an upside and "irreversibility" as a risk factor, but does not resolve how much durability evidence should be required before an irreversible intervention is preferred over a reversible agent (siRNA, monoclonal antibody) with existing outcomes data ([[sources/CRISPR-Cas9-NEJM-2025]] — high)
 
 ## Connections
+- Part of [[concepts/Gene-Therapy-in-Arrhythmia]] — the parent overview
 - Related to [[entities/PRKAG2-Cardiac-Syndrome]]
 - Related to [[entities/CPVT]]
 - Related to [[entities/ATTR-Amyloidosis]]
@@ -92,4 +93,4 @@ Five criteria determine whether gene editing is clinically justified for a given
 ## Sources
 - [[sources/gene-editing-acc-2026]]
 - [[sources/gene-editing-cv-tcm-2025]]
-- [[sources/CRISPR-Cas9-NEJM-2025]] — CTX310 Phase 1: n=15 irreversible intervention with one death; durability asserted but unproven
+- [[sources/CRISPR-Cas9-NEJM-2025]]

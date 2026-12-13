@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Atrial Failure"
 tags: [atrial-cardiomyopathy, atrial-fibrillation, heart-failure]
-last_updated: 2026-05-17
+last_updated: 2026-10-26
 ---
 
 # Atrial Failure
@@ -65,8 +65,10 @@ Prevention of atrial failure from AtCM is the primary therapeutic goal: ([[sourc
 - Related to [[entities/HFpEF]] — overlap between HFpEF and atrial failure phenotypes
 - Related to [[concepts/Secondary-Mitral-Regurgitation]] — atrial-type SMR as consequence of atrial dilatation
 - Related to [[concepts/Tricuspid-Regurgitation]] — secondary TR in atrial failure
+- Related to [[concepts/Atrial-Standstill]] — the extreme of atrial failure, where the atrium is silent rather than merely failing
 - Related to [[sources/atrial-cmp-esc-2025]]
 
 ## Sources
 - [[sources/atrial-cmp-esc-2025]]
 - [[sources/CA-HF-CASTLEHTx-NEJM-2023]]
+- [[sources/atrial-standstill-hrs-2026]]

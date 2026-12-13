@@ -26,6 +26,17 @@ An intracardiac shunt is an abnormal communication between cardiac chambers or g
 - **Right-to-left shunts:** Desaturated blood bypasses pulmonary circulation; occurs with large defects + elevated right-sided pressures (pulmonary hypertension), elevated central venous pressure, or bidirectional mixing
 - **Bidirectional shunts:** Saturated and desaturated blood mix; seen with large defects + Eisenmenger physiology or dynamic pressure shifts between cardiac chambers
 
+### The Patent Foramen Ovale — the Commonest Shunt, and the One Qp/Qs Cannot Describe
+
+- **A PFO is present in ~25% of adults** — by prevalence the most common intracardiac communication there is, and the one for which the Qp/Qs framework is almost entirely useless. ([[sources/pfo-jama-2025]], rating: high)
+- **Why Qp/Qs does not apply:** a PFO is a **tunnel held closed by a left-to-right pressure gradient**, not a defect with continuous flow. It shunts right-to-left only when right atrial pressure transiently exceeds left — during Valsalva, cough, straining or a breath-hold dive. There is no steady-state shunt to quantify, so the ratio is near 1 in the catheter laboratory and near infinity during a Valsalva manoeuvre.
+- **Its clinical currency is the embolus it passes, not the volume it moves.** A mean tunnel diameter of 4.9 mm is too small to cause volume loading and wide enough to pass a venous thrombus that the pulmonary capillary bed would otherwise have filtered.
+- **The relevant "size" measures are therefore different from Qp/Qs:**
+  - **Shunt grade by contrast study** — microbubbles or high-intensity transient signals, not flow
+  - **Anatomy** — PFO size, tunnel length, septal hypermobility, atrial septal aneurysm, Eustachian valve
+- **Right-to-left shunting also occurs without any structural defect** — intrapulmonary arteriovenous malformations produce identical contrast findings, which is why contrast transcranial Doppler cannot distinguish a cardiac from an extracardiac shunt.
+- **The treatment is mechanical, not haemodynamic:** closure is justified by preventing paradoxical embolism, and its benefit is measured in recurrent stroke rather than in Qp/Qs normalisation. See [[concepts/Patent-Foramen-Ovale]] and [[concepts/PFO-Closure-Selection]].
+
 ### Methods for Qp/Qs Estimation
 
 #### Oximetric Shunt Equation (OSE) — Catheterization Laboratory Standard
@@ -60,16 +71,20 @@ An intracardiac shunt is an abnormal communication between cardiac chambers or g
 - Echocardiography alone is insufficient for Qp/Qs quantification in borderline cases; invasive or semi-invasive methods are required
 
 ## Contradictions / Open Questions
+- **Two lesions called "atrial shunts" are measured and treated in incompatible frameworks.** An ASD is quantified by Qp/Qs and closed at ≥1.5–2.0; a PFO has no steady-state shunt, is graded by bubble count, and is closed for a probabilistic indication in a minority of carriers. Referrals for "ASD/PFO closure" therefore combine a haemodynamic decision with a Bayesian one, and the two are not transferable. ([[sources/pfo-jama-2025]], rating: high)
 - **Direction of error in dilution methods — overestimation (historical) vs underestimation (COstatus):** Older indicator dilution techniques in children overestimated Qp/Qs vs oximetric methods, caused by rapid systemic recirculation inflating the area under the dilution curve. COstatus underestimates Qp/Qs — the opposite direction — reflecting a corrected AUC algorithm that avoids overestimation but overcorrects in young children. Algorithm optimisation for the paediatric age group has not been published ([[sources/shunt-nature-sr-2020]] — medium)
 - **No true reference standard for Qp/Qs:** Even between PVFP and OSE (both accepted reference methods), percentage error is 58.8%, reflecting systematic biases in both — coronary flow exclusion in PVFP and Flamm's formula limitations in OSE. The "gold standard" for Qp/Qs validation is itself imprecise ([[sources/shunt-nature-sr-2020]] — medium)
 - **Utility of COstatus for complex congenital lesions:** This study was limited to simple ASD/VSD; performance in single-ventricle physiology, complex mixing lesions, or post-Fontan circulation is unknown
 - **Qp/Qs ratio vs absolute flow — no validated absolute threshold:** While the relative Qp/Qs threshold of ≥1.5 guides closure decisions, no validated absolute pulmonary flow threshold has been defined. Individuals with high cardiac output (athletes, hyperdynamic states) may have clinically significant absolute right heart burden at the same Qp/Qs as low-output patients ([[sources/asd-japc-2025]] — medium)
 
 ## Connections
+- Related to [[concepts/Patent-Foramen-Ovale]] — the commonest intracardiac shunt and the one outside the Qp/Qs framework
+- Related to [[concepts/PFO-Detection-and-Anatomy]] — contrast grading instead of flow quantification
 - Related to [[concepts/Cardiac-Output-Measurement]] — Stewart-Hamilton principle; COstatus as ultrasound dilution variant; shunt as source of thermodilution error
 - Related to [[concepts/Atrial-Septal-Defect]] — Qp/Qs thresholds guiding ASD closure; non-invasive vs invasive Qp/Qs measurement in ASD evaluation
 - Related to [[concepts/Right-Heart-Catheterization]] — cardiac catheterization as standard Qp/Qs method via oximetric shunt equation
 
 ## Sources
 - [[sources/shunt-nature-sr-2020]]
-- [[sources/asd-japc-2025]] — absolute vs relative shunt volume; exercise-induced shunt dynamics
+- [[sources/asd-japc-2025]]
+- [[sources/pfo-jama-2025]]

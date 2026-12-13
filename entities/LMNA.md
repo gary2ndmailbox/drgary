@@ -2,7 +2,9 @@
 dg-publish: true
 title: "LMNA (Lamin A/C)"
 tags: [genetics, arrhythmogenic-cardiomyopathy, ALVC, cardiomyopathy-genetics]
-last_updated: 2026-05-02
+last_updated: 2026-11-04
+aliases: ["Lamin A/C", "Laminopathy"]
+summary: "LMNA encodes lamins A and C, nuclear envelope proteins that form the structural scaffold of the cell nucleus and participate in mechanosensing."
 ---
 
 # LMNA (Lamin A/C)
@@ -10,13 +12,27 @@ last_updated: 2026-05-02
 ## Details
 LMNA encodes lamins A and C, nuclear envelope proteins that form the structural scaffold of the cell nucleus and participate in mechanosensing. LMNA variants cause a highly penetrant form of ACM with a distinctive clinical phenotype: conduction disease and atrial fibrillation preceding ventricular arrhythmias and cardiomyopathy by years to decades. LMNA-associated ACM is among the highest-risk inherited cardiomyopathies for malignant ventricular arrhythmias.
 
+## Key Facts
+
+| Clinical feature | Key threshold / magnitude | Clinical implication |
+|---|---|---|
+| **Penetrance** | 90–95% by age 60 | Normal baseline echo/pregnancy does not exclude late disease |
+| **Classic sequence** | Conduction disease / AF → VA / DCM (years to decades later) | Screen young-onset AV block or EOAF for *LMNA* |
+| **Yield in DCM + CCD** | Up to 33% (6% overall DCM; 10% familial DCM) | Highest-yield subgroup for targeted genetic testing |
+| **Arrhythmic risk** | High SCD risk even with LVEF >35% | Use LMNA-risk VTA calculator; low threshold for primary-prevention ICD |
+| **Hypertrabeculation** | Rare (5.0% vs 38% *TTN*, 71% *MYH7*) | Absence of LVHT does not lower risk |
+
 ## Epidemiology
 - **Clinical sequence:** AF and cardiac conduction disease (PR prolongation → AV block) characteristically precede development of ventricular arrhythmias and DCM/ALVC phenotype — sometimes by **decades**. This sequential progression is pathognomonic of LMNA disease. ([[sources/acm-hrs-2019]])
 - **Prevalence in CCD + DCM:** LMNA variants found in ~6% of DCM patients, up to 10% in familial DCM, and up to **33% in patients with both DCM and conduction disorders** — the highest-yield subgroup for LMNA genetic testing. In young adults, early conduction defects and arrhythmias typically precede LV dysfunction and dilatation, manifesting in the **3rd or 4th decade of life**. ([[sources/conduction-disorders-jaha-2025]], rating: high)
 - **Systemic phenotypes:** LMNA variants produce an array of phenotypes including Emery-Dreifuss muscular dystrophy, generalized lipodystrophy, DCM with HF, progressive conduction disease with late-onset DCM, and ALVC. This phenotypic heterogeneity is not well explained by genotype alone. ([[sources/acm-hrs-2019]])
 - **Early-onset AF:** LMNA was the 4th most common gene with P/LP variants in 1293 patients with early-onset AF (WGS cohort): 9 participants (6% of all disease-associated variants); median AF diagnosis age 52 years (IQR 41–52). This aligns with the known LMNA clinical sequence — AF and conduction disease appear first, preceding ventricular involvement by years to decades. ([[sources/eoaf-jama-2021]])
+- **In a prospective AF genetics clinic, LMNA was the commonest ACM gene: three of 48 positives** (p.Arg220Cys, p.Arg216His, and a synonymous p.Gly382= classified likely pathogenic — a reminder that synonymous variants are not benign). Together with *PKP2*, *FLNC*, *EMD*, *TRPM4* and *DSP* they formed an ACM subgroup with **89% ventricular penetrance**, the highest of any AF genetic subgroup, and **92% of ACM-phenotype participants had a change in management** — including the ICDs and exercise restriction that make an AF clinic result consequential. ([[sources/genetic-eoaf-ehj-2026]], rating: high)
 - **AF <40 without overt structural disease:** In a prospective cohort of AF before age 40 specifically excluding structural heart disease and major comorbidities, 2 of 8 P/LP variant carriers harbored LMNA variants. CMR was performed in 49% of the cohort and showed normal ventricular volumes without scar or fibrosis. This confirms that LMNA-related disease can present as isolated AF in young patients before cardiomyopathy becomes structurally detectable — consistent with the known LMNA sequence of AF preceding ventricular disease. ([[sources/eoaf-riskfactor-ehj-2026]], rating: medium)
 - **Combined cardiomyopathy + arrhythmia panel:** In a real-world cohort of 4,782 patients (combined 150-gene panel), LMNA is explicitly categorised as one of 10 genes associated with **heightened arrhythmia risk in cardiomyopathy** — alongside ABCC9, DES, DSP, FLNC, PLN, RBM20, RYR2, SCN5A, and TTN. Patients carrying P/LP variants in this gene group (300 patients, 31.4% of all positives) warranted more intensive cardiac monitoring and/or device intervention to address AF, VT, and/or heart block. ([[sources/genetic-yield-jama-card-2022]], rating: high)
+
+- **Hypertrabeculation is the rarest of any DCM genotype — 5.0% (1 of 20)** — against 38% in *TTN* and 71% in *MYH7*. The nuclear envelope is the group with the highest arrhythmic risk and the lowest prevalence of the trait, which is why an imaging diagnosis of noncompaction should not raise concern for laminopathy. ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[concepts/LV-Hypertrabeculation]].
+- **Penetrance 90–95% by age 60** — the highest of the common cardiomyopathy genes, against roughly 55% for *MYBPC3* over a lifetime. This is the figure that makes a normal echocardiogram and a normal pregnancy uninformative in an *LMNA* carrier, and the figure that mWHO and CARPREG II cannot see. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
 
 ## Pathophysiology
 - **Nuclear functions of Lamin A/C:** Lamins A and C form structural filaments at the inner nuclear membrane and are essential for **nuclear stability, chromatin organisation, gene expression regulation, and DNA damage repair**. LMNA mutations disrupt these functions → cardiac fibrosis, abnormal response to mechanical stress, defective electrical signalling, impaired autophagy, and upregulation of **MAPK (mitogen-activated protein kinase) and mTOR (mammalian target of rapamycin) signalling pathways**. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
@@ -24,9 +40,11 @@ LMNA encodes lamins A and C, nuclear envelope proteins that form the structural 
 - **REALM-DCM Phase 3 failure:** The REALM-DCM trial (phase 3, placebo-controlled) tested a p38α-MAPK inhibitor (PF-07265803/ARRY-371797) specifically in symptomatic LMNA-related DCM — and showed no benefit. LMNA controls nuclear function not only in cardiomyocytes but also in fibroblasts, endothelial cells, and inflammatory cells simultaneously; cardiac transcriptomes show enrichment of both cardiomyocyte survival transcripts and reactive fibrosis transcripts. This failure demonstrates that single-pathway targeting is insufficient for LMNA-DCM and that the pathophysiology is highly complex. ([[sources/DCM-Lancet-2023]], rating: very high)
 - **Cardiac transcriptomic profile:** Cardiomyocyte survival and reactive fibrosis transcripts are enriched in laminopathies. At end-stage, the molecular profile of LMNA-DCM is distinct from TTNtv-DCM, with a larger pro-fibrotic and inflammatory signature — partly explaining the resistance to conventional HF therapies. ([[sources/DCM-Lancet-2023]], rating: very high)
 - **Atrial myopathy and thromboembolic risk:** LMNA cardiomyopathy is associated with prominent atrial fibrosis, markedly impaired atrial mechanical function, and risk of atrial standstill — mechanisms that substantially elevate thromboembolic risk beyond what CHA2DS2-VASc scoring captures. LMNA-related DCM carries thromboembolic risk up to **five times higher** than other DCM subtypes with atrial arrhythmias. ([[sources/DCM-Lancet-2023]], rating: very high) ([[sources/genetic-af-cjc-2024]], rating: high)
+- **But atrial standstill itself is rare in LMNA — it is the *EMD* phenotype.** In the largest head-to-head cohort, atrial standstill occurred in **0 of 15 LMNA** carriers against 14 of 30 (46.7%) *EMD* carriers, P=.001, while non-sustained VT/VT dominated in LMNA (60% vs 6.7%) and drove ICD implantation (60% vs 3.3%). The prothrombotic state is confirmed independently of atrial tachyarrhythmia and LVEF — increased thrombin generation and abnormal platelet function, HR 4.8 (95% CI 2.2–10.6). ([[sources/atrial-standstill-hrs-2026]], rating: medium)
 
 ## Clinical Presentation
 - **Pathognomonic sequence:** AF and cardiac conduction disease → progressive AV block → ventricular arrhythmias → DCM/ALVC phenotype — sometimes over decades. ([[sources/acm-hrs-2019]])
+- **Natural history:** mortality was 12% at 4 years and up to 30% at 12 years, with frequent heart transplantation by age 45 and penetrance essentially complete by age 70 — figures reported before the current device era and still the reference description of the untreated phenotype. Non-missense variants carried the higher arrhythmic risk then as now. ([[sources/genetics-dcm-ccreports-2018]], rating: medium)
 - **Systemic phenotypes:** Emery-Dreifuss muscular dystrophy, generalized lipodystrophy, DCM with HF, progressive conduction disease with late-onset DCM, and ALVC. Phenotypic heterogeneity is not well explained by genotype alone. ([[sources/acm-hrs-2019]])
 - **CJC 2024 — Laminopathy presenting as AF with AV block:** A 52-year-old woman with persistent AF and normal biventricular function had a father who died suddenly at 50 and received a pacemaker at 41. Post-cardioversion ECG revealed marked sinus bradycardia and first-degree AV delay. Genetic testing identified a pathogenic **LMNA splice site variant (c.356+2T>G)**. Key clinical clue: AF with spontaneous AV conduction slowing (slow ventricular rate) + family history of sudden death/pacemaker strongly suggests laminopathy. ([[sources/genetic-af-cjc-2024]], rating: high)
 - **Septal mid-wall LGE:** Characteristic CMR pattern for LMNA-related NDLVC/DCM, helping distinguish from DSP/FLNC ring-like LGE or PLN inferolateral patterns. ([[sources/esc-cmp-2023]])
@@ -74,6 +92,9 @@ LMNA encodes lamins A and C, nuclear envelope proteins that form the structural 
 - **Rate control vs. rhythm control in LMNA-AF — guidance exists but prospective data lacking:** CJC 2024 characterises rhythm control as "futile" in cardiac laminopathy due to progressive atrial myopathy, and recommends rate control. However, no prospective RCT has evaluated rhythm vs. rate control strategy specifically in LMNA-associated AF. The futility statement is based on clinical observation and small series rather than controlled data. ([[sources/genetic-af-cjc-2024]])
 - **ESC 2021 vs. ESC 2022 LMNA risk factor list — minor differences:** ESC 2021 HF guidelines list 4 risk factors (NSVT, LVEF <45%, male sex, non-missense mutations). ESC VA 2022 uses a similar multi-factor threshold (LVEF <50% + ≥2 of: NSVT, male sex, LGE, inducible SMVT) but with LVEF <50% as a gate. The specific thresholds for LVEF (<45% in ESC 2021 vs. <50% in ESC 2022) are inconsistent. ([[sources/HF-ESC-2021]], [[sources/VA-SCD-ESC-2022]])
 - **AHA 2022 vs. ESC guidelines on LMNA ICD threshold — converging but not identical:** AHA 2022 uses "COR 2a — consideration for ICD even at LVEF >35%," framed as a genetic variant class recommendation. ESC CMP 2023 endorses the LMNA risk-VTA calculator with ≥10% threshold. ESC VA 2022 uses LVEF <50% + ≥2 risk factors. All three agree LVEF ≤35% is an insufficient threshold for LMNA — but specify different frameworks for the expanded threshold. ([[sources/HF-AHA-2022]], [[sources/VA-SCD-ESC-2022]], [[sources/esc-cmp-2023]])
+- **Genotype-blind pregnancy risk tools score an LMNA carrier as low risk.** A 30-year-old with an *LMNA* variant, normal ejection fraction and no arrhythmia is mWHO class I by the classification and low-risk by CARPREG II — identical to a woman with no variant at all — despite 90–95% penetrance by age 60 and the highest arrhythmic risk of any cardiomyopathy genotype. No genotype-inclusive score exists. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium) See [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]].
+- **LMNA produces the worst prognosis and the least hypertrabeculation.** 42% of nuclear-envelope carriers without hypertrabeculation had major ventricular arrhythmia; the single hypertrabeculated *LMNA* patient also had an event, so the group cannot test whether the trait modifies risk. Reading "no noncompaction" as reassurance in a laminopathy family would invert the actual signal. ([[sources/trabeculation-dcm-circ-2026]], rating: high)
+- **Does LMNA cause atrial standstill, or does it merely share a family of mechanisms with the gene that does?** This wiki's LMNA page carries atrial standstill as part of the laminopathy phenotype on the strength of atrial myopathy reviews, but the only head-to-head comparison found zero cases in 15 LMNA carriers against 46.7% in EMD. "Exceptional" and "absent" have different consequences for family counselling, and the published reports of LMNA-related standstill may be ascertainment of exactly the rare cases. Until a registry settles it, LMNA should be regarded as a cause of atrial myopathy and thromboembolic risk, and EMD as the cause of atrial standstill. ([[sources/atrial-standstill-hrs-2026]], rating: medium; [[sources/DCM-Lancet-2023]], rating: very high)
 
 ## Connections
 - Related to [[sources/conduction-disorders-jaha-2025]]
@@ -94,5 +115,15 @@ LMNA encodes lamins A and C, nuclear envelope proteins that form the structural 
 - Related to [[concepts/Genetic-Testing-in-Cardiomyopathy]]
 - Related to [[sources/genetic-cmp-jcf-2018]]
 - Related to [[sources/genetic-yield-jama-card-2022]]
+- Related to [[concepts/Atrial-Standstill]] — the atrial-silence syndrome LMNA is often credited with and rarely causes
+- Related to [[entities/EMD]] — same nuclear envelope, opposite cardiac phenotype
+- Related to [[concepts/Atrial-Cardiomyopathy]] — atrial fibrosis and thromboembolic risk
+- Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — high penetrance invisible to mWHO
+- Related to [[concepts/LV-Hypertrabeculation]] — lowest gene-level prevalence (5%)
 ## Sources
-[[sources/DCM-Lancet-2023]]
+- [[sources/DCM-Lancet-2023]]
+- [[sources/genetics-dcm-ccreports-2018]]
+- [[sources/atrial-standstill-hrs-2026]]
+- [[sources/trabeculation-dcm-circ-2026]]
+- [[sources/cmp-pregnancy-jaccadv-2026]]
+- [[sources/genetic-eoaf-ehj-2026]]

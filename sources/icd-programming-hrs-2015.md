@@ -22,7 +22,7 @@ raw_path: raw/ICD-programming-HRS-2015.md
 - **Funding/COI:** Multiple industry COIs declared in Appendix A (device-manufacturer relationships among writing members)
 
 ## Overview
-The first international multi-society evidence-based consensus on ICD programming, covering four domains: (1) bradycardia mode and rate programming, (2) tachycardia detection, (3) tachycardia therapy, and (4) intraprocedural defibrillation threshold testing. The central paradigm shift from rapid/aggressive detection toward prolonged detection (30/40 intervals; ≥200 bpm VF cutoff) is supported by ~7,000 patients across PREPARE, RELEVANT, MADIT-RIT, ADVANCE III, and PROVIDE — reducing inappropriate therapies 50–76% and potentially improving survival without increasing syncope. ATP is validated as first-line therapy even at fast VT rates (188–250 bpm). Routine defibrillation testing (DT) is shown non-mandatory for standard left-sided transvenous implants via SIMPLE (n=2,500 RCT; noninferior without DT) and NORDIC-ICD.
+The first international multi-society evidence-based consensus on ICD programming, covering four domains: (1) bradycardia mode and rate programming, (2) tachycardia detection, (3) tachycardia therapy, and (4) intraprocedural defibrillation threshold testing. The central move from rapid/aggressive detection toward prolonged detection (30/40 intervals; ≥200 bpm VF cutoff) is supported by ~7,000 patients across PREPARE, RELEVANT, MADIT-RIT, ADVANCE III, and PROVIDE — reducing inappropriate therapies 50–76% and potentially improving survival without increasing syncope. ATP is validated as first-line therapy even at fast VT rates (188–250 bpm). Routine defibrillation testing (DT) is shown non-mandatory for standard left-sided transvenous implants via SIMPLE (n=2,500 RCT; noninferior without DT) and NORDIC-ICD.
 
 ## Keywords
 ICD programming; tachycardia detection; antitachycardia pacing; defibrillation threshold testing; ATP; inappropriate shock; SVT-VT discrimination; prolonged detection; VF zone; right ventricular pacing; bradycardia mode
@@ -58,7 +58,7 @@ ICD programming; tachycardia detection; antitachycardia pacing; defibrillation t
 
 ### Tachycardia Detection Programming
 
-#### Prolonged Detection Duration (Key Paradigm Shift)
+#### Prolonged Detection Duration (Core Recommendation)
 - **Recommended: 30/40 intervals (or equivalent time-based delay)** as default detection strategy — supersedes conventional 12/16 or 18/24 interval settings
 
 | Study | N | Design | Key Finding |
@@ -161,14 +161,12 @@ ICD programming; tachycardia detection; antitachycardia pacing; defibrillation t
 - No paediatric applicability
 
 ## Key Concepts Mentioned
-- [[concepts/Antitachycardia-Pacing]] — mechanism, evidence, programming parameters
-- [[concepts/SVT-VT-Discrimination]] — algorithm architecture, discriminator components
-- [[concepts/Ventricular-Oversensing]] — T-wave oversensing; lead failure algorithms
+- [[concepts/ICD-Programming]] — ATP mechanism and evidence, SVT/VT discrimination architecture, and ventricular oversensing (T-wave oversensing; lead-failure algorithms)
 
 ## Key Entities Mentioned
 - [[entities/ICD]] — primary subject; programming recommendations
 - [[entities/S-ICD]] — detection programming; DT requirement
-- [[entities/CRT]] — biventricular pacing percentage optimisation in CRT-D
+- [[entities/CRT-Devices]] — biventricular pacing percentage optimisation in CRT-D
 
 ## Wiki Pages Updated
 - Created `wiki/sources/icd-programming-hrs-2015.md`

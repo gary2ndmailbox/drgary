@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Mitochondrial Cardiomyopathy"
 tags: [mitochondrial-genetics, cardiomyopathy, arrhythmia, cardiovascular-disease]
-last_updated: 2026-04-25
+last_updated: 2026-10-25
 ---
 
 # Mitochondrial Cardiomyopathy
@@ -40,11 +40,14 @@ Cardiomyopathy arising from pathogenic variants in mitochondrial genes encoded b
 
 | Disease | Gene | Key Cardiac Features |
 |---|---|---|
-| Barth syndrome | TAFAZZIN (X-linked) | DCM, hypertrabeculation, LQT, WPW, VT, SCD; mean life expectancy 40 y |
+| Barth syndrome | TAFAZZIN (X-linked) | DCM, hypertrabeculation, LQT, WPW, VT, SCD; often presents in infancy, may stabilise by age 5–6; mean life expectancy 40 y |
 | DCMA syndrome | DNAJC19 (AR) | DCM, LQT; most deaths by 15 months |
+| mtDNA depletion | TWNK/C10orf2 (AD) | DCM, SCD, PVCs |
+| mtDNA depletion | MGME1 (AR) | DCM |
 | Friedreich ataxia | FXN triplet repeat (AR) | HCM, DCM, HF, SVT, AF; mean life expectancy 40 y |
 | PPA2 | PPA2 (AR) | SCD/VF triggered by minimal alcohol at any age; extreme alcohol hypersensitivity |
 | Complex I deficiency | >30 nuclear genes (AR) | HCM, DCM, Leigh syndrome |
+| Complex III deficiency | Nuclear-encoded (AR) | DCM in the context of multisystem/Leigh-spectrum disease |
 | Complex IV deficiency | COX6B1, SURF1, SCO2 (AR) | DCM, HCM, histiocytoid cardiomyopathy |
 | mtDNA depletion (AGK/Sengers) | AGK (AR) | Hypertrophic obstructive cardiomyopathy, SCD |
 | NDUFB11 deficiency | NDUFB11 (X-linked) | VF, VT, histiocytoid CMP, DCM, SCD |

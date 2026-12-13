@@ -1,15 +1,24 @@
 ---
 dg-publish: true
 title: "Hypertrophic Cardiomyopathy (HCM)"
-tags: [cardiomyopathy, sudden-cardiac-death, genetics, multimodality-imaging, guideline]
+tags: [cardiomyopathy, sudden-cardiac-death, genetics, multimodality-imaging, guidelines]
 last_updated: 2026-11-20
+aliases: ["HOCM", "Hypertrophic Cardiomyopathy", "Hypertrophic Obstructive Cardiomyopathy"]
 ---
 
 # Hypertrophic Cardiomyopathy (HCM)
 
 **Contents.** [[#Details]] · [[#Key Facts]] · [[#Diagnosis, Genetics and Phenotype]] · [[#Sudden Death Risk]] · [[#Mechanism]] · [[#Management]] · [[#Ventricular Tachycardia]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
 
-**Detailed pages.** [[concepts/HCM-Diagnosis-and-Phenotype]] · [[concepts/HCM-Risk-SCD]] · [[concepts/HCM-Mechanism]] · [[concepts/HCM-Management]] · [[concepts/VT-in-HCM]]
+**Detailed pages.**
+
+| Detailed page | Covers |
+|---|---|
+| [[concepts/HCM-Diagnosis-and-Phenotype]] | Diagnostic thresholds, genetics and phenotype |
+| [[concepts/HCM-Risk-SCD]] | HCM Risk-SCD and device selection |
+| [[concepts/HCM-Mechanism]] | Sarcomere to hypertrophy, fibrosis and arrhythmia |
+| [[concepts/HCM-Management]] | Obstruction, symptoms and stage-based therapy |
+| [[concepts/VT-in-HCM]] | Ventricular tachycardia ablation |
 
 | Spoke                                    | Covers                                                                                              | Detail pages                                                                                                                                                                                                                                                                                                                                               |
 | ---------------------------------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

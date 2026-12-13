@@ -3,6 +3,7 @@ dg-publish: true
 title: "Type 2 Diabetes"
 tags: [type-2-diabetes, metabolic-disease, cardiovascular-risk, hypertension]
 last_updated: 2026-05-20
+aliases: ["T2DM", "T2D", "Diabetes Mellitus"]
 ---
 
 # Type 2 Diabetes
