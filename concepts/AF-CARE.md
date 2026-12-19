@@ -2,7 +2,7 @@
 dg-publish: true
 title: "AF-CARE Framework"
 tags: [atrial-fibrillation, guidelines, management-framework]
-last_updated: 2026-05-30
+last_updated: 2026-12-19
 aliases: ["ESC AF-CARE", "AF Management Pillars"]
 summary: "AF-CARE is the structured management framework introduced in the 2024 ESC Guidelines for atrial fibrillation, replacing the 2020 ABC (Anticoagulation, Better symptom management, Cardiovascular risk factor..."
 ---
@@ -19,6 +19,15 @@ AF-CARE is the structured management framework introduced in the 2024 ESC Guidel
 - Key targets: hypertension (BP-lowering Class I/B), heart failure (SGLT2 inhibitors Class I/A regardless of EF), diabetes (effective glycaemic control Class I/C), obesity (≥10% weight loss Class I/B), obstructive sleep apnoea (IIb/B), physical inactivity (tailored exercise Class I/B), alcohol excess (≤3 drinks/week Class I/B) ([[sources/AF-ESC-2024]])
 - The rationale is that untreated comorbidities drive AF recurrence, reduce efficacy of rate/rhythm control, and worsen outcomes ([[sources/AF-ESC-2024]])
 - SGLT2 inhibitors are the first Class I/A recommendation for AF patients with HF of any ejection fraction; reduce HF hospitalisation and CV death ([[sources/AF-ESC-2024]])
+- **Quantitative RCT validation of the [C] pillar (2026 EHRA meta-analysis):** Structured across the bedside **HEAD2-TOES** framework (heart failure, exercise, arterial hypertension, type 2 diabetes, tobacco, obesity, ethanol, sleep apnea), a 2026 EHRA Scientific Initiatives Committee random-effects meta-analysis of 61 RCTs (153,210 unique participants; 53 trials and 54 comparisons pooled) established that lifestyle and risk-factor management (LRFM) reduces both new-onset AF and recurrent AF, with the largest and most consistent incremental gain when paired with catheter ablation ([[sources/AF-Lifestyle-EHRA-Europace-2026]], rating: high):
+
+| Prevention Stratum | Pooled RCTs (k) | Pooled HR (95% CI) | P Value / I² | Key Drivers and Modality Comparison |
+|---|---|---|---|---|
+| Primary prevention (new-onset AF) | 21 of 24 | **0.85 (0.77–0.94)** | P = 0.002; I² = 27.5% | Driven by pharmacological HF (HR 0.82, 0.70–0.96; 12 RCTs) and hypertension (HR 0.79, 0.68–0.93; I² = 0%; 4 RCTs) trials; diabetes (HR 0.91; 3 RCTs) and CPAP (HR 1.46; 1 RCT) neutral; only 1 lifestyle RCT (Look AHEAD, HR 0.99) |
+| Secondary prevention without ablation | 15 of 19 | **0.84 (0.73–0.96)** | P = 0.013; I² = 59.7% | Lifestyle/comprehensive programs (HR 0.61, 0.41–0.91; k = 5) outperformed pharmacotherapy/devices (HR 0.92, 0.85–1.00; k = 10; P = 0.006); significant benefit in diabetes pharmacotherapy (HR 0.80; 4 RCTs), exercise (ACTIVE-AF HR 0.50), and alcohol abstinence (Alcohol-AF HR 0.55); upstream RAAS alone null (HR 0.99; 3 RCTs) |
+| Secondary prevention with catheter ablation | 17 of 18 (18 comparisons) | **0.66 (0.59–0.75)** | P < 0.001; I² = 0.0% | 34% additional reduction beyond ablation alone across RF, cryoballoon, and PFA; driven by comprehensive LRFM (HR 0.65, 0.51–0.84; 6 comparisons) and hypertension management (HR 0.66, 0.52–0.83; 7 RCTs); lifestyle/comprehensive (HR 0.66) and pharmacological/device/procedural (HR 0.66) equally effective (P = 0.91); persisted after excluding renal denervation and moxonidine (HR 0.69, 0.59–0.80) |
+
+- **Peri-procedural integration and real-world delivery gap:** Adding LRFM to catheter ablation reduced recurrence in 17 of 18 trial comparisons, supporting systematic incorporation of the [C] pillar into peri-ablation pathways rather than treating it as an optional adjunct ([[sources/AF-Lifestyle-EHRA-Europace-2026]]). Weight-targeting interventions reduced BMI homogeneously (EMD −0.76 kg/m², 95% CI −1.30 to −0.22; I² = 0%) and body weight by 4.26 kg across 9 RCTs (95% CI −8.14 to −0.39; I² = 92%). In real-world EHRA surveys, however, only 42% of physicians report access to a comorbidity and lifestyle program, 39.9% judge their healthcare system poorly structured to deliver LRFM, and only 4% of patients in the PULSE survey reported shared decision-making involvement ([[sources/AF-Lifestyle-EHRA-Europace-2026]]).
 
 ### [A] Avoid Stroke and Thromboembolism
 - Uses the **CHA2DS2-VA score** (sex category removed from CHA2DS2-VASc): OAC recommended if score ≥2; should be considered if score = 1 ([[sources/AF-ESC-2024]])
@@ -46,6 +55,7 @@ AF-CARE is the structured management framework introduced in the 2024 ESC Guidel
 - Optimal timing and components of dynamic reassessment are not standardized; RACE 4 trial failed to show superiority of nurse-led over usual care for integrated AF management ([[sources/AF-ESC-2024]])
 - Whether anticoagulation can be safely stopped after successful catheter ablation is unresolved; current evidence does not support discontinuation based on rhythm outcome alone ([[sources/AF-ESC-2024]])
 - The definition of 30 seconds for clinical AF on ambulatory monitoring lacks validation against clinical outcomes ([[sources/AF-ESC-2024]])
+- **Arrhythmic efficacy versus unproven hard cardiovascular outcomes and single-domain gaps in [C]:** In the 2026 EHRA RCT meta-analysis, pooled secondary-prevention data showed no statistically significant reduction in stroke/TIA (HR 0.92, 95% CI 0.70–1.22; 4 RCTs) or AF-related hospitalization (RR 0.79, 95% CI 0.52–1.20; 5 comparisons), CPAP RCTs remained neutral across all strata (HR 1.00–1.46) despite Class IIb guideline endorsement, zero smoking-cessation RCTs met inclusion criteria, and non-ablation secondary trials showed funnel-plot asymmetry (Egger's P = 0.025) ([[sources/AF-Lifestyle-EHRA-Europace-2026]], rating: high)
 
 ## Connections
 - Related to [[entities/Atrial-Fibrillation]]
@@ -57,4 +67,5 @@ AF-CARE is the structured management framework introduced in the 2024 ESC Guidel
 
 ## Sources
 - [[sources/AF-ESC-2024]]
+- [[sources/AF-Lifestyle-EHRA-Europace-2026]]
 - [[sources/noac-ehra-2018]]

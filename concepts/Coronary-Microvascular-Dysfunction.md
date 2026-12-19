@@ -1,75 +1,89 @@
 ---
 dg-publish: true
 title: "Coronary Microvascular Dysfunction"
-tags: [coronary-microvascular-dysfunction, MINOCA, ischemia, coronary-artery-disease]
-last_updated: 2026-12-09
-aliases: ["CMD", "MVD", "INOCA", "Microvascular Angina"]
-summary: "Coronary microvascular dysfunction (MVD) is impaired function of coronary microcirculation (vessels <0.5 mm diameter), which accounts for ~70% of coronary resistance in the absence of obstructive CAD."
+tags: [coronary-microvascular-dysfunction, MINOCA, ischemia, coronary-artery-disease, anoca-inoca]
+last_updated: 2026-12-19
+aliases: ["CMD", "MVD", "INOCA", "ANOCA", "ANOCA/INOCA", "Microvascular Angina"]
+summary: "Coronary microvascular dysfunction (CMD) is structural or functional impairment of the coronary microcirculation (<0.5 mm vessels) underlying ANOCA/INOCA, HFpEF microvascular angina, and selected MINOCA presentations, diagnosed via invasive coronary functional testing (ESC 2024 Class I/B) and managed with endotype-guided therapy."
 ---
 
 # Coronary Microvascular Dysfunction
 
 ## Definition
-Coronary microvascular dysfunction (MVD) is impaired function of coronary microcirculation (vessels <0.5 mm diameter), which accounts for ~70% of coronary resistance in the absence of obstructive CAD. MVD may be endothelium-dependent or -independent and manifests as impaired coronary flow reserve, microvascular spasm, or the coronary slow-flow phenomenon. In the context of acute ischemia without obstructive CAD, it is one of the six recognized causes of MINOCA; in stable patients it underlies ischemia with nonobstructive coronary artery disease (INOCA) without MI.
+
+Coronary microvascular dysfunction (CMD) is impaired structural or functional regulation of the coronary microcirculation (pre-arterioles, arterioles, and capillaries <0.5 mm in diameter), which accounts for ~70% of coronary vascular resistance in the absence of obstructive epicardial CAD ([[sources/minoca-aha-2019]], rating: high; [[sources/2024-ESC-Guidelines-EHJ-2024]], rating: very high). CMD may be endothelium-dependent or endothelium-independent and manifests as impaired coronary flow reserve (CFR), elevated microvascular resistance, microvascular spasm, or the coronary slow-flow phenomenon. Within the expanded 2024 ESC chronic coronary syndrome (CCS) framework, CMD is a core mechanism of angina or ischemia with nonobstructive coronary arteries (ANOCA/INOCA); in acute myocardial infarction without obstructive CAD, it represents one of six recognized causes of MINOCA ([[sources/2024-ESC-Guidelines-EHJ-2024]]; [[sources/minoca-aha-2019]]).
 
 ## Key Concepts
 
-### Diagnostic Criteria
-Three criteria for impaired coronary flow [[sources/minoca-aha-2019]] (high):
-1. **Coronary flow reserve (CFR) <2.0** in response to adenosine or other vasodilators (invasive or non-invasive)
-2. **Microvascular spasm:** chest discomfort + ischemic ECG changes induced by intracoronary acetylcholine in the *absence* of epicardial vasospasm
-3. **Coronary slow-flow phenomenon:** delayed angiographic contrast passage requiring ≥3 beats to fill a vessel at rest (increased basal microvascular resistance on haemodynamic studies)
+### Epidemiology, Prognosis, and Endotypes
 
-### Epidemiology and Demographics
-- Detected in **30–50% of patients** with chest discomfort and nonobstructive CAD on invasive coronary angiography [[sources/minoca-aha-2019]] (high)
-- More common in women and patients with CV risk factors (increasing age, diabetes, hypertension, smoking, dyslipidemia)
-- Prior evidence of infarction (myocardial scar on CMR) uncommon in stable INOCA patients: only 8% (26/340 women with stable microvascular disease in WISE study) had CMR evidence of myocardial scar
+- **Prevalence:** Up to 70% of patients undergoing elective invasive coronary angiography for angina have nonobstructive epicardial coronary arteries (ANOCA: 50%–70% of women, 30%–50% of men), of whom ~25% have demonstrable non-invasive ischemia (INOCA) ([[sources/2024-ESC-Guidelines-EHJ-2024]], rating: very high). Across cohorts, CMD is identified in 30%–54% of symptomatic patients without obstructive CAD ([[sources/minoca-aha-2019]], rating: high; [[sources/2024-ESC-Guidelines-EHJ-2024]]). In the ILIAS registry of patients undergoing acetylcholine and flow testing, 80% showed endothelial dysfunction, 60% had inducible vasospasm, and 50% had impaired CFR or high microvascular resistance ([[sources/2024-ESC-Guidelines-EHJ-2024]]).
+- **Risk factors and comorbidities:** Strongly linked to female sex (especially postmenopausal), hypertension, dyslipidemia, smoking, aging, diabetes, systemic inflammatory/autoimmune diseases (SLE, rheumatoid arthritis), and psychosocial stress/depression. CMD is present in up to **75% of patients with HFpEF**, where CFR <2.0 independently predicts diastolic dysfunction, higher filling pressures, and future HFpEF events ([[sources/2024-ESC-Guidelines-EHJ-2024]]).
+- **Six ANOCA/INOCA endotypes (2024 ESC):** (1) endothelial dysfunction; (2) impaired vasodilation (low CFR and/or elevated microvascular resistance, encompassing functional CMD with high resting flow/enhanced NOS activity and structural CMD with arteriolar remodeling/blunted hyperemic flow); (3) epicardial vasospastic angina; (4) microvascular vasospastic angina; (5) overlapping endotypes; and (6) equivocal response ([[sources/2024-ESC-Guidelines-EHJ-2024]]).
+- **Prognosis:** Microvascular angina diagnosed by PET or Doppler echocardiography confers a 2- to 4-fold increased risk of adverse cardiovascular outcomes, and impaired CFR predicts 5-year MACE and target-vessel failure; adding intracoronary physiology to non-invasive testing stratifies up to a 4-fold difference in long-term events ([[sources/2024-ESC-Guidelines-EHJ-2024]]). Prior myocardial scar on CMR is uncommon in stable INOCA (8%, 26/340 women in WISE) ([[sources/minoca-aha-2019]]).
+
+### Diagnostic Criteria and 2024 ESC Guideline Recommendations
+
+| Diagnostic Modality / Indication | Threshold / Protocol | 2024 ESC Class / LOE |
+|---|---|---|
+| **Invasive coronary functional testing (ICFT)** in persistently symptomatic suspected ANOCA/INOCA with poor QoL despite medical therapy | Combined angiography + wire physiology + vasomotor provocation (upgraded from IIa/B in 2019; AHA/ACC 2023 COR 2a/B-R) | **I/B** |
+| **ICFT in suspected vasospastic angina** with repetitive rest angina and nitrate/CCB-responsive ST changes | Confirm vasospasm and assess underlying atherosclerosis | **I/C** |
+| **Resting 12-lead ECG** during angina / **ambulatory ST monitoring** in frequent suspected vasospasm | Capture transient ischemic ST deviations | **I/C** (12-lead), **IIa/B** (ambulatory) |
+| **HFpEF with persistent angina/equivalents** and nonobstructive epicardial CAD | Stress PET or CMR perfusion, or ICFT to detect/rule out CMD | **IIa/B** |
+| **Non-invasive CFR/MFR assessment** in persistently symptomatic ANOCA/INOCA | Transthoracic LAD Doppler, stress echo (myocardial contrast), CMR perfusion, or PET (MFR <2.0–2.5 abnormal); obstructive CAD must first be excluded | **IIb/B** |
+
+([[sources/2024-ESC-Guidelines-EHJ-2024]], rating: very high)
+
+- **Invasive quantitative thresholds (2024 ESC):**
+  - **Impaired vasodilation (adenosine-mediated, endothelium-independent):** **CFR <2.5** by Doppler or thermodilution (thermodilution <2.0 has low sensitivity; continuous thermodilution offers higher reproducibility than bolus thermodilution; historical AHA 2019 threshold <2.0), **IMR ≥25**, Doppler **HMR >2.5 mmHg/cm/s**, or **microvascular resistance reserve (MRR) <2.7** ([[sources/2024-ESC-Guidelines-EHJ-2024]]; [[sources/minoca-aha-2019]]).
+  - **Vasomotor provocation (acetylcholine, after ≥24 h CCB/nitrate washout):** Incremental 60 s intracoronary LAD boluses at low dose (**2–20 µg**) for endothelial dysfunction and high dose (**100–200 µg**) for vasospasm, reversed with 200 µg i.c. nitroglycerin. **Microvascular spasm** is defined by angina plus ischemic ECG changes with **<90%** epicardial lumen reduction (versus ≥90% for epicardial vasospastic angina) ([[sources/2024-ESC-Guidelines-EHJ-2024]]; [[sources/minoca-aha-2019]]).
+  - **Coronary slow-flow phenomenon:** Delayed angiographic contrast passage requiring ≥3 beats to fill a vessel at rest, reflecting increased basal microvascular resistance ([[sources/minoca-aha-2019]]).
 
 ### MINOCA vs INOCA Distinction
-- **INOCA:** stable ischemic symptoms + nonobstructive CAD + no AMI — MVD is the underlying mechanism [[sources/minoca-aha-2019]] (high)
-- **MINOCA:** AMI + nonobstructive CAD — MVD may be the *cause* of infarction, or may be a *consequence* of myocardial injury (from any cause, including myocarditis)
-- Limited overlap: most INOCA patients do not have evidence of prior MI; most MINOCA patients have identifiable alternative causes
 
-### Pathophysiological Challenge in MINOCA
-- 2/3 of female MINOCA patients showed inducible perfusion abnormalities on stress CMR → implying microvascular dysfunction [[sources/minoca-aha-2019]] (high)
-- However, perfusion defects occur with any cause of myocardial oedema (including myocarditis) — directionality between MVD and MINOCA is unresolved
-- Invasive microvascular assessment in MINOCA may not definitively establish MVD as the AMI cause
-- Combined acetylcholine testing (epicardial spasm + microvascular spasm) is the most practical invasive approach
+- **INOCA / ANOCA:** Stable ischemic symptoms with nonobstructive CAD and no acute myocardial infarction; CMD and/or vasospasm are the primary mechanisms ([[sources/minoca-aha-2019]], rating: high; [[sources/2024-ESC-Guidelines-EHJ-2024]]).
+- **MINOCA:** Acute myocardial infarction with nonobstructive CAD, where CMD may be the primary cause of infarction or a secondary consequence of myocardial injury (including myocarditis). Two-thirds of female MINOCA patients exhibit stress CMR perfusion defects, yet perfusion abnormalities also arise from myocardial edema of any etiology, leaving directionality unresolved ([[sources/minoca-aha-2019]]).
+- Limited overlap exists between stable INOCA and MINOCA; combined acetylcholine provocation testing is the most practical invasive evaluation when vasomotor disease is suspected in either setting ([[sources/minoca-aha-2019]]).
 
 ### Immune-Mediated Vascular Phenotype
-- Systemic autoimmune diseases — including systemic lupus erythematosus (SLE), antiphospholipid syndrome, systemic sclerosis, and psoriatic disease — frequently produce a **vascular-dominant** myocardial inflammation phenotype driven by endothelial dysfunction, coronary microvascular impairment, and vasomotor instability in the absence of obstructive CAD ([[sources/Immune-Mediated-Myocardial-Circ-2026]], rating: high).
-- **Multimodal signature:** Preserved LVEF with subtle strain impairment, normal or minimally elevated troponin, preserved or mildly abnormal CMR T1/T2 with minimal LGE, and disproportionately prominent perfusion abnormalities or reduced myocardial flow reserve on quantitative stress CMR or perfusion PET; CCTA with pericoronary adipose tissue attenuation can reveal concurrent coronary vascular inflammation, and invasive acetylcholine provocation differentiates overlapping epicardial vasospasm. Management focuses on endothelial-targeted, vasomotor, anti-atherosclerotic, or pulmonary hypertension-directed therapy rather than reflexive immunosuppression escalation. See [[concepts/Immune-Mediated-Myocardial-Inflammation]].
 
-### Management
-| Category | Agent | Mechanism |
+- Systemic autoimmune diseases, including SLE, antiphospholipid syndrome, systemic sclerosis, and psoriatic disease, frequently produce a **vascular-dominant** myocardial inflammation phenotype driven by endothelial dysfunction, coronary microvascular impairment, and vasomotor instability without obstructive CAD ([[sources/Immune-Mediated-Myocardial-Circ-2026]], rating: high).
+- **Multimodal signature:** Preserved LVEF with subtle strain impairment, normal or minimally elevated troponin, preserved or mildly abnormal CMR T1/T2 with minimal LGE, and prominent perfusion abnormalities or reduced MFR on quantitative stress CMR or PET; CCTA with pericoronary adipose tissue attenuation can identify concurrent coronary inflammation, and invasive acetylcholine testing distinguishes overlapping epicardial vasospasm. Management emphasizes endothelial-targeted, vasomotor, anti-atherosclerotic, or pulmonary hypertension-directed therapy rather than reflexive immunosuppression escalation. See [[concepts/Immune-Mediated-Myocardial-Inflammation]].
+
+### Endotype-Guided Management
+
+All patients with ANOCA/INOCA require lifestyle optimization (smoking cessation, exercise, weight control, stress management) and guideline-directed cardiovascular risk-factor control (hypertension, dyslipidemia, diabetes), as no mechanical revascularization option exists ([[sources/2024-ESC-Guidelines-EHJ-2024]], rating: very high; [[sources/minoca-aha-2019]], rating: high).
+
+| Endotype / Clinical Target | Recommended / Considered Pharmacotherapy | 2024 ESC Class / LOE & Evidence |
 |---|---|---|
-| Conventional antianginal | Calcium channel blockers | Symptom relief (most evidence) |
-| Conventional antianginal | β-blockers | Symptom relief |
-| Conventional antianginal | Nitrates | Less effective than in epicardial disease |
-| Endothelial function | l-arginine | Small RCT evidence |
-| Endothelial function | Statins | Small RCT evidence |
-| Endothelial function | Enalapril | Small RCT evidence |
-| Microvascular vasodilation | Dipyridamole | Small RCT evidence |
-| Microvascular vasodilation | Ranolazine | Small RCT evidence |
-| Visceral analgesia | Imipramine | Small RCT evidence |
-| Visceral analgesia | Aminophylline | Small RCT evidence |
+| **Overall ANOCA/INOCA strategy** | Stratified medical therapy guided by ICFT results | **IIa/A** (CorMicA: improved angina and QoL) |
+| **Endothelial dysfunction & coexisting atherosclerosis** | **ACE-I** (+ statins and aggressive risk-factor control) | **IIa/B** (ACE-I for symptom control) |
+| **Microvascular angina (impaired CFR / high IMR)** | **Beta-blockers** first-line; CCBs (e.g., amlodipine), **ranolazine**, trimetazidine, or ivabradine as alternatives/add-ons | **IIa/B** (demand-ischemia antianginals / beta-blockers) |
+| **Isolated vasospastic angina (epicardial or microvascular spasm)** | **Calcium channel blockers** first-line (high-dose diltiazem up to 960 mg/day or non-DHP + DHP CCB in severe spasm); **long-acting nitrates** or nicorandil to prevent recurrence | **I/A** (CCBs), **IIa/B** (nitrates) |
+| **Overlapping endotypes** | Combination therapy with nitrates, CCBs, and other vasodilators (e.g., ranolazine) | **IIb/B** |
+| **Adjunctive / refractory options (lower-level evidence)** | Dipyridamole, l-arginine, visceral analgesics (imipramine, aminophylline), spinal cord stimulation; coronary sinus reducer under evaluation (COSIMA, COSIRA-II) | Small RCT / observational evidence ([[sources/minoca-aha-2019]]; [[sources/2024-ESC-Guidelines-EHJ-2024]]) |
 
-[[sources/minoca-aha-2019]] (high)
-
-- No revascularization option — all management is pharmacological
-- Conventional antianginal drugs less effective on the microvasculature than on epicardial vessels
-- Most trials excluded AMI patients — evidence base derived from stable INOCA/microvascular angina populations
+- Conventional antianginals (especially nitrates) are generally less effective in isolated microvascular angina than in obstructive epicardial CAD, and oral diltiazem (up to 360 mg/day for 6 weeks) did not improve symptoms or QoL in a small CMD RCT despite reducing epicardial spasm ([[sources/2024-ESC-Guidelines-EHJ-2024]]; [[sources/minoca-aha-2019]]).
+- Ongoing outcome trials include **WARRIOR** (intensive statin + ACE-I/ARB vs usual care in symptomatic women with ANOCA) and **PRIZE** (zibotentan, an oral endothelin-A receptor antagonist, in microvascular angina) ([[sources/2024-ESC-Guidelines-EHJ-2024]]).
 
 ## Contradictions / Open Questions
-- MVD as cause vs consequence of MINOCA: currently unresolvable without prospective mechanistic data [[sources/minoca-aha-2019]] (high)
-- Heterogeneous mechanisms within MVD (endothelial vs smooth muscle vs structural) likely explain discordant clinical trial results — patient selection for trials remains a major challenge [[sources/minoca-aha-2019]] (high)
+
+- **Transatlantic COR gap for ICFT:** 2024 ESC CCS upgrades ICFT to **Class I/B** in persistently symptomatic poor-QoL ANOCA/INOCA, whereas 2023 AHA/ACC CCD assigns **COR 2a/B-R** (based largely on CorMicA, n=151), reflecting differing thresholds for mandating invasive provocation without large multicenter outcome RCTs ([[sources/2024-ESC-Guidelines-EHJ-2024]], rating: very high).
+- **CFR threshold and modality discordance:** Historical AHA criteria use CFR <2.0, whereas 2024 ESC recommends **<2.5** for both Doppler and thermodilution because thermodilution <2.0 has low sensitivity; meanwhile, non-invasive MFR estimates across PET, CMR, MCE, and LAD Doppler show only modest inter-modality correlation and require calibration against invasive testing ([[sources/2024-ESC-Guidelines-EHJ-2024]]; [[sources/minoca-aha-2019]], rating: high).
+- **Empirical therapy and antithrombotic uncertainty:** Endotype-targeted pharmacotherapy remains largely empirical pending WARRIOR and PRIZE, and the role of antiplatelet therapy in ANOCA/INOCA without obstructive atherosclerosis is unestablished ([[sources/2024-ESC-Guidelines-EHJ-2024]]).
+- **CMD as cause vs consequence of MINOCA:** Directionality between microvascular dysfunction and myocardial injury in MINOCA remains unresolved without prospective mechanistic data ([[sources/minoca-aha-2019]]).
 
 ## Connections
-- Related to [[concepts/MINOCA]] — MVD is one of six mechanistic causes; distinguished from INOCA by presence of infarction biomarkers
-- Related to [[concepts/Coronary-Vasospasm]] — microvascular spasm (subtype of MVD) vs epicardial spasm: differentiated by acetylcholine provocation response; microvascular spasm = symptoms + ECG changes but no >90% epicardial constriction
-- Related to [[concepts/Late-Gadolinium-Enhancement]] — CMR LGE/stress perfusion used to identify myocardial scarring and inducible ischemia in microvascular disease workup
-- Related to [[concepts/Immune-Mediated-Myocardial-Inflammation]] — vascular-dominant autoimmune phenotype characterized by impaired flow reserve and minimal scar
+
+- Related to [[entities/Chronic-Coronary-Disease]]: ANOCA/INOCA is a core outpatient CCS phenotype in both 2024 ESC and 2023 AHA/ACC guidelines
+- Related to [[entities/HFpEF]]: CMD affects up to 75% of HFpEF patients; ESC 2024 recommends PET/CMR or ICFT consideration (Class IIa/B)
+- Related to [[concepts/MINOCA]]: CMD is one of six mechanistic causes; distinguished from INOCA by acute infarction biomarkers
+- Related to [[concepts/Coronary-Vasospasm]]: microvascular spasm (<90% constriction) vs epicardial spasm (≥90% constriction) on acetylcholine provocation
+- Related to [[concepts/Late-Gadolinium-Enhancement]]: CMR LGE and stress perfusion distinguish scar from inducible microvascular ischemia
+- Related to [[concepts/Immune-Mediated-Myocardial-Inflammation]]: vascular-dominant autoimmune phenotype with impaired flow reserve and minimal scar
 
 ## Sources
+
+- [[sources/2024-ESC-Guidelines-EHJ-2024]]
 - [[sources/minoca-aha-2019]]
 - [[sources/Immune-Mediated-Myocardial-Circ-2026]]

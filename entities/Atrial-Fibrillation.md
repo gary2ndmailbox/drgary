@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Atrial Fibrillation"
 tags: [cardiac-arrhythmias, acquired-arrhythmias, atrial-fibrillation, anticoagulation, stroke-prevention]
-last_updated: 2026-12-09
+last_updated: 2026-12-19
 aliases: ["AF", "AFib", "Atrial Fibrillation"]
 summary: "Most prevalent sustained arrhythmia; synthesizes ESC 2024 AF-CARE and AHA 2023 four-stage frameworks, stroke prevention (CHA2DS2-VA vs CHA2DS2-VASc), first-line ablation, and risk-factor modification."
 ---
@@ -40,7 +40,7 @@ Atrial fibrillation is the most prevalent sustained cardiac arrhythmia, characte
 - **Staging.** The AHA 2023 four-stage classification (at risk → pre-AF → AF → permanent) has replaced duration-based labels. See [[concepts/AF-Staging]]. ([[sources/AF-AHA-2023]], rating: very high)
 - **Anticoagulation is decided by risk score, not rhythm.** AF pattern, type and burden do not determine the OAC decision. See [[concepts/AF-Burden]] and [[concepts/CHA2DS2-VA]].
 - **Ablation is first-line in paroxysmal AF.** ESC 2024 assigns Class I/A, upgraded from IIa/B in 2020. See [[concepts/Catheter-Ablation-AF]].
-- **Risk-factor modification works.** Weight loss ≥10% carries a Class I recommendation in both guidelines and is the one lifestyle intervention with randomised support for reducing AF burden.
+- **Risk-factor modification works across prevention strata.** Weight loss ≥10% carries a Class I recommendation in both guidelines; a 2026 EHRA meta-analysis of 61 RCTs (153,210 patients) shows lifestyle and risk-factor management (LRFM) across the HEAD2-TOES domains reduces new-onset AF by 15% (HR 0.85), non-ablation AF recurrence by 16% (HR 0.84), and post-ablation recurrence by 34% beyond ablation alone (HR 0.66). ([[sources/AF-Lifestyle-EHRA-Europace-2026]], rating: high)
 - **Two live controversies** frame the field: whether LAAO can replace indefinite anticoagulation, and whether AF or atrial cardiomyopathy should be the primary target. Both are under Contradictions.
 
 ## Details
@@ -81,6 +81,11 @@ Atrial fibrillation is the most prevalent sustained cardiac arrhythmia, characte
 
 (Table compiled from [[sources/obesity-cv-aha-2021]], rating: very high; [[sources/sdb-arrhythmia-aha-2022]], rating: very high; [[sources/osa-af-jama-2018]], rating: high; [[sources/masld-nejm-2025]], rating: high; [[sources/HT-AHA-2025]], rating: very high; [[sources/diet-aha-2026]], rating: very high; [[sources/drug-arrhythmia-aha-2020]], rating: very high)
 
+- **Pooled RCT evidence across HEAD2-TOES domains (EHRA 2026 meta-analysis).** Across 61 RCTs (153,210 unique patients; 53 trials and 54 comparisons pooled), LRFM significantly reduced AF in every prevention stratum ([[sources/AF-Lifestyle-EHRA-Europace-2026]], rating: high):
+  - **Primary prevention (21 RCTs, 105,519 total primary-prevention patients):** New-onset AF fell by 15% (HR 0.85, 95% CI 0.77–0.94; P = 0.002; I² = 27.5%), driven by pharmacological heart failure trials (HR 0.82, 95% CI 0.70–0.96; 12 RCTs) and arterial hypertension trials (HR 0.79, 95% CI 0.68–0.93; I² = 0%; 4 RCTs). Diabetes interventions were neutral overall (HR 0.91, 95% CI 0.58–1.42; 3 RCTs; only finerenone in FIDELIO-DKD was positive individually), CPAP was neutral (SAVE: HR 1.46, 95% CI 0.76–2.81), and lifestyle-only primary prevention remained largely untested (single trial, Look AHEAD: HR 0.99).
+  - **Secondary prevention without ablation (15 RCTs):** AF recurrence fell by 16% (HR 0.84, 95% CI 0.73–0.96; P = 0.013; I² = 59.7%), with lifestyle and comprehensive programs achieving a larger reduction than pharmacotherapy or devices (HR 0.61, 95% CI 0.41–0.91 vs HR 0.92, 95% CI 0.85–1.00; P = 0.006). Significant reductions occurred in diabetes pharmacotherapy (HR 0.80, 95% CI 0.71–0.92; I² = 0%; 4 RCTs), structured exercise (ACTIVE-AF: HR 0.50, 95% CI 0.33–0.77), and alcohol abstinence (Alcohol-AF: HR 0.55, 95% CI 0.36–0.84), whereas upstream RAAS inhibition for multiple risk factors (HR 0.99, 95% CI 0.93–1.05; 3 RCTs) and CPAP (HR 1.08) were neutral, and obesity trials diverged between Abed 2013 (HR 0.50) and LOSE-AF 2026 in older persistent AF (HR 1.04).
+  - **Secondary prevention with catheter ablation (17 RCTs, 18 comparisons):** Adding LRFM reduced post-ablation recurrence by 34% beyond ablation alone (HR 0.66, 95% CI 0.59–0.75; P < 0.001; I² = 0%), favoring LRFM in 17 of 18 comparisons across radiofrequency, cryoballoon, and PFA strategies. Comprehensive LRFM programs (HR 0.65, 95% CI 0.51–0.84; 6 comparisons) and hypertension interventions (HR 0.66, 95% CI 0.52–0.83; 7 RCTs) drove the benefit, which persisted after excluding renal denervation and moxonidine trials (HR 0.69, 95% CI 0.59–0.80; 13 comparisons). Lifestyle/comprehensive (HR 0.66) and pharmacological/device/procedural (HR 0.66) approaches were equally effective (P = 0.91).
+  - **Risk-factor mediation and clinical endpoints:** Weight-targeting RCTs reduced BMI homogeneously (EMD −0.76 kg/m², 95% CI −1.30 to −0.22; I² = 0%) and body weight across 9 trials (EMD −4.26 kg, 95% CI −8.14 to −0.39; I² = 92%), whereas systolic BP changes were too heterogeneous to pool (I² = 98.5%). No smoking-cessation RCTs were eligible, and pooled secondary-prevention data showed no statistically significant reduction in stroke or TIA (HR 0.92, 95% CI 0.70–1.22; 4 RCTs) or AF-related hospitalization (RR 0.79, 95% CI 0.52–1.20; 5 comparisons).
 - **Where the detail lives.** [[entities/Obesity]] and [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]] for adiposity; [[concepts/OSA-Arrhythmogenic-Substrate]] and [[entities/Obstructive-Sleep-Apnea]] for sleep apnoea (including the 31% higher ablation recurrence and the VARIOSA-AF directionality data); [[entities/MASLD]] for metabolic disease; [[entities/Hypertension]] for BP targets; [[concepts/Drug-Induced-Arrhythmia]] for the full drug catalogue.
 - **Screening.** Symptom-based screening for sleep apnoea is unreliable — most AF patients with OSA do not report daytime sleepiness — so sleep study evaluation is reasonable in anyone being considered for rhythm control.
 
@@ -170,6 +175,7 @@ Atrial fibrillation is the most prevalent sustained cardiac arrhythmia, characte
 - **Cancer-specific risk prediction does not exist.** CHA₂DS₂-VASc and HAS-BLED both fail in cancer — the former underestimates stroke and the latter ignores thrombocytopenia and brain metastases — and no validated cancer-specific algorithm has replaced them. ([[sources/Cardio-Oncology-ESC-2022]])
 - **Anticoagulation for perioperative AF is empirical.** The recommendation to start OAC when POAF persists beyond 24–48 h rests on registry data showing a 48% reduction in thromboembolism, not on a randomised trial. ([[sources/periop-aha-2024]], rating: very high)
 - **Atrial cardiomyopathy has no therapy.** It can be diagnosed and it predicts outcomes, but nothing has been shown to reverse it, and the ARCADIA result questions whether treating it without documented AF helps. ([[sources/atrial-cmp-esc-2025]])
+- **LRFM lowers AF recurrence, but hard cardiovascular benefit and several single-domain RCTs remain unproven.** Although the 2026 EHRA meta-analysis demonstrates consistent arrhythmic reductions across primary prevention (HR 0.85), non-ablation secondary prevention (HR 0.84), and peri-ablation care (HR 0.66), pooled secondary-prevention RCTs show no statistically significant reduction in stroke/TIA (HR 0.92) or AF-related hospitalization (RR 0.79), CPAP RCTs remain neutral across all strata (HR 1.00–1.46) despite observational benefit, weight-loss RCTs diverge between younger/mixed cohorts (Abed 2013, ARREST-AF) and older persistent AF (LOSE-AF 2026), tobacco cessation lacks AF RCTs, and non-ablation secondary trials display small-study funnel-plot asymmetry (Egger's P = 0.025). ([[sources/AF-Lifestyle-EHRA-Europace-2026]], rating: high)
 
 ## Connections
 
@@ -223,6 +229,7 @@ Atrial fibrillation is the most prevalent sustained cardiac arrhythmia, characte
 - [[sources/gene-therapy-arrhythmia-2025]]
 
 **Epidemiology and risk factors**
+- [[sources/AF-Lifestyle-EHRA-Europace-2026]]
 - [[sources/obesity-cv-aha-2021]]
 - [[sources/sdb-arrhythmia-aha-2022]]
 - [[sources/osa-af-jama-2018]]

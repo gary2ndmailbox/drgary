@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Dyslipidemia Management"
 tags: [dyslipidemia, ldl-c, statin, ezetimibe, PCSK9-inhibitors, bempedoic-acid, inclisiran, secondary-prevention, statin-intolerance]
-last_updated: 2026-10-25
+last_updated: 2026-12-19
 aliases: ["Lipid Lowering", "Statin Therapy", "LDL Management"]
 summary: "Dyslipidemia management is the stepwise pharmacotherapy stack used to get a patient from baseline to an LDL-C goal: a statin first, ezetimibe second, then a PCSK9-directed agent, with bempedoic acid and..."
 ---
@@ -75,6 +75,15 @@ Three points belong on this page; the trials do not.
 - **Inclisiran's outcome evidence is weaker.** ORION-4 (n=15,000) reported HR 0.84 at P=0.01, which did not meet its own pre-specified P<0.005 threshold — directionally favourable but statistically neutral by the trial's own criterion, against FOURIER's P<0.001. The lower achieved LDL-C reduction (~50% vs ~60%) is the most likely explanation; the guideline ranking gap (COR 2b vs 2a) follows from it ([[sources/inclisiran-orion-nejm-2020]], rating: high).
 - Full trial data, subgroup analyses, genotype-specific dosing in HoFH and the anti-inflammatory mechanism controversy are on [[concepts/PCSK9-Inhibitors]]; the siRNA pharmacology is on [[entities/Inclisiran]].
 
+### Primary Prevention Thresholds, Screening, and Life-Course Integration (2026 ACC/AHA)
+The 2026 ACC/AHA Primary Prevention Guideline harmonizes lipid screening, PREVENT-ASCVD statin initiation thresholds, and subclinical atherosclerosis escalation with the 2026 Dyslipidemia Guideline ([[sources/2026-ACC-AHA-Circ-2026]], rating: very high; [[sources/lipid-aha-2026]], rating: very high):
+
+- **CKM-staged lipid screening and universal Lp(a):** Nonfasting or fasting lipid panels are recommended every 5 years in CKM stage 0, every 2-3 years in stage 1, and at least annually in stages 2-4 (fasting panel if triglycerides >=400 mg/dL, family history of dyslipidemia/premature ASCVD, or known triglyceride disorder). Universal pediatric lipid screening is recommended at ages 9-11 years (or age 2 years with family history of FH/premature ASCVD, COR 1 B-NR). Lp(a) should be measured at least once in all adults, and family history of ASCVD warrants Lp(a) measurement plus metabolic surveillance at least every 3 years (COR 1 B-NR) ([[sources/2026-ACC-AHA-Circ-2026]]).
+- **PREVENT-ASCVD initiation thresholds (adults 30-79 y, LDL-C 70-189 mg/dL):** Initiate statin therapy in high (>=10%) and intermediate (5% to <10%) 10-year risk; consider statin therapy in borderline (3% to <5%) risk guided by risk enhancers (COR 2a) and selective CAC scanning (COR 1 A), targeting dual goals of appropriate percent LDL-C reduction and absolute LDL-C targets. Lipid-lowering therapy may also be considered in low (<3%) 10-year risk when LDL-C is 160-189 mg/dL or 30-year PREVENT-ASCVD risk is >=10% (ages 30-59 y) ([[sources/2026-ACC-AHA-Circ-2026]]).
+- **Guardrail against delaying therapy (COR 3: Harm, B-NR):** Low PREVENT-ASCVD risk estimates must not delay or withhold lipid-lowering pharmacotherapy in adults with CAC or persistent severe atherogenic lipid elevations (LDL-C >=190 mg/dL, non-HDL-C >220 mg/dL, ApoB >140 mg/dL) ([[sources/2026-ACC-AHA-Circ-2026]]).
+- **Diabetes and severe hypercholesterolemia/FH intensification:** Adults aged 40-75 years with diabetes warrant moderate-intensity statins (high-intensity statin and LDL-C <70 mg/dL if multiple risk factors or PREVENT-ASCVD >=10%), and adults with LDL-C >=190 mg/dL or FH warrant maximally tolerated statin therapy. In both groups, CAC scoring may guide intensification or adjunctive nonstatin therapy such as PCSK9 inhibitors when CAC >100 (and especially >300) (COR 2b, B-NR) ([[sources/2026-ACC-AHA-Circ-2026]]).
+- **Older adults (>75 y), frailty, and deprescribing:** Initiating or continuing preventive pharmacotherapy may be reasonable in older adults with frailty (COR 2b, B-NR; supported by >700,000-patient VA cohort showing lower mortality and MACE with statins independent of frailty), and CAC scoring may clarify uncertain initiation >75 years (COR 2b, C-LD). Conversely, withholding or not intensifying pharmacotherapy is reasonable in significant multimorbidity when competing risks or limited time to benefit (~2.5 y for statins in ages 50-74 y) outweigh benefit (COR 2a, B-NR), and deprescribing is reasonable when aligned with patient priorities or <1-year life expectancy (COR 2a, B-R; no 60-day mortality difference in randomized discontinuation trial) ([[sources/2026-ACC-AHA-Circ-2026]]).
+
 ### Secondary Prevention — Chronic Coronary Disease
 
 - **High-intensity statin, COR 1/A**, aiming ≥50% LDL-C reduction. Monitor lipids at 4–12 weeks after initiation or dose change, then every 3–12 months ([[sources/CCS-AHA-2023]], rating: very high).
@@ -96,7 +105,7 @@ Three points belong on this page; the trials do not.
 ### Special Populations
 
 - **CKD stage 3+:** statin ± ezetimibe ± PCSK9 mAb for ASCVD (COR 1 for ASCVD with CKD ≥3). Statins are **not** beneficial in dialysis — two large RCTs were negative ([[sources/lipid-aha-2026]], rating: very high).
-- **HIV, age 40–75 on stable ART:** pitavastatin COR 1 on the basis of REPRIEVE (35% MACE reduction); pitavastatin is preferred because its minimal CYP3A4 metabolism limits interactions with antiretrovirals. ESC 2025 extends this to all people with HIV aged ≥40 in primary prevention, **irrespective of estimated cardiovascular risk and LDL-C** (COR I B) — a rare case where a risk calculator is explicitly bypassed ([[sources/lipid-esc-2025]], rating: very high).
+- **HIV, age 40–75 on stable ART:** statin therapy (pitavastatin preferred for minimal CYP3A4 antiretroviral interactions) is COR 1 (B-R) in the 2026 ACC/AHA Primary Prevention and Dyslipidemia guidelines on the basis of REPRIEVE (35% MACE reduction in n=7,769) ([[sources/2026-ACC-AHA-Circ-2026]], rating: very high; [[sources/lipid-aha-2026]]). ESC 2025 extends this to all people with HIV aged ≥40 in primary prevention, **irrespective of estimated cardiovascular risk and LDL-C** (COR I B) — a rare case where a risk calculator is explicitly bypassed ([[sources/lipid-esc-2025]], rating: very high).
 - **Cancer and cardio-oncology:** statins should be considered in patients at high or very high risk of chemotherapy-related cardiotoxicity to reduce anthracycline-induced dysfunction (ESC 2025, COR IIa B; STOP-CA, atorvastatin 40 mg, 22% vs 9% LVEF decline). Cancer survivors with life expectancy ≥2 years are treated as if they had no cancer history; statins continue in active cancer unless there is a drug interaction or life expectancy <1 year ([[sources/lipid-esc-2025]]).
 - **Pregnancy:** the FDA removed statin use in pregnancy as a contraindication in 2024 and ACC/AHA 2026 reflects this, while ESC 2025 does not address it; statins should be avoided during lactation. For triglycerides ≥500 mg/dL, fibrates after the first trimester or high-dose omega-3 ethyl esters are reasonable (COR 2a) ([[sources/lipid-aha-2026]]).
 
@@ -137,7 +146,7 @@ Serious adverse events were identical, and the excess sits in non-serious catego
 - **The early-combination question at ACS is answered differently by two guidelines published a year apart.** ESC 2025 gives statin plus ezetimibe at the index admission COR IIa B; ACC/AHA 2025 gives concurrent ezetimibe Class IIb/B-R. Neither is based on a trial of the timing strategy itself — IMPROVE-IT added ezetimibe at a median of 5 days post-ACS, which supports early use but does not compare early against delayed ([[sources/lipid-esc-2025]], [[sources/ACS-AHA-2025]]).
 - **ACC/AHA 2026's secondary prevention wording has an unresolved ambiguity.** For patients who are not very high risk, the recommendation sets a goal of LDL-C <70 mg/dL and then adds "add ezetimibe/PCSK9 mAb/bempedoic acid to reach <55 mg/dL (COR 2a)". Whether <55 is intended as a goal for all secondary prevention once escalation is under way, or only as a permissive floor for those who tolerate further intensification, is not stated. Clinical practice has read it the second way; the text supports the first ([[sources/lipid-aha-2026]]).
 - **STAREE establishes nonfatal benefit at ≥70 but not the outcome patients are usually asking about.** Major cardiovascular events fall by 30%, yet disability-free survival, dementia and all-cause death are unchanged and cardiovascular death is numerically identical. The trial was double-blind, so the revascularisation endpoint cannot be dismissed as allocation-aware behaviour — but it remains a procedure-sensitive endpoint. What to tell a 74-year-old weighing roughly one event prevented per 217 patient-years against a four-fold hepatobiliary adverse-event excess is a shared-decision question the trial does not answer ([[sources/lipid-staree-nejm-2026]]).
-- **Age boundary mismatch:** ACC/AHA guidance addresses "age >75" while STAREE enrolled from ≥70, and none of the trial's endpoints map onto the existing individualised "can be considered" position. The ≥70–74 group, which generated a large share of the trial's events, has no guideline position of its own ([[sources/lipid-aha-2026]], [[sources/lipid-staree-nejm-2026]]).
+- **Age boundary mismatch and older-adult deprescribing gap:** ACC/AHA guidance addresses "age >75" while STAREE enrolled from >=70, and none of the trial's endpoints map onto the existing individualized "can be considered" position. The 2026 ACC/AHA Primary Prevention Guideline notes no proven mortality benefit for primary-prevention statins at age >=75 years and flags long-term statin deprescribing in multimorbid older adults without CVD as an open evidence gap ([[sources/2026-ACC-AHA-Circ-2026]], [[sources/lipid-aha-2026]], [[sources/lipid-staree-nejm-2026]]).
 
 ## Connections
 
@@ -152,6 +161,7 @@ Serious adverse events were identical, and the excess sits in non-serious catego
 
 ## Sources
 
+- [[sources/2026-ACC-AHA-Circ-2026]]
 - [[sources/lipid-aha-2026]]
 - [[sources/lipid-esc-2025]]
 - [[sources/CCS-AHA-2023]]

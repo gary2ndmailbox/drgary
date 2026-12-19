@@ -1,0 +1,89 @@
+---
+dg-publish: true
+title: "NSTE-ACS Management"
+tags: [acute-coronary-syndrome, nstemi, unstable-angina, nste-acs, antiplatelet-therapy, invasive-strategy, guidelines]
+last_updated: 2026-12-19
+aliases: ["NSTEMI Management", "Unstable Angina Management", "Non-ST-Elevation Acute Coronary Syndrome"]
+summary: "Dedicated NSTE-ACS (NSTEMI and unstable angina) pathway: hs-cTn 0/1h and 0/2h rule-in/rule-out, GRACE 2.0 and TIMACS invasive timing, ACCOAST pretreatment harm, ISAR-REACT 5, fondaparinux/enoxaparin, SENIOR-RITA elderly care, and secondary MI."
+---
+
+# NSTE-ACS Management
+
+## Introduction
+
+Non-ST-elevation acute coronary syndrome (NSTE-ACS) comprises NSTEMI (myocardial injury from subendocardial ischemia without persistent ST elevation) and unstable angina (rest or crescendo ischemia with normal serial hs-cTn). ([[sources/ACS-AHA-2025]], rating: very high; [[sources/2023-ESC-Guidelines-EHJ-2023]], rating: very high) Unlike [[concepts/STEMI-Management]], fibrinolysis is contraindicated (Class III: Harm), routine P2Y12 pretreatment before early angiography causes excess bleeding without ischemic gain, and invasive timing is stratified by clinical instability and the GRACE 2.0 score rather than emergency door-to-balloon clocks. Care integrates rapid hs-cTn pathways, bleeding-calibrated antithrombotics, selective complete revascularization or CABG, frailty-guided decisions in older adults, and trigger-directed management of secondary MI. ([[sources/Pharmacologic-Management-Myocardial-JACC-2026]], rating: very high)
+
+## Guideline Recommendations Summary
+
+| NSTE-ACS Domain | ACC/AHA 2025 (+ ACC 2026 Statement) | ESC 2023 ACS Guidelines |
+|---|---|---|
+| **hs-cTn rule-in/out & CDPs** | hs-cTn at 0 & 1–2 h (sex-specific 99th percentiles, **Class I**); structured CDPs (HEART, EDACS) achieve NPV >99.5%; intermediate-risk CCTA **Class I/A** ([[sources/2021-AHA-ACC-Circ-2021]]) | **0 h/1 h or 0 h/2 h** hs-cTn with uniform assay cutoffs (**Class I/B**); observe zone gets 3 h hs-cTn + echo (**Class I/B**); routine early CCTA in suspected ACS **Class III/B** |
+| **Very high-risk (<2 h)** | Immediate invasive (<2 h) for refractory angina or hemodynamic/electrical instability (**Class I/C-LD**) | Immediate invasive strategy (**Class I/C**: shock/instability, refractory angina, acute ischemic HF, life-threatening arrhythmia, mechanical complication, intermittent STE) |
+| **High/intermediate-risk** | Routine inpatient invasive strategy (**Class I/A**; 18% RRR death/MI); low-risk selective invasive + noninvasive testing (**Class I/A**) | Inpatient invasive (**Class I/A**); **early <24 h downgraded to Class IIa/A** (confirmed NSTEMI, dynamic ST/T, transient STE, **GRACE >140**); low-risk selective (**Class I/A**) |
+| **Comatose OHCA (no STE)** | Immediate angiography **Class III: No Benefit/A** (6 RCTs) | Immediate angiography **Class III/A** (COACT, TOMAHAWK); prevent fever >37.7°C (**Class I/B**) |
+| **P2Y12 pretreatment & agent** | Aspirin (**Class I/A**) + ticagrelor or prasugrel co-equal (**Class I/B-R**); **not routinely pretreated in NSTEMI** (upstream only if delay >24 h, **IIb**) | **Routine pretreatment (<24 h invasive) Class III/A** (`ACCOAST`); **prasugrel > ticagrelor in PCI Class IIa/B** (`ISAR-REACT 5`); delayed >24 h pretreatment **IIb/C** |
+| **Acute anticoagulation** | UFH default (**Class I**); enoxaparin acceptable (**Class IIb**; avoid crossover to UFH **Class III: Harm**); never fondaparinux alone for PCI (**Class III: Harm**) | UFH (**Class I/C**) or enoxaparin (**IIa/B**) if early <24 h angio; **fondaparinux 2.5 mg SC Class I/B** if delayed >24 h or medical (**must add full-dose UFH bolus at PCI**) |
+| **Multivessel CAD & CABG** | Complete revasc (**Class I/B-R**; FIRE, BIOVASC); CABG preferred for complex LM/LAD or diabetic multivessel LAD; CS culprit-only (**Class III: Harm**) | Complete revasc preferably index (**Class IIa/C**); physiology **IIb/B**; CS IRA-only (**Class I/B**); resume DAPT ≥12 mo post-CABG (**Class I/C**) |
+| **Older adults, cancer & secondary MI** | Frailty/comorbidity SDM (`SENIOR-RITA`); **secondary MI**: CCD GDMT, **no routine DAPT**; liberal transfusion NOT beneficial in secondary MI (`MINT`) | Same strategies adapted to frailty (Rockwood/Charlson, **Class I/B**); active cancer invasive if survival ≥6 mo (**Class I/B**); platelet cutoffs <10k/<30k/<50k (**Class III/C**) |
+
+## Detailed Discussion
+
+### Diagnostic Rule-In/Rule-Out and Chest Pain Pathways
+- **hs-cTn algorithms:** ESC 0 h/1 h (preferred) and 0 h/2 h algorithms achieve **NPV ≥99%–99.5%** (~60%–65% ruled out) and PPV ~70%–75% for rule-in, cutting unnecessary testing by 21%–43% (2022 ACC ECDP also endorses High-STEACS 0/3 h and U.S. LoQ 0-h rule-out if symptoms ≥3 h and nonischemic ECG). Observe-zone patients (~25%–30%) carry mortality rivaling rule-in patients and require 3-h repeat hs-cTn, echocardiography, and GRACE scoring. ([[sources/2022-ACC-Expert-JACC-2022]], rating: very high; [[sources/2023-ESC-Guidelines-EHJ-2023]])
+- **Imaging after MI rule-out *[Post-2025 RCT update]*:** Whereas AHA 2021 gives CCTA Class I/A for intermediate-risk acute chest pain without known CAD, ESC 2023 grades routine early CCTA as Class III/B (RAPID-CTCA/BEACON) and selective CCTA in uncertain/non-elevated hs-cTn as Class IIa/A. **TARGET-CTCA** (n=3,170 intermediate-troponin rule-out patients) found routine outpatient CTCA did not reduce 3-year MI or cardiac death (7.1% vs 7.3%; HR 0.95, 95% CI 0.73–1.23, P=0.71) despite detecting obstructive CAD in 22.6%. See [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]]. ([[sources/TARGET-CTCA-NEJM-2026]], rating: high)
+- **Non-obstructive differentials:** Exclude MINOCA (1%–14% of ACS; early CMR ESC Class I/B) and SCAD (conservative-first therapy); see [[concepts/MINOCA]] and [[concepts/Spontaneous-Coronary-Artery-Dissection]].
+
+### Risk Stratification and Invasive Strategy Timing
+- **GRACE 2.0 and TIMACS:** GRACE 2.0 outperforms physician judgment for death/MI and anchors invasive timing. In **TIMACS** (n=3,031 NSTE-ACS; median angiography **14 h vs 50 h**), early vs delayed angiography was neutral for the 6-month primary composite of death/MI/stroke (**9.6% vs 11.3%**; HR 0.85, 95% CI 0.68–1.06, P=0.15) but cut the secondary composite of death/MI/refractory ischemia (**9.5% vs 12.9%**; HR 0.72, 95% CI 0.58–0.89, P=0.003) driven by less refractory ischemia (1.0% vs 3.3%, P<0.001), with no bleeding excess (3.1% vs 3.5%). Crucially, a prespecified interaction (**P interaction = 0.01**) showed marked primary-outcome benefit in **GRACE >140 (n=961: 13.9% vs 21.0%; HR 0.65, 95% CI 0.48–0.89, P=0.006)** versus no benefit in **GRACE ≤140 (7.6% vs 6.7%; HR 1.12, P=0.48)**. ([[sources/Early-Versus-Delayed-NEJM-2009]], rating: very high)
+- **Guideline synthesis:** Immediate angiography (<2 h) is mandatory for very high-risk instability; routine inpatient invasive management is Class I/A for intermediate/high-risk NSTE-ACS (18% RRR death/MI vs selective), while early <24 h timing was downgraded to **ESC Class IIa/A** after a 17-RCT meta-analysis (>10,000 patients) confirmed lower recurrent ischemia and shorter stay without mortality reduction. Comatose OHCA survivors without ST elevation should **not** undergo immediate angiography (Class III/A). ([[sources/2023-ESC-Guidelines-EHJ-2023]]; [[sources/ACS-AHA-2025]])
+
+### NSTE-ACS Antithrombotics
+- **Why routine P2Y12 pretreatment is contraindicated in early invasive NSTE-ACS (`ACCOAST`):** In **ACCOAST** (n=4,033 troponin-positive NSTE-ACS; median load-to-angio 4.3 h; 68.7% PCI, 6.2% CABG, 25.1% medical), prasugrel 30 mg pretreatment + 30 mg at PCI vs placebo + 60 mg at PCI yielded zero ischemic gain at day 7 (**10.0% vs 9.8%**; HR 1.02, 95% CI 0.84–1.25, P=0.81) or day 30 (**10.8% vs 10.8%**; HR 0.997, P=0.98) while nearly doubling **TIMI major bleeding** at day 7 (**2.6% vs 1.4%**; HR 1.90, 95% CI 1.19–3.02, P=0.006, **NNH 83**) and quintupling non-CABG life-threatening bleeding (0.8% vs 0.2%; HR 5.56, P=0.002), prompting early trial termination. ([[sources/Pretreatment-Prasugrel-Non-NEJM-2013]], rating: very high)
+- **Prasugrel vs ticagrelor (`ISAR-REACT 5` vs 2026 updates):** In **ISAR-REACT 5** (n=4,018; 46.2% NSTEMI, 12.7% UA), a strategy of deferred-until-angiography prasugrel (60 mg → 10 mg; 5 mg if ≥75 y or <60 kg) beat routine-pretreatment ticagrelor (180 mg → 90 mg BID) on 1-year death/MI/stroke (**6.9% vs 9.3%**; HR 1.36 for ticagrelor, 95% CI 1.09–1.70, P=0.006, **NNT 42**, driven by MI 3.0% vs 4.8%) with similar BARC 3–5 bleeding (**4.8% vs 5.4%**; HR 1.12, P=0.46) and lower 1-year discontinuation (12.5% vs 15.2%, P=0.03), driving ESC's **Class IIa/B** prasugrel preference. ACC 2025/2026 treat prasugrel and ticagrelor as co-equal after neutral 2026 NEJM cluster RCT and TUXEDO-2 trials; prefer clopidogrel for older adults (≥75 y), HBR, or concomitant OAC. Full DAPT/OAC rules: [[concepts/DAPT-Strategies]]. ([[sources/Ticagrelor-Prasugrel-Acute-NEJM-2019]], rating: very high; [[sources/Pharmacologic-Management-Myocardial-JACC-2026]])
+- **Parenteral anticoagulation:** Use UFH (70–100 U/kg) or enoxaparin (if prior SC dose <8 h, no extra IV dose; 8–12 h, 0.3 mg/kg IV; **never cross over to UFH**, Class III: Harm) for early angiography. For delayed angiography (>24 h) or conservative care, **fondaparinux 2.5 mg SC daily** is ESC Class I/B (OASIS-5: less bleeding than enoxaparin; avoid if CrCl <20 mL/min) but **requires a full-dose UFH bolus (85 U/kg) at PCI** to prevent catheter thrombosis. ([[sources/2023-ESC-Guidelines-EHJ-2023]]; [[sources/Pharmacologic-Management-Myocardial-JACC-2026]])
+
+### Multivessel Revascularization and CABG Selection
+Complete revascularization is ACC Class I/B-R and ESC Class IIa/C in hemodynamically stable NSTE-ACS with multivessel CAD (supported by **FIRE** in older adults ≥75 y and **BIOVASC**; physiology-guided non-IRA PCI is ESC Class IIb/B). Prefer **CABG** for complex left main or multivessel LAD disease, especially with diabetes; discontinue P2Y12 inhibitors per surgical washout and resume DAPT post-CABG for ≥12 months (Class I/C). In NSTEMI complicated by cardiogenic shock (38% of `CULPRIT-SHOCK`), perform culprit-only PCI (Class III: Harm for immediate non-culprit PCI). See [[concepts/Complete-Revascularization]]. ([[sources/ACS-AHA-2025]]; [[sources/PCI-Strategies-Acute-NEJM-2017]], rating: very high)
+
+### Special NSTE-ACS Populations
+- **Older and frail adults (`SENIOR-RITA`):** *[Post-guideline RCT update]* In **SENIOR-RITA** (n=1,518 NSTEMI aged ≥75 y, mean 82 y, 32% frail, median 4.1 y), routine invasive vs conservative strategy was **neutral** for CV death or nonfatal MI (**25.6% vs 26.3%**; HR 0.94, P=0.53), reducing nonfatal MI (HR 0.75) and repeat revascularization (3.9% vs 13.7%) without survival gain (1-y advantage eroded by 5 y). Guide decisions via Rockwood frailty, Charlson comorbidity, and shared decision-making; see [[concepts/NSTEMI-Elderly-Invasive-Strategy]]. ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
+- **Secondary MI (formerly Type 2 MI):** Carries higher mortality than primary MI due to age and comorbidities. Treat the underlying supply-demand precipitant, assess CAD and LV function, and apply CCD GDMT — **avoid routine DAPT** without PCI, and **avoid routine liberal transfusion** (`MINT` Type 2 MI RR 1.05, 95% CI 0.85–1.29). ([[sources/Restrictive-Liberal-Transfusion-NEJM-2023]], rating: very high; [[sources/Pharmacologic-Management-Myocardial-JACC-2026]])
+- **Active cancer and CKD:** In cancer (~3% of ACS), pursue invasive care if expected survival ≥6 mo (ESC Class I/B), prefer clopidogrel, and withhold aspirin <10k/μL, clopidogrel <30k/μL, or potent P2Y12 <50k/μL (Class III/C). In CKD (>30% of ACS), adjust antithrombotic doses, minimize low-/iso-osmolar contrast (Class I/A), and consider IV hydration if eGFR <30 mL/min/1.73 m². For shared post-discharge secondary prevention, see [[entities/Acute-Coronary-Syndrome]].
+
+## Other Subtopics & Lower-Level Evidence
+
+- **Hidden OMI inside NSTEMI:** **25%–34% of patients managed as NSTEMI have TIMI-0/1 occlusion** at angiography and carry nearly double the mortality of NSTEMI with open vessels, yet are excluded from emergency STEMI activation. Scrutinize NSTEMI ECGs for posterior STD V1–V4, hyperacute T waves (`HATW` score ≥0.7), de Winter pattern, and subtle STE with reciprocal depression. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high; [[sources/hatw-jacc-advances-2025]], rating: very high)
+- **Hong Kong Hospital Authority (2024) NSTE-ACS Protocol:** Aspirin 160–320 mg load → 80–100 mg daily; clopidogrel 300–600 mg or ticagrelor 180 mg; enoxaparin 1 mg/kg SC q12h or weight-banded nadroparin during inpatient stabilization. ([[sources/Handbook-HA-2024]], rating: high)
+
+## Knowledge Gaps
+
+- **Optimal angiography timing in NSTEMI:** Early (<24 h) angiography reduced events only in GRACE >140 in `TIMACS` (and meta-analyses show no mortality benefit), driving ESC's Class I → IIa downgrade; optimal timing in intermediate-risk NSTEMI remains unsettled. ([[sources/Early-Versus-Delayed-NEJM-2009]]; [[sources/2023-ESC-Guidelines-EHJ-2023]])
+- **P2Y12 pretreatment when angiography is delayed >24 h:** `ACCOAST` tested a median 4.3-h delay; whether upstream clopidogrel or ticagrelor helps when transfer/angiography exceeds 24–48 h lacks definitive RCT evidence. ([[sources/Pretreatment-Prasugrel-Non-NEJM-2013]])
+- **Elderly NSTEMI contradiction (`SENIOR-RITA` vs `After Eighty`):** Longer follow-up (4.1 y vs 18 mo), modern GDMT, and a 50% non-revascularization rate in the invasive arm produced neutral primary outcomes in `SENIOR-RITA`, leaving no universal invasive rule for ≥75 y patients. ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]])
+- **Beta-blockers in NSTE-ACS & secondary MI RCTs:** Contemporary post-MI beta-blocker trials enrolled predominantly revascularized STEMI/preserved-LVEF cohorts, leaving NSTE-ACS-specific efficacy and dedicated randomized therapy trials in secondary (Type 2) MI unresolved. ([[sources/Pharmacologic-Management-Myocardial-JACC-2026]])
+
+## Related Topics & Sources
+
+### Related Topics
+- Part of [[entities/Acute-Coronary-Syndrome]] — shared triage, 5th Universal Definition, and post-discharge secondary prevention
+- Sister pathway: [[concepts/STEMI-Management]] — acute ST-elevation reperfusion pathway
+- **Diagnostics & mimics:** [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]] · [[concepts/MINOCA]] · [[concepts/Spontaneous-Coronary-Artery-Dissection]] · [[concepts/ST-T-Changes]] · [[concepts/Wellens-Syndrome]]
+- **Antithrombotics & revascularization:** [[concepts/DAPT-Strategies]] · [[concepts/Complete-Revascularization]] · [[concepts/NSTEMI-Elderly-Invasive-Strategy]] · [[concepts/Cardiogenic-Shock]]
+- **Secondary prevention & comorbidities:** [[entities/Chronic-Coronary-Disease]] · [[concepts/Beta-Blocker-Post-MI]] · [[concepts/Dyslipidemia-Management]] · [[entities/Frailty-in-Cardiovascular-Disease]] · [[concepts/Chronic-Kidney-Disease]] · [[concepts/Cardio-Oncology]]
+
+### Sources
+- [[sources/ACS-AHA-2025]]
+- [[sources/2023-ESC-Guidelines-EHJ-2023]]
+- [[sources/Pharmacologic-Management-Myocardial-JACC-2026]]
+- [[sources/2021-AHA-ACC-Circ-2021]]
+- [[sources/2022-ACC-Expert-JACC-2022]]
+- [[sources/Early-Versus-Delayed-NEJM-2009]]
+- [[sources/Pretreatment-Prasugrel-Non-NEJM-2013]]
+- [[sources/Ticagrelor-Prasugrel-Acute-NEJM-2019]]
+- [[sources/Restrictive-Liberal-Transfusion-NEJM-2023]]
+- [[sources/PCI-Elderly-SENIORRITA-NEJM-2024]]
+- [[sources/PCI-Strategies-Acute-NEJM-2017]]
+- [[sources/TARGET-CTCA-NEJM-2026]]
+- [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]]
+- [[sources/hatw-jacc-advances-2025]]
+- [[sources/Handbook-HA-2024]]

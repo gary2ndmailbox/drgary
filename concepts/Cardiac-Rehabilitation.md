@@ -201,7 +201,7 @@ The gap between the randomised and observational columns is the central interpre
 
 ## Connections
 
-- **Secondary prevention after an event:** [[concepts/ACS-Management]] · [[entities/Acute-Coronary-Syndrome]] — referral before discharge is Class I/A, and home-based CR is equivalent for eligible low-risk patients
+- **Secondary prevention after an event:** [[entities/Acute-Coronary-Syndrome]] — referral before discharge is Class I/A, and home-based CR is equivalent for eligible low-risk patients
 - **Heart failure:** [[entities/Heart-Failure]] · [[concepts/HFpEF-Management]] · [[concepts/Decompensated-HF-Management]] — where the outcome evidence and the delivery-mode controversy are strongest
 - **Exercise physiology and testing:** [[concepts/Cardiopulmonary-Exercise-Testing]] · [[concepts/VO2max]] · [[concepts/HCM-Exercise]] — the FITT framework and threshold-based prescription applied outside secondary prevention
 - **Risk factors and lifestyle:** [[concepts/Dyslipidemia]] · [[concepts/Heart-Healthy-Dietary-Patterns]] · [[concepts/Obesity-Paradox]] — CR targets are the secondary-prevention guideline targets

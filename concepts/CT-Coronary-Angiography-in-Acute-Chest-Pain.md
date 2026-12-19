@@ -2,7 +2,7 @@
 dg-publish: true
 title: "CT Coronary Angiography in Acute Chest Pain"
 tags: [acute-coronary-syndrome, CT-coronary-angiography, chest-pain, troponin, intermediate-risk, preventive-therapy]
-last_updated: 2026-11-16
+last_updated: 2026-12-19
 ---
 
 # CT Coronary Angiography in Acute Chest Pain
@@ -46,11 +46,24 @@ CT coronary angiography (CTCA) in acute chest pain is the use of a noninvasive c
 - By HEART score, CTCA appeared to favour low-risk participants (HR 0.58, 95% CI 0.35–0.98) and not intermediate- or high-risk participants (HR 1.11, 0.81–1.50). The trial was not designed or powered for this interaction, and it was not adjusted for multiplicity, so the finding is hypothesis-generating.
 - The apparent paradox — benefit in the group with lower risk-score burden — may reflect the fact that high-risk patients were already receiving more intensive care, leaving less room for CTCA to change management.
 
-### Guideline Context
+### Guideline Context and Operational Triage
 
-- The 2021 AHA/ACC chest pain guideline gives CTCA a Class 1A recommendation in intermediate-risk acute chest pain to rule out obstructive coronary disease; the 2023 ESC ACS guideline gives CTCA or noninvasive stress imaging a IIa/A recommendation in patients without elevated troponin. ([[sources/TARGET-CTCA-NEJM-2026]], rating: high)
-- TARGET-CTCA does not invalidate those recommendations for diagnosis and triage, but it removes the assumption that routine CTCA in this pathway reduces hard cardiac events.
-- The ongoing FAST-CCTA trial is testing CTCA in emergency-department patients with HEART score >3 and may clarify whether a higher-risk score-defined population benefits.
+Both the 2021 AHA/ACC Chest Pain Guideline ([[sources/2021-AHA-ACC-Circ-2021]], rating: very high) and the 2022 ACC Emergency Department Acute Chest Pain Expert Consensus Decision Pathway ([[sources/2022-ACC-Expert-JACC-2022]], rating: very high) position CCTA as a core diagnostic tool for intermediate-risk acute chest pain once acute myocardial infarction is excluded, while emphasizing selective use rather than routine testing in low-risk patients (<1% 30-day death or MACE).
+
+| Clinical Scenario (Acute Chest Pain) | Recommendation / Operational Guidance | Class / LOE | Source |
+|---|---|---|---|
+| Low-risk acute chest pain (<1% 30-d MACE) | Discharge home without admission or urgent cardiac testing (including CCTA) | 2a / B-R | [[sources/2021-AHA-ACC-Circ-2021]] |
+| Intermediate-risk, no known CAD (negative/inconclusive ACS workup) | CCTA to exclude atherosclerotic plaque and obstructive CAD (preferred noninvasive test in ED when available) | 1 / A | [[sources/2021-AHA-ACC-Circ-2021]], [[sources/2022-ACC-Expert-JACC-2022]] |
+| Intermediate-risk, prior mildly abnormal stress test (≤1 y) | CCTA is reasonable to diagnose obstructive CAD | 2a / C-LD | [[sources/2021-AHA-ACC-Circ-2021]] |
+| Intermediate-risk, inconclusive prior stress test | CCTA can be useful to exclude plaque and obstructive CAD (stress imaging if CCTA is inconclusive) | 2a / C-EO | [[sources/2021-AHA-ACC-Circ-2021]] |
+| Intermediate-risk, 40%–90% proximal/mid stenosis on CCTA | FFR-CT can be useful to assess vessel-specific ischemia and guide revascularization (discharge if FFR-CT >0.8) | 2a / B-NR | [[sources/2021-AHA-ACC-Circ-2021]], [[sources/2022-ACC-Expert-JACC-2022]] |
+| Intermediate-risk, known nonobstructive CAD (<50%) | CCTA can be useful to evaluate plaque progression and new obstructive CAD (stress imaging preferred if extensive plaque) | 2a / B-NR | [[sources/2021-AHA-ACC-Circ-2021]] |
+| Prior CABG without ACS | CCTA is effective to evaluate bypass graft stenosis or occlusion (99% sensitivity and specificity for complete occlusion) | 1 / C-LD | [[sources/2021-AHA-ACC-Circ-2021]] |
+| Standalone noncontrast CAC in acute chest pain | Not recommended without CCTA (cannot assess luminal stenosis, noncalcified plaque, or high-risk plaque) | Consensus against | [[sources/2022-ACC-Expert-JACC-2022]] |
+
+- **Pre-TARGET-CTCA diagnostic rationale and warranty period:** The 2021 AHA/ACC Class 1/A recommendation rested largely on pre-hs-cTn ED triage trials showing faster diagnosis and lower charges (CT-STAT: time to diagnosis 2.9 h vs 6.2 h with stress MPI, P<0.0001; median adjusted ED charges \$2,137 vs \$3,458, P<0.001) and one smaller outcome signal (CATCH: 18-month CAD events HR 0.62, 95% CI 0.40–0.98, P=0.04), whereas PROSPECT (40 months, P=0.29) showed similar MACE vs MPI. A completely normal CCTA (no plaque or stenosis) carries a **2-year warranty period** (vs 1 year for a normal stress test) if symptoms are unchanged. Routine "triple rule out" CT protocols are discouraged in favor of diagnosis-tailored imaging. ([[sources/2021-AHA-ACC-Circ-2021]])
+- **2022 ACC ED disposition and preventive-therapy rules:** In the ~25% of patients entering the hs-cTn observation zone (30-day death/MI 5%–22%), predischarge testing is best performed in an observation unit if serial 3–6 h hs-cTn is unchanged and low-risk discharge criteria (modified HEART ≤3 or EDACS <16 plus recent normal testing or chronic unchanged hs-cTn) are not met. Patients with no CAD or nonobstructive CAD (<50%) on ED CCTA can be discharged safely, whereas obstructive CAD (≥50%) generally warrants admission and invasive angiography (unless borderline stenosis has FFR-CT >0.8). Because roughly half of ED patients with nonobstructive CAD leave without preventive therapy, the 2022 ECDP advises initiating a **statin** from the ED for nonobstructive CAD or CAC ≥100, and considering **aspirin** if bleeding risk is low, with structured PCP communication for incidental CT findings. ([[sources/2022-ACC-Expert-JACC-2022]])
+- **European alignment and post-TARGET-CTCA synthesis:** The 2023 ESC ACS guideline likewise assigns CCTA or noninvasive stress imaging a Class IIa/A recommendation in patients without elevated troponin ([[sources/TARGET-CTCA-NEJM-2026]], rating: high). Notably, the 2022 ACC ECDP itself cautioned that pre-hs-cTn CCTA benefits had limited confirmation in hs-cTn-defined intermediate-risk cohorts ([[sources/2022-ACC-Expert-JACC-2022]]). TARGET-CTCA now confirms that outpatient CCTA in hs-cTn-stratified intermediate-risk patients does not reduce 3-year MI or cardiac death, reframing CCTA in this setting around rapid diagnostic exclusion and triage rather than hard-event reduction. The ongoing FAST-CCTA trial (ED patients with HEART score >3) may clarify whether a higher-risk score-defined cohort benefits. ([[sources/TARGET-CTCA-NEJM-2026]])
 
 ### Relationship to Other CTCA Strategies
 
@@ -60,7 +73,7 @@ CT coronary angiography (CTCA) in acute chest pain is the use of a noninvasive c
 
 ## Contradictions / Open Questions
 
-- **Guideline recommendation versus outcome evidence.** The Class 1A/IIa recommendations for CTCA in intermediate-risk acute chest pain predate TARGET-CTCA and rest on trials of length of stay and discharge. The largest outcome trial now shows no reduction in MI or cardiac death, so the recommendation may need to be re-framed around diagnosis rather than prognosis. ([[sources/TARGET-CTCA-NEJM-2026]], rating: high)
+- **Guideline recommendation versus outcome evidence.** The 2021 AHA/ACC Class 1/A recommendation ([[sources/2021-AHA-ACC-Circ-2021]], rating: very high) and 2022 ACC ECDP preference for ED CCTA ([[sources/2022-ACC-Expert-JACC-2022]], rating: very high) predate TARGET-CTCA and rest primarily on pre-hs-cTn trials of length of stay and discharge efficiency (the 2022 ECDP itself noted limited benefit data in hs-cTn-defined intermediate-risk cohorts). The largest outcome trial now shows no reduction in MI or cardiac death despite higher statin and antiplatelet prescribing, indicating that acute-setting CCTA recommendations should be framed around rapid diagnostic exclusion and triage rather than prognosis. ([[sources/TARGET-CTCA-NEJM-2026]], rating: high)
 - **Why did a test that found disease and changed prescribing not change events?** The population was already on substantial preventive therapy, the event rate was lower than projected, and the absolute difference in statin use was modest. Whether a higher-risk population, a faster time to CTCA or a more intensive post-CTCA care pathway would produce a benefit is unknown.
 - **The HEART-score subgroup points the opposite way from the trial's overall result.** CTCA appeared to help low-risk patients and not high-risk patients, which is the reverse of the intuitive expectation. The interaction is underpowered and may be chance; it cannot be used to select patients.
 - **The confidence interval still permits a clinically important benefit or harm.** The result is compatible with a 27% relative reduction to a 23% relative increase; the trial is a well-powered null, not a proof of no effect.
@@ -70,7 +83,7 @@ CT coronary angiography (CTCA) in acute chest pain is the use of a noninvasive c
 
 ## Connections
 
-- Part of [[concepts/ACS-Management]] — the acute coronary syndrome pathway
+- Part of [[entities/Acute-Coronary-Syndrome]] — the acute coronary syndrome pathway
 - [[concepts/ASCVD-Risk-Assessment]] — troponin-based risk stratification and preventive therapy
 - [[concepts/CCTA-Guided-PCI]] — the procedural-planning use of coronary CT angiography
 - [[concepts/Dyslipidemia-Management]] — statin initiation after coronary disease detection
@@ -79,4 +92,6 @@ CT coronary angiography (CTCA) in acute chest pain is the use of a noninvasive c
 
 ## Sources
 
+- [[sources/2021-AHA-ACC-Circ-2021]]
+- [[sources/2022-ACC-Expert-JACC-2022]]
 - [[sources/TARGET-CTCA-NEJM-2026]]

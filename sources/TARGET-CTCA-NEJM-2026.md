@@ -97,7 +97,7 @@ Acute coronary syndrome, CT coronary angiography, high-sensitivity cardiac tropo
 ## Key Concepts Mentioned
 
 - [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]] — the strategy tested and its evidence base
-- [[concepts/ACS-Management]] — acute coronary syndrome pathways and secondary prevention
+- [[entities/Acute-Coronary-Syndrome]] — acute coronary syndrome pathways and secondary prevention
 - [[concepts/ASCVD-Risk-Assessment]] — risk stratification and preventive therapy thresholds
 - [[concepts/Dyslipidemia-Management]] — statin initiation after coronary disease detection
 
@@ -110,7 +110,7 @@ Acute coronary syndrome, CT coronary angiography, high-sensitivity cardiac tropo
 
 - `wiki/sources/TARGET-CTCA-NEJM-2026.md` — created (this file)
 - `wiki/concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain.md` — created
-- `wiki/concepts/ACS-Management.md` — updated with the post-rule-out imaging evidence
+- `wiki/entities/Acute-Coronary-Syndrome.md` — updated with the post-rule-out imaging evidence
 - `wiki/concepts/ASCVD-Risk-Assessment.md` — updated with the troponin-based risk stratum
 - `wiki/wikiindex.md` — updated
 - `wiki/sourceindex.md` — updated

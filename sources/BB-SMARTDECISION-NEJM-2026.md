@@ -74,7 +74,7 @@ Beta-blockers, myocardial infarction, discontinuation, noninferiority, left vent
 ## Key Concepts Mentioned
 - [[concepts/Beta-Blocker-Post-MI]] — central evidence base: noninferiority of discontinuation vs continuation
 - Noninferiority trial design — methodology: HR upper CI < 1.4; one-sided 97.5% CI equivalence
-- [[concepts/ACS-Management|Secondary Prevention Post-MI]] — background therapy (P2Y12 monotherapy, ezetimibe, LDL targets)
+- [[entities/Acute-Coronary-Syndrome|Secondary Prevention Post-MI]] — background therapy (P2Y12 monotherapy, ezetimibe, LDL targets)
 
 ## Key Entities Mentioned
 - [[entities/Acute-Coronary-Syndrome]] — index event; STEMI/NSTEMI enrollment

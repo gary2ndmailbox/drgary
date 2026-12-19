@@ -2,7 +2,7 @@
 dg-publish: true
 title: "ASCVD Risk Assessment"
 tags: [ASCVD, primary-prevention, risk-stratification, dyslipidemia, guidelines]
-last_updated: 2026-11-01
+last_updated: 2026-12-19
 aliases: ["PREVENT Score", "SCORE2", "ASCVD Risk"]
 summary: "ASCVD (atherosclerotic cardiovascular disease) risk assessment quantifies an individual's probability of experiencing a hard ASCVD event (fatal/nonfatal stroke, nonfatal MI, or CHD death)."
 ---
@@ -24,6 +24,8 @@ ASCVD (atherosclerotic cardiovascular disease) risk assessment quantifies an ind
 - **Race/ethnicity is NOT included** — did not add predictive value in derivation
 - Outputs: 10-year and 30-year estimates for hard ASCVD, heart failure, and total CVD
 - Risk estimates are **40–50% lower** than PCE for the same risk profile; PCE was substantially over-calibrated
+- **Cross-guideline PREVENT suite (2026 ACC/AHA Primary Prevention Guideline):** Use PREVENT-ASCVD for lipid-lowering decisions (COR 1, B-NR), PREVENT-CVD for stage 1 hypertension initiation (>=7.5% triggers prompt pharmacotherapy) and SGLT2i/GLP-1RA initiation in type 2 diabetes (>=7.5%; CKM stage 3 at >=20%), and PREVENT-HF (>=5%) to prompt subclinical heart failure evaluation ([[sources/2026-ACC-AHA-Circ-2026]], rating: very high).
+- **Guardrail against under-treatment (COR 3: Harm, B-NR):** A low PREVENT-ASCVD or PREVENT-CVD estimate must not be used to delay or avoid aggressive lifestyle optimization or pharmacotherapy in adults with CAC, persistent severe atherogenic lipid elevations (LDL-C >=190 mg/dL, non-HDL-C >220 mg/dL, ApoB >140 mg/dL), or >=stage 1 hypertension ([[sources/2026-ACC-AHA-Circ-2026]]).
 
 ### Risk Categories (PREVENT vs PCE Crosswalk)
 | Risk Group | PREVENT-ASCVD (New) | PCE (Old) |
@@ -44,23 +46,24 @@ A structured three-step approach for primary prevention decision-making [[source
 3. **R — Reclassify** with selective use of CAC scoring (and Reassess treatment recommendations)
 
 ### Risk Enhancers (Personalise Step)
-Factors that increase risk beyond PREVENT estimate, especially relevant at borderline risk [[sources/lipid-aha-2026]] (very high):
-- Family history of premature ASCVD (men <55 y, women <65 y)
-- Higher-risk ancestry (South Asian, Filipino)
-- Chronic inflammatory diseases (SLE, RA, advanced psoriasis)
-- Lp(a) ≥125 nmol/L (50 mg/dL) — see [[concepts/Lipoprotein-a]]; the 2021 AHA Lp(a) statement provides a PCE-era formula for adjusting risk: `Updated 10-y risk = PCE risk × 1.11^(Lp(a) nmol/L ÷ 50)` [[sources/lpa-aha-2021]] (very high) — derived before PREVENT, not validated with PREVENT equations
-- hsCRP ≥2 mg/L on >1 occasion; if ≥2 mg/L × 2 without identifiable cause → high-intensity statin useful even at borderline risk (JUPITER trial: 44% RRR in MACE)
-- TG persistently ≥175 mg/dL (nonfasting) or ≥150 mg/dL (fasting)
-- CKM syndrome (metabolic dysfunction, CKD, obesity, diabetes)
-- LDL-C persistently 160–189 mg/dL or non-HDL-C ≥190–219 mg/dL
-- **Reproductive risk markers**: early menopause (<45 y), premature menopause (<40 y), adverse pregnancy outcomes (preeclampsia, gestational hypertension, gestational diabetes, preterm delivery, small-for-gestational-age, recurrent pregnancy loss)
+Factors that increase risk beyond PREVENT estimate, organized into four domains in the 2026 ACC/AHA Primary Prevention and Dyslipidemia guidelines ([[sources/lipid-aha-2026]], rating: very high; [[sources/2026-ACC-AHA-Circ-2026]], rating: very high). Risk enhancers carry **COR 2a (B-NR)** at borderline (3% to <5%) 10-year PREVENT-ASCVD risk to guide lifestyle, pharmacotherapy, surveillance, or CAC testing, and **COR 2b (B-NR)** in adults aged <30 years or at low (<3%) 10-year risk for longer-term prevention planning; their absence never justifies lowering calculated risk or deferring indicated therapy ([[sources/2026-ACC-AHA-Circ-2026]]).
+- **High-risk ancestry and genetics:** Family history of premature ASCVD in a parent or sibling (men <55 y, women <65 y; HR 1.5-2.5; routine assessment COR 1 in adults and children >=2 y; triggers Lp(a) testing and metabolic/lifestyle surveillance at least every 3 y, COR 1 B-NR) and higher-risk ancestry (South Asian [2-fold higher ASCVD], Filipino).
+- **Autoimmune, chronic inflammatory, and infectious conditions:** Systemic lupus erythematosus, rheumatoid arthritis (+50% to 100% risk; note active-disease lipid paradox), advanced psoriasis/psoriatic arthritis/ankylosing spondylitis (+50%), inflammatory bowel disease (+25%), multiple sclerosis (+30% MI), and living with HIV (+50% to 100% risk; statin therapy COR 1 B-R at age 40-75 y on stable ART per REPRIEVE, and risk enhancer COR 2a B-NR at age <40 y).
+- **Lipid abnormalities and biomarkers:** Lp(a) >=125 nmol/L (>=50 mg/dL) — universal once-in-lifetime measurement is recommended in all adults (see [[concepts/Lipoprotein-a]]; the 2021 AHA statement's PCE-era formula `Updated 10-y risk = PCE risk x 1.11^(Lp(a) nmol/L / 50)` [[sources/lpa-aha-2021]] was not validated with PREVENT); hsCRP >=2 mg/L on >1 occasion (or >3 mg/L in inflammatory disease remission; JUPITER: 44% RRR in MACE); triglycerides persistently >=175 mg/dL (nonfasting) or >=150 mg/dL (fasting); LDL-C persistently 160-189 mg/dL or non-HDL-C 190-219 mg/dL; ApoB >=120 mg/dL; CKM syndrome.
+- **Reproductive and sex-specific risk markers (routine history COR 1, B-NR):**
+  - *Female-specific (COR 2a B-NR at borderline risk):* Early (<=10 y) or late (>=15 y) menarche, polyendocrine metabolic ovarian syndrome (PMOS, formerly PCOS), irregular cycles, primary ovarian insufficiency, early (<45 y) or premature (<40 y) menopause, the menopause transition (ASCVD reassessment COR 1 B-NR; oral MHT COR 3: No Benefit for primary ASCVD prevention), endometriosis, infertility, gynecologic/breast cancers and treatments, and adverse pregnancy outcomes (gestational hypertension, preeclampsia/eclampsia, gestational diabetes, preterm delivery, placental abruption, pregnancy loss/stillbirth; cumulative breastfeeding up to 12 mo is protective).
+  - *Male-specific (COR 2a B-NR at borderline risk):* Vasculogenic erectile dysfunction (typically precedes clinical ASCVD by 2 to 5 years); low testosterone lacks sufficient evidence as an independent risk enhancer.
 
 ### CAC Scoring — Reclassification Step
 Coronary artery calcium (CAC) scoring by non-contrast cardiac CT is the primary reclassification tool [[sources/lipid-aha-2026]] (very high):
 
-**When to use CAC:**
-- Adults at intermediate risk (5–<10%) or select borderline-risk adults (3–<5%) when LLT decision remains uncertain (COR 1)
-- Adults at intermediate or high risk when intensity of LLT is uncertain (COR 2a)
+**When to use CAC (2026 ACC/AHA Primary Prevention and Dyslipidemia Guidelines):**
+- **Adults 40-75 y at intermediate (5% to <10%) or select borderline (3% to <5%) risk** when preventive pharmacotherapy decisions remain uncertain (**COR 1, A**; CAUGHT-CAD reduced 3-y total plaque progression, 15.4 vs 24.9 mm) ([[sources/2026-ACC-AHA-Circ-2026]], rating: very high).
+- **Incidental CAC on noncardiac CT (NCCT)** in adults without prior ASCVD should be integrated into shared decision-making (**COR 1, B-R**; 108-study meta-analysis >113,000 patients: RR 2.13 all-cause mortality, RR 2.91 MACE; NOTIFY-1 increased 6-mo statin initiation; absence of CAC on NCCT should not alone defer therapy due to slice thickness/motion) ([[sources/2026-ACC-AHA-Circ-2026]]).
+- **Repeat CAC after 3-7 y** is reasonable in adults 40-75 y with initial CAC = 0 (5-7 y low risk, 3-5 y intermediate risk; MESA: 20%-25% convert) if results will inform therapy changes (**COR 2a, B-NR**); repeat scanning is discouraged if already on LLT or CAC >=100 ([[sources/2026-ACC-AHA-Circ-2026]]).
+- **Adults at intermediate or high risk** when LLT intensity is uncertain (**COR 2a**) ([[sources/lipid-aha-2026]]).
+- **Adults 40-75 y with diabetes or severe hypercholesterolemia (LDL-C >=190 mg/dL or FH)** already indicated for therapy, to guide intensification such as PCSK9 inhibitors when CAC >100 or >300 (**COR 2b, B-NR**; T2D ASCVD rates per 1,000 person-years: ~15 for CAC 1-99, 20 for 100-399, >30 for >=400) ([[sources/2026-ACC-AHA-Circ-2026]]).
+- **Select adults 30-39 y with multiple traditional risk factors** when uncertain (**COR 2b, B-NR**; detectable in 10%-20%; NNS ~4 men, ~10 women with >=2 risk factors; not recommended <30 y), **women 40-60 y with prior preeclampsia and <5% risk** (**COR 2b, B-NR**), and **adults >75 y** with uncertain initiation (**COR 2b, C-LD**; MESA 75-84 y CAC = 0 had 1.5 CHD events/1,000 person-years; BioImage CAC <10 strongest negative predictor) ([[sources/2026-ACC-AHA-Circ-2026]]).
 
 **Interpreting CAC results:**
 | CAC Score | Interpretation | Action |
@@ -71,8 +74,19 @@ Coronary artery calcium (CAC) scoring by non-contrast cardiac CT is the primary 
 | 300–999 AU | Significant subclinical atherosclerosis | Statin; LDL-C <70 mg/dL; consider intensification to <55 mg/dL |
 | ≥1000 AU | Severe subclinical atherosclerosis (near-ASCVD equivalent) | LDL-C <55 mg/dL; non-HDL-C <85 mg/dL |
 
-- Both absolute CAC score AND age-sex-race standardised percentile have prognostic importance
-- Incidental CAC on non-cardiac CT (by visual estimate or validated AI algorithm) should inform LLT decisions (COR 1)
+- Both absolute CAC score AND age-sex-race standardised percentile have prognostic importance; CAC = 0 does not defer therapy in severe hypercholesterolemia/FH, active smoking, diabetes, or very strong family history of premature ASCVD ([[sources/2026-ACC-AHA-Circ-2026]]).
+- **Noncoronary subclinical atherosclerosis (2026 ACC/AHA):** Carotid ultrasound for plaque detection/quantification may be reasonable in borderline or intermediate risk when uncertain (**COR 2b, B-NR**), particularly when CAC is unavailable or contraindicated, though absent carotid plaque does not justify withholding therapy. Carotid intima-media thickness (CIMT), screening carotid duplex for stenosis, and routine ankle-brachial index (ABI) in average-risk asymptomatic adults are discouraged (consider resting ABI only in PAD-risk groups: age >=65 y; 50-64 y with atherosclerosis risk factors, CKD, or PAD family history; <50 y with diabetes plus 1 risk factor). Femoral plaque ultrasound, extracoronary CT calcification, and breast arterial calcification on mammography remain emerging tools without formal recommendations ([[sources/2026-ACC-AHA-Circ-2026]]).
+
+### CKM-Staged Risk Factor Screening and Clinician-Patient Discussion
+The 2026 ACC/AHA Primary Prevention Guideline aligns adult screening frequency to CKM stage alongside routine clinician-patient risk discussion (**COR 1, B-NR**; poor communication raises nonadherence by 19%, whereas trained clinicians achieve 1.6-fold higher adherence odds) and routine SDOH assessment (**COR 1, B-R**) ([[sources/2026-ACC-AHA-Circ-2026]], rating: very high):
+
+| Risk Factor | Pediatric Baseline | Adult Stage 0 CKM | Adult Stage 1 CKM | Adult Stages 2-4 CKM |
+|---|---|---|---|---|
+| Adiposity (BMI / WC) | Annually >=2 y (COR 1) | Annually | Annually | Annually |
+| Blood pressure | Annually >=3 y (COR 1) | Annually | Annually | Annually |
+| Lipids & Lp(a) | Universal age 9-11 y (or age 2 y if FH/premature ASCVD, COR 1) | Every 5 y; Lp(a) once | Every 2-3 y; Lp(a) once | Annually; Lp(a) once |
+| Glycemia | >=10 y or puberty if BMI >=85th %ile + >=1 DM RF (COR 2a) | Every 5 y | Every 2-3 y | Annually (T2D every 3-6 mo) |
+| Kidney function | No routine screening | Every 5 y (eGFR) | Every 2-3 y (eGFR) | Annually (eGFR + UACR; every 3-6 mo in advanced CKM) |
 
 ### Imaging versus Risk Scores — The REACT Atlas
 
@@ -148,6 +162,7 @@ Coronary artery calcium (CAC) scoring by non-contrast cardiac CT is the primary 
 - **ESC vs ACC/AHA treatment initiation thresholds differ substantially** for moderate-risk primary prevention: ESC recommends pharmacological LLT consideration at LDL-C ≥2.6 mmol/L (100 mg/dL) in moderate risk (COR IIa A); ACC/AHA defines intermediate risk at PREVENT 5–<10% with LDL-C ≥70 mg/dL. Practical implications for who gets treated vary across guidelines
 - **Risk-based eligibility at ≥70 rests substantially on age alone, and the one RCT in that group returned a split verdict.** SCORE2-OP places most people ≥70 in at least a moderate risk category largely *because of their age*, making them eligible for primary-prevention statins — yet STAREE showed that treating them reduces nonfatal cardiovascular events without extending disability-free survival, preventing dementia, or reducing cardiovascular death. **A risk score cannot express that dissociation**: it estimates the probability of events, not whether preventing those events changes survival, cognition or independence. Both the 2024 ESC and the 2026 ACC/AHA lipid guidance predate the trial, so the eligibility threshold in this age band is currently set by a score whose implied treatment benefit has not been confirmed for the outcomes patients most care about. ([[sources/lipid-staree-nejm-2026]], rating: very high)
 - **Risk scores and imaging disagree systematically about who has disease.** In REACT, high SCORE2 risk had a sensitivity of only 1.9% for silent atherosclerosis, and the discordance was greatest in younger adults — the group in which the 30-year horizon matters most. Whether imaging-based detection improves outcomes compared with risk-score-based treatment has not been tested in a randomized trial. ([[sources/Silent-Atherosclerosis-NEJM-2026]], rating: high)
+- **Unresolved 2026 Primary Prevention evidence gaps:** Despite PREVENT adjusting for competing risk, risk compression still overestimates net benefit in multimorbid older adults; no RCTs confirm hard ASCVD event reduction from CAC-guided, carotid-plaque-guided, or CCTA-guided strategies; and quantitative weighting of single or combined risk enhancers across life stages remains undefined ([[sources/2026-ACC-AHA-Circ-2026]], rating: very high).
 
 ## Connections
 - Related to [[concepts/Dyslipidemia]] — risk score drives all treatment threshold and intensity decisions
@@ -160,6 +175,7 @@ Coronary artery calcium (CAC) scoring by non-contrast cardiac CT is the primary 
 - Related to [[concepts/Dyslipidemia-Management]] — STAREE statin evidence for primary prevention at age ≥70
 
 ## Sources
+- [[sources/2026-ACC-AHA-Circ-2026]]
 - [[sources/HT-AHA-2025]]
 - [[sources/ch-aha-2026]]
 - [[sources/consumer-genetictest-aha-2025]]

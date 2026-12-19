@@ -2,7 +2,7 @@
 dg-publish: true
 title: "ST-T Changes"
 tags: [electrocardiography, ST-T-changes, myocardial-ischemia, cardiac-electrophysiology, electrolyte-disturbances]
-last_updated: 2026-05-16
+last_updated: 2026-12-19
 aliases: ["ST Elevation", "ST Depression", "T Wave Inversion", "TWI"]
 summary: "ST-T interpretation is the part of the ECG most often read in isolation and most often misread."
 ---
@@ -138,6 +138,23 @@ Reversal of the normal endocardial/epicardial APD gradient (APD75 reversal); int
 
 **AHA 2009 terminology:** The term "strain" is **discouraged**; "secondary ST-T abnormality" is the preferred descriptor. "Systolic overload" and "diastolic overload" are also deprecated — both have limited accuracy and should not appear in ECG reports. ST-T abnormalities in LVH are associated with larger LV mass and higher CV risk than voltage criteria alone; they serve as major supporting evidence for the LVH diagnosis. ([[sources/ecg-chambers-aha-2009]], rating: high); see [[concepts/ECG-Ventricular-Hypertrophy]]
 
+### 2022 ACC Formal STEMI-Equivalent ECG Patterns and ED Triage
+
+The 2022 ACC Expert Consensus Decision Pathway on Acute Chest Pain in the Emergency Department requires a 12-lead ECG within 10 minutes of arrival (with review of prehospital EMS tracings, prior ECG comparison, serial ECGs, and expert over-read for equivocal findings) and sorts ED ECGs into three operational tiers: (1) **STEMI or STEMI equivalent** (immediate reperfusion / emergent angiography), (2) **ischemic ST-segment or T-wave abnormalities** (high-risk NSTE-ACS; excluded from accelerated hs-cTn clinical decision pathways), and (3) **nonischemic** (normal, nonspecific findings, LVH with or without repolarization ST-T changes, or LBBB/RBBB/ventricular pacing not meeting Sgarbossa or modified Sgarbossa criteria; eligible for accelerated clinical decision pathways). ([[sources/2022-ACC-Expert-JACC-2022]], rating: very high)
+
+Because standard STEMI thresholds miss a substantial minority of acute coronary occlusions, the 2022 ACC pathway formally designates specific **STEMI-equivalent** occlusion patterns prompting emergent coronary angiography evaluation, while separating distinct **high-risk non-STEMI-equivalent ischemic patterns** that require nuanced management:
+
+| ECG Pattern | 2022 ACC ECDP Operational Definition | Clinical Correlate and Action |
+|---|---|---|
+| Posterior MI (STEMI equivalent) | Anterior ST-segment depression (e.g., V1–V3); confirm with ST-segment elevation on posterior leads or emergent TTE showing posterior/inferior wall motion abnormality | Acute posterior transmural MI; emergent coronary angiography (reperfusion delay worsens outcomes) |
+| de Winter's sign (STEMI equivalent) | Tall, prominent, symmetrical T waves arising from upsloping ST-segment depression >1 mm in precordial leads | Proximal LAD occlusion; immediate coronary angiography |
+| Hyperacute T waves and subtle STE (STEMI equivalent) | Hyperacute T waves (excluding electrolyte abnormalities or significant LVH) or STE <1 mm, especially with reciprocal ST-segment depression | Early coronary occlusion with outcomes comparable to overt STEMI; evaluate for emergent angiography |
+| Sgarbossa / modified Sgarbossa in LBBB or ventricular pacing (STEMI equivalent) | Original Sgarbossa or modified Sgarbossa criteria (ST/T-wave ratio modification improved sensitivity from 52% to 91% with similar specificity in acute LAD occlusion). **New LBBB alone is no longer a STEMI equivalent** | Treat similarly to STEMI (emergent coronary angiography); urgent clinician-performed bedside TTE may assist in equivocal LBBB, though coexistent cardiomyopathy limits specificity |
+| aVR STE (± V1) + multilead STD (high-risk diffuse ischemia) | ST-segment elevation in aVR (± V1) combined with diffuse multilead ST-segment depression | High morbidity and mortality; typically left main/3-vessel diffuse ischemia or demand/supply mismatch (~10% acute coronary occlusion). Treat supply/demand precipitants first; consider emergent angiography if persistent ischemia/ECG changes or hemodynamic instability |
+| Wellens syndrome (high-risk ischemia) | Biphasic or inverted anterior precordial T waves recorded after ischemic pain resolution | Critical proximal LAD stenosis with high risk of subsequent transmural MI; manage as high-risk NSTE-ACS |
+
+([[sources/2022-ACC-Expert-JACC-2022]])
+
 ### OMI ECG Patterns Beyond STEMI Criteria
 Standard STEMI ECG criteria (≥1–2.5 mm STE at J-point in ≥2 contiguous leads) have only **43% sensitivity** for acute coronary occlusion by meta-analysis and miss **38% of total LAD occlusions** (TIMI-0 flow) on all serial ECGs. The following OMI ECG findings, when identified by expert or AI interpretation, achieve 100% sensitivity for LAD OMI where STEMI criteria fail: ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
 
@@ -220,9 +237,9 @@ Full detail: [[concepts/Q-Wave-Remodeling]].
 
 ## Contradictions / Open Questions
 - **LVH strain pattern vs. ischemia overlap:** The strain pattern (ST depression + T inversion in lateral leads) in LVH is mechanistically secondary, but clinically it can coexist with or mask underlying subendocardial ischemia in hypertensive or HCM patients — no validated ECG criteria reliably differentiate the two. ([[sources/STT-mechanism-ACA-2026]])
-- **Sgarbossa original vs. modified discordant criterion:** The original criterion 3 (discordant STE ≥5 mm) was shown in HERO-2 analysis to have very low specificity and sensitivity; it is superseded by the modified criterion (STE:S ratio ≥0.25), yet the AHA 2009 document retains the 5 mm threshold. The modified criterion is not yet formally guideline-endorsed. ([[sources/ecg-ischemia-aha-2009]], rating: very high); ([[sources/STT-mechanism-ACA-2026]])
+- **Sgarbossa original vs. modified discordant criterion:** The original criterion 3 (discordant STE ≥5 mm) showed very low specificity and sensitivity in HERO-2 and is retained in the 2009 AHA ECG standard ([[sources/ecg-ischemia-aha-2009]], rating: very high). The 2022 ACC ED Acute Chest Pain ECDP now formally endorses both original and modified Sgarbossa criteria (noting sensitivity improvement from 52% to 91% with similar specificity in acute LAD occlusion) as STEMI equivalents in LBBB and ventricular paced rhythms, while confirming that new LBBB alone is no longer a STEMI equivalent. ([[sources/2022-ACC-Expert-JACC-2022]], rating: very high); ([[sources/STT-mechanism-ACA-2026]])
 - **Injury current theory completeness:** The injury current / diastolic current model of ST changes (TP/PQ baseline shift) is the dominant teaching model, but its quantitative accuracy in human ischemia has been questioned; alternative models exist. ([[sources/STT-mechanism-ACA-2026]])
-- **STEMI criteria inadequacy for occlusion MI:** Standard STEMI STE criteria have only 43% sensitivity for acute coronary occlusion by meta-analysis and miss 38% of total LAD TIMI-0 occlusions on all serial ECGs. Serial ECGs do not reliably evolve to STEMI criteria in subtle OMI. Expert interpretation and AI (PMCardio Queen of Hearts) both achieved 100% sensitivity on the first ECG for all LAD TIMI-0 cases, highlighting that STEMI criteria alone are insufficient gatekeepers for reperfusion. See [[entities/Acute-Coronary-Syndrome]]. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+- **STEMI criteria inadequacy for occlusion MI:** Standard STEMI STE criteria have only 43% sensitivity for acute coronary occlusion by meta-analysis and miss 38% of total LAD TIMI-0 occlusions on all serial ECGs, and serial ECGs do not reliably evolve to STEMI criteria in subtle OMI. Expert interpretation and AI (PMCardio Queen of Hearts) both achieved 100% sensitivity on the first ECG for all LAD TIMI-0 cases. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high) The 2022 ACC ECDP partially bridges this gap by formally designating posterior MI, de Winter's sign, hyperacute T waves, subtle STE <1 mm with reciprocal STD, and modified Sgarbossa as STEMI equivalents warranting emergent angiography evaluation, yet retains the STEMI/NSTE-ACS framework and provides no prospective outcome trial comparing occlusion-based vs standard activation. See [[entities/Acute-Coronary-Syndrome]]. ([[sources/2022-ACC-Expert-JACC-2022]], rating: very high)
 - **Hyperacute T-wave definition:** No validated quantitative threshold exists for hyperacute T-waves — the most prevalent OMI ECG finding in subtle cases (85%). The T/R ratio approach has empirical support but no guideline-endorsed cutoff. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
 - **The ST measurement baseline is not standardised across settings.** Clinical reading measures at J+40 ms, whereas exercise testing measures at J−60 or J−80 ms when the J-point is not isoelectric; the two conventions are not interchangeable for serial comparison. ([[sources/STT-mechanism-ACA-2026]], rating: medium)
 
@@ -248,6 +265,7 @@ Full detail: [[concepts/Q-Wave-Remodeling]].
 - Related to [[concepts/ECG-Lead-Standards]] — Mason-Likar not interchangeable for serial ST comparison; Cabrera sequence for infarction localization; right-sided leads (V3R/V4R) for RV infarction
 
 ## Sources
+- [[sources/2022-ACC-Expert-JACC-2022]]
 - [[sources/STT-mechanism-ACA-2026]]
 - [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]]
 - [[sources/qwave-mri-jacc-imaging-2012]]

@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Cardiogenic Shock"
 tags: [cardiogenic-shock, heart-failure, acute-myocardial-infarction, hemodynamic-monitoring, mechanical-circulatory-support, vasopressors, inotropes]
-last_updated: 2026-11-23
+last_updated: 2026-12-19
 aliases: ["CS", "Shock"]
 summary: "A cardiac disorder that produces both clinical and biochemical evidence of sustained tissue hypoperfusion, irrespective of blood pressure."
 ---
@@ -151,8 +151,8 @@ The Society for Cardiovascular Angiography and Interventions system classifies s
 
 ### Revascularisation in AMI-CS
 
-- Early revascularisation showed no 30-day benefit in SHOCK but reduced mortality up to 6 years, and is strongly recommended. ([[sources/cardiogenic-shock-nejm-2026]], rating: very high)
-- **70%–80% have multivessel disease.** **CULPRIT-SHOCK** compared culprit-only PCI (45.9%) with immediate multivessel PCI (55.4%) on death or renal replacement therapy (RR 0.83; P=0.01), driven by mortality: **culprit-only PCI is the standard**, with staged revascularisation after stabilisation in most survivors.
+- Early revascularization showed no 30-day benefit in SHOCK but reduced mortality up to 6 years, and is strongly recommended. ([[sources/cardiogenic-shock-nejm-2026]], rating: very high)
+- **70%–80% have multivessel disease.** In **CULPRIT-SHOCK** (n=706; 685 analyzed at 30 days; 62% STEMI, 38% NSTEMI; 23% with >=1 CTO), initial culprit-lesion-only PCI lowered the 30-day composite of death or renal-replacement therapy compared with immediate multivessel PCI (45.9% vs 55.4%; ARD 9.5%, RR 0.83, 95% CI 0.71–0.96, P=0.01, NNT 11), driven by lower 30-day all-cause mortality (43.3% vs 51.6%; ARD 8.3%, RR 0.84, 95% CI 0.72–0.98, P=0.03, NNT 12), with nonsignificant trends toward less renal-replacement therapy (11.6% vs 16.4%; RR 0.71, P=0.07) and BARC type 2/3/5 bleeding (16.6% vs 22.0%; RR 0.75, P=0.07). Immediate multivessel PCI increased contrast volume (median 250 vs 190 mL, P<0.001) and fluoroscopy time (19 vs 13 min, P<0.001) without hastening hemodynamic stabilization (median 3 days both). **Culprit-only index PCI is the standard**, with staged nonculprit revascularization after stabilization (performed in 17.7% of culprit-only patients within 30 days; staged or urgent repeat revascularization 21.5% vs 3.8%, P<0.001). ([[sources/PCI-Strategies-Acute-NEJM-2017]], rating: very high)
 - A pharmacoinvasive approach may benefit STEMI-related shock with prolonged interhospital transport, on observational data.
 - Where PCI is not feasible, CABG may be considered.
 
@@ -174,7 +174,7 @@ Temporary MCS augments cardiac output, unloads the ventricle and restores perfus
 
 **Four mechanistic categories** organise the percutaneous devices: LV pressure unloading (IABP), LV volume unloading (TandemHeart, Impella), biventricular support without oxygenation, and biventricular support with oxygenation (VA-ECMO). ([[sources/mcs-ehj-2014]])
 
-**What the trial evidence shows.** The device trials are consolidated on [[concepts/Cardiogenic-Shock-Trials]]: DanGer Shock is the only positive trial; IABP-SHOCK II, ECLS-SHOCK and Altshock-2 are negative. ([[sources/cardiogenic-shock-acc-2025]], rating: very high; [[sources/cardiogenic-shock-nejm-2026]])
+**What the trial evidence shows.** The device trials are consolidated on [[concepts/Cardiogenic-Shock-Trials]]: DanGer Shock is the only positive trial; IABP-SHOCK II, ECLS-SHOCK, and Altshock-2 are negative. In **DanGer Shock** (n=360 randomized, 355 analyzed across 14 European centers), routine Impella CP plus standard care lowered 180-day all-cause mortality in selected STEMI-related cardiogenic shock (SBP <100 mm Hg or vasopressors, lactate >=2.5 mmol/L, LVEF <45%; excluding comatose post-arrest patients with GCS <8 and overt RV failure) from 58.5% to 45.8% (ARD 12.7%, HR 0.74, 95% CI 0.55–0.99, P=0.04, NNT 8), while increasing the composite safety endpoint nearly fivefold (24.0% vs 6.2%; RR 4.74, 95% CI 2.36–9.55, NNH 6), GUSTO moderate/severe bleeding (21.8% vs 11.9%, RR 2.06), limb ischemia (5.6% vs 1.1%, RR 5.15), renal-replacement therapy (41.9% vs 26.7%, RR 1.98), and bacteremic sepsis (11.7% vs 4.5%, RR 2.79). ([[sources/Microaxial-Flow-Pump-NEJM-2024]], rating: very high; [[sources/cardiogenic-shock-acc-2025]], rating: very high; [[sources/cardiogenic-shock-nejm-2026]])
 
 - **Only 5% of all shock patients and 32% of STEMI-related shock patients meet DanGer Shock eligibility**, so the result does not generalise to HF-related shock or to AMI-related shock at large.
 
@@ -200,10 +200,10 @@ Temporary MCS augments cardiac output, unloads the ventricle and restores perfus
 
 Full detail: [[concepts/Cardiogenic-Shock-Trials]].
 
-- **Revascularisation:** CULPRIT-SHOCK — culprit-only PCI reduced death or renal replacement therapy versus immediate multivessel PCI (45.9% vs 55.4%; RR 0.83), with staged revascularisation in most survivors.
+- **Revascularization:** CULPRIT-SHOCK (n=706; 685 analyzed) showed culprit-only PCI reduced 30-day death or renal-replacement therapy versus immediate multivessel PCI (45.9% vs 55.4%; ARD 9.5%, RR 0.83, 95% CI 0.71–0.96, P=0.01, NNT 11) and 30-day all-cause death (43.3% vs 51.6%; RR 0.84, P=0.03, NNT 12), with 17.7% undergoing staged revascularization within 30 days. ([[sources/PCI-Strategies-Acute-NEJM-2017]], rating: very high)
 - **Inotropes:** DOREMI — no difference between dobutamine and milrinone in the primary composite (n=192; SCAI B–E).
 - **IABP:** IABP-SHOCK II was negative at 30 days and 6 years in AMI-CS; Altshock-2 was negative for survival or bridge to replacement at 60 days in HF-CS.
-- **Microaxial pump:** DanGer Shock was positive in selected STEMI-CS — 180-day HR 0.74, 12.7% absolute mortality reduction — but with more bleeding, limb ischaemia and renal replacement therapy; only 5% of all shock and 32% of STEMI-CS patients are eligible.
+- **Microaxial pump:** DanGer Shock (n=360; 355 analyzed) lowered 180-day all-cause mortality in selected STEMI-CS (45.8% vs 58.5%; ARD 12.7%, HR 0.74, 95% CI 0.55–0.99, P=0.04, NNT 8) and reduced escalation/transplant/death (52.5% vs 63.6%; HR 0.72, 95% CI 0.55–0.95), at the cost of higher composite safety events (24.0% vs 6.2%; RR 4.74, NNH 6), bleeding (21.8% vs 11.9%), limb ischemia (5.6% vs 1.1%), RRT (41.9% vs 26.7%), and sepsis (11.7% vs 4.5%); only 5% of all shock and 32% of STEMI-CS patients are eligible. ([[sources/Microaxial-Flow-Pump-NEJM-2024]], rating: very high)
 - **VA-ECMO:** ECLS-SHOCK was negative — 30-day mortality 47.8% vs 49.0%; a four-trial individual-patient-data meta-analysis is also neutral with more complications.
 - **Monitoring:** PACCS is ongoing; current pulmonary artery catheter guidance rests on observational data.
 
@@ -229,7 +229,8 @@ The care pathway runs **Recognise/Rescue → Optimise → Stabilise → De-escal
 
 ## Contradictions / Open Questions
 
-- **Device class is not what drives benefit — patient selection is.** DanGer Shock is positive (HR 0.74) but only 5% of all shock and 32% of STEMI-related shock patients qualify, while ECLS-SHOCK, IABP-SHOCK II, Altshock-2 and the VA-ECMO IPD meta-analysis are all negative. ([[sources/cardiogenic-shock-nejm-2026]], rating: very high)
+- **Device class is not what drives benefit; patient selection and complication trade-offs are decisive.** DanGer Shock reduced 180-day mortality (45.8% vs 58.5%; HR 0.74, P=0.04, NNT 8) across 14 specialized European centers, but carried an NNH of 6 for serious device complications (24.0% vs 6.2%), increased RRT to 41.9% vs 26.7% (reflecting competing-risk survival bias and 12.4% mechanical hemolysis), and showed exploratory subgroup heterogeneity (MAP <=63 mm Hg HR 0.61 vs >63 mm Hg HR 0.88; men HR 0.66 vs women HR 1.01, n=74). Only 5% of all shock and 32% of STEMI-related shock patients qualify, while ECLS-SHOCK, IABP-SHOCK II, Altshock-2, and the VA-ECMO IPD meta-analysis are all negative. ([[sources/Microaxial-Flow-Pump-NEJM-2024]], rating: very high; [[sources/cardiogenic-shock-nejm-2026]], rating: very high)
+- **CULPRIT-SHOCK acute CTO protocol and crossover nuance.** CULPRIT-SHOCK mandated immediate CTO recanalization in the multivessel arm (~23% had >=1 CTO; CTO subgroup RR 0.67 vs non-CTO RR 0.87, P interaction 0.26), which may have magnified early contrast/ischemic hazard, while 12.5% of culprit-only patients crossed over to immediate nonculprit PCI (including 14 for refractory instability or plaque shift), and optimal timing of staged revascularization remains untested. ([[sources/PCI-Strategies-Acute-NEJM-2017]], rating: very high)
 - **VA-ECMO may harm the LV.** Retrograde afterload raises myocardial oxygen demand, and LV venting has been proposed as the remedy — but the transseptal cannula RCT showed no mortality benefit, leaving the optimal unloading strategy unresolved.
 - **PAC-guided management rests entirely on observational data.** No shock-specific RCT exists; PACCS is ongoing; the ESCAPE trial is inapplicable. Practice currently extrapolates. ([[sources/cardiogenic-shock-acc-2025]], rating: very high)
 - **The optimal MAP target is unresolved.** >65 mmHg is standard while a 55 versus 65 mmHg RCT runs; a lower target may reduce afterload but risks organ hypoperfusion.
@@ -246,11 +247,13 @@ The care pathway runs **Recognise/Rescue → Optimise → Stabilise → De-escal
 - **Drug detail:** [[entities/Levosimendan]]
 - **Monitoring and physiology:** [[concepts/RHC-Clinical-Applications]] · [[concepts/Cardiac-Output-Measurement]]
 - **Trial evidence:** [[concepts/Cardiogenic-Shock-Trials]] — CULPRIT-SHOCK, DOREMI, IABP-SHOCK II, DanGer Shock, ECLS-SHOCK, Altshock-2 and PACCS
-- **Context:** [[entities/Heart-Failure]] · [[entities/Acute-Coronary-Syndrome]] · [[concepts/ACS-Management]] · [[concepts/Cardiorenal-Syndrome]]
+- **Context:** [[entities/Heart-Failure]] · [[entities/Acute-Coronary-Syndrome]] · [[concepts/Cardiorenal-Syndrome]]
 - **Right ventricular disease:** [[concepts/Right-Ventricular-Failure]]
 
 ## Sources
 
+- [[sources/PCI-Strategies-Acute-NEJM-2017]]
+- [[sources/Microaxial-Flow-Pump-NEJM-2024]]
 - [[sources/cardiogenic-shock-acc-2025]]
 - [[sources/cardiogenic-shock-nejm-2026]]
 - [[sources/cardiogenic-shock-aha-2017]]
