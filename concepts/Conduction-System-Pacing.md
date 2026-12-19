@@ -94,7 +94,7 @@ In a canine ischemia-reperfusion model, **His ATP** matched RV ATP termination (
 - **Lead type and extraction remain unrandomized:** SDL registries showed volume-independent success only among experienced EPs with higher perforation/fistula rates than lumenless series (differing definitions), while long-term deep-septal LBBAP lead extraction lacks systematic evidence. ([[sources/stylet-lbbap-jce-2022]]; [[sources/lumenless-vs-stylet-leads-jcm-2024]])
 - **Electrical superiority vs hard bradycardia outcomes:** preserved-LVEF registries prove flat thresholds and narrow QRS without yet demonstrating reduced PICM, HFH, or mortality over RVP. ([[sources/longterm-lbbap-circep-2021]]; [[sources/lbbp-vs-rvp-europace-2020]])
 - **RBBP validation, proarrhythmia, and site-specific ATP:** RBBP's ΔV6RWPT ≥10 ms cutoff was derived and tested in the same 326 non-LBBB patients without direct His/RBB recordings; rare post-LBBAP/LOT-CRT VF/VT storm lacks quantified incidence ([[sources/lot-crt-vt-ane-2026]], rating: low); and His vs LBBA ATP differences rest on separate small canine experiments.
-- Head-to-head CSP vs BiV-CRT trial divergences (`HeartSync-LBBP` vs `PhysioSync-HF` vs `LEFT-BUNDLE-CRT`) are analyzed in [[concepts/CSP-vs-Biventricular-Pacing]].
+- Head-to-head CSP vs BiV-CRT trial divergences ([[sources/CSP-CRT-Chen-JAMA-2026|HeartSync-LBBP]] vs [[sources/CSP-HF-JAMA-2026|PhysioSync-HF]] vs [[sources/left-bundle-crt-ehj-2026|LEFT-BUNDLE-CRT]]) are analyzed in [[concepts/CSP-vs-Biventricular-Pacing]].
 
 ## Connections
 - Detailed pages: [[concepts/His-Bundle-Pacing]] · [[concepts/Left-Bundle-Branch-Area-Pacing]] · [[concepts/LBBAP-Outcomes]] · [[concepts/Right-Bundle-Branch-Pacing]] · [[concepts/CSP-vs-Biventricular-Pacing]] · [[concepts/LOT-CRT]]
