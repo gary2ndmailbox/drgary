@@ -164,7 +164,7 @@ Scintigraphy can detect pre-clinical ATTR-CA before echocardiographic or CMR cha
 
 - **Calcium channel blockers and digoxin should be avoided**, and standard heart failure therapy otherwise applies. ([[sources/esc-cmp-2023]]; [[sources/HF-ESC-2026]])
 - **Anticoagulate AF regardless of CHA₂DS₂-VA score**, and perform transoesophageal echo before cardioversion regardless of prior anticoagulation — the atrial myocardium is itself amyloidotic, so thromboembolic risk is not captured by clinical scores, and LAA thrombus can form in sinus rhythm. ([[sources/HF-ESC-2026]]; [[sources/imaging-amyloidosis-aha-2021]])
-- **Aetiology-specific HFpEF therapy** is summarised in [[concepts/HFpEF-Management]]; ATTR-CA accounts for 5–13% of HFpEF. ([[sources/echo-hfpef-ase-2025]])
+- **Aetiology-specific HFpEF therapy** is summarised in [[entities/HFpEF]]; ATTR-CA accounts for 5–13% of HFpEF. ([[sources/echo-hfpef-ase-2025]])
 
 **Aortic stenosis.**
 
@@ -204,7 +204,7 @@ Scintigraphy can detect pre-clinical ATTR-CA before echocardiographic or CMR cha
 - **Differential diagnosis:** [[entities/AL-Amyloidosis]] · [[entities/RCM]] · [[entities/HCM]] · [[entities/Anderson-Fabry-Disease]] · [[concepts/Fabry-Cardiomyopathy]] · [[concepts/Constrictive-vs-Restrictive]] — ATTR-CA can produce restrictive haemodynamics mimicking constrictive pericarditis
 - **Imaging:** [[concepts/Cardiac-Amyloidosis-Imaging]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/LV-Diastolic-Function]] · [[concepts/Phenotypic-Approach-to-Cardiomyopathy]]
 - **Therapy:** [[concepts/TTR-Stabilizer-Therapy]] · [[entities/Vutrisiran]] · [[entities/Patisiran]] · [[entities/Nexiguran-Ziclumeran]] · [[concepts/Gene-Silencing-Therapy]] · [[concepts/Gene-Editing-Risk-Benefit-Framework]] · [[concepts/Lipid-Gene-Therapy]]
-- **Heart failure and valves:** [[entities/Heart-Failure]] · [[entities/HFpEF]] · [[concepts/HFpEF-Management]] · [[concepts/Aortic-Stenosis]] · [[concepts/Valvular-Heart-Disease]] · [[entities/Atrial-Fibrillation]]
+- **Heart failure and valves:** [[entities/Heart-Failure]] · [[entities/HFpEF]] · [[entities/HFpEF]] · [[concepts/Aortic-Stenosis]] · [[concepts/Valvular-Heart-Disease]] · [[entities/Atrial-Fibrillation]]
 - **Genetics:** [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Incidental-Cardiovascular-Variants]] · [[concepts/DTC-Genetic-Testing]] — TTR is an ACMG secondary-findings gene
 - **Other:** [[concepts/Sudden-Cardiac-Death]] · [[entities/AL-Amyloidosis]] — AL uses dFLC-based staging, distinct from anything used in ATTR
 

@@ -112,7 +112,7 @@ Retatrutide, triple hormone receptor agonist, GIP, GLP-1, glucagon, obesity, kne
 
 - [[concepts/GLP-1-Receptor-Agonists]] — the incretin class and its cardiovascular evidence
 - [[concepts/NuSH-Therapies]] — nutrient-stimulated hormone therapies for obesity
-- [[concepts/HFpEF-Management]] — obesity-HFpEF as a downstream phenotype
+- [[entities/HFpEF]] — obesity-HFpEF as a downstream phenotype
 - [[concepts/Obesity-Paradox]] — intentional versus unintentional weight loss
 - [[concepts/Visceral-Adiposity]] — the mechanistic target of incretin-based therapy
 

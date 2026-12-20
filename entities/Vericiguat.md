@@ -2,90 +2,74 @@
 dg-publish: true
 title: "Vericiguat"
 tags: [heart-failure, HFrEF, soluble-guanylate-cyclase, nitric-oxide-cGMP, pharmacology]
-last_updated: 2026-05-10
+last_updated: 2026-12-20
 aliases: ["Verquvo", "sGC Stimulator"]
 ---
 
 # Vericiguat
 
 ## Details
-Vericiguat (brand name: Verquvo) is an oral soluble guanylate cyclase (sGC) stimulator — the first drug in its class with a positive phase 3 outcomes trial in heart failure. It is approved for adults with symptomatic chronic HFrEF (LVEF <45%) who have experienced recent worsening despite guideline-directed medical therapy. It represents a mechanistic departure from the neurohormonal axis that underpins all four pillars of standard HFrEF therapy.
+Vericiguat (brand name: Verquvo) is an oral soluble guanylate cyclase (sGC) stimulator and the first drug in its class with a positive phase 3 outcomes trial in heart failure ([[sources/vericiguat-victoria-nejm-2020|VICTORIA]], rating: very high). It is approved for adults with symptomatic chronic HFrEF (LVEF <45%) following a recent worsening event despite guideline-directed medical therapy (GDMT). Its mechanism is distinct from the neurohormonal pathways targeted by the four foundational HFrEF drug classes. In ambulatory HFrEF without recent worsening on contemporary quadruple-era therapy, the confirmatory [[sources/Vericiguat-Chronic-Heart-Lancet-2025|VICTOR]] trial (rating: very high) did not meet its primary composite endpoint despite nominal reductions in cardiovascular and all-cause mortality.
 
 ## Key Facts
 
 ### Mechanism
-- **Dual action on sGC:** (1) Directly stimulates sGC via a binding site **independent of nitric oxide** — restores sGC activity even when NO availability is severely impaired by endothelial dysfunction; (2) Sensitizes sGC to endogenous NO by stabilizing NO binding to the haem site. ([[sources/vericiguat-victoria-nejm-2020]], rating: very high)
-- **Net effect:** Increased cyclic GMP (cGMP) → vasodilation, anti-fibrotic, anti-inflammatory, and anti-hypertrophic cardiac effects.
-- **Pathophysiological rationale:** In HF, endothelial dysfunction + reactive oxygen species reduce NO bioavailability → relative sGC deficiency → ↓cGMP production. Vericiguat corrects this downstream deficit regardless of upstream NO status. ([[sources/vericiguat-victoria-nejm-2020]], rating: very high)
-- **Mechanistic distinction from related drug classes:**
-  - *Nitrates*: Donate exogenous NO (require intact sGC and are tolerance-prone)
-  - *PDE5 inhibitors (sildenafil, tadalafil)*: Prevent cGMP degradation (require pre-existing cGMP generation)
-  - *Vericiguat*: Stimulates cGMP synthesis directly, independent of NO — active even in severe endothelial dysfunction
+- **Dual action on sGC:** Vericiguat directly stimulates sGC at a binding site independent of nitric oxide (NO) and sensitizes sGC to endogenous NO by stabilizing NO binding to the heme site ([[sources/vericiguat-victoria-nejm-2020|VICTORIA]], rating: very high).
+- **Downstream effect:** Restores cyclic GMP (cGMP) production impaired by endothelial dysfunction and oxidative stress in heart failure, promoting vasodilation and anti-fibrotic, anti-inflammatory, and anti-hypertrophic signaling.
+- **Distinction from related classes:** Unlike nitrates (exogenous NO donors prone to tolerance) and PDE5 inhibitors (require upstream cGMP generation), vericiguat stimulates cGMP synthesis directly even when endogenous NO bioavailability is severely reduced.
 
-### VICTORIA Trial — Primary Evidence
-Phase 3, randomized, double-blind, placebo-controlled (n=5,050; 42 countries; median follow-up 10.8 months). ([[sources/vericiguat-victoria-nejm-2020]], rating: very high)
+### Pivotal Phase 3 Trials: VICTORIA vs VICTOR
+| Feature | [[sources/vericiguat-victoria-nejm-2020|VICTORIA]] (NEJM 2020) | [[sources/Vericiguat-Chronic-Heart-Lancet-2025|VICTOR]] (Lancet 2025) |
+|---|---|---|
+| Population | Worsening HFrEF (HFH ≤6 mo or IV diuretics ≤3 mo) | Ambulatory HFrEF without recent worsening (no HFH ≤6 mo or IV diuretics ≤3 mo) |
+| Sample size / Sites | n=5,050; 616 sites, 42 countries | n=6,105; 482 sites, 36 countries |
+| Eligibility LVEF / NT-proBNP | LVEF <45%; NT-proBNP ≥1,000 (SR) / ≥1,600 (AF), no upper cap | LVEF ≤40%; NT-proBNP 600–6,000 (SR) / 900–6,000 (AF) pg/mL |
+| Baseline severity | NYHA III–IV 41%; mean LVEF 29%; median NT-proBNP 2,816 pg/mL | NYHA II 79.0%; mean LVEF 30.4%; median NT-proBNP 1,375 pg/mL; 47.5% no prior HFH |
+| Background GDMT | 60% triple therapy; 15% ARNI; very few SGLT2i (enrolled 2016–2018) | 94.4% BB; 56.0% ARNI; 77.8% MRA; 59.1% SGLT2i; 44.4% quadruple therapy (enrolled 2021–2023) |
+| Median follow-up | 10.8 months | 18.5 months (primary) / 19.7 months (mortality) |
+| Target 10 mg dose at 12 mo | 90.3% | 86.9% (84.9% ever reached; mean dose 8.2 mg) |
+| **Primary: CV death or first HFH** | **35.5% vs 38.5%; HR 0.90 (0.82–0.98); P=0.02** | **18.0% vs 19.1% (11.3 vs 12.2/100 pt-yr); HR 0.93 (0.83–1.04); P=0.22** |
+| First HF hospitalization | 27.4% vs 29.6%; HR 0.90 (0.81–1.00) | 11.4% vs 11.9% (7.2 vs 7.6/100 pt-yr); HR 0.95 (0.82–1.10) [nominal] |
+| Total HF hospitalizations | 38.3 vs 42.4/100 pt-yr; HR 0.91 (0.84–0.99); P=0.02 | 549 vs 597 events (10.7 vs 11.8/100 pt-yr); HR 0.90 (0.80–1.02) [nominal] |
+| CV death | 16.4% vs 17.5%; HR 0.93 (0.81–1.06) | 9.6% vs 11.3% (5.7 vs 6.8/100 pt-yr); HR 0.83 (0.71–0.97) [nominal] |
+| All-cause death | 20.3% vs 21.2%; HR 0.95 (0.84–1.07); P=0.38 | 12.3% vs 14.4% (7.3 vs 8.6/100 pt-yr); HR 0.84 (0.74–0.97) [nominal] |
 
-**Population (high-risk worsening HFrEF):**
-- NYHA II–IV; LVEF <45%; mean EF 29%; mean age 67 years; 24% women
-- Median NT-proBNP 2816 pg/mL; 41% NYHA Class III
-- Evidence of recent worsening: hospitalized within 3 months (most patients), hospitalized 3–6 months prior, or IV diuretics within 3 months
-- Background therapy: 60% triple therapy; 15% sacubitril-valsartan; 32% ICD/CRT
-- **Very few patients on SGLT2i** (enrolled 2016–2018 — before broad SGLT2i adoption in HF)
-
-**Dosing:** Starting dose 2.5 mg OD → 5 mg → target 10 mg OD (guided by BP and symptoms); 90.3% at 10-mg target at ~12 months.
-
-**Key results:**
-
-| Outcome | Vericiguat | Placebo | HR (95% CI) | P |
-|---|---|---|---|---|
-| **CV death or first HF hosp (primary)** | **35.5%** | **38.5%** | **0.90 (0.82–0.98)** | **0.02** |
-| First HF hospitalization | 27.4% | 29.6% | 0.90 (0.81–1.00) | — |
-| CV death | 16.4% | 17.5% | 0.93 (0.81–1.06) | — |
-| All-cause death or HF hosp | 37.9% | 40.9% | 0.90 (0.83–0.98) | 0.02 |
-| Total HF hosp (first + recurrent) | 38.3/100 pt-yr | 42.4/100 pt-yr | 0.91 (0.84–0.99) | 0.02 |
-| All-cause death | 20.3% | 21.2% | 0.95 (0.84–1.07) | 0.38 |
-
-- **ARR:** ~4.2 events per 100 patient-years
-- **NNT:** ~24 for 1 year to prevent one primary-outcome event (~28 by 12-month KM estimates)
-- Benefit emerged at ~3 months and persisted throughout
-- Effect consistent across most subgroups **including patients receiving sacubitril-valsartan**
-- **Interaction:** Attenuated benefit in subgroups with very elevated NT-proBNP and older age — possible signal for HF too advanced for benefit
+### Key Clinical Details from VICTORIA and VICTOR
+- **Dosing:** Start at 2.5 mg orally once daily, double at ~2 weeks to 5 mg, and titrate at ~4 weeks to target 10 mg once daily as tolerated by blood pressure and symptoms.
+- **VICTORIA absolute benefit and subgroups:** ARR ~4.2 primary events per 100 patient-years (NNT ~24 for 1 year; ~28 by 12-month Kaplan-Meier estimates), emerging by ~3 months and consistent in patients taking [[entities/Sacubitril-Valsartan|sacubitril-valsartan]] (15%). Benefit appeared attenuated at the highest baseline NT-proBNP levels and older age ([[sources/vericiguat-victoria-nejm-2020|VICTORIA]], rating: very high).
+- **VICTOR secondary and post-hoc mortality signals:** Powered specifically for cardiovascular death (~590 events targeted; analyses triggered by CV death accrual), [[sources/Vericiguat-Chronic-Heart-Lancet-2025|VICTOR]] (rating: very high) observed nominally fewer cardiovascular deaths (ARD −1.7%; −1.1 events/100 pt-yr) and all-cause deaths (ARD −2.1%; −1.3 events/100 pt-yr), with concordant post-hoc signals for sudden cardiac death (2.7% vs 3.6%; HR 0.75; 95% CI 0.56–0.99) and heart failure-related death (2.9% vs 4.0%; HR 0.71; 95% CI 0.54–0.94). Because the primary composite missed (P=0.22), all secondary and post-hoc mortality findings are strictly nominal.
+- **VICTOR background GDMT and subgroups:** The neutral primary composite was consistent regardless of baseline ARNI (HR 0.89 with vs 0.98 without), SGLT2 inhibitor (HR 0.94 with vs 0.92 without), MRA (HR 0.92 with vs 0.94 without), or full quadruple therapy (HR 0.93; 95% CI 0.77–1.12). Exploratory subgroup estimates favored age <65 years (HR 0.76; 95% CI 0.62–0.92 vs ≥65 years HR 1.04) and nonischemic etiology (HR 0.81; 95% CI 0.66–0.99 vs ischemic HR 1.00). KCCQ Overall Summary Score showed no difference at 24 weeks (+0.5; 95% CI −0.5 to 1.6) and modestly less late decline at 72 weeks (+2.4; 95% CI 0.6 to 4.2).
 
 ### Safety Profile
-- Symptomatic hypotension: 9.1% vs 7.9% (P=0.12)
-- Syncope: 4.0% vs 3.5% (P=0.30)
-- **Anemia: 7.6% vs 5.7%** (class effect; Hb decline −0.38 vs −0.14 g/dL at 16 weeks; 1.6% serious vs 0.9%)
-- Slight SBP decline over first 16 weeks, returned to baseline
-- No significant difference in renal function or electrolyte adverse events
+- **Symptomatic hypotension:** 9.1% vs 7.9% (P=0.12) in [[sources/vericiguat-victoria-nejm-2020|VICTORIA]]; 11.3% vs 9.2% in [[sources/Vericiguat-Chronic-Heart-Lancet-2025|VICTOR]], with identical severe hypotension (0.7% vs 0.7%) and minimal week-24 SBP difference (−3.2 vs −2.5 mm Hg). Syncope was 4.0% vs 3.5% (P=0.30) in VICTORIA.
+- **Anemia (class effect):** 7.6% vs 5.7% in VICTORIA (hemoglobin decline −0.38 vs −0.14 g/dL at 16 weeks; serious anemia 1.6% vs 0.9%) and 7.6% vs 6.3% in VICTOR.
+- **Overall tolerability:** Serious adverse events were numerically lower with vericiguat in both trials (32.8% vs 34.8% in VICTORIA; 23.5% vs 24.6% in VICTOR); discontinuations due to adverse events in VICTOR were 8.4% vs 7.3%, with more dose interruptions or down-titrations (19.6% vs 16.0%). Neither trial showed excess renal dysfunction, electrolyte abnormalities, or drug-induced liver injury (0.3% vs 0.4% in VICTOR).
 
 ### Guideline Recommendations
-- **ESC 2026: Class IIb, Level B1** — may be considered in symptomatic HFrEF with **LVEF <45%** despite optimal foundational medical therapy, to reduce HFH and CV death. ([[sources/HF-ESC-2026]], rating: very high)
-- **AHA 2022:** COR 2b, LOE B-R — "may be reasonable" for NYHA II–IV HFrEF with recent worsening event despite GDMT. ([[sources/HF-AHA-2022]])
-- Lower recommendation class (IIb/2b) than the foundational drugs reflects modest relative benefit and absence of mortality reduction.
+- **ESC 2026 (Class IIb, Level B1):** May be considered in symptomatic HFrEF with LVEF <45% despite optimal foundational medical therapy to reduce heart failure hospitalization and cardiovascular death ([[sources/HF-ESC-2026|ESC 2026 HF]], rating: very high). The Task Force notes that VICTORIA's high event rate and short follow-up may explain HFH reduction without CV mortality, while pooled VICTORIA plus VICTOR analyses suggest broader HFrEF effects despite VICTOR missing its primary endpoint.
+- **ACC/AHA 2022 (COR 2b, LOE B-R):** May be reasonable in selected high-risk patients with NYHA class II–IV HFrEF and recent worsening heart failure despite GDMT ([[sources/HF-AHA-2022|AHA 2022 HF]], rating: very high).
 
-### VICTOR — the confirmatory trial that missed
-VICTOR randomised ambulatory HFrEF patients (LVEF ≤40%) **without** a recent worsening event, on contemporary therapy, to vericiguat or placebo. The primary composite of CV death or HFH was neutral (HR 0.93; 95% CI 0.83–1.04; P=0.22) over a median 18.5 months. CV death was numerically lower (9.6% vs 11.3%; HR 0.83; 0.71–0.97) while HFH was identical (HR 0.95). The guideline's reading is that VICTORIA's high event rate and short follow-up explain why it showed HFH reduction without CV mortality, and that pooled VICTORIA plus VICTOR analyses support benefit across the HFrEF spectrum — but the drug has now failed to reproduce its primary endpoint in a second, better-treated population. ([[sources/HF-ESC-2026]])
-
-### Key Contraindications / Drug Interactions
-- Systolic BP <100 mmHg (exclusion criterion in VICTORIA)
-- **Concurrent long-acting nitrates** — risk of excessive hypotension; pharmacodynamic overlap (both ↑cGMP axis)
-- **PDE5 inhibitors** (sildenafil, tadalafil, vardenafil) — risk of excessive hypotension; pharmacodynamic overlap
-- Other sGC stimulators (riociguat) — combination contraindicated
-- Caution with short-acting nitrates; VICTORIA excluded patients on long-acting nitrates
+### Key Contraindications and Drug Interactions
+- Systolic BP <100 mm Hg (exclusion criterion in VICTORIA).
+- Concurrent long-acting nitrates, PDE5 inhibitors (sildenafil, tadalafil, vardenafil), or other sGC stimulators (riociguat) — contraindicated or avoided due to additive cGMP-mediated hypotension.
+- Use caution with short-acting nitrates; eGFR <15 mL/min/1.73 m² was excluded in both VICTORIA and VICTOR.
 
 ## Contradictions / Open Questions
-- **No all-cause mortality benefit:** VICTORIA showed HR 0.95 (P=0.38) for all-cause death. Short median follow-up (10.8 months) may have been insufficient — mortality benefit of other HF drugs typically emerges later. Whether longer follow-up would reveal mortality benefit is unknown. ([[sources/vericiguat-victoria-nejm-2020]], rating: very high)
-- **Unknown incremental benefit over 4-pillar GDMT with SGLT2i:** Trial enrolled 2016–2018 with very few patients on SGLT2i. The modern standard of care includes SGLT2i as a fourth pillar (COR 1A). Whether vericiguat provides additional benefit on top of full 4-pillar therapy (including SGLT2i) is unresolved. ([[sources/vericiguat-victoria-nejm-2020]])
-- **Very elevated NT-proBNP subgroup:** Apparent attenuation of benefit at highest NT-proBNP levels raises the question of whether these patients have HF too advanced for vericiguat to be effective — versus play of chance. Concurrent advanced age and reduced renal function in this subgroup confound interpretation. ([[sources/vericiguat-victoria-nejm-2020]])
-- **sGC stimulation failed in HFpEF (RELAX, VITALITY, SOCRATES):** Related pharmacological approaches targeting the cGMP axis (PDE5i in HFpEF, sGC stimulation in HFpEF) consistently failed. VICTORIA's positive result is specific to **worsening HFrEF** — not a validation of the cGMP axis across all HF phenotypes. See [[entities/TTN]] for context. ([[sources/HF-AHA-2022]])
+- **Discordant primary vs mortality outcomes between VICTORIA and VICTOR:** [[sources/vericiguat-victoria-nejm-2020|VICTORIA]] (high-risk worsening HFrEF, 10.8-month median follow-up) met its primary composite via heart failure hospitalization reduction (HR 0.90) without reducing CV death (HR 0.93) or all-cause death (HR 0.95). Conversely, [[sources/Vericiguat-Chronic-Heart-Lancet-2025|VICTOR]] (lower-risk ambulatory HFrEF, 18.5-month median follow-up, high ARNI/SGLT2i use) missed its primary composite (HR 0.93; P=0.22) with no HF hospitalization benefit (HR 0.95) yet showed nominal reductions in CV death (HR 0.83) and all-cause death (HR 0.84). Because VICTOR's primary endpoint was neutral, whether the mortality reduction represents a true late survival benefit masked by contemporary GDMT hospitalization suppression or a chance secondary finding remains unresolved.
+- **Incremental value over contemporary quadruple GDMT:** VICTOR tested vericiguat on top of high contemporary therapy (56.0% ARNI, 59.1% SGLT2i, 44.4% full quadruple therapy) and failed to reduce the primary composite overall or in the quadruple-therapy subgroup (HR 0.93; 95% CI 0.77–1.12). Whether adding vericiguat to full 4-pillar GDMT in worsening HFrEF (the VICTORIA indication) retains VICTORIA's absolute benefit has not been directly tested in a dedicated worsening-HF trial.
+- **NT-proBNP ceiling and advanced HF:** VICTORIA showed attenuated benefit in the highest NT-proBNP quartile, prompting VICTOR to cap screening NT-proBNP at 6,000 pg/mL. Within VICTOR's 600–6,000 pg/mL band, no NT-proBNP attenuation occurred (Q4 >2,393 pg/mL: HR 0.93), leaving efficacy above 6,000 pg/mL unestablished.
+- **sGC stimulation failed in HFpEF (RELAX, VITALITY, SOCRATES):** Related cGMP-axis interventions consistently failed in [[entities/HFpEF]]; vericiguat's clinical evidence remains confined to HFrEF (see [[entities/TTN]] for mechanistic context; [[sources/HF-AHA-2022|AHA 2022 HF]]).
 
 ## Connections
+- Related to [[entities/HFrEF]] and [[entities/HFrEF]]
 - Related to [[entities/Heart-Failure]]
 - Related to [[entities/DCM]]
 - Related to [[entities/HFpEF]] — contrast: cGMP-targeting drugs failed in HFpEF
-- Related to [[entities/TTN]] — cGMP-PKG axis and its HFpEF failures contextualise VICTORIA's HFrEF-specific benefit
+- Related to [[entities/TTN]] — cGMP-PKG axis and its HFpEF failures contextualize vericiguat's HFrEF-specific role
+- Related to [[entities/Sacubitril-Valsartan]] — background ARNI therapy in 15% of VICTORIA and 56% of VICTOR
 
 ## Sources
-- [[sources/HF-ESC-2026]]
+- [[sources/Vericiguat-Chronic-Heart-Lancet-2025]]
 - [[sources/vericiguat-victoria-nejm-2020]]
+- [[sources/HF-ESC-2026]]
 - [[sources/HF-AHA-2022]]

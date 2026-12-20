@@ -145,8 +145,8 @@ The authors position LRFM as an integral disease-modifying component of the 2024
 - [[concepts/OSA-Arrhythmogenic-Substrate]]
 - [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]]
 - [[concepts/Hypertension-Management]]
-- [[concepts/HFrEF-Management]]
-- [[concepts/HFpEF-Management]]
+- [[entities/HFrEF]]
+- [[entities/HFpEF]]
 - [[concepts/Heart-Healthy-Dietary-Patterns]]
 
 ## Key Entities Mentioned

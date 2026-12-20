@@ -89,7 +89,7 @@ The outcome evidence for cardiac resynchronization therapy rests on five trials 
 - [[concepts/CSP-vs-Biventricular-Pacing]] — whether conduction system pacing reproduces or exceeds these outcomes
 - [[entities/CRT-Devices]] — CRT-P and CRT-D device selection and follow-up
 - [[entities/ICD]] — the defibrillator component of CRT-D
-- [[concepts/HFrEF-Management]] — CRT within the overall treatment pathway
+- [[entities/HFrEF]] — CRT within the overall treatment pathway
 - [[concepts/Sudden-Cardiac-Death]] — the arrhythmic risk the defibrillator addresses
 - [[concepts/Pacing-Induced-Cardiomyopathy]] — the mirror-image problem of RV pacing
 

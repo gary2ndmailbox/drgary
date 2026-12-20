@@ -158,7 +158,7 @@ Secondary mitral regurgitation (SMR) is mitral regurgitation (MR) in which the v
 - Part of [[concepts/Mitral-Regurgitation]] — the parent overview
 - Related to [[concepts/Primary-Mitral-Regurgitation]] — the intrinsic-apparatus counterpart
 - Related to [[concepts/Valvular-Heart-Disease]] — the acquired valve disease framework
-- Related to [[concepts/HFrEF-Management]] — medical therapy before valve intervention
+- Related to [[entities/HFrEF]] — medical therapy before valve intervention
 - Related to [[concepts/Tricuspid-Regurgitation]] — concomitant right-sided disease is common and worsens prognosis
 - Related to [[concepts/Valvular-Heart-Disease]] — Heart Team assessment before TEER or surgery
 - Related to [[entities/Heart-Failure]] — the syndrome that ventricular SMR complicates

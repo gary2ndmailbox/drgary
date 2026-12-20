@@ -1,8 +1,8 @@
 ---
 dg-publish: true
 title: "Iron Deficiency in Heart Failure"
-tags: [iron-deficiency, heart-failure, HFrEF, intravenous-iron, ferric-carboxymaltose]
-last_updated: 2026-05-17
+tags: [iron-deficiency, heart-failure, HFrEF, intravenous-iron, ferric-carboxymaltose, ferric-derisomaltose]
+last_updated: 2026-12-20
 aliases: ["IV Iron HF", "Ferric Carboxymaltose"]
 summary: "Iron deficiency (ID) in heart failure is defined as ferritin <100 ng/mL (absolute ID) OR ferritin 100–300 ng/mL with transferrin saturation (TSAT) <20% (functional ID)."
 ---
@@ -30,9 +30,9 @@ Iron deficiency (ID) in heart failure is defined as ferritin <100 ng/mL (absolut
 
 ### Intravenous Iron — Evidence for Clinical Events (Hospitalizations/Mortality)
 - **AFFIRM-AHF (Ponikowski et al., Lancet 2020; n=1,132; acute HF + LVEF <50%):** FCM at discharge vs placebo; primary composite (CV death + total HF hospitalizations) rate ratio 0.79 (95% CI 0.62–1.01; P=0.059) — near-significant; total HF hospitalizations RR 0.74 (P=0.013); CV death HR 1.07 (NS). Pre-specified sensitivity analysis excluding COVID-affected events: significant. ([[sources/HF-update-ESC-2023]], rating: very high)
-- **IRONMAN (Kalra et al., Lancet 2022; n≈1,137; HF + LVEF <45%; 15% enrolled inpatient):** Ferric derisomaltose vs usual care; recurrent HF hospitalizations + CV death rate ratio 0.82 (95% CI 0.66–1.02; P=0.070) — near-significant. Sensitivity analysis (adjusting for COVID): RR 0.76 (P=0.024). ([[sources/HF-update-ESC-2023]], rating: very high)
-- **HEART-FID (Mentz et al., NEJM 2023; n=3,065; ambulatory HFrEF LVEF ≤40%):** FCM vs placebo; hierarchical primary composite (death/HF hosp/6MWT) win ratio 1.10 (99% CI 0.99–1.23; P=0.02) — **did not meet pre-specified threshold of p<0.01**; main secondary (CV death/HF hosp) HR 0.93 (96% CI 0.81–1.06) — NS. ([[sources/fe-hf-heartfid-nejm-2023]], rating: high)
-- **Guideline recommendation for hospitalisation reduction:** ESC **Class IIa, Level A** — IV FCM or ferric derisomaltose to reduce risk of HF hospitalisation, based primarily on AFFIRM-AHF and IRONMAN. HEART-FID results do not currently change this recommendation but add nuance. ([[sources/HF-update-ESC-2023]], rating: very high)
+- **[[sources/Intravenous-Ferric-Derisomaltose-Lancet-2022|IRONMAN]] (Kalra et al., Lancet 2022; n=1,137; symptomatic HF, LVEF ≤45%; 67% outpatient, 18% recent HF admission, 14% inpatient; TSAT <20% or ferritin <100 µg/L; median follow-up 2.7 years):** Open-label, blinded-endpoint UK trial of rapid high-dose IV ferric derisomaltose vs usual care; primary composite of recurrent HF hospitalizations and CV death narrowly missed statistical significance (336 vs 411 events; 22.4 vs 27.5 per 100 patient-years; RR 0.82, 95% CI 0.66–1.02; P=0.070), diluted by COVID-19 disruption to clinic redosing and 17% non-protocol IV iron crossover in usual care. In the prespecified COVID-19 sensitivity analysis (91% of cohort, n=1,063; censored Sept 30, 2020), the primary endpoint reached significance (22.3 vs 29.3 per 100 patient-years; RR 0.76, 95% CI 0.58–1.00; P=0.047). Secondary findings favored ferric derisomaltose for 4-month MLHFQ overall (−3.33, P=0.050) and physical scores (−1.98, P=0.0071), without sustained 20-month QoL or 6MWT gains; cardiac serious adverse events were significantly reduced (36% vs 43%; difference −7.00%, P=0.016) with no excess infection deaths (6% vs 5%; P=0.43) or infection hospitalizations (11.7 vs 14.2/100 py; P=0.16). ([[sources/Intravenous-Ferric-Derisomaltose-Lancet-2022]], rating: high)
+- **[[sources/fe-hf-heartfid-nejm-2023|HEART-FID]] (Mentz et al., NEJM 2023; n=3,065; ambulatory HFrEF LVEF ≤40%):** FCM vs placebo; hierarchical primary composite (death/HF hosp/6MWT) win ratio 1.10 (99% CI 0.99–1.23; P=0.02) — **did not meet pre-specified threshold of p<0.01**; main secondary (CV death/HF hosp) HR 0.93 (96% CI 0.81–1.06) — NS. ([[sources/fe-hf-heartfid-nejm-2023]], rating: high)
+- **Guideline recommendation for hospitalization reduction:** ESC **Class IIa, Level A** — IV FCM or ferric derisomaltose to reduce risk of HF hospitalization, based primarily on AFFIRM-AHF and [[sources/Intravenous-Ferric-Derisomaltose-Lancet-2022|IRONMAN]]. [[sources/fe-hf-heartfid-nejm-2023|HEART-FID]] results do not currently change this recommendation but add nuance. ([[sources/HF-update-ESC-2023]], rating: very high)
 
 ### Why HEART-FID vs AFFIRM-AHF Differ
 - **Patient risk profile:** HEART-FID placebo arm had 17.3 CV events/100 pt-yr vs 47.1 in AFFIRM-AHF — ~2.7× lower baseline risk, reducing absolute treatment effect.
@@ -45,8 +45,8 @@ Iron deficiency (ID) in heart failure is defined as ferritin <100 ng/mL (absolut
 ## Contradictions / Open Questions
 - **Class I recommendation (symptoms/QoL) vs HEART-FID neutral events endpoint:** The ESC Class I upgrade for IV iron (symptoms) was based on FAIR-HF/CONFIRM-HF/EFFECT-HF. HEART-FID, the largest and most rigorously powered events trial, failed to show significant benefit — raising the question of whether benefit in ambulatory patients is real and whether benefit is confined to the peri-acute discharge window. ([[sources/fe-hf-heartfid-nejm-2023]], rating: high; [[sources/HF-update-ESC-2023]], rating: very high)
 - **Optimal iron deficiency definition:** Ferritin-based criteria (used in all major trials) vs TSAT <20% alone (bone marrow–validated): recent scientific statements suggest TSAT <20% is more biologically meaningful. Mixed criteria enrollment in trials may have diluted treatment effect by including patients who were not truly iron-deficient. ([[sources/fe-hf-heartfid-nejm-2023]], rating: high)
-- **HFpEF: evidence gap:** HEART-FID enrolled LVEF ≤40%; AFFIRM-AHF/IRONMAN included up to LVEF <50%. No trial has specifically demonstrated hospitalization or mortality benefit from IV iron in HFpEF. ESC recommendation explicitly notes that further evidence in LVEF >50% is needed. ([[sources/fe-hf-heartfid-nejm-2023]], rating: high)
-- **Interaction with SGLT2 inhibitors:** Only 8% of HEART-FID patients were on SGLT2 inhibitors; the incremental benefit of IV iron on top of modern quadruple GDMT (ARNi + BB + MRA + SGLT2i) is not established. ([[sources/fe-hf-heartfid-nejm-2023]], rating: high)
+- **HFpEF: evidence gap:** [[sources/fe-hf-heartfid-nejm-2023|HEART-FID]] enrolled LVEF ≤40%, [[sources/Intravenous-Ferric-Derisomaltose-Lancet-2022|IRONMAN]] enrolled LVEF ≤45%, and AFFIRM-AHF enrolled LVEF <50%. No trial has specifically demonstrated hospitalization or mortality benefit from IV iron in HFpEF. ESC recommendation explicitly notes that further evidence in LVEF >50% is needed. ([[sources/fe-hf-heartfid-nejm-2023]], rating: high; [[sources/Intravenous-Ferric-Derisomaltose-Lancet-2022]], rating: high)
+- **Interaction with SGLT2 inhibitors:** Only 8% of [[sources/fe-hf-heartfid-nejm-2023|HEART-FID]] patients and 2%–3% of [[sources/Intravenous-Ferric-Derisomaltose-Lancet-2022|IRONMAN]] patients were on SGLT2 inhibitors at baseline; the incremental benefit of IV iron on top of modern quadruple GDMT (ARNI + BB + MRA + SGLT2i) is not established. ([[sources/fe-hf-heartfid-nejm-2023]], rating: high; [[sources/Intravenous-Ferric-Derisomaltose-Lancet-2022]], rating: high)
 
 ## Connections
 - Related to [[entities/HFrEF]] — primary clinical context; iron deficiency management section
@@ -60,3 +60,4 @@ Iron deficiency (ID) in heart failure is defined as ferritin <100 ng/mL (absolut
 - [[sources/HF-update-ESC-2023]]
 - [[sources/HF-AHA-2022]]
 - [[sources/fe-hf-heartfid-nejm-2023]]
+- [[sources/Intravenous-Ferric-Derisomaltose-Lancet-2022]]

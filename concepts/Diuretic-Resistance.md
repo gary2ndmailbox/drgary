@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Diuretic Resistance"
 tags: [diuretic-resistance, heart-failure, kidney-dysfunction, cardiorenal-syndrome]
-last_updated: 2026-11-20
+last_updated: 2026-12-20
 aliases: ["Loop Diuretic Resistance", "Sequential Nephron Blockade"]
 summary: "Diuretic resistance is defined as the attenuation of the maximal diuretic effect that ultimately limits sodium and chloride excretion despite increasing doses of loop diuretics."
 ---
@@ -30,7 +30,7 @@ Diuretic resistance is defined as the attenuation of the maximal diuretic effect
 
 ### Strategies to Overcome Diuretic Resistance ([[sources/cardiorenal-aha-2019]], rating: very high)
 - **Increased dosing frequency** (not just dose escalation) — particularly effective in CKD where the peak effect is preserved but duration is limited
-- **Combination thiazide diuretics:** Thiazide-type diuretics inhibit downstream (DCT) sodium uptake, overcoming distal tubular hypertrophy; can augment furosemide-induced sodium excretion. Note: large-scale RCT evidence in HF/CRS is lacking
+- **Combination thiazide diuretics:** Thiazide-type diuretics inhibit distal convoluted tubule sodium reabsorption, overcoming distal tubular hypertrophy and augmenting loop-diuretic natriuresis. In [[sources/Combining-Loop-Thiazide-EHJ-2023|CLOROTIC]] (rating: high), adding eGFR-dosed oral hydrochlorothiazide to intravenous furosemide improved 72-hour weight loss and diuretic efficiency in chronic loop-diuretic-treated decompensated HF, though without reducing dyspnea or 90-day mortality or rehospitalization and with higher rates of creatinine elevation and hypokalemia
 - **ATHENA-HF (spironolactone vs placebo in AHF):** Did not demonstrate significant clinical benefit for the potassium-sparing distal segment approach in acute HF
 - **Intravenous / subcutaneous administration:** Ensures 100% bioavailability when oral absorption is unreliable
 - **Torsemide preference:** Longer half-life, more predictable oral bioavailability; may be more effective than furosemide per several small studies and meta-analysis
@@ -44,6 +44,22 @@ Diuretic resistance is defined as the attenuation of the maximal diuretic effect
 - **Subgroup signal:** Less benefit in patients on higher oral loop diuretic maintenance doses, possibly reflecting more established diuretic resistance requiring broader intervention.
 - **Key exclusion:** SGLT2 inhibitors were excluded (both act proximally; no combination data exist). Results apply to patients with established chronic loop diuretic therapy — not de novo HF.
 - First large RCT to demonstrate that proximal tubular blockade enhances decongestion in ADHF. Supports natriuresis (not just urine output) as a clinically meaningful diuretic response metric.
+
+### Hydrochlorothiazide Sequential Nephron Blockade (CLOROTIC)
+[[sources/Combining-Loop-Thiazide-EHJ-2023|CLOROTIC]] (rating: high; n=230; 26 Spanish centers; double-blind, placebo-controlled; median age 83 years; 65.3% LVEF ≥50%; median eGFR 43 mL/min/1.73 m²) is the first multicenter randomized trial of oral hydrochlorothiazide (HCTZ) added to standardized intravenous furosemide (low-dose DOSE-AHF protocol) in chronic decompensated HF patients taking 80–240 mg/day baseline oral furosemide. Oral HCTZ was given for 5 days using an eGFR-stratified regimen (>50 mL/min: 25 mg/day; 20–50 mL/min: 50 mg/day; <20 mL/min: 100 mg/day), demonstrating preserved diuretic efficacy even at eGFR <30 mL/min/1.73 m².
+
+| Endpoint | HCTZ (n=114) | Placebo (n=116) | Effect / P Value |
+|---|---|---|---|
+| **Coprimary:** Weight change at 72 h | −2.3 kg | −1.5 kg | Adjusted diff −1.14 kg (95% CI −1.84 to −0.42); P=0.002 |
+| **Coprimary:** Dyspnea VAS AUC at 72 h | 960 | 720 | P=0.497 (no difference) |
+| Weight change at 96 h | −2.5 kg | −1.5 kg | Adjusted diff −1.57 kg (95% CI −2.35 to −0.76); P<0.001 |
+| 24-hour diuresis / 96 h spot urine Na+ | 1,775 mL / 64 mmol/L | 1,400 mL / 47 mmol/L | P=0.05 / P=0.004 |
+| Weight loss per 40 mg furosemide (72 h & 96 h) | −0.4 kg | −0.2 kg | P<0.001 at both time points |
+| 90-day all-cause mortality / rehospitalization | 20.2% / 37.7% | 16.4% / 34.5% | HR 1.26 (0.68–2.34; P=0.46) / HR 1.25 (0.81–1.93; P=0.32) |
+| Impaired renal function (Cr >26.5 µmol/L or eGFR drop >50%) | 53 (46.5%) | 20 (17.2%) | P<0.001 (eGFR drop >50%: 0.9% vs 0.9%) |
+| Hypokalemia K+ ≤3.0 mmol/L (post hoc) / ≤2.5 mmol/L | 43 (40.6%) / 2 (1.8%) | 18 (16.1%) / 0 (0%) | P<0.001 / P=0.245 |
+
+Hospital length of stay did not differ (7.0 vs 7.0 days; P=0.170, confounded by a mandatory 5-day inpatient monitoring period), serious adverse events were equal (23% vs 23%; P=0.93), and no symptomatic hypotension or excess hyponatremia (Na+ ≤125 mmol/L: 2.6% vs 1.7%; P=0.682) occurred. Loop diuretic dose reduction by day 5 was more common with HCTZ (31.5% vs 17.4%; P=0.045), and discharge weight loss no longer differed significantly (−2.95 vs −2.20 kg; P=0.261).
 
 ### Natriuresis-Guided Diuretic Therapy — PUSH-AHF
 
@@ -65,7 +81,7 @@ The only randomized test of whether measuring natriuresis and acting on it chang
 - Blood volume represents only a small fraction of extracellular volume; plasma refill from extracellular space limits neurohormonal triggering
 
 ## Contradictions / Open Questions
-- No large-scale RCT comparing thiazide augmentation strategy to standard loop diuretic therapy specifically in CRS or HF
+- **Thiazide augmentation improves weight loss at the cost of renal and potassium perturbations, without hard outcome benefit:** [[sources/Combining-Loop-Thiazide-EHJ-2023|CLOROTIC]] (rating: high) supplied double-blind RCT evidence for oral hydrochlorothiazide in chronic loop-diuretic-treated ADHF, but halted early at n=230, failed to improve dyspnea or 90-day mortality/rehospitalization (HRs 1.25–1.26, underpowered), and substantially increased acute creatinine elevation (46.5% vs 17.2%) and hypokalemia ≤3.0 mmol/L (40.6% vs 16.1%) without post-discharge laboratory follow-up to confirm reversibility. Neither head-to-head trials comparing hydrochlorothiazide with proximal blockade ([[sources/acetazolamide-acutehf-nejm-2022|ADVOR]]) nor data atop contemporary SGLT2 inhibitor therapy exist.
 - Optimal biomarker to guide diuretic dosing (diuretic efficiency metric) not yet validated in prospective trials
 - Whether diuretics promote renal injury in severe baseline CKD (stage 4–5) remains uncertain ([[sources/cardiorenal-aha-2019]], rating: very high)
 - Hypochloremia as a therapeutic target in diuretic resistance has not been prospectively validated
@@ -79,9 +95,11 @@ The only randomized test of whether measuring natriuresis and acting on it chang
 - Related to [[entities/Heart-Failure]]
 - Related to [[entities/HFpEF]]
 - Related to [[sources/acetazolamide-acutehf-nejm-2022]] — ADVOR RCT; first large trial of proximal tubular blockade in ADHF
+- Related to [[sources/Combining-Loop-Thiazide-EHJ-2023]] — CLOROTIC RCT; first multicenter double-blind trial of oral hydrochlorothiazide sequential nephron blockade in ADHF
 - Related to [[concepts/Decompensated-HF-Management]] — where the natriuresis-guided recommendation now carries its trial data
 
 ## Sources
 - [[sources/cardiorenal-aha-2019]]
 - [[sources/acetazolamide-acutehf-nejm-2022]]
+- [[sources/Combining-Loop-Thiazide-EHJ-2023]]
 - [[sources/push-ahf-natmed-2023]]

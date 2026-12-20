@@ -2,246 +2,140 @@
 dg-publish: true
 title: "Heart Failure"
 tags: [heart-failure, HFrEF, HFpEF, classification, guidelines, decompensated-heart-failure]
-last_updated: 2026-12-09
+last_updated: 2026-12-20
 aliases: ["HF", "CHF", "Congestive Heart Failure"]
-summary: "Clinical syndrome of congestion or impaired perfusion due to structural/functional cardiac disease; covers ESC 2026 (HFrEF <50% vs HFpEF ≥50%) vs AHA 2022 classification, A–D staging, and cross-EF SGLT2i/MRA pillars."
+summary: "Clinical syndrome of congestion or impaired perfusion from structural or functional cardiac disease; synthesizes ESC 2026 (HFrEF <50% vs HFpEF ≥50%) and AHA/ACC/HFSA 2022 classification, Stages A–D, universal diagnostics, cross-EF SGLT2i/MRA therapy, CKD thresholds, and Stage D advanced HF."
 ---
 
 # Heart Failure
 
-**Contents.** [[#Details]] · [[#Key Facts]] · [[#Classification]] · [[#Pathophysiology]] · [[#Diagnosis]] · [[#Advanced heart failure]] · [[#Special populations]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+## Introduction
 
-**Detailed pages.**
+Heart failure (HF) is a clinical syndrome of symptoms (dyspnea, ankle swelling, fatigue) and/or signs (elevated jugular venous pressure, pulmonary crackles, peripheral edema) caused by a structural or functional cardiac abnormality that raises intracardiac pressures or limits cardiac output at rest or during exertion ([[sources/HF-ESC-2026|ESC 2026 HF]], rating: very high; [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]]). It affects 1–3% of adults in developed countries (>10% over age 70), averages one hospitalization per year (63% for non-cardiovascular causes), and carries ~20% one-year and 53–67% five-year mortality ([[sources/HF-ESC-2021|ESC 2021 HF]], rating: very high; [[sources/HF-ESC-2026|ESC 2026 HF]]). While [[sources/HF-ESC-2026|ESC 2026 HF]] abolished HFmrEF into a two-phenotype split ([[entities/HFrEF]] <50% vs [[entities/HFpEF]] ≥50% never previously <50%) and [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] retained four LVEF categories, both guidelines share Stages A–D prevention-to-advanced staging. Across all symptomatic HF regardless of LVEF, SGLT2 inhibitors and MRAs form the universal pharmacological base, after which management diverges cleanly into phenotype-specific pathways ([[entities/HFrEF]], [[entities/HFpEF]], and [[concepts/Decompensated-HF-Management]]).
 
-| Detailed page | Role | Covers |
-|---|---|---|
-| [[entities/HFrEF]] | Phenotype | LVEF <50% (ESC 2026), eccentric remodeling, HFimpEF, diagnosis |
-| [[entities/HFpEF]] | Phenotype | LVEF ≥50%, H2FPEF/HFA-PEFF scores, ASE algorithm, latent HFpEF |
-| [[concepts/HFrEF-Management]] | Therapy | Four pillars (~73% mortality reduction), devices, sequencing, drugs to avoid |
-| [[concepts/HFpEF-Management]] | Therapy | SGLT2i + MRA (Class I/A), obesity-HFpEF incretins, iron, etiology-specific therapy |
-| [[concepts/Decompensated-HF-Management]] | Acute care | Four ESC 2026 categories, natriuresis-guided decongestion, STRONG-HF 6-week window |
-| [[concepts/Diuretic-Resistance]] | Acute care | Sequential nephron blockade (acetazolamide, thiazides), natriuretic response |
-| [[concepts/Iron-Deficiency-in-HF]] | Comorbidity | Diagnostic cutoffs and IV ferric carboxymaltose/derisomaltose trials |
-| [[concepts/Cardiogenic-Shock]] | Critical care | SCAI staging, MCS selection, CULPRIT-SHOCK, DanGer Shock |
+## Guideline Recommendations Summary
 
-## Details
-
-Heart failure is a clinical syndrome of symptoms (dyspnoea, ankle swelling, fatigue) and/or signs (elevated jugular venous pressure, pulmonary crackles, peripheral oedema) caused by a cardiac structural or functional abnormality that raises intracardiac pressures or limits cardiac output at rest or on effort. The 2026 ESC guideline abolished HFmrEF and divided HF into two phenotypes — HFrEF at LVEF <50% and HFpEF at LVEF ≥50% never previously below 50% — on the argument that LVEF 41–49% behaves like HFrEF. Stages A–D are now shared by both guidelines, which gives the classification a lever for intervening before symptoms appear. ([[sources/HF-ESC-2026]], rating: very high; [[sources/HF-AHA-2022]])
-
-Two drugs are foundational across the syndrome: SGLT2 inhibitors and MRAs are Class I, Level A in all symptomatic HF regardless of ejection fraction. Everything after that follows the phenotype — HFrEF adds a beta-blocker and a renin-axis inhibitor and is the only phenotype with device therapy that has randomised mortality evidence; HFpEF adds comorbidity control and has no mortality-reducing drug. ([[sources/HF-ESC-2026]])
-
-## Key Facts
-
-- **Prevalence** is 1–2% of adults in developed countries, above 10% over age 70; one-year mortality is about 20% and five-year mortality 53–67%. ([[sources/HF-ESC-2021]], rating: very high)
-- **Hospitalisation averages once per year,** and 63% of admissions are for non-cardiovascular causes; AF, BMI, HbA1c and eGFR are the key predictors. ([[sources/HF-ESC-2021]])
-- **SGLT2 inhibitors and MRAs are Class I, Level A across the ejection-fraction spectrum.** The HFpEF MRA recommendation rests on a pooled TOPCAT and FINEARTS-HF analysis rather than a positive spironolactone trial. ([[sources/HF-ESC-2026]], rating: very high; [[sources/finerenone-hfpef-fineartshf-nejm-2024]])
-- **HF is the leading indication for cardiac transplantation in adults,** and advanced HF is defined by therapeutic refractoriness rather than by EF alone. ([[sources/HF-ESC-2021]]; [[sources/HF-AHA-2022]])
-
-## Classification
-
-### LVEF phenotypes — ESC 2026 versus ACC/AHA 2022
-
-The two guidelines no longer share a classification. ESC abolished HFmrEF in 2026 and raised the HFrEF ceiling to 50%; AHA/ACC/HFSA kept four categories in 2022 and is still the reference used in the United States.
-
-| Phenotype | ESC 2026 | ACC/AHA/HFSA 2022 | Consequence of the difference |
-| --- | --- | --- | --- |
-| [[HFrEF]] | **LVEF <50%** + symptoms and/or signs | LVEF ≤40% + symptoms and/or signs | ESC covers the whole 41–49% band; AHA splits it off as HFmrEF |
-| HFmrEF | **Abolished** — absorbed into HFrEF | LVEF 41–49% **plus** evidence of raised filling pressures | A patient at 45% is HFrEF in Europe and HFmrEF in the US, and inherits different recommendation sets |
-| [[HFpEF]] | LVEF ≥50%, **never previously <50%**, + structural/functional abnormality + raised natriuretic peptides | LVEF ≥50% + evidence of raised filling pressures | Only ESC has the "never previously <50%" clause, which routes recovered-EF patients to HFimpEF rather than HFpEF |
-| HFimpEF | Prior LVEF <50% with ≥10% absolute rise to >40% | Previous LVEF ≤40% with follow-up >40% | Same clinical intent — remission, not recovery — but different entry points and denominators |
-| Staging | Stages A–D, newly adopted | Stages A–D, originators | The one part of the classification both now share |
-
-(Table: [[sources/HF-ESC-2026]], rating: very high; [[sources/HF-AHA-2022]])
-
-**Therapy maps onto the same split.** If 41–49% is HFrEF, the band inherits all four foundational drugs at Class I; if it is HFmrEF, it gets an SGLT2i at COR 2a and everything else at COR 2b. Identical trial data, materially different treatment intensity.
-
-### Why HFmrEF was abolished — and why it survives in the US
-
-HFmrEF existed from 2016 to 2026 without a dedicated trial: the 41–49% band was always analysed as a subgroup, and both pivotal SGLT2i trials enrolled LVEF >40%. The 2026 Task Force retired it because aetiology, pathophysiology and treatment response resemble HFrEF. The European recommendation is therefore stronger than its evidence, while the American guideline still treats the band as a distinct entity requiring documented raised filling pressures. The disagreement is about whether 41–49% is a phenotype or a transition state. ([[sources/HF-ESC-2026]], rating: very high; [[sources/HF-AHA-2022]])
-
-### Staging A–D
-
-The A–D stages are orthogonal to the LVEF phenotypes — a patient has both.
-
-| Stage | Definition | Action |
-|---|---|---|
-| A — At risk | Risk factors only; no structural disease, symptoms or biomarkers | SBP <130 mmHg (I/A); SGLT2i in T2DM at risk or with CKD (I/A); finerenone in T2DM with CKD (I/A); GLP-1 RA IIa/A |
-| B — Pre-HF | Structural disease, elevated filling pressures or elevated BNP/troponin without symptoms or signs | ACE-I/ARB if LVEF ≤40% (I/A); beta-blocker if LVEF <50% (I/B1); eplerenone after MI with LVEF ≤40% plus HF or diabetes (I/B1) |
-| C | Structural disease with current or prior symptoms | Foundational medical therapy, additional therapy, device therapy, comorbidity control |
-| D | Advanced: persistent severe symptoms and cardiogenic impairment despite optimised therapy | Advanced HF centre referral (I/A), transplant, LVAD, inotropes, palliative care |
-
-(Table: [[sources/HF-ESC-2026]], rating: very high; [[sources/HF-AHA-2022]])
-
-Stage B is where the two guidelines earn their keep: the ESC 2026 beta-blocker recommendation extends to LVEF <50%, on an individual-patient meta-analysis showing similar mortality reduction at LVEF 40–50%.
-
-### HFimpEF
-
-- **Definition and action.** An absolute LVEF rise of ≥10% to above 40% after treatment, framed as remission rather than recovery. Continue treatment even when asymptomatic (ESC Class I/C; AHA COR 1); withdrawal in TRED-HF produced 40% relapse within six months, and the only counter-evidence, from the open-label CATHEDRAL-HF pilot, did not change the recommendation. ([[sources/HF-ESC-2026]], rating: very high; [[sources/HF-AHA-2022]])
-- **One narrow exception.** Gradual withdrawal may be considered (IIb/C) in highly selected patients with complete normalisation of LV function, volume and natriuretic peptides after treatment of a reversible cause. Full phenotype detail: [[entities/HFrEF]].
-
-## Pathophysiology
-
-- **Neurohormonal activation.** Reduced cardiac output triggers RAAS and sympathetic activation. Initially compensatory, chronic excess drives maladaptive remodelling — hypertrophy, apoptosis, interstitial fibrosis and progressive dilatation or stiffening — with natriuretic peptides released in proportion to wall stress. ([[sources/HF-ESC-2021]], rating: very high)
-- **Forward and backward failure.** Low output produces fatigue and exercise intolerance; raised filling pressures produce pulmonary congestion on the left and raised JVP or peripheral oedema on the right. HFrEF is driven by reduced contractility; HFpEF by impaired relaxation and increased stiffness at normal or near-normal volumes. Full phenotype mechanisms: [[entities/HFrEF]] and [[entities/HFpEF]].
-- **Remodelling runs in opposite geometric directions.** HFrEF shows eccentric dilatation from volume overload; HFpEF shows concentric hypertrophy from pressure or metabolic load. GDMT reverses eccentric remodelling — the HFimpEF phenotype — but does not remove the underlying structural risk. ([[sources/HF-AHA-2022]])
-- **Cardiorenal interaction.** Venous congestion and reduced renal perfusion pressure both impair kidney function, and over two-thirds of advanced HF patients have kidney dysfunction. A creatinine rise during aggressive decongestion does not equate to tubular injury. Full framework: [[concepts/Cardiorenal-Syndrome]]. ([[sources/AKI-HF-AHA-2024]], rating: very high)
-- **Arrhythmic substrate.** HF produces ventricular ionic remodelling — ↑INaLate, ↑If, ↑NCX1, ↓IKr/IKs/Ito/IK1 — raising arrhythmic risk independently of LVEF and lowering repolarisation reserve. Full detail: [[concepts/Electrical-Remodeling]]. ([[sources/membrane-potential-physrev-2021]], rating: very high)
-
-## Diagnosis
-
-### Natriuretic peptides and structural criteria
-
-- HFpEF requires LVEF ≥50% plus objective diastolic dysfunction or raised filling pressures plus elevated natriuretic peptides; the more abnormalities present, the higher the likelihood. Full algorithm: [[entities/HFpEF]]. ([[sources/HF-ESC-2021]], rating: very high)
-- Up to 30% of HFpEF patients have normal natriuretic peptides, most often because obesity increases BNP clearance; a normal value does not exclude the diagnosis. ([[sources/echo-hfpef-ase-2025]], rating: very high)
-- In borderline haemodynamics (PAWP 13–15 mmHg with HFpEF features), exercise or fluid challenge may be considered (Class IIb) to unmask occult post-capillary pulmonary hypertension. ([[sources/PHT-ESC-2022]], rating: very high)
-
-### Cardiac troponin in decompensated heart failure
-
-- Up to 90% of patients with acute HF have cTnT above the sex-specific 99th percentile URL through ischaemia, supply–demand mismatch, apoptosis, autophagy, infiltrative and inflammatory injury, and neurohormone-driven injury; preload-induced stretch is a proposed non-ischaemic mechanism. ([[sources/5thMI-AHA-2026]], rating: very high)
-- Troponin and ECG on admission are recommended in new-onset or acutely decompensated HF, and serial measurement improves discrimination, but CAD and regional wall motion abnormalities are common baseline findings, so imaging is often needed before an ischaemic cause can be accepted or excluded. ([[sources/5thMI-AHA-2026]])
-
-### Drug thresholds in chronic kidney disease
-
-The eGFR at which each drug starts or stops is where most HF prescribing stalls. The phenotype-specific ordering is on [[concepts/HFrEF-Management]] and [[concepts/HFpEF-Management]]. ([[sources/CVD-CKD-ESC-2026]], rating: very high)
-
-| Context | Drug | eGFR threshold and grade | Note |
+| Domain | Recommendation | Class / LOE | Guideline |
 |---|---|---|---|
-| Any LVEF | Loop diuretic | No threshold; I A | — |
-| Any LVEF | SGLT2 inhibitor | ≥20, I A; continue if established and eGFR falls below 20, IIa C | Do not initiate below 20 or on dialysis |
-| HFrEF | ACE-I, ARNI or ARB; beta-blocker | ≥30, I A each; IIb C at 15–29 | No data below 15 or on dialysis |
-| HFrEF | Steroidal MRA | ≥30, I A | Benefit persists if eGFR later falls below 30 |
-| LVEF ≥40% | Steroidal or non-steroidal MRA | ≥25, IIa B1 | Effect smaller at LVEF >40% and eGFR <60; FINEARTS-HF CKD subgroup HR 0.91 crossed unity |
-| Obese HFpEF | Semaglutide or tirzepatide | ≥15, IIa B1 | — |
-| Decompensated HF | SGLT2 inhibitor early in admission | >20, I B1 | — |
-| Decompensated HF | Acetazolamide 500 mg IV for 3 days | ≥20, IIa B1 | ADVOR |
-| Decompensated HF | Continue decongestion despite creatinine rise | Up to 50% rise with good diuretic response, I C | — |
-| Devices | Durable mechanical support | Baseline eGFR <30 unlikely to improve and no dual-organ option, III C | — |
+| Stage A prevention | Control hypertension to SBP <130 mm Hg; SGLT2i in T2DM at ASCVD risk or with CKD; finerenone in T2DM with CKD | I / A (GLP-1 RA IIa / A) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
+| Stage B pre-HF | ACEi/ARB if LVEF ≤40%; beta-blocker if LVEF <50% (ESC) or ≤40% (AHA); eplerenone post-MI with LVEF ≤40% + HF or T2DM | I / A (ACEi/ARB); I / B1 (BB, eplerenone) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
+| Universal foundational therapy | SGLT2i and MRA in all symptomatic HF regardless of LVEF (AHA still COR 2a SGLT2i / 2b MRA in HFpEF) | I / A (ESC); COR 1–2b (AHA) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
+| HFimpEF continuation | Continue GDMT indefinitely after LVEF recovery to prevent relapse (narrow ESC IIb/C exception for reversible causes) | I / C (ESC); COR 1 / B-R (AHA) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
+| Amyloidosis screening | Serum/urine immunofixation + free light chains → bone scintigraphy (PYP/DPD/HMDP) → TTR sequencing when red flags present | I / B (ESC); COR 1 (AHA) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
+| Genetic testing | Cascade screening/counseling in first-degree relatives of inherited cardiomyopathy; selected nonischemic cardiomyopathy testing | I / C (ESC); COR 1–2a / B-NR (AHA) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
+| Advanced HF (Stage D) | Early referral to advanced HF center (I/A); heart transplantation (I/C) and durable LVAD (upgraded to I/C in ESC 2026) | I / A (referral); I / C (HTx, LVAD) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
+| Perioperative care | Stabilize active decompensated HF before noncardiac surgery; continue chronic GDMT (COR 2a); hold SGLT2i 3–4 days pre-op | COR 1 (SGLT2i hold); COR 2a (GDMT) | [[sources/periop-aha-2024|AHA/ACC 2024 Periop]] |
 
-### Echocardiography
+## Detailed Discussion
 
-Resting echocardiography establishes the structural signature — chamber size, wall thickness, LA volume, diastolic grade and RV function — and excludes the alternative explanations that change management: significant valvular disease, HCM, constrictive pericarditis and cardiac amyloidosis. LVEF should be reported from a modality with adequate endocardial definition, and CMR is preferred when the EF is borderline or an infiltrative or inflammatory cause is suspected. Full diastolic algorithm: [[concepts/LV-Diastolic-Function]]. ([[sources/HF-ESC-2021]], rating: very high)
+### Classification and Staging
 
-### Cardiac amyloidosis
+Transatlantic classification diverged in 2026 when [[sources/HF-ESC-2026|ESC 2026 HF]] (rating: very high) abolished HFmrEF and raised the [[entities/HFrEF]] ceiling to LVEF <50%, whereas [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] (rating: very high) preserves four LVEF categories.
 
-- **Suspicion triggers:** LV wall thickness ≥14 mm with dyspnoea, fatigue or oedema; ECG-echo voltage discordance; aortic stenosis; carpal tunnel syndrome; spinal stenosis; polyneuropathy. ([[sources/HF-AHA-2022]], rating: very high)
-- **Three-step work-up, each COR 1:** screen for monoclonal light chains (serum and urine immunofixation plus free light chains) → if negative, bone scintigraphy (⁹⁹ᵐTc-PYP) → if confirmed, TTR gene sequencing. Full criteria: [[concepts/Cardiac-Amyloidosis-Imaging]] and [[entities/ATTR-Amyloidosis]].
+| Phenotype | ESC 2026 | AHA/ACC/HFSA 2022 | Clinical Consequence |
+|---|---|---|---|
+| [[entities/HFrEF]] | LVEF <50% + symptoms and/or signs | LVEF ≤40% + symptoms and/or signs | ESC places LVEF 41–49% on full Class I quadruple therapy |
+| HFmrEF | Abolished (absorbed into HFrEF) | LVEF 41–49% + raised filling pressures | AHA grades 41–49% as COR 2a SGLT2i and COR 2b other pillars |
+| [[entities/HFpEF]] | LVEF ≥50%, never previously <50%, + structural/functional abnormality + raised NP | LVEF ≥50% + raised filling pressures | ESC "never <50%" clause routes recovered EF strictly to HFimpEF |
+| HFimpEF | Prior LVEF <50% with ≥10% absolute rise to >40% | Prior LVEF ≤40% with follow-up >40% | Both frame recovery as remission requiring lifelong therapy |
+| Stages A–D | Adopted for the first time | Originators | Shared orthogonal framework spanning prevention to Stage D |
 
-### Invasive haemodynamics
+ESC 2026 also rebuilt treatment nomenclature: foundational medical therapy (FMT: Class I with proven morbidity/mortality benefit in unselected HF), additional medical therapy (AMT: Class IIa/IIb or subset/symptom-only Class I), and guideline-directed interventional therapy (GDIT). HFmrEF was retired because no dedicated RCT ever enrolled LVEF 41–49% exclusively and its etiology, pathophysiology, and response profile track with HFrEF; however, the European Class I extrapolation runs ahead of direct trial proof.
 
-Right heart catheterisation is the reference standard when non-invasive assessment is equivocal, and it is required before transplant listing and for LVAD candidacy. It defines the acute HF phenotypes — isolated LV failure, isolated RV failure and biventricular failure — and stages cardiogenic shock. Detail, including HFpEF exercise criteria, LVAD ramp testing and PAWP pitfalls, is on [[concepts/Right-Heart-Catheterization]]. ([[sources/rhc-hf-ehj-2025]], rating: high)
+Stages A–D apply orthogonally to every LVEF phenotype ([[sources/HF-ESC-2026|ESC 2026 HF]]; [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]]):
 
-Remote pulmonary artery pressure monitoring (CardioMEMS, Cordella) is established for NYHA II–III disease with recent hospitalisation or elevated natriuretic peptides: rising pressures precede clinical congestion by days to weeks, allowing proactive diuretic titration. ([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
+| Stage | Definition | Primary Clinical Actions |
+|---|---|---|
+| A (At risk) | Risk factors only; no structural disease, symptoms, or elevated biomarkers | SBP <130 mm Hg (I/A); SGLT2i in T2DM at risk or with CKD (I/A); finerenone in T2DM with CKD (I/A); GLP-1 RA (IIa/A) |
+| B (Pre-HF) | Structural disease, raised filling pressures, or elevated BNP/troponin without symptoms | ACEi/ARB if LVEF ≤40% (I/A); beta-blocker if LVEF <50% (ESC I/B1); eplerenone post-MI with LVEF ≤40% + HF/T2DM (I/B1) |
+| C (Symptomatic HF) | Structural disease with current or prior HF symptoms | Phenotype-directed FMT/GDMT ([[entities/HFrEF]] vs [[entities/HFpEF]]), devices, rehabilitation, comorbidity control |
+| D (Advanced HF) | Persistent severe symptoms and cardiogenic impairment despite optimal therapy | Early advanced HF center referral (I/A), heart transplantation (I/C), durable LVAD (I/C), palliative care |
 
-### Iron deficiency
+**HFimpEF (remission, not cure).** In [[sources/Withdrawal-Pharmacological-Treatment-Lancet-2019|TRED-HF]] (rating: very high; n=51 recovered DCM, median LVEF 60%, normal CMR volumes), phased GDMT withdrawal caused relapse in 11/25 (44%) vs 0/26 (0%) during the 6-month randomized phase (P=0.0001) and 20/50 (40%) overall after crossover, with subclinical LVEF decline (−3.5%, P=0.019) even in non-relapsers. Guidelines therefore mandate indefinite GDMT continuation (ESC I/C; AHA COR 1/B-R), with only a narrow ESC IIb/C exception for gradual withdrawal after complete structural and biomarker normalization following a clearly reversible trigger.
 
-Diagnose by transferrin saturation <20% or serum ferritin <100 μg/L. Applies to HFrEF and HFmrEF; intravenous iron is not currently recommended in HFpEF. Full evidence: [[concepts/Iron-Deficiency-in-HF]]. ([[sources/HF-update-ESC-2023]], rating: very high)
+### Pathophysiology and Universal Diagnostic Workup
 
-## Advanced heart failure
+Neurohormonal activation (RAAS and sympathetic excess) initially compensates for reduced output or elevated wall stress but drives maladaptive remodeling: eccentric dilatation in [[entities/HFrEF]] versus comorbidity-driven concentric stiffness and microvascular inflammation in [[entities/HFpEF]] ([[sources/HF-ESC-2021|ESC 2021 HF]]). Across phenotypes, venous congestion and reduced renal perfusion drive [[concepts/Cardiorenal-Syndrome]] (affecting >2/3 of advanced HF patients), while ionic remodeling (↑INaLate, ↑If, ↑NCX1, ↓IKr/IKs/Ito/IK1) lowers repolarization reserve and increases sudden-death susceptibility independently of LVEF ([[sources/membrane-potential-physrev-2021|Bers & Grandi 2021]], rating: very high; [[concepts/Electrical-Remodeling]]).
 
-- **Definition:** ≥2 episodes of congestion or low output in 12 months requiring IV therapy, NYHA III–IV, severe cardiac dysfunction (LVEF ≤30%, peak VO₂ <12 mL/kg/min), or ≥1 recent hospitalisation. ([[sources/HF-ESC-2021]], rating: very high)
-- **Heart transplantation** is Class I for advanced HF refractory to medical and device therapy; right heart catheterisation is required before listing (ISHLT Class 1) and repeated every 3–6 months until transplant. Long-term LVAD is the destination-therapy alternative when transplant is not an option. ([[sources/HF-ESC-2021]]; [[sources/rhc-hf-ehj-2025]])
-- **Tricuspid repair in advanced HF with severe TR:** TRIC-I-HF (n=360) showed repair plus medical therapy superior on a hierarchical composite of death, HF hospitalisation and quality of life at one year (win ratio 2.42), and reduced death or HF hospitalisation through three years (HR 0.40; 0.29–0.55); one-year survival alone was not significant (HR 0.74; 0.42–1.29). Full detail: [[concepts/Tricuspid-Regurgitation]]. ([[sources/TRIC-I-HF-NEJM-2026]], rating: very high)
-- **Kidney dysfunction** affects over two-thirds of advanced HF patients. Serum creatinine is preferred over eGFR for day-to-day tracking; transkidney perfusion pressure (MAP − CVP) has a goal >60 mmHg; a creatinine rise during decongestion does not equal tubular injury. The Heart-Kidney Profiles separate transient from persistent dysfunction. After LVAD, AKI occurs in 37%, with sustained eGFR improvement in only 3.3%; peritoneal dialysis is preferred over haemodialysis. Full framework: [[concepts/Cardiorenal-Syndrome]]. ([[sources/AKI-HF-AHA-2024]], rating: very high)
-- **Transplant candidacy:** evaluate every candidate with eGFR <45 mL/min/1.73 m² for simultaneous heart-kidney transplantation (UNOS criterion ≤30). Dialysis-requiring kidney failure occurs in 13.4% within 90 days of heart transplant, and a safety-net policy gives heart recipients priority deceased-donor kidney access at 60–365 days. ([[sources/AKI-HF-AHA-2024]])
+- **Natriuretic peptides and baseline labs:** [[sources/HF-ESC-2026|ESC 2026 HF]] adopts age-adjusted outpatient NT-proBNP rule-in thresholds (≥125 pg/mL <50 y, ≥250 at 50–74 y, ≥500 at ≥75 y; or BNP >35 pg/mL) and adds urine albumin-to-creatinine ratio alongside eGFR. Up to 30% of [[entities/HFpEF]] patients have normal natriuretic peptides (chiefly due to obesity-mediated clearance), so normal values never exclude HF ([[sources/echo-hfpef-ase-2025|ASE 2025 Diastolic]], rating: very high).
+- **Echocardiography and CMR:** Transthoracic echocardiography defines LVEF, chamber geometry, left atrial volume, diastolic filling pressures ([[concepts/LV-Diastolic-Function]]), RV function, and structural mimics (valvular disease, [[entities/HCM]], [[concepts/Constrictive-Pericarditis]], amyloidosis). CMR is preferred when LVEF is borderline or infiltrative, inflammatory, or genetic cardiomyopathy is suspected.
+- **Cardiac troponin in decompensated HF:** Up to 90% of acute HF admissions exhibit cTnT above the sex-specific 99th percentile URL from supply-demand mismatch, wall stretch, or nonischemic injury; admission ECG and serial troponins aid triage, but imaging is usually required before confirming or excluding acute ischemia ([[sources/5thMI-AHA-2026|5th UDMI 2026]], rating: very high).
+- **Cardiac amyloidosis screen:** Suspect with LV wall thickness ≥14 mm, ECG-echo voltage discordance, aortic stenosis, carpal tunnel syndrome, spinal stenosis, or polyneuropathy. Execute the three-step Class I workup: serum/urine immunofixation plus free light chains → bone scintigraphy (PYP/DPD/HMDP) if monoclonal protein is absent → *TTR* gene sequencing ([[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]]; [[concepts/Cardiac-Amyloidosis-Imaging]]; [[entities/ATTR-Amyloidosis]]).
+- **Invasive hemodynamics and remote monitoring:** [[concepts/Right-Heart-Catheterization]] is the diagnostic reference standard when noninvasive evaluation is equivocal (resting PAWP ≥15 mm Hg, exercise ≥25 mm Hg, or borderline 13–15 mm Hg with provocation; [[sources/PHT-ESC-2022|ESC 2022 PH]], rating: very high; [[sources/rhc-hf-ehj-2025|RHC in HF EHJ 2025]], rating: high) and is mandatory before transplant or LVAD listing. Remote pulmonary artery pressure monitoring (CardioMEMS, Cordella; upgraded to ESC IIa) detects subclinical pressure rises days to weeks before clinical congestion in NYHA II–III HF with prior admission or raised peptides ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Invasive Hemodynamics]], rating: very high).
+- **Iron deficiency:** Screen all HF patients with ferritin and transferrin saturation (TSAT <20% or ferritin <100 µg/L). Intravenous iron improves symptoms (ESC I) and lowers HF hospitalizations (IIa) in [[entities/HFrEF]] (LVEF ≤45%), but lacks evidence in [[entities/HFpEF]] ([[sources/HF-update-ESC-2023|ESC 2023 HF Update]], rating: very high; [[concepts/Iron-Deficiency-in-HF]]).
 
-## Special populations
+### Cross-EF Pharmacotherapy and CKD Prescribing Thresholds
 
-### Clonal haematopoiesis
+Because SGLT2 inhibitors and MRAs span all LVEF phenotypes and kidney dysfunction (present in 30–50% of chronic HF) is where GDMT prescribing most often stalls, [[sources/CVD-CKD-ESC-2026|ESC 2026 CVD-CKD]] (rating: very high) and [[sources/2024-ACC-Expert-JACC-2024|ACC 2024 HFrEF ECDP]] (rating: very high) define explicit eGFR ceilings across clinical contexts:
 
-- A meta-analysis of 56,597 people without baseline HF found a **25% higher HF risk** in CH carriers, independent of traditional risk factors and CAD. ([[sources/ch-aha-2026]], rating: very high)
-- **TET2 variants are 2.4-fold enriched in HFpEF**, while ASXL1 CH tracks with modestly reduced EF; CH in established HF predicts higher mortality and more hospitalisations. Full mechanisms: [[concepts/Clonal-Hematopoiesis]].
+| Context | Drug Class | eGFR Threshold (mL/min/1.73 m²) and Grade | Practical Prescribing Note |
+|---|---|---|---|
+| Any LVEF | Loop diuretic | No lower threshold (I / A) | Titrate to lowest dose maintaining euvolemia |
+| Any LVEF | SGLT2 inhibitor | Initiate ≥20 (I / A); continue if established <20 (IIa / C) | Do not initiate <20 or on dialysis; expected early dip |
+| [[entities/HFrEF]] | ACEi, ARNI, or ARB; beta-blocker | ≥30 (I / A); 15–29 (IIb / C) | No RCT data <15 or dialysis; ARNI start 24/26 mg BID if <30 |
+| [[entities/HFrEF]] | Steroidal MRA | ≥30 (I / A); ACC contraindicates <30 or K⁺ >5.0 | Benefit persists if eGFR drifts <30 on stable therapy |
+| LVEF ≥40% | Steroidal or nonsteroidal MRA | ≥25 (IIa / B1 in CKD) | Effect attenuated at eGFR <60 ([[sources/finerenone-hfpef-fineartshf-nejm-2024|FINEARTS-HF]] CKD HR 0.91) |
+| Obese [[entities/HFpEF]] | Semaglutide or tirzepatide | ≥15 (IIa / B1) | Pair with resistance exercise and protein intake |
+| [[concepts/Decompensated-HF-Management|Decompensated HF]] | In-hospital SGLT2i / IV acetazolamide | SGLT2i >20 (I / B1); acetazolamide ≥20 (IIa / B1) | [[sources/SGLT2-Inhibitor-Empagliflozin-NatMed-2022|EMPULSE]] / [[sources/acetazolamide-acutehf-nejm-2022|ADVOR]] |
+| [[concepts/Decompensated-HF-Management|Decompensated HF]] | Continue decongestion despite Cr rise | Up to 50% Cr rise if eGFR >15 with good diuresis (I / C) | Acute Cr rise during decongestion does not equal tubular injury |
+| Stage D devices | Durable LVAD | Baseline eGFR <30 unlikely to recover without dual-organ option (III / C) | Evaluate simultaneous heart-kidney transplant if eGFR <45 |
 
-### Cancer therapy-related cardiac dysfunction
+For full phenotype-specific pharmacotherapy, devices, and acute care, follow the dedicated pathways: [[entities/HFrEF]], [[entities/HFpEF]], and [[concepts/Decompensated-HF-Management]].
 
-- **Graded by LVEF decline, GLS change and biomarker rise:** asymptomatic mild = LVEF ≥50% with new GLS decline >15% and/or biomarker rise; moderate = LVEF 40–49% with ≥10-point decline; severe = LVEF <40%. ([[sources/Cardio-Oncology-ESC-2022]], rating: very high)
-- **Standard HF therapy does double duty** — ACEi/ARNi, beta-blockers, MRA and SGLT2i treat established CTRCD and serve as cardioprotection. Full algorithms: [[concepts/Cardio-Oncology]] and [[concepts/Cancer-Therapy-Related-CV-Toxicity]].
+### Advanced Heart Failure (Stage D)
 
-### Pulmonary hypertension associated with left heart disease
+Advanced HF affects 5.1–7.7% of HF patients and carries >40% one-year mortality on medical therapy ([[sources/HF-ESC-2026|ESC 2026 HF]]). ESC 2026 requires all four elements: persistent NYHA III–IV symptoms; severe cardiac dysfunction (LVEF ≤30%, isolated RV failure, non-operable severe valve/congenital disease, or high NP with severe diastolic dysfunction); ≥2 unplanned visits/hospitalizations in 12 months or ≥1 low-output episode needing inotropes; and severe exercise limitation (6-minute walk <300 m or peak VO₂ <12–14 mL/kg/min). [[sources/2024-ACC-Expert-JACC-2024|ACC 2024 HFrEF ECDP]] operationalizes timely specialist referral using the **I-NEED-HELP** mnemonic: **I**notropes, **N**YHA IIIB–IV / persistently high NP, **E**nd-organ dysfunction (Cr ≥1.8 mg/dL or BUN ≥43 mg/dL), **E**F ≤35%, **D**efibrillator shocks, **H**ospitalizations >1 in 12 months, **E**dema despite escalating diuretics, **L**ow SBP (≤90 mm Hg) / high HR, and **P**rognostic medication intolerance or down-titration.
 
-- Post-capillary PH affects ≥50% of HFpEF patients, 60–70% of severe mitral valve disease and up to 50% of symptomatic aortic stenosis, and **no approved therapy targets its pulmonary vascular component** — PDE5 inhibitors are ineffective and riociguat failed. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Pulmonary-artery denervation (PADN-HF-PH)** reduced two-year clinical worsening from 51.5% to 25.7% (HR 0.49; 0.30–0.82; P=0.006) in Group 2 PH on contemporary GDMT, but the trial was open-label without sham control and the individual hard endpoints were null. Full appraisal: [[concepts/Pulmonary-Artery-Denervation]] and [[concepts/Pulmonary-Hypertension]]. ([[sources/padn-hf-ph-nejm-2026]], rating: high)
+- **Heart transplantation and durable LVAD:** Early advanced HF center referral is Class I/A. Heart transplantation remains the gold standard (Class I/C; 1-year survival 80–90%, median 12.5 years), requiring CPET and RHC before listing (repeated every 3–6 months; [[sources/rhc-hf-ehj-2025|RHC in HF EHJ 2025]]). ESC 2026 upgraded durable LVAD to **Class I/C** across bridge-to-transplant, bridge-to-candidacy, and destination therapy, anchored by MOMENTUM 3 five-year survival of 58.4% (79% at 2 years). Continuous inotropes were upgraded to IIa/C as bridge or palliative therapy.
+- **Tricuspid valve intervention in advanced HF (post-guideline update):** In [[sources/TRIC-I-HF-NEJM-2026|TRIC-I-HF]] (rating: very high; n=360 advanced HF with severe TR), transcatheter tricuspid repair plus GDMT beat medical therapy on the 1-year hierarchical composite of death, HF hospitalization, and QoL (win ratio 2.42) and reduced 3-year death or HF hospitalization (HR 0.40, 95% CI 0.29–0.55), though 1-year survival alone was neutral (HR 0.74, 0.42–1.29; [[concepts/Tricuspid-Regurgitation]]).
+- **Advanced cardiorenal management and transplant candidacy:** Over two-thirds of advanced HF patients have kidney dysfunction; track day-to-day serum creatinine (preferred over eGFR) and target transkidney perfusion pressure (MAP − CVP) >60 mm Hg ([[sources/AKI-HF-AHA-2024|AHA 2024 Kidney in Advanced HF]], rating: very high; [[concepts/Cardiorenal-Syndrome]]). Post-LVAD AKI occurs in 37% with sustained eGFR improvement in only 3.3%; peritoneal dialysis is preferred over hemodialysis. Evaluate every transplant candidate with eGFR <45 mL/min/1.73 m² for simultaneous heart-kidney transplantation (UNOS criterion ≤30; 13.4% require dialysis within 90 days post-HTx, covered by a 60–365-day safety-net kidney priority policy).
 
-### Perioperative management
+### Special Populations and Modifiers
 
-- **Active decompensated HF is one of the four active cardiac conditions** requiring treatment before noncardiac surgery, except in emergencies, and HF roughly triples 30-day perioperative mortality versus CAD alone. ([[sources/periop-aha-2024]], rating: very high)
-- **Continue GDMT (COR 2a).** ACEi/ARB may be held 24 hours before elevated-risk surgery if prescribed only for hypertension, but should continue for HFrEF. **SGLT2i stop 3–4 days before surgery (COR 1)** because of euglycaemic ketoacidosis risk. Full protocols: [[concepts/Perioperative-Cardiovascular-Assessment]].
+- **Cancer therapy-related cardiac dysfunction (CTRCD):** Graded by LVEF decline, GLS drop >15%, and biomarker rise (mild: LVEF ≥50% with GLS/biomarker change; moderate: LVEF 40–49% with ≥10-point drop; severe: LVEF <40%). Standard quadruple HF drugs treat established CTRCD and provide cardioprotection ([[sources/Cardio-Oncology-ESC-2022|ESC 2022 Cardio-Oncology]], rating: very high; [[concepts/Cardio-Oncology]]).
+- **Pulmonary hypertension due to left heart disease (Group 2 PH):** Affects ≥50% of [[entities/HFpEF]], 60–70% of severe mitral disease, and up to 50% of symptomatic aortic stenosis; no pulmonary vasodilator is approved (PDE5 inhibitors and riociguat failed; [[sources/PHT-ESC-2022|ESC 2022 PH]]). As a post-guideline procedural signal, [[sources/padn-hf-ph-nejm-2026|PADN-HF-PH]] (rating: high) reduced 2-year clinical worsening (25.7% vs 51.5%; HR 0.49, 95% CI 0.30–0.82; P=0.006), but lacked sham control and had null individual hard endpoints ([[concepts/Pulmonary-Artery-Denervation]]).
+- **Perioperative management:** Active decompensated HF is one of four active cardiac conditions requiring deferral of elective noncardiac surgery, roughly tripling 30-day mortality versus CAD alone. Continue chronic GDMT (COR 2a, including ACEi/ARB for HFrEF) and hold SGLT2 inhibitors 3–4 days preoperatively (COR 1) for euglycemic ketoacidosis risk ([[sources/periop-aha-2024|AHA/ACC 2024 Periop]], rating: very high; [[concepts/Perioperative-Cardiovascular-Assessment]]).
+- **Obesity:** HF incidence rises 5% (men) and 7% (women) per BMI unit, disproportionately driving [[entities/HFpEF]] (overweight +38%, class 1 obesity +56%). Observational survival advantages in overweight/class 1 obesity ([[concepts/Obesity-Paradox]]) reflect reverse causality from cardiac cachexia and do not contradict intentional pharmacologic weight loss ([[sources/obesity-cv-aha-2021|AHA 2021 Obesity & CVD]], rating: very high).
+- **Genetics and clonal hematopoiesis:** Genetic counseling and cascade screening are Class I in inherited cardiomyopathies, with ICD consideration at LVEF >35% for high-risk variants ([[entities/LMNA]], [[entities/FLNC]], [[entities/PLN]], desmosomal genes; [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]]). Clonal hematopoiesis carries 25% higher incident HF risk (n=56,597 meta-analysis), with *TET2* variants 2.4-fold enriched in [[entities/HFpEF]] ([[sources/ch-aha-2026|AHA 2026 Clonal Hematopoiesis]], rating: very high; [[concepts/Clonal-Hematopoiesis]]).
 
-### Obesity
+## Other Subtopics & Lower-Level Evidence
 
-- HF incidence rises 5% in men and 7% in women per unit of BMI, and obesity is more strongly associated with HFpEF than HFrEF (overweight +38%, class 1 obesity +56%). ([[sources/obesity-cv-aha-2021]], rating: very high)
-- The obesity paradox — better outcomes in overweight and class 1 obesity across phenotypes — is observational and does not contradict the benefit of intentional weight loss. See [[concepts/Obesity-Paradox]], [[entities/Obesity]] and [[entities/HFpEF]].
+- **Hong Kong Hospital Authority operational protocol:** Version 9.1 of [[sources/Handbook-HA-2024|HA Handbook v9.1]] (rating: high; dated June 2026) retains the four-category AHA 2022 classification (HFrEF ≤40%, HFmrEF 41–49%, HFpEF ≥50%, HFimpEF), keeps a single NT-proBNP <125 pg/mL outpatient rule-out rather than age-adjusted cutoffs, lists HFpEF MRA as optional ("to be considered") rather than Class I foundational therapy, and still includes morphine 2–5 mg for pulmonary edema despite ESC 2026 Class III/C harm grading.
+- **Precision medicine, pharmacogenomics, and microbiome:** Six omics domains are mapped in [[sources/HF-Precision-Medicine-AHA-2019|AHA 2019 Precision HF]] (rating: high); *ADRB1*, *GRK5*, and *GNB3* variants modify beta-blocker response and *CYP2D6* poor metabolizers face fourfold bradycardia risk on metoprolol, while TMAO and gut dysbiosis correlate with adverse remodeling ([[concepts/Pharmacogenomics-in-HF]]; [[concepts/Gut-Microbiome-in-HF]]).
+- **Complementary and alternative medicine (CAM):** Used by ~30% of HF patients despite scarce efficacy data and clinically important herb-drug interactions with warfarin, digoxin, and diuretics; routine screening for supplement use is advised ([[concepts/CAM-in-Heart-Failure]]).
+- **Palliative care integration:** [[sources/2024-ACC-Expert-JACC-2024|ACC 2024 HFrEF ECDP]] outlines seven palliative principles across Stage C–D care: annual preparedness reviews, maintaining loop diuretics through end of life for congestion relief, individualized neurohormonal deprescribing during "quality survival," advance ICD deactivation planning, and opioids strictly for refractory end-stage dyspnea.
 
-### Genetic testing and precision medicine
+## Knowledge Gaps
 
-- **COR 1, LOE B-NR:** genetic screening and counselling for first-degree relatives of patients with confirmed inherited cardiomyopathy. **COR 2a, LOE B-NR:** genetic counselling and testing in selected nonischaemic cardiomyopathy. ([[sources/HF-AHA-2022]], rating: very high)
-- **ICD consideration with LVEF >35%** for high-risk pathogenic variants — LMNA, FLNC, desmosomal proteins and phospholamban. Six omics domains are mapped in the AHA 2019 precision-medicine statement, with pharmacogenomic variants in ADRB1, GRK5 and GNB3 modifying beta-blocker response and CYP2D6 poor metabolisers of metoprolol carrying a fourfold bradycardia risk. See [[concepts/Pharmacogenomics-in-HF]] and [[concepts/Gut-Microbiome-in-HF]]. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
+- **LVEF 41–49% lacks dedicated prospective RCT evidence:** [[sources/HF-ESC-2026|ESC 2026 HF]] absorbed HFmrEF into HFrEF (Class I quadruple therapy) while [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] retains COR 2a/2b; identical subgroup data yield materially different treatment intensity without a single dedicated LVEF 41–49% trial.
+- **HFpEF MRA Class I/A sits on contested evidence:** ESC 2026's Class I upgrade rests on pooling neutral [[sources/spironolactone-hfpef-topcat-nejm-2014|TOPCAT]] (unresolved Russia/Georgia drug-adherence problem) with positive [[sources/finerenone-hfpef-fineartshf-nejm-2024|FINEARTS-HF]]; no spironolactone trial in HFpEF has been positive, and no pharmacotherapy has reduced all-cause or CV mortality in HFpEF (pooled SGLT2i CV death HR 0.88, P=0.052; [[sources/HF-update-ESC-2023|ESC 2023 HF Update]]).
+- **Undefined duration of HFimpEF therapy:** Indefinite GDMT rests on 6-month follow-up in a 51-patient DCM pilot ([[sources/Withdrawal-Pharmacological-Treatment-Lancet-2019|TRED-HF]]); long-term relapse trajectories, predictors of true cure, and safe partial de-escalation protocols remain unproven.
+- **Post-discharge rapid titration on contemporary quadruple therapy:** [[sources/Safety-Tolerability-Efficacy-Lancet-2022|STRONG-HF]] excluded patients on full GDMT and had minimal ARNI (8–9%) and SGLT2i (5–10%) use, leaving the incremental benefit and optimal sequencing of rapid 4-pillar up-titration untested.
+- **Discordant IV iron hard-outcome trials:** ESC Class I (symptoms) and IIa (HFH) recommendations rely on meta-analyses and [[sources/Intravenous-Ferric-Derisomaltose-Lancet-2022|IRONMAN]]'s COVID-19 sensitivity analysis (RR 0.76, P=0.047) after primary misses in IRONMAN (P=0.070) and [[sources/fe-hf-heartfid-nejm-2023|HEART-FID]] (P=0.02 vs required <0.01); HFpEF IV iron efficacy is completely unestablished.
+- **Subjective Stage C-to-Stage D boundary:** Because Stage D is defined by refractoriness to optimized therapy rather than an invariant physiological threshold, advanced HF prevalence and transplant/LVAD referral timing vary widely across centers.
 
-## Contradictions / Open Questions
+## Related Topics & Sources
 
-- **The AHA 2022 classification is still the one a large public health system runs on.** The Hospital Authority handbook (Hong Kong), version-dated June 2026, lists all four categories — HFrEF ≤40%, HFmrEF 41–49%, HFpEF ≥50%, HFimpEF — with no mention of the ESC 2026 change, and its HFpEF therapy list stops at SGLT2i with ACE-I/ARB, ARNI and MRA only "to be considered." Whether v9.1 predates the ESC publication or simply had not incorporated it cannot be settled, but the reclassification had not reached operational guidance. ([[sources/Handbook-HA-2024]], rating: high)
-- **The classification divergence is a recommendation problem, not a labelling one.** Neither guideline's evidence base was generated at LVEF 41–49%, so identical trial data produce two drugs in Europe and one in the United States. ([[sources/HF-ESC-2026]], [[sources/HF-AHA-2022]], rating: very high)
-- **MRA in HFpEF: ESC 2026 Class I/A versus AHA 2022 COR 2b.** The ESC upgrade rests on a meta-analysis pooling TOPCAT (neutral overall) with FINEARTS-HF (finerenone, positive). No trial of spironolactone in HFpEF has ever been positive, and TOPCAT's data-integrity problem is unresolved — so the strongest recommendation in HFpEF rests on the weakest trial base of any foundational therapy. ([[sources/HF-ESC-2026]], [[sources/spironolactone-hfpef-topcat-nejm-2014]])
-- **SGLT2i reduces HF hospitalisation but not cardiovascular death across the preserved-EF spectrum.** EMPEROR-Preserved and DELIVER both missed CV death individually, and the pooled estimate sits at HR 0.88 (P=0.052). The 2026 ESC Task Force states openly that it graded on the primary composite for this reason. ([[sources/HF-ESC-2026]], [[sources/HF-update-ESC-2023]])
-- **No HFpEF pharmacotherapy has reduced mortality** — SGLT2i, finerenone, semaglutide and tirzepatide all improve hospitalisation or symptoms only. Whether this reflects competing non-cardiovascular mortality, disease heterogeneity or underpowered follow-up is unresolved. Full discussion: [[entities/HFpEF]].
-- **The 2026 HFrEF definition at LVEF 41–49% has no dedicated evidence.** The Task Force notes no large prospective RCT has been performed exclusively in that band; the recommendations are extrapolated from HFrEF trials and subgroup analyses. The ESC 2023 Class I SGLT2i recommendation for HFmrEF therefore survives only as an inference. ([[sources/HF-ESC-2026]])
-- **HFimpEF duration of treatment is undefined.** The AHA recommendation to continue GDMT indefinitely (COR 1) rests on a withdrawal study with six-month follow-up; no trial establishes how long treatment is needed, or whether any subgroup can safely stop. ([[sources/HF-AHA-2022]])
-- **STRONG-HF may not generalise to optimised populations.** It enrolled only patients not already on full doses of evidence-based therapy, and SGLT2 inhibitors were not in the protocol, so the incremental gain in a contemporary quadruple-GDMT population is unknown. ([[sources/HF-update-ESC-2023]])
-- **IV iron: the Class I symptom recommendation is not supported by a positive pivotal trial.** IRONMAN missed its primary endpoint and the upgrade rests on meta-analysis including a COVID-adjusted sensitivity analysis. HEART-FID, the largest trial, also missed its primary. ([[sources/HF-update-ESC-2023]], [[sources/fe-hf-heartfid-nejm-2023]], rating: very high; high)
-- **Advanced HF is defined by therapeutic refractoriness, not by a measurable threshold**, so the boundary between Stage C and Stage D depends on what optimisation was attempted. This makes Stage D incidence, and therefore transplant and LVAD demand, hard to compare across centres. ([[sources/HF-ESC-2021]], [[sources/HF-AHA-2022]])
+### Related Topics
 
-## Connections
+| Pathway / Spoke | Role | Scope |
+|---|---|---|
+| [[entities/HFrEF]] | Core phenotype & therapy | LVEF <50%/≤40%, etiologies, HFimpEF, 4 pillars, target doses, devices, revascularization |
+| [[entities/HFpEF]] | Core phenotype & therapy | LVEF ≥50%, H2FPEF/HFA-PEFF/ASE 2025, SGLT2i + MRA, obesity incretins, mimics |
+| [[concepts/Decompensated-HF-Management]] | Acute care pathway | Four ESC 2026 categories, natriuresis-guided decongestion, EMPULSE, STRONG-HF, 6-week window |
+| [[concepts/Diuretic-Resistance]] | Acute/chronic spoke | Sequential nephron blockade (ADVOR, CLOROTIC), natriuretic efficiency (PUSH-AHF) |
+| [[concepts/Cardiorenal-Syndrome]] | Organ-interaction spoke | Venous congestion, Heart-Kidney Profiles, post-LVAD AKI, SLKT |
+| [[concepts/Iron-Deficiency-in-HF]] | Comorbidity spoke | Diagnostic cutoffs and IV iron trials (IRONMAN, HEART-FID) |
+| [[concepts/Cardiogenic-Shock]] | Critical care spoke | SCAI staging, Shock Team, CULPRIT-SHOCK, DanGer Shock, ECLS-SHOCK |
+| [[concepts/Right-Heart-Catheterization]] | Diagnostic spoke | Exercise/fluid provocation for latent HFpEF, PAWP pitfalls, pre-HTx/LVAD hemodynamics |
+| [[concepts/LV-Diastolic-Function]] | Diagnostic spoke | ASE 2025 LAP estimation and diastolic exercise echocardiography |
+| [[concepts/Cardiac-Rehabilitation-HF]] | Non-pharmacologic spoke | Exercise training across HFrEF/HFpEF and multidisciplinary programs |
 
-- Phenotype spokes — [[entities/HFrEF]] and [[entities/HFpEF]]
-- Therapy spokes — [[concepts/HFrEF-Management]], [[concepts/HFpEF-Management]] and [[concepts/Decompensated-HF-Management]]
-- Causes and antecedents — [[entities/Hypertension]], [[entities/Atrial-Fibrillation]], [[entities/DCM]], [[entities/LMNA]], [[entities/TTN]] and [[entities/ATTR-Amyloidosis]]
-- Mechanisms and measurement — [[concepts/Cardiorenal-Syndrome]], [[concepts/Right-Heart-Catheterization]], [[concepts/LV-Diastolic-Function]] and [[concepts/Electrical-Remodeling]]
-- Reversible arrhythmic cause — [[concepts/Arrhythmia-Induced-Cardiomyopathy]]
-- Pulmonary vascular disease — [[concepts/Pulmonary-Hypertension]] and [[concepts/Pulmonary-Artery-Denervation]]
-- Valve disease — [[concepts/Secondary-Mitral-Regurgitation]], [[concepts/Tricuspid-Regurgitation]] and [[concepts/Valvular-Heart-Disease]]
-- Complications and care — [[concepts/Iron-Deficiency-in-HF]], [[concepts/Diuretic-Resistance]], [[concepts/Cardiac-Rehabilitation-HF]] and [[concepts/Heart-Healthy-Dietary-Patterns]]
-- Comorbidity and phenotype modifiers — [[entities/Obesity]], [[concepts/Visceral-Adiposity]], [[concepts/Obesity-Paradox]], [[entities/COPD]] and [[concepts/Clonal-Hematopoiesis]]
-- Cardio-oncology — [[concepts/Cardio-Oncology]] and [[concepts/Cancer-Therapy-Related-CV-Toxicity]]
-- Perioperative care — [[concepts/Perioperative-Cardiovascular-Assessment]]
-- Precision medicine — [[concepts/Pharmacogenomics-in-HF]] and [[concepts/Gut-Microbiome-in-HF]]
-- Devices and drugs — [[entities/ICD]], [[entities/CRT-Devices]], [[entities/Vericiguat]], [[entities/Sacubitril-Valsartan]] and [[entities/Cardiac-Glycosides]]
-- Other syndromes — [[entities/Takotsubo]], [[concepts/CAM-in-Heart-Failure]] and [[concepts/Myocardial-Viability]]
+Additional links: [[entities/DCM]], [[entities/TTN]], [[entities/LMNA]], [[entities/ATTR-Amyloidosis]], [[concepts/Cardiac-Amyloidosis-Imaging]], [[concepts/Arrhythmia-Induced-Cardiomyopathy]], [[concepts/Electrical-Remodeling]], [[concepts/Pulmonary-Hypertension]], [[concepts/Pulmonary-Artery-Denervation]], [[concepts/Secondary-Mitral-Regurgitation]], [[concepts/Tricuspid-Regurgitation]], [[entities/Atrial-Fibrillation]], [[entities/Hypertension]], [[entities/Obesity]], [[concepts/Obesity-Paradox]], [[entities/COPD]], [[concepts/Cardio-Oncology]], [[concepts/Perioperative-Cardiovascular-Assessment]], [[concepts/Clonal-Hematopoiesis]], [[concepts/Pharmacogenomics-in-HF]], [[concepts/Gut-Microbiome-in-HF]], [[concepts/CAM-in-Heart-Failure]], [[entities/ICD]], [[entities/CRT-Devices]], [[entities/Sacubitril-Valsartan]], [[entities/Finerenone]], [[entities/Vericiguat]].
 
-## Sources
+### Sources
 
-**Guidelines and updates**
-- [[sources/HF-ESC-2026]]
-- [[sources/HF-ESC-2021]]
-- [[sources/HF-AHA-2022]]
-- [[sources/HF-update-ESC-2023]]
-- [[sources/CVD-CKD-ESC-2026]]
-
-**Diagnosis and phenotypes**
-- [[sources/echo-hfpef-ase-2025]]
-- [[sources/rhc-hf-ehj-2025]]
-- [[sources/hemodynamic-hf-pht-aha-2026]]
-- [[sources/PHT-ESC-2022]]
-- [[sources/5thMI-AHA-2026]]
-
-**Decompensated HF and cardiorenal disease**
-- [[sources/AKI-HF-AHA-2024]]
-- [[sources/cardiorenal-aha-2019]]
-
-**Trials and therapy**
-- [[sources/spironolactone-hfpef-topcat-nejm-2014]]
-- [[sources/finerenone-hfpef-fineartshf-nejm-2024]]
-- [[sources/fe-hf-heartfid-nejm-2023]]
-
-**Advanced HF and devices**
-- [[sources/TRIC-I-HF-NEJM-2026]]
-- [[sources/padn-hf-ph-nejm-2026]]
-
-**Special populations**
-- [[sources/Cardio-Oncology-ESC-2022]]
-- [[sources/ch-aha-2026]]
-- [[sources/obesity-cv-aha-2021]]
-- [[sources/periop-aha-2024]]
-- [[sources/Handbook-HA-2024]]
-- [[sources/HF-Precision-Medicine-AHA-2019]]
-
-**Mechanism**
-- [[sources/membrane-potential-physrev-2021]]
+- **Guidelines & Consensus:** [[sources/HF-ESC-2026]], [[sources/HF-AHA-2022]], [[sources/2024-ACC-Expert-JACC-2024]], [[sources/HFpEF-ACC-JACC-2026]], [[sources/HF-ESC-2021]], [[sources/HF-update-ESC-2023]], [[sources/CVD-CKD-ESC-2026]], [[sources/Handbook-HA-2024]]
+- **Diagnostics & Hemodynamics:** [[sources/echo-hfpef-ase-2025]], [[sources/rhc-hf-ehj-2025]], [[sources/hemodynamic-hf-pht-aha-2026]], [[sources/PHT-ESC-2022]], [[sources/5thMI-AHA-2026]]
+- **Trials & Cardiorenal:** [[sources/Withdrawal-Pharmacological-Treatment-Lancet-2019]], [[sources/Safety-Tolerability-Efficacy-Lancet-2022]], [[sources/SGLT2-Inhibitor-Empagliflozin-NatMed-2022]], [[sources/acetazolamide-acutehf-nejm-2022]], [[sources/spironolactone-hfpef-topcat-nejm-2014]], [[sources/finerenone-hfpef-fineartshf-nejm-2024]], [[sources/Intravenous-Ferric-Derisomaltose-Lancet-2022]], [[sources/fe-hf-heartfid-nejm-2023]], [[sources/TRIC-I-HF-NEJM-2026]], [[sources/padn-hf-ph-nejm-2026]], [[sources/AKI-HF-AHA-2024]], [[sources/cardiorenal-aha-2019]]
+- **Special Populations & Mechanisms:** [[sources/Cardio-Oncology-ESC-2022]], [[sources/ch-aha-2026]], [[sources/obesity-cv-aha-2021]], [[sources/periop-aha-2024]], [[sources/HF-Precision-Medicine-AHA-2019]], [[sources/membrane-potential-physrev-2021]]

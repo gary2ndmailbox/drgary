@@ -119,7 +119,7 @@ Full detail: [[concepts/Electrical-Resynchronization-Metrics]].
 - [[concepts/LBBB-Criteria]] — true versus pseudo-LBBB and the criteria that separate them
 - [[concepts/Electrical-Resynchronization-Metrics]] — QRS area and activation timing
 - [[concepts/Pacing-Induced-Cardiomyopathy]] — the mirror-image problem of right ventricular pacing
-- [[concepts/HFrEF-Management]] — CRT as the device step in the treatment pathway
+- [[entities/HFrEF]] — CRT as the device step in the treatment pathway
 - [[entities/ICD]] — the defibrillator component of CRT-D
 - [[concepts/Sudden-Cardiac-Death]] — the arrhythmic risk CRT-P leaves behind
 - [[concepts/Secondary-Mitral-Regurgitation]] — functional regurgitation that CRT can reduce

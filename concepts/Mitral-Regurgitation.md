@@ -112,7 +112,7 @@ Full detail: [[entities/Mitral-Valve-Prolapse]].
 - Related to [[concepts/Aortic-Regurgitation]] — a comparator volume-overload lesion
 - Related to [[concepts/Valvular-Heart-Disease]] — volume–outcome relationships for complex repair
 - Related to [[concepts/Structural-Valve-Deterioration]] — failure of repaired or replaced valves
-- Related to [[concepts/HFrEF-Management]] — medical therapy before intervention in secondary MR
+- Related to [[entities/HFrEF]] — medical therapy before intervention in secondary MR
 - Related to [[entities/Heart-Failure]] — the syndrome most secondary MR serves
 - Related to [[entities/Atrial-Fibrillation]] — driver of atrial secondary MR and a marker for early surgery in primary MR
 - Related to [[entities/Mitral-Valve-Prolapse]] — the commonest cause of primary MR

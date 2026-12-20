@@ -1,211 +1,119 @@
 ---
 dg-publish: true
 title: "Heart Failure with Preserved Ejection Fraction (HFpEF)"
-tags: [heart-failure, HFpEF, echocardiography, diastolic-function, classification, diagnosis]
-last_updated: 2026-12-09
-aliases: ["Heart Failure with Preserved Ejection Fraction", "Diastolic Heart Failure"]
-summary: "HFpEF is defined by HF symptoms and/or signs, LVEF ≥50% that has never previously been below 50%, and objective evidence of cardiac structural or functional abnormality consistent with diastolic dysfunction..."
+tags: [heart-failure, HFpEF, SGLT2-inhibitors, MRA, GLP-1-receptor-agonist, obesity-HFpEF, echocardiography, diastolic-function, guidelines]
+last_updated: 2026-12-20
+aliases: ["Heart Failure with Preserved Ejection Fraction", "Diastolic Heart Failure", "HFpEF Management", "HFpEF Therapy", "HFpEF GDMT"]
+summary: "Unified HFpEF clinical playbook (LVEF ≥50% never previously <50%): probabilistic diagnosis (H2FPEF, HFA-PEFF, HFpEF-ABA, ASE 2025, RHC provocation), SGLT2i + MRA foundational therapy, obesity-HFpEF incretins, inverse beta-blocker guidance, and etiology-specific mimics."
 ---
 
 # Heart Failure with Preserved Ejection Fraction (HFpEF)
 
-**Contents.** [[#Details]] · [[#Aetiological Phenotypes]] · [[#Key Facts]] · [[#Epidemiology]] · [[#Pathophysiology]] · [[#Diagnosis]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+## Introduction
 
-**Management.** The treatment pathway — outcome trials, SGLT2i and MRA, obesity-HFpEF, iron and beta-blockers — is on [[concepts/HFpEF-Management]].
+Heart failure with preserved ejection fraction (HFpEF) is defined by HF symptoms and/or signs, LVEF ≥50% that has never previously been <50%, and objective structural or functional evidence of diastolic dysfunction or elevated filling pressures supported by raised natriuretic peptides ([[sources/HF-ESC-2026|ESC 2026 HF]], rating: very high; [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]]). Representing nearly half of community HF (mean onset 77 years, 55% female), HFpEF is driven by systemic comorbidities causing coronary microvascular inflammation, concentric stiffness, and impaired relaxation rather than a primary contractile defect. Three features separate HFpEF from [[entities/HFrEF]]: diagnosis is probabilistic (up to 50% have normal resting filling pressures and 30% have normal natriuretic peptides), no pharmacotherapy has reduced mortality, and comorbidity and mimic control carry equal weight to pharmacotherapy ([[sources/echo-hfpef-ase-2025|ASE 2025 Diastolic]], rating: very high). Since 2026, SGLT2 inhibitors and MRAs form the two foundational pillars across symptomatic HFpEF, complemented by incretin therapy in obesity-phenotype HFpEF ([[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]], rating: very high).
 
-## Details
+## Guideline Recommendations Summary
 
-HFpEF is defined by HF symptoms and/or signs, LVEF ≥50% **that has never previously been below 50%**, and objective evidence of cardiac structural or functional abnormality consistent with diastolic dysfunction or raised filling pressures, supported by raised natriuretic peptides. The more abnormalities present, the higher the likelihood. The "never previously <50%" clause is new in 2026 and keeps recovered-EF patients out of this bucket — they are classified as HFimpEF on the parent page instead. In practical terms it is a syndrome of impaired relaxation and increased chamber stiffness driven by systemic comorbidity rather than by a myocardial contractile defect, which is why two decades of trials copying the HFrEF neurohormonal strategy failed. ([[sources/HF-ESC-2026]], rating: very high)
-
-It differs from HFrEF in three ways: **diagnosis is probabilistic rather than a single measurement, no therapy has reduced mortality, and comorbidity control carries as much of the burden as the drugs.** What changed in 2026 is that HFpEF now has two foundational drugs rather than one — an SGLT2 inhibitor and an MRA, both Class I, Level A.
-
-Part of [[entities/Heart-Failure]] — the parent overview, which covers the syndrome definition, staging, decompensated HF, advanced HF and special populations.
-
-## Aetiological Phenotypes
-
-HFpEF is a syndrome of several diseases sharing a preserved ejection fraction. These are the aetiological phenotypes that reach it, with the page that owns each.
-
-| Group | Phenotype | Distinguishing feature in HFpEF | Page |
+| Domain | Recommendation | Class / LOE (ESC 2026 vs US) | Guideline |
 |---|---|---|---|
-| Hypertensive/metabolic | Hypertensive heart disease | Chronic pressure load, LV hypertrophy and arterial stiffening; the commonest substrate | [[entities/Hypertension]] |
-| Hypertensive/metabolic | Obesity-metabolic phenotype | Concentric remodelling, RV dysfunction, pericardial restraint and epicardial fat; H2FPEF weights obesity heavily | [[entities/Obesity]], [[concepts/Metabolic-Syndrome]], [[entities/Type-2-Diabetes]] |
-| Arrhythmic | Arrhythmia-associated cardiomyopathy | AF or frequent ectopy contributing to filling-pressure rise; classic AiCM causes reduced EF, so in HFpEF this is usually AF/atrial myopathy rather than reversible systolic dysfunction | [[concepts/Arrhythmia-Induced-Cardiomyopathy]], [[concepts/Arrhythmia-Induced-Cardiomyopathy]] |
-| Infiltrative/storage | Amyloidosis | ATTR accounts for 5–13% of HFpEF; AL is the other form; diagnosis changes therapy | [[entities/ATTR-Amyloidosis]], [[entities/AL-Amyloidosis]] |
-| Infiltrative/storage | Fabry and Danon disease | Lysosomal storage with an HFpEF-dominant cardiac phenotype; enzyme or gene therapy | [[concepts/Fabry-Cardiomyopathy]], [[concepts/Danon-Disease]] |
-| Sarcomeric | Hypertrophic cardiomyopathy | Preserved-EF HCM; SCD risk and myosin inhibitors make it a separate pathway | [[entities/HCM]] |
-| Valvular | Valvular/post-capillary disease | Aortic stenosis or mitral regurgitation raising filling pressures; treat the valve | [[concepts/Aortic-Stenosis]], [[concepts/Mitral-Regurgitation]], [[concepts/Secondary-Mitral-Regurgitation]] |
-| Pulmonary vascular | PH-HFpEF | Post-capillary PH in ≥50%; no approved pulmonary vasodilator | [[concepts/Pulmonary-Hypertension]] |
-| Microvascular | Coronary microvascular dysfunction | Microvascular inflammation and ischaemia; overlaps MINOCA | [[concepts/Coronary-Microvascular-Dysfunction]], [[concepts/MINOCA]] |
-| Inflammatory | Immune-mediated myocardial inflammation | Chronic low-grade parainflammation, microvascular dysfunction, and interstitial fibrosis without overt myocyte necrosis (systemic autoimmune disease, cardiac sarcoidosis) | [[concepts/Immune-Mediated-Myocardial-Inflammation]] |
-| High-output | High-output heart failure | Anaemia, thyrotoxicosis, arteriovenous fistula or cirrhosis; preserved EF with high output | [[concepts/RHC-Clinical-Applications]] |
-| Toxic | Cancer therapy-related cardiac dysfunction | Anthracycline, HER2-targeted and immune checkpoint injury; can be preserved-EF | [[concepts/Cancer-Therapy-Related-CV-Toxicity]] |
-| Comorbidity | COPD-HFpEF overlap | 70% of COPD with HF is HFpEF; beta-blockers are not foundational | [[entities/COPD]], [[entities/COPD]] |
-| Comorbidity | CKD/cardiorenal phenotype | Volume intolerance and eGFR thresholds that limit therapy | [[concepts/Chronic-Kidney-Disease]], [[concepts/Cardiorenal-Syndrome]] |
+| Loop diuretics | Dynamic, individualized loop diuretic dosing titrated to lowest euvolemic dose for congestion | I / A (ESC); COR 1 (AHA) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
+| SGLT2 inhibitors | Empagliflozin or dapagliflozin across LVEF ≥50% to reduce HF hospitalizations and improve symptoms | I / A (ESC); COR 2a (AHA 2022); Core OMT (ACC 2026) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]] |
+| MRAs | Steroidal (spironolactone) or nonsteroidal ([[entities/Finerenone]]) MRA; ACC ECDP prefers finerenone | I / A (ESC); COR 2b (AHA 2022); Core OMT (ACC 2026) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]] |
+| Obesity-HFpEF incretins | [[entities/Semaglutide]] or [[entities/Tirzepatide]] for BMI ≥30 kg/m² regardless of diabetes; bariatric surgery if BMI ≥35 refractory | IIa / B1 (ESC); Recommended (ACC 2026); IIb/C surgery | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]] |
+| ARNI / ARB / ACEi | Conditional use for BP control or women / LVEF ≤57% (ACC prefers ARNI > ARB; ACEi not suitable) | IIb / C (ESC); COR 2b (AHA); Conditional (ACC 2026) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]] |
+| Beta-blockers | Not foundational therapy and not first-line for BP; limit to comorbidity indications (AF, angina, post-MI) | Comorbidity-only (ESC & ACC 2026) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]] |
+| Contraindicated / No Benefit | Avoid routine nitrates, PDE5 inhibitors, erythropoiesis-stimulating agents, and IV iron (lacks HFpEF data) | COR 3: No Benefit (nitrates/PDE5i); Avoid ESAs | [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]], [[sources/HF-ESC-2026|ESC 2026 HF]] |
 
-Constrictive pericarditis is a mimic rather than an HFpEF phenotype; exclude it with [[concepts/Constrictive-Pericarditis]] before accepting the diagnosis. There is no dedicated hypertensive heart disease or high-output HF page, so those rows point to the hypertension entity and the RHC clinical applications page; immune-mediated myocardial inflammation (including autoimmune cardiomyopathy and cardiac sarcoidosis) is covered on [[concepts/Immune-Mediated-Myocardial-Inflammation]] ([[sources/Immune-Mediated-Myocardial-Circ-2026]], rating: high).
+## Detailed Discussion
 
-## Key Facts
+### Pathophysiology and Etiological Phenotypes
 
-- **ESC 2026 requires all three criteria:** symptoms and/or signs, LVEF ≥50% that has never previously been below 50%, and an objective structural or functional abnormality supported by raised natriuretic peptides. AHA 2022 uses the same LVEF cut-off without the "never previously" clause. ([[sources/HF-ESC-2026]], rating: very high; [[sources/HF-AHA-2022]])
-- **Both resting tests can be normal and still be wrong:** up to half of patients have filling pressures that rise only with exercise, and up to 30% have normal natriuretic peptides, most often because of obesity. ([[sources/echo-hfpef-ase-2025]], rating: very high)
-- **Comorbidity is near-universal and is the disease mechanism, not a bystander** — hypertension, obesity, type 2 diabetes, chronic kidney disease and atrial fibrillation drive the myocardial and microvascular changes.
-- **Therapy is two foundational drugs and no survival benefit.** SGLT2i and MRA are both Class I/A since 2026, but no agent has reduced mortality in HFpEF; every positive trial improved hospitalisation, symptoms or both. Full pathway: [[concepts/HFpEF-Management]]. ([[sources/HF-ESC-2026]], rating: very high)
-- **Post-capillary pulmonary hypertension affects ≥50%** and no drug targets its pulmonary vascular component. ([[sources/HF-AHA-2022]])
-- **Beta-blockers are not foundational therapy** and are not first-line for blood pressure; ESC 2026 permits them for comorbidity indications. The inverse of the HFrEF recommendation. ([[sources/HF-ESC-2026]])
+Systemic comorbidities (hypertension, obesity, type 2 diabetes, CKD, atrial fibrillation, COPD) drive coronary microvascular endothelial inflammation, cardiomyocyte hypertrophy, interstitial fibrosis, and intrinsic sarcomeric stiffness (titin isoform/phosphorylation shifts with impaired cGMP-PKG signaling, though RELAX, VITALITY, and SOCRATES failed clinically; [[sources/TTN-CVResearch-2022|Titin Stiffness 2022]], rating: high). Additional biological modifiers include [[entities/Obesity|obesity-HFpEF]] (epicardial fat, RV dysfunction, pericardial restraint), mechanical [[concepts/Atrial-Cardiomyopathy|atrial myopathy]] (impaired LA reservoir strain and LAVi outperform AF presence as outcome predictors; [[sources/atrial-cmp-esc-2025|ESC 2025 Atrial CMP]], rating: high), *TET2* [[concepts/Clonal-Hematopoiesis]] (2.4-fold enriched via NLRP3 inflammasome activation; [[sources/ch-aha-2026|AHA 2026 Clonal Hematopoiesis]], rating: very high), and chronic low-grade [[concepts/Immune-Mediated-Myocardial-Inflammation]] ([[sources/Immune-Mediated-Myocardial-Circ-2026|Immune Myocardial Inflammation 2026]], rating: high).
 
-| Feature | HFpEF |
-|---|---|
-| Definition | LVEF ≥50%, never previously <50%, plus structural/functional abnormality and raised natriuretic peptides |
-| Share | Nearly half of HF in population samples; mean onset 77 years, 55% female |
-| Diagnosis | Probabilistic — H2FPEF/HFA-PEFF, ASE 2025 algorithm, exercise echo or invasive provocation |
-| Mechanism | Comorbidity-driven microvascular inflammation, fibrosis and cardiomyocyte stiffness |
-| Therapy | SGLT2i and MRA Class I/A; no mortality benefit |
-| Prognosis | Hospitalisation and symptoms are the trial endpoints; no therapy reduces death |
+Always exclude [[concepts/Constrictive-Pericarditis]] and identify specific underlying phenotypes that require targeted disease-modifying therapy:
 
-(Table: [[sources/HF-ESC-2026]], rating: very high; [[sources/HF-AHA-2022]])
+| Phenotype / Mimic | Prevalence / Feature in HFpEF | Targeted Management Action | Dedicated Page |
+|---|---|---|---|
+| Hypertensive & obesity-metabolic | Commonest substrates; overweight +38%, class 1 obesity +56% HFpEF risk | SBP <130 mm Hg (ARNI/ARB + MRA); incretin therapy if BMI ≥30 | [[entities/Hypertension]], [[entities/Obesity]], [[concepts/Visceral-Adiposity]] |
+| [[entities/ATTR-Amyloidosis]] / AL | 5–13% of HFpEF (14% biopsy series) | Mandatory 3-step screen; TTR stabilizers/silencers or hematology care | [[concepts/Cardiac-Amyloidosis-Imaging]], [[entities/AL-Amyloidosis]] |
+| Fabry & Danon storage disease | 40% of Fabry meet HF criteria (91% HFpEF); diastolic dysfunction precedes LVH | SGLT2i + enzyme/chaperone therapy; **never** use cardiac myosin inhibitors | [[concepts/Fabry-Cardiomyopathy]], [[concepts/Danon-Disease]] |
+| Sarcomeric HCM & valvular disease | Preserved-EF HCM; AS or MR elevating LAP | Dedicated SCD/LVOTO pathway or valve intervention | [[entities/HCM]], [[concepts/Aortic-Stenosis]], [[concepts/Mitral-Regurgitation]] |
+| Post-capillary PH (Group 2) | ≥50% of symptomatic HFpEF | Decongestion/GDMT; no pulmonary vasodilator (PDE5i/riociguat failed) | [[concepts/Pulmonary-Hypertension]], [[concepts/Pulmonary-Artery-Denervation]] |
+| COPD, CKD, CMD & high-output | COPD in 14–34% (mortality RR 1.62); microvascular ischemia; anemia/AVF/cirrhosis | Avoid non-indicated beta-blockers in COPD; manage eGFR ceilings; treat cause | [[entities/COPD]], [[concepts/Cardiorenal-Syndrome]], [[concepts/Coronary-Microvascular-Dysfunction]] |
 
-## Epidemiology
+### Probabilistic Diagnosis and Provocation Testing
 
-- Nearly half of all HF in population samples is HFpEF, and patients are older and more often female (mean onset 77 years, 55% female). Comorbidities — hypertension, obesity, T2DM, CKD, AF — are near-universal and drive the pathophysiology. ([[sources/HF-ESC-2026]], rating: very high)
-- **COPD** is present in 14–34% of HFpEF cohorts and independently raises hospitalisation (RR 1.66) and mortality (RR 1.62). **Obesity** is more strongly associated with HFpEF than HFrEF (overweight +38%, class 1 obesity +56%), and adipose tissue clears BNP. See [[entities/COPD]] and [[entities/Obesity]]. ([[sources/copd-hfpef-eschf-2025]], rating: high; [[sources/obesity-cv-aha-2021]], rating: very high)
+ESC 2026 adopts age-adjusted outpatient NT-proBNP thresholds (≥125 pg/mL <50 y, ≥250 at 50–74 y, ≥500 at ≥75 y; or BNP >35 pg/mL), noting that levels are lower in obesity, Black patients, and insulin resistance, and higher in CKD and AF ([[sources/HF-ESC-2026|ESC 2026 HF]]; [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]]). Simplified ESC 2026 echocardiographic criteria (Table 10) raise diagnostic likelihood as abnormalities accumulate: LVMI ≥95 g/m² (female) or ≥115 g/m² (male) or RWT >0.42; LAVi >34 mL/m² (SR) or >40 mL/m² (AF); resting E/e′ >9 (≥15 more specific); and estimated sPAP >35 mm Hg or TR velocity >2.8 m/s.
 
-## Pathophysiology
-
-### Comorbidity-driven mechanisms
-
-Systemic comorbidity — hypertension, obesity, T2DM, CKD, AF — promotes coronary microvascular inflammation, cardiomyocyte hypertrophy and interstitial fibrosis. This, rather than a contractile deficit, is the dominant substrate. COPD activates the same endothelial inflammatory pathway and adds a mechanical problem: tachycardia shortens diastolic filling, bronchial obstruction reduces venous return, and pericardial constraint further impairs filling. ([[sources/HF-ESC-2021]], rating: very high; [[sources/copd-hfpef-eschf-2025]], rating: high)
-
-### Obesity-HFpEF phenotype
-
-Obesity produces a phenotype distinct from non-obese HFpEF: concentric remodelling, RV dilatation and dysfunction, pericardial restraint and lower exercise capacity, driven by epicardial fat thickness and volume. H2FPEF weights obesity as its largest single component (2 of 9 points). See [[entities/Obesity]] and [[concepts/Visceral-Adiposity]]. ([[sources/obesity-cv-aha-2021]], rating: very high; [[sources/HF-AHA-2022]])
-
-### Infiltrative and genetic causes
-
-- **ATTR cardiac amyloidosis** accounts for an estimated 5–13% of HFpEF in screening and autopsy data, with one prospective biopsy study finding 14% — mostly TTR. The AHA work-up is on [[entities/Heart-Failure]]; imaging criteria on [[concepts/Cardiac-Amyloidosis-Imaging]] and [[entities/ATTR-Amyloidosis]]. ([[sources/echo-hfpef-ase-2025]], rating: very high)
-- **Anderson–Fabry disease:** 40% of patients meet ESC HF criteria and 91% of those have HFpEF; subclinical diastolic dysfunction can precede LVH. SGLT2 inhibitors are recommended, and **cardiac myosin inhibitors must not be used** — mavacamten is approved only for sarcomeric obstructive HCM. See [[concepts/Fabry-Cardiomyopathy]]. ([[sources/fabry-ehj-2024]], rating: high)
-
-### Atrial myopathy
-
-Mechanical atrial dysfunction — impaired LA reservoir strain, elevated LAVi — is an **independent and better predictor of HF hospitalisation and cardiovascular mortality than AF itself**. LASr correlates with histological atrial fibrosis, and a subset shows "disproportionate LA myopathy" exceeding what LV dysfunction alone predicts. See [[concepts/Atrial-Cardiomyopathy]] and [[concepts/Left-Atrial-Strain]]. ([[sources/atrial-cmp-esc-2025]], rating: high)
-
-### Cardiomyocyte stiffness
-
-Increased passive stiffness arises from extracellular matrix and intrinsic sarcomeric changes. Titin contributes through isoform shift, phosphorylation (N2Bus hypophosphorylation plus PEVK hyperphosphorylation, with cGMP-PKG signalling impaired) and acetylation via reduced SIRT1. The therapeutic corollary has been negative: RELAX, VITALITY and SOCRATES all failed. Full mechanism: [[entities/TTN]] and [[entities/TTN]]. ([[sources/TTN-CVResearch-2022]], rating: high)
-
-### Clonal haematopoiesis
-
-**TET2 clonal haematopoiesis is 2.4-fold enriched in HFpEF** — a gene-specific association, with TET2 loss of function overactivating the NLRP3 inflammasome. Full mechanisms: [[concepts/Clonal-Hematopoiesis]]. ([[sources/ch-aha-2026]], rating: very high)
-
-### Post-capillary pulmonary hypertension
-
-Post-capillary PH is present in at least half of symptomatic HFpEF and portends worse prognosis, but its pulmonary vascular component is untreatable: PDE5 inhibitors are ineffective (RELAX, NEAT-HFpEF) and riociguat failed. The only positive signal is procedural — pulmonary-artery denervation halved clinical worsening in PADN-HF-PH — but the trial was open-label without a sham control and its hard endpoints were individually null. Group 2 PH framework: [[concepts/Pulmonary-Hypertension]]; the trial in full: [[concepts/Pulmonary-Artery-Denervation]]. ([[sources/HF-AHA-2022]], rating: very high; [[sources/padn-hf-ph-nejm-2026]], rating: high)
-
-## Diagnosis
-
-### Guideline definitions: ESC versus ACC/AHA
-
-- **ESC 2026 requires all three:** current or prior symptoms and/or signs; **LVEF ≥50% with LVEF never previously <50%**; and objective structural and/or functional abnormality consistent with raised filling pressures, supported by raised natriuretic peptides. **ACC/AHA 2022** requires LVEF ≥50%, symptoms and/or signs, and evidence of diastolic dysfunction without the "never previously" clause. ([[sources/HF-ESC-2026]], rating: very high; [[sources/HF-AHA-2022]])
-- **Natriuretic peptides are now age-adjusted** for the outpatient diagnosis: NT-proBNP ≥125 pg/mL under 50 years, ≥250 at 50–74, ≥500 at ≥75; or BNP >35 pg/mL. The old single <125 pg/mL rule-out is retained in prose but more than 75% of healthy people over 80 exceed it. ([[sources/HF-ESC-2026]])
-- **The 2023 task force considered renaming HFpEF to HFnEF** (normal EF) and retained the term; the 2026 guideline kept it as well. Trial NT-proBNP entry thresholds were >300 pg/mL in sinus rhythm and >900 pg/mL in AF (EMPEROR-Preserved, DELIVER). ([[sources/HF-update-ESC-2023]])
-
-**Simplified echocardiographic criteria (ESC 2026, Table 10)** — probability rises with the number of abnormal parameters:
-
-| Criterion | Threshold |
-|---|---|
-| LV hypertrophy | LV mass index ≥95 g/m² (female) or ≥115 g/m² (male), **or** relative wall thickness >0.42 |
-| LA dilatation | >34 mL/m² in sinus rhythm, >40 mL/m² in AF |
-| Raised filling pressure | E/e′ >9 at rest (≥15 more specific, less sensitive) |
-| Pulmonary pressure | Estimated systolic PA pressure >35 mmHg, or TR velocity at rest >2.8 m/s |
-
-(Table: [[sources/HF-ESC-2026]], rating: very high)
-
-These supersede the 2021 criteria (E/e′ ≥13, mean e′ <9 cm/s, LAVi >34 mL/m²) and are deliberately looser — specificity traded for a pathway elderly patients can complete.
-
-### Prediction scores
-
-| Score | Structure | Thresholds |
+| Diagnostic Score | Components | Thresholds & Practical Role |
 |---|---|---|
-| H2FPEF (0–9) | Heavy (BMI >30) 2 pts; Hypertensive (≥2 agents) 1; AF 3; Filling (E/e' >9) 1; Elderly (>60) 1; Pulmonary hypertension (PASP >35 mmHg) 1 | <2 low; 2–5 intermediate (40–80%); ≥6 high. Each point doubles the odds (OR 1.98; c-statistic 0.841) |
-| HFA-PEFF (ESC) | Stepwise: pretest probability → comprehensive echo + natriuretic peptide score → exercise or invasive testing if intermediate | Formalises the pathway rather than scoring a single number |
-| HFpEF-ABA | Age, body-mass index and atrial fibrillation; probability from an exponential equation | No established thresholds; low probability may be defined as <25%, intermediate 25–80% and high >80% |
+| **H2FPEF** (0–9 pts) | Heavy (BMI >30: 2), Hypertensive (≥2 drugs: 1), AF (3), Filling (E/e′ >9: 1), Elderly (>60: 1), PASP >35 (1) | <2 low; 2–5 intermediate (40–80%); ≥6 high (OR 1.98/pt; c-stat 0.841). More sensitive — ACC 2026 suggests for initial screening |
+| **HFA-PEFF** (ESC) | Stepwise: pretest → echo + NP score → exercise echo / RHC if intermediate → etiology | More specific — ACC 2026 suggests for confirmation; perform stress testing when scores disagree |
+| **HFpEF-ABA** | Age, BMI, and AF exponential probability model | Primary-care screening (<25% low, 25–80% intermediate, >80% high); thresholds not yet formally validated |
 
-(Table: [[sources/HF-AHA-2022]], [[sources/echo-hfpef-ase-2025]], [[sources/HFpEF-ACC-JACC-2026]], rating: very high)
+**ASE 2025 stepwise pathway and latent HFpEF:** After excluding noncardiac dyspnea and structural mimics on comprehensive echo, apply the left atrial pressure algorithm (e′, E/e′, TR velocity/PASP, with LARS ≤18% favored over LAVi; [[concepts/LV-Diastolic-Function]]). Because up to **50% of patients have normal resting filling pressures that rise only on exertion**, normal resting LAP in an intermediate-probability patient proceeds to diastolic exercise echocardiography or invasive [[concepts/Right-Heart-Catheterization]] ([[sources/echo-hfpef-ase-2025|ASE 2025 Diastolic]]; [[sources/lvdiastolic-echo-jaccimaging-2020|JACC Imaging 2020 Diastolic]], rating: high): resting PCWP >15 mm Hg (12–15 mm Hg grey zone), exercise peak PAWP ≥25 mm Hg (diagnostic), PAWP/CO slope >2 WU, 500 mL fluid challenge PAWP >18 mm Hg, or passive leg raise ≥19 mm Hg ([[sources/rhc-hf-ehj-2025|RHC in HF EHJ 2025]], rating: high).
 
-Intermediate scores should proceed to exercise echocardiography or invasive haemodynamics. The 2025 ASE guideline formally incorporates both scores into the diagnostic workup; the 2026 ACC ECDP adds the HFpEF-ABA score for primary care and population screening.
+### Foundational Pharmacotherapy and Outcome Trials
 
-- **The scores are not interchangeable.** H2FPEF is more sensitive, HFA-PEFF is more specific, and the two disagree in a substantial proportion of patients. The 2026 ACC ECDP suggests H2FPEF for initial screening, HFA-PEFF for confirmation and advanced testing when they disagree; the HFpEF-ABA score is the easiest to implement but has no validated probability thresholds. ([[sources/HFpEF-ACC-JACC-2026]], rating: very high)
-- **Natriuretic peptides are supportive, not definitive.** Levels are lower in HFpEF than HFrEF and lower in obesity, Black race, women with increased androgenicity and insulin resistance, and higher in CKD; normal levels do not exclude HFpEF. ([[sources/HFpEF-ACC-JACC-2026]])
+No drug has reduced CV or all-cause mortality in HFpEF; every positive trial lowered HF hospitalizations and/or improved KCCQ symptoms:
 
-### ASE 2025 stepwise algorithm
+| Trial | Agent | n (LVEF Entry) | Primary Endpoint Result | CV / All-Cause Death |
+|---|---|---|---|---|
+| [[sources/empagliflozin-hfpef-nejm-2021|EMPEROR-Preserved]] | Empagliflozin | 5,988 (>40%) | CV death/first HFH: HR 0.79 (0.69–0.90; NNT 31) | CV HR 0.91 (NS); all-cause 1.00 |
+| [[sources/dapagliflozin-deliver-nejm-2022|DELIVER]] | Dapagliflozin | 6,263 (>40%) | Worsening HF/CV death: HR 0.82 (0.73–0.92) | CV HR 0.88 (NS) |
+| [[sources/finerenone-hfpef-fineartshf-nejm-2024|FINEARTS-HF]] | [[entities/Finerenone]] | 6,001 (≥40%) | Total WHF events + CV death: RR 0.84 (0.74–0.95; P=0.007) | CV HR 0.93 (NS); all-cause 0.93 |
+| [[sources/spironolactone-hfpef-topcat-nejm-2014|TOPCAT]] | Spironolactone | 3,445 (≥45%) | CV death/arrest/HFH: HR 0.89 (0.77–1.04; P=0.14; BNP stratum HR 0.65) | CV HR 0.90 (NS); all-cause 0.91 |
+| [[sources/arni-paragon-hf-nejm-2019|PARAGON-HF]] | [[entities/Sacubitril-Valsartan]] vs valsartan | 4,796 (≥45%) | Total HFH + CV death: RR 0.87 (0.75–1.01; P=0.06) | CV HR 0.95 (NS) |
+| [[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]] | [[entities/Semaglutide]] | 529 (≥45%, BMI ≥30, no DM) | KCCQ-CSS +7.8 pts; weight −10.7 pp; SAEs 13.3% vs 26.7% | Underpowered |
+| [[sources/semaglutide-stephfpef-dm-nejm-2024|STEP-HFpEF DM]] | [[entities/Semaglutide]] | 616 (≥45%, BMI ≥30, T2DM) | KCCQ-CSS +7.3 pts; weight −6.4 pp; NT-proBNP fell | Underpowered |
+| [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]] | [[entities/Tirzepatide]] | 731 (≥50%, BMI ≥30) | CV death/WHF: HR 0.62 (0.41–0.95); KCCQ-CSS +6.9 pts | CV HR 1.58 (NS); all-cause 1.25 |
 
-1. History, examination, chest radiograph, laboratory tests and natriuretic peptides — exclude non-cardiac dyspnoea.
-2. Comprehensive echocardiography — exclude significant valvular disease, CAD, non-cardiac PH, amyloidosis, HCM and constriction.
-3. Apply the LAP estimation algorithm (e', E/e', TR velocity/PASP as primary variables).
-4. Elevated LAP → **HFpEF confirmed.** Normal LAP → diastolic exercise echo or RHC.
-5. Exercise echo positive → **HFpEF confirmed**; negative → non-cardiac dyspnoea; inconclusive → RHC.
+**Stepwise management sequence** ([[sources/HF-ESC-2026|ESC 2026 HF]]; [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]]):
+1. **Decongest to euvolemia:** Individualized loop diuretics (I/A); avoid chronic outpatient thiazides due to occult electrolyte disturbance (reserve short-term add-on IIa for resistant edema; [[concepts/Diuretic-Resistance]]).
+2. **Initiate an SGLT2 inhibitor (I/A):** Fixed oral dose across all LVEF ≥50% (pooled CV death HR 0.88, P=0.052, reflecting half the CV death rate of HFrEF: 3.8 vs 7.9/100 py; [[sources/HF-update-ESC-2023|ESC 2023 HF Update]]).
+3. **Add an MRA (I/A):** ESC 2026 grades steroidal and nonsteroidal MRAs jointly based on pooled TOPCAT + FINEARTS-HF; ACC 2026 ECDP names [[entities/Finerenone]] preferred (hyperkalemia 3.0% vs 1.4%; additive benefit atop SGLT2i) with spironolactone as cost/access alternative (18.7% hyperkalemia in TOPCAT) and eplerenone for gynecomastia.
+4. **Target obesity-HFpEF (BMI ≥30 kg/m²):** Add [[entities/Semaglutide]] or [[entities/Tirzepatide]] (ESC IIa/B1; ACC recommended; [[concepts/NuSH-Therapies]]; [[concepts/GLP-1-Receptor-Agonists]]), yielding KCCQ gains 4–15× larger than other HFpEF drugs plus 43.5% CRP reduction and hard HF-event reduction in SUMMIT (which dropped the elevated-NP entry requirement). Pair with resistance exercise and nutritional protein to preserve lean mass.
+5. **Control hypertension (<130 mm Hg) and conditional ARNI:** Prefer RAAS inhibition (ARNI > ARB > ACEi; [[sources/HT-AHA-2025|AHA/ACC 2025 HTN]], rating: very high). Reserve [[entities/Sacubitril-Valsartan]] (ESC IIb/C; AHA 2b) for women or LVEF ≤57% needing additional BP control.
 
-**Invasive reference standard:** rest mean PCWP >15 mmHg, or exercise mean PCWP ≥25 mmHg at end-expiration. ([[sources/echo-hfpef-ase-2025]], rating: very high)
+### Beta-Blockers, Iron Deficiency, and Interventional Signals
 
-### LV diastolic dysfunction and exercise echocardiography
+- **Beta-blockers (inverse of HFrEF):** Not foundational therapy and not first-line for hypertension because negative chronotropy blunts heart-rate reserve and impairs diastolic filling. Limit to specific comorbidities (AF rate control, angina, post-MI) at minimal effective dose with a low threshold to down-titrate if exertional intolerance worsens, particularly with coexisting [[entities/COPD]] ([[sources/hf-copd-hfreview-2025|SIC 2025 HF-COPD]], rating: high; [[sources/copd-hfpef-eschf-2025|COPD-HFpEF Meta-Analysis 2025]], rating: high).
+- **Iron deficiency and anemia:** Although iron deficiency is slightly more prevalent in HFpEF than HFrEF, every pivotal IV iron trial enrolled LVEF ≤45% ([[sources/fe-hf-heartfid-nejm-2023|HEART-FID]], rating: high), leaving no guideline indication for IV iron in HFpEF. Avoid erythropoiesis-stimulating agents (RED-HF thromboembolic excess).
+- **Group 2 PH and pulmonary artery monitoring (post-guideline signals):** In [[sources/padn-hf-ph-nejm-2026|PADN-HF-PH]] (rating: high), pulmonary artery denervation halved 2-year clinical worsening (25.7% vs 51.5%; HR 0.49, P=0.006), including in LVEF >40%, but lacked sham control and had null individual hard endpoints ([[concepts/Pulmonary-Artery-Denervation]]). Remote PA pressure monitoring (CardioMEMS) reduced HFH in CHAMPION and MONITOR-HF but was neutral overall in GUIDE-HF (positive pre-COVID only), so ACC 2026 limits use to selected recurrently hospitalized patients.
 
-The two-step ASE definition of diastolic dysfunction and the exercise-echo thresholds that separate definite, likely and normal are set out in full on [[concepts/LV-Diastolic-Function]]. What matters specifically for HFpEF is that **up to 50% of patients have normal resting filling pressures that rise only with exercise**, so a normal resting study does not exclude the diagnosis — and that LAVi was demoted from primary to secondary in 2016 in favour of LARS ≤18%, because it tracks acute LAP change poorly and enlarges for non-diastolic reasons (AF, MR, high-output states). ([[sources/echo-hfpef-ase-2025]], rating: very high; [[sources/lvdiastolic-echo-jaccimaging-2020]], rating: high)
+## Other Subtopics & Lower-Level Evidence
 
-### Latent HFpEF — invasive provocation
+- **Hong Kong Hospital Authority handbook divergence:** [[sources/Handbook-HA-2024|HA Handbook v9.1]] (rating: high) groups HFmrEF and HFpEF under diuretics plus SGLT2i with MRA and ARNI listed only as "to be considered" (AHA 2022 stance), retains a single NT-proBNP <125 pg/mL rule-out rather than age-adjusted cutoffs, and omits ESC 2026's "never previously <50%" exclusion.
+- **Exercise training and cardiac rehabilitation:** Structured aerobic and resistance training improves peak VO₂ and KCCQ in HFpEF independent of LVEF and is essential alongside incretin therapy to prevent sarcopenia ([[concepts/Cardiac-Rehabilitation-HF]]; [[concepts/Cardiopulmonary-Exercise-Testing]]).
+- **Refuting the obesity paradox:** Intentional pharmacologic weight loss in [[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]] and [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]] produced large symptom and HF-event benefits, confirming that observational "obesity paradox" survival curves reflected unintentional cardiac cachexia rather than harm from weight loss ([[concepts/Obesity-Paradox]]).
 
-When resting echocardiography is non-diagnostic, right heart catheterisation with provocation can unmask disease present only under load.
+## Knowledge Gaps
 
-| Provocation | Threshold | Interpretation |
-|---|---|---|
-| Exercise | Peak PAWP >25 mmHg | Diagnostic of HFpEF |
-| Exercise | PAWP/CO slope >2 WU | Suggestive |
-| Fluid challenge (500 mL rapid saline) | PAWP >18 mmHg | Suggestive |
-| Passive leg raise | PAWP ≥19 mmHg | Suggestive |
+- **Zero mortality reduction across all HFpEF trials:** SGLT2i, finerenone, ARNI, spironolactone, semaglutide, and tirzepatide all missed CV and all-cause death; whether competing noncardiovascular mortality, disease heterogeneity, or follow-up duration explains this remains unresolved.
+- **Contested MRA Class I/A foundation and finerenone renal signal:** ESC 2026's Class I MRA grade pools neutral [[sources/spironolactone-hfpef-topcat-nejm-2014|TOPCAT]] (canrenone detected in only ~38% of Russian active-arm patients vs >90% in the Americas; stratum interaction P=0.01) with [[sources/finerenone-hfpef-fineartshf-nejm-2024|FINEARTS-HF]] (LVEF ≥40%). Finerenone has never been compared head-to-head against spironolactone, and its kidney composite trended worse (HR 1.33) in low-albuminuria HFpEF.
+- **"Never previously <50%" excludes DELIVER's recovered-EF subgroup:** [[sources/dapagliflozin-deliver-nejm-2022|DELIVER]] enrolled improved-EF patients with consistent benefit, yet ESC 2026 reclassifies them out of HFpEF into HFimpEF without a dedicated HFimpEF SGLT2i recommendation.
+- **High-EF SGLT2i divergence and unstated NP cutoffs:** [[sources/dapagliflozin-deliver-nejm-2022|DELIVER]] showed preserved benefit at LVEF ≥60% whereas [[sources/empagliflozin-hfpef-nejm-2021|EMPEROR-Preserved]] suggested attenuation at ≥65% (23% discontinuation rate); guidelines omit an entry NT-proBNP cutoff, leaving low-peptide HFpEF therapy extrapolated.
+- **Incretin durability, lean mass, and SUMMIT death imbalance:** In [[sources/semaglutide-stephfpef-dm-nejm-2024|STEP-HFpEF DM]], KCCQ gain was numerically smaller on background SGLT2i (+5.3 vs +8.3 pts); in [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]], all-cause (19 vs 15; HR 1.25) and CV deaths (10 vs 5; HR 1.58) trended numerically higher (NS) and NP entry criteria were removed mid-trial. Long-term lean-mass preservation and post-cessation rebound remain unknown.
+- **Diagnostic score discordance, beta-blocker withdrawal, and COPD misdiagnosis:** H2FPEF and HFA-PEFF disagree frequently without prospective validation of ACC's screening-then-confirmation sequence; no RCT has tested beta-blocker withdrawal in HFpEF; pulmonary congestion mimics airflow obstruction on spirometry, confounding COPD-HFpEF prevalence estimates.
 
-(Table: [[sources/rhc-hf-ehj-2025]], rating: high)
+## Related Topics & Sources
 
-- **Resting PAWP of 12–15 mmHg is the grey zone**, up to 18 mmHg at rest; normal resting PAWP is sex-dependent at <12–13 mmHg, and post-capillary PH is defined above 15 mmHg. ([[sources/rhc-hf-ehj-2025]])
-- **A therapeutic consequence follows from the number:** pulmonary vasodilators are not recommended above PAWP 15 mmHg outside clinical trials.
-- Full provocative protocols, PAWP measurement pitfalls and additional exercise phenotypes: [[concepts/Right-Heart-Catheterization]].
+### Related Topics
 
-## Contradictions / Open Questions
+| Related Page | Relationship |
+|---|---|
+| [[entities/Heart-Failure]] | Parent hub: Stages A–D, universal diagnostics, CKD eGFR ceilings, Stage D advanced HF |
+| [[entities/HFrEF]] | Reduced-EF counterpart (shared SGLT2i/MRA pillars; inverse beta-blocker rule) |
+| [[concepts/Decompensated-HF-Management]] | Acute decongestion (65.3% of CLOROTIC were elderly HFpEF), EMPULSE, STRONG-HF |
+| [[concepts/LV-Diastolic-Function]] · [[concepts/Left-Atrial-Strain]] · [[concepts/Atrial-Cardiomyopathy]] | ASE 2025 diastolic algorithm, LARS ≤18%, and atrial failure markers |
+| [[concepts/Right-Heart-Catheterization]] · [[concepts/Pulmonary-Hypertension]] · [[concepts/Pulmonary-Artery-Denervation]] | Exercise/fluid provocation for latent HFpEF and Group 2 PH management |
+| [[entities/Finerenone]] · [[entities/Sacubitril-Valsartan]] · [[entities/Semaglutide]] · [[entities/Tirzepatide]] · [[concepts/NuSH-Therapies]] | HFpEF drug pharmacology, dosing, and outcome trial details |
+| [[entities/ATTR-Amyloidosis]] · [[concepts/Fabry-Cardiomyopathy]] · [[concepts/Constrictive-Pericarditis]] · [[concepts/Immune-Mediated-Myocardial-Inflammation]] | HFpEF mimics and infiltrative/inflammatory etiologies |
+| [[entities/Obesity]] · [[concepts/Obesity-Paradox]] · [[entities/COPD]] · [[concepts/Cardiorenal-Syndrome]] · [[concepts/Cardiac-Rehabilitation-HF]] | Core comorbidities and non-pharmacological care |
 
-- **The "LVEF never previously <50%" clause excludes the population DELIVER actually enrolled.** DELIVER included patients whose LVEF had recovered above 40% and showed consistent benefit in that subgroup; the 2026 ESC definition classifies those patients as HFimpEF rather than HFpEF. The recommendation therefore applies to a population narrower than the trial evidence behind it, and the recovered-EF group has no recommendation of its own. ([[sources/HF-ESC-2026]], [[sources/dapagliflozin-deliver-nejm-2022]])
-- **The natriuretic peptide threshold is unstated in the recommendation.** Every trial required elevated peptides, but the 2023 task force chose not to specify a cut-off, leaving the management of low-peptide HFpEF undefined. ([[sources/HF-update-ESC-2023]])
-- **Mechanical atrial dysfunction outperforms AF as a predictor, yet guidelines still organise HFpEF around AF.** LARS and LAVi predict outcomes better than AF presence, but algorithms continue to use AF detection to set NT-proBNP thresholds and anticoagulation. Atrial structural markers may need formal incorporation. ([[sources/atrial-cmp-esc-2025]], [[sources/echo-hfpef-ase-2025]])
-- **The titin model is inconsistent and has failed clinically.** Isoform direction varies between studies, and the cGMP-PKG phosphorylation hypothesis was tested by RELAX, VITALITY and SOCRATES — all negative — suggesting the mechanism is insufficient or non-translatable. ([[sources/TTN-CVResearch-2022]], rating: high)
-- **COPD diagnosis in HFpEF is systematically inaccurate.** HF causes pulmonary oedema, mucosal oedema and reduced lung CO diffusion that mimic COPD, while effective HF treatment can normalise spirometry — so studies relying on clinical diagnosis, including most of the 2025 meta-analysis, may misestimate both prevalence and prognostic weight. ([[sources/copd-hfpef-eschf-2025]], rating: high)
+### Sources
 
-## Connections
-
-- Part of [[entities/Heart-Failure]] — the parent overview
-- Management: [[concepts/HFpEF-Management]] — outcome trials, the two foundational drugs, obesity-HFpEF, and the beta-blocker argument; all therapy-level contradictions live there
-- Related to [[entities/HFrEF]] — the reduced-EF counterpart; diagnosis is a single measurement there and probabilistic here
-- Related to [[concepts/HFrEF-Management]] — the other pathway, which shares the SGLT2i and MRA pillars and nothing after them
-- Related to [[concepts/LV-Diastolic-Function]], [[concepts/Left-Atrial-Strain]], [[concepts/Atrial-Cardiomyopathy]] and [[concepts/Atrial-Failure]] — the diastolic and atrial markers that carry the diagnosis
-- Related to [[entities/Atrial-Fibrillation]] — different NT-proBNP thresholds apply in AF
-- Related to [[concepts/Right-Heart-Catheterization]] — exercise and fluid-challenge provocation for latent HFpEF
-- Related to [[concepts/Pulmonary-Hypertension]] and [[concepts/Pulmonary-Artery-Denervation]] — PH-HFpEF has no pharmacological therapy
-- Related to [[entities/ATTR-Amyloidosis]], [[concepts/Fabry-Cardiomyopathy]], [[entities/TTN]], [[concepts/Clonal-Hematopoiesis]] and [[concepts/Immune-Mediated-Myocardial-Inflammation]] — infiltrative, genetic, sarcomeric, TET2, and chronic low-grade immune-inflammatory pathways
-- Related to [[entities/Obesity]], [[concepts/Visceral-Adiposity]] and [[concepts/Obesity-Paradox]] — the obesity-HFpEF phenotype and the paradox weight loss refutes
-- Related to [[entities/COPD]] and [[entities/COPD]] — the highest-prevalence comorbidity and the beta-blocker argument
-- Related to [[concepts/Cardiopulmonary-Exercise-Testing]], [[entities/Obstructive-Sleep-Apnea]] and [[concepts/Cardiorenal-Syndrome]] — exercise limitation and treatable comorbidity
-
-## Sources
-
-- [[sources/HF-ESC-2026]]
-- [[sources/HFpEF-ACC-JACC-2026]]
-- [[sources/HF-AHA-2022]]
-- [[sources/HF-ESC-2021]]
-- [[sources/HF-update-ESC-2023]]
-- [[sources/echo-hfpef-ase-2025]]
-- [[sources/lvdiastolic-echo-jaccimaging-2020]]
-- [[sources/rhc-hf-ehj-2025]]
-- [[sources/dapagliflozin-deliver-nejm-2022]]
-- [[sources/obesity-cv-aha-2021]]
-- [[sources/TTN-CVResearch-2022]]
-- [[sources/atrial-cmp-esc-2025]]
-- [[sources/ch-aha-2026]]
-- [[sources/fabry-ehj-2024]]
-- [[sources/copd-hfpef-eschf-2025]]
-- [[sources/padn-hf-ph-nejm-2026]]
-- [[sources/Immune-Mediated-Myocardial-Circ-2026]]
+- **Guidelines & Diagnostics:** [[sources/HF-ESC-2026]], [[sources/HFpEF-ACC-JACC-2026]], [[sources/HF-AHA-2022]], [[sources/HF-ESC-2021]], [[sources/HF-update-ESC-2023]], [[sources/HT-AHA-2025]], [[sources/Handbook-HA-2024]], [[sources/echo-hfpef-ase-2025]], [[sources/lvdiastolic-echo-jaccimaging-2020]], [[sources/rhc-hf-ehj-2025]]
+- **Outcome Trials:** [[sources/empagliflozin-hfpef-nejm-2021]], [[sources/dapagliflozin-deliver-nejm-2022]], [[sources/finerenone-hfpef-fineartshf-nejm-2024]], [[sources/spironolactone-hfpef-topcat-nejm-2014]], [[sources/arni-paragon-hf-nejm-2019]], [[sources/semaglutide-stephfpef-nejm-2023]], [[sources/semaglutide-stephfpef-dm-nejm-2024]], [[sources/tirzepatide-hfpef-summit-nejm-2025]], [[sources/fe-hf-heartfid-nejm-2023]], [[sources/padn-hf-ph-nejm-2026]]
+- **Mechanisms & Comorbidities:** [[sources/obesity-cv-aha-2021]], [[sources/TTN-CVResearch-2022]], [[sources/atrial-cmp-esc-2025]], [[sources/ch-aha-2026]], [[sources/fabry-ehj-2024]], [[sources/copd-hfpef-eschf-2025]], [[sources/hf-copd-hfreview-2025]], [[sources/Immune-Mediated-Myocardial-Circ-2026]]

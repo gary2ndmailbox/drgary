@@ -195,8 +195,8 @@ Moving away from rigid first- vs second-line hierarchies, the guideline recommen
 - [[concepts/ASCVD-Risk-Assessment]]
 - [[concepts/Cardiac-Rehabilitation]]
 - [[concepts/Hypertension-Management]]
-- [[concepts/HFrEF-Management]]
-- [[concepts/HFpEF-Management]]
+- [[entities/HFrEF]]
+- [[entities/HFpEF]]
 - [[concepts/Subclinical-Atherosclerosis]]
 - [[concepts/Lipoprotein-a]]
 

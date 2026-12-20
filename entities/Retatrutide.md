@@ -101,7 +101,7 @@ Retatrutide is a once-weekly subcutaneous triple agonist of the glucose-dependen
 - Related to [[entities/Obesity]] — the primary indication
 - Related to [[entities/Obstructive-Sleep-Apnea]] — one of the basket populations
 - Related to [[entities/MASLD]] — the liver phenotype and phase 2a data
-- Related to [[concepts/HFpEF-Management]] — obesity-HFpEF as a downstream phenotype
+- Related to [[entities/HFpEF]] — obesity-HFpEF as a downstream phenotype
 - Related to [[concepts/Visceral-Adiposity]] — the mechanistic target
 
 ## Sources

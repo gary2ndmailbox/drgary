@@ -101,7 +101,7 @@ The device is the delivery mechanism, not the therapy. Who should receive it, wh
 - [[concepts/Electrical-Resynchronization-Metrics]] — QRS area and activation timing as lead-selection measures
 - [[concepts/LOT-CRT]] — the hybrid configuration
 - [[concepts/Left-Bundle-Branch-Area-Pacing]] — the lead position used in CSP-CRT
-- [[concepts/HFrEF-Management]] — CRT within the treatment pathway
+- [[entities/HFrEF]] — CRT within the treatment pathway
 
 ## Sources
 

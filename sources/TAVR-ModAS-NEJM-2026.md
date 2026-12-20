@@ -103,7 +103,7 @@ Moderate aortic stenosis, transcatheter aortic-valve replacement, clinical surve
 - [[concepts/Aortic-Stenosis]] — grading, staging and indications for intervention
 - [[concepts/Valvular-Heart-Disease]] — the parent disease framework
 - [[concepts/TAVI]] — procedural platform and trial context
-- [[concepts/HFpEF-Management]] — heart-failure events in a predominantly preserved-LVEF population
+- [[entities/HFpEF]] — heart-failure events in a predominantly preserved-LVEF population
 
 ## Key Entities Mentioned
 

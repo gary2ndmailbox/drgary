@@ -101,7 +101,7 @@ PROGRESS defined an at-risk feature as a symptom or structural or functional abn
 - Part of [[concepts/Aortic-Stenosis]] — the parent overview of grading, staging and indications
 - Part of [[concepts/Valvular-Heart-Disease]] — the broader valve disease framework
 - [[concepts/TAVI]] — the procedure, platforms and trial landscape
-- [[concepts/HFpEF-Management]] — heart-failure events in a predominantly preserved-LVEF population
+- [[entities/HFpEF]] — heart-failure events in a predominantly preserved-LVEF population
 - [[entities/Bicuspid-Aortic-Valve]] — the younger-patient morphology within the moderate-AS population
 - [[concepts/Structural-Valve-Deterioration]] — the durability trade-off of earlier intervention
 

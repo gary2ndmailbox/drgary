@@ -129,7 +129,7 @@ Cardiac resynchronization therapy is indicated in symptomatic heart failure with
 - [[concepts/Electrical-Resynchronization-Metrics]] — QRS area and activation timing as selection and optimisation measures
 - [[concepts/Pacing-Induced-Cardiomyopathy]] — the condition that drives upgrade
 - [[concepts/Permanent-Pacing-Indications]] — the bradycardia guideline that covers LVEF 36–50% and AV block
-- [[concepts/HFrEF-Management]] — CRT as the device step in the treatment pathway
+- [[entities/HFrEF]] — CRT as the device step in the treatment pathway
 - [[entities/CRT-Devices]] — device selection and follow-up
 
 ## Sources

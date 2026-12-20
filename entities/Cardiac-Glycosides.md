@@ -54,7 +54,7 @@ Cardiac glycosides (*Digitalis purpurea* / *Digitalis lanata* derivatives) inhib
 
 ## Connections
 
-- Related to [[entities/HFrEF]] and [[concepts/HFrEF-Management]] — fourth-line adjunct for symptom and hospitalization reduction
+- Related to [[entities/HFrEF]] and [[entities/HFrEF]] — fourth-line adjunct for symptom and hospitalization reduction
 - Related to [[entities/Heart-Failure]], [[concepts/Diuretic-Resistance]], [[concepts/Iron-Deficiency-in-HF]], and [[concepts/CAM-in-Heart-Failure]] — broader HF adjunct therapy context
 - Related to [[entities/Atrial-Fibrillation]] and [[concepts/Antiarrhythmic-Drugs]] — AF rate control (RATE-AF)
 - Related to [[entities/Amiodarone]] and [[entities/Dronedarone]] — P-gp interactions raising digoxin concentrations
