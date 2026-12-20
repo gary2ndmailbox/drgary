@@ -181,7 +181,7 @@ ACC Expert Consensus Decision Pathway, heart failure, HFrEF, guideline-directed 
 - [[entities/HFrEF]]: core quadruple GDMT initiation, titration, and optimization framework
 - [[concepts/Decompensated-HF-Management]]: diuretic decongestion, hospital-to-home rapid titration (STRONG-HF), and inpatient ARNI initiation
 - [[concepts/Beta-Blockers]]: evidence-based HFrEF beta-blockers (bisoprolol, carvedilol, metoprolol succinate) and titration rules
-- [[concepts/SGLT2-Inhibitors-in-CKD]]: cardiorenal benefits, eGFR initiation/continuation thresholds, and expected acute eGFR dip
+- [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]]: cardiorenal benefits, eGFR initiation/continuation thresholds, and expected acute eGFR dip
 - [[concepts/Cardiac-Resynchronization-Therapy]]: device reassessment 3–6 months after optimal GDMT and AV nodal ablation + CRT in AF
 - [[concepts/Secondary-Mitral-Regurgitation]]: mandatory GDMT optimization before transcatheter mitral valve repair (COAPT vs. MITRA-FR)
 - [[concepts/Diuretic-Resistance]]: escalation threshold (furosemide 80 mg twice daily equivalent), loop switching, and thiazide addition

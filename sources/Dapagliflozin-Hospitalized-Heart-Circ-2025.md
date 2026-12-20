@@ -84,7 +84,7 @@ Component trial estimates were directionally concordant: SOLOIST-WHF pre-dischar
 - [[entities/HFrEF]] — 71.5% of enrolled patients had LVEF ≤40% with high discharge quadruple-pillar readiness
 - [[entities/HFpEF]] — expanded after November 2021 to enroll LVEF >40% (28.5% of cohort)
 - [[concepts/Cardiorenal-Syndrome]] — acute eGFR dip and worsening kidney function events (5.9% vs 4.7%) during inpatient SGLT2i initiation
-- [[concepts/SGLT2-Inhibitors-in-CKD]] — early renal safety profile and hemodynamic eGFR decline
+- [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — early renal safety profile and hemodynamic eGFR decline
 
 ## Key Entities Mentioned
 - [[entities/Heart-Failure]] — hospitalized newly diagnosed (44.7%) and worsening chronic (55.3%) heart failure

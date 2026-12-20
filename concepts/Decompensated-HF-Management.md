@@ -95,7 +95,7 @@ Stabilized hospitalization is the decisive launchpad for chronic disease-modifyi
 | [[concepts/Cardiogenic-Shock]] | Fourth ESC 2026 category: SCAI staging, vasoactives, MCS trials |
 | [[concepts/Diuretic-Resistance]] · [[concepts/Cardiorenal-Syndrome]] | Sequential nephron blockade pharmacology, braking phenomenon, acute Cr rise |
 | [[concepts/Right-Ventricular-Failure]] | Mechanism and preload management of decompensated right-sided HF |
-| [[entities/Sacubitril-Valsartan]] · [[concepts/SGLT2-Inhibitors-in-CKD]] · [[entities/Finerenone]] | Core inpatient-to-outpatient drug profiles |
+| [[entities/Sacubitril-Valsartan]] · [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] · [[entities/Finerenone]] | Core inpatient-to-outpatient drug profiles |
 | [[concepts/Cardiac-Rehabilitation-HF]] · [[concepts/Remote-Patient-Monitoring]] | Post-discharge structured follow-up and PA pressure surveillance |
 
 Precipitants and mimics: [[entities/Acute-Coronary-Syndrome]], [[entities/Atrial-Fibrillation]], [[concepts/Aortic-Stenosis]], [[concepts/Tricuspid-Regurgitation]], [[concepts/Pulmonary-Hypertension]].

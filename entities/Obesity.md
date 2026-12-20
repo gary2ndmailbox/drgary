@@ -1,149 +1,166 @@
 ---
 dg-publish: true
 title: "Obesity"
-tags: [obesity, cardiovascular-disease, metabolic-syndrome, cardiometabolic-risk]
-last_updated: 2026-11-16
+tags: [obesity, cardiovascular-disease, ckm-syndrome, cardiometabolic-risk, hfpef, glp-1-ra, bariatric-surgery, asian-bmi]
+last_updated: 2026-12-20
 aliases: ["Overweight", "Adiposity", "BMI"]
-summary: "Obesity is a chronic, multifactorial disease with complex biological, psychosocial, socioeconomic, and environmental determinants."
+summary: "Obesity is a chronic, multifactorial disease that initiates Stage 1 cardiovascular-kidney-metabolic (CKM) syndrome and directly drives ASCVD, HFpEF, atrial fibrillation, sudden cardiac death, and premature mortality."
 ---
 
 # Obesity
 
-## Details of the Concept
-Obesity is a chronic, multifactorial disease with complex biological, psychosocial, socioeconomic, and environmental determinants. WHO/AHA define overweight as BMI ≥25 and <30 kg/m², and obesity as BMI ≥30 kg/m². Asian-specific thresholds are lower (overweight ≥24, obesity ≥28 kg/m² in China). BMI has meaningful limitations: considerable variation by sex, age, and race/ethnicity means BMI alone cannot classify individual body fat or cardiometabolic risk. Waist circumference (WC) and visceral adiposity are independent CVD risk markers that complement BMI assessment.
+## Introduction
 
----
+Obesity is a chronic, multifactorial disease driven by complex biological, psychosocial, socioeconomic, and environmental determinants. Within the unified 2026 life-course staging paradigm, excess or dysfunctional adiposity initiates [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Cardiovascular-Kidney-Metabolic (CKM) syndrome]] at Stage 1 and directly accelerates hypertension, dyslipidemia, [[entities/Type-2-Diabetes|type 2 diabetes]], [[concepts/Chronic-Kidney-Disease|chronic kidney disease]], [[entities/MASLD|MASLD]], atherosclerotic cardiovascular disease (ASCVD), heart failure with preserved ejection fraction ([[entities/HFpEF|HFpEF]]), [[entities/Atrial-Fibrillation|atrial fibrillation]], and [[concepts/Sudden-Cardiac-Death|sudden cardiac death]] ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]; [[sources/obesity-cv-aha-2021|AHA 2021]]).
 
-## Key Facts
+- **Global and US burden:** Globally, 603.7 million adults had obesity in 2015, prevalence doubled between 1980 and 2015 in 73 countries, and an estimated 39% to 49% of the world population has overweight or obesity. High BMI accounted for approximately 4.0 million global deaths in 2015, with more than two-thirds due to cardiovascular disease ([[sources/obesity-cv-aha-2021|AHA 2021]]). In the United States, crude obesity prevalence reached 39.8% in 2015-2016 (class 3 obesity, BMI >=40 kg/m2: 7.7%), with racial and ethnic disparities in class 3 obesity ranging from 5.5% in non-Hispanic White men to 16.9% in non-Hispanic Black women driven by structural racism, weight stigmatization, socioeconomic inequality, and obesogenic environments ([[sources/obesity-cv-aha-2021|AHA 2021]]). In the United States overall, 90% to 95% of adults meet criteria for CKM Stages 1 to 4 ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]).
+- **Asian CKM burden:** Asia encompasses 4.3 billion people and bears 61.3% of global cardiovascular deaths (11.8 million) and 270.4 million disability-adjusted life-years (DALYs), elevating the clinical consequences of uncalibrated Western BMI and risk-prediction cutoffs ([[sources/BMI-Thresholds-PREVENT-JACCAsia-2026|Li et al., 2026]]).
+- **Diagnostic and therapeutic evolution:** Standard WHO and AHA adult definitions classify overweight as BMI 25.0 to 29.9 kg/m2 and obesity as BMI >=30.0 kg/m2, complemented by waist circumference and visceral adiposity measures; Asian-specific cutoffs are lower (overweight >=23 kg/m2 for Asian Americans, >=24 kg/m2 in China; obesity >=28 kg/m2 in China; proposed Asian CKM Stage 1 entry >=25 kg/m2). The 2026 AHA/ACC/ADA/ASN CKM guideline formally retires and replaces the 2013 AHA/ACC/TOS overweight and obesity guideline, integrating [[concepts/NuSH-Therapies|nutrient-stimulated hormone (NuSH) therapies]], metabolic and bariatric surgery (MBS), and 2025 US economic value statements alongside the ACC 2025 Expert Consensus Decision Pathway and ADA 2027 Standards of Care ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]; [[sources/weight-mx-acc-2025|ACC 2025]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]).
 
-- **Diagnostic thresholds:** Overweight BMI ≥25 kg/m² and obesity ≥30 kg/m² (Asian thresholds: ≥24 and ≥28 kg/m²); waist circumference and visceral adiposity refine risk beyond BMI alone.
-- **Cardiovascular burden:** High BMI accounts for ~4.0 million global deaths annually (>2/3 cardiovascular) and directly drives HFpEF, AF, hypertension, and ASCVD.
-- **Therapeutic shift:** ACC 2025 endorses initiating nutrient-stimulated hormone (NuSH) therapies (semaglutide, tirzepatide) in eligible CVD patients without requiring prior lifestyle failure.
+## Guideline Recommendations Summary
 
-## Epidemiology
-- 603.7 million adults globally had obesity in 2015; prevalence doubled between 1980 and 2015 in 73 countries. An estimated 39–49% of the world population has overweight or obesity. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- US crude obesity prevalence: 39.8% in 2015–2016 (class 3 obesity [BMI ≥40]: 7.7%); racial/ethnic disparities range from 5.5% (non-Hispanic White men) to 16.9% (non-Hispanic Black women) in class 3 obesity. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- High BMI contributed to 4.0 million deaths globally in 2015, more than two-thirds from cardiovascular disease. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Structural racism, weight stigmatization, socioeconomic inequality, and obesogenic environments drive racial/ethnic disparities in obesity prevalence in the US. ([[sources/obesity-cv-aha-2021]], rating: very high)
+The matrix below synthesizes obesity and weight-management recommendations across [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]], [[sources/weight-mx-acc-2025|ACC 2025]], [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027 (Section 10)]], and the regional appraisal by [[sources/BMI-Thresholds-PREVENT-JACCAsia-2026|Li et al. (2026)]]. Note that AHA/ACC uses COR/LOE (with 2025 US-price economic value statements), ADA uses lettered Grades A/B/C/E, and ACC 2025 provides expert consensus decision pathways.
 
----
+| Domain | Major Clinical Stance | Consensus Grade | Key Differences |
+| --- | --- | --- | --- |
+| Lifestyle modification and care approach | Intensive multicomponent behavioral lifestyle modification (500 to 750 kcal/day deficit, >=150 min/week aerobic activity, >=14 months therapy) is first-line to target >=5% to 10% weight loss, delivered using a nonjudgmental approach ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]). | Strong | [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]] assigns COR 1 A to lifestyle, counseling at least annually, and multicomponent programs; COR 1 B-NR to nonjudgmental framing and long-term maintenance; COR 2a B-NR to interdisciplinary weight teams; and COR 2a B-R to digital health tools when barriers exist. [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]] reinforces weight loss within BP (10.5, A), lipid (10.13, A), and triglyceride (10.29, C) care. |
+| Stage 1 CKM pharmacotherapy | Add GLP-1-based therapy with proven benefit to structured lifestyle intervention in overweight/obesity (BMI >=27 kg/m2) without other metabolic risk factors, CKD, or CVD; non-GLP-1 agents are an alternative ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]). | Moderate | [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]] issues COR 2a A for GLP-1-based therapy (economic value: Not Cost-Effective at 2025 US prices, high certainty) and COR 2b A for non-GLP-1 agents (orlistat, phentermine, phentermine-topiramate, naltrexone-bupropion). [[sources/weight-mx-acc-2025\|ACC 2025]] allows initiating NuSH therapies at BMI >=30 kg/m2 or >=27 kg/m2 with comorbidity without requiring prior lifestyle failure. |
+| Stage 4 ASCVD with overweight or obesity | Combine intensive behavioral lifestyle intervention with GLP-1-based therapy with proven CV benefit (BMI >=27 kg/m2) to reduce MACE, anchored by SELECT ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]). | Strong | [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]] assigns COR 1 A to lifestyle and COR 1 B-R to GLP-1-based therapy (economic value: Cost-Effective at 2025 US prices, moderate certainty), plus COR 2a B-NR for MBS at BMI >=30 kg/m2 if goals are unmet. In T2D + ASCVD, [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]] assigns COR 1 A to SGLT2i or GLP-1-based therapy (GLP-1 economic value: Indeterminate) and [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]] issues Grade A (10.42). |
+| Contraindicated obesity drugs in ASCVD | Avoid sympathomimetic and pressor weight-loss agents in patients with established ASCVD and BMI >=27 kg/m2 due to blood pressure and heart rate elevation ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]). | Harm | [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]] explicitly assigns COR 3: Harm (LOE B-R) to naltrexone/bupropion and phentermine-containing agents in Stage 4 ASCVD with overweight or obesity. |
+| Stage 4 HFpEF and HFrEF with obesity | Use GLP-1-based therapy with proven CV benefit in symptomatic obesity-related HFpEF to improve symptoms, functional capacity, and worsening HF events; pair with exercise and caloric restriction ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]). | Strong (HFpEF) / Weak (HFrEF) | [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]] assigns COR 1 A to GLP-1-based therapy (semaglutide, tirzepatide) in obesity + symptomatic HFpEF (economic value: Indeterminate, insufficient evidence), COR 2a B-R to exercise plus caloric deficit, and COR 2b B-NR to select HFrEF obesity treatment (noting potential GLP-1 harm signal). [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]] splits T2D + obesity + HFpEF into dual GIP/GLP-1 RA Grade A vs GLP-1 RA Grade B for HF events (10.46d) and GLP-1-based Grade A for symptoms (10.46e). |
+| Metabolic and bariatric surgery (MBS) | Offer MBS in CKM Stages 1 to 3 (or Stage 4 ASCVD at BMI >=30 kg/m2) when lifestyle modification (+/- pharmacotherapy) yields inadequate response; use GLP-1-based therapy for substantial post-MBS weight regain ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]). | Strong | [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]] assigns COR 2a A for MBS in Stages 1 to 3 (economic value: Cost-Effective in severe obesity vs medical therapy regardless of baseline diabetes, high certainty), COR 2a B-NR in Stage 4 ASCVD, and COR 2a B-NR for GLP-1-based therapy after >=25% weight regain of total lost weight. |
+| Asian BMI and waist cutoffs | Apply lower anthropometric thresholds when assessing adiposity-related CKM risk in Asian populations to avoid under-staging lean visceral obesity ([[sources/BMI-Thresholds-PREVENT-JACCAsia-2026\|Li et al., 2026]]). | Conditional / Appraisal | [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]] retains BMI >=30 kg/m2 and waist >=102 cm (men) / >=88 cm (women) for adult Stage 1 obesity in available tables/text. [[sources/BMI-Thresholds-PREVENT-JACCAsia-2026\|Li et al. (2026)]] note narrative recognition of >=23 kg/m2 overweight for Asian Americans and propose lowering Asian CKM Stage 1 entry to BMI >=25 kg/m2 alongside IDF Asian waist cutoffs (>=90 cm men / >=80 cm women). |
+| Overlapping conditions and monitoring | Reassess GLP-1 hyporesponsiveness at 3 to 6 months; integrate weight loss into MASLD and OSA management ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]). | Strong | [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]] mandates 3 to 6 month reassessment for <5% weight loss on GLP-1-based therapy (COR 1 B-NR), lifestyle/weight-loss therapy for MASLD (COR 1 B-R) and OSA alongside CPAP (COR 1 B-R), and semaglutide-cited therapy for MASH stage 2-3 fibrosis (COR 1 B-R). |
 
-## Classification and Body Composition Measures
+## Pathophysiology, Staging, and Asian BMI Thresholds
 
-### BMI Categories (WHO)
-- Normal weight: BMI 18.5–24.9 kg/m²
-- Overweight: BMI ≥25–29.9 kg/m²
-- Class 1 obesity: BMI 30–34.9 kg/m²
-- Class 2 obesity: BMI 35–39.9 kg/m²
-- Class 3 obesity: BMI ≥40 kg/m²
+### Classification, Body Composition, and CKM Staging Integration
 
-### Beyond BMI
-- WC as a measure of abdominal obesity adds critical CVD risk information alongside BMI; high WC even at normal BMI ("normal-weight obesity") unmasks elevated CVD risk. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Waist-to-height ratio may be a better predictor of CVD than WC alone. Waist-to-hip ratio (WHR) predicts cardiovascular mortality independently of BMI. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Imaging (CT, MRI) quantifies visceral adipose tissue (VAT), subcutaneous fat, and ectopic fat depots with precision; see [[concepts/Visceral-Adiposity]]. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- "Metabolically healthy obesity" (excess weight without excess VAT) may be a transient phenotype — the majority of individuals progress to metabolically unhealthy obesity over time. ([[sources/obesity-cv-aha-2021]], rating: very high)
+Adult WHO BMI categories remain the baseline screening metric: normal weight (18.5 to 24.9 kg/m2), overweight (25.0 to 29.9 kg/m2), class 1 obesity (30.0 to 34.9 kg/m2), class 2 obesity (35.0 to 39.9 kg/m2), and class 3 obesity (>=40.0 kg/m2). However, substantial variation by sex, age, and race/ethnicity prevents BMI alone from accurately classifying individual body fat or cardiometabolic risk ([[sources/obesity-cv-aha-2021|AHA 2021]]).
 
----
+- **Beyond BMI:** Waist circumference (WC) adds independent CVD risk information at every BMI level; elevated WC at normal BMI ("normal-weight obesity") unmasks high cardiometabolic risk. Waist-to-height ratio may outperform WC alone, and waist-to-hip ratio (WHR) predicts cardiovascular mortality independently of BMI. CT and MRI precisely quantify visceral adipose tissue (VAT), subcutaneous fat, and ectopic fat depots (see [[concepts/Visceral-Adiposity|Visceral Adiposity]]). "Metabolically healthy obesity" (excess weight without excess VAT) is largely a transient phenotype, with most affected individuals progressing to metabolically unhealthy obesity over time ([[sources/obesity-cv-aha-2021|AHA 2021]]).
+- **CKM staging and annual screening:** The 2026 AHA/ACC/ADA/ASN guideline measures BMI and WC at least annually across all adults with or at risk for CKM syndrome (COR 1, B-NR). Isolated excess/dysfunctional adiposity (BMI >=30 kg/m2 or WC >=88 cm women / >=102 cm men in extracted Western text) or prediabetes defines **CKM Stage 1**; progression to metabolic risk factors (hypertension, hypertriglyceridemia, dyslipidemia, type 2 diabetes) or moderate-to-high-risk CKD defines **Stage 2**; subclinical ASCVD (CAC >=100 AU), pre-HF, very-high-risk CKD, or 10-year PREVENT-CVD >20% defines **Stage 3**; and clinical CVD (ASCVD, HF, or AF) defines **Stage 4** (4a without, 4b with kidney failure) ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]).
 
-## Cardiovascular Consequences
+### Cardiovascular Pathophysiology by Organ System
 
-### Coronary Artery Disease
-- Obesity is a strong risk factor for incident CAD; meta-analysis of >300,000 adults demonstrated elevated CAD risk across overweight and obese BMI ranges. At each BMI level, higher WC/WHR confers additional CAD and cardiovascular mortality risk. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Cumulative exposure to excess adiposity (BMI-years, WC-years) is a stronger predictor of CAD than single-time-point measures. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Mechanisms: insulin resistance, dyslipidemia, endothelial dysfunction, systemic and vascular inflammation, LDL oxidation, ectopic fat (pericardial, epicardial) paracrine signaling. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Medical weight loss does not clearly reduce CAD rates in clinical trials; bariatric surgery reduces CAD risk in prospective studies (Swedish Obese Subjects [SOS] study). ([[sources/obesity-cv-aha-2021]], rating: very high)
-- See [[concepts/Obesity-Paradox]] for the BMI-CVD short-term outcome paradox.
+- **Coronary artery disease (CAD):** Meta-analysis of >300,000 adults links overweight and obesity to incident CAD, with higher WC and WHR adding independent CAD and cardiovascular mortality risk within every BMI tier. Cumulative exposure to excess adiposity (BMI-years, WC-years) predicts CAD more strongly than single-time-point measurements. Mechanistic drivers include insulin resistance, dyslipidemia, endothelial dysfunction, systemic and vascular inflammation, LDL oxidation, and paracrine signaling from pericardial and epicardial ectopic fat ([[sources/obesity-cv-aha-2021|AHA 2021]]).
+- **Heart failure (HF) and HFpEF:** Heart failure incidence rises by 5% in men and 7% in women per 1-unit BMI increment after multivariable adjustment. Obesity associates far more strongly with [[entities/HFpEF|HFpEF]] than HFrEF: overweight confers 38% higher HFpEF risk and class 1 obesity confers 56% higher HFpEF risk independently of other CVD risk factors. Obesity-related HFpEF represents a distinct phenotype marked by greater concentric LV remodeling, RV dilation, pericardial restraint, ventricular interdependence, and lower exercise capacity than non-obese HFpEF. Natriuretic peptide levels (BNP and NT-proBNP) are systematically lower in obesity, so a normal BNP does not exclude HFpEF ([[sources/obesity-cv-aha-2021|AHA 2021]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]], Rec 10.40, Grade B).
+- **Sudden cardiac death (SCD):** Every 5-unit BMI increment raises SCD risk by 16%, making obesity the most common nonischemic cause of SCD. Mechanisms include LVH, QT prolongation, premature ventricular complexes (PVCs), autonomic imbalance, QRS fragmentation, fibrosis, and epicardial fat infiltration creating reentrant circuits. Epicardial adipose tissue (EAT) on ventricular free walls correlates with PVC frequency, and the sum of paracardial fat plus EAT relates positively to VT/VF in HF patients. EAT infiltration produces fibro-fatty deposits supporting reentrant ventricular tachycardia circuits, while its adipokine secretome (TNF-alpha, IL-1beta) reduces Ito and prolongs action potential duration (APD), creating repolarization heterogeneity and Tpeak-Tend prolongation. Higher thoracic impedance impairs defibrillation success, and body habitus compromises CPR quality ([[sources/obesity-cv-aha-2021|AHA 2021]]; [[sources/epi-adipose-arrhythmia-jacc-2021|JACC 2021 EAT]]).
+- **Atrial fibrillation (AF):** Obesity accounts for roughly one-fifth of AF cases; every 5-unit BMI increment confers a 29% higher incident AF risk. Progression from paroxysmal to permanent AF rises by 54% at BMI 30.0 to 34.9 kg/m2 and by 87% in class 2 obesity. EAT infiltrates atrial myocardium to cause conduction block, voltage abnormalities, and AF vulnerability, exhibiting a stronger association with AF than overall or abdominal obesity. Three mechanistic pathways drive [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis|EAT arrhythmogenesis]]: structural infiltration (zigzag conduction and reentry), electrotonic Cx43 coupling (hypothetical), and paracrine secretome signaling (adipokines causing APD prolongation and fibrosis, plus extracellular vesicles carrying profibrotic microRNA). Sustained weight loss >=10% confers an approximately 6-fold higher likelihood of freedom from AF at 5 years and serves as the fourth pillar of AF management ([[sources/obesity-cv-aha-2021|AHA 2021]]; [[sources/epi-adipose-arrhythmia-jacc-2021|JACC 2021 EAT]]).
 
-### Heart Failure
-- HF incidence increases 5% (men) and 7% (women) per 1-unit BMI increase after adjustment for other risk factors. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- HFpEF is more strongly associated with obesity than HFrEF: overweight → 38% higher HFpEF risk; class 1 obesity → 56% higher HFpEF risk (independently of CVD risk factors). ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Obesity-HFpEF: distinct phenotype with greater concentric LV remodeling, RV dilatation, pericardial restraint, ventricular interdependence, and lower exercise capacity vs non-obese HFpEF. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- BNP is lower in obesity (including in HF); normal BNP does not exclude HFpEF in obese patients. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- See [[entities/Heart-Failure]] and [[entities/HFpEF]].
+### Asian BMI Thresholds and Interaction With PREVENT Risk Prediction
 
-### Sudden Cardiac Death
-- Every 5-unit BMI increment confers a 16% higher SCD risk. Obesity is the most common nonischaemic cause of SCD. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Mechanisms: LVH, QT prolongation, premature ventricular complexes, autonomic imbalance, QRS fragmentation, fibrosis, epicardial fat infiltration → reentrant circuits. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- **EAT-specific SCD mechanisms:** EAT on ventricular free walls correlates with PVC frequency; paracardial + EAT sum positively related to VT/VF in HF patients. EAT infiltration → fibro-fatty deposits → re-entrant ventricular tachycardia circuits. Adipokine secretome (TNF-α, IL-1β) → Ito reduction and APD prolongation → repolarisation heterogeneity and Tpeak–Tend prolongation → SCD risk. ([[sources/epi-adipose-arrhythmia-jacc-2021]], rating: high)
-- Higher thoracic impedance impairs defibrillation success; body habitus compromises CPR quality. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- See [[concepts/Sudden-Cardiac-Death]] and [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]].
+Asian adults exhibit a "lean obesity" phenotype characterized by higher body fat percentage and greater visceral adiposity at lower BMI levels than Western populations. [[sources/BMI-Thresholds-PREVENT-JACCAsia-2026|Li et al. (2026)]] highlight an internal contradiction in the 2026 AHA/ACC/ADA/ASN CKM guideline: while the published guideline text acknowledges an overweight BMI cutoff of >=23 kg/m2 for Asian Americans, it retains Western criteria for CKM Stage 1 obesity (BMI >=30 kg/m2; WC >=102 cm men / >=88 cm women). (Note that the PMC JATS XML extraction available locally in [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]] omits Tables 3 to 5 and contains zero occurrences of Asian-specific cutoffs.) By contrast, China uses overweight >=24 kg/m2 and obesity >=28 kg/m2 ([[sources/obesity-cv-aha-2021|AHA 2021]]), International Diabetes Federation (IDF) Asian waist cutoffs are >=90 cm in men and >=80 cm in women, and [[sources/BMI-Thresholds-PREVENT-JACCAsia-2026|Li et al. (2026)]] propose lowering the Asian CKM Stage 1 entry threshold to **BMI >=25 kg/m2** (or combining BMI with IDF Asian WC cutoffs).
 
-### Atrial Fibrillation
-- Obesity accounts for ~1/5 of AF cases; every 5-unit BMI increment → 29% greater incident AF risk. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- BMI 30–34.9: 54% increased risk of AF progression from paroxysmal to permanent; class 2 obesity: 87% increase. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Epicardial adipose tissue infiltrates atrial myocardium → conduction block, voltage abnormalities, AF vulnerability; EAT-AF association is stronger than overall or abdominal obesity-AF association. Three mechanistic pathways: structural infiltration (zigzag conduction → re-entry), electrotonic Cx43 coupling (hypothetical), and paracrine secretome (adipokines → APD prolongation + fibrosis; EVs with profibrotic miRNA). See [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]]. ([[sources/epi-adipose-arrhythmia-jacc-2021]], rating: high; [[sources/obesity-cv-aha-2021]], rating: very high)
-- Weight loss ≥10% confers a ~6-fold higher likelihood of freedom from AF at 5 years; weight loss is now considered the 4th pillar of AF management. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- See [[entities/Atrial-Fibrillation]] and [[concepts/Visceral-Adiposity]].
+| Metric or Validation Cohort | Sample Size | Key Threshold or Discrimination | Calibration / Clinical Implication |
+| --- | --- | --- | --- |
+| **Asian anthropometric cutoffs** ([[sources/BMI-Thresholds-PREVENT-JACCAsia-2026\|Li et al., 2026]]; [[sources/obesity-cv-aha-2021\|AHA 2021]]) | N/A | Overweight >=23 kg/m2 (Asian American) or >=24 kg/m2 (China); obesity >=28 kg/m2 (China); proposed CKM Stage 1 entry >=25 kg/m2; IDF WC >=90 cm (men) / >=80 cm (women) | Western thresholds (BMI >=30 kg/m2; WC >=102/88 cm) systematically under-stage lean visceral obesity with BMI 23.0 to 29.9 kg/m2. |
+| **China Kadoorie Biobank** (Chen et al., 2024) | 360,855 | CVD HR vs BMI 20.5-22.4 kg/m2: **1.12** (BMI 24.0-25.9), **1.34** (28.0-29.9), **1.58** (>=30.0) | Mendelian randomization confirmed a 50% increase in major vascular events per +5 kg/m2 BMI (HR 1.50, 95% CI 1.41-1.58) in lean Chinese adults. |
+| **China Hypertension Survey** (2012-2015) | 33,685 | CKM Stages: 0 (18.8%), 1 (15.5%), 2 (42.1%), 3-4 (23.6%) | 5-year adjusted all-cause mortality HR vs Stage 0: Stage 2 **1.36** (1.04-1.77), Stage 3 **2.47** (1.91-3.19), Stage 4 **4.00** (3.07-5.22). |
+| **US PREVENT External Validation** (reference benchmark) | 3,330,085 | 10-y CVD median C-stat **0.79** (women), **0.76** (men); overall 0.736-0.830 | Good US calibration; anchors 2026 CKM guideline and [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]] risk thresholds (PREVENT-CVD >=7.5% and >20%). |
+| **Korea NHIS** (Lee et al., 2025) | 7,655,238 | 10-y CVD/ASCVD/HF C-stat **0.766-0.805** | Good ASCVD calibration (slope 0.933-0.979 vs PCE 0.464-0.502), but **overpredicts HF**, particularly in men. |
+| **China Kailuan Study** (Li et al., 2026) | 79,497 | Harrell C **0.737** (women), **0.685** (men) | Original PREVENT **underestimated 10-y ASCVD risk by 29.4%** (95% CI 25.4%-33.5%) in Chinese men. |
+| **China CHARLS** (age >=45 y) | 10,068 | AUC **0.61** (men), **0.62** (women) | Markedly lower CVD discrimination than original US validation. |
+| **Disaggregated Asian & NHPI** (Au et al., 2026) | 542,848 | C-index **0.738** (Vietnamese) to **0.806** (Chinese) | Slightly **overestimated** CVD risk in Asian adults overall while **underestimating** risk in NHPI adults. |
 
----
+Because PREVENT relies on an optional US ZIP-code-based Social Deprivation Index (SDI) that cannot map onto Asian urban-rural dual structures or internal migration patterns, and because East Asian, South Asian, Southeast Asian, and NHPI subgroups diverge sharply, no single uniform "Asian" multiplier suffices. [[sources/BMI-Thresholds-PREVENT-JACCAsia-2026|Li et al. (2026)]] call for the multinational CKM-Asia collaborative cohort and a dedicated Asian CKM consensus (citing the 2026 Chinese expert consensus as an initial step; see [[concepts/ASCVD-Risk-Assessment|ASCVD Risk Assessment]]).
 
-## Weight Loss Interventions
+## Detailed Clinical Evidence & Management
 
-### Medical Weight Loss
-- Lifestyle modification improves metabolic syndrome, inflammation, and endothelial dysfunction; modest medical weight loss (5–10 kg) does not clearly reduce CAD event rates in clinical trials (Look AHEAD). ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Post hoc analysis of Look AHEAD: ≥10% body weight loss → significant reductions in CV events. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Mediterranean diet reduces MACE in high-risk patients. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Aerobic exercise reduces VAT even without weight loss (~6.1% reduction in meta-analysis). ([[sources/obesity-cv-aha-2021]], rating: very high)
+### Lifestyle Modification and Weight-Loss Thresholds
 
-### NuSH Pharmacotherapy (ACC 2025 Framework)
-The ACC 2025 Expert Consensus Statement updated clinical practice so cardiologists can prescribe NuSH therapies for eligible obese CVD patients without requiring a failed lifestyle intervention attempt first. ([[sources/weight-mx-acc-2025]], rating: very high)
+- **Dose-response weight-loss targets ([[sources/weight-mx-acc-2025|ACC 2025]]):** Weight loss >=5% improves triglycerides, fasting glucose, and systolic BP while preventing incident disease; 10% to 15% reduces CVD risk; and >15% reduces cardiovascular mortality and adverse HFpEF outcomes.
+- **Intensive behavioral therapy ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]):** Multicomponent programs delivering a 500 to 750 kcal/day caloric deficit, >=150 min/week of moderately vigorous aerobic activity, and >=14 months of behavioral therapy (self-monitoring and guided problem solving) achieve approximately 8% mean weight loss in clinical trials (COR 1, A).
+- **Historical dietary and exercise trials ([[sources/obesity-cv-aha-2021|AHA 2021]]):** Modest medical weight loss (5 to 10 kg) improved metabolic parameters, inflammation, and endothelial dysfunction without clearly reducing primary CAD events in Look AHEAD; however, post hoc Look AHEAD analysis demonstrated significant CV event reduction among participants achieving >=10% body weight loss. Mediterranean diet reduces MACE in high-risk patients, and aerobic exercise reduces VAT by approximately 6.1% in meta-analysis even without weight loss.
 
-**Weight loss thresholds for CV benefit:**
-- ≥5%: improved triglycerides, fasting glucose, systolic BP; incident disease prevention
-- 10–15%: CVD risk reduction
-- >15%: CV mortality reduction and HFpEF adverse outcome reduction ([[sources/weight-mx-acc-2025]], rating: very high)
+### AHA/ACC/ADA/ASN 2026 Stage-Based Management and 2025 US Economic Value
 
-**Eligibility for NuSH therapies:** BMI ≥30 kg/m² OR BMI ≥27 kg/m² with a weight-related comorbidity; lifetime high BMI can be used. ([[sources/weight-mx-acc-2025]], rating: very high)
+The table below integrates stage-specific COR/LOE recommendations with the 2025 US-price economic value statements (explicitly designated for population-level policy rather than individual-patient care) from [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]].
 
-**Approved agents and CV outcome evidence:**
-- **Liraglutide (Saxenda):** SCALE trial weight ↓8.0%; LEADER CVOT (T2DM high CV risk, n=9,340): MACE HR 0.87 (95% CI 0.78–0.97) ([[sources/weight-mx-acc-2025]], rating: very high)
-- **Semaglutide (Wegovy):** STEP-1 trial weight ↓14.9%; **SELECT** (CVD + BMI >27 + no T2DM, n=17,604, 3.3yr): MACE HR 0.80 (95% CI 0.72–0.90); weight ↓9.1 kg; HF hospitalization HR 0.79 NS — first MACE benefit in obese CVD patients without diabetes; STEP-HFpEF: KCCQ +7.8 pts + weight ↓10.7 pp in HFpEF ([[sources/weight-mx-acc-2025]], rating: very high; [[sources/semaglutide-stephfpef-nejm-2023]], rating: very high)
-- **Tirzepatide (Zepbound):** SURMOUNT-1 weight ↓20.9%; **SUMMIT** (HFpEF + obesity, n=731, 104 wk): CV death/worsening HF HR 0.62 (P=0.026) — first hard composite outcome benefit in obesity-HFpEF ([[sources/weight-mx-acc-2025]], rating: very high; [[sources/tirzepatide-hfpef-summit-nejm-2025]], rating: very high)
-- **Retatrutide (investigational):** TRIUMPH-1 (n=2,339; obesity without diabetes; 80 wk) weight ↓17.6–25.0% (treatment-regimen) and up to 28.3% (efficacy estimand); reduced knee osteoarthritis pain and apnea–hypopnea events; no cardiovascular outcome data yet ([[sources/Retatrutide-Obesity-NEJM-2026]], rating: very high)
+| CKM Stage / Phenotype | Intervention | COR / LOE | 2025 US Economic Value Statement (Certainty) |
+| --- | --- | --- | --- |
+| **Stage 1** (overweight/obesity, BMI >=27 kg/m2) | GLP-1-based therapy with proven benefit + structured lifestyle | COR 2a, A | **Not Cost-Effective** (High certainty) |
+| **Stage 1** (overweight/obesity) | Non-GLP-1 obesity pharmacotherapy (orlistat, phentermine, phentermine-topiramate, naltrexone-bupropion) | COR 2b, A | No value statement issued |
+| **Stages 1 to 3** (obesity, inadequate response to lifestyle +/- meds) | Metabolic and bariatric surgery (MBS) | COR 2a, A | **Cost-Effective** vs medical therapy in severe obesity regardless of baseline diabetes (High certainty) |
+| **Post-MBS** (>=25% regain of total lost weight) | GLP-1-based therapy | COR 2a, B-NR | No value statement issued |
+| **Stage 2 to 3 T2D** (10-y PREVENT-CVD >=7.5%) | GLP-1-based therapy (or SGLT2i) with proven benefit | COR 1, A | **GLP-1: Not Cost-Effective** (Moderate); SGLT2i: Cost-Effective (Moderate) |
+| **Stage 2 to 3 CKD + T2D** (UACR >=100 mg/g on RASi + SGLT2i) | Add GLP-1-based therapy with proven kidney and CV benefit | COR 1, B-R | **Indeterminate** (Insufficient evidence) |
+| **Stage 4 Obesity + ASCVD** (BMI >=27 kg/m2) | GLP-1-based therapy with proven CV benefit (SELECT) + diet/activity | COR 1, B-R | **Cost-Effective** (Moderate certainty) |
+| **Stage 4 Obesity + ASCVD** (BMI >=30 kg/m2, unmet goals) | MBS to facilitate >=5% to 10% weight loss and reduce CV events | COR 2a, B-NR | No separate Stage 4 value statement |
+| **Stage 4 Obesity + ASCVD** (BMI >=27 kg/m2) | **Naltrexone/bupropion or phentermine-containing agents** | **COR 3: Harm, B-R** | Potentially harmful (may increase BP and heart rate) |
+| **Stage 4 T2D + ASCVD** | GLP-1-based therapy (or SGLT2i) with proven CV benefit | COR 1, A | **GLP-1: Indeterminate** (Insufficient); SGLT2i: Cost-Effective (Moderate) |
+| **Stage 4 Obesity + symptomatic HFpEF** | GLP-1-based therapy with proven CV benefit (semaglutide, tirzepatide) | COR 1, A | **Indeterminate** (Insufficient evidence) |
+| **Stage 4 Obesity + HFpEF** | Exercise training + caloric deficit diet | COR 2a, B-R | No value statement issued |
+| **Stage 4 Obesity + symptomatic HFrEF** | Select obesity treatment (functional capacity / heart transplant eligibility) | COR 2b, B-NR | Caution: potential GLP-1 harm signal in some HFrEF studies |
 
-**Practical points:** Compounded NuSH therapies are strongly discouraged. De-escalate antihypertensives and diuretics as weight falls. Long-term continuation is the default plan. See [[concepts/NuSH-Therapies]] for full prescribing framework.
+**Key economic contrast:** At 2025 US prices, adding GLP-1-based therapy is projected to be **Not Cost-Effective** in Stage 1 obesity (high certainty) and Stage 2-3 T2D (moderate certainty), **Cost-Effective** in Stage 4 obesity with established ASCVD (moderate certainty), and **Indeterminate** in obesity-related symptomatic HFpEF, Stage 4 T2D with ASCVD, and Stage 2-3 CKD with T2D and UACR >=100 mg/g (insufficient evidence). By contrast, MBS in severe obesity is **Cost-Effective** regardless of baseline diabetes status (high certainty).
 
-### Older Pharmacological Data
-- GLP-1 agonists (liraglutide 1.8 mg) reduce MACE and CV death in T2DM (LEADER trial). ([[sources/obesity-cv-aha-2021]], rating: very high)
-- SGLT2 inhibitors (dapagliflozin) reduce worsening HF or CV death in overweight/obese HFrEF regardless of diabetes. ([[sources/obesity-cv-aha-2021]], rating: very high)
+### Pharmacotherapy Trials, NuSH Framework, and ADA 2027 Highlights
 
-### Bariatric Surgery
-- SOS study: significantly lower fatal and nonfatal CV events in bariatric surgery vs non-surgical controls (non-randomized prospective). ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Retrospective study (n=20,235): lower macrovascular disease incidence (mainly lower CAD) with bariatric surgery. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Weight loss with surgery (10–40 kg) vs medical weight loss (5–10 kg) likely explains the different CVD outcome results. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- Class 3 obesity is a relative contraindication for heart transplantation; not universally considered a contraindication for LVAD. ([[sources/obesity-cv-aha-2021]], rating: very high)
+Under the [[sources/weight-mx-acc-2025|ACC 2025]] framework, cardiologists may initiate [[concepts/NuSH-Therapies|NuSH therapies]] in eligible patients with CVD (BMI >=30 kg/m2, or >=27 kg/m2 with a weight-related comorbidity; lifetime high BMI may be used) without requiring a prior failed lifestyle attempt. Compounded NuSH therapies are strongly discouraged, antihypertensives and diuretics should be de-escalated as weight decreases, and long-term continuation is the default plan. Per [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]], hyporesponsiveness (<5% weight loss) should be reassessed within 3 to 6 months and addressed via dose escalation, agent switching, or weight-management specialist referral (COR 1, B-NR).
 
----
+| Agent (Class) | Weight-Loss Trial | Cardiovascular / Organ Outcome Trials | Key Effect Sizes and Guideline Role |
+| --- | --- | --- | --- |
+| **Liraglutide** (GLP-1 RA; Saxenda / Victoza) | SCALE: **-8.0%** weight loss | **LEADER** (T2D, high CV risk, n = 9,340, 1.8 mg): MACE **HR 0.87** (95% CI 0.78-0.97); reduced CV death | Proven CV benefit in T2D ([[sources/weight-mx-acc-2025\|ACC 2025]]; [[sources/obesity-cv-aha-2021\|AHA 2021]]). |
+| **[[entities/Semaglutide\|Semaglutide]]** (SC and oral GLP-1 RA; Wegovy / Ozempic / Rybelsus) | STEP-1: **-14.9%** weight loss | **SELECT** (CVD + BMI >27 + no T2D, n = 17,604, 3.3 y): MACE **HR 0.80** (95% CI 0.72-0.90), weight **-9.1 kg**, HF hosp HR 0.79 NS. **STEP-HFpEF** (HFpEF + obesity): KCCQ **+7.8 pts**, weight **-10.7 pp**. **STEP-HFpEF DM** (n = 616): KCCQ-CSS +13.7 vs +6.4, weight -9.8% vs -3.4%, improved 6MWD. **SOUL** (2025, oral): T2D CV outcomes. **STRIDE** (2025): PAD walking capacity. **FLOW**: HF/kidney benefit in CKD + T2D. | First MACE benefit in obese CVD without diabetes (SELECT); Stage 4 ASCVD COR 1 B-R and HFpEF COR 1 A; ADA 2027 Rec 10.46d (Grade B for HF events) and 10.46e (Grade A for HF symptoms) ([[sources/weight-mx-acc-2025\|ACC 2025]]; [[sources/semaglutide-stephfpef-nejm-2023\|STEP-HFpEF 2023]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]). |
+| **[[entities/Tirzepatide\|Tirzepatide]]** (dual GIP/GLP-1 RA; Zepbound) | SURMOUNT-1: **-20.9%** weight loss | **SUMMIT** (HFpEF + obesity, n = 731, 104 wk, 48% T2D): CV death or worsening HF **HR 0.62** (95% CI 0.41-0.95; P = 0.026; 9.9% vs 15.3%), KCCQ-CSS +19.5 vs +12.7. **SURPASS-CVOT** (2025): compared vs dulaglutide in T2D. | First hard composite outcome benefit in obesity-related HFpEF; **ADA 2027 Rec 10.46d Grade A** for HF events in T2D + obesity + symptomatic HFpEF ([[sources/tirzepatide-hfpef-summit-nejm-2025\|SUMMIT 2025]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]). |
+| **[[entities/Retatrutide\|Retatrutide]]** (investigational triple GIP/GLP-1/glucagon agonist) | **TRIUMPH-1** (n = 2,339, obesity without diabetes, 80 wk): **-17.6% to -25.0%** (treatment-regimen), up to **-28.3%** (efficacy estimand) | No CV outcome data yet; reduced knee osteoarthritis pain and apnea-hypopnea events | Investigational only; not yet FDA-approved or recommended in 2026 guidelines ([[sources/Retatrutide-Obesity-NEJM-2026\|TRIUMPH-1 2026]]). |
+| **SGLT2 inhibitors** (adjunctive CV/HF class) | Modest weight loss | Dapagliflozin reduces worsening HF or CV death in overweight/obese [[entities/HFrEF\|HFrEF]] regardless of diabetes; foundational in HFpEF and CKD | Complementary to GLP-1-based therapy; ADA 2027 emphasizes additive CV/kidney benefit in T2D ([[sources/obesity-cv-aha-2021\|AHA 2021]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]). |
+| **Non-GLP-1 obesity drugs** (orlistat, phentermine, phentermine-topiramate, naltrexone-bupropion) | Modest-to-moderate weight loss | No CV outcome superiority established | Stage 1 COR 2b A; **naltrexone/bupropion and phentermine-containing agents are COR 3: Harm (B-R) in Stage 4 ASCVD** ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]). |
 
-## Contradictions / Open Questions
-- **Obesity paradox in CVD:** Overweight/class 1 obesity confers better short-term CVD outcomes, but the mechanism is unclear. Proposed explanations include lead time bias, cardiorespiratory fitness confounding, and a "lean paradox" (low reserve against cardiac cachexia). The paradox wanes at class 3 obesity. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- **SELECT confirms intentional pharmacologic weight loss reverses the obesity paradox:** Semaglutide 2.4 mg in CVD patients (no T2DM, BMI >27) reduced MACE HR 0.80 despite weight loss only ↓9.1 kg — confirming that pharmacologic weight loss in CVD patients is beneficial, not harmful. This directly contradicts observational "obesity paradox" data. ([[sources/weight-mx-acc-2025]], rating: very high)
-- **CAD risk mediation by traditional risk factors:** ~50% of the obesity–CAD association is explained by hypertension, dyslipidemia, and glucose intolerance, but the residual independent risk remains debated. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- **Medical vs surgical weight loss and CVD:** No randomized controlled trial exists comparing bariatric surgery with optimal medical therapy for MACE as the primary endpoint. ([[sources/obesity-cv-aha-2021]], rating: very high)
-- **Tirzepatide MACE data outside HFpEF pending:** SELECT established semaglutide MACE benefit in non-T2DM CVD patients. Tirzepatide MACE data in non-HFpEF CVD patients without T2DM are awaited from SURMOUNT-MMO (n=15,374; estimated completion 2027). ([[sources/weight-mx-acc-2025]], rating: very high)
-- **Retatrutide's greater weight loss has not been translated into outcome evidence.** TRIUMPH-1 was not powered for cardiovascular events, and the numerical MACE distribution was too small to interpret. Whether the triple agonist's additional weight loss improves cardiovascular outcomes beyond semaglutide and tirzepatide is unknown until TRIUMPH-Outcomes reports. ([[sources/Retatrutide-Obesity-NEJM-2026]], rating: very high)
+**Additional ADA 2027 (Section 10) obesity-cardiovascular highlights:** Section 10 embeds obesity directly inside CKM risk stratification alongside ASCVD, HF, CKD, and MASLD. Beyond Rec 10.46d and 10.46e for HFpEF, obesity counts as an additional ASCVD risk factor supporting high-intensity statin intensification (Rec 10.21a, A; LDL-C <70 mg/dL) and primary-prevention aspirin shared decision-making at ages >=50 years (Rec 10.35, A). Rec 10.40 (Grade B) explicitly cautions that natriuretic peptides have lower sensitivity in obesity when screening for Stage B pre-HF at 10-year PREVENT-HF >=5% ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]).
 
----
+### Metabolic and Bariatric Surgery and Overlapping Comorbidities
 
-## Connections
-- Related to [[concepts/NuSH-Therapies]] — preferred pharmacotherapy framework for obesity-CVD; ACC 2025 CCG
-- Related to [[concepts/GLP-1-Receptor-Agonists]] — drug class; LEADER/SUSTAIN-6/SELECT CVOT data
-- Related to [[entities/Semaglutide]] — SELECT MACE benefit in CVD + obesity without T2DM; STEP-HFpEF
-- Related to [[entities/Tirzepatide]] — SUMMIT HFpEF composite benefit; greatest weight loss of available agents
-- Related to [[entities/Retatrutide]] — triple agonist with greater weight loss but no cardiovascular outcome data
-- Related to [[concepts/Visceral-Adiposity]] — VAT and ectopic fat as CVD risk mechanisms
-- Related to [[concepts/Obesity-Paradox]] — SELECT/SUMMIT data undermine observational paradox for intentional weight loss
-- Related to [[entities/HFpEF]] — obesity as dominant HFpEF phenotype driver
-- Related to [[entities/Heart-Failure]] — obesity as major HF risk factor; de-escalate diuretics on NuSH
-- Related to [[entities/Atrial-Fibrillation]] — obesity-AF epidemiology and epicardial fat mechanism
-- Related to [[concepts/Sudden-Cardiac-Death]] — obesity as most common nonischaemic SCD cause
-- Related to [[concepts/Dyslipidemia]] — metabolic syndrome overlap
-- Related to [[entities/Hypertension]] — obesity-related RAAS/SNS activation
-- Related to [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]] — EAT arrhythmogenic mechanisms (structural, electrotonic, paracrine)
-- Related to [[sources/epi-adipose-arrhythmia-jacc-2021]] — JACC 2021 EAT state-of-the-art review
+- **Surgical cardiovascular outcomes:** In the non-randomized prospective Swedish Obese Subjects (SOS) study, bariatric surgery significantly lowered fatal and nonfatal cardiovascular events and CAD risk compared with non-surgical controls. A large retrospective cohort (n = 20,235) similarly demonstrated lower macrovascular disease incidence, driven mainly by reduced CAD. Greater weight loss with surgery (10 to 40 kg) versus older medical therapy (5 to 10 kg) likely accounts for historical differences in CVD event reduction ([[sources/obesity-cv-aha-2021|AHA 2021]]).
+- **Contemporary MBS practice:** Roux-en-Y gastric bypass (RYGB) and laparoscopic sleeve gastrectomy (LSG) comprise 90% of MBS procedures and remain superior overall for durable long-term weight loss and CV/mortality reductions compared with pharmacotherapy given high drug discontinuation rates, though both approaches are complementary ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]). Class 3 obesity remains a relative contraindication to heart transplantation, though it is not universally considered a contraindication to LVAD implantation ([[sources/obesity-cv-aha-2021|AHA 2021]]).
+- **Key CKM comorbidities ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]):**
+  - **[[entities/MASLD|MASLD]]:** Screen with FIB-4 every 1 to 2 years in diabetes or >=2 cardiometabolic risk factors (COR 1, B-NR). Weight loss >=10% drives MASLD improvement or remission; lifestyle modification with adjunctive pharmacotherapy/MBS is COR 1, B-R, and GLP-1-based therapy (semaglutide cited) is COR 1, B-R for MASH stage 2-3 fibrosis.
+  - **[[entities/Obstructive-Sleep-Apnea|OSA]]:** Perform annual symptom screening in CKM with obesity (COR 2a, C-LD) and pair weight management with CPAP to improve symptoms and reduce CKM progression risk (COR 1, B-R).
+  - **VTE and AF anticoagulation:** In BMI >=30 kg/m2 without prior MBS, pooled DOAC versus VKA data showed 20% lower stroke/systemic embolism/MI/all-cause mortality and 44% lower major bleeding; apixaban and rivaroxaban are potential DOAC options in AF with BMI >=40 kg/m2, though data remain limited for BMI >=50 kg/m2 or weight >150 kg.
 
-## Sources
-- [[sources/epi-adipose-arrhythmia-jacc-2021]]
-- [[sources/obesity-cv-aha-2021]]
-- [[sources/weight-mx-acc-2025]]
-- [[sources/Retatrutide-Obesity-NEJM-2026]]
+## Contradictions & Open Questions
+
+- **Obesity paradox versus intentional weight loss:** Observational studies show overweight and class 1 obesity associate with better short-term CVD survival (the [[concepts/Obesity-Paradox|obesity paradox]]), though the paradox wanes at class 3 obesity and may reflect lead-time bias, cardiorespiratory fitness confounding, or low reserve against cardiac cachexia ([[sources/obesity-cv-aha-2021|AHA 2021]]). In SELECT, intentional pharmacologic weight loss with semaglutide 2.4 mg (-9.1 kg) reduced MACE (HR 0.80) in CVD patients without diabetes, directly contradicting observational fears that weight loss harms patients with established CVD ([[sources/weight-mx-acc-2025|ACC 2025]]).
+- **Residual CAD risk mediation:** Approximately 50% of the obesity-CAD association is mediated by hypertension, dyslipidemia, and glucose intolerance; the magnitude and mechanisms of residual independent adiposity risk remain debated ([[sources/obesity-cv-aha-2021|AHA 2021]]).
+- **Medical therapy versus bariatric surgery:** No randomized controlled trial has directly compared contemporary MBS against optimal incretin-based medical therapy with MACE as the primary endpoint, and optimal strategies to maintain weight after GLP-1-based drug discontinuation remain unresolved ([[sources/obesity-cv-aha-2021|AHA 2021]]; [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]).
+- **Obesity and GLP-1-based therapy in HFrEF:** Unlike HFpEF, where semaglutide and tirzepatide hold strong recommendations, optimal weight management in HFrEF remains an open research priority because some studies raise signals of potential harm with GLP-1-based therapy in HFrEF ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]).
+- **Pending tirzepatide and retatrutide outcome trials:** Tirzepatide MACE data outside HFpEF and without T2D await SURMOUNT-MMO (n = 15,374; estimated completion 2027) ([[sources/weight-mx-acc-2025|ACC 2025]]). For [[entities/Retatrutide|retatrutide]], TRIUMPH-1 was not powered for CV events and MACE counts were too small to interpret; whether triple-agonist weight loss improves cardiovascular outcomes beyond semaglutide and tirzepatide awaits TRIUMPH-Outcomes ([[sources/Retatrutide-Obesity-NEJM-2026|TRIUMPH-1 2026]]).
+- **Asian CKM cutoff and PREVENT calibration gaps:** Proposed Asian Stage 1 thresholds (BMI >=25 kg/m2, IDF WC >=90/80 cm) and PREVENT recalibration approaches derive from observational cohorts skewed heavily toward East Asia (China and South Korea), with limited empirical data from South and Southeast Asia and no prospective intervention trials confirming improved hard outcomes ([[sources/BMI-Thresholds-PREVENT-JACCAsia-2026|Li et al., 2026]]).
+- **Cost-effectiveness and access mismatch:** High 2025 US brand-name drug prices produce unfavorable cost-effectiveness projections for Stage 1 obesity and Stage 2-3 T2D despite strong biological efficacy, raising major equity, reimbursement, and prioritization questions across health systems ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Cardiovascular-Kidney-Metabolic (CKM) Syndrome]]
+- [[concepts/NuSH-Therapies|NuSH Therapies]]
+- [[concepts/GLP-1-Receptor-Agonists|GLP-1 Receptor Agonists]]
+- [[entities/Semaglutide|Semaglutide]]
+- [[entities/Tirzepatide|Tirzepatide]]
+- [[entities/Retatrutide|Retatrutide]]
+- [[concepts/Visceral-Adiposity|Visceral Adiposity]]
+- [[concepts/Obesity-Paradox|Obesity Paradox]]
+- [[concepts/ASCVD-Risk-Assessment|ASCVD Risk Assessment]]
+- [[concepts/Chronic-Kidney-Disease|Chronic Kidney Disease]]
+- [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis|Epicardial Adipose Tissue Arrhythmogenesis]]
+- [[concepts/Sudden-Cardiac-Death|Sudden Cardiac Death]]
+- [[concepts/Dyslipidemia|Dyslipidemia]]
+- [[entities/HFpEF|HFpEF]]
+- [[entities/HFrEF|HFrEF]]
+- [[entities/Heart-Failure|Heart Failure]]
+- [[entities/Atrial-Fibrillation|Atrial Fibrillation]]
+- [[entities/Hypertension|Hypertension]]
+- [[entities/Type-2-Diabetes|Type 2 Diabetes]]
+- [[entities/MASLD|MASLD]]
+- [[entities/Obstructive-Sleep-Apnea|Obstructive Sleep Apnea]]
+
+### Sources
+- [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026 CKM Guideline]]
+- [[sources/BMI-Thresholds-PREVENT-JACCAsia-2026|BMI Thresholds and PREVENT Equation for Asians (JACC: Asia 2026)]]
+- [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027 Standards of Care, Section 10: Cardiovascular Disease and Risk Management]]
+- [[sources/weight-mx-acc-2025|ACC 2025 Concise Clinical Guidance: Medical Weight Management]]
+- [[sources/obesity-cv-aha-2021|AHA 2021 Scientific Statement: Obesity and Cardiovascular Disease]]
+- [[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF Trial (NEJM 2023)]]
+- [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT Trial (NEJM 2025)]]
+- [[sources/epi-adipose-arrhythmia-jacc-2021|JACC 2021 State-of-the-Art Review: Epicardial Adipose Tissue and Arrhythmogenesis]]
+- [[sources/Retatrutide-Obesity-NEJM-2026|TRIUMPH-1 Trial: Retatrutide in Obesity (NEJM 2026)]]

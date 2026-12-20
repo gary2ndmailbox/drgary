@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Polygenic Risk Score"
 tags: [polygenic-risk-score, long-qt-syndrome, cardiac-repolarization, genetics, precision-medicine, cardiomyopathy, GWAS, inherited-arrhythmias]
-last_updated: 2026-05-16
+last_updated: 2026-12-20
 ---
 
 # Polygenic Risk Score (PRS)
@@ -72,6 +72,7 @@ A polygenic risk score (PRS) is an aggregate genetic risk estimate derived by su
 ### PRS in ASCVD and Other CVD
 - PRS has been validated for ASCVD risk stratification in the general population; genome-wide PRS for CAD has shown performance beyond traditional risk scores. See [[concepts/ASCVD-Risk-Assessment]] for the ACC/AHA PRS-in-ASCVD context. ([[sources/consumer-genetictest-aha-2025]])
 - DTC genetic testing companies offer PRS-based CVD risk reports; regulatory and clinical validity concerns exist (SNP chip coverage, ancestry mismatch, lack of integration with clinical risk factors). See [[concepts/DTC-Genetic-Testing]]. ([[sources/consumer-genetictest-aha-2025]])
+- A 2026 *European Heart Journal* state-of-the-art review notes >400 externally validated cardiovascular PRS in the Polygenic Score Catalog, Class IIa risk-enhancing recognition for CAD-PRS in the 2026 multi-society dyslipidemia guidelines, and roughly 20% individual-level discordance across >40 CAD scores (individuals landing in both top and bottom 5th percentiles). Prospective clinical-utility evidence remains limited to MI-GENES (n=203, observational 10-year MACE follow-up), alongside persistent ancestry-transferability gaps and incomplete insurance-discrimination protections beyond health coverage. ([[sources/Polygenic-Risk-Scores-EHJ-2026]], rating: medium)
 
 ### PRS in Hypertrophic Cardiomyopathy
 - **Zheng 2025 HCM PRS — OR 2.34/SD:** Multi-ancestry HCM GWAS-derived PRS yields **OR 2.34 per SD increase** for HCM case status; performance is equivalent to rare sarcomeric variant carrier status for predicting phenotypic expressivity. ([[sources/gwas-arrhythmias-cmp-genes-2025]], rating: high)
@@ -129,3 +130,4 @@ A polygenic risk score (PRS) is an aggregate genetic risk estimate derived by su
 - [[sources/inherited-basis-cad-nejm-2026]]
 - [[sources/modifier-genes-scd-ehj-2018]]
 - [[sources/repolarisation-jaccep-2023]]
+- [[sources/Polygenic-Risk-Scores-EHJ-2026]]

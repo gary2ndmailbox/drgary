@@ -88,7 +88,7 @@ Hypertension; blood pressure; DASH diet; Mediterranean diet; salt restriction; d
 
 ## Key Concepts Mentioned
 - [[concepts/Heart-Healthy-Dietary-Patterns]] — head-to-head DASH vs MedDiet BP evidence; DASH equivalence on ambulatory BP
-- [[concepts/Metabolic-Syndrome]] — BP as MetS criterion; dietary BP strategies
+- [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Metabolic Syndrome / CKM]] — BP as MetS criterion; dietary BP strategies
 - [[concepts/Hypertension-HMOD]] — high-normal BP and grade 1 HT as target population; dietary first-line treatment
 
 ## Key Entities Mentioned

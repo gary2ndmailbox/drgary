@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Hypertension Management"
 tags: [hypertension, blood-pressure-management, resistant-hypertension, pharmacotherapy, guidelines]
-last_updated: 2026-12-09
+last_updated: 2026-12-20
 aliases: ["HTN Management", "Antihypertensive Therapy", "Resistant Hypertension"]
 summary: "Evidence-based hypertension treatment covering ESC 2024 vs AHA 2025 thresholds, lifestyle, single-pill combinations, resistant HTN (spironolactone, ASIs, RDN, zilebesiran), and comorbidity/stroke/pregnancy targets."
 ---
@@ -47,6 +47,8 @@ Defined as BP above target on ≥3 complementary drugs (including a diuretic at 
 
 ([[sources/Resistant-HT-JAHA-2026]], rating: high; [[sources/baxdrostat-baxhtn-nejm-2025]], rating: very high; [[sources/lorundrostat-advancehtn-nejm-2025]], rating: high; [[sources/rnd-aha-2024]], rating: high; [[sources/zilebesiran-ht-nejm-2023]], rating: high)
 
+A supplementary Bayesian NMA of 15 resistant-hypertension RCTs (~3,867 participants; excluding lorundrostat) similarly identified spironolactone as the only agent significantly lowering office SBP (−14.2 mmHg, 95% CrI −23.6 to −5.2) while baxdrostat 2 mg (−14.0 mmHg) and eplerenone (−14.8 mmHg, driven largely by n=33) led 24-hour SBP, with aprocitentan showing modest non-significant effects. Interpretation is limited by indirect-only star-shaped networks lacking closed loops, cross-era clinical heterogeneity (AHA 2025 vs ESH 2023 definitions), wide credible intervals, and low-to-moderate GRADE certainty. ([[sources/Comparative-Efficacy-Pharmacological-EurJ-2026]], rating: low)
+
 ### Comorbidity-Specific Targets and Acute Settings
 - **CKD:** Target SBP <130 mmHg; ACEi or ARB (not both) if UACR ≥30 mg/g; acute eGFR dip ≤30% acceptable.
 - **Heart failure & AF:** Antecedent in 71% of HF; SBP <130/80 mmHg lowers incident AF and HF. In **HFrEF**, uptitrate quadruple GDMT first (add DHP-CCB if needed; **non-DHP CCB COR 3: Harm**). In **HFpEF**, favor RAASi/ARNI/MRA/SGLT2i and diuretics; avoid beta-blockers solely for BP (impairs chronotropy).
@@ -83,3 +85,4 @@ Defined as BP above target on ≥3 complementary drugs (including a diuretic at 
 - [[sources/zilebesiran-ht-nejm-2023]]
 - [[sources/Resistant-HT-JAHA-2026]]
 - [[sources/Handbook-HA-2024]]
+- [[sources/Comparative-Efficacy-Pharmacological-EurJ-2026]]

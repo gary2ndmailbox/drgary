@@ -78,7 +78,7 @@ Finerenone (brand name Kerendia; Bayer) is a nonsteroidal selective mineralocort
 - Related to [[entities/Heart-Failure]] — overarching HF framework
 - Related to [[entities/HFrEF]] — context: steroidal MRAs (RALES, EMPHASIS-HF) established in HFrEF
 - Related to [[concepts/Cardiorenal-Syndrome]] — divergent nephroprotective signals across HF and CKD populations
-- Related to [[concepts/SGLT2-Inhibitors-in-CKD]] — complementary CKD pharmacotherapy; potential triple therapy with RASi + SGLT2i + finerenone
+- Related to [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — complementary CKD pharmacotherapy; potential triple therapy with RASi + SGLT2i + finerenone
 - Related to [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] — broader MRA evidence framework
 - Related to [[sources/spironolactone-hfpef-topcat-nejm-2014]] — prior MRA attempt in HFpEF
 

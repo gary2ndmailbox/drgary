@@ -84,7 +84,7 @@ Empagliflozin; SGLT2 inhibitor; chronic kidney disease; kidney disease progressi
 - Active trial was stopped early for efficacy, limiting accrual of hard ESKD events in active period
 
 ## Key Concepts Mentioned
-- [[concepts/SGLT2-Inhibitors-in-CKD]] — primary intervention; disease-modifying cardiorenal effects with legacy effect after stopping
+- [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — primary intervention; disease-modifying cardiorenal effects with legacy effect after stopping
 - [[concepts/Cardiorenal-Syndrome]] — EMPA-KIDNEY data extend understanding of SGLT2i in CRS Type 4 (chronic renocardiac)
 
 ## Key Entities Mentioned

@@ -75,7 +75,7 @@ Dapagliflozin; SGLT2 inhibitor; chronic kidney disease; DAPA-CKD; cardiorenal; e
 - Funded by AstraZeneca; however, independent academic replication of analyses was performed (University Medical Center Groningen)
 
 ## Key Concepts Mentioned
-- [[concepts/SGLT2-Inhibitors-in-CKD]] — primary intervention; DAPA-CKD is foundational evidence for diabetes-independent renoprotection
+- [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — primary intervention; DAPA-CKD is foundational evidence for diabetes-independent renoprotection
 - [[concepts/Cardiorenal-Syndrome]] — DAPA-CKD extends SGLT2i cardiorenal benefit across CKD spectrum, non-diabetic included
 
 ## Key Entities Mentioned

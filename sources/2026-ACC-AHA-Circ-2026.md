@@ -153,9 +153,9 @@ The **Calculate-Personalize-Reclassify (CPR)** workflow starts with PREVENT 10-y
 - [[concepts/Hormonal-Therapy-CV-Risk]]
 - [[concepts/Polygenic-Risk-Score]]
 - [[concepts/GLP-1-Receptor-Agonists]]
-- [[concepts/SGLT2-Inhibitors-in-CKD]]
+- [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]]
 - [[concepts/Chronic-Kidney-Disease]]
-- [[concepts/Metabolic-Syndrome]]
+- [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Metabolic Syndrome / CKM]]
 - [[concepts/Visceral-Adiposity]]
 - [[concepts/Adult-Immunization-CVD]]
 

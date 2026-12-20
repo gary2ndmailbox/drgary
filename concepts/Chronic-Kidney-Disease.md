@@ -1,132 +1,163 @@
 ---
 dg-publish: true
 title: "Chronic Kidney Disease"
-tags: [chronic-kidney-disease, nephroprotection, RAS-inhibitors, SGLT2-inhibitors, mineralocorticoid-receptor-antagonist]
-last_updated: 2026-10-25
+tags: [chronic-kidney-disease, ckm-syndrome, nephroprotection, RAS-inhibitors, SGLT2-inhibitors, mineralocorticoid-receptor-antagonist, glp-1-receptor-agonists, cardiorenal-outcomes]
+last_updated: 2026-12-20
+summary: "Flagship cardiorenal spoke synthesizing KDIGO 2024, ESC/ERA 2026, AHA/ACC/ADA/ASN 2026 CKM, and ESC 2023 guidelines with full SGLT2i (CREDENCE, DAPA-CKD, EMPA-KIDNEY), finerenone (FIDELITY, FIND-CKD), semaglutide (FLOW), and combination (CONFIDENCE) trial evidence."
 ---
 
 # Chronic Kidney Disease
 
-## Definition
-Chronic kidney disease (CKD) is defined by structural or functional kidney abnormalities persisting ≥3 months, characterized by reduced estimated glomerular filtration rate (eGFR <60 ml/min/1.73m²) and/or markers of kidney damage (albuminuria ≥30 mg/g, hematuria, structural abnormalities). CKD affects approximately 800 million adults globally (2023), more than doubling since 1990. While type 2 diabetes is the most common single cause, **more than half of all CKD cases occur in persons without diabetes**. CKD is a major independent risk factor for cardiovascular disease, with cardiovascular mortality exceeding the risk of progression to end-stage kidney disease (ESKD). [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
+## Introduction
 
-## Key Concepts
+Chronic kidney disease (CKD) is defined by structural or functional abnormalities of the kidney persisting for at least 3 months with health implications, operationally an estimated glomerular filtration rate (eGFR) <60 mL/min/1.73 m2 and/or markers of kidney damage such as albuminuria (urine albumin-to-creatinine ratio [UACR] >=30 mg/g or >=3 mg/mmol), hematuria, or structural abnormalities. Approximately 800 million adults globally had CKD in 2023, more than double the burden in 1990. Although [[entities/Type-2-Diabetes|type 2 diabetes (T2DM)]] is the single most common cause, **more than 50% of all CKD cases occur in people without diabetes**. Within the [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Cardiovascular-Kidney-Metabolic (CKM) syndrome]] paradigm, CKD is both a Stage 2-4 determinant and a cardiovascular risk state: across most stages, cardiovascular mortality exceeds the risk of progression to kidney failure (persistent eGFR <15 mL/min/1.73 m2, replacing the older term "end-stage kidney disease").
 
-### Staging and Screening (ESC 2026)
+Contemporary care integrates four foundational disease-modifying pharmacologic pillars: maximally tolerated renin-angiotensin system (RAS) inhibitors, SGLT2 inhibitors, nonsteroidal mineralocorticoid receptor antagonists (nsMRAs; [[entities/Finerenone|finerenone]]), and GLP-1 receptor agonists (in T2DM). This page absorbs the complete SGLT2 inhibitor CKD evidence base (mechanisms, CREDENCE, DAPA-CKD, EMPA-KIDNEY active and post-trial legacy data, dosing, initiation/continuation thresholds, acute dip, HF overlap, and DKA/sick-day rules) alongside [[sources/Executive-Summary-KDIGO-KidneyInt-2024|KDIGO 2024]], [[sources/CVD-CKD-ESC-2026|ESC/ERA 2026]], [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026 CKM]], [[sources/Cardiovascular-Disease-Diabetes-EHJ-2023|ESC 2023 Diabetes]], [[sources/Semaglutide-Chronic-Kidney-NEJM-2024|FLOW]], [[sources/Finerenone-Empagliflozin-Chronic-NEJM-2025|CONFIDENCE]], [[sources/Cardiovascular-Kidney-Finerenone-EHJ-2022|FIDELITY]], and [[sources/Finerenone-FIND-CKD-NEJM-2026|FIND-CKD]].
 
-- **Stage by CGA — Cause, GFR, Albuminuria — displayed as the KDIGO heatmap (I A).** **G5 is persistent eGFR <15 and is now termed kidney failure**, replacing "end-stage kidney disease". Albuminuria categories are A1 <3, A2 3–30 and A3 >30 mg/mmol (A3 ≈ ≥0.3 g/day). ([[sources/CVD-CKD-ESC-2026]], rating: very high)
-- **Relative kidney-failure risk by heatmap colour:** moderate 3–20-fold, high 20–70-fold, very high >70-fold, independent of age and sex.
-- **Screen every patient with cardiovascular disease — hypertension, CAD, HF, PAD or stroke — with eGFR plus a spot morning uACR (I C).** Repeat annually in diabetes or high risk, and within days to weeks when a new or unexpected abnormality appears (to catch AKI). Creatinine-based eGFR with a validated equation and two values ≥3 months apart to establish chronicity (**I C**); cystatin C-based eGFR when creatinine is unreliable, such as at extremes of muscle mass or with trimethoprim-like tubular secretion interference (**IIa A**).
-- **The 2009 CKD-EPI equation without a race coefficient is "an optimal compromise for European populations"**; the 2021 US-derived equation overestimates GFR in large parts of Europe.
-- **Kidney Failure Risk Equation in G3–G5 (I A):** >3%–5% five-year risk prompts nephrology referral, >40% two-year risk prompts dialysis-access planning. The heatmap is for population triage; KFRE gives individual absolute risk.
-- **Referral triggers:** KDIGO very-high risk, eGFR <30, uACR ≥70 mg/mmol, uACR ≥30 mg/mmol with haematuria, a ≥2-fold uACR rise from a baseline ≥30 mg/mmol, or metabolic complications of severe CKD.
-- **Dose drugs by absolute (de-indexed) GFR — eGFR × BSA/1.73** — at very high or very low body surface area; Cockcroft-Gault and 24-hour collections overestimate GFR through tubular secretion. CKD is itself a risk factor for QT prolongation.
+## Guideline Recommendations Summary
 
-### Cardiovascular Risk in CKD
+| Domain | Major Clinical Stance | Consensus Grade | Key Differences |
+| --- | --- | --- | --- |
+| Screening and staging | Assess both eGFR and spot morning UACR in CVD/at-risk adults (>=2 values >=3 mo apart); classify via KDIGO CGA heatmap (Cause, GFR, Albuminuria) and avoid race coefficients | KDIGO 2024: 1B (eGFRcr-cys), 1C (less accurate cr), 1D (equation); ESC 2026: I A (CGA), I C (screen CVD); CKM 2026: 1 B-NR (annual Stage >=2) | [[sources/CVD-CKD-ESC-2026\|ESC 2026]] prefers 2009 CKD-EPI (race-free) over 2021 US-derived equation for European cohorts; [[sources/Executive-Summary-KDIGO-KidneyInt-2024\|KDIGO 2024]] excludes dialysis/transplant and highlights POCT (2C) |
+| Risk prediction and referral | Use externally validated kidney-failure risk equation (KFRE) in CKD G3-G5; 5-yr risk >=3-5% prompts nephrology referral, 2-yr >40% prompts KRT access planning | KDIGO 2024: 1A; ESC 2026: I A | ESC 2026 uses SCORE2/SCORE2-OP with CKD Add-On, SCORE2-Diabetes, or SMART2 for CV risk (I B); KDIGO 2024 adds 2-yr >10% for multidisciplinary care |
+| RAS inhibition (Pillar 1) | Maximally tolerated ACEi or ARB for diabetic CKD (A2/A3) and non-diabetic albuminuric CKD; never combine ACEi + ARB (+ DRI) | KDIGO 2024: 1B (DM A2/A3, non-DM A3), 2C (non-DM A2), 1B (avoid dual); ESC 2026: I A / III A; CKM 2026: 1 B-R (eGFR >=30); ESC 2023: I A / III B | [[sources/Executive-Summary-KDIGO-KidneyInt-2024\|KDIGO 2024]] and ESC 2026 permit continuation below eGFR 30 unless intolerance, refractory K+, or uremic symptoms; [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|CKM 2026]] frames initiation at eGFR >=30 |
+| SGLT2 inhibitors (Pillar 2) | Initiate at eGFR >=20 mL/min/1.73 m2 in T2DM + CKD (any UACR), non-diabetic CKD with UACR >=200 mg/g (>=20 mg/mmol), or HF; continue below 20 until dialysis/KRT | KDIGO 2024: 1A (DM, UACR >=200, HF), 2B (non-DM UACR <200, eGFR 20-45); ESC 2026: I A / IIa B1; CKM 2026: 1 A / 2a B-R (UACR 30-199); ESC 2023: I A | Non-diabetic low-albuminuria threshold differs slightly: KDIGO 2024 (eGFR 20-45, UACR <200, 2B), ESC 2026 (eGFR 20-44, UACR <20 mg/mmol, IIa B1), CKM 2026 (UACR 30-199, 2a B-R). CKM 2026 rates SGLT2i Cost-Effective (high certainty) |
+| Nonsteroidal MRA (Pillar 3) | Finerenone in T2DM + CKD with eGFR >=25 and persistent UACR >=30 mg/g (>=3 mg/mmol) on max tolerated RASi with normal serum K+ | KDIGO 2024: 2A; ESC 2026: I A (K+ <=5.0); CKM 2026: 1 A (despite RASi + SGLT2i); ESC 2023: I A | Predating [[sources/Finerenone-FIND-CKD-NEJM-2026\|FIND-CKD 2026]], guidelines restrict finerenone to T2DM; CKM 2026 rates finerenone Not Cost-Effective (moderate certainty) at 2025 US prices. Never combine with steroidal MRA |
+| GLP-1 RA (Pillar 4) | Subcutaneous semaglutide (or proven long-acting GLP-1 RA) in T2DM + CKD to reduce kidney failure, CV events, and death; not proven in non-diabetic CKD | KDIGO 2024: 1B (glycemic); ESC 2026: I A (irresp. of A1C); CKM 2026: 1 B-R (UACR >=100 mg/g); ESC 2023: I A (eGFR >15) | KDIGO 2024 and ESC 2023 predated [[sources/Semaglutide-Chronic-Kidney-NEJM-2024\|FLOW 2024]]; ESC 2026 upgrades to I A organ protection; CKM 2026 narrows to UACR >=100 despite RASi + SGLT2i (cost-effectiveness Indeterminate) |
+| Blood pressure, lipids, and antiplatelets | Standardized BP lowering; statin-based therapy in non-dialysis CKD; low-dose aspirin for secondary prevention only (not routine primary prevention) | KDIGO 2024: 2B (SBP <120), 1A (>=50 eGFR <60 statin), 1C (ASA sec.); ESC 2026: I A (SBP 120-129, eGFR >=30), I A (statin), III B1 (no prim. ASA) | ESC 2026 uses "fire-and-forget" intensive statin at eGFR <60 without routine re-testing; KDIGO 2024 suggests SBP <120 (2B) vs ESC 2026 120-129 (I A; individualized <30, I C) |
+| CKD with HF and AF | In HFrEF + CKD, ARNI (or RASi) + SGLT2i (+ MRA/BB); in AF, prefer NOAC over VKA at eGFR >=30 and adjust dose by GFR | KDIGO 2024: 1C (NOAC G1-G4); ESC 2026: I A (SGLT2i, DOAC >=30), III B/C (no AF scores <30); CKM 2026: 1 A (ARNI, SGLT2i), 2a B-R (nsMRA EF >40%) | ESC 2026 abandons conventional stroke/bleeding scores below eGFR 30 and allows factor Xa inhibitors (IIa B1 at eGFR 15-29; IIb C off/on dialysis); CKM 2026 adds K+ binders (2b B-R) |
 
-- **CKD is a cardiovascular risk state; CVD is a kidney risk state.** In a meta-analysis of 114 cohorts (~28 million people) eGFR <60 and/or albuminuria independently raised MI, stroke, HF, AF, PAD and cardiovascular mortality, with the highest risk at eGFR <30 and A3. Relative risks are similar regardless of age, sex, race and diabetes status. ([[sources/CVD-CKD-ESC-2026]], rating: very high)
-- **Incident CVD predicts kidney failure most strongly in the first three months:** 2–4-fold after CAD, stroke or AF, and **45-fold after incident heart failure**.
-- **Risk categories:** "relatively very high" = eGFR <30 with any albuminuria, or eGFR 30–44 with uACR 3–30, or uACR >30 at any eGFR (I B); "relatively high" = eGFR 30–44 with uACR <3, or eGFR 45–59 with uACR 3–30 (I B).
-- **Use SCORE2 or SCORE2-OP with the CKD Add-On** in CKD without type 2 diabetes or ASCVD (I B), SCORE2-Diabetes in type 2 diabetes (I B) and SMART2 in established ASCVD (I B). Do not sum separate ASCVD and heart-failure estimates, and scores do not predict kidney failure.
-- **Routine antiplatelet therapy at eGFR <60 without symptomatic ASCVD is not recommended — III B1.**
+## Pathophysiology & Risk Stratification
 
-### Epidemiology and Prognosis
-- ~800 million adults affected globally in 2023; prevalence has more than doubled since 1990. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- Type 2 diabetes is the most common cause, but >50% of cases are in persons without diabetes. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- Progressive loss of kidney function and adverse cardiovascular outcomes occur in many persons with CKD despite guideline-recommended therapy, particularly those with severely increased albuminuria. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- Cardiovascular disease is the leading cause of death in CKD; the risk of CV death exceeds the risk of progressing to ESKD at most stages.
+### Pathophysiology of Cardiorenal Progression
 
-### Pathophysiology
-- **Mineralocorticoid receptor overactivation:** Implicated in CKD progression through increased sodium and fluid retention and activation of proinflammatory and profibrotic processes. This pathway is independent of aldosterone levels — cortisol can also activate the MR in states of tissue damage and oxidative stress. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- **Glomerular hyperfiltration:** Compensatory hyperfiltration in remaining nephrons leads to progressive glomerulosclerosis, proteinuria, and further nephron loss.
-- **Tubulointerstitial fibrosis:** Final common pathway of all progressive CKD, regardless of etiology.
+CKD progression and CVD share interconnected hemodynamic, neurohormonal, inflammatory, and metabolic drivers:
 
-### KDIGO 2024 Guideline-Directed Medical Therapy
-- **RAS inhibitors** (ACEi/ARB): Established first-line therapy; reduce proteinuria and slow eGFR decline by 0.5–1.0 ml/min/1.73m²/year. Renoprotective in both diabetic and non-diabetic CKD. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- **SGLT2 inhibitors:** Class I recommendation; slow eGFR decline; reduce ESKD and CV death. Benefit across diabetic/non-diabetic CKD, all eGFR strata ≥20, and all albuminuria categories (see [[concepts/SGLT2-Inhibitors-in-CKD]]). [[sources/dapagliflozin-dapackd-nejm-2020]] — very high; [[sources/empagliflozin-empakidney-nejm-2025]] — very high
-- **Nonsteroidal MRA (finerenone):** FIND-CKD (NEJM 2026) establishes finerenone as the **third pillar** of CKD pharmacotherapy — slows eGFR decline by 0.7 ml/min/1.73m²/year and reduces kidney/CV events (HR 0.77; P=0.04) in **non-diabetic CKD**. Previously established in diabetic CKD (FIDELIO-DKD, FIGARO-DKD). (See [[entities/Finerenone]]). [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
+- **Glomerular hyperfiltration and tubuloglomerular feedback:** Compensatory hyperfiltration in surviving nephrons elevates intraglomerular pressure, driving podocyte injury, proteinuria, and progressive glomerulosclerosis. Tubulointerstitial fibrosis is the final common pathway of progressive CKD across etiologies.
+- **Mineralocorticoid receptor (MR) overactivation:** Independent of circulating aldosterone levels (cortisol can also activate MR under oxidative stress and tissue injury), MR overactivation promotes sodium/fluid retention, endothelial dysfunction, and proinflammatory/profibrotic remodeling in the kidney, myocardium, and vasculature.
+- **Cardiorenal bidirectional risk:** In a meta-analysis of 114 cohorts (~28 million participants), reduced eGFR and/or albuminuria independently raised MI, stroke, HF, AF, PAD, and CV mortality, peaking at eGFR <30 and A3. Conversely, incident CVD triggers acute kidney-failure risk most strongly during the **first 3 months**: 2-4-fold after CAD, stroke, or AF, and **45-fold after incident HF** ([[sources/CVD-CKD-ESC-2026|ESC 2026]]).
+- **Cardiac troponin in CKD:** Because troponin undergoes dual clearance (renal at normal concentrations, hepatic at high concentrations), **halving eGFR doubles basal troponin**. In [[sources/5thMI-AHA-2026|5th MI AHA 2026]], cTnT exceeded the 99th percentile URL in 70% vs 24% without CKD (cTnI 47% vs 16%), rising six-fold from 10% at eGFR >=90 to 66% at eGFR <30 mL/min/1.73 m2. Critically, **half have injury without infarction, yet primary MI is diagnosed more than twice as often (24% vs 11%)**; elevated troponin must not be dismissed as impaired clearance, and serial sampling is mandatory.
 
-### eGFR Slope as a Surrogate Endpoint
-- eGFR slope (annual rate of change) is increasingly used as a primary endpoint in CKD trials.
-- A meta-analysis of 66 RCTs found that a 0.75 ml/min/1.73m² attenuation of eGFR decline predicted a 23% reduction in adverse kidney outcomes. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- The two-slope model (acute effect up to month 3 + chronic slope thereafter) separates the initial hemodynamic effect from the disease-modifying effect on kidney function decline.
-- **Finerenone causes an acute eGFR increase** (opposite to SGLT2i acute dip), attributed to reduced intraglomerular pressure through efferent arteriole dilation — the total eGFR slope may therefore *underestimate* the true chronic benefit.
+### CGA Staging, GFR Estimation, Screening, and Risk Prediction
 
-### Albuminuria as a Therapeutic Target and Surrogate
-- Albuminuria (UACR) is both a marker of kidney damage and an independent risk factor for CKD progression and CV events.
-- Finerenone reduced UACR by 41.3% vs 9.1% at 6 months (relative reduction 35.4%); 56.0% achieved ≥30% UACR reduction with finerenone vs 24.4% with placebo (OR 3.99). [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- Early UACR reduction is a validated surrogate for long-term kidney outcomes.
+Both [[sources/Executive-Summary-KDIGO-KidneyInt-2024|KDIGO 2024]] (28 graded recommendations and 141 practice points across Chapters 1-5) and [[sources/CVD-CKD-ESC-2026|ESC 2026]] (organized as **STAMP on CKD**: Screen, Triage and stage, Address CKD risk, Modify CVD management, Plan health services) anchor classification on **Cause, GFR category (G1-G5), and Albuminuria category (A1-A3)** displayed as the KDIGO heatmap. **G5** (persistent eGFR <15 mL/min/1.73 m2) is termed **kidney failure**. Relative kidney-failure risk rises 3-20-fold (moderate), 20-70-fold (high), and >70-fold (very high) across heatmap tiers independent of age and sex. KDIGO 2024 explicitly **rejects age-adjusted CKD definitions**.
 
-### Hyperkalemia Management in CKD Patients on RAAS + MRA
-- Hyperkalemia is the principal adverse effect of dual RAS + MRA blockade.
-- FIND-CKD: any hyperkalemia 17.0% finerenone vs 13.3% placebo; K⁺ >5.5 in 18.8% vs 12.2%; K⁺ >6.0 in 4.3% vs 2.3%.
-- Serious hyperkalemia events (<1% hospitalization, 1.5% vs 0.1% permanent discontinuation, no fatal events). [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- Protocol-mandated K⁺ monitoring and dose adjustment algorithm successfully prevented serious outcomes.
-- In contrast, BARACK-D trial: >50% of CKD patients discontinued spironolactone (steroidal MRA) within 6 months, primarily due to safety criteria including hyperkalemia — finerenone's tolerability profile appears superior to steroidal MRAs in CKD. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
+| Category | Thresholds | Clinical / Risk Note |
+| --- | --- | --- |
+| **G1 / G2 / G3a / G3b / G4 / G5** | >=90 / 60-89 / 45-59 / 30-44 / 15-29 / <15 mL/min/1.73 m2 | G1-G2 require kidney damage markers (e.g., A2/A3) to diagnose CKD; G5 = kidney failure |
+| **A1 / A2 / A3** | UACR <3 / 3-30 / >30 mg/mmol (<30 / 30-300 / >300 mg/g) | Confirm random elevated ACR with first-morning midstream sample; up to 25% of CKD has "unknown etiology" |
+| **ESC 2026 "Relatively very high" CV risk (I B)** | eGFR <30 (any UACR), OR eGFR 30-44 + UACR 3-30, OR UACR >30 mg/mmol (any eGFR) | "Relatively high" (I B): eGFR 30-44 + UACR <3, OR eGFR 45-59 + UACR 3-30 mg/mmol |
+| **KFRE absolute risk (G3-G5; 1A / I A)** | 5-yr >=3-5% (nephrology referral); 2-yr >10% (multidisciplinary); 2-yr >40% (KRT access/transplant) | Disease-specific tools for IgAN and ADPKD; G3-G5 tools not validated in G1-G2 |
+| **ESC 2026 referral triggers** | KDIGO very-high risk, eGFR <30, UACR >=70 mg/mmol, UACR >=30 + hematuria, >=2x UACR rise from >=30, KFRE >3-5% (5-yr), metabolic complications | Also assess for kidney biopsy when cause is uncertain and actionable (KDIGO 2024 2D) |
 
-### Non-Diabetic CKD — Specific Considerations
-- **Causes:** Hypertension/nephrosclerosis, chronic glomerulonephritis (IgA nephropathy, FSGS, membranous), tubulointerstitial disease, autosomal dominant polycystic kidney disease (ADPKD), lupus nephritis, ANCA-associated vasculitis, and other rare diseases.
-- **FIND-CKD population:** Patients with ADPKD, lupus nephritis, and ANCA vasculitis were EXCLUDED; the trial population mainly represents hypertensive/glomerular CKD. Efficacy in excluded etiologies is unknown.
-- **Evidence base historically smaller** than diabetic CKD: RAS inhibitors (landmark trials including AASK, REIN) and SGLT2i (DAPA-CKD 32.5% non-diabetic; EMPA-KIDNEY) established efficacy before FIND-CKD.
+- **GFR estimation and assays:** Use validated **race-free** equations (KDIGO 2024 PP 1.2.4.1; note ESC 2026 views race-free 2009 CKD-EPI as optimal for European populations because 2021 US-derived CKD-EPI overestimates GFR in Europe). Prefer enzymatic over Jaffe creatinine assays. Use **combined creatinine and cystatin C (eGFRcr-cys)** when eGFRcr is unreliable (extremes of muscle mass, amputation, spinal cord injury, class III obesity, malnutrition, catabolic illness, cirrhosis, HF, steroid/tubular-secretion drug interference; KDIGO 1C, ESC 2026 IIa A), and **measured GFR (mGFR)** for high-stakes dosing or donor candidacy. Point-of-care testing (POCT) for Cr and ACR (detecting >=85% of ACR >=30 mg/g) is suggested where lab access is limited (KDIGO 2C).
+- **Monitoring variability thresholds (KDIGO 2024):** Repeat eGFR and UACR at least annually (more often at high risk). On subsequent testing, an **eGFR change >20%**, a **>30% GFR fall after starting hemodynamically active therapy**, or a **doubling of ACR** exceeds expected variability and warrants evaluation.
+- **Drug dosing:** Use **nonindexed (absolute) GFR** (eGFR x BSA / 1.73) at extremes of body weight/surface area; Cockcroft-Gault and 24-hour collections overestimate GFR via tubular secretion. CKD is an independent risk factor for QT prolongation.
 
-### Three-Pillar Pharmacotherapy for Non-Diabetic CKD
-| Pillar | Drug Class | Evidence | eGFR Benefit |
-|---|---|---|---|
-| 1st | RAS inhibitor (ACEi/ARB) | Multiple RCTs since 1990s | ~0.5–1.0 ml/min/1.73m²/yr slower decline |
-| 2nd | SGLT2 inhibitor | DAPA-CKD (2020), EMPA-KIDNEY (2023) | ~1.0–2.0 ml/min/1.73m²/yr slower decline |
-| 3rd | Nonsteroidal MRA (finerenone) | FIND-CKD (2026) | ~0.7 ml/min/1.73m²/yr slower decline |
-- All three classes have shown benefit in both diabetic and non-diabetic CKD.
-- Whether triple therapy (RASi + SGLT2i + finerenone) provides additive benefit over dual therapy is plausible but not yet proven in a dedicated RCT.
+## Detailed Clinical Evidence & Management
 
-### Four-Pillar Cardiorenal Pharmacotherapy (ESC 2026)
+### Four-Pillar Cardiorenal Pharmacotherapy & Initiation Thresholds
 
-The 2026 ESC/ERA guideline formalises a fourth pillar and attaches an initiation threshold to each, taken directly from trial eligibility criteria. ([[sources/CVD-CKD-ESC-2026]], rating: very high)
+| Pillar | Drug Class & Initiation Threshold | Guideline Grading | Expected Acute eGFR Effect & Monitoring |
+| --- | --- | --- | --- |
+| **1st** | **ACEi or ARB** (max tolerated): T2DM CKD A2/A3; non-DM CKD A3 (or A2); CKM 2026 eGFR >=30. **Never combine ACEi + ARB (+ DRI)** | KDIGO: 1B / 2C / 1B (harm); ESC 2026: I A / III A; CKM 2026: 1 B-R | Up to 30% dip acceptable (hemodynamic); check BP, SCr/eGFR, K+ within 2-4 wk (1-4 wk ESC 2026); continue below eGFR 30 if tolerated |
+| **2nd** | **SGLT2 inhibitor:** T2DM eGFR >=20 (any UACR); non-DM eGFR >=20 + UACR >=200 mg/g (>=20 mg/mmol); non-DM eGFR 20-44/45 + lower UACR (see diff.); HF any UACR | KDIGO: 1A / 2B; ESC 2026: I A / IIa B1; CKM 2026: 1 A / 2a B-R | Transient dip (3-10% / ~4 mL/min at 2 wk) reversible within 4 wk; no extra routine lab monitoring (KDIGO PP 3.7.3); **continue below eGFR 20 until KRT** |
+| **3rd** | **Nonsteroidal MRA (finerenone):** T2DM, eGFR >=25, UACR >=30 mg/g (>=3 mg/mmol), normal K+ (<=4.8 trial / <=5.0 ESC 2026). Dose: 20 mg if eGFR >=60, 10 mg if 25-59 | KDIGO: 2A; ESC 2026: I A; CKM 2026: 1 A; ESC 2023: I A | Modest acute dip in DKD (acute rise +1.2 in non-DM FIND-CKD); check K+ and eGFR 1-4 wk; hold at K+ >5.5 (restart <=5.0) or stop at >=6.0. **Never combine with steroidal MRA** |
+| **4th** | **GLP-1 RA (semaglutide 1.0 mg SC weekly):** T2DM + CKD (eGFR >=25 in FLOW; ESC 2023 >15); CKM 2026 UACR >=100 mg/g despite RASi + SGLT2i | KDIGO: 1B (glycemic); ESC 2026: I A; CKM 2026: 1 B-R | Minimal acute eGFR change (-1.07 vs -1.05 wk 12 in FLOW); no extra routine biochemical monitoring; not tested in non-diabetic CKD |
 
-| Pillar | Initiation threshold | Class |
-|---|---|---|
-| ACE inhibitor or ARB, maximally tolerated | All CKD; exception where no albuminuria, normal or low BP, and no HF indication | I A |
-| SGLT2 inhibitor — type 2 diabetes | eGFR ≥20, any uACR | I A |
-| SGLT2 inhibitor — no diabetes, albuminuric | eGFR ≥20 and uACR ≥20 mg/mmol | I A |
-| SGLT2 inhibitor — no diabetes, eGFR 20–44, uACR <20 | — | IIa B1 |
-| Finerenone | Type 2 diabetes, eGFR ≥25, uACR ≥3 mg/mmol | I A |
-| GLP-1 receptor agonist (semaglutide 1.0 mg weekly) | Type 2 diabetes with CKD, irrespective of glycaemic control | I A |
-| **ACE inhibitor plus ARB** | — | **III A — never combine** |
+### SGLT2 Inhibitors in CKD: Mechanism, Landmark Trials, and Practical Rules
 
-- **SGLT2 inhibitors** reduce kidney disease progression by ~**40%** irrespective of baseline eGFR, with a class effect across agents; there is no effect on MI or stroke, and the cardiovascular benefit is largely heart-failure hospitalisation and cardiovascular or sudden death. Continue below eGFR 20 until dialysis begins.
-- **Finerenone:** FIDELITY kidney composite **HR 0.77 (0.67–0.88)**, cardiovascular composite **HR 0.86 (0.78–0.95)** driven by heart-failure hospitalisation HR 0.78. Initiate when potassium is **≤5.0 mmol/L**.
-- **GLP-1 receptor agonists:** FLOW primary kidney composite **HR 0.76 (0.66–0.88)**, eGFR slope reduced by about a third, MACE **HR 0.82 (0.68–0.98)**. Not tested in non-diabetic CKD.
-- **A <30% eGFR dip on initiation is expected and acceptable — it is haemodynamic, not nephron injury.** Check eGFR and potassium 1–4 weeks after starting or increasing an ACE inhibitor, ARB or finerenone, but no extra biochemical monitoring is routinely needed for SGLT2 inhibitors or GLP-1 receptor agonists. Stop ACE inhibitor, ARB or finerenone at potassium ≥6.0; apply sick-day rules during intercurrent illness and restart promptly.
-- **Co-prescription is encouraged** on complementary mechanisms — SGLT2 inhibitor plus MRA lowers albuminuria more than either alone, and simultaneous empagliflozin and finerenone initiation is safe, with a larger acute dip.
+*Mechanisms of renoprotection:* SGLT2 inhibitors block proximal tubular glucose and sodium reabsorption, causing glycosuria and natriuresis. Increased sodium delivery to the macula densa restores **tubuloglomerular feedback**, constricting the afferent arteriole and reducing intraglomerular pressure and hyperfiltration. Non-hemodynamic mechanisms include reduced tubular oxygen demand and ischemia risk, NLRP3 inflammasome suppression, reduced oxidative stress, cardiomyocyte metabolic shift toward ketone bodies, and direct antifibrotic effects ([[sources/empagliflozin-hfref-nejm-2020|EMPEROR-Reduced]], [[sources/empagliflozin-empakidney-nejm-2025|EMPA-KIDNEY]]). Because glycemic efficacy becomes minimal below eGFR 30 mL/min/1.73 m2, cardiorenal benefit is clearly glucose-independent.
 
-### Cardiac Troponin in CKD
+- **CREDENCE (canagliflozin 100 mg):** First dedicated diabetic CKD outcomes trial, stopped early for efficacy, demonstrating substantial kidney failure and CV risk reduction atop RAS blockade (0% baseline MRA overlap). Importantly, the lower-limb amputation signal observed in CANVAS (6.3 vs 3.4/1,000 PY) was **not reproduced in CREDENCE**, leading the FDA to remove the black-box warning in August 2020.
+- **[[sources/dapagliflozin-dapackd-nejm-2020|DAPA-CKD]] (dapagliflozin 10 mg OD; n=4,304; median 2.4 yr):** Enrolled eGFR 25-75 mL/min/1.73 m2 and UACR 200-5,000 mg/g (mean eGFR 43.1, median UACR 949 mg/g; 67.5% T2DM, **32.5% non-T2DM**; excluded T1DM, ADPKD, lupus nephritis, ANCA vasculitis). Stopped early for efficacy (408 events):
+  - **Primary composite** (>=50% sustained eGFR decline, kidney failure, or renal/CV death): 9.2% vs 14.5%, **HR 0.61 (95% CI 0.51-0.72; P<0.001; NNT=19)**.
+  - **Renal-specific composite:** HR 0.56 (0.45-0.68; P<0.001). **CV composite (HHF or CV death):** HR 0.71 (0.55-0.92; P=0.009). **All-cause death:** 4.7% vs 6.8%, HR 0.69 (0.53-0.88; P=0.004).
+  - **Subgroups:** T2DM HR 0.64 (0.52-0.79) vs **non-T2DM HR 0.50 (0.35-0.72)**, establishing the first SGLT2i renoprotection outside diabetes.
+  - **eGFR slope:** Acute 2-week dip -3.97 vs -0.82 mL/min, followed by slower chronic decline (-1.67 vs -3.59 mL/min/yr; **chronic difference +1.92 mL/min/yr, 95% CI 1.61-2.24**; total slope +0.93 mL/min/yr).
+  - **Safety:** 0 vs 2 DKA cases (none in non-DM), 0 vs 1 Fournier gangrene, 0 severe hypoglycemia in non-diabetic participants.
+- **[[sources/empagliflozin-empakidney-nejm-2025|EMPA-KIDNEY]] (empagliflozin 10 mg OD; n=6,609 active / 4,891 post-trial):** Broadest CKD eligibility: eGFR 20-44 (any UACR) or eGFR 45-89 with UACR >=200 mg/g (mean eGFR 36.9, median UACR 317 mg/g; **56.9% without diabetes; 71.3% non-diabetic kidney etiology**; included 254 patients with eGFR <20). Stopped early at median 2.0 yr active follow-up, followed by 2.0 yr prospective off-drug observation (40-43% open-label SGLT2i uptake in both groups, diluting carryover estimates):
+  - **Active trial primary composite** (kidney progression [>=40% eGFR drop, ESKD, sustained eGFR <10, renal death] or CV death): **HR 0.72 (95% CI 0.64-0.82)**. Consistent across diabetes status, eGFR down to 20, etiology, and **all albuminuria strata including normoalbuminuric low-eGFR CKD**.
+  - **Combined active + post-trial (~4 yr):** Primary composite 26.2% vs 30.3%, **HR 0.79 (0.72-0.87; 45 fewer events/1,000)**; ESKD 9.0% vs 11.3%, **HR 0.74 (0.64-0.87)**; ESKD or death HR 0.81 (0.72-0.90); **CV death 3.8% vs 4.9%, HR 0.75 (0.59-0.95)**; non-CV death HR 0.97 (0.79-1.20, NS); all-cause death HR 0.86 (0.74-1.01).
+  - **Legacy effect (post-trial period alone):** Overall HR 0.87 (0.76-0.99), attenuating progressively: **0-6 mo HR 0.60 (0.38-0.93)**, **Year 1 HR 0.76 (0.60-0.96)**, **Year 2 HR 0.90 (0.75-1.07, NS)**. Final off-drug eGFR favored empagliflozin by +0.8 mL/min (0.1-1.4). Thus, a **~12-month legacy effect** exists, but **uninterrupted long-term therapy is required** for maximal protection.
+- **CKD + Heart Failure and Post-MI Boundary:** In HFrEF ([[sources/dapagliflozin-hfref-nejm-2019|DAPA-HF]], [[sources/empagliflozin-hfref-nejm-2020|EMPEROR-Reduced]]), renal composite HR ranged 0.50-0.68 with 4-fold slower eGFR decline; in HFmrEF/HFpEF ([[sources/empagliflozin-hfpef-nejm-2021|EMPEROR-Preserved]], [[sources/dapagliflozin-deliver-nejm-2022|DELIVER]]), eGFR decline slowed consistently. Crucially, [[sources/empagliflozin-empactmi-nejm-2024|EMPACT-MI]] (n=6,522 post-MI with LVEF <45% or congestion) showed empagliflozin did **not** reduce the primary composite of HHF or all-cause death (HR 0.90, P=0.21), though total HHF fell (RR 0.67), defining acute post-MI as outside the established chronic-substrate benefit zone.
+- **Practical Monitoring, Continuation, DKA, and Sick-Day Rules:**
+  - **Do NOT stop for an acute eGFR dip (<30%):** The initial dip reflects reversible hemodynamic feedback (resolves within 4 weeks of stopping) and is paradoxically associated with improved long-term CV and kidney outcomes ([[sources/AKI-HF-AHA-2024|AHA 2024 AKI-HF]]).
+  - **Continuation:** Continue below eGFR 20 mL/min/1.73 m2 until dialysis/transplant or intolerance (KDIGO PP 3.7.1, ESC 2026, CKM 2026 2a B-R).
+  - **DKA, perioperative, and sick-day rules:** Hold SGLT2i (along with metformin, ACEi/ARB) **48-72 hours prior to elective surgery** (AHA 2024 perioperative COR 1; KDIGO PP 4.3.1), during prolonged fasting, or during critical illness/dehydration due to euglycemic DKA risk. Educate patients on symptoms, supply **serum beta-hydroxybutyrate** monitoring where at risk, and discourage ketogenic diets (ADA 2027 10.48, E). **Document a clear restart plan** because failure to restart causes unintentional harm. Do **not** use SGLT2i in T1DM.
 
-- **Troponin is three times more likely to be elevated in CKD:** cTnT above the 99th percentile URL in 70% versus 24% of patients without CKD, and cTnI in 47% versus 16%. The frequency rises **six-fold, from 10% at eGFR ≥90 to 66% at eGFR <30 mL/min/1.73 m²**, and CKD patients are on average 20 years older. ([[sources/5thMI-AHA-2026]], rating: very high)
-- **Half of CKD patients with elevated troponin have injury without infarction**, yet the final diagnosis is *primary* MI more often than in non-CKD patients (24% versus 11%). Elevated troponin should not be dismissed as reduced clearance. ([[sources/5thMI-AHA-2026]])
-- **Clearance is dual:** troponin is cleared renally at normal concentrations and hepatically at high ones, so **halving eGFR doubles basal troponin**. Specificity and positive predictive value of the 99th percentile are correspondingly lower in CKD; higher thresholds or larger absolute deltas would improve PPV but would need per-stage, per-assay values that do not yet exist. ([[sources/5thMI-AHA-2026]])
+### Key Non-SGLT2i Cardiorenal Trials: FIDELITY, FIND-CKD, FLOW, and CONFIDENCE
 
-## Contradictions / Open Questions
-- **eGFR slope vs clinical outcomes:** FIND-CKD primary endpoint (eGFR slope) was positive while the kidney composite narrowly missed significance (P=0.06). This reflects the trial being powered for the more sensitive eGFR slope endpoint, not clinical events. Whether the 0.7 ml/min/1.73m²/year eGFR benefit will translate into clinically meaningful reductions in ESKD over longer follow-up remains to be confirmed. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- **Finerenone vs steroidal MRAs in non-diabetic CKD:** No head-to-head comparison exists. BARACK-D data suggest steroidal MRAs (spironolactone) are poorly tolerated in CKD, but efficacy relative to finerenone cannot be inferred from cross-trial comparisons. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- **Triple therapy (RASi + SGLT2i + finerenone):** Only 17% of FIND-CKD participants were on SGLT2i at baseline. The hypothesis that finerenone provides additive benefit on top of SGLT2i + RASi dual therapy is plausible based on complementary mechanisms (hemodynamic + metabolic + anti-fibrotic) but was not directly tested. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- **Generalizability to all CKD etiologies:** ADPKD, lupus nephritis, and ANCA vasculitis were excluded. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- **Hyperkalemia risk in real-world practice:** FIND-CKD had protocol-directed monitoring and dose adjustment. Real-world hyperkalemia rates with less intensive monitoring could be higher, particularly in patients with lower eGFR or higher baseline K⁺. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- **CV outcomes underpowered:** CV composite HR 0.60 (95% CI 0.27–1.33) is directionally favorable but non-significant. A larger/longer trial is needed to establish CV benefit in non-diabetic CKD. [[sources/Finerenone-FIND-CKD-NEJM-2026]] — very high
-- **Trial-eligibility thresholds are presented as treatment thresholds.** The eGFR and uACR cut-offs in the four-pillar table (eGFR 20, 25, 30; uACR 10, 20, 30 mg/mmol) are enrolment criteria and health-economic analyses rather than biological boundaries, and the guideline concedes that within-person variability can misclassify patients without offering a firm rule. ([[sources/CVD-CKD-ESC-2026]], rating: very high)
-- **The guideline contradicts itself on two points.** The narrative extends GLP-1 receptor agonists to eGFR 25–89 with uACR ≥10 while the recommendation table narrows the band; and the key messages call it "reasonable" to start SGLT2 inhibitors below eGFR 20 while the recommendation table and the heart-failure section decline to recommend initiation there.
-- **CKD in HFpEF vs CKD without HF:** Finerenone reduced kidney events in CKD trials (FIDELIO-DKD, FIGARO-DKD, FIND-CKD) but the kidney composite was numerically worse in FINEARTS-HF (HR 1.33) — the nephroprotective effect may be albuminuria/CKD-dependent and absent in HFpEF patients with low-level albuminuria. See [[entities/Finerenone]] for full discussion. [[sources/finerenone-hfpef-fineartshf-nejm-2024]] — very high
+| Trial (Drug, Year) | Population & Design | Primary / Key Outcomes | Key Safety & Clinical Takeaway |
+| --- | --- | --- | --- |
+| **[[sources/Cardiovascular-Kidney-Finerenone-EHJ-2022\|FIDELITY]]** (Finerenone 10/20 mg; 2022) | Pooled FIDELIO-DKD + FIGARO-DKD; n=13,026 T2DM + albuminuric CKD (median 3.0 yr; 99.8% RASi; 6.7% SGLT2i; 40% eGFR >=60) | Kidney composite (>=57% eGFR drop, KF, renal death): 5.5% vs 7.1%, **HR 0.77 (0.67-0.88; P=0.0002; NNT=60)**; ESKD HR 0.80. CV composite: 12.7% vs 14.4%, **HR 0.86 (0.78-0.95; P=0.0018; NNT=46)** driven by HHF HR 0.78. UACR -32% (mo 4) | Hyperkalemia 14.0% vs 6.9% (0 fatal; 1.7% vs 0.6% perm. disc.); K+ mean +0.21 mmol/L; hypokalemia halved (1.1% vs 2.3%). Established screening by UACR even when eGFR >=60 |
+| **[[sources/Finerenone-FIND-CKD-NEJM-2026\|FIND-CKD]]** (Finerenone 10/20 mg; 2026) | Non-diabetic CKD (HbA1c <6.5%); n=1,584; eGFR 25-<90, UACR 200-3,500 (median 36.6 mo; 99.7% RASi; 17% SGLT2i; excluded ADPKD/lupus/ANCA) | Total eGFR slope: -3.3 vs -4.0, **diff +0.7 mL/min/1.73 m2/yr (P<0.001)**; acute rise +1.2. Kidney/CV composite: **HR 0.77 (0.60-0.99; P=0.04)**; kidney alone HR 0.78 (P=0.06); UACR -35.4% relative | K+ >5.5 in 18.8% vs 12.2%, >6.0 in 4.3% vs 2.3%, 1.5% vs 0.1% perm. disc., 0 fatal. Superior tolerability vs steroidal MRA (BARACK-D: >50% spironolactone stopped at 6 mo) |
+| **[[sources/Semaglutide-Chronic-Kidney-NEJM-2024\|FLOW]]** (Semaglutide 1.0 mg SC wk; 2024) | T2DM + high-risk CKD (68% very high KDIGO); n=3,533; eGFR 25-75 + UACR >100/>300 (median 3.4 yr; stopped early; 15.6% SGLT2i) | Major kidney composite: 18.7% vs 23.2%, **HR 0.76 (0.66-0.88; P=0.0003; NNT=20)**; kidney-specific HR 0.79; CV death HR 0.71. Total eGFR slope **+1.16 mL/min/yr (P<0.001)**; 3-pt MACE **HR 0.82 (0.68-0.98)**; all-cause death **HR 0.80 (0.67-0.95)**; UACR -32% vs placebo | Cr and cystatin C eGFR concordant (+3.30 vs +3.39 at wk 104), excluding muscle-loss confounding. Fewer SAEs (49.6% vs 53.8%); serious eye disorders 3.0% vs 1.7%. Baseline SGLT2i subgroup HR 1.07 (0.69-1.67, underpowered) |
+| **[[sources/Finerenone-Empagliflozin-Chronic-NEJM-2025\|CONFIDENCE]]** (Finerenone + Empagliflozin; 2025) | T2DM + CKD (eGFR 30-90, UACR 100-5,000, K+ <=4.8); n=800 efficacy / 798 safety; 3-arm 180-day RCT (+30d off-drug) | Day-180 UACR: **combo -52% (ratio 0.48)** vs finerenone -32% (ratio 0.68) vs empagliflozin -29% (ratio 0.71). **29% greater vs finerenone (P<0.001); 32% greater vs empagliflozin (P<0.001)**. Rebounded at day 210 | Investigator hyperkalemia numerically **lower in combo (9.3%) vs finerenone (11.4%)**; perm. K+ disc. 1/arm. >30% eGFR dip day 30: 6.3% vs 3.8% vs 1.1%; AKI 1.9% combo; SBP -7.4 mmHg day 30 (3 symp. hypotension combo only) |
 
-## Connections
-- Related to [[entities/Finerenone]] — third pillar of CKD pharmacotherapy
-- Related to [[concepts/SGLT2-Inhibitors-in-CKD]] — second pillar; complementary mechanism (hemodynamic vs anti-fibrotic)
-- Related to [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] — broader MRA evidence framework
-- Related to [[concepts/Cardiorenal-Syndrome]] — bidirectional HF-CKD interaction
-- Related to [[concepts/Aldosterone-Synthase-Inhibitors]] — alternative aldosterone pathway strategy
-- Related to [[entities/HFpEF]] — CKD is a common comorbidity in HFpEF
+### AHA/ACC 2026 CKM Economic Value Statements & Stage 4 CKD + HF
 
-## Sources
-- [[sources/Finerenone-FIND-CKD-NEJM-2026]]
-- [[sources/dapagliflozin-dapackd-nejm-2020]]
-- [[sources/empagliflozin-empakidney-nejm-2025]]
-- [[sources/finerenone-hfpef-fineartshf-nejm-2024]]
-- [[sources/5thMI-AHA-2026]]
-- [[sources/CVD-CKD-ESC-2026]]
+Beyond efficacy, [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC 2026 CKM]] issues US 2025-price Economic Value Statements for CKD (not intended for individual patient decisions) and specific guidance for **Stage 4 CKD + HF**:
+
+- **Stage 2-3 CKD:** RASi (1 B-R), SGLT2i (1 A / 2a B-R; **Cost-Effective, high certainty**), finerenone (1 A; **Not Cost-Effective, moderate certainty**), and GLP-1 RA at UACR >=100 mg/g (1 B-R; **Indeterminate**).
+- **Stage 4 CKD + HF:** **ARNI (or RASi)** at eGFR >=30 in HFrEF (1 A; **Cost-Effective, moderate certainty**); **SGLT2i** across any LVEF at eGFR >=20 (1 A; **Cost-Effective, moderate certainty** in HFrEF, **Indeterminate** in HFpEF); **finerenone** in T2DM, UACR >=30, eGFR >=25, LVEF >40% (2a B-R; **Indeterminate**); **novel oral K+ binders** in HFrEF eGFR >30 to enable RAASi (2b B-R; **Uncertain/Indeterminate**).
+- **Stage 4b (continuation):** Continue established kidney-protective therapies safely tolerated even when eGFR falls below initiation thresholds (2a B-R).
+
+### Lifestyle, Complications, Cardiovascular Procedures, and Dialysis
+
+- **Lifestyle and Nutrition (KDIGO 2024):** Moderate physical activity >=150 min/week (1D), tobacco abstinence, plant-based/Mediterranean diet over ultraprocessed foods, protein **0.8 g/kg/day** in adults with G3-G5 (2C; avoid >1.3 g/kg/d; higher in frail/sarcopenic older adults; supervised very low-protein 0.3-0.4 g/kg/d + ketoacid analogs up to 0.6 g/kg/d if motivated), and sodium **<2 g/day (<5 g NaCl/day)** (2C; except sodium-wasting nephropathy).
+- **Metabolic Complications:** Treat metabolic acidosis when **serum bicarbonate <18 mmol/L** (KDIGO 2024 shifted from <22; ESC 2026 oral sodium bicarbonate). Target K+ control above 5.5-5.7 mmol/L and avoid >=6.0 (limit bioavailable processed-food K+ rather than fruits/vegetables; loop diuretics, correct acidosis, K+ binders). Start ESA at Hb <9.0-10.0 g/dL and **never exceed 11.5 g/dL** (full correction raises stroke risk; ESC 2026 III A). Treat symptomatic gout (xanthine oxidase inhibitors; colchicine/steroids preferred over NSAIDs; KDIGO 1C) but **do not treat asymptomatic hyperuricemia** to slow CKD (2D).
+- **Lipids, CAD, and Contrast Safety:** Intensive statin/ezetimibe in non-dialysis CKD >=50 years (KDIGO 1A/1B; ESC 2026 I A "fire-and-forget"; SHARP -17% atherosclerotic events; uncertain on dialysis RR 0.94). In stable moderate/severe ischemic CAD, **initial conservative intensive medical therapy** is noninferior/safer (ISCHEMIA-CKD: invasive stroke HR 3.76, death/dialysis HR 1.48; ESC 2026 I B1; KDIGO 2D). **Never delay indicated contrast procedures** (ESC 2026 I C); pooled contrast-associated AKI across 37 RCTs (n=12,166) occurred in 9.5% with dialysis needed in only 1.1%. Use iso-/low-osmolar contrast-sparing protocols at eGFR <30 (I A), ACR group II/III gadolinium agents at eGFR <30 (KDIGO PP 4.4.2.1; ESC I B2), and avoid prophylactic hemodialysis (III B2).
+- **Decompensated HF, AF, and Dialysis:** In decompensated HF (ESC 2026), add early SGLT2i (eGFR >20, I B1) and IV acetazolamide 500 mg for 3 days (ADVOR, IIa B1); continue decongestion despite Cr rise up to 50% with good diuretic response (spot urine Na <70 mmol/L at 2 h triggers dose doubling). Durable MCS with unrecoverable eGFR <30 and no dual-organ option is not recommended (III C). In **AF**, risk is 2.4-fold at eGFR <30 (11.6% prevalence on dialysis); prefer DOAC over VKA at eGFR >=30 (14% fewer TE, 19% fewer bleeds; ESC I A, KDIGO 1C), factor Xa inhibitor at eGFR 15-29 (IIa B1), and **abandon conventional stroke/bleeding scores below eGFR 30** (III B/C). On **dialysis**, CV mortality is **5-10-fold higher**, vascular calcification affects ~85%, and sudden cardiac death causes **>40% of deaths** (bradyarrhythmias predominate).
+- **Multidisciplinary Care and Transition:** Screen uremic symptoms every visit and malnutrition twice yearly (G4-G5, age >65); plan KRT/transplant at eGFR <15-20 or 2-yr risk >40% (typical dialysis start eGFR 5-10); begin pediatric-to-adult transition at ages 11-14; offer comprehensive conservative management and advance care planning.
+
+*Supplementary multispecialty context:* The [[sources/DCRM-Multispecialty-Diabetes-Metabolism-2026|DCRM 3.0 (2026)]] consensus (supplementary tier; rating: medium) similarly advocates multi-pillar therapy (RASi, SGLT2i >=20, finerenone >=25, GLP-1 RA in T2DM), highlights UACR >=10 mg/g as a continuous ASCVD risk marker, targets >=30% albuminuria reduction, accepts expected initial dips (up to 30% RASi, 3-10% SGLT2i), and notes aldosterone synthase inhibitors remain investigational.
+
+## Contradictions & Open Questions
+
+- **Trial-eligibility vs biological thresholds and ESC 2026 self-contradictions:** Guideline eGFR/UACR cutoffs (20, 25, 30 mL/min/1.73 m2; UACR 10, 20, 30 mg/mmol) stem from trial inclusion criteria rather than biological boundaries. [[sources/CVD-CKD-ESC-2026|ESC 2026]] contradicts itself on two points: narrative text extends GLP-1 RAs to eGFR 25-89 + UACR >=10 mg/mmol while its table narrows the band; and key messages call starting SGLT2i below eGFR 20 "reasonable" while the formal table declines to recommend initiation <20.
+- **SGLT2i albuminuria discordance and legacy mechanism:** KDIGO 2024 (1A vs 2B), ESC 2026 (I A vs IIa B1), and CKM 2026 (1 A vs 2a B-R) assign weaker grades to non-diabetic low-albuminuria CKD even though [[sources/empagliflozin-empakidney-nejm-2025|EMPA-KIDNEY]] demonstrated consistent benefit across all UACR categories. The mechanism of the ~12-month post-trial legacy effect (nephron preservation vs hemodynamic reversal), optimal restart timing, and safety/efficacy of **initiating** SGLT2i below eGFR 20 remain unresolved.
+- **eGFR slope vs hard outcomes and CV power in FIND-CKD:** In [[sources/Finerenone-FIND-CKD-NEJM-2026|FIND-CKD]], the primary eGFR slope was significant (+0.7 mL/min/yr, P<0.001) and the combined kidney/CV composite was positive (HR 0.77, P=0.04), whereas the kidney-alone composite narrowly missed significance (HR 0.78, P=0.06) and the CV composite was underpowered (HR 0.60, 0.27-1.33). ADPKD, lupus nephritis, and ANCA vasculitis were excluded, and only 17% used baseline SGLT2i.
+- **Finerenone vs steroidal MRAs and HFpEF kidney paradox:** No head-to-head outcome RCT compares finerenone with spironolactone/eplerenone (only tolerability contrast with BARACK-D). While finerenone prevented kidney events in CKD trials (FIDELIO-DKD, FIGARO-DKD, FIND-CKD), the kidney composite was numerically worse in [[sources/finerenone-hfpef-fineartshf-nejm-2024|FINEARTS-HF]] (HR 1.33), suggesting nephroprotection depends on baseline CKD/albuminuria.
+- **Simultaneous vs stepwise multi-pillar therapy:** [[sources/Finerenone-Empagliflozin-Chronic-NEJM-2025|CONFIDENCE]] proves rapid 52% UACR reduction (surrogate endpoint) over 180 days, but event-driven RCTs proving additive hard kidney/CV outcomes of triple or quadruple regimens (RASi + SGLT2i + finerenone + GLP-1 RA) remain lacking. Real-world hyperkalemia rates without trial-protocol K+ monitoring may also exceed published rates.
+- **Economic value tension and population gaps:** AHA/ACC 2026 CKM classifies finerenone (Stage 2-3 CKD) as Not Cost-Effective and GLP-1 RAs as Indeterminate at 2025 US prices despite strong clinical recommendations. Dedicated RCTs in G4-G5/dialysis, kidney transplant recipients, non-diabetic GLP-1 RA use, transgender/gender-diverse eGFR accuracy, and population-wide vs targeted screening remain open priorities.
+
+## Related Topics & Sources
+
+### Related Pages
+- [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Cardiovascular-Kidney-Metabolic (CKM) Syndrome]] - Unified Stage 0-4 hub integrating CKD, T2DM, obesity, and CVD
+- [[entities/Type-2-Diabetes|Type 2 Diabetes]] - Leading single cause of CKD and shared four-pillar therapy
+- [[entities/Finerenone|Finerenone]] - Nonsteroidal MRA spanning FIDELITY, FIND-CKD, CONFIDENCE, and FINEARTS-HF
+- [[concepts/Cardiorenal-Syndrome|Cardiorenal Syndrome]] - Bidirectional acute and chronic heart-kidney syndromes
+- [[concepts/GLP-1-Receptor-Agonists|GLP-1 Receptor Agonists]] - FLOW kidney protection and metabolic-cardiorenal synergy
+- [[concepts/Aldosterone-Synthase-Inhibitors|Aldosterone Synthase Inhibitors]] - Investigational aldosterone-pathway therapy
+- [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI|Mineralocorticoid Receptor Antagonists Post-MI]] - Broader MRA evidence context
+- [[concepts/Diuretic-Resistance|Diuretic Resistance]] - Natriuresis, SGLT2i, and acetazolamide in decompensated HF + CKD
+- [[concepts/NOAC-AF-Management|NOAC AF Management]] - GFR-adjusted anticoagulation in CKD G1-G5
+- [[concepts/Potassium-and-Ventricular-Arrhythmias|Potassium and Ventricular Arrhythmias]] - Hyperkalemia/hypokalemia risk and management
+- [[entities/Heart-Failure|Heart Failure]], [[entities/HFrEF|HFrEF]], and [[entities/HFpEF|HFpEF]] - CKD overlap across LVEF phenotypes
+- [[entities/Hypertension|Hypertension]] - Leading modifiable driver of CKD progression
+- [[entities/Acute-Coronary-Syndrome|Acute Coronary Syndrome]] - Troponin interpretation and EMPACT-MI post-MI boundary
+
+### Key Sources
+- [[sources/Executive-Summary-KDIGO-KidneyInt-2024|KDIGO 2024 CKD Guideline Executive Summary]]
+- [[sources/CVD-CKD-ESC-2026|2026 ESC/ERA Guidelines for CVD and CKD]]
+- [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|2026 AHA/ACC/ADA/ASN CKM Syndrome Guideline]]
+- [[sources/Cardiovascular-Disease-Diabetes-EHJ-2023|2023 ESC Guidelines for CVD in Diabetes]]
+- [[sources/dapagliflozin-dapackd-nejm-2020|DAPA-CKD Trial (NEJM 2020)]]
+- [[sources/empagliflozin-empakidney-nejm-2025|EMPA-KIDNEY Active & Post-Trial Legacy (NEJM 2025)]]
+- [[sources/empagliflozin-empactmi-nejm-2024|EMPACT-MI Trial (NEJM 2024)]]
+- [[sources/empagliflozin-hfref-nejm-2020|EMPEROR-Reduced Trial (NEJM 2020)]]
+- [[sources/dapagliflozin-hfref-nejm-2019|DAPA-HF Trial (NEJM 2019)]]
+- [[sources/empagliflozin-hfpef-nejm-2021|EMPEROR-Preserved Trial (NEJM 2021)]]
+- [[sources/dapagliflozin-deliver-nejm-2022|DELIVER Trial (NEJM 2022)]]
+- [[sources/Semaglutide-Chronic-Kidney-NEJM-2024|FLOW Trial (NEJM 2024)]]
+- [[sources/Finerenone-Empagliflozin-Chronic-NEJM-2025|CONFIDENCE Trial (NEJM 2025)]]
+- [[sources/Cardiovascular-Kidney-Finerenone-EHJ-2022|FIDELITY Pooled Analysis (EHJ 2022)]]
+- [[sources/Finerenone-FIND-CKD-NEJM-2026|FIND-CKD Trial (NEJM 2026)]]
+- [[sources/finerenone-hfpef-fineartshf-nejm-2024|FINEARTS-HF Trial (NEJM 2024)]]
+- [[sources/AKI-HF-AHA-2024|AHA 2024 Acute Kidney Injury in Heart Failure]]
+- [[sources/periop-aha-2024|AHA/ACC 2024 Perioperative Management Guideline]]
+- [[sources/5thMI-AHA-2026|5th Universal Definition of MI (AHA 2026)]]
+- [[sources/HF-update-ESC-2023|ESC 2023 Focused Update on Heart Failure]]
+- [[sources/DCRM-Multispecialty-Diabetes-Metabolism-2026|DCRM 3.0 Multispecialty Consensus (2026, supplementary)]]

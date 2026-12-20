@@ -150,7 +150,7 @@ Chronic kidney disease; cardiovascular disease; blood pressure; lipids; heart fa
 
 ## Key Entities Mentioned
 
-- [[concepts/Chronic-Kidney-Disease]] · [[concepts/Cardiorenal-Syndrome]] · [[concepts/SGLT2-Inhibitors-in-CKD]]
+- [[concepts/Chronic-Kidney-Disease]] · [[concepts/Cardiorenal-Syndrome]] · [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]]
 - [[entities/Finerenone]] · [[concepts/GLP-1-Receptor-Agonists]]
 - [[entities/Heart-Failure]] · [[entities/HFrEF]] · [[entities/HFpEF]]
 - [[entities/Acute-Coronary-Syndrome]] · [[entities/Chronic-Coronary-Disease]]

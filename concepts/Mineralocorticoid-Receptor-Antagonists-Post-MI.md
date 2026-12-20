@@ -85,7 +85,7 @@ Mineralocorticoid receptor antagonists (MRAs) — including the steroidal agents
 - Related to [[entities/Finerenone]] — nonsteroidal MRA with distinct profile; FIND-CKD extends CKD nephroprotection to non-diabetic population; potential future AMI candidate
 - Related to [[concepts/Chronic-Kidney-Disease]] — FIND-CKD (NEJM 2026) establishes finerenone as third pillar of CKD pharmacotherapy alongside RASi and SGLT2i
 - Related to [[concepts/Beta-Blocker-Post-MI]] — parallel era-defining trials challenging historic post-MI pharmacotherapy assumptions
-- Related to [[concepts/SGLT2-Inhibitors-in-CKD]] — EMPACT-MI as parallel null result in same post-MI prevention space
+- Related to [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — EMPACT-MI as parallel null result in same post-MI prevention space
 - Related to [[concepts/Potassium-and-Ventricular-Arrhythmias]] — POTCAST demonstrates K 4.5–5.0 target reduces VA; MRA subgroup effect suggests K-mediated mechanism may partly explain RALES/EPHESUS benefit
 
 ## Sources

@@ -119,7 +119,7 @@ ACC scientific statement, acute myocardial infarction, acute coronary syndromes,
 - [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]]: early MRA in LVEF ≤40% + HF/DM vs CLEAR SYNERGY null in unselected AMI
 - [[concepts/Colchicine-in-Cardiovascular-Disease]]: CLEAR SYNERGY null result reversing early post-MI recommendation
 - [[concepts/GLP-1-Receptor-Agonists]]: CV risk reduction in T2DM (SOUL) and obesity + CVD (SELECT)
-- [[concepts/SGLT2-Inhibitors-in-CKD]]: cardiometabolic and HF hospitalization effects post-MI (EMPACT-MI, DAPA-MI)
+- [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]]: cardiometabolic and HF hospitalization effects post-MI (EMPACT-MI, DAPA-MI)
 - [[concepts/MINOCA]]: sex-specific presentations and smoking cessation benefit
 - [[concepts/Coronary-Microvascular-Dysfunction]]: non-plaque-rupture MI mechanisms in women
 - [[concepts/Coronary-Vasospasm]]: sex- and pregnancy-related non-atherosclerotic MI

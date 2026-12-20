@@ -89,7 +89,7 @@ Glucagon-like peptide-1 (GLP-1) receptor agonists are a class of incretin-based 
 - Related to [[entities/MASLD]] — MASH histologic improvement with semaglutide and tirzepatide
 - Related to [[entities/Peripheral-Artery-Disease]] — SOUL: major adverse limb events HR 0.71
 - Related to [[concepts/Cardiorenal-Syndrome]] — GLP-1 RA nephroprotective evidence
-- Related to [[concepts/SGLT2-Inhibitors-in-CKD]] — parallel cardio-renal drug class; complementary mechanisms
+- Related to [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — parallel cardio-renal drug class; complementary mechanisms
 
 ## Sources
 - [[sources/oral-semaglutide-soul-nejm-2025]]

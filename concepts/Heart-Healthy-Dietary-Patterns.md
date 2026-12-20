@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Heart-Healthy Dietary Patterns"
 tags: [cardiovascular-prevention, dietary-control, nutrition-guidelines, ultraprocessed-foods, primary-prevention]
-last_updated: 2026-05-28
+last_updated: 2026-12-20
 aliases: ["Mediterranean Diet", "DASH Diet", "Cardiac Diet"]
 summary: "Heart-healthy dietary patterns are overall patterns of food and beverage intake associated with reduced cardiovascular disease morbidity and mortality."
 ---
@@ -105,6 +105,7 @@ Heart-healthy dietary patterns are overall patterns of food and beverage intake 
 - Meta-analysis (7 RCTs): vegetarian diet → SBP −4.8 mmHg, DBP −2.2 mmHg vs omnivorous; weight loss −2.88 kg (11 RCTs) [[sources/diet-mets-nutrients-2020]] (high)
 - 28% reduction in coronary heart disease risk (vegetarian diet); 38% lower CVD (MedDiet), 20% lower CVD (DASH) in systematic reviews [[sources/diet-mets-nutrients-2020]] (high)
 - "Plant-based" does not equal "healthy" — refined grains, pastries, and SSBs are plant-derived but harmful [[sources/diet-mets-nutrients-2020]] (high)
+- In a pooled prospective analysis of NHS, NHSII, and HPFS (n=203,275; 26,209 CVD cases, 21,006 T2D cases, 55,493 deaths), higher healthful plant-based diet index (hPDI) scores were similarly associated with lower CVD (HR 0.91 per 10 units for both UPF-hPDI [95% CI 0.89-0.93] and non-UPF-hPDI [0.88-0.93]), T2D, and mortality risk (Q5 vs Q1 range 0.84-0.93) regardless of Nova ultra-processed content, whereas unhealthful plant-based indices (uPDI) predicted higher CVD and T2D risk regardless of processing level. Because this is an observational cohort study of predominantly White US health professionals using FFQs not designed for Nova classification, residual confounding and processing misclassification remain important caveats. ([[sources/Plant-Diets-Different-EHJ-2026]], rating: low)
 
 #### Low-Carbohydrate and Ketogenic Diets
 - Low-CH: <50% kcal from CH; ketogenic: <10% CH (~30–50 g/d) with high fat (30–70% kcal)
@@ -119,6 +120,10 @@ Heart-healthy dietary patterns are overall patterns of food and beverage intake 
 - 18% lower all-cause mortality in obese adults with weight-loss interventions (34 RCTs) [[sources/diet-mets-nutrients-2020]] (high)
 - Conflicting results for MetS specifically; DIETFITS trial: equal weight loss with low-fat and low-CH — no difference between groups [[sources/diet-mets-nutrients-2020]] (high)
 - Short-term BP and lipid benefits inferior to MedDiet and DASH in long-term comparisons [[sources/diet-mets-nutrients-2020]] (high)
+
+#### High-Protein, Intermittent Fasting, and Implementation Notes
+- In metabolic syndrome reviews, high-protein diets consistently reduce triglycerides (with hypocaloric high-protein achieving greater short-term weight loss [-7.0 vs -5.1 kg, n=118] without between-group MetS-criteria differences, while OmniHeart showed unsaturated fat rather than protein improves insulin sensitivity), and substituting plant protein for red meat lowers total cholesterol and LDL-C across 36 RCTs [[sources/diet-mets-nutrients-2020]] (high).
+- Intermittent fasting can improve weight, insulin resistance, dyslipidemia, and BP but requires supervised clinical guidance; overall dietary quality and long-term adherence (conditioned by baseline metabolic state) outweigh isolated macronutrient targets, as supported by 1-year low-CH trial data (Bazzano: -3.5 kg and improved TG/HDL-C ratio vs low-fat without energy restriction) [[sources/diet-mets-nutrients-2020]] (high).
 
 ---
 
@@ -135,7 +140,7 @@ Heart-healthy dietary patterns are overall patterns of food and beverage intake 
 - **Alcohol — Mendelian randomisation vs. observational discordance**: Prior J-shaped or U-shaped protective association in observational studies not confirmed by Mendelian randomisation; discrepancy likely reflects residual confounding. Current guidance: no initiation. [[sources/diet-aha-2026]] (very high)
 
 ## Connections
-- Related to [[concepts/Metabolic-Syndrome]] — comparative dietary pattern evidence for MetS prevention and treatment
+- Related to [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Metabolic Syndrome / CKM]] — comparative dietary pattern evidence for MetS prevention and treatment
 - Related to [[concepts/Hypertension-HMOD]] — sodium, potassium, DASH and MedDiet BP evidence; first-line non-pharmacological management
 - Related to [[concepts/Blood-Pressure-Target-T2DM]] — dietary BP management in T2DM; DASH and MedDiet as adjunctive strategies
 - Related to [[concepts/Dyslipidemia]] — fat quality and LDL-C reduction; plant protein substitution for red meat
@@ -150,3 +155,4 @@ Heart-healthy dietary patterns are overall patterns of food and beverage intake 
 - [[sources/diet-mets-nutrients-2020]]
 - [[sources/dash-meddiet-cn-2023]]
 - [[sources/alt-medicine-hf-aha-2023]]
+- [[sources/Plant-Diets-Different-EHJ-2026]]

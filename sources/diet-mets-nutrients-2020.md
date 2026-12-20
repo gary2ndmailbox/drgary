@@ -113,7 +113,7 @@ Metabolic syndrome; dietary pattern; Mediterranean diet; plant-based diet; DASH 
 - Industry funding not consistently reported across primary studies included
 
 ## Key Concepts Mentioned
-- [[concepts/Metabolic-Syndrome]] — central subject; definition, epidemiology, dietary strategies
+- [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Metabolic Syndrome / CKM]] — central subject; definition, epidemiology, dietary strategies
 - [[concepts/Heart-Healthy-Dietary-Patterns]] — DASH, Mediterranean, plant-based, low-fat, high-protein, Nordic patterns vs MetS
 - [[concepts/Blood-Pressure-Target-T2DM]] — DASH and MedDiet BP effects; T2DM management context
 

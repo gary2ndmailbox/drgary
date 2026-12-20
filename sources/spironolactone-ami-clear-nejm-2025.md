@@ -106,7 +106,7 @@ Spironolactone, mineralocorticoid receptor antagonist, aldosterone antagonism, a
 ## Key Concepts Mentioned
 - [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] — spironolactone 25 mg daily in unselected AMI; ITT negative; on-treatment trends
 - [[concepts/Beta-Blocker-Post-MI]] — parallel post-MI pharmacotherapy question; same era of challenging older assumptions
-- [[concepts/SGLT2-Inhibitors-in-CKD]] — EMPACT-MI as parallel null result for empagliflozin post-MI
+- [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — EMPACT-MI as parallel null result for empagliflozin post-MI
 - [[concepts/Colchicine-in-Cardiovascular-Disease]] — CLEAR colchicine arm (published separately); anti-inflammatory approach also neutral
 
 ## Key Entities Mentioned

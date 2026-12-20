@@ -96,7 +96,7 @@ Adjusted mean blood pressure changes from baseline to day 90 were negligible and
 - [[entities/HFpEF]] — consistent 90-day clinical benefit in hospitalized patients with LVEF >40%
 - [[concepts/Diuretic-Resistance]] — enhanced diuretic response (weight loss per 40 mg IV furosemide) at days 15 and 30
 - [[concepts/Cardiorenal-Syndrome]] — lower acute renal failure rate (7.7% vs 12.1%) and inclusion down to eGFR 20 mL/min/1.73 m²
-- [[concepts/SGLT2-Inhibitors-in-CKD]] — renal safety and acute-phase tolerability across baseline kidney function
+- [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — renal safety and acute-phase tolerability across baseline kidney function
 
 ## Key Entities Mentioned
 - [[entities/Heart-Failure]] — acute de novo and decompensated chronic heart failure across all LVEF strata

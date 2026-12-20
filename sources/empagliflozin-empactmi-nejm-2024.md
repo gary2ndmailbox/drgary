@@ -84,7 +84,7 @@ Empagliflozin; SGLT2 inhibitor; acute myocardial infarction; heart failure preve
 - Open-label SGLT2i initiation in 6.7% during trial period (slightly higher in placebo arm 7.2% vs 6.2%) may have diluted the difference
 
 ## Key Concepts Mentioned
-- [[concepts/SGLT2-Inhibitors-in-CKD]] — boundary condition: SGLT2i do not benefit primary de novo HF prevention post-MI despite proven benefit in established HF
+- [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — boundary condition: SGLT2i do not benefit primary de novo HF prevention post-MI despite proven benefit in established HF
 - [[concepts/Cardiorenal-Syndrome]] — post-MI renal function preserved with empagliflozin (no excess AKI)
 
 ## Key Entities Mentioned

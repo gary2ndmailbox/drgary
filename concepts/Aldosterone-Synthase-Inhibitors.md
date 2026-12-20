@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Aldosterone Synthase Inhibitors"
 tags: [aldosterone-synthase-inhibitor, resistant-hypertension, hypertension, mineralocorticoid, renin-angiotensin-aldosterone-system]
-last_updated: 2026-11-26
+last_updated: 2026-12-20
 ---
 
 # Aldosterone Synthase Inhibitors
@@ -58,6 +58,7 @@ Aldosterone synthase inhibitors (ASIs) are a class of agents that directly block
 - **Baxdrostat produced the largest 24-hour SBP reduction of any agent in the network** — **−15.81 mmHg** vs placebo (95% CI −21.79 to −9.82; high CINeMA certainty; SUCRA 98.3%), ahead of spironolactone (−10.43) and darusentan (−7.97). On office SBP it reduced pressure by −8.15 mmHg (high certainty) but ranked behind spironolactone (−11.36) and numerically behind amiloride (−10.22, low certainty). ([[sources/Resistant-HT-JAHA-2026]], rating: high)
 - **Lorundrostat was the only agent with significantly fewer adverse events than placebo** (OR 0.53, 95% CI 0.34–0.82) in the same network; baxdrostat showed no significant difference. Neither carries the antiandrogenic effects of steroidal MRAs. ([[sources/Resistant-HT-JAHA-2026]], rating: high)
 - **By mechanism, ASIs ranked second to MRAs** for both office and 24-hour SBP, ahead of β-blockers and endothelin receptor antagonists — consistent with the class being an add-on rather than a replacement for spironolactone. All of these are indirect estimates; no trial has compared an ASI with an MRA head-to-head. ([[sources/Resistant-HT-JAHA-2026]], rating: high)
+- A smaller Bayesian NMA restricted to resistant hypertension definitions (15 RCTs, ~3,867 participants; lorundrostat excluded due to mixed-population data) similarly showed baxdrostat 2 mg reduced 24-hour ambulatory SBP (−14.0 mmHg, 95% CrI −24.3 to −4.0; SUCRA 0.868) and office DBP (−5.1 mmHg, −9.3 to −0.9), while spironolactone remained the only agent significantly lowering office SBP (−14.2 mmHg, −23.6 to −5.2). These findings remain strictly hypothesis-generating given star-shaped placebo-centered networks without closed loops, clinical heterogeneity across 2025 AHA and 2023 ESH definitions, wide credible intervals, and low-to-moderate GRADE certainty. ([[sources/Comparative-Efficacy-Pharmacological-EurJ-2026]], rating: low)
 
 ### Comparison: ASIs vs MRAs
 
@@ -94,3 +95,4 @@ Aldosterone synthase inhibitors (ASIs) are a class of agents that directly block
 - [[sources/baxdrostat-baxhtn-nejm-2025]]
 - [[sources/lorundrostat-advancehtn-nejm-2025]]
 - [[sources/Resistant-HT-JAHA-2026]]
+- [[sources/Comparative-Efficacy-Pharmacological-EurJ-2026]]

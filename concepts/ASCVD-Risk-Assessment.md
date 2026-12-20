@@ -1,187 +1,214 @@
 ---
 dg-publish: true
 title: "ASCVD Risk Assessment"
-tags: [ASCVD, primary-prevention, risk-stratification, dyslipidemia, guidelines]
-last_updated: 2026-12-19
-aliases: ["PREVENT Score", "SCORE2", "ASCVD Risk"]
-summary: "ASCVD (atherosclerotic cardiovascular disease) risk assessment quantifies an individual's probability of experiencing a hard ASCVD event (fatal/nonfatal stroke, nonfatal MI, or CHD death)."
+tags: [ASCVD, primary-prevention, risk-stratification, dyslipidemia, guidelines, imace, prevent, score2-ap, china-par, ckm-syndrome]
+last_updated: 2026-12-20
+aliases: ["PREVENT Score", "SCORE2", "SCORE2 Asia-Pacific", "China-PAR", "IMACE 2026", "ASCVD Risk"]
+summary: "Multivariable cardiovascular risk prediction for primary prevention across ACC/AHA 2026 (PREVENT/CKM), IMACE 2026 (Hong Kong; SCORE2 Asia-Pacific and China-PAR), ESC 2023/2025 (SCORE2/SCORE2-OP/SCORE2-Diabetes), and ADA 2027, including East Asian validation, subclinical imaging, and Lp(a)/ApoB guidance."
 ---
 
 # ASCVD Risk Assessment
 
-## Definition
-ASCVD (atherosclerotic cardiovascular disease) risk assessment quantifies an individual's probability of experiencing a hard ASCVD event (fatal/nonfatal stroke, nonfatal MI, or CHD death). Accurate risk estimation is the cornerstone of shared decision-making for lipid-lowering therapy in primary prevention. The 2026 ACC/AHA guideline mandates adoption of the AHA PREVENT-ASCVD equations, replacing the older Pooled Cohort Equations (PCE) that substantially overestimated risk.
+## Introduction
 
-## Key Concepts
+Atherosclerotic cardiovascular disease (ASCVD) risk assessment quantifies an individual's absolute probability of experiencing a first major cardiovascular event (typically nonfatal myocardial infarction, coronary heart disease death, or fatal and nonfatal stroke, with newer suites also predicting heart failure and total cardiovascular disease). Accurate risk estimation anchors shared decision-making for lipid-lowering, antihypertensive, and cardiometabolic pharmacotherapy in primary prevention and underpins modern [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Cardiovascular-Kidney-Metabolic (CKM) syndrome]] staging.
 
-### PREVENT-ASCVD Equations — Overview
-#### Calculator (<https://cardiologywiki-pwa.pages.dev/#/calc>)
+Contemporary international practice is shaped by three equal flagship guideline frameworks alongside diabetes-specific standards:
+- **IMACE 2026 (Hong Kong):** The Institute for Medical Advancement and Clinical Excellence territory-wide guideline prioritizes local validation, designating **SCORE2 Asia-Pacific** as the preferred primary-prevention model for adults aged 40 to 69 years without diabetes and **China-PAR** as a conditional alternative for ethnic Chinese adults aged 40 to 79 years with or without diabetes ([[sources/Risk-Assessment-IMACE-2026]]).
+- **ACC/AHA 2026 (United States):** The 2026 Primary Prevention, Dyslipidemia, and multisociety CKM guidelines replace the Pooled Cohort Equations (PCE) with the **PREVENT** equation suite (10-year and 30-year ASCVD, HF, and total CVD risk) paired with the Calculate-Personalize-Reclassify (C-P-R) workflow ([[sources/lipid-aha-2026]], [[sources/2026-ACC-AHA-Circ-2026]], [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026]], [[sources/Use-Predicted-Risk-Circ-2026]]).
+- **ESC 2023/2025 (Europe):** The European Society of Cardiology uses **SCORE2** (<70 years), **SCORE2-OP** (>=70 years), **SCORE2-Diabetes** (type 2 diabetes without ASCVD or severe target-organ damage), and the **SCORE2 Asia-Pacific** recalibration ([[sources/lipid-esc-2025]], [[sources/Cardiovascular-Disease-Diabetes-EHJ-2023]], [[sources/Risk-Prediction-Cardiovascular-EHJ-2025]]).
+- **ADA 2027 (Diabetes Standards):** Endorsed by ACC, Section 10 aligns diabetes primary prevention directly with PREVENT-ASCVD and PREVENT-HF while maintaining unconditional risk-factor-based triggers ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027]]).
 
-- Derived in ~3.3 million contemporary US adults; validated in separate ~3.3 million — far larger and more contemporary than PCE (~25,000 subjects, older cohorts) [[sources/lipid-aha-2026]] (very high)
-- Age range: 30–79 years
-- Variables (base model): age, sex, systolic BP, total cholesterol, HDL-C, diabetes, tobacco use, BMI, eGFR, statin use, antihypertensive medication use
-- Optional enhanced inputs: HbA1c (glycaemic status), urine albumin-to-creatinine ratio (proteinuria/CKD), zip code (social deprivation index)
-- **Race/ethnicity is NOT included** — did not add predictive value in derivation
-- Outputs: 10-year and 30-year estimates for hard ASCVD, heart failure, and total CVD
-- Risk estimates are **40–50% lower** than PCE for the same risk profile; PCE was substantially over-calibrated
-- **Cross-guideline PREVENT suite (2026 ACC/AHA Primary Prevention Guideline):** Use PREVENT-ASCVD for lipid-lowering decisions (COR 1, B-NR), PREVENT-CVD for stage 1 hypertension initiation (>=7.5% triggers prompt pharmacotherapy) and SGLT2i/GLP-1RA initiation in type 2 diabetes (>=7.5%; CKM stage 3 at >=20%), and PREVENT-HF (>=5%) to prompt subclinical heart failure evaluation ([[sources/2026-ACC-AHA-Circ-2026]], rating: very high).
-- **Guardrail against under-treatment (COR 3: Harm, B-NR):** A low PREVENT-ASCVD or PREVENT-CVD estimate must not be used to delay or avoid aggressive lifestyle optimization or pharmacotherapy in adults with CAC, persistent severe atherogenic lipid elevations (LDL-C >=190 mg/dL, non-HDL-C >220 mg/dL, ApoB >140 mg/dL), or >=stage 1 hypertension ([[sources/2026-ACC-AHA-Circ-2026]]).
+Clinical calculator access: [CardiologyWiki Risk Calculator](https://cardiologywiki-pwa.pages.dev/#/calc), [IMACE SCORE2 Asia-Pacific Calculator](https://www.imace.org.hk/score2ap) (independent non-commercial implementation), [China-PAR Official Calculator](https://www.cvdrisk.com.cn/ASCVD/Eval) (Simplified Chinese), [U-Prevent](https://www.U-Prevent.com) (SCORE2 family), and the [SCORE2 Asia-Pacific R Shiny Research Tool](https://hagemanshj.shinyapps.io/SCORE2ASIAPACIFIC/).
 
-### Risk Categories (PREVENT vs PCE Crosswalk)
-| Risk Group | PREVENT-ASCVD (New) | PCE (Old) |
-|---|---|---|
-| Low | <3% | <5% |
-| Borderline | 3% to <5% | 5% to <7.5% |
-| Intermediate | 5% to <10% | 7.5% to <20% |
-| High | ≥10% | ≥20% |
+## Guideline Recommendations Summary
 
-- These thresholds were re-examined empirically: net benefit for moderate-intensity statin emerges at ~3% 10-year event rate; net benefit for high-intensity statin at ~7% (Figure 4 in guideline) [[sources/lipid-aha-2026]] (very high)
-- Number needed to treat to prevent 1 ASCVD event = number needed to cause 1 new case of diabetes at 3% 10-year risk for moderate-intensity statin
+| Domain | Major Clinical Stance | Consensus Grade | Key Differences |
+|---|---|---|---|
+| Preferred General Risk Tool | Use a contemporary, regionally validated multivariable equation rather than uncalibrated legacy scores. | **IMACE 2026:** Strong FOR (R1: locally validated tool; R2: SCORE2-AP); Conditional FOR (R3: China-PAR). **ACC/AHA 2026:** COR 1, B-NR (PREVENT 10-y); COR 2a, B-NR (30-y). **ESC 2025:** Class I, B (SCORE2/SCORE2-OP). | **IMACE 2026** mandates SCORE2-AP (40-69 y, no DM) and allows China-PAR (40-79 y, with or without DM), noting PREVENT lacks local HK validation. **ACC/AHA 2026** replaces PCE with race-free PREVENT (30-79 y). **ESC 2025** uses region-calibrated SCORE2/SCORE2-OP (40-89 y). **ADA 2027** adopts PREVENT-ASCVD and PREVENT-HF in diabetes. |
+| Risk Categories and Treatment Triggers | Match treatment intensity to absolute predicted risk while protecting high-risk phenotypes from under-treatment. | **ACC/AHA 2026:** COR 1, B-NR (PREVENT-ASCVD); COR 3: Harm, B-NR (do not defer therapy in LDL-C >=190 mg/dL, CAC, or stage >=1 HTN). **ACC/AHA CKM 2026:** COR 1, A (T2D + PREVENT-CVD >=7.5%). **ESC 2025:** Class I/IIa. | **ACC/AHA 2026** sets PREVENT-ASCVD at <3% low, 3% to <5% borderline, 5% to <10% intermediate, >=10% high; total PREVENT-CVD >=7.5% triggers stage 1 HTN drugs and T2D SGLT2i/GLP-1RA, and >=20% defines CKM stage 3. **ESC 2025** sets <2% low, 2% to <10% moderate, 10% to <20% high, >=20% very high. **IMACE 2026** focuses on tool selection and leaves local treatment thresholds to downstream management guidelines. |
+| Diabetes-Specific Risk Prediction | Do not apply non-diabetes-specific calculators to patients with diabetes mellitus; use diabetes-eligible models or direct organ-damage staging. | **IMACE 2026:** R2 excludes DM; R3 allows China-PAR with DM. **ESC 2023:** Class I, A (severe TOD screen); Class I, B (SCORE2-Diabetes). **ADA 2027:** Grade A (statin age 40-75 y regardless of score). | **SCORE2-AP** explicitly excludes diabetes. **IMACE 2026** allows China-PAR (with DM) and references the HK Diabetes Registry stroke equation. **ESC 2023** mandates SCORE2-Diabetes (age, HbA1c, eGFR, age at diagnosis) with <5%, 5% to <10%, 10% to <20%, and >=20% cutoffs. **ADA 2027** recommends moderate statin in all DM ages 40-75 y (high-intensity if PREVENT >=10% or extra risk factors). |
+| Special Subgroups (Younger, Older, CKD, FH) | Standard 10-year scores are invalid in FH and require caution in adults <40 y, >=70-80 y, and advanced CKD. | **IMACE 2026:** Outside validated scope (<40 y, >=80 y, CKD, FH). **ACC/AHA 2026:** COR 3: Harm (no PREVENT in HeFH). **ESC 2026 CKD:** Class I, B (SCORE2/OP CKD Add-On; SMART2 in ASCVD). **ADA 2027:** Grade B/C (>75 y statin). | **IMACE 2026** highlights absence of local validation for <40 y, >=80 y, CKD, and FH; defers to clinical judgment and condition-specific guidance. **ACC/AHA 2026** uses 30-y PREVENT in ages 30-59 y (2a, B-NR) and includes eGFR/uACR directly in PREVENT. **ESC 2026** applies SCORE2-OP up to age 89 y and adds CKD-specific extensions (excluding kidney failure). |
+| Subclinical Imaging and Pre-HF Biomarkers | Selective testing refines borderline or intermediate primary-prevention decisions when pharmacotherapy is uncertain. | **ACC/AHA 2026 & CKM:** COR 1, A (CAC in uncertain 3% to <10%); COR 2a, B-NR (CAC & pre-HF BNP/NT-proBNP/hs-cTn). **ESC 2025:** Class IIa, B (CAC modifier). **ADA 2027:** Grade B (10.40, biomarkers if PREVENT-HF >=5%); Grade E (10.37/10.38, CAC). | **ACC/AHA 2026 & CKM** and **ADA 2027** actively integrate CAC (5% to <10% or select 3% to <5%; intensify if >100 AU; CAC = 0 never defers statin in DM) and pre-HF biomarkers (PREVENT-HF >=5%). **ESC 2025** adopts CAC as a moderate-risk modifier (IIa, B). **IMACE 2026** places CAC, CCTA, carotid ultrasound, ABI, hsCRP, NT-proBNP, uACR, and PRS outside its guideline scope. |
+| Lipoprotein(a) and ApoB Testing | Evaluate whether advanced lipid biomarkers add clinically actionable reclassification beyond standard lipid panels. | **IMACE 2026:** R4 Insufficient evidence (More research needed) for routine Lp(a) and ApoB. **ACC/AHA 2026:** Universal once-lifetime Lp(a); conditional ApoB. **ESC/EAS 2025:** Universal once-lifetime Lp(a). **ADA 2027:** Grade B (10.18 Lp(a) once; 10.17 ApoB on LLT). | **Sharp East-West divergence:** Western guidelines (**ACC/AHA 2026**, **ESC/EAS 2025**, **ADA 2027**) recommend universal once-lifetime Lp(a) (>=125 nmol/L / >=50 mg/dL) as a risk enhancer. **IMACE 2026 (R4)** declines routine primary-prevention Lp(a) or ApoB testing locally because categorical NRI is null across cohorts, no positive Lp(a)-lowering CVOT exists, and targeted Lp(a) drugs remain restricted in HK public care. |
+| Evidence-Grading Framework | Transparently grade evidence quality and recommendation strength. | Society-specific systems (not directly interchangeable). | **IMACE 2026** uses **SIGN 50 (2025 edition)** with Considered Judgement Forms and no per-recommendation CoE badge beside R1-R4 (unlike sibling [[sources/IMACE-CPG002-2026\|IMACE CPG-002 Elective PCI]], which uses **GRADE**). **ACC/AHA** uses COR 1-3 / LOE A-C. **ESC** uses Class I-III / LOE A-C. **ADA 2027** uses Grades A, B, C, and E. |
 
-### CPR Framework — Practical Risk Assessment
-A structured three-step approach for primary prevention decision-making [[sources/lipid-aha-2026]] (very high):
+## Major Risk Prediction Models & Regional Calibration
 
-1. **C — Calculate** 10-year (and if appropriate, 30-year) ASCVD risk using PREVENT-ASCVD equations
-2. **P — Personalize** estimated risk by considering risk enhancers not captured in PREVENT (see below)
-3. **R — Reclassify** with selective use of CAC scoring (and Reassess treatment recommendations)
+### Side-by-Side Comparison of Major Primary-Prevention Calculators
 
-### Risk Enhancers (Personalise Step)
-Factors that increase risk beyond PREVENT estimate, organized into four domains in the 2026 ACC/AHA Primary Prevention and Dyslipidemia guidelines ([[sources/lipid-aha-2026]], rating: very high; [[sources/2026-ACC-AHA-Circ-2026]], rating: very high). Risk enhancers carry **COR 2a (B-NR)** at borderline (3% to <5%) 10-year PREVENT-ASCVD risk to guide lifestyle, pharmacotherapy, surveillance, or CAC testing, and **COR 2b (B-NR)** in adults aged <30 years or at low (<3%) 10-year risk for longer-term prevention planning; their absence never justifies lowering calculated risk or deferring indicated therapy ([[sources/2026-ACC-AHA-Circ-2026]]).
-- **High-risk ancestry and genetics:** Family history of premature ASCVD in a parent or sibling (men <55 y, women <65 y; HR 1.5-2.5; routine assessment COR 1 in adults and children >=2 y; triggers Lp(a) testing and metabolic/lifestyle surveillance at least every 3 y, COR 1 B-NR) and higher-risk ancestry (South Asian [2-fold higher ASCVD], Filipino).
-- **Autoimmune, chronic inflammatory, and infectious conditions:** Systemic lupus erythematosus, rheumatoid arthritis (+50% to 100% risk; note active-disease lipid paradox), advanced psoriasis/psoriatic arthritis/ankylosing spondylitis (+50%), inflammatory bowel disease (+25%), multiple sclerosis (+30% MI), and living with HIV (+50% to 100% risk; statin therapy COR 1 B-R at age 40-75 y on stable ART per REPRIEVE, and risk enhancer COR 2a B-NR at age <40 y).
-- **Lipid abnormalities and biomarkers:** Lp(a) >=125 nmol/L (>=50 mg/dL) — universal once-in-lifetime measurement is recommended in all adults (see [[concepts/Lipoprotein-a]]; the 2021 AHA statement's PCE-era formula `Updated 10-y risk = PCE risk x 1.11^(Lp(a) nmol/L / 50)` [[sources/lpa-aha-2021]] was not validated with PREVENT); hsCRP >=2 mg/L on >1 occasion (or >3 mg/L in inflammatory disease remission; JUPITER: 44% RRR in MACE); triglycerides persistently >=175 mg/dL (nonfasting) or >=150 mg/dL (fasting); LDL-C persistently 160-189 mg/dL or non-HDL-C 190-219 mg/dL; ApoB >=120 mg/dL; CKM syndrome.
-- **Reproductive and sex-specific risk markers (routine history COR 1, B-NR):**
-  - *Female-specific (COR 2a B-NR at borderline risk):* Early (<=10 y) or late (>=15 y) menarche, polyendocrine metabolic ovarian syndrome (PMOS, formerly PCOS), irregular cycles, primary ovarian insufficiency, early (<45 y) or premature (<40 y) menopause, the menopause transition (ASCVD reassessment COR 1 B-NR; oral MHT COR 3: No Benefit for primary ASCVD prevention), endometriosis, infertility, gynecologic/breast cancers and treatments, and adverse pregnancy outcomes (gestational hypertension, preeclampsia/eclampsia, gestational diabetes, preterm delivery, placental abruption, pregnancy loss/stillbirth; cumulative breastfeeding up to 12 mo is protective).
-  - *Male-specific (COR 2a B-NR at borderline risk):* Vasculogenic erectile dysfunction (typically precedes clinical ASCVD by 2 to 5 years); low testosterone lacks sufficient evidence as an independent risk enhancer.
-
-### CAC Scoring — Reclassification Step
-Coronary artery calcium (CAC) scoring by non-contrast cardiac CT is the primary reclassification tool [[sources/lipid-aha-2026]] (very high):
-
-**When to use CAC (2026 ACC/AHA Primary Prevention and Dyslipidemia Guidelines):**
-- **Adults 40-75 y at intermediate (5% to <10%) or select borderline (3% to <5%) risk** when preventive pharmacotherapy decisions remain uncertain (**COR 1, A**; CAUGHT-CAD reduced 3-y total plaque progression, 15.4 vs 24.9 mm) ([[sources/2026-ACC-AHA-Circ-2026]], rating: very high).
-- **Incidental CAC on noncardiac CT (NCCT)** in adults without prior ASCVD should be integrated into shared decision-making (**COR 1, B-R**; 108-study meta-analysis >113,000 patients: RR 2.13 all-cause mortality, RR 2.91 MACE; NOTIFY-1 increased 6-mo statin initiation; absence of CAC on NCCT should not alone defer therapy due to slice thickness/motion) ([[sources/2026-ACC-AHA-Circ-2026]]).
-- **Repeat CAC after 3-7 y** is reasonable in adults 40-75 y with initial CAC = 0 (5-7 y low risk, 3-5 y intermediate risk; MESA: 20%-25% convert) if results will inform therapy changes (**COR 2a, B-NR**); repeat scanning is discouraged if already on LLT or CAC >=100 ([[sources/2026-ACC-AHA-Circ-2026]]).
-- **Adults at intermediate or high risk** when LLT intensity is uncertain (**COR 2a**) ([[sources/lipid-aha-2026]]).
-- **Adults 40-75 y with diabetes or severe hypercholesterolemia (LDL-C >=190 mg/dL or FH)** already indicated for therapy, to guide intensification such as PCSK9 inhibitors when CAC >100 or >300 (**COR 2b, B-NR**; T2D ASCVD rates per 1,000 person-years: ~15 for CAC 1-99, 20 for 100-399, >30 for >=400) ([[sources/2026-ACC-AHA-Circ-2026]]).
-- **Select adults 30-39 y with multiple traditional risk factors** when uncertain (**COR 2b, B-NR**; detectable in 10%-20%; NNS ~4 men, ~10 women with >=2 risk factors; not recommended <30 y), **women 40-60 y with prior preeclampsia and <5% risk** (**COR 2b, B-NR**), and **adults >75 y** with uncertain initiation (**COR 2b, C-LD**; MESA 75-84 y CAC = 0 had 1.5 CHD events/1,000 person-years; BioImage CAC <10 strongest negative predictor) ([[sources/2026-ACC-AHA-Circ-2026]]).
-
-**Interpreting CAC results:**
-| CAC Score | Interpretation | Action |
-|---|---|---|
-| 0 AU | Very low coronary atherosclerosis burden | Defer LLT, reassess with repeat CAC in 3–7 y (unless DM, active smoking, FH, LDL-C ≥190 mg/dL) |
-| 1–99 AU, <75th percentile | Mild subclinical atherosclerosis | Moderate-intensity statin; LDL-C <100 mg/dL |
-| 100–299 AU or ≥75th percentile | Moderate subclinical atherosclerosis | Statin (first-line); LDL-C <70 mg/dL |
-| 300–999 AU | Significant subclinical atherosclerosis | Statin; LDL-C <70 mg/dL; consider intensification to <55 mg/dL |
-| ≥1000 AU | Severe subclinical atherosclerosis (near-ASCVD equivalent) | LDL-C <55 mg/dL; non-HDL-C <85 mg/dL |
-
-- Both absolute CAC score AND age-sex-race standardised percentile have prognostic importance; CAC = 0 does not defer therapy in severe hypercholesterolemia/FH, active smoking, diabetes, or very strong family history of premature ASCVD ([[sources/2026-ACC-AHA-Circ-2026]]).
-- **Noncoronary subclinical atherosclerosis (2026 ACC/AHA):** Carotid ultrasound for plaque detection/quantification may be reasonable in borderline or intermediate risk when uncertain (**COR 2b, B-NR**), particularly when CAC is unavailable or contraindicated, though absent carotid plaque does not justify withholding therapy. Carotid intima-media thickness (CIMT), screening carotid duplex for stenosis, and routine ankle-brachial index (ABI) in average-risk asymptomatic adults are discouraged (consider resting ABI only in PAD-risk groups: age >=65 y; 50-64 y with atherosclerosis risk factors, CKD, or PAD family history; <50 y with diabetes plus 1 risk factor). Femoral plaque ultrasound, extracoronary CT calcification, and breast arterial calcification on mammography remain emerging tools without formal recommendations ([[sources/2026-ACC-AHA-Circ-2026]]).
-
-### CKM-Staged Risk Factor Screening and Clinician-Patient Discussion
-The 2026 ACC/AHA Primary Prevention Guideline aligns adult screening frequency to CKM stage alongside routine clinician-patient risk discussion (**COR 1, B-NR**; poor communication raises nonadherence by 19%, whereas trained clinicians achieve 1.6-fold higher adherence odds) and routine SDOH assessment (**COR 1, B-R**) ([[sources/2026-ACC-AHA-Circ-2026]], rating: very high):
-
-| Risk Factor | Pediatric Baseline | Adult Stage 0 CKM | Adult Stage 1 CKM | Adult Stages 2-4 CKM |
+| Model (Year; Primary Endorsers) | Clinical Inputs | Target Age & DM Eligibility | Predicted Endpoints & Horizon | Key Derivation / Validation Cohorts |
 |---|---|---|---|---|
-| Adiposity (BMI / WC) | Annually >=2 y (COR 1) | Annually | Annually | Annually |
-| Blood pressure | Annually >=3 y (COR 1) | Annually | Annually | Annually |
-| Lipids & Lp(a) | Universal age 9-11 y (or age 2 y if FH/premature ASCVD, COR 1) | Every 5 y; Lp(a) once | Every 2-3 y; Lp(a) once | Annually; Lp(a) once |
-| Glycemia | >=10 y or puberty if BMI >=85th %ile + >=1 DM RF (COR 2a) | Every 5 y | Every 2-3 y | Annually (T2D every 3-6 mo) |
-| Kidney function | No routine screening | Every 5 y (eGFR) | Every 2-3 y (eGFR) | Annually (eGFR + UACR; every 3-6 mo in advanced CKM) |
+| **PREVENT (10-y / 30-y)** (2023; ACC/AHA 2026, CKM 2026, ADA 2027, VA/DoD 2025) | **Base (11 inputs; race-free):** age, sex, SBP, TC, HDL-C, diabetes, smoking, BMI, eGFR, statin use, antihypertensive use. **Optional enhanced:** HbA1c, uACR, ZIP-code Social Deprivation Index (SDI). | Age **30-79 y** (30-y emphasized for 30-59 y); **includes DM** (and CKD via eGFR/uACR). Contraindicated in HeFH. | Hard ASCVD (MI, CHD death, stroke), HF (HFrEF/HFmrEF/HFpEF), and total CVD (ASCVD + HF); **10-y and 30-y** (competing-risk adjusted). | Derived in US n = 3,281,919 (White 78.9%-79%, Black 9.0%-9.1%, Hispanic 5.7%, Asian 2.6%); externally validated in US n = 3,330,085 (total >6.6M; >737,600 with DM) ([[sources/lipid-aha-2026]], [[sources/Use-Predicted-Risk-Circ-2026]], [[sources/Risk-Assessment-IMACE-2026]]). |
+| **SCORE2 Asia-Pacific** (2025; IMACE 2026 R2, ESC/EAS 2025) | **6 core inputs:** age, sex, current smoking, SBP, TC, HDL-C (charts display non-HDL-C); DM included at recalibration adjustment only, **not** for clinical DM use. No medication or renal inputs. | Age **40-69 y**; **excludes DM** and prior CVD. Four WHO GHE 2019 CVD mortality risk regions (<100, 100 to <150, 150 to <300, >=300 per 100,000). | Fatal CVD (CHD, HF, stroke, sudden death), nonfatal MI, nonfatal stroke; **10-y** (competing-risk adjusted). | European SCORE2 coefficients (ERFC + UK Biobank) recalibrated in n = 8,405,574 (556,421 events; 5 Asian datasets: S. Korea 80.6%, China 8.0%, Singapore 6.1%, Thailand 4.0%, Brunei 1.3%, HK <1%); validated in n = 9,560,266 (13 studies, 12 countries; 350,550 events) ([[sources/Risk-Prediction-Cardiovascular-EHJ-2025]], [[sources/Risk-Assessment-IMACE-2026]]). |
+| **China-PAR** (2016; IMACE 2026 R3, NCCD 2023) | **12 inputs** (11 clinical + sex stratification; treated/untreated SBP modeled separately): age, sex, SBP (treated/untreated), TC, HDL-C, smoking, DM, waist circumference, geographic region (North vs South of Yangtze), urbanization (men), family history of ASCVD (men). | Age **40-79 y** (derivation 35-74 y); **includes DM**. Derived exclusively in ethnic Chinese adults. | Hard ASCVD (nonfatal acute MI, CHD death, fatal/nonfatal ischemic or hemorrhagic stroke); **10-y** (standard Cox, no competing risk). | Derived in China n = 21,320 (InterASIA + China MUCA 1998, mean 12.3 y; 1,048 events). Externally validated in China MUCA 1992-1994 (n = 14,123, 17.1 y) and CIMIC (n = 70,838, 5.9 y, rural) ([[sources/Predicting-10-Year-Circ-2016]], [[sources/Risk-Assessment-IMACE-2026]]). |
+| **SCORE2-Diabetes** (2023; ESC 2023, ESC 2026 CKD) | **9 core + region inputs:** age, sex, smoking, SBP, TC, HDL-C, **age at DM diagnosis**, **HbA1c**, **eGFR**, plus 4 European risk regions. | Age **40-69 y** (used clinically >=40 y) with **T2D only**; excludes ASCVD and severe TOD. | Fatal and nonfatal CVD (MI, stroke, CV death); **10-y** (competing-risk adjusted). | Extends regionally recalibrated European SCORE2 coefficients using diabetes-specific variables across four European risk regions (replaces ADVANCE/DIAL; DIAL2 complements lifetime risk) ([[sources/Cardiovascular-Disease-Diabetes-EHJ-2023]]). |
+| **PCE** (2013; ACC/AHA 2019, USPSTF 2022, NLA/AGS 2025) | **9 inputs:** age, sex, race (separate White/Black equations), TC, HDL-C, SBP, antihypertensive treatment, DM, current smoking. | Age **40-79 y**; **includes DM**. Superseded in the US by PREVENT (2026). | Hard ASCVD (nonfatal MI, CHD death, fatal/nonfatal stroke); **10-y** (standard Cox). | Derived in US n = 24,626 (White 82.6%, African American 17.4%; ARIC, CHS, CARDIA, Framingham cohorts); older era overestimates risk by 40%-50% vs PREVENT ([[sources/lipid-aha-2026]], [[sources/Risk-Assessment-IMACE-2026]]). |
+| **QRISK3** (2017; NICE NG238 2023) | **22 inputs:** age, sex, ethnicity (9 groups), Townsend deprivation score, smoking, DM (none/T1/T2), family history CHD (<60 y), CKD 3-5, AF, HTN treatment, migraine, RA, SLE, severe mental illness, atypical antipsychotics, corticosteroids, erectile dysfunction, SBP, SBP SD, TC:HDL-C ratio, BMI. | Age **25-84 y**; **includes T1D and T2D** (excludes prior CVD and statin users). | Broad CVD (CHD, ischemic stroke, TIA); **10-y**. | Derived in England QResearch n = 7,889,803 (White/unrecorded 76.0%, Indian 2.0%, Black African 1.9%, Black Caribbean 1.4%, Other Asian 1.3%, Pakistani 1.1%, Bangladeshi 0.9%, Chinese 0.7%); **no local HK/Chinese validation** ([[sources/Risk-Assessment-IMACE-2026]]). |
 
-### Imaging versus Risk Scores — The REACT Atlas
+*Additional ESC family models:* **SCORE2-OP** (age 70-89 y, Norway derivation n = 28,503, 5-y/10-y fatal + nonfatal CVD, no local HK validation) complements SCORE2 in older European adults ([[sources/lipid-esc-2025]]). For specialized contexts, the **ESC 2026 CKD guideline** adds the **CKD Add-On** to SCORE2/SCORE2-OP (I B, excluding kidney failure) and designates **SMART2** for recurrent events in established ASCVD (I B), explicitly advising against summing separate ASCVD and HF risk scores ([[sources/CVD-CKD-ESC-2026]]). Note that **WHO CVD Risk Charts** (2019, lab-based, n = 376,177) remain referenced by HEARTS 2020 and showed comparable discrimination to SCORE2-AP in global pooling, but IMACE 2026 notes they were no longer prominently displayed on the WHO website as of September 2026.
 
-- **REACT imaged 16,808 adults aged 18–70 without known ASCVD and found silent atherosclerosis in 57.1%.** Prevalence was 8.7% in men and 6.7% in women aged 18–29, and only 1.9% of men and 8.1% of women aged 60–70 had no plaque in any examined territory. ([[sources/Silent-Atherosclerosis-NEJM-2026]], rating: high)
-- **SCORE2 and imaging capture different information.** A high SCORE2 risk category identified only 0.5% of participants with single-territory disease and 3.8% of those with combined peripheral and coronary disease; high SCORE2 risk was highly specific (99.8%) but had a sensitivity of only 1.9%.
-- **The discordance is greatest in younger adults**, in whom 10-year risk scores are low by construction but plaque may already be present. Imaging detects disease; risk scores estimate the probability of an event over a fixed horizon.
-- **Calcium scoring alone does not exclude early coronary atherosclerosis.** Among participants aged 30–39 with coronary plaque, 41.8% of men and 48.4% of women had a coronary calcium score of 0.
-- The full prevalence atlas and its implications are on [[concepts/Subclinical-Atherosclerosis]].
+### PREVENT vs PCE Crosswalk and Cross-Guideline Thresholds
 
-### Troponin-Based Risk after Myocardial Infarction Is Ruled Out
+PREVENT estimates run **40% to 50% lower** than PCE for identical clinical profiles due to contemporary US derivation cohorts, competing-risk adjustment, and removal of older over-calibrated baseline hazards ([[sources/lipid-aha-2026]]). Moderate-intensity statin net benefit emerges near 3% 10-year PREVENT-ASCVD risk (where NNT to prevent 1 ASCVD event approximates NNH for 1 incident diabetes case), and high-intensity statin net benefit near 7%.
 
-- **High-sensitivity troponin stratifies risk even when MI is excluded.** In TARGET-CTCA, patients with a maximum troponin above 5 ng/L but below the sex-specific 99th percentile had an intermediate risk of subsequent MI or cardiac death, and were the population in which CTCA was tested. ([[sources/TARGET-CTCA-NEJM-2026]], rating: high)
-- **The trial did not show that CTCA reduces hard events in this group** (7.1% vs 7.3%; adjusted HR 0.95), although it detected obstructive disease in 22.6% and increased preventive therapy. The troponin threshold identifies risk; whether imaging-based management modifies it remains unproven. See [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]].
+| Risk Group | PREVENT-ASCVD (ACC/AHA 2026) | PCE (ACC/AHA 2019, Legacy) | SCORE2 / SCORE2-OP (ESC 2025) | SCORE2-Diabetes (ESC 2023) |
+|---|---|---|---|---|
+| **Low** | <3% | <5% | <2% | <5% |
+| **Borderline / Moderate** | 3% to <5% (borderline) | 5% to <7.5% (borderline) | 2% to <10% (moderate) | 5% to <10% (moderate) |
+| **Intermediate / High** | 5% to <10% (intermediate) | 7.5% to <20% (intermediate) | 10% to <20% (high) | 10% to <20% (high) |
+| **High / Very High** | >=10% (high) | >=20% (high) | >=20% (very high) | >=20% (very high) |
 
-### 30-Year Risk and Young Adults
-- 10-year risk estimation is less useful for younger adults due to long latency between risk factor exposure and ASCVD events
-- 30-year risk estimates (available from PREVENT) can guide discussion in adults 30–59 y at low 10-year risk
-- Low 10-year risk + LDL-C 160–189 mg/dL OR 30-year risk ≥10% → moderate-intensity statin reasonable (COR 2a)
+**Harmonized Cross-Guideline PREVENT Suite Triggers (2026 ACC/AHA & CKM):**
+- **PREVENT-ASCVD (10-year):** 3% to <5% triggers risk enhancer review, 30-year risk, or selective CAC; 5% to <10% recommends lipid-lowering therapy and CAC if uncertain; >=10% defines high risk for high-intensity statin initiation ([[sources/lipid-aha-2026]], [[sources/Use-Predicted-Risk-Circ-2026]]).
+- **PREVENT-CVD (10-year total CVD = ASCVD + HF):** >=7.5% triggers antihypertensive pharmacotherapy in stage 1 hypertension ([[sources/HT-AHA-2025]]) and SGLT2i or GLP-1-based therapy in CKM stage 2-3 with type 2 diabetes (COR 1, A); >=20% defines **stage 3 CKM syndrome** as a subclinical CVD risk equivalent (~2%/year event rate) ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026]], [[sources/Use-Predicted-Risk-Circ-2026]]).
+- **PREVENT-HF (10-year):** >=5% triggers pre-HF evaluation with cardiac biomarkers (BNP/NT-proBNP/hs-cTn; COR 2a, B-NR) ([[sources/Use-Predicted-Risk-Circ-2026]]).
+- **C-P-R Workflow:** **C**alculate (10-y, and 30-y if age 30-59 y), **P**ersonalize (risk enhancers and age-/sex-specific percentiles), and **R**eclassify (CAC or pre-HF biomarkers) before shared decision-making. Do not defer therapy when unconditional triggers exist (LDL-C >=190 mg/dL, non-HDL-C >220 mg/dL, ApoB >140 mg/dL, stage 2 hypertension >=140/90 mmHg, HIV, diabetes age 40-79 y, or KDIGO very-high-risk CKD).
 
-### Polygenic Risk Scores (PRS)
-- CAD polygenic risk scores (PRS) can improve risk prediction beyond clinical factors, particularly in adults <55 y [[sources/lipid-aha-2026]] (very high)
-- High CAD PRS is enriched in those with family history of premature CAD; effects additive
-- Post hoc RCT analyses: high PRS associated with greater relative and absolute benefit from LLT
-- Not yet standardised for routine clinical use; different PRS may yield different estimates
-- Included in risk enhancers if measured; not a stand-alone clinical recommendation yet
+### East Asian, Chinese, and Hong Kong External Validation Evidence
 
-### DTC-GT PRS — Distinct Limitations from Clinical PRS
-- **No DTC PRS product has achieved FDA clearance or approval** — clinical validation is absent for all commercially available DTC cardiovascular PRS products ([[sources/consumer-genetictest-aha-2025]] — high)
-- Array-based genotyping (used in most DTC products) may not adequately capture allele diversity in the target population; low-coverage WGS may partially address this but requires adequate imputation panel representation
-- **DTC PRS construction is opaque** — limited public benchmarking makes cross-product comparison and result interpretation difficult; clinicians should not interpret DTC PRS results using the same framework as physician-ordered clinical PRS
-- **Ancestry integration is highly variable** — PRS performance depends substantially on the population in which it was trained; non-European ancestry populations are substantially underrepresented in GWAS training datasets; DTC PRS results may be unreliable or systematically biased for these groups
-- An integrated risk score incorporating clinical risk factors alongside genetics is the desired standard — a DTC PRS alone does not account for medication use, comorbidities, or lifestyle factors ([[sources/consumer-genetictest-aha-2025]] — high)
-- For DTC-GT PRS clinical context, see [[concepts/DTC-Genetic-Testing]]
+#### 1. IMACE 2026 Hong Kong Synthesis (R1-R4, 1°P-CARDIAC Exclusion, and Local Context)
 
-### Limitations of Risk Assessment
-- PREVENT derived in US adults 30–79 y; generalizability to non-US populations uncertain
-- Population-level probability estimates applied to individuals — inherent uncertainty
-- HeFH: standard PREVENT equations should NOT be used (COR 3: Harm) — risk is substantially underestimated
-- Competing non-ASCVD mortality (especially elderly) affects net benefit estimation
+Published November 2026 (57 pages; HKSAR Health Bureau-funded independent platform, 7 founding Hong Kong institutions), IMACE screened 3,618 records and appraised 30 guidelines with AGREE II to include **16 high-quality international CPGs** alongside targeted Asian validation (RQ1) and Lp(a)/ApoB reclassification (RQ2) reviews ([[sources/Risk-Assessment-IMACE-2026]]). It issues four formal recommendations:
+- **R1 (Strong FOR):** Assess CVD risk with an appropriate locally validated tool (R2 or R3) in adults with dyslipidemia without established ASCVD.
+- **R2 (Strong FOR):** Use **SCORE2 Asia-Pacific** (6 routinely collected variables; free at [www.imace.org.hk/score2ap](https://www.imace.org.hk/score2ap) and ESC CVD Risk App) for adults aged 40-69 years without diabetes or established ASCVD.
+- **R3 (Conditional FOR):** Consider **China-PAR** (12 inputs; free at [www.cvdrisk.com.cn/ASCVD/Eval](https://www.cvdrisk.com.cn/ASCVD/Eval), Simplified Chinese only) for ethnic Chinese adults aged 40-79 years (with or without diabetes) when all required data and workflow support are available.
+- **R4 (More research needed / Insufficient evidence):** Routine measurement of **Lp(a) or ApoB** is not supported for primary-prevention ASCVD risk stratification in Hong Kong.
 
-### ESC 2025: SCORE2/SCORE2-OP Framework
-- **SCORE2** (age <70 y) and **SCORE2-OP** (age ≥70 y) replace the original SCORE algorithm: COR I B [[sources/lipid-esc-2025]] (very high)
-- Key advantages over SCORE: uses non-HDL-C (not total cholesterol); estimates fatal + non-fatal events; valid to age 89
-- SCORE2/SCORE2-OP thresholds are approximately double SCORE thresholds (total CVD events ~2–3× fatal CVD events)
-- **ESC 2025 Risk Categories:**
+**Evidence-grading distinction:** Unlike the sibling [[sources/IMACE-CPG002-2026|IMACE 2026 Elective PCI in CCS Guideline]] (which used GRADE), this risk-assessment guideline uses **SIGN 50 (2025 edition)** and prints no individual CoE badge beside R1-R4; strength derives from printed action verbs (Table 2/3) while Tables 6 and 9 list study-level LoEs (2++ to 2-).
 
-| Category | SCORE2/SCORE2-OP |
-|---|---|
-| Very high | ≥20% (or documented ASCVD, DM+TOD, severe CKD, FH+ASCVD) |
-| High | 10–<20% (or FH, markedly elevated single RF, DM without TOD, moderate CKD) |
-| Moderate | 2–<10% (or young DM) |
-| Low | <2% |
+**Excluded Hong Kong-developed models:** The hybrid statistical/ML **1°P-CARDIAC** model (Zhou et al., *PLOS ONE* 2025; Hong Kong Hospital Authority cohort, n = 1,083,924) was explicitly **excluded from full guideline evaluation** by Task Force consensus because: (1) no included high-quality CPG endorsed it, (2) high predictor burden (8 basic / 103 full predictors), and (3) no freely accessible calculator exists. IMACE notes the Hong Kong Diabetes Registry stroke equation (Yang et al., 2007) as a diabetes-only tool and P-CARDIAC (2024) as secondary-prevention only.
 
-- ESC 2025 LDL-C targets (unchanged from 2019): very high risk <1.4 mmol/L (<55 mg/dL) + ≥50% reduction; high risk <1.8 mmol/L (<70 mg/dL); moderate risk <2.6 mmol/L (<100 mg/dL); low risk <3.0 mmol/L (<116 mg/dL)
-- **CAC as risk modifier** (new ESC 2025 COR IIa B): subclinical coronary atherosclerosis by imaging or elevated CAC score should be considered as risk modifier at moderate risk or around treatment thresholds [[sources/lipid-esc-2025]] (very high)
-- SCORE2/SCORE2-OP should NOT be used in patients with existing ASCVD or those on lipid-lowering therapy
-- **What to do at ≥70 — randomized evidence now exists (STAREE, 2026).** SCORE2-OP quantifies risk, but until 2026 the *treatment* decision in this age group rested on extrapolation. STAREE randomized 9,971 adults ≥70 with no cardiovascular disease, diabetes or dementia to atorvastatin 40 mg or placebo (median 5.9 y): **major cardiovascular events fell from 15.5 to 10.9 per 1000 person-years (HR 0.70; 95% CI 0.61–0.82; P<0.001)** while **disability-free survival was unchanged (HR 0.94; 0.84–1.05; P=0.25)** and **cardiovascular death was identical (74 vs 74; HR 1.00)**. The demonstrated benefit at ≥70 is therefore in **nonfatal** events — nonfatal MI (HR 0.58) and coronary revascularization (HR 0.57) — and the trade-off includes a **four-fold hepatobiliary adverse-event excess** (3.3% vs 0.9%) in a population with a median of 2 concurrent medications. See [[concepts/Dyslipidemia-Management]] for the full result and safety table. ([[sources/lipid-staree-nejm-2026]], rating: very high)
+#### 2. Summary Table of Key East Asian and Multi-Ethnic Asian Validation Studies
 
-### Clonal Hematopoiesis as Emerging ASCVD Risk Factor
-- **DNMT3A/TET2/ASXL1 CH confers 1.7–2× higher ASCVD risk** vs. non-carriers; CH carriers have higher CAC scores; CH is enriched **4-fold in early-onset MI**. ([[sources/ch-aha-2026]], rating: very high)
-- Larger clones (VAF ≥10%) and TET2/JAK2 variants carry the greatest ASCVD risk; association with recurrent events in established disease is inconsistent across datasets. ([[sources/ch-aha-2026]])
-- CH is **not yet incorporated in PREVENT-ASCVD or ESC SCORE2/SCORE2-OP** — it functions as an emerging risk enhancer analogous to hsCRP, but without a validated risk adjustment formula. Current guidance: apply guideline-concordant primary and secondary prevention until CH-specific CVD therapies are proven. ([[sources/ch-aha-2026]])
-- **CHIP clinics** at tertiary centres provide multidisciplinary haematologic malignancy + CV risk surveillance; ASCVD risk in CH carriers is evaluated by cardio-oncology. ([[sources/ch-aha-2026]])
-- See [[concepts/Clonal-Hematopoiesis]] for gene-specific mechanisms and emerging therapeutic strategies.
+| Study / Cohort | Models Evaluated (Explicit Scope) | Cohort Size, Composition & Follow-Up | Discrimination (C-stat / AUC) | Calibration & Key Regional Finding |
+|---|---|---|---|---|
+| **SCORE2-AP** (*EHJ* 2025; [[sources/Risk-Prediction-Cardiovascular-EHJ-2025]]) | SCORE2-AP vs WHO CVD Risk Charts and European SCORE2 | Recalibration: n = 8,405,574 (556,421 events; 5 Asian sources). External validation: **n = 9,560,266** (350,550 events; 13 studies, 12 countries). | Pooled Harrell's C **0.710** (95% CI 0.677-0.744; range **0.605-0.840**). WHO diff -0.003 (-0.034 to 0.028). | Matched observed risk well in Singapore NHG/NUHS and Thailand HCUR; overestimated in S. Korea NHIS and Brunei BruHIMS (7-y follow-up). Predicted higher risk than European SCORE2. **Raw XML caveat:** Figure 2 / Table S4 country-to-region table and individual cohort C-indices (e.g., HK CRISPS) are omitted from PMC XML. |
+| **Abdullah 2025** (IMACE Table 6, LoE 2++; [[sources/Risk-Assessment-IMACE-2026]]) | SCORE2-AP, WHO CVD Risk Charts | **HK CRISPS** (2002-2012; n = 1,203; 40-69 y; 44% M; 11.5 y). Calibration in Singapore NHG/NHUS (n = 843,441). | SCORE2-AP: **0.76** (0.70-0.82) overall; M 0.74 (0.67-0.81); F **0.66** (0.53-0.79). WHO: 0.71 (0.65-0.77). | O/E approx. 1.0 in Singapore (visual graph inspection). Female point estimate <0.70, though upper 95% CI 0.79 exceeds IMACE's <0.70 unsatisfactory cutoff. |
+| **Lee 2015** (IMACE Table 6, LoE 2+; [[sources/Risk-Assessment-IMACE-2026]]) | PCE, Framingham Risk Score | **HK CRISPS** (1995-2012; n = 1,753; 30-79 y; 45.9% M; 12.9% DM; ~10 y). | PCE: M 0.71 (0.57-0.77); F 0.77 (0.69-0.84). FRS: M 0.77 (0.74-0.80); F 0.79 (0.72-0.85). | Calibration metrics not reported in IMACE Table 6. |
+| **Zhou 2025** (IMACE Table 6, LoE 2-; [[sources/Risk-Assessment-IMACE-2026]]) | China-PAR, PCE, Framingham (for 1°P-CARDIAC context) | **HK Hospital Authority** (2004-2019; n = 1,083,924; 50-70 y; 44.8% M; 24.3% DM; 5.3% dyslipidemia; 7.8 y). | China-PAR: **0.69** (NT/KL). PCE: 0.70 (NT) / 0.71 (KL). FRS: 0.70 (NT) / 0.69 (KL). | Severe miscalibration: China-PAR slope **1.69-1.75** (underfitting); PCE slope **0.61**; FRS slope **0.31** (overfitting). High DM (24.3%) and low coded dyslipidemia (5.3%) limit comparability. |
+| **China-PAR / Yang 2016** (*Circulation* 2016; [[sources/Predicting-10-Year-Circ-2016]]) | China-PAR vs PCE-White and PCE-Black | **China MUCA 1992-1994** (n = 14,123; 17.1 y, 10-y validation) & **CIMIC** (n = 70,838; 5.9 y, rural 5-y validation). | MUCA 10-y China-PAR: **0.809 M** (0.778-0.839) / **0.829 F** (0.801-0.856) vs PCE-White 0.768 M / 0.786 F. CIMIC 5-y: 0.793 M / 0.805 F. | MUCA derived O/E (KM/Pred): China-PAR **0.85 M / 0.91 F** vs PCE-White **0.65 M / 1.37 F** (PCE overest M by 54% vs China-PAR 17%). *Cross-check:* IMACE Table 6 prints O/E 0.85/0.91 (China-PAR) and 0.65/1.37 (PCE) under Li 2021 (n = 29,337) and 1.05/1.44 (China-PAR) under Yang 2016. |
+| **Lim 2026** (*Lancet Reg Health West Pac* 2026; [[sources/Cardiovascular-Disease-Risk-LancetReg-2026]]) | **SG-FRS-2023, PCE-W (orig & recal), PCE-AA, SCORE2-AP (low-risk)** (*did NOT evaluate PREVENT, WHO, or China-PAR*) | **Singapore MEC1** (2004-2010; mean 45.4 y; 11.9 y; 47% Chinese, 26% Malay, 27% Indian) & **SEED** (2004-2011; mean 58.1 y; 10.6 y; 35% Chinese, 33% Malay, 32% Indian). | MEC1 overall: SG-FRS **0.811**, PCE-W **0.771**, PCE-AA 0.753, SCORE2-AP **0.786**. SEED overall: SG-FRS **0.728**, PCE-W **0.752**, PCE-AA 0.717, SCORE2-AP **0.745**. Range 0.649 (SCORE2-AP SEED Indian M) to 0.942 (SG-FRS MEC1 Chinese F). | **Local > regional recalibration:** Recalibrated PCE-W gave highest DCA net benefit (5%-20% thresholds); good MEC1 fit (CITL 0.020, slope 1.045), mild SEED Chinese overest (CITL -0.336 M / -0.479 F). **SCORE2-AP low-risk overestimated Chinese** (CITL -0.570 to -1.185; >2x obs in lowest 3 quintiles; IMACE Table 6 slopes **1.50-2.17**) and showed poor Malay spread. |
+| **Li 2026 Kailuan** (*JACC: Asia* 2026; [[sources/Validation-Recalibration-PCE-JACCAsia-2026]]) | PCE (Caucasian), China-PAR, **PREVENT base** (*no uACR, HbA1c, or SDI*) | **Northern China Kailuan** (N = **79,497**; **80.3% men**; 40-79 y; 10.2% DM; 0.8% statin; 4,425 MI/ischemic stroke events; median 10 y). Split: 47,940 deriv (60.3%) / 31,557 valid (39.7%). | Original Harrell's C (W / M): PCE 0.735 / 0.675; China-PAR 0.738 / 0.685; PREVENT base **0.737 / 0.685**. | **Original misestimation:** PCE overest 15.1% F / 34.9% M; China-PAR overest **48.2% F / 17.7% M**; PREVENT base underest **2.7% F / 29.4% M**. Method 2 logistic recalibration aligned all three (slopes **0.937-1.034**, ICI **0.003-0.006**). TyG + hsCRP did not raise C-index. *(See raw-paper caveats below.)* |
+| **PREVENT Asian Appraisal** (*JACC: Asia* 2026; [[sources/BMI-Thresholds-PREVENT-JACCAsia-2026]]) | PREVENT across Asia and disaggregated US Asian/NHPI | **Korea NHIS** (n = 7,655,238), **China CHARLS** (n = 10,068, >=45 y), **Au 2026 US Asian/NHPI** (n = 542,848). | Korea NHIS: **0.766-0.805**. CHARLS: AUC **0.61 M / 0.62 F**. Au 2026: **0.738** (Vietnamese) to **0.806** (Chinese). | Korea NHIS: strong ASCVD slope (**0.933-0.979** vs PCE 0.464-0.502), **overpredicted HF** in men. Au 2026: slight overall Asian overest, **NHPI underest**. US ZIP-code SDI non-transportable to Asia. |
 
-## Contradictions / Open Questions
-- Whether PREVENT-ASCVD equations will be validated in all major non-US ethnic populations before widespread global adoption — race not in the model but ancestry-specific calibration may still be needed
-- **CH as emerging ASCVD risk factor not yet in risk models:** CH (DNMT3A/TET2/ASXL1) confers 1.7–2× higher ASCVD risk but is excluded from PREVENT and SCORE2 equations. Whether CH is causally upstream of ASCVD (favoured by longitudinal data) or a shared marker of biological aging, and how to incorporate it into clinical risk prediction, are active areas of investigation. ([[sources/ch-aha-2026]], rating: very high)
-- Optimal integration of PRS into clinical workflows: methodological heterogeneity across PRS scores; a "low PRS" from one score does not guarantee low genetic risk
-- Serial CAC testing as a surrogate for treatment response — not yet validated as ASCVD outcome surrogate
-- **ESC SCORE2 vs ACC/AHA PREVENT — different risk category thresholds:** ESC defines high risk at SCORE2 ≥10% (fatal+non-fatal 10-year); ACC/AHA defines high risk at PREVENT ≥10% (hard ASCVD 10-year including HF). Thresholds appear similar but equations are not interchangeable: populations, endpoints, and calibration differ. Applying one in a population calibrated for the other may misclassify risk [[sources/lipid-aha-2026]] [[sources/lipid-esc-2025]] (both very high)
-- **PREVENT dual-use — lipid vs. hypertension guideline thresholds differ:** The 2026 ACC/AHA lipid guideline uses PREVENT-ASCVD with a ≥10% threshold for initiating high-intensity statin. The 2025 AHA HT guideline uses PREVENT total CVD with a ≥7.5% threshold for initiating antihypertensives at SBP ≥130 mmHg. The same PREVENT tool generates both ASCVD and total CVD outputs — clinicians must use the correct output for each decision context. A patient at 8% total CVD risk may qualify for antihypertensive initiation but not yet for statin intensification. ([[sources/HT-AHA-2025]], rating: very high)
-- **ESC vs ACC/AHA treatment initiation thresholds differ substantially** for moderate-risk primary prevention: ESC recommends pharmacological LLT consideration at LDL-C ≥2.6 mmol/L (100 mg/dL) in moderate risk (COR IIa A); ACC/AHA defines intermediate risk at PREVENT 5–<10% with LDL-C ≥70 mg/dL. Practical implications for who gets treated vary across guidelines
-- **Risk-based eligibility at ≥70 rests substantially on age alone, and the one RCT in that group returned a split verdict.** SCORE2-OP places most people ≥70 in at least a moderate risk category largely *because of their age*, making them eligible for primary-prevention statins — yet STAREE showed that treating them reduces nonfatal cardiovascular events without extending disability-free survival, preventing dementia, or reducing cardiovascular death. **A risk score cannot express that dissociation**: it estimates the probability of events, not whether preventing those events changes survival, cognition or independence. Both the 2024 ESC and the 2026 ACC/AHA lipid guidance predate the trial, so the eligibility threshold in this age band is currently set by a score whose implied treatment benefit has not been confirmed for the outcomes patients most care about. ([[sources/lipid-staree-nejm-2026]], rating: very high)
-- **Risk scores and imaging disagree systematically about who has disease.** In REACT, high SCORE2 risk had a sensitivity of only 1.9% for silent atherosclerosis, and the discordance was greatest in younger adults — the group in which the 30-year horizon matters most. Whether imaging-based detection improves outcomes compared with risk-score-based treatment has not been tested in a randomized trial. ([[sources/Silent-Atherosclerosis-NEJM-2026]], rating: high)
-- **Unresolved 2026 Primary Prevention evidence gaps:** Despite PREVENT adjusting for competing risk, risk compression still overestimates net benefit in multimorbid older adults; no RCTs confirm hard ASCVD event reduction from CAC-guided, carotid-plaque-guided, or CCTA-guided strategies; and quantitative weighting of single or combined risk enhancers across life stages remains undefined ([[sources/2026-ACC-AHA-Circ-2026]], rating: very high).
+**Critical Reading Caveats for Regional Validation Data:**
+- **Li 2026 Kailuan reporting anomalies:** Main-text prose swaps derivation and validation labels (stating validation n = 47,940, derivation n = 31,557), whereas Figure 1 (60% derivation / 40% validation) and Table 1 confirm **derivation = 47,940** and **validation = 31,557**. Additionally, Methods defines mean calibration as predicted/observed, whereas Table 2 numerically prints **observed/predicted** (<1 = overestimation, >1 = underestimation; e.g., PCE men 0.651 = 34.9% overestimation; PREVENT men 1.294 = 29.4% underestimation).
+- **Kailuan endpoint restriction:** Excluding hemorrhagic stroke and non-MI CHD deaths in Kailuan likely contributes to apparent overestimation by China-PAR (which predicts hemorrhagic stroke) and PCE relative to observed events.
+- **Lim 2026 scope boundary:** Lim et al. (2026) evaluated **only** SG-FRS-2023, PCE-W (original and recalibrated), PCE-AA, and low-risk SCORE2-AP; it did **not** test PREVENT, WHO CVD risk charts, or China-PAR. Both Lim 2026 (13.8%-27% DM) and Zhou 2025 (24.3% DM) included diabetes cohorts despite SCORE2-AP targeting non-diabetic adults.
+- **Asian BMI & Waist Staging Paradox (*JACC: Asia* 2026):** Li, Ni, and Lin highlight that the 2026 AHA CKM guideline narratively acknowledges Asian overweight BMI >=23 kg/m2 yet retains BMI >=30 kg/m2 and Western waist thresholds (>=102 cm men, >=88 cm women) for CKM stage 1 entry, missing East Asian "lean obesity" ([[sources/BMI-Thresholds-PREVENT-JACCAsia-2026]]). In the China Hypertension Survey (n = 33,685), 42.1% had CKM stage 2 and 23.6% had stages 3-4 (5-y mortality HR 2.47 stage 3, 4.00 stage 4); in China Kadoorie Biobank (n = 360,855), CVD risk rose progressively from BMI 24.0-25.9 kg/m2 (HR 1.12) and Mendelian randomization confirmed HR 1.50 per 5 kg/m2 BMI gain. Authors propose lowering Asian CKM stage 1 entry to **BMI >=25 kg/m2** (or combining with IDF Asian waist cutpoints **>=90 cm men, >=80 cm women**) and launching the multinational **CKM-Asia** cohort.
 
-## Connections
-- Related to [[concepts/Dyslipidemia]] — risk score drives all treatment threshold and intensity decisions
-- Related to [[concepts/Lipoprotein-a]] — Lp(a) is a key risk enhancer not captured by PREVENT or SCORE2 equations
-- Related to [[concepts/Familial-Hypercholesterolemia]] — PREVENT equations explicitly contraindicated in HeFH; SCORE2/SCORE2-OP similarly not validated in FH
-- Related to [[entities/Hypertension]] — 2025 AHA HT guideline adopts PREVENT at ≥7.5% threshold for medication initiation at SBP ≥130 mmHg
-- Related to [[concepts/DTC-Genetic-Testing]] — DTC PRS products have no FDA clearance; population-ancestry bias; not interchangeable with physician-ordered clinical PRS
-- Related to [[concepts/Clonal-Hematopoiesis]] — CH as emerging ASCVD risk factor (1.7–2× risk with DNMT3A/TET2/ASXL1) not yet incorporated in PREVENT or SCORE2 equations
-- Related to [[sources/ch-aha-2026]]
-- Related to [[concepts/Dyslipidemia-Management]] — STAREE statin evidence for primary prevention at age ≥70
+## Detailed Clinical Evidence & Risk Modifiers
 
-## Sources
-- [[sources/2026-ACC-AHA-Circ-2026]]
-- [[sources/HT-AHA-2025]]
-- [[sources/ch-aha-2026]]
-- [[sources/consumer-genetictest-aha-2025]]
-- [[sources/lipid-aha-2026]]
-- [[sources/lipid-esc-2025]]
-- [[sources/lpa-aha-2021]]
-- [[sources/lipid-staree-nejm-2026]]
-- [[sources/Silent-Atherosclerosis-NEJM-2026]]
-- [[sources/TARGET-CTCA-NEJM-2026]]
+### Risk Enhancers (Personalize Step, 2026 ACC/AHA)
+
+Risk enhancers carry **COR 2a (B-NR)** at borderline PREVENT-ASCVD risk (3% to <5%) to guide lifestyle intensification, pharmacotherapy, surveillance, or CAC testing, and **COR 2b (B-NR)** in adults aged <30 years or low (<3%) 10-year risk ([[sources/2026-ACC-AHA-Circ-2026]], [[sources/lipid-aha-2026]]). Their absence never justifies lowering calculated risk.
+- **High-risk ancestry and genetics:** Premature family history of ASCVD in a parent or sibling (men <55 y, women <65 y; HR 1.5-2.5; routine assessment COR 1, triggers Lp(a) testing and surveillance every <=3 y) and South Asian (2-fold higher ASCVD) or Filipino ancestry.
+- **Autoimmune, inflammatory, and infectious conditions:** SLE, rheumatoid arthritis (+50% to 100%; note active-disease lipid paradox), severe psoriasis/psoriatic arthritis/ankylosing spondylitis (+50%), IBD (+25%), multiple sclerosis (+30% MI), and HIV (+50% to 100%; statin COR 1, B-R ages 40-75 y on stable ART per REPRIEVE; risk enhancer <40 y, COR 2a, B-NR).
+- **Lipids and biomarkers:** Persistently elevated triglycerides (>=175 mg/dL nonfasting or >=150 mg/dL fasting), LDL-C 160-189 mg/dL, non-HDL-C 190-219 mg/dL, ApoB >=120 mg/dL, hsCRP >=2 mg/L on >1 occasion (JUPITER: 44% RRR in MACE), Lp(a) >=125 nmol/L (>=50 mg/dL), and CKM syndrome progression enhancers (OSA, depression/anxiety, adverse SDOH, family history of DM or kidney failure).
+- **Reproductive and sex-specific markers (routine history COR 1, B-NR):** Female-specific (COR 2a, B-NR at borderline risk): early (<=10 y) or late (>=15 y) menarche, polyendocrine metabolic ovarian syndrome (PMOS/PCOS), irregular cycles, primary ovarian insufficiency, early (<45 y) or premature (<40 y) menopause, menopause transition (oral MHT COR 3: No Benefit for primary ASCVD prevention), endometriosis, infertility, gynecologic/breast cancer therapies, and adverse pregnancy outcomes (gestational HTN, preeclampsia/eclampsia, GDM, preterm birth, placental abruption, pregnancy loss/stillbirth; cumulative breastfeeding up to 12 mo is protective). Male-specific: vasculogenic erectile dysfunction (precedes ASCVD by 2-5 y); low testosterone lacks independent evidence.
+
+### Lipoprotein(a) and Apolipoprotein B Divergence
+
+A central 2026-2027 guideline divergence separates **IMACE 2026 (Hong Kong)** from Western societies regarding routine primary-prevention testing (see [[concepts/Lipoprotein-a]]):
+- **Western Consensus (Once-Lifetime Lp(a), Conditional ApoB):** **ACC/AHA 2026**, **ESC/EAS 2025**, and **ADA 2027** (10.18, Grade **B**: >50 mg/dL / >125 nmol/L confers ~1.4-fold ASCVD risk) recommend universal once-lifetime adult Lp(a) measurement to refine risk and intensify LDL-C lowering ([[sources/lipid-aha-2026]], [[sources/lipid-esc-2025]], [[sources/10-Cardiovascular-Disease-DiabetesCare-2027]]). ADA 2027 also considers ApoB on LLT once LDL-C/non-HDL-C goals are met (10.17, Grade **B**). The 2021 AHA PCE-era multiplicative formula (Updated 10-y risk = PCE x 1.11^(Lp(a) nmol/L / 50)) was **not** validated with PREVENT ([[sources/lpa-aha-2021]]). Notably, ADA 2027 reports the phase III pelacarsen trial (Lp(a)HORIZON) was stopped early for lack of benefit.
+- **IMACE 2026 R4 (Insufficient Evidence Locally):** Across five reclassification cohorts appraised in IMACE Table 9 (MESA, CMCS, CHNA, Shanghai), adding **Lp(a)** yielded modestly positive *continuous* NRI (e.g., MESA Bhatia 2025 with PREVENT: 0.092 [0.02-0.16]; MESA Bhatia 2023 with PCE: 0.096 [0.02-0.20]; Shanghai Bie 2022: 0.09 [0.03-0.14]) but **null categorical NRI** across treatment thresholds (CMCS Wang 2023: -0.013 [-0.03 to 0.00]; MESA 2023: -0.0026 [-0.03 to 0.23]; MESA 2025: 0.009 [-0.02 to 0.05]). **ApoB** showed null categorical and continuous NRI (CHNA Su 2023: 0.029 [-0.00 to 0.06]; MESA 2023: -0.0073 [-0.04 to 0.05]). Absent primary-prevention outcome trials proving Lp(a) lowering reduces first events, and given restricted public-sector access to targeted Lp(a) therapies in Hong Kong, IMACE finds insufficient evidence for routine local testing. *(Editorial note: IMACE Background p. 19 prints ">=75 nmol/L (>=50 mg/dL)", conflicting with its own adopted 2.5x factor where 50 mg/dL = 125 nmol/L.)*
+
+### Subclinical Imaging, CAC Scoring, and Pre-HF Cardiac Biomarkers
+
+**Coronary Artery Calcium (CAC) Scoring (2026 ACC/AHA, CKM, ESC 2025, ADA 2027):**
+- **Indications:** Adults 40-75 y at **PREVENT-ASCVD 5% to <10%** (intermediate) or select **3% to <5%** (borderline) when preventive pharmacotherapy is uncertain (**COR 1, A** in 2026 ACC/AHA Primary Prevention; **COR 2a, B-NR** in 2026 CKM; **CAUGHT-CAD** reduced 3-y plaque progression 15.4 vs 24.9 mm; **ESC 2025 Class IIa, B** modifier) ([[sources/2026-ACC-AHA-Circ-2026]], [[sources/Use-Predicted-Risk-Circ-2026]], [[sources/lipid-esc-2025]]). **Incidental CAC** on nongated noncardiac chest CT carries strong prognostic value (108-study meta-analysis >113,000 patients: RR 2.13 mortality, RR 2.91 MACE; NOTIFY-1 raised 6-mo statin initiation; **COR 1, B-R**), though absent CAC on NCCT should not defer therapy alone.
+- **Diabetes and select groups:** In T2D (ages 40-75 y), **CAC = 0 does not defer statin therapy** (ADA 2027 10.37, Grade E; ACC/AHA 2026); **CAC >100 AU or >=75th percentile** (or moderate-to-severe incidental CAC) supports intensifying therapy and targeting lower LDL-C (ADA 2027 10.38, Grade E; **stage 3 CKM**, COR 2a, B-NR) ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027]], [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026]]). Repeat CAC in 3-7 y is reasonable if initial CAC = 0 (COR 2a, B-NR; MESA 20%-25% convert). Noncoronary **carotid plaque ultrasound** may be considered if CAC is unavailable (COR 2b, B-NR); routine CIMT and average-risk ABI are discouraged (ADA 2027 10.39 Grade B targets ABI to asymptomatic DM >=65 y or microvascular/end-organ damage).
+
+| CAC Score (Agatston Units) | Clinical Interpretation | Preventive Action (2026 ACC/AHA & CKM) |
+|---|---|---|
+| **0 AU** | Very low coronary atherosclerosis burden | Defer LLT and repeat CAC in 3-7 y (do **not** defer in DM, active smoking, FH, LDL-C >=190 mg/dL, or strong premature family history) |
+| **1-99 AU (<75th percentile)** | Mild subclinical atherosclerosis | Moderate-intensity statin; LDL-C <100 mg/dL |
+| **100-299 AU (or >=75th %ile)** | Moderate subclinical atherosclerosis (stage 3 CKM) | Initiate/intensify statin and CKM therapy; LDL-C <70 mg/dL |
+| **300-999 AU** | Significant subclinical atherosclerosis | High-intensity statin; LDL-C <70 mg/dL (consider <55 mg/dL) |
+| **>=1,000 AU** | Severe atherosclerosis (near-ASCVD equivalent) | LDL-C <55 mg/dL; non-HDL-C <85 mg/dL |
+
+**Pre-HF Cardiac Biomarkers (2026 CKM & ADA 2027):**
+- When **PREVENT-HF 10-year risk >=5%**, measuring **BNP, NT-proBNP, or hs-cTn** (**COR 2a, B-NR** in 2026 CKM; Grade **B** in ADA 2027 10.40) identifies **pre-HF (stage 3 CKM / stage B HF)** using cutpoints **BNP >=35 pg/mL**, **NT-proBNP >=125 pg/mL**, **hs-cTnT >=14 ng/L (women) / >=22 ng/L (men)**, or **hs-cTnI >=10 ng/L (women) / >=12 ng/L (men)** ([[sources/Use-Predicted-Risk-Circ-2026]], [[sources/10-Cardiovascular-Disease-DiabetesCare-2027]]).
+- Abnormal natriuretic peptides prompt **echocardiography** (ADA 2027 10.41, Grade **A**; supported by **STOP-HF** and **PONTIAC**). In NHANES, 43.7% of adults with PREVENT-HF >=5% had >=1 elevated biomarker (vs 29% using STOP-HF criteria); pairing hs-cTn with NT-proBNP mitigates reduced natriuretic peptide sensitivity in obesity.
+
+**Imaging vs Risk Scores (REACT Atlas) and Post-MI-Rule-Out Troponin (TARGET-CTCA):**
+- **REACT Atlas:** Among 16,808 adults aged 18-70 y without known ASCVD, **57.1%** had silent atherosclerosis on imaging (8.7% M / 6.7% F aged 18-29 y; only 1.9% M / 8.1% F aged 60-70 y had no plaque). High SCORE2 risk had **99.8% specificity** but only **1.9% sensitivity** (identifying 0.5% with single-territory and 3.8% with combined disease). Among adults aged 30-39 y with coronary plaque, **41.8% of men and 48.4% of women had CAC = 0** ([[sources/Silent-Atherosclerosis-NEJM-2026]]; see [[concepts/Subclinical-Atherosclerosis]]).
+- **TARGET-CTCA:** In patients with acute chest pain where MI was ruled out but peak hs-cTn lay between >5 ng/L and the sex-specific 99th percentile, CTCA detected obstructive CAD in 22.6% and increased preventive therapy, yet did **not** reduce hard MI or cardiac death (7.1% vs 7.3%; adj HR 0.95) ([[sources/TARGET-CTCA-NEJM-2026]]; see [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]]).
+
+### Expected Benefit Framework, Life-Stage Evidence (30-Year Risk & STAREE), and CKM Screening
+
+The 2026 AHA/ACC scientific statement operationalizes **ARR = Risk (untreated) x RRR** and **NNT = 1 / ARR** (prior frameworks generally favor NNT <50 to 75). Modeling a 20% MACE RRR (typical for SGLT2i or GLP-1-based therapy; SOUL oral semaglutide HR 0.86, 18-RCT meta-analysis n = 53,002) illustrates why risk thresholds govern therapy yield ([[sources/Use-Predicted-Risk-Circ-2026]]):
+
+| Illustrative CKM Case (RRR = 0.20) | 10-y PREVENT-CVD | 10-y ARR | 10-y NNT |
+|---|---|---|---|
+| **Case 1:** 40 y M, TC 200, HDL 60, SBP 120, BMI 30, eGFR 140, T2D | 3.0% | 0.6% | **167** |
+| **Case 2:** 50 y M, TC 210, HDL 38, SBP 120, BMI 28, eGFR 75, T2D | 7.5% | 1.5% | **67** |
+| **Case 3:** 55 y F, TC 210, HDL 30, SBP 140, BMI 30, eGFR 55, T2D, treated | 20.0% | 4.0% | **25** |
+
+- **CKM-Staged Screening Cadence (2026 ACC/AHA):** Annually assess BMI/waist and BP across all adult stages; screen lipids/glycemia/eGFR every 5 y (stage 0), every 2-3 y (stage 1), and annually with eGFR + uACR (stages 2-4; every 3-6 mo in advanced CKM) alongside routine clinician-patient risk discussion (COR 1, B-NR) and SDOH screening (COR 1, B-R) ([[sources/2026-ACC-AHA-Circ-2026]], [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026]]).
+- **Younger adults and 30-year risk:** In adults 30-59 y with low 10-year risk, PREVENT 30-year estimates and age-/sex-specific percentiles (75th percentile parallels CAC >=75th) guide early counseling; LDL-C 160-189 mg/dL or 30-year risk >=10% supports moderate-intensity statin consideration (COR 2a) ([[sources/lipid-aha-2026]], [[sources/Use-Predicted-Risk-Circ-2026]]).
+- **Adults >=70 years (STAREE, 2026):** In 9,971 adults >=70 y without CVD, diabetes, or dementia randomized to atorvastatin 40 mg vs placebo (median 5.9 y), **major CV events fell from 15.5 to 10.9 per 1,000 person-years (HR 0.70, 95% CI 0.61-0.82; P <0.001)**, driven by nonfatal MI (HR 0.58) and revascularization (HR 0.57), while **disability-free survival (HR 0.94; P = 0.25)** and **CV death (74 vs 74; HR 1.00)** were unchanged, with excess hepatobiliary adverse events (**3.3% vs 0.9%**) ([[sources/lipid-staree-nejm-2026]]; see [[concepts/Dyslipidemia-Management]]).
+
+### Emerging Genetic and Hematologic Modifiers (PRS, DTC-GT, and CHIP)
+
+- **Clinical Polygenic Risk Scores (PRS):** High CAD PRS adds predictive power beyond traditional factors (especially <55 y) and tracks greater absolute LLT benefit in post hoc RCTs, but lacks methodological standardization for routine stand-alone screening ([[sources/lipid-aha-2026]]; see [[concepts/Polygenic-Risk-Score]]).
+- **Direct-to-Consumer (DTC-GT) PRS:** **No DTC cardiovascular PRS has FDA clearance or approval.** Opaque algorithms, array-based genotyping gaps, absence of clinical/medication integration, and severe European-ancestry GWAS bias make DTC PRS non-interchangeable with physician-ordered scores ([[sources/consumer-genetictest-aha-2025]]; see [[concepts/DTC-Genetic-Testing]]).
+- **Clonal Hematopoiesis of Indeterminate Potential (CHIP):** Somatic **DNMT3A/TET2/ASXL1** clones confer **1.7- to 2-fold higher ASCVD risk** (enriched 4-fold in early-onset MI; largest clones VAF >=10% and TET2/JAK2 carry highest risk), yet CHIP is excluded from PREVENT and SCORE2. Current guidance applies standard guideline-directed prevention without a validated risk-adjustment multiplier ([[sources/ch-aha-2026]]; see [[concepts/Clonal-Hematopoiesis]]).
+
+## Contradictions & Open Questions
+
+- **Lp(a) and ApoB testing divergence (IMACE 2026 vs Western guidelines):** ACC/AHA 2026, ESC/EAS 2025, and ADA 2027 endorse universal once-lifetime Lp(a) testing despite absent positive outcome trials (pelacarsen Lp(a)HORIZON stopped early for lack of benefit). IMACE 2026 (R4) concludes evidence is insufficient for routine primary-prevention Lp(a) or ApoB testing in Hong Kong due to null categorical NRI across Chinese and multi-ethnic cohorts and restricted public-sector drug access.
+- **Global transportability and regional recalibration of PREVENT:** Although race-free, PREVENT was derived in US cohorts (2.6% Asian) and displays diverging calibration across East Asia: well-calibrated for ASCVD in Korea NHIS (but overpredicting HF in men), underestimating ASCVD by 29.4% in Chinese men in Kailuan (Li 2026), poor discrimination in CHARLS (AUC 0.61-0.62), and subgroup divergence across disaggregated Asian and NHPI groups (Au 2026). Optional US ZIP-code SDI is non-transportable to Asia.
+- **Local vs regional recalibration in East Asia:** In Singapore MEC1/SEED (Lim 2026), low-risk SCORE2-AP overestimated risk in Chinese adults despite matching WHO mortality cutoffs, whereas locally recalibrated PCE-W achieved superior calibration and net benefit. In Hong Kong, SCORE2-AP recalibration drew <1% of its derivation data locally (80.6% South Korea), leaving exclusively local prospective validation an IMACE 2026 priority.
+- **Asian BMI and waist circumference staging mismatch:** Retaining BMI >=30 kg/m2 and waist >=102/88 cm for CKM stage 1 entry conflicts with Asian "lean obesity" risk data; prospective trials testing whether BMI >=25 kg/m2 or IDF waist cutpoints (>=90/80 cm) improve outcomes remain lacking.
+- **Non-interchangeable risk thresholds across societies:** Nominal 10% "high risk" cutoffs differ sharply in meaning across PREVENT-ASCVD (hard ASCVD), PREVENT-CVD (total CVD including HF; >=7.5% HTN/T2D vs >=10% statin vs >=20% stage 3 CKM), SCORE2/SCORE2-OP (fatal + nonfatal CVD, age-specific European bands), and China-PAR (includes hemorrhagic stroke, no competing risk). Applying thresholds from one guideline to another equation misclassifies treatment eligibility.
+- **Age >=70 risk-based eligibility vs STAREE split verdict:** Age alone pushes most adults >=70 y past moderate-risk thresholds in SCORE2-OP and PREVENT, yet STAREE demonstrated reduced nonfatal events without improving disability-free survival or CV death and with four-fold hepatobiliary adverse events. Risk calculators cannot communicate that trade-off directly.
+- **Imaging vs risk scores and missing outcome RCTs:** REACT shows profound discordance between SCORE2 and subclinical plaque (1.9% sensitivity), especially in young adults, yet no RCT confirms that CAC-guided, carotid-plaque-guided, CCTA-guided, or repeat-CAC strategies reduce hard ASCVD events. IMACE 2026 excludes subclinical imaging and non-lipid biomarkers altogether.
+- **Unresolved emerging modifiers and source caveats:** Quantitative weighting of risk enhancers, CHIP, and standardized clinical PRS remains undefined. Methodological caveats persist across the literature, including non-equivalent grading frameworks (SIGN 50 2025 vs GRADE vs COR/LOE), omitted country-region assignment tables in the SCORE2-AP PMC XML extract, and swapped split labels plus inverted mean-calibration definitions in the Kailuan validation paper.
+
+## Related Topics & Sources
+
+### Related Concepts and Entities
+- [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Cardiovascular-Kidney-Metabolic (CKM) Syndrome]]
+- [[concepts/Dyslipidemia|Dyslipidemia]]
+- [[concepts/Dyslipidemia-Management|Dyslipidemia Management]]
+- [[concepts/Lipoprotein-a|Lipoprotein(a)]]
+- [[concepts/Familial-Hypercholesterolemia|Familial Hypercholesterolemia]]
+- [[concepts/Subclinical-Atherosclerosis|Subclinical Atherosclerosis]]
+- [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain|CT Coronary Angiography in Acute Chest Pain]]
+- [[concepts/Polygenic-Risk-Score|Polygenic Risk Score]]
+- [[concepts/DTC-Genetic-Testing|DTC Genetic Testing]]
+- [[concepts/Clonal-Hematopoiesis|Clonal Hematopoiesis]]
+- [[concepts/Chronic-Kidney-Disease|Chronic Kidney Disease]]
+- [[concepts/Hypertension-Management|Hypertension Management]]
+- [[concepts/Visceral-Adiposity|Visceral Adiposity]]
+- [[concepts/Adverse-Pregnancy-Outcomes|Adverse Pregnancy Outcomes]]
+- [[entities/Type-2-Diabetes|Type 2 Diabetes]]
+- [[entities/Hypertension|Hypertension]]
+- [[entities/Heart-Failure|Heart Failure]]
+- [[entities/Obesity|Obesity]]
+
+### Sources
+- [[sources/Risk-Assessment-IMACE-2026|IMACE 2026: Cardiovascular Disease (CVD) Risk Assessment Tools (Hong Kong)]] (very high)
+- [[sources/IMACE-CPG002-2026|IMACE 2026: Elective PCI in Chronic Coronary Syndrome]] (very high; GRADE framework contrast)
+- [[sources/2026-ACC-AHA-Circ-2026|2026 ACC/AHA Primary Prevention Guideline]] (very high)
+- [[sources/lipid-aha-2026|2026 ACC/AHA Management of Dyslipidemia Guideline]] (very high)
+- [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|2026 AHA/ACC/ADA/ASN CKM Syndrome Guideline]] (very high)
+- [[sources/Use-Predicted-Risk-Circ-2026|2026 AHA/ACC Scientific Statement: Predicted Risk & Expected Benefit in CKM]] (high)
+- [[sources/lipid-esc-2025|2025 ESC/EAS Focused Update on Dyslipidemias]] (very high)
+- [[sources/Cardiovascular-Disease-Diabetes-EHJ-2023|2023 ESC Guidelines on CVD in Patients with Diabetes]] (very high)
+- [[sources/CVD-CKD-ESC-2026|2026 ESC Guidelines on CVD and CKD]] (very high)
+- [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027 Standards of Care, Section 10: CVD and Risk Management]] (very high)
+- [[sources/HT-AHA-2025|2025 AHA/ACC High Blood Pressure Guideline]] (very high)
+- [[sources/Risk-Prediction-Cardiovascular-EHJ-2025|SCORE2 Asia-Pacific Model (EHJ 2025)]] (high)
+- [[sources/Predicting-10-Year-Circ-2016|China-PAR Project (Circulation 2016)]] (high)
+- [[sources/Cardiovascular-Disease-Risk-LancetReg-2026|Lim et al., Singapore MEC1/SEED Multi-Ethnic Validation (Lancet Reg Health West Pac 2026)]] (high)
+- [[sources/Validation-Recalibration-PCE-JACCAsia-2026|Li et al., Kailuan PCE/China-PAR/PREVENT Validation (JACC: Asia 2026)]] (high)
+- [[sources/BMI-Thresholds-PREVENT-JACCAsia-2026|Li, Ni, Lin: BMI Thresholds and PREVENT Equation for Asians (JACC: Asia 2026)]] (high)
+- [[sources/lipid-staree-nejm-2026|STAREE Trial (NEJM 2026)]] (very high)
+- [[sources/Silent-Atherosclerosis-NEJM-2026|REACT Atlas (NEJM 2026)]] (high)
+- [[sources/TARGET-CTCA-NEJM-2026|TARGET-CTCA Trial (NEJM 2026)]] (high)
+- [[sources/ch-aha-2026|AHA 2026 Clonal Hematopoiesis Scientific Statement]] (very high)
+- [[sources/consumer-genetictest-aha-2025|AHA 2025 Direct-to-Consumer Genetic Testing Statement]] (high)
+- [[sources/lpa-aha-2021|AHA 2021 Lp(a) Scientific Statement]] (high)
