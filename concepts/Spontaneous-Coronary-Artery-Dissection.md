@@ -47,7 +47,7 @@ Coronary angiography is the primary diagnostic test and usually suffices in expe
 
 High-risk angiographic predictors of acute clinical deterioration during conservative management include isolated IMH (absence of intimal fenestration), multivessel involvement, and severe luminal stenosis (>80%) ([[sources/Spontaneous-Coronary-Artery-JACC-2020]]).
 
-When diagnosis remains uncertain, [[concepts/Intracoronary-Imaging-Guided-PCI]] with OCT offers superior spatial resolution over IVUS to identify IMH and double lumens; however, catheter instrumentation risks iatrogenic dissection or hematoma extension and should be restricted to ambiguous lesions or required PCI (limiting pullback to the proximal hematoma). Cardiac MRI with [[concepts/Late-Gadolinium-Enhancement]] confirms territorial infarction and excludes myocarditis or cardiomyopathy, but a normal CMR does not rule out SCAD: CMR was normal in 39% at median 423 days post-SCAD in one cohort and in 11% (2 of 18) imaged within 8 days in another ([[sources/Spontaneous-Coronary-Artery-JACC-2020]]). Coronary CTA detects acute dissection planes in <15% of cases (more commonly abrupt luminal narrowing or sleeve-like hematoma) and lacks spatial resolution for distal vessels.
+When diagnosis remains uncertain, [[concepts/Imaging-Guided-PCI]] with OCT offers superior spatial resolution over IVUS to identify IMH and double lumens; however, catheter instrumentation risks iatrogenic dissection or hematoma extension and should be restricted to ambiguous lesions or required PCI (limiting pullback to the proximal hematoma). Cardiac MRI with [[concepts/Late-Gadolinium-Enhancement]] confirms territorial infarction and excludes myocarditis or cardiomyopathy, but a normal CMR does not rule out SCAD: CMR was normal in 39% at median 423 days post-SCAD in one cohort and in 11% (2 of 18) imaged within 8 days in another ([[sources/Spontaneous-Coronary-Artery-JACC-2020]]). Coronary CTA detects acute dissection planes in <15% of cases (more commonly abrupt luminal narrowing or sleeve-like hematoma) and lacks spatial resolution for distal vessels.
 
 ### Acute Management and Revascularization
 
@@ -113,7 +113,7 @@ Long-term MACE is driven primarily by recurrent SCAD (reported at 10%–30% acro
 | [[concepts/Cardiac-Rehabilitation]] | COR 1 cornerstone for physical conditioning, symptom management, and psychosocial recovery |
 | [[concepts/Sports-Cardiology-SDM]] | Exercise counseling and restriction from competitive sports post-SCAD |
 | [[entities/Chronic-Coronary-Disease]] | Long-term outpatient secondary prevention, beta-blocker, and FMD screening recommendations |
-| [[concepts/Intracoronary-Imaging-Guided-PCI]] | Selective OCT/IVUS role for ambiguous Type 3 SCAD and PCI guidance |
+| [[concepts/Imaging-Guided-PCI]] | Selective OCT/IVUS role for ambiguous Type 3 SCAD and PCI guidance |
 | [[entities/Takotsubo]] | Key ventriculographic mimic of LAD SCAD in middle-aged women |
 
 ### Sources

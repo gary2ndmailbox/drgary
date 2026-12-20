@@ -98,7 +98,7 @@ In the culprit-lesion-only group, nonculprit lesions were left untreated at the 
 - [[concepts/Complete-Revascularization]]
 - [[entities/Acute-Coronary-Syndrome]]
 - [[concepts/IABP]]
-- [[concepts/Fractional-Flow-Reserve]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[concepts/Cardiorenal-Syndrome]]
 
 ## Key Entities Mentioned

@@ -126,7 +126,7 @@ Spontaneous coronary artery dissection (SCAD), intramural hematoma, fibromuscula
 - [[concepts/Preeclampsia]]
 - [[concepts/Beta-Blockers]]
 - [[concepts/DAPT-Strategies]]
-- [[concepts/Intracoronary-Imaging-Guided-PCI]]
+- [[concepts/Imaging-Guided-PCI]]
 - [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]]
 - [[concepts/Late-Gadolinium-Enhancement]]
 - [[concepts/Cardiac-Rehabilitation]]
@@ -139,7 +139,7 @@ Spontaneous coronary artery dissection (SCAD), intramural hematoma, fibromuscula
 
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/Chronic-Coronary-Disease]]
-- [[entities/Left-Main-Coronary-Disease]]
+- [[concepts/Coronary-Revascularization]]
 - [[entities/Hypertension]]
 - [[entities/Marfan-Syndrome]]
 - [[entities/Loeys-Dietz-Syndrome]]

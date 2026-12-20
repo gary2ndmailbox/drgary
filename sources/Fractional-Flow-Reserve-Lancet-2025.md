@@ -117,7 +117,7 @@ In SYNTAX (5-year hard composite difference 8% favoring CABG; death 5.4%, MI 7.3
 - **Demographics and trial selection:** Low representation of women (18%), Black patients (2%), and other minority ethnic groups. Participants were selected by heart teams as suitable candidates for both procedures, limiting extrapolation to anatomically extreme disease or left main CAD.
 
 ## Key Concepts Mentioned
-- [[concepts/Fractional-Flow-Reserve]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/DES]]
 - [[entities/Type-2-Diabetes]]
@@ -125,9 +125,9 @@ In SYNTAX (5-year hard composite difference 8% favoring CABG; death 5.4%, MI 7.3
 - [[entities/Ischemic-Stroke]]
 - [[entities/Atrial-Fibrillation]]
 - [[concepts/Chronic-Kidney-Disease]]
-- [[concepts/Intracoronary-Imaging-Guided-PCI]]
+- [[concepts/Imaging-Guided-PCI]]
 - [[concepts/DAPT-Strategies]]
-- [[concepts/Angiography-Based-Coronary-Physiology]]
+- [[concepts/Coronary-Physiology-Guidance]]
 
 ## Key Entities Mentioned
 FAME 3 trial, SYNTAX trial, FREEDOM trial, BEST trial, three-vessel coronary artery disease, myocardial infarction, stroke, atrial fibrillation, acute kidney injury, zotarolimus-eluting stent, Resolute Integrity, Resolute Onyx, coronary pressure wire, adenosine, left internal thoracic artery graft, aspirin, statin, beta-blocker, renin-angiotensin system inhibitor, SYNTAX score, functional SYNTAX score

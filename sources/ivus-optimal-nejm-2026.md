@@ -88,10 +88,10 @@ IVUS guidance, unprotected left main coronary artery disease, PCI, angiography-g
 - Stroke finding (HR 3.11) requires cautious interpretation: low absolute event numbers, CI spanning 1.00 to 9.65, unexplained mechanism, median onset 19 months post-procedure
 
 ## Key Concepts Mentioned
-- [[concepts/Intracoronary-Imaging-Guided-PCI]] — central intervention; trial specifically evaluates IVUS guidance in left main PCI
+- [[concepts/Imaging-Guided-PCI]] — central intervention; trial specifically evaluates IVUS guidance in left main PCI
 
 ## Key Entities Mentioned
-- [[entities/Left-Main-Coronary-Disease]] — the target disease; OPTIMAL is the pivotal trial for this entity
+- [[concepts/Coronary-Revascularization]] — the target disease; OPTIMAL is the pivotal trial for this entity
 - [[entities/Chronic-Coronary-Disease]] — CCS patients comprised 50.8% of enrolment
 
 ## Wiki Pages Updated

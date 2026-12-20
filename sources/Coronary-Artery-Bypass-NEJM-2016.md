@@ -68,7 +68,7 @@ STICHES · STICH · Coronary-artery bypass grafting · Ischemic cardiomyopathy �
 - [[entities/HFrEF]] — core trial population (LVEF ≤35% due to ischemic cardiomyopathy)
 - [[entities/Heart-Failure]] — broader clinical syndrome and hospitalization outcomes
 - [[entities/Chronic-Coronary-Disease]] — multivessel coronary artery disease amenable to CABG
-- [[entities/Left-Main-Coronary-Disease]] — excluded from randomization when stenosis ≥50%
+- [[concepts/Coronary-Revascularization]] — excluded from randomization when stenosis ≥50%
 - [[entities/ICD]] — downstream device therapy (17.2% vs 19.6% alone or with CRT)
 - [[entities/CRT-Devices]] — downstream device therapy in combination with ICD
 - Coronary-artery bypass grafting (CABG) — study intervention (91.0% arterial/LIMA conduit use)

@@ -122,7 +122,7 @@ Primary outcome completion was 148/151 (98%; analyzed n=73 intervention, n=75 co
 
 - [[concepts/Coronary-Microvascular-Dysfunction]]
 - [[concepts/Coronary-Vasospasm]]
-- [[concepts/Fractional-Flow-Reserve]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[concepts/Pharmacological-Provocation-Testing]]
 - [[concepts/Beta-Blockers]]
 - [[concepts/Cardiac-Rehabilitation]]

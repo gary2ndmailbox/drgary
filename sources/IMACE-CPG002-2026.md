@@ -143,19 +143,19 @@ Chronic coronary syndrome, elective percutaneous coronary intervention, guidelin
 
 ## Key Concepts Mentioned
 
-- [[concepts/Intracoronary-Imaging-Guided-PCI]]
-- [[concepts/Fractional-Flow-Reserve]]
-- [[concepts/Instantaneous-Wave-Free-Ratio]]
-- [[concepts/Angiography-Based-Coronary-Physiology]]
+- [[concepts/Imaging-Guided-PCI]]
+- [[concepts/Coronary-Physiology-Guidance]]
+- [[concepts/Coronary-Physiology-Guidance]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[concepts/Complete-Revascularization]]
-- [[concepts/CCTA-Guided-PCI]]
+- [[concepts/Imaging-Guided-PCI]]
 - [[concepts/DAPT-Strategies]]
 - [[concepts/Beta-Blockers]]
 
 ## Key Entities Mentioned
 
 - [[entities/Chronic-Coronary-Disease]]
-- [[entities/Left-Main-Coronary-Disease]]
+- [[concepts/Coronary-Revascularization]]
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/DES]]
 - Statins, antiplatelet therapy, calcium channel blockers, nitrates, antihypertensive therapy

@@ -91,7 +91,7 @@ The question of whether to perform percutaneous coronary intervention (PCI) for 
 ## Connections
 - Related to [[concepts/TAVI]] — the valve intervention in which PCI is adjunctive
 - Related to [[concepts/Aortic-Stenosis]] — the primary indication driving TAVI
-- Related to [[concepts/Fractional-Flow-Reserve]] — physiological lesion assessment tool used in NOTION-3
+- Related to [[concepts/Coronary-Physiology-Guidance]] — physiological lesion assessment tool used in NOTION-3
 - Related to [[entities/Chronic-Coronary-Disease]] — the stable CAD phenotype in TAVI candidates
 - Related to [[concepts/NSTEMI-Elderly-Invasive-Strategy]] — shared population (elderly, often frail patients with coronary disease)
 

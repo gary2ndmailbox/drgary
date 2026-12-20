@@ -105,7 +105,7 @@ Standard 12-lead STEMI criteria miss a significant minority of acute coronary oc
 - [[concepts/ECG-Ventricular-Hypertrophy]]
 - [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[concepts/Fractional-Flow-Reserve]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[concepts/Acute-Aortic-Syndrome]]
 - [[concepts/Pulmonary-Embolism-Management]]
 - [[concepts/Pericarditis]]
@@ -120,7 +120,7 @@ Standard 12-lead STEMI criteria miss a significant minority of acute coronary oc
 ## Key Entities Mentioned
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/Chronic-Coronary-Disease]]
-- [[entities/Left-Main-Coronary-Disease]]
+- [[concepts/Coronary-Revascularization]]
 - [[entities/Pulmonary-Embolism]]
 - [[entities/Heart-Failure]]
 - [[entities/Hypertension]]

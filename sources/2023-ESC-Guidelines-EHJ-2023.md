@@ -169,7 +169,7 @@ Acute coronary syndrome, ST-elevation myocardial infarction, non-ST-elevation ac
 - [[concepts/Dyslipidemia-Management]]: early high-intensity statin, LDL-C <1.4 and <1.0 mmol/L targets, ezetimibe, and PCSK9i
 - [[concepts/Colchicine-in-Cardiovascular-Disease]]: low-dose colchicine (Class IIb/A) post-ACS
 - [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]]: Class III against routine early CCTA; Class IIa in uncertain/non-elevated hs-cTn
-- [[concepts/Intracoronary-Imaging-Guided-PCI]]: IVUS/OCT guidance (Class IIa/A) and ambiguous culprits (Class IIb/C)
+- [[concepts/Imaging-Guided-PCI]]: IVUS/OCT guidance (Class IIa/A) and ambiguous culprits (Class IIb/C)
 - [[concepts/Cardiac-Rehabilitation]]: comprehensive exercise-based CR (Class I/A) and telerehabilitation
 - [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]]: MRA Class I/A for LVEF ≤40% with HF or diabetes
 - [[concepts/Cardiopulmonary-Resuscitation]]: OHCA angiography timing (COACT/TOMAHAWK) and temperature control

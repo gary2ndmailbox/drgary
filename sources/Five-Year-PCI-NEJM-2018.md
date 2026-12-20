@@ -91,13 +91,13 @@ FAME 2 demonstrated durable 5-year benefit for revascularizing ischemia-producin
 - **Unmeasured <50% stenoses and baseline imbalance:** Lesions <50% angiographic diameter were not evaluated by FFR, potentially leaving some hemodynamically significant proximal lesions unmeasured. More PCI patients had LVEF <50% at baseline (18.6% vs 12.7%; P=0.02).
 
 ## Key Concepts Mentioned
-- [[concepts/Fractional-Flow-Reserve]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/DES]]
 - [[entities/Type-2-Diabetes]]
 - [[entities/Ischemic-Stroke]]
-- [[concepts/Instantaneous-Wave-Free-Ratio]]
-- [[concepts/Angiography-Based-Coronary-Physiology]]
+- [[concepts/Coronary-Physiology-Guidance]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[concepts/Complete-Revascularization]]
 - [[concepts/PCI-Before-TAVI]]
 

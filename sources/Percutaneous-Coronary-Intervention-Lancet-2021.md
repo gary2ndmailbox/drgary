@@ -110,7 +110,7 @@ No statistically significant treatment-by-subgroup interactions were detected fo
 - **Unadjusted multiple testing and heart-team selection:** No multiplicity correction was applied across secondary endpoints or subgroups (though spontaneous MI and repeat revascularization P<0.0001 make chance unlikely). Enrolled patients were judged eligible for both procedures by interdisciplinary teams; local expertise and patient preferences remain essential to individual decision-making.
 
 ## Key Concepts Mentioned
-- [[entities/Left-Main-Coronary-Disease]]
+- [[concepts/Coronary-Revascularization]]
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/Type-2-Diabetes]]
@@ -118,7 +118,7 @@ No statistically significant treatment-by-subgroup interactions were detected fo
 - [[entities/Ischemic-Stroke]]
 - [[entities/Peripheral-Artery-Disease]]
 - [[entities/COPD]]
-- [[concepts/Intracoronary-Imaging-Guided-PCI]]
+- [[concepts/Imaging-Guided-PCI]]
 - [[concepts/Chronic-Kidney-Disease]]
 
 ## Key Entities Mentioned

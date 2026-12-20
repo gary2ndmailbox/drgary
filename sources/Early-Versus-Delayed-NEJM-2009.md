@@ -136,7 +136,7 @@ Acute coronary syndromes, non-ST-segment elevation myocardial infarction, unstab
 - TIMACS trial: Timing of Intervention in Acute Coronary Syndromes randomized trial (NCT00552513)
 - OASIS-5 trial: parent randomized trial (NCT00139815) from which the first 1,633 TIMACS patients were recruited
 - GRACE risk score: Global Registry of Acute Coronary Events score (>140 vs ≤140 prespecified stratification)
-- [[entities/Left-Main-Coronary-Disease]]: detected in 10.0% (early) and 9.5% (delayed) on angiography
+- [[concepts/Coronary-Revascularization]]: detected in 10.0% (early) and 9.5% (delayed) on angiography
 - [[entities/Heart-Failure]]: 6-month clinical outcome (5.3% vs 5.7%)
 - [[entities/Ischemic-Stroke]]: primary composite component (stroke 1.3% vs 1.4% at 6 months)
 - [[entities/Type-2-Diabetes]]: baseline comorbidity (diabetes present in 26.5% vs 27.4%)

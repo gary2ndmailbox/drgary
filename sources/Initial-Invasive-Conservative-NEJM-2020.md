@@ -117,10 +117,10 @@ Over a median of 3.2 years, an initial invasive strategy did not reduce the risk
 
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[entities/Left-Main-Coronary-Disease]]
+- [[concepts/Coronary-Revascularization]]
 - [[entities/Heart-Failure]]
 - [[concepts/Complete-Revascularization]]
-- [[concepts/Fractional-Flow-Reserve]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]]
 - [[concepts/Dyslipidemia-Management]]
 - [[concepts/Chronic-Kidney-Disease]]
@@ -134,7 +134,7 @@ Over a median of 3.2 years, an initial invasive strategy did not reduce the risk
 - Heart failure
 - Unstable angina
 - Resuscitated cardiac arrest
-- [[entities/Left-Main-Coronary-Disease|Unprotected left main coronary artery disease]]
+- [[concepts/Coronary-Revascularization|Unprotected left main coronary artery disease]]
 - Drug-eluting stents ([[entities/DES]])
 - Percutaneous coronary intervention (PCI)
 - Coronary artery bypass grafting (CABG)

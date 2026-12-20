@@ -85,8 +85,8 @@ Vulnerable plaque, preventive PCI, optimal medical therapy, fractional flow rese
 
 - [[concepts/Subclinical-Atherosclerosis]]
 - [[concepts/Atherosclerosis-Pathophysiology]]
-- [[concepts/Intracoronary-Imaging-Guided-PCI]]
-- [[concepts/Fractional-Flow-Reserve]]
+- [[concepts/Imaging-Guided-PCI]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[concepts/Complete-Revascularization]]
 - [[concepts/DAPT-Strategies]]
 - [[concepts/Dyslipidemia-Management]]

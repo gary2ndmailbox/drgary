@@ -86,9 +86,9 @@ Vessel fractional flow reserve, vFFR, fractional flow reserve, FFR, angiography-
 - **Prespecified cost-effectiveness analysis pending:** Higher revascularization rate with vFFR vs shorter/simpler procedure creates an unresolved economic trade-off
 
 ## Key Concepts Mentioned
-- [[concepts/Angiography-Based-Coronary-Physiology]] — vFFR as the intervention tested; validated noninferior to FFR in this source
-- [[concepts/Fractional-Flow-Reserve]] — comparator strategy; ≤0.80 threshold; adenosine/pressure-wire requirements
-- [[concepts/Instantaneous-Wave-Free-Ratio]] — resting alternative to FFR (iFR); not directly tested but contextually related
+- [[concepts/Coronary-Physiology-Guidance]] — vFFR as the intervention tested; validated noninferior to FFR in this source
+- [[concepts/Coronary-Physiology-Guidance]] — comparator strategy; ≤0.80 threshold; adenosine/pressure-wire requirements
+- [[concepts/Coronary-Physiology-Guidance]] — resting alternative to FFR (iFR); not directly tested but contextually related
 - [[concepts/Complete-Revascularization]] — ACS context for physiological assessment
 
 ## Key Entities Mentioned

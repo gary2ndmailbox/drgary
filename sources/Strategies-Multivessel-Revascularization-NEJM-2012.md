@@ -114,7 +114,7 @@ FREEDOM confirmed the earlier retrospective diabetic subgroup signal from BARI (
 - [[concepts/Dyslipidemia-Management]]
 - [[concepts/Hypertension-Management]]
 - [[concepts/Beta-Blockers]]
-- [[concepts/Fractional-Flow-Reserve]]
+- [[concepts/Coronary-Physiology-Guidance]]
 
 ## Key Entities Mentioned
 FREEDOM trial, BARI trial, CARDia trial, SYNTAX trial, ARTS trial, BARI-2D trial, coronary artery disease, diabetes mellitus, myocardial infarction, stroke, left internal thoracic artery graft, sirolimus-eluting stent, paclitaxel-eluting stent, abciximab, clopidogrel, aspirin, statins, beta-blockers, ACE inhibitors, angiotensin-receptor blockers, thiazolidinedione, insulin, EuroSCORE, SYNTAX score, NIH Stroke Scale, Rankin scale

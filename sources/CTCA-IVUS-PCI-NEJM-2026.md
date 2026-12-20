@@ -92,9 +92,9 @@ Coronary CT angiography, FFR-CT, intravascular ultrasound, percutaneous coronary
 
 ## Key Concepts Mentioned
 
-- [[concepts/CCTA-Guided-PCI]] — the strategy tested and its evidence base
-- [[concepts/Intracoronary-Imaging-Guided-PCI]] — IVUS and OCT guidance for PCI
-- [[concepts/Angiography-Based-Coronary-Physiology]] — FFR-CT and other physiological assessment tools
+- [[concepts/Imaging-Guided-PCI]] — the strategy tested and its evidence base
+- [[concepts/Imaging-Guided-PCI]] — IVUS and OCT guidance for PCI
+- [[concepts/Coronary-Physiology-Guidance]] — FFR-CT and other physiological assessment tools
 - [[concepts/Complete-Revascularization]] — the broader revascularization framework
 - [[concepts/PCI-Before-TAVI]] — pre-procedural planning in a related structural population
 
@@ -102,7 +102,7 @@ Coronary CT angiography, FFR-CT, intravascular ultrasound, percutaneous coronary
 
 - [[entities/Chronic-Coronary-Disease]] — the predominant clinical presentation
 - [[entities/Acute-Coronary-Syndrome]] — stabilized non-ST-elevation ACS was eligible
-- [[entities/Left-Main-Coronary-Disease]] — excluded from the trial
+- [[concepts/Coronary-Revascularization]] — excluded from the trial
 
 ## Wiki Pages Updated
 

@@ -67,7 +67,7 @@ Classic STEMI requires persistent J-point STE ≥1 mm in ≥2 contiguous leads (
 ### Related Topics
 - Part of [[entities/Acute-Coronary-Syndrome]] — shared triage, 5th Universal Definition, and post-discharge secondary prevention
 - Sister pathway: [[concepts/NSTE-ACS-Management]] — NSTEMI and unstable angina management
-- **Revascularization & shock:** [[concepts/Complete-Revascularization]] · [[concepts/Cardiogenic-Shock]] · [[concepts/Cardiogenic-Shock-Trials]] · [[concepts/Intracoronary-Imaging-Guided-PCI]]
+- **Revascularization & shock:** [[concepts/Complete-Revascularization]] · [[concepts/Cardiogenic-Shock]] · [[concepts/Cardiogenic-Shock-Trials]] · [[concepts/Imaging-Guided-PCI]]
 - **ECG & diagnosis:** [[concepts/ST-T-Changes]] · [[concepts/Hyperacute-T-waves]] · [[concepts/Sgarbossa-Criteria]] · [[entities/PMCardio-Queen-of-Hearts]]
 - **Pharmacotherapy & rehab:** [[concepts/DAPT-Strategies]] · [[concepts/Beta-Blocker-Post-MI]] · [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] · [[concepts/Dyslipidemia-Management]] · [[concepts/Cardiac-Rehabilitation]]
 

@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Atrial Cardiomyopathy"
 tags: [atrial-cardiomyopathy, atrial-fibrillation, heart-failure, atrial-fibrosis, electrocardiography]
-last_updated: 2026-10-26
+last_updated: 2026-12-20
 aliases: ["AtCM", "Atrial Myopathy"]
 summary: "Atrial cardiomyopathy (AtCM) is defined as \"electrical and mechanical dysfunction of the atria, resulting from underlying pathological changes that lead to atrial enlargement or atrial fibrosis, with the..."
 ---
@@ -73,7 +73,7 @@ The 'common soil hypothesis' proposes that shared stressors — ageing, cardio-m
 - **BMP10** (bone morphogenetic protein 10): atrial-specific ligand; elevated levels reflect more severely altered atrial structure; linked to adverse CV events, higher AF recurrence after rhythm control, and late postoperative AF
 - **Mid-regional proANP**: emerging specific biomarker for AtCM in HFpEF; thresholds require further research
 - **ANP**: defective in failing atrium; anti-hypertrophic, anti-arrhythmic, and autophagy-stimulating; excessive ANP production can paradoxically lead to isolated atrial amyloidosis
-- **BNP/NT-proBNP**: utility for AtCM unclear; ARCADIA trial (BNP >250 pg/ml + PTF-V1 as AtCM markers; apixaban vs aspirin for cryptogenic stroke prevention) was stopped early for futility ([[sources/atrial-cmp-esc-2025]], rating: high)
+- **BNP/NT-proBNP:** Utility for AtCM-guided anticoagulation remains unestablished. In [[sources/Apixaban-Prevent-Recurrence-JAMA-2024|ARCADIA]] (rating: very high; n=1,015 cryptogenic stroke patients without AF, qualifying via NT-proBNP >250 pg/mL [61.1%], PTFV1 >5,000 μV × ms [53.4%], or LA diameter index ≥3 cm/m²), apixaban showed no reduction in recurrent stroke versus aspirin (4.4% vs 4.4%/year; 40 vs 40 events; HR 1.00, 95% CI 0.64–1.55; log-rank P=0.99) and was stopped early for futility (interim HR 1.03; conditional power 19%), with 0 vs 7 symptomatic intracranial hemorrhages (0% vs 1.1%/year) and comparable non-ICH major bleeding (0.7% vs 0.8%/year; HR 1.02, 95% CI 0.29–3.52).
 
 ### Molecular Mechanisms
 - **NLRP3 inflammasome:** Activated by metabolic/cardiovascular disorders → IL-1β/IL-18 release → fibro-inflammatory cycle in atrial cardiomyocytes, immune cells, fibroblasts → creates and perpetuates AF substrate. Largest colchicine RCTs show **no significant AF prevention** — conventional anti-inflammatory therapy has mixed results. ([[sources/atrial-cmp-esc-2025]], rating: high)
@@ -110,7 +110,7 @@ The 'common soil hypothesis' proposes that shared stressors — ageing, cardio-m
 ## Contradictions / Open Questions
 - **CORIN LOF: mouse fibrosis discrepancy:** *Corin*⁻/⁻ mice develop hypertension and cardiac hypertrophy but not atrial fibrosis — yet both human siblings had prominent LA fibrosis. Whether this reflects species differences in atrial ANP sensitivity, longer life exposure, or LA-specific signalling pathways remains unresolved [[sources/corin-acmp-nejm-2023]] (rating: medium)
 - **AtCM framework vs. AF-first diagnostic paradigm:** Current AHA/ESC AF staging positions AF as the primary entity; AtCM framework positions AF as a late manifestation or consequence of underlying atrial disease. This re-frames the relationship between AF and stroke — LA size and LASr predict stroke better than AF episodes per se, challenging AF-centric risk stratification. ([[sources/atrial-cmp-esc-2025]], rating: high)
-- **ARCADIA trial futility (apixaban vs. aspirin in AtCM-defined cryptogenic stroke):** Stopped early with no benefit — raises the question of whether the AtCM markers used (BNP >250 pg/mL or PTF-V1 >40 mm/ms) adequately identified the subgroup that would benefit from anticoagulation, or whether anticoagulation in AtCM without AF truly lacks efficacy. ([[sources/atrial-cmp-esc-2025]], rating: high)
+- **ARCADIA trial futility (apixaban vs. aspirin in AtCM-defined cryptogenic stroke):** [[sources/Apixaban-Prevent-Recurrence-JAMA-2024|ARCADIA]] (n=1,015; mean follow-up 1.8 years) was stopped early for futility with identical recurrent stroke rates (4.4% vs 4.4%/year; HR 1.00, 95% CI 0.64–1.55; log-rank P=0.99) and no significant biomarker interaction (NT-proBNP P=0.68, PTFV1 P=0.35, LA diameter index P=0.11), even among the 149 patients (14.7%) diagnosed with AF post-randomization (HR 0.84, 95% CI 0.19–3.74). This raises the question of whether the selected markers (NT-proBNP >250 pg/mL, PTFV1 >5,000 μV × ms, or LA diameter index ≥3 cm/m²) were confounded by subclinical AF or nonstenosing atherosclerosis, whether severe LA enlargement (underrepresented in ARCADIA) behaves differently, or whether anticoagulation in AtCM without AF genuinely lacks efficacy.
 - **Anticoagulation in AtCM without AF:** Not established; colchicine showed no AF prevention in largest RCTs; anticoagulation thresholds require dedicated trials
 - **AtCM diagnostic framework is not yet clinically validated:** No prospective trial has tested whether diagnosing AtCM earlier changes outcomes
 - **Atrial LGE quantification:** No standardised acquisition/post-processing protocol; variable results across centres; LA LGE ≥10–15% threshold not validated in large prospective cohorts
@@ -135,5 +135,6 @@ The 'common soil hypothesis' proposes that shared stressors — ageing, cardio-m
 
 ## Sources
 - [[sources/atrial-cmp-esc-2025]]
+- [[sources/Apixaban-Prevent-Recurrence-JAMA-2024|ARCADIA (JAMA 2024)]]
 - [[sources/corin-acmp-nejm-2023]]
 - [[sources/atrial-standstill-hrs-2026]]

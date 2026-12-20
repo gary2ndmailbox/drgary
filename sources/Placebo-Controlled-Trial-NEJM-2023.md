@@ -109,11 +109,11 @@ ORBITA-2 demonstrates a clear placebo-controlled antianginal benefit of PCI in s
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/Ischemic-Stroke]]
-- [[concepts/Fractional-Flow-Reserve]]
-- [[concepts/Instantaneous-Wave-Free-Ratio]]
+- [[concepts/Coronary-Physiology-Guidance]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[concepts/Complete-Revascularization]]
 - [[concepts/DAPT-Strategies]]
-- [[concepts/Intracoronary-Imaging-Guided-PCI]]
+- [[concepts/Imaging-Guided-PCI]]
 - [[concepts/Renal-Denervation]]
 
 ## Key Entities Mentioned

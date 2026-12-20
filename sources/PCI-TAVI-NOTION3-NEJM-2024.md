@@ -100,7 +100,7 @@ Percutaneous coronary intervention, transcatheter aortic valve implantation, aor
 - [[concepts/PCI-Before-TAVI]] — primary topic: FFR-guided or angiographic PCI strategy in TAVI candidates
 - [[concepts/TAVI]] — the valve intervention context for all patients in this trial
 - [[concepts/Aortic-Stenosis]] — the valve disease indication
-- [[concepts/Fractional-Flow-Reserve]] — the physiological lesion-selection tool
+- [[concepts/Coronary-Physiology-Guidance]] — the physiological lesion-selection tool
 
 ## Key Entities Mentioned
 - [[entities/Chronic-Coronary-Disease]] — stable CAD as comorbidity in TAVI population

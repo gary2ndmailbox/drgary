@@ -103,8 +103,8 @@ STEMI, multivessel coronary artery disease, nonculprit lesion PCI, instantaneous
 
 ## Key Concepts Mentioned
 - [[concepts/Complete-Revascularization]] — primary topic; iMODERN challenges immediate strategy superiority
-- [[concepts/Instantaneous-Wave-Free-Ratio]] — iFR defined and applied as the physiologic guide in the intervention arm
-- [[concepts/Intracoronary-Imaging-Guided-PCI]] — nonculprit lesion selection and PCI guidance methods
+- [[concepts/Coronary-Physiology-Guidance]] — iFR defined and applied as the physiologic guide in the intervention arm
+- [[concepts/Imaging-Guided-PCI]] — nonculprit lesion selection and PCI guidance methods
 - [[concepts/MINOCA]] — stress MRI used to distinguish ischemic perfusion defects from infarction
 
 ## Key Entities Mentioned

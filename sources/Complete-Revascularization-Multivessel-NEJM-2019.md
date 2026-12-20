@@ -86,7 +86,7 @@ From February 1, 2013 through March 6, 2017, 4,041 patients with STEMI who had u
 
 - [[concepts/Complete-Revascularization]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[concepts/Fractional-Flow-Reserve]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[concepts/DAPT-Strategies]]
 - [[concepts/Cardiogenic-Shock]]
 

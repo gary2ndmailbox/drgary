@@ -153,7 +153,7 @@ Chest pain is the second most common adult ED complaint in the United States (>6
 - [[entities/Acute-Coronary-Syndrome]]
 - [[concepts/ST-T-Changes]]
 - [[concepts/ECG]]
-- [[concepts/Fractional-Flow-Reserve]]
+- [[concepts/Coronary-Physiology-Guidance]]
 - [[concepts/MINOCA]]
 - [[concepts/Coronary-Microvascular-Dysfunction]]
 - [[concepts/Coronary-Vasospasm]]
@@ -177,7 +177,7 @@ Chest pain is the second most common adult ED complaint in the United States (>6
 ## Key Entities Mentioned
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/Chronic-Coronary-Disease]]
-- [[entities/Left-Main-Coronary-Disease]]
+- [[concepts/Coronary-Revascularization]]
 - [[entities/Pulmonary-Embolism]]
 - [[entities/Heart-Failure]]
 - [[entities/HCM]]

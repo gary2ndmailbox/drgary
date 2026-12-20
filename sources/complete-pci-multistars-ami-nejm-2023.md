@@ -87,7 +87,7 @@ STEMI, multivessel coronary artery disease, complete revascularization, immediat
 
 ## Key Concepts Mentioned
 - [[concepts/Complete-Revascularization]] — primary subject: immediate vs staged nonculprit PCI in STEMI
-- [[concepts/Intracoronary-Imaging-Guided-PCI]] — FFR and intravascular imaging were optional; low uptake in this trial
+- [[concepts/Imaging-Guided-PCI]] — FFR and intravascular imaging were optional; low uptake in this trial
 
 ## Key Entities Mentioned
 - [[entities/Acute-Coronary-Syndrome]] — STEMI management and complete revascularization strategy

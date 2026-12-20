@@ -108,7 +108,7 @@ The trial is distinctive in showing **ischemic benefit without bleeding penalty*
 ## Key Concepts Mentioned
 - [[concepts/DAPT-Strategies]] — DAPT-MVD extends evidence for extended clopidogrel-based DAPT in a selected high-ischemic, low-bleeding-risk multivessel CAD population
 - [[concepts/Complete-Revascularization]] — related multivessel CAD interventional strategy
-- [[concepts/Fractional-Flow-Reserve]] — related coronary physiology in multivessel disease
+- [[concepts/Coronary-Physiology-Guidance]] — related coronary physiology in multivessel disease
 
 ## Key Entities Mentioned
 - [[entities/Acute-Coronary-Syndrome]] — 98.3% ACS presentation

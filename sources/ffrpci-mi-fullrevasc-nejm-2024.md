@@ -84,9 +84,9 @@ Fractional flow reserve; FFR; complete revascularization; multivessel coronary a
 - 40% of complete-revascularization patients had no nonculprit intervention — dilutes ITT treatment effect toward null
 
 ## Key Concepts Mentioned
-- [[concepts/Fractional-Flow-Reserve]] — primary physiologic guidance strategy evaluated
+- [[concepts/Coronary-Physiology-Guidance]] — primary physiologic guidance strategy evaluated
 - [[concepts/Complete-Revascularization]] — FFR vs angiography guidance for nonculprit revascularization in STEMI; timing context
-- [[concepts/Instantaneous-Wave-Free-Ratio]] — related physiologic index validated equivalent to FFR in stable CAD
+- [[concepts/Coronary-Physiology-Guidance]] — related physiologic index validated equivalent to FFR in stable CAD
 
 ## Key Entities Mentioned
 - [[entities/Acute-Coronary-Syndrome]] — patient population (STEMI and very-high-risk NSTEMI)

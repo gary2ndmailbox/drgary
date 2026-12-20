@@ -82,11 +82,11 @@ Intravascular ultrasound, percutaneous coronary intervention, complex coronary l
 - Stent-optimisation criteria met in only 48% of lesions — uncertain whether better adherence to IVUS optimisation would have altered results
 
 ## Key Concepts Mentioned
-- [[concepts/Intracoronary-Imaging-Guided-PCI]] — central intervention; trial tests IVUS vs angiography guidance for complex PCI
+- [[concepts/Imaging-Guided-PCI]] — central intervention; trial tests IVUS vs angiography guidance for complex PCI
 
 ## Key Entities Mentioned
 - [[entities/Chronic-Coronary-Disease]] — patient population includes stable ischaemic heart disease and post-ACS
-- [[entities/Left-Main-Coronary-Disease]] — left main disease is one of the complex lesion types included
+- [[concepts/Coronary-Revascularization]] — left main disease is one of the complex lesion types included
 
 ## Wiki Pages Updated
 - `wiki/sources/ivus-chip-nejm-2026.md` — created (this file)

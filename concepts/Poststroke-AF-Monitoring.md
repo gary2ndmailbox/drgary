@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Post-Stroke AF Monitoring"
 tags: [atrial-fibrillation, stroke-prevention, cardiac-monitoring, anticoagulation, guidelines]
-last_updated: 2026-05-25
+last_updated: 2026-12-20
 aliases: ["ESUS AF Monitoring", "Cryptogenic Stroke AF"]
 summary: "Post-stroke AF monitoring refers to the systematic surveillance for atrial fibrillation (AF) after ischemic stroke or TIA, with the goal of identifying occult AF that would change secondary stroke..."
 ---
@@ -35,7 +35,7 @@ Post-stroke AF monitoring refers to the systematic surveillance for atrial fibri
 
 #### Population 3: Cryptogenic Stroke / ESUS
 - AF identified in up to 30% of cryptogenic stroke patients on long-term monitoring
-- ESUS anticoagulation trials (NAVIGATE-ESUS, RE-SPECT ESUS, ARCADIA, ATTICUS) all failed to show OAC superior to antiplatelet in unselected ESUS — AF identification is needed to select patients for anticoagulation
+- ESUS anticoagulation trials (NAVIGATE-ESUS, RE-SPECT ESUS, [[sources/Apixaban-Prevent-Recurrence-JAMA-2024|ARCADIA]], ATTICUS) all failed to show OAC superior to antiplatelet in unselected or biomarker-selected ESUS — AF identification is needed to select patients for anticoagulation
 - Important caveats:
   - Minimal AF burden required to increase stroke risk is uncertain; brief episodes (<5–6 min) have unknown stroke risk
   - Temporal discordance between AF and stroke observed in some studies
@@ -83,7 +83,7 @@ Used to stratify which patients warrant extended/implantable monitoring; helps g
 
 - **CHASE-LESS and AS5F recommended** — highest C-statistics in Taiwanese Stroke Registry validation (0.741 and 0.730 respectively)
 - Key shared predictors: age, stroke severity (NIHSS), heart failure, LA enlargement
-- ARCADIA atrial cardiomyopathy criteria (any one): P-wave terminal force V₁ >5,000 mcV·ms, NT-proBNP >250 pg/mL, or LA diameter index ≥3 cm/m²
+- [[sources/Apixaban-Prevent-Recurrence-JAMA-2024|ARCADIA]] atrial cardiopathy criteria (any one): P-wave terminal force V₁ >5,000 μV × ms (53.4% met), NT-proBNP >250 pg/mL (61.1% met), or LA diameter index ≥3 cm/m² (rarely met); incident AF was subsequently diagnosed in 14.7% (149/1,015) at a median 30 weeks (IQR 8–59)
 
 ### Monitoring Technology
 
@@ -115,7 +115,7 @@ Used to stratify which patients warrant extended/implantable monitoring; helps g
 - **Does monitoring actually reduce stroke?** Observational studies show RR 0.29 reduction; RCTs show RR 0.72 (NS). LOOP trial found no stroke reduction despite 3× more AF diagnosed and anticoagulated. Ongoing trials (SAFFO, Find-AF2) needed. ([[sources/arrhythmia-monitoring-stroke-acc-2024]], very high)
 - **Is post-stroke AF the cause of the stroke?** Multiple studies show temporal discordance between AF episodes and stroke timing; subclinical AF ≥5 min occurs equally in older adults with and without stroke — AF may be a risk marker rather than direct cause ([[sources/arrhythmia-monitoring-stroke-acc-2024]], very high)
 - **Anticoagulation threshold for short AF episodes:** OAC benefit for 5 min–24h AF is Class 2b/B — only "may be reasonable"; evidence from ARTESIA/NOAH meta-analysis supports OAC reducing stroke (RR 0.68) but with increased bleeding — net benefit requires individualized SDM ([[sources/arrhythmia-monitoring-stroke-acc-2024]], very high)
-- **ESUS and anticoagulation without AF identified:** ARCADIA showed no benefit of apixaban in atrial cardiomyopathy-defined ESUS (P=0.57); NAVIGATE-ESUS and RE-SPECT ESUS also negative — unselected anticoagulation in ESUS is not supported regardless of cardiomyopathy features ([[sources/arrhythmia-monitoring-stroke-acc-2024]], very high)
+- **ESUS and anticoagulation without AF identified:** [[sources/Apixaban-Prevent-Recurrence-JAMA-2024|ARCADIA]] (rating: very high; n=1,015, mean follow-up 1.8 years) stopped early for futility showing identical recurrent stroke rates with apixaban versus aspirin in atrial cardiopathy-selected cryptogenic stroke (4.4% vs 4.4%/year; 40 vs 40 events; HR 1.00, 95% CI 0.64–1.55; log-rank P=0.99; symptomatic ICH 0 vs 7 [1.1%/year]; other major bleeding 0.7% vs 0.8%/year), including when censoring at incident AF (HR 1.05, 95% CI 0.66–1.65). NAVIGATE-ESUS and RE-SPECT ESUS were also negative — empiric anticoagulation in ESUS is not supported regardless of atrial cardiopathy markers.
 - **ICM in large/small-vessel stroke:** STROKE-AF shows 12% AF detection, but these patients were not randomized to anticoagulation — we do not know if finding and treating AF in this population reduces recurrent stroke
 - **Consumer device accuracy post-stroke:** All major consumer device trials excluded or under-represented elderly/post-stroke patients; performance in this population is uncertain
 
@@ -131,6 +131,7 @@ Used to stratify which patients warrant extended/implantable monitoring; helps g
 
 ## Sources
 - [[sources/arrhythmia-monitoring-stroke-acc-2024]]
+- [[sources/Apixaban-Prevent-Recurrence-JAMA-2024|ARCADIA (JAMA 2024)]]
 - [[sources/pfo-jama-2021]]
 - [[sources/pfo-eso-2024]]
 - [[sources/pfo-jama-2025]]

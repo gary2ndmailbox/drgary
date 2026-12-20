@@ -85,7 +85,7 @@ With nearly double the deaths of the original report (557 vs 289), ISCHEMIA-EXTE
 
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[entities/Left-Main-Coronary-Disease]]
+- [[concepts/Coronary-Revascularization]]
 - [[entities/Type-2-Diabetes]]
 - [[concepts/Chronic-Kidney-Disease]]
 - [[concepts/Complete-Revascularization]]

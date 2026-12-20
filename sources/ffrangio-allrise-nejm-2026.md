@@ -96,9 +96,9 @@ Fractional flow reserve; FFRangio; Angiography-derived physiology; Pressure wire
 - **Patients with severe LV dysfunction, valvular disease and recent STEMI were excluded**, limiting applicability to high-risk ACS and structural populations.
 
 ## Key Concepts Mentioned
-- [[concepts/Angiography-Based-Coronary-Physiology]] — the class to which FFRangio belongs
-- [[concepts/Fractional-Flow-Reserve]] — the pressure-wire reference standard
-- [[concepts/Instantaneous-Wave-Free-Ratio]] — non-hyperaemic wire-based comparator used in 44.5%
+- [[concepts/Coronary-Physiology-Guidance]] — the class to which FFRangio belongs
+- [[concepts/Coronary-Physiology-Guidance]] — the pressure-wire reference standard
+- [[concepts/Coronary-Physiology-Guidance]] — non-hyperaemic wire-based comparator used in 44.5%
 - [[concepts/Complete-Revascularization]] — physiological lesion selection in multivessel disease
 - [[concepts/Complete-Revascularization]] — AIR-STEMI extends the same technology to STEMI nonculprit lesions
 

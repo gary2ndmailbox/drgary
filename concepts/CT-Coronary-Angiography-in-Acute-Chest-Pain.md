@@ -68,7 +68,7 @@ Both the 2021 AHA/ACC Chest Pain Guideline ([[sources/2021-AHA-ACC-Circ-2021]], 
 ### Relationship to Other CTCA Strategies
 
 - In stable chest pain, CTCA has been shown to reduce downstream events in some trials, but the populations and the background care differ from the acute post-rule-out setting.
-- When CTCA is used before PCI, it can shift procedural planning upstream and shorten the invasive procedure; that is a different use of the same test, addressed on [[concepts/CCTA-Guided-PCI]].
+- When CTCA is used before PCI, it can shift procedural planning upstream and shorten the invasive procedure; that is a different use of the same test, addressed on [[concepts/Imaging-Guided-PCI]].
 - The test's value in acute chest pain therefore depends on the question being asked: diagnosis and triage versus hard-event reduction versus procedural planning.
 
 ## Contradictions / Open Questions
@@ -85,7 +85,7 @@ Both the 2021 AHA/ACC Chest Pain Guideline ([[sources/2021-AHA-ACC-Circ-2021]], 
 
 - Part of [[entities/Acute-Coronary-Syndrome]] — the acute coronary syndrome pathway
 - [[concepts/ASCVD-Risk-Assessment]] — troponin-based risk stratification and preventive therapy
-- [[concepts/CCTA-Guided-PCI]] — the procedural-planning use of coronary CT angiography
+- [[concepts/Imaging-Guided-PCI]] — the procedural-planning use of coronary CT angiography
 - [[concepts/Dyslipidemia-Management]] — statin initiation after coronary disease detection
 - [[entities/Acute-Coronary-Syndrome]] — the presenting syndrome
 - [[entities/Chronic-Coronary-Disease]] — the downstream framework for nonobstructive and obstructive disease
