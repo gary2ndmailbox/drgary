@@ -47,6 +47,8 @@ Resting 12-lead ECG during angina (**Class I/C**) and ambulatory ST monitoring i
 | **High-dose intracoronary acetylcholine** | **100–200 µg** LAD boluses; reverse with 200 µg i.c. nitroglycerin | **Microvascular spasm**: angina + ischemic ECG changes with **<90%** epicardial lumen reduction (vs ≥90% for epicardial vasospastic angina) | [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024]]; [[sources/minoca-aha-2019\|AHA 2019]] |
 | **Coronary slow-flow phenomenon** | **≥3 cardiac cycles** to fill a vessel at rest | Delayed angiographic contrast passage reflecting increased basal microvascular resistance | [[sources/minoca-aha-2019\|AHA 2019]] |
 
+In the retrospective REFINE PET registry (N=24,820 across 12 centers; median follow-up 3.6 years), age- and sex-adjusted PET MFR percentiles outperformed a fixed MFR <2.0 threshold for predicting MACE (lowest vs highest quartile 1-year adjusted HR 3.27 [95% CI 2.80–3.82] in Derivation, 2.87 [2.12–3.90] in Validation A, and 2.02 [1.79–2.29] in Validation B; 5-year adjusted HRs 1.96 [1.69–2.29], 1.75 [1.31–2.35], and 1.49 [1.29–1.74]; all P<0.001) and captured graded risk even among the 67.2% of patients with conventionally preserved MFR ≥2.0 ([[sources/Age-Sex-Adjusted-JACC-2026|REFINE PET]], rating: low — retrospective clinically referred cohort, non-randomized). Because these percentiles were derived in clinically referred patients without prospective outcome-guided therapy or an independent CMD reference standard, they complement rather than replace established fixed MFR cutoffs.
+
 ### Endotype-Guided Medical Therapy and CorMicA Evidence
 
 All patients with ANOCA/INOCA require lifestyle optimization (smoking cessation, exercise, weight control, stress management) and guideline-directed cardiovascular risk-factor control (hypertension, dyslipidemia, diabetes), as no mechanical revascularization option exists ([[sources/2024-ESC-Guidelines-EHJ-2024]], rating: very high; [[sources/minoca-aha-2019]], rating: high).
@@ -94,3 +96,4 @@ In [[sources/Stratified-Medical-Therapy-JACC-2018|CorMicA]] (rating: high), a tw
 - [[sources/Stratified-Medical-Therapy-JACC-2018]]
 - [[sources/minoca-aha-2019]]
 - [[sources/Immune-Mediated-Myocardial-Circ-2026]]
+- [[sources/Age-Sex-Adjusted-JACC-2026]]
