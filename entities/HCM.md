@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Hypertrophic Cardiomyopathy (HCM)"
 tags: [cardiomyopathy, sudden-cardiac-death, genetics, multimodality-imaging, guidelines]
-last_updated: 2026-11-20
+last_updated: 2026-12-20
 aliases: ["HOCM", "Hypertrophic Cardiomyopathy", "Hypertrophic Obstructive Cardiomyopathy"]
 ---
 
@@ -105,7 +105,8 @@ This spoke covers the treatment of obstruction — the drug ladder, cardiac myos
 - Aficamten monotherapy outperformed metoprolol monotherapy on every objective endpoint in MAPLE-HCM, despite beta-blockade remaining Class I first-line. ([[sources/aficamten-maplehcm-nejm-2025]])
 - Mavacamten failed on both primary endpoints in nonobstructive HCM while lowering NT-proBNP by 59%; aficamten then met both in the same phenotype at a third of its obstructive effect size. Neither is guideline-endorsed for nonobstructive disease. ([[sources/mavacamten-odysseyhcm-nejm-2025]]; [[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
 - Anticoagulation for AF is mandatory irrespective of CHA₂DS₂-VASc, and mavacamten is absolutely contraindicated in pregnancy. ([[sources/HCM-AHA-2024]])
-- Universal exercise restriction is no longer indicated; competitive sport may be considered after expert shared decision-making. ([[sources/competitive-sports-aha-2025]], rating: very high)
+- **Universal exercise restriction is no longer indicated;** competitive sport may be considered after expert shared decision-making. ([[sources/competitive-sports-aha-2025]], rating: very high)
+- **2026 US guideline reaffirmation:** The December 2026 Surveillance Committee update replaces the 2024 AHA/ACC guideline without altering any COR/LOE recommendations, updating only Top Take-Home Message #6 to reflect approval of additional agents in the cardiac myosin inhibitor class. ([[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]], rating: very high)
 
 ### Ventricular Tachycardia
 
@@ -120,8 +121,8 @@ This spoke separates the two arrhythmic phenotypes: polymorphic VT and VF in the
 ## Contradictions / Open Questions
 
 - **ESC 2022 and ESC 2023 grade the same ICD threshold differently.** The 2022 ventricular arrhythmia guideline makes an ICD at five-year SCD risk ≥6% Class I; the 2023 cardiomyopathy guideline makes the same threshold Class IIa. A European physician following the cardiomyopathy guideline will implant fewer devices than one following the arrhythmia guideline, with no reconciling trial. Both grades are recorded faithfully on the spokes, which means the conflict is visible but unresolved. ([[sources/VA-SCD-ESC-2022]], rating: very high; [[sources/esc-cmp-2023]], rating: very high)
-- **AHA 2024 and ESC 2023 disagree on the LV apical aneurysm.** AHA 2024 treats apical aneurysm with transmural scar as a major SCD risk factor warranting an ICD (Class IIa). ESC 2023 explicitly declines to accept it as a sole indication for want of evidence. A patient whose only risk factor is an apical aneurysm receives an ICD in the United States and not in Europe. ([[sources/HCM-AHA-2024]], rating: very high; [[sources/esc-cmp-2023]])
-- **AHA 2024 and ESC 2023 place mavacamten on different rungs.** AHA 2024 makes it Class I at step 3, equal to disopyramide and septal reduction. ESC 2023 makes it Class IIa at step 4, below disopyramide. No head-to-head trial against disopyramide exists, and MAPLE-HCM's comparison was against metoprolol, so the ordering is contested by inference rather than settled by evidence. ([[sources/HCM-AHA-2024]]; [[sources/esc-cmp-2023]])
+- **AHA 2024/2026 and ESC 2023 disagree on the LV apical aneurysm.** AHA 2024 (reaffirmed verbatim in 2026) treats apical aneurysm with transmural scar as a major SCD risk factor warranting an ICD (Class IIa). ESC 2023 explicitly declines to accept it as a sole indication for want of evidence. A patient whose only risk factor is an apical aneurysm receives an ICD in the United States and not in Europe. ([[sources/HCM-AHA-2024]], rating: very high; [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]], rating: very high; [[sources/esc-cmp-2023]])
+- **AHA 2024/2026 and ESC 2023 place cardiac myosin inhibitors on different rungs.** AHA 2024 (reaffirmed verbatim in 2026, with Top Take-Home Message #6 pluralized for additional approved agents in the class) makes myosin inhibition Class I at step 3, equal to disopyramide and septal reduction. ESC 2023 makes it Class IIa at step 4, below disopyramide. No head-to-head trial against disopyramide exists, and MAPLE-HCM's comparison was against metoprolol, so the ordering is contested by inference rather than settled by evidence. ([[sources/HCM-AHA-2024]]; [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]]; [[sources/esc-cmp-2023]])
 - **Exercise advice is opposite in the two guidelines.** AHA 2024 states that universal restriction from vigorous activity and competitive sport is not indicated (Class III: No Benefit) and allows competitive sport after expert assessment. ESC 2023 still discourages high-intensity and competitive sport in high-risk patients. LIVE-HCM supports the American position, but no randomised data support either. ([[sources/HCM-AHA-2024]]; [[sources/esc-cmp-2023]])
 - **The risk calculator is either a threshold or a conversation starter.** ESC 2023 mandates HCM Risk-SCD with a 6% threshold (Class I). AHA 2024 treats it as one element of shared decision-making (Class IIa) and states that prespecified thresholds should not be the sole arbiter. The two represent fundamentally different positions on whether a five-year probability can be acted on mechanically. ([[sources/esc-cmp-2023]]; [[sources/HCM-AHA-2024]])
 - **Nonobstructive disease is described as both benign and progressive.** Long-term mortality in nonobstructive HCM does not differ significantly from obstructive disease, yet 5–10% progress to cavity dilatation and loss of obstruction requiring transplantation or mechanical support. A phenotype that is prognostically equivalent at the group level contains a subgroup that reaches end-stage disease, and no marker currently identifies that subgroup at diagnosis. ([[sources/HCM-NEJM-2025]], rating: very high)
@@ -159,6 +160,7 @@ This spoke separates the two arrhythmic phenotypes: polymorphic VT and VF in the
 
 **Guidelines and consensus statements**
 
+- [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]]
 - [[sources/esc-cmp-2023]]
 - [[sources/HCM-AHA-2024]]
 - [[sources/VA-SCD-ESC-2022]]

@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Cardiac Amyloidosis — Multimodality Imaging"
 tags: [cardiac-amyloidosis, multimodality-imaging, ATTR-amyloidosis, echocardiography, radionuclide-imaging]
-last_updated: 2026-04-22
+last_updated: 2026-12-20
 ---
 
 # Cardiac Amyloidosis — Multimodality Imaging
@@ -45,6 +45,7 @@ Four diagnostic pathways exist; all non-biopsy pathways require "typical imaging
 - If any monoclonal protein detected → histological diagnosis required.
 - If scintigraphy and monoclonal screen both negative → cardiac amyloidosis very unlikely (rare ATTRv mutations may be scintigraphy-negative).
 - TTR gene sequencing in all confirmed ATTR-CA to distinguish ATTRwt from ATTRv.
+- **2026 ISA ATTRwt-CM updates:** For monoclonal exclusion prior to scintigraphy, age- and eGFR-adjusted Freelite kappa/lambda FLC ratio ranges improve specificity (eGFR ≥60 mL/min/1.73 m²: 0.44–2.16 if age <70 years, 0.46–2.59 if ≥70 years; eGFR 45–59: 0.46–2.62; eGFR 30–44: 0.48–3.38). The guideline specifies LV wall thickness ≥12 mm (or >ULN for sex; MESA mid-cavity SSFP CMR ULN women/men 7 mm/9 mm long-axis and 7 mm/8 mm short-axis), explicitly excludes 99mTc-MDP due to inadequate sensitivity, and cautions that grade 0 uptake does not exclude AL amyloidosis, ApoA-IV, or low-avidity TTR variants (p.Phe64Leu, p.Ser77Tyr, early-onset p.Val50Met). ([[sources/Diagnosis-Treatment-ATTR-Amyloid-2026|ISA 2026 ATTRwt]], rating: very high)
 
 ### Echocardiography — Red Flags and Key Parameters
 - **Morphological:**
@@ -147,7 +148,8 @@ Evidence-based appropriateness ratings across 32 clinical scenarios (modified De
 - Serial echocardiography: reasonable for LV dysfunction monitoring and anticoagulation guidance (LA function + TEE for LAA); GLS emerging as therapy-response marker
 - CMR ECV: most promising quantitative response marker; retrospective data show ECV and LV mass decrease with deep hematologic response in AL
 - **Serial SPECT scintigraphy: NOT recommended** for disease monitoring — not validated for this purpose; quantification not reliably correlated with treatment response
-- No imaging technique has been prospectively validated for therapy response with survival endpoint
+- **2026 ISA monitoring recommendations:** Echocardiography at least once and no more often than yearly unless clinically indicated (measuring LV wall thickness, LVEF, LV stroke volume, diastolic grade, and GLS) is COR I, LOE B-NR; CMR when available (LV wall thickness, LVEF, LGE pattern, T1, and ECV) at ≥12-month intervals is COR IIa, LOE C-LD; routine repeat radionuclide scintigraphy after diagnosis is COR III: No Benefit, LOE B-NR. In a National Amyloidosis Center cohort (n = 160), 1-year CMR ECV progression predicted mortality (HR 2.02), and a ≥5% ECV change threshold may be meaningful in ATTR-CM. ([[sources/Diagnosis-Treatment-ATTR-Amyloid-2026|ISA 2026 ATTRwt]], rating: very high)
+- No imaging technique has been prospectively validated for therapy response with survival endpoint, and the 2026 6-parameter ATTR-CM disease progression criteria omit echocardiographic and CMR thresholds due to limited validated cutoffs.
 - ([[sources/imaging-amyloidosis-aha-2021]], rating: very high)
 
 ### AL vs ATTR Differentiation by Imaging
@@ -163,7 +165,7 @@ Evidence-based appropriateness ratings across 32 clinical scenarios (modified De
 - **AL-specific cardiac imaging signals — distinct from ATTR but overlap is substantial:** AL amyloidosis causes cardiac involvement in 70–80% of patients with the same echo red flags (low voltage, concentric thickening, apical-sparing GLS, diastolic dysfunction) as ATTR. Key differences: AL more often subendocardial LGE on CMR (vs transmural in ATTR); scintigraphy Grade 0–1 in AL (Grade ≥2 in ATTR) but Grade ≥2 in >20% of AL — monoclonal exclusion before scintigraphy is non-negotiable. Echocardiography and CMR cannot reliably distinguish AL from ATTR subtype; mass spectrometry or immunohistochemistry of biopsy tissue is required. ([[sources/lc-amyloidosis-nejm-2024]], rating: very high)
 - **False-positive scintigraphy risk in lower-prevalence populations:** The 100% PPV was derived from expert centres with high pre-test probability (NYHA >II, advanced disease). The addendum acknowledges increased false-positive diagnoses as scintigraphy expanded to lower-prevalence settings. The PPV in primary care or unselected populations has not been validated. ([[sources/imaging-amyloidosis-aha-2021]])
 - **CMR vs scintigraphy for early disease detection:** ECV by CMR is elevated before LGE or scintigraphy becomes abnormal in some patients. Whether ECV-based early detection improves outcomes has not been studied prospectively. ([[sources/imaging-amyloidosis-aha-2021]])
-- **No validated imaging endpoint for therapy response:** Neither scintigraphy, CMR, nor echocardiography has been prospectively validated against survival as a therapy-response measure. Clinical trials of tafamidis and RNA-interference agents relied on biomarkers rather than imaging endpoints. ([[sources/imaging-amyloidosis-aha-2021]])
+- **No validated imaging endpoint for therapy response:** Neither scintigraphy, CMR, nor echocardiography has been prospectively validated against survival as a therapy-response measure. Clinical trials of tafamidis and RNA-interference agents relied on biomarkers rather than imaging endpoints, and the 2026 ISA ATTRwt-CM progression rubric likewise omits imaging parameters despite emerging NAC data linking 1-year CMR ECV progression to mortality (HR 2.02). ([[sources/imaging-amyloidosis-aha-2021]]; [[sources/Diagnosis-Treatment-ATTR-Amyloid-2026|ISA 2026 ATTRwt]])
 - **Bone scintigraphy vs. CMR — complementary roles not standardised:** Scintigraphy establishes ATTR subtype; CMR quantifies fibrosis burden and prognosis. The choice and sequence between the two modalities is not standardised. Also noted in [[entities/ATTR-Amyloidosis]] from ([[sources/esc-cmp-2023]]).
 - **AUC monitoring interval disagreement:** There was lack of consensus (†) among the 7-expert panel for echo every 6 months (M(5)) and CMR/echo every 6 months in biopsy-proven ATTR/AL. This reflects genuine practice variation across expert amyloidosis centres. ([[sources/imaging-amyloidosis-2nd-aha-2021]])
 - **PET amyloid-binding tracers — diagnostic thresholds are off-label and based on limited pilot data:** The target-to-background >1.5 and retention index >0.030 min⁻¹ thresholds derive from small pilot studies; these agents are FDA-approved for brain amyloid in Alzheimer's disease but not for cardiac amyloidosis. The evidence base is substantially weaker than for scintigraphy. ([[sources/imaging-amyloidosis-2nd-aha-2021]])
@@ -179,6 +181,7 @@ Evidence-based appropriateness ratings across 32 clinical scenarios (modified De
 - Related to [[concepts/Cancer-Therapy-Related-CV-Toxicity]] — 99mTc-PYP SPECT rated +++ in Table 2 for cardiac amyloidosis in cardio-oncology context ([[sources/imaging-cardio-oncology-aha-2024]])
 
 ## Sources
+- [[sources/Diagnosis-Treatment-ATTR-Amyloid-2026]]
 - [[sources/esc-cmp-2023]]
 - [[sources/imaging-amyloidosis-2nd-aha-2021]]
 - [[sources/imaging-amyloidosis-aha-2021]]

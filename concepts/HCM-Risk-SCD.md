@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Hypertrophic Cardiomyopathy Sudden Death Risk (HCM Risk-SCD and HCM Risk-Kids)"
 tags: [sudden-cardiac-death, HCM, diagnostics, risk-stratification, guidelines]
-last_updated: 2026-11-20
+last_updated: 2026-12-20
 aliases: ["HCM SCD Risk", "HCM Risk Calculator"]
 summary: "HCM Risk-SCD is a validated quantitative calculator that returns an individual five-year sudden cardiac death probability for patients with hypertrophic cardiomyopathy aged 16 or over; HCM Risk-Kids is the..."
 ---
@@ -64,10 +64,9 @@ HCM Risk-SCD is a validated quantitative calculator that returns an individual f
 | Extensive LGE | ≥15% of LV mass |
 | NSVT | ≥3 beats at ≥120 bpm; more weight when frequent (≥3 runs), longer (≥10 beats) or faster (≥200 bpm) |
 
-(Table: [[sources/HCM-AHA-2024]], rating: very high)
+(Table: [[sources/HCM-AHA-2024]], rating: very high; reaffirmed verbatim in [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]], rating: very high)
 
-- **Any one factor makes an ICD reasonable (Class IIa);** without a factor, extensive LGE or NSVT alone supports Class IIb, and an ICD with no risk factor at all is Class III: Harm. ([[sources/HCM-AHA-2024]])
-- **An ICD implanted solely to permit competitive sport is Class III: Harm** in AHA 2024. ([[sources/HCM-AHA-2024]])
+- **Section 7.2 COR nuance:** The 2024/2026 guideline groups five markers in Recommendation 3 (COR 2a, LOE B-NR: family history of premature HCM-related SCD, massive LVH ≥30 mm, recent arrhythmic syncope, LV apical aneurysm with transmural scar/LGE, and LVEF <50%), while placing extensive LGE (≥15% of LV mass) and NSVT alone in Recommendation 6 (COR 2b, LOE B-NR) for select adults without those major risk factors. An ICD with no risk factor (COR 3: Harm, LOE B-NR) or solely to permit competitive sport (COR 3: Harm; LOE B-NR in Section 7.2, LOE C-EO in Section 9.1) should not be performed. ([[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]])
 
 ### ICD Selection in Practice
 
@@ -122,6 +121,7 @@ HCM Risk-SCD is a validated quantitative calculator that returns an individual f
 
 ## Sources
 
+- [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]]
 - [[sources/esc-cmp-2023]]
 - [[sources/VA-SCD-ESC-2022]]
 - [[sources/HCM-AHA-2024]]
