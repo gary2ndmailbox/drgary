@@ -4,98 +4,111 @@ title: "Myocardial Viability"
 tags: [myocardial-viability, ischemic-cardiomyopathy, cardiac-imaging, coronary-revascularization, late-gadolinium-enhancement]
 last_updated: 2026-12-20
 aliases: ["Viability Testing", "Hibernating Myocardium"]
-summary: "Myocardial viability, at the cellular level, refers to cardiomyocytes that are alive, defined by intact cellular, metabolic, and microscopic contractile function."
+summary: "Myocardial viability, at the cellular level, refers to cardiomyocytes that are alive, defined by intact cellular, metabolic, and microscopic contractile function; clinically, it guides risk-benefit assessment across LGE-CMR, dobutamine stress testing, PET, and SPECT in ischemic left ventricular dysfunction."
 ---
 
 # Myocardial Viability
 
-## Definition
-Myocardial viability, at the cellular level, refers to cardiomyocytes that are alive, defined by intact cellular, metabolic, and microscopic contractile function. In clinical practice, viability is defined as dysfunctional myocardium at rest with a potential for functional recovery after restoration of normal blood supply. The two principal forms are **myocardial hibernation** (chronic downregulation of contractile function with reduced resting flow) and **myocardial stunning** (transient contractile dysfunction caused by reversible hypoperfusion with near-normal resting flow).
+## Introduction
 
-## Key Concepts
+Myocardial viability, at the cellular level, refers to cardiomyocytes that are alive, defined by intact cellular, metabolic, and microscopic contractile function ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high). In clinical practice, viability describes dysfunctional myocardium at rest with the potential for functional recovery after restoration of normal blood supply, encompassing myocardial hibernation (chronic contractile downregulation with reduced resting flow) and myocardial stunning (transient dysfunction after reversible hypoperfusion with near-normal resting flow). Although noninvasive modalities reliably predict segmental contractile recovery, randomized trials including [[sources/Coronary-Artery-Bypass-NEJM-2016|STICHES]] and [[sources/pci-hf-revived-bcis2-nejm-2022|REVIVED-BCIS2]] demonstrated that binary viability testing does not identify survival responders over contemporary guideline-directed medical therapy (GDMT).
 
-### Hibernation vs Stunning
-- **Myocardial stunning:** Transient contractile dysfunction caused by brief ischemic episodes; resting coronary flow is normal or near-normal; coronary flow reserve (CFR) is reduced; repetitive stunning causes cardiomyocyte structural changes (glycogen accumulation, loss of sarcomeres, sarcoplasmic reticulum, and T-tubules). ([[sources/imaging-viability-aha-2020]], rating: very high)
-- **Myocardial hibernation:** Chronic contractile dysfunction with reduced resting blood flow; originally conceived as adaptive, but experimental data suggest reduced resting flow in hibernation may be a **consequence** of contractile dysfunction (from repetitive stunning) rather than its cause. ([[sources/imaging-viability-aha-2020]], rating: very high)
-- **Continuum:** Stunning → hibernation is a spectrum; structural changes eventually become irreversible, leading to ischemic cardiomyopathy. Whether resting flow is normal or reduced, CFR is decreased in both states, driving repetitive demand ischemia and impaired calcium handling. ([[sources/imaging-viability-aha-2020]], rating: very high)
+## Guideline Recommendations Summary
 
-### Significance of Identifying Viable Myocardium
-- Dysfunctional but viable myocardium has potential for contractile recovery after revascularization.
-- Scar extent (non-viable myocardium) correlates with LV adverse remodeling and increased risk of sudden cardiac death. ([[sources/imaging-viability-aha-2020]], rating: very high)
-- Hibernating myocardium creates a substrate for ventricular tachyarrhythmias. ([[sources/imaging-viability-aha-2020]], rating: very high)
-- To achieve significant global LVEF improvement (8–10%), approximately 25–30% of myocardial segments must demonstrate viable but dysfunctional tissue. ([[sources/imaging-viability-aha-2020]], rating: very high)
+| Domain | Major Clinical Stance | Consensus Grade | Key Differences |
+|---|---|---|---|
+| **CABG in ischemic LV dysfunction (LVEF ≤35%)** | Prefer CABG plus GDMT over GDMT alone in surgically eligible multivessel CAD to improve long-term survival | Strong / Class I/B | Concordant across [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024 CCS]] (I/B) and [[sources/CCS-AHA-2023\|AHA/ACC 2023 CCD]] (COR 1/B-R). [[sources/IMACE-CPG002-2026\|IMACE 2026 HK]] excludes low LVEF from its elective PCI scope |
+| **PCI in ischemic LV dysfunction (LVEF ≤35%)** | Do not perform routine PCI for survival benefit in ischemic cardiomyopathy; consider only in high-risk or inoperable patients | Weak / Class IIb/B (no survival endorsement) | [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024 CCS]] downgraded PCI from IIa/C to IIb/B post-REVIVED-BCIS2; [[sources/CCS-AHA-2023\|AHA/ACC 2023 CCD]] does not endorse PCI for survival benefit. [[sources/IMACE-CPG002-2026\|IMACE 2026 HK]] excludes low LVEF from scope |
+| **Routine viability-guided revascularization** | Viability status alone does not determine survival benefit from CABG or PCI over optimized GDMT; avoid relying on binary viability thresholds as sole justification | Scientific statement (no survival mandate) | [[sources/imaging-viability-aha-2020\|AHA 2020 Viability Statement]] assigns no COR/LOE; notes STICH viability substudy and PARR-2 failed to show survival gain from viability-guided therapy while leaving a selective individual role in complex cases |
+| **Complex individual decision-making** | In chronic ischemic LV dysfunction without angina, weigh viability alongside LV remodeling (ESV >130 mL), anatomical feasibility, and surgical risk | Consensus-based | [[sources/imaging-viability-aha-2020\|AHA 2020 Viability Statement]] provides consensus algorithms (not RCT-validated) for chronic and subacute dysfunction to help contextualize procedural risk |
 
-### LGE-CMR: Transmural Extent and Functional Recovery
-The transmural extent of LGE is the primary CMR tool for viability stratification — each tier carries a stepwise probability of contractile recovery after revascularization:
+## Detailed Discussion
+
+### Pathophysiology: Stunning, Hibernation, and Clinical Significance
+
+- **Myocardial stunning:** Transient contractile dysfunction caused by brief ischemic episodes with normal or near-normal resting coronary flow and reduced coronary flow reserve (CFR). Repetitive stunning induces cardiomyocyte structural changes including glycogen accumulation and loss of sarcomeres, sarcoplasmic reticulum, and T-tubules ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
+- **Myocardial hibernation:** Chronic contractile dysfunction with reduced resting blood flow. Originally conceived as adaptive downregulation, experimental data suggest reduced resting flow may be a consequence of contractile dysfunction from repetitive stunning rather than its cause ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
+- **Continuum and clinical implications:** Stunning to hibernation forms a spectrum that progresses to irreversible remodeling and ischemic cardiomyopathy; both states feature reduced CFR, repetitive demand ischemia, and impaired calcium handling. Scar extent (non-viable myocardium) correlates with adverse LV remodeling and increased sudden cardiac death (SCD) risk, while hibernating myocardium creates a substrate for ventricular tachyarrhythmias. Achieving meaningful global LVEF improvement (8%–10%) requires roughly 25%–30% of myocardial segments to be viable but dysfunctional ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
+
+### Viability Imaging Modality Comparison
+
+All modalities predict a similar degree of global LVEF improvement after revascularization (8%–10% absolute), regardless of technique. Pooled diagnostic metrics below come from 3,034 patients across 105 studies (Romero et al. 2012; Schinkel et al. 2007; [[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
+
+| Modality | Physiological Target / Key Criteria | Sensitivity (%) | Specificity (%) | PPV (%) | NPV (%) | Principal Clinical Role |
+|---|---|---|---|---|---|---|
+| **LGE-CMR** | Expanded extracellular space / replacement fibrosis; transmural scar extent (see table below) | 95 | 51 | 69 | 90 | Best sensitivity and NPV; rules out recovery when transmural LGE >50% |
+| **Dobutamine CMR** | Inotropic contractile reserve at low-dose dobutamine | 81 | 91 | 93 | 75 | Best specificity and PPV; confirms segments likely to recover contractility |
+| **PET [18F]-FDG** | Glucose metabolic switch vs resting perfusion (mismatch = hibernating viable; matched absence = transmural scar; matched reduction = non-transmural scar) | 92 | 63 | 74 | 87 | Highest sensitivity among nuclear methods; gold standard metabolic viability test |
+| **Dobutamine echo (DSE)** | Biphasic response (low-dose 2.5–10 µg/kg/min improvement then high-dose deterioration = pathognomonic; Sn 76%, Sp 81% for biphasic pattern) | 80 | 78 | 85 | 83 | Widely accessible bedside test for contractile reserve |
+| **Thallium-201 SPECT** | Intact cell membrane (Na+/K+-ATPase); redistribution on delayed 4–24 h imaging (≥10% uptake increase) | 87 | 54 | 67 | 79 | Highest sensitivity among SPECT agents; useful in subacute post-MI stunning |
+| **99mTc SPECT** | Passive diffusion across intact membrane (sestamibi/tetrofosmin); no redistribution | 83 | 65 | 74 | 76 | Better photon energy and lower radiation dose than 201Tl |
+
+#### LGE-CMR Transmural Extent and Functional Recovery
+
+The transmural extent of late gadolinium enhancement (LGE) stratifies segmental recovery probability stepwise (Kim et al., NEJM 2000; [[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high):
 
 | LGE Transmural Extent | Probability of Contractile Recovery |
 |---|---|
 | No / minimal subendocardial | >90% |
-| 1–25% | High |
-| 26–50% | Intermediate; benefit from dobutamine reserve assessment |
+| 1%–25% | High |
+| 26%–50% | Intermediate; benefit from dobutamine reserve assessment |
 | >50% | <10% |
 
-*Kim et al., NEJM 2000.* ([[sources/imaging-viability-aha-2020]], rating: very high)
+Wall thinning alone (EDWT <5.5 mm) has 94% sensitivity but only 52% specificity for functional recovery; approximately 20% of thinned segments without LGE recover contractile function after revascularization (Shah et al., JAMA 2013; [[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]]).
 
-- Wall thinning alone (EDWT <5.5 mm) has 94% sensitivity but only 52% specificity for functional recovery; ~20% of thinned segments without LGE recover contractile function after revascularization (Shah et al., JAMA 2013). ([[sources/imaging-viability-aha-2020]], rating: very high)
-- LGE sensitivity for predicting segmental recovery: **95%**, NPV 90% (meta-analysis, 24 CMR studies). ([[sources/imaging-viability-aha-2020]], rating: very high)
-- Dobutamine CMR specificity for predicting recovery: **91%**, PPV 93% — the highest of all modalities. ([[sources/imaging-viability-aha-2020]], rating: very high)
+#### PET [18F]-FDG Viability Protocol
 
-### Comparative Performance of Imaging Modalities
-All modalities predict a similar degree of global LVEF improvement after revascularization (8–10%), regardless of imaging method used.
+Perform resting myocardial perfusion imaging first: if no defect exists, proceed to ischemia testing; if a defect is present, proceed to metabolic imaging after a 6-hour fast followed by an oral glucose load (25–50 g) with or without insulin to promote myocardial glucose uptake. Quantitative myocardial blood flow reserve may identify patients who benefit from revascularization independently of viability status ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
 
-| Modality | Sensitivity (%) | Specificity (%) | PPV (%) | NPV (%) |
-|---|---|---|---|---|
-| Dobutamine echo | 80 | 78 | 85 | 83 |
-| Thallium-201 SPECT | 87 | 54 | 67 | 79 |
-| 99mTc SPECT | 83 | 65 | 74 | 76 |
-| PET [18F]-FDG | 92 | 63 | 74 | 87 |
-| LGE-CMR | 95 | 51 | 69 | 90 |
-| Dobutamine CMR | 81 | 91 | 93 | 75 |
+### Major Clinical Trials: STICH / STICHES vs REVIVED-BCIS2
 
-*Pooled data from 3034 patients in 105 studies (Romero et al. 2012; Schinkel et al. 2007).* ([[sources/imaging-viability-aha-2020]], rating: very high)
+| Trial / Characteristic | [[sources/Coronary-Artery-Bypass-NEJM-2016\|STICHES / STICH 10-Year]] (rating: very high) | [[sources/pci-hf-revived-bcis2-nejm-2022\|REVIVED-BCIS2]] (rating: very high) |
+|---|---|---|
+| **Design & enrollment** | n=1,212 (99 sites, 22 countries; 2002–2007); CABG + GDMT (n=610) vs GDMT (n=602); excluded LMCA ≥50% and CCS III–IV angina | n=700 (40 UK centers; 2013–2020); PCI + OMT (n=347) vs OMT (n=353); BCIS jeopardy score ≥6 (mean 9.3); excluded MI ≤4 wk |
+| **LVEF & viability entry** | LVEF ≤35%; viability **not** required for randomization (viability substudy n=618 used SPECT or DSE) | LVEF ≤35%; demonstrable viability in **≥4 dysfunctional segments** amenable to PCI (echo, SPECT, or DSE; no LGE-CMR requirement) |
+| **Background therapy & follow-up** | Pre-ARNI/SGLT2i era; ICD/CRT in 17.2% vs 19.6%; 91.0% arterial/LIMA graft; 19.8% medical-arm CABG crossover; median **9.8 years** | Contemporary pre-SGLT2i HF GDMT; ICD/CRT in 35.7%; 71% anatomical revasc index; median **3.4 years** (41 months) |
+| **Primary endpoint** | All-cause death: **58.9% vs 66.1%** (359 vs 398; HR 0.84, 95% CI 0.73–0.97; P=0.02; NNT 14; median survival 7.73 vs 6.29 yr [+1.44 yr]) | All-cause death or HF hosp: **37.2% vs 38.0%** (129 vs 134; HR 0.99, 95% CI 0.78–1.27; P=0.96); death 31.7% vs 32.6% (HR 0.98); HF hosp 14.7% vs 15.3% (HR 0.97) |
+| **CV death / secondary outcomes** | CV death 40.5% vs 49.3% (HR 0.79, 0.66–0.93; P=0.006; NNT 11); death/CV hosp 76.6% vs 87.0% (HR 0.72, 0.64–0.82; P<0.001); as-treated HR 0.75 (P<0.001); per-protocol HR 0.77 (P=0.001) | LVEF diff: 6 mo −1.6 pp (−3.7 to 0.5), 12 mo +0.9 pp (−1.7 to 3.4); KCCQ: 6 mo +6.5 (3.5–9.5), 12 mo +4.5 (1.4–7.7), 24 mo +2.6 (−0.7 to 5.8, NS); ICD therapy 5.9% vs 14.0% (RR 0.42, NS); unplanned revasc 2.9% vs 10.5% (HR 0.27, 0.13–0.53) |
+| **Early hazard / safety** | 3-fold 30-day operative mortality hazard offset by survival separation after year 2 (greatest benefit in 3VD) | Year-1 major bleeding 3.1% vs 0.6% (RR 4.95, 1.09–22.43); 2-year bleeding RR 1.42 (0.55–3.68); overall MI 10.7% vs 10.8% (HR 1.01) |
+| **Viability interaction** | Lower 5-year mortality with viability (33% vs 50%), **no treatment-by-viability interaction**; LVEF rose similarly in GDMT and CABG; 10-year survival unrelated to LVEF rise | No benefit of PCI over OMT despite universal viability enrichment |
 
-- **LGE-CMR:** Best sensitivity + NPV — useful to rule out viability (if LGE >50% transmural, <10% chance of recovery).
-- **Dobutamine CMR:** Best specificity + PPV — useful to confirm viability will recover.
-- **PET [18F]-FDG:** Best sensitivity among nuclear methods; metabolic mismatch pattern (reduced perfusion + preserved FDG uptake) = hibernating viable myocardium.
-- **Dobutamine echo (DSE):** Biphasic response (initial improvement then ischemic deterioration at high dose) is pathognomonic; Sn 76%, Sp 81%.
-- **Thallium-201:** Redistribution on delayed imaging (4–24h) defines viable tissue; highest sensitivity among nuclear agents.
+- **PARR-2 (PET-guided management):** Randomization to PET viability imaging did not improve survival versus standard care; post-hoc analysis suggested benefit only when PET recommendations were strictly followed ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
+- **Clinical interpretation:** Modern GDMT (particularly beta-blockers) has narrowed the incremental benefit of revascularization over medical therapy alone, reducing the ability of binary viability testing to separate survival responders from non-responders.
 
-### PET [18F]-FDG Viability Protocol
-- Resting MPI first: if no perfusion defect, proceed to ischemia evaluation; if perfusion defect present, proceed to metabolic imaging.
-- Three patterns: (1) mismatch = hibernating viable myocardium; (2) matched absence = transmural scar; (3) matched reduction = non-transmural scar.
-- Patient preparation: 6-hour fast → glucose load (25–50 g oral) ± insulin to promote myocardial glucose uptake.
-- Quantitative myocardial blood flow reserve may identify patients who benefit from revascularization independently of viability status. ([[sources/imaging-viability-aha-2020]], rating: very high)
+### Consensus-Based Clinical Decision Algorithms
 
-### Evidence from Major Clinical Trials
-- **[[sources/Coronary-Artery-Bypass-NEJM-2016|STICHES]] / STICH 10-Year (Velazquez et al., NEJM 2016; n=1,212, LVEF ≤35%, CABG-amenable CAD without ≥50% left main stenosis or CCS III–IV angina; median follow-up 9.8 years):** CABG + GDMT significantly reduced all-cause mortality vs GDMT alone (359/610 [58.9%] vs 398/602 [66.1%]; HR 0.84, 95% CI 0.73–0.97; P=0.02; NNT 14; median survival 7.73 vs 6.29 years [+1.44 years]), cardiovascular mortality (247 [40.5%] vs 297 [49.3%]; HR 0.79, 95% CI 0.66–0.93; P=0.006; NNT 11), and all-cause death or cardiovascular hospitalization (467 [76.6%] vs 524 [87.0%]; HR 0.72, 95% CI 0.64–0.82; P<0.001). As-treated (HR 0.75, P<0.001) and per-protocol (HR 0.77, P=0.001) analyses confirmed larger benefit after accounting for 19.8% medical-arm CABG crossover. A 3-fold 30-day operative mortality hazard was offset by durable survival separation emerging after year 2, with greatest benefit in three-vessel CAD. ([[sources/Coronary-Artery-Bypass-NEJM-2016]], rating: very high)
-- **STICH viability substudy (n=618; SPECT or dobutamine echo):** Patients with viable myocardium had lower 5-year mortality (33% vs 50%) but **viability status did NOT discriminate who benefited from CABG vs GDMT alone** — no significant treatment-by-viability interaction for mortality. LVEF improved similarly in GDMT-only and CABG patients with viable myocardium; 10-year survival was not related to whether LVEF increased. ([[sources/imaging-viability-aha-2020]], rating: very high)
-- **PARR-2 trial (PET-guided management):** PET viability imaging did not improve survival vs standard care. Post-hoc analysis suggested benefit only when PET guidance was strictly adhered to. ([[sources/imaging-viability-aha-2020]], rating: very high)
-- **REVIVED-BCIS2 (n=700, LVEF ≤35%, viable by imaging):** PCI + GDMT vs GDMT alone — no difference in all-cause death or HF hospitalisation at median 3.4 years (HR 0.99; P=0.96). LVEF did not improve incrementally at 6 months (−1.6 pp; NS) or 12 months (+0.9 pp; NS). Early KCCQ benefit at 6 months (+6.5 points, above MCID) eroded to non-significance by 24 months as the OMT group improved. Trend toward less ICD appropriate therapy in PCI group (5.9% vs 14.0%; RR 0.42; NS). Year-1 major bleeding was significantly higher in PCI (RR 4.95). ([[sources/pci-hf-revived-bcis2-nejm-2022]], [[sources/CCS-AHA-2023]], rating: very high)
-- **Interpretation:** Modern GDMT (particularly beta-blockers) has advanced substantially since earlier observational studies showing viability-guided revascularization benefit. The incremental survival benefit of revascularization over GDMT alone may have diminished to the point where imaging-based viability assessment cannot separate responders from non-responders.
+- **Chronic ischemic LV dysfunction:** Assess anginal symptoms; if no angina, perform viability imaging and weigh revascularization feasibility, extent of LV remodeling (LV end-systolic volume >130 mL predicts worse outcomes), and surgical risk alongside imaging ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
+- **Subacute ischemic LV dysfunction:** Apply a similar framework recognizing early post-MI stunning confounds viability interpretation; 201Tl redistribution or PET-FDG mismatch can document stunned but viable territory to help justify revascularization risk. These algorithms are consensus-based and have not been validated in prospective outcome trials.
 
-### Clinical Decision Algorithms
-- **Chronic ischemic LV dysfunction:** Assess anginal symptoms → if no angina, perform viability imaging → weigh revascularization feasibility, extent of LV remodeling (ESV >130 mL = worse outcomes), and surgical risk alongside imaging. ([[sources/imaging-viability-aha-2020]], rating: very high)
-- **Subacute ischemic LV dysfunction:** Similar framework; 201Tl redistribution or PET-FDG mismatch documents stunned but viable territory, providing justification for revascularization risk. ([[sources/imaging-viability-aha-2020]], rating: very high)
-- *Note:* These algorithms are consensus-based (not clinically validated in the document).
+## Other Subtopics & Lower-Level Evidence
 
-## Contradictions / Open Questions
-- **STICH viability substudy vs prior observational evidence:** Retrospective meta-analyses and systematic reviews reported improved survival with revascularization in viable myocardium. The STICH RCT refuted this using the same imaging methods — likely explained by improved contemporary GDMT adherence (beta-blockers) that was absent in earlier studies. The critical unresolved question: would CMR-guided viability (rather than SPECT/echo) have yielded a different result? ([[sources/imaging-viability-aha-2020]], rating: very high)
-- **Viability predicts contractile recovery but not survival:** The STICH substudy demonstrated that improved LVEF after CABG did not translate to improved survival — functional recovery is an insufficient surrogate for patient benefit. Benefits may extend to diastolic relaxation, arrhythmia burden, symptom relief, and QoL, none of which were tested. ([[sources/imaging-viability-aha-2020]], rating: very high)
-- **Single dichotomized viability test insufficient:** No single imaging modality expressed in a binary fashion (viable vs not) captures the physiological continuum of ischemic myocardium; quantitative, multi-modal approaches may be needed but have not been validated in RCTs. ([[sources/imaging-viability-aha-2020]], rating: very high)
-- **Extensive LV remodeling negates viability benefit:** LV end-systolic volume >130 mL predicts 38% higher cardiac events after revascularization despite metabolic viability — the LV remodeling threshold attenuates functional benefit; imaging-guided viability assessment does not account for this modifier. ([[sources/imaging-viability-aha-2020]], rating: very high)
-- **CABG vs PCI divergence in ischemic cardiomyopathy:** [[sources/Coronary-Artery-Bypass-NEJM-2016|STICHES]] demonstrated a 10-year survival benefit for CABG over GDMT alone in LVEF ≤35% (all-cause death 58.9% vs 66.1%; HR 0.84, P=0.02; NNT 14), whereas [[sources/pci-hf-revived-bcis2-nejm-2022|REVIVED-BCIS2]] showed no benefit for PCI over GDMT alone in a viability-enriched population (HR 0.99; P=0.96). Whether this divergence reflects superior surgical completeness and conduit protection against future plaque rupture, differences in follow-up duration (9.8 vs 3.4 years), or era-related background therapy (STICHES enrolled 2002–2007 before ARNI and SGLT2 inhibitors with <20% ICD/CRT use vs 35.7% ICD/CRT in REVIVED-BCIS2) remains unresolved. The 2023 AHA/ACC CCD guideline preserves CABG as COR 1 and does not endorse PCI for survival benefit in LVEF ≤35%. ([[sources/Coronary-Artery-Bypass-NEJM-2016]], rating: very high; [[sources/pci-hf-revived-bcis2-nejm-2022]], [[sources/CCS-AHA-2023]], rating: very high)
+- **Emerging CMR and CT techniques:** Dark-blood LGE improves detection of thin subendocardial infarctions where bright-blood LGE may suffer from suboptimal blood-to-scar contrast. Contrast-enhanced multidetector CT indexes extracellular volume expansion at ~5 minutes post-contrast (versus 10–15 minutes for CMR), though lower contrast-to-noise ratio limits routine use; multi-energy CT may improve iodine mapping ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
+- **Additional echocardiographic tools and tracers:** Contrast echo perfusion is sensitive but less specific, off-label, and subject to observer variability; layer-specific speckle-tracking echocardiography shows preliminary recovery accuracy comparable to LGE-CMR; alternative PET tracers include [11C]-palmitate (fatty acid metabolism) and [11C]-acetate (oxygen consumption).
+- **Meta-analytic modality parity:** Orlandini et al. found PET was not superior to SPECT or dobutamine echocardiography for predicting survival after revascularization in LV dysfunction ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
 
-## Connections
-- Related to [[concepts/Late-Gadolinium-Enhancement]]
-- Related to [[entities/Heart-Failure]]
-- Related to [[entities/Chronic-Coronary-Disease]]
-- Related to [[entities/DCM]]
-- Related to [[entities/HFpEF]]
-- Related to [[sources/imaging-viability-aha-2020]]
+## Knowledge Gaps
 
-## Sources
+- **STICH viability substudy vs prior observational evidence:** Retrospective meta-analyses reported survival gains with revascularization in viable myocardium, whereas STICH refuted this using SPECT and DSE, likely reflecting stronger contemporary GDMT adherence (especially beta-blockers). Whether CMR-guided viability testing would alter outcomes remains unanswered ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
+- **Contractile recovery as an insufficient surrogate:** In the STICH substudy, LVEF improvement after CABG did not correlate with 10-year survival. Unmeasured patient-centered endpoints (diastolic relaxation, ventricular arrhythmia burden, functional class, and durable quality of life) require prospective evaluation ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
+- **Binary dichotomization fails the ischemic continuum:** No single imaging modality expressed as viable versus non-viable captures the interplay of flow, metabolism, contractile reserve, and fibrosis; quantitative multimodal approaches lack RCT validation.
+- **Extensive LV remodeling attenuates benefit:** LV end-systolic volume >130 mL predicts 38% higher 3-year cardiac events after revascularization despite metabolic viability, a modifier not incorporated into binary viability tests ([[sources/imaging-viability-aha-2020|AHA 2020 Viability Statement]], rating: very high).
+- **CABG vs PCI divergence in ischemic cardiomyopathy:** [[sources/Coronary-Artery-Bypass-NEJM-2016|STICHES]] showed 10-year CABG survival benefit (58.9% vs 66.1%; HR 0.84, P=0.02; NNT 14) whereas [[sources/pci-hf-revived-bcis2-nejm-2022|REVIVED-BCIS2]] was neutral for PCI (HR 0.99; P=0.96). Whether this reflects superior surgical completeness and conduit protection, longer follow-up (9.8 vs 3.4 years), era-related background therapy (pre-ARNI/SGLT2i and <20% ICD/CRT in STICHES vs 35.7% in REVIVED-BCIS2), or unverified segment-to-vessel concordance remains unresolved.
+
+## Related Topics & Sources
+
+### Related Topics
+- [[entities/Chronic-Coronary-Disease]]: stable CAD hub and tri-guideline LVEF ≤35% recommendations
+- [[concepts/PCI-vs-CABG]]: modality selection across ischemic LV dysfunction and multivessel CAD
+- [[concepts/Coronary-Revascularization]]: GDMT-first indications, Heart Team, and surgical conduits
+- [[concepts/Late-Gadolinium-Enhancement]]: CMR replacement fibrosis and transmurality evaluation
+- [[entities/Heart-Failure]] and [[entities/HFrEF]]: ischemic cardiomyopathy medical and device therapy
+- [[entities/DCM]] and [[entities/HFpEF]]: differential cardiomyopathy imaging context
+- [[entities/ICD]]: arrhythmia prevention and appropriate therapy context
+
+### Sources
+- [[sources/imaging-viability-aha-2020]]
 - [[sources/Coronary-Artery-Bypass-NEJM-2016]]
 - [[sources/pci-hf-revived-bcis2-nejm-2022]]
 - [[sources/CCS-AHA-2023]]
-- [[sources/imaging-viability-aha-2020]]
+- [[sources/2024-ESC-Guidelines-EHJ-2024]]
+- [[sources/IMACE-CPG002-2026]]

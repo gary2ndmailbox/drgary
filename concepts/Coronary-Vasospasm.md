@@ -2,71 +2,92 @@
 dg-publish: true
 title: "Coronary Vasospasm"
 tags: [coronary-vasospasm, MINOCA, vasospastic-angina, coronary-artery-disease]
-last_updated: 2026-04-30
+last_updated: 2026-12-20
 aliases: ["Vasospastic Angina", "Prinzmetal Angina"]
 summary: "Coronary vasospasm (epicardial coronary vasospasm) is intense vasoconstriction of an epicardial coronary artery resulting in >90% reduction of luminal diameter and compromised myocardial blood flow."
 ---
 
 # Coronary Vasospasm
 
-## Definition
-Coronary vasospasm (epicardial coronary vasospasm) is intense vasoconstriction of an epicardial coronary artery resulting in >90% reduction of luminal diameter and compromised myocardial blood flow. It may occur spontaneously or in response to drugs/toxins. Prolonged episodes can cause myocardial infarction (MINOCA) and life-threatening arrhythmias. Under the Fifth Universal Definition (2026) vasospasm is a cause of **primary MI**, not secondary — it was formerly filed under type 2, on the reasoning that it is not atherothrombotic; the new taxonomy instead separates *acute coronary pathology* (which includes vasospasm, SCAD and embolism) from *supply–demand imbalance*. Reported angiographic prevalence is 1%–20%, with an ICD-11 code of BA41._4. ([[sources/5thMI-AHA-2026]], rating: very high) Vasospastic angina is the clinical disorder defined by rest angina and dynamic ST-elevation on ECG attributable to coronary spasm.
+## Introduction
 
-## Key Concepts
+Coronary vasospasm (epicardial coronary vasospasm) is intense vasoconstriction of an epicardial coronary artery causing >90% luminal diameter reduction and compromised myocardial blood flow, occurring spontaneously or in response to drugs or toxins. Prolonged episodes can cause myocardial infarction (MINOCA) and life-threatening arrhythmias, and vasospastic angina is defined clinically by rest angina with dynamic ischemic ST-segment changes attributable to spasm ([[sources/minoca-aha-2019]], rating: high). Under the Fifth Universal Definition of Myocardial Infarction (2026), vasospasm is classified as a cause of primary MI under acute coronary pathology (alongside spontaneous coronary artery dissection and coronary embolism) rather than secondary type 2 supply-demand mismatch ([[sources/5thMI-AHA-2026]], rating: very high). Reported angiographic prevalence ranges from 1% to 20%, with an ICD-11 code of BA41._4 ([[sources/5thMI-AHA-2026]]).
 
-### Pathophysiology
-- Vascular smooth muscle hyperreactivity is the central mechanism; endothelial and adventitial inflammatory pathways are increasingly recognized [[sources/minoca-aha-2019]] (high)
-- Triggers: cocaine, 5-fluorouracil, ergotamine (migraine medications), sympathomimetics, ergonovine; spontaneous dysregulation of coronary vasomotor tone
-- First described by Prinzmetal et al. in patients with obstructive CAD but more commonly encountered in nonobstructive disease
+## Guideline Recommendations Summary
 
-### Prevalence and Demographics
-- Diagnosed in **46% of MINOCA patients** undergoing provocative testing (Montone et al., n=80, within 48h of admission) [[sources/minoca-aha-2019]] (high)
-- Strong Asian predilection: post-discharge vasospasm positivity: Japanese 81%, Korean 61%, vs whites 15%
-- More common cause of MINOCA than previously recognized in Western populations when systematic provocative testing is performed
+| Clinical Domain | ESC 2024 CCS | AHA/ACC (2023 CCD / 2021 Chest Pain / 2019 MINOCA) | Key Cross-Guideline Nuance |
+|---|---|---|---|
+| **Diagnostic provocation and ECG monitoring** | **Class I/C** for ICFT with vasomotor provocation in suspected vasospastic angina with repetitive rest angina and nitrate/CCB-responsive ST changes; **Class I/C** for resting 12-lead ECG during angina; **Class IIa/B** for ambulatory ST monitoring ([[sources/2024-ESC-Guidelines-EHJ-2024]]) | **COR 2a/B-R** for invasive physiology and acetylcholine vasoreactivity testing in INOCA ([[sources/CCS-AHA-2023]]); **COR 2a/B-NR** when persistent chest pain accompanies ischemia ([[sources/2021-AHA-ACC-Circ-2021]]); intracoronary acetylcholine endorsed as gold standard in MINOCA statement ([[sources/minoca-aha-2019]]) | ESC 2024 explicitly separates suspected VSA provocation (**I/C**) from general ANOCA/INOCA ICFT (**I/B**); both frameworks reserve testing for experienced catheterization laboratories |
+| **First-line CCBs** | **Class I/A** for calcium channel blockers in isolated vasospastic angina, including high-dose diltiazem up to 960 mg/day or dual CCB regimens in severe spasm ([[sources/2024-ESC-Guidelines-EHJ-2024]]) | **COR 1/B-R** for CCBs as first-line antianginals in general CCD ([[sources/CCS-AHA-2023]]); CCBs identified as cornerstone therapy preventing events in vasospasm-mediated MINOCA ([[sources/minoca-aha-2019]]) | Complete transatlantic consensus designating CCBs as foundational therapy; absence of CCB therapy predicts adverse cardiovascular events |
+| **Add-on nitrates and nicorandil** | **Class IIa/B** for long-acting nitrates to prevent recurrence in isolated vasospastic angina; **Class IIb/B** for nicorandil as add-on/alternative; short-acting nitrates **Class I/B** for acute angina relief ([[sources/2024-ESC-Guidelines-EHJ-2024]]) | **COR 1/B-NR** for sublingual nitroglycerin acute relief and **COR 1/B-R** for long-acting nitrates in general CCD ([[sources/CCS-AHA-2023]]); nicorandil and cilostazol noted as alternatives while tolerance limits chronic long-acting nitrates ([[sources/minoca-aha-2019]]) | Long-acting nitrates remain widely used despite tolerance and limited chronic symptom-benefit evidence in isolated vasospasm |
+| **Contraindicated or avoided therapies** | Beta-blockers avoided as monotherapy in isolated epicardial vasospasm; nitrates contraindicated with PDE-5 inhibitors (**Class III/B**) ([[sources/2024-ESC-Guidelines-EHJ-2024]]) | Beta-blockers explicitly contraindicated/avoided in vasospasm-mediated MINOCA ([[sources/minoca-aha-2019]]); PDE-5 inhibitors plus nitrates **COR 3 Harm** ([[sources/CCS-AHA-2023]]) | Nonselective beta-blockers exacerbate spasm via unopposed alpha-adrenergic tone; avoid ergot alkaloids/triptans and use caution with high-dose aspirin |
 
-### Diagnosis
-- Spontaneous episodes occasionally captured on ambulatory ECG (dynamic ST-elevation during angina at rest)
-- **Gold standard: intracoronary acetylcholine provocation testing** (20–100 µg bolus over 20 s); positive result = ≥90% epicardial vasoconstriction + symptoms or ischemic ECG changes [[sources/minoca-aha-2019]] (high)
-- **COVADIS diagnostic criteria (2025 EHRA consensus):** Epicardial CAS requires **all three**: (1) reproduction of chest pain, (2) ischaemic ECG changes, AND (3) ≥90% vasoconstriction leading to flow limitation ([[sources/pharmacological-provocation-europace-2025]] — high)
-- **Acetylcholine protocol (2025 EHRA):** Escalating intracoronary doses — 2 → 20 → 50 µg (manual); automated pump: 0.182 → 1.82 → 18.2 µg/mL over 2-min steps. Max 50 µg for right coronary artery/dominant left; up to 100 µg for non-dominant left. Intracoronary GTN (200–400 µg) or ISDN promptly reverses spasm ([[sources/pharmacological-provocation-europace-2025]] — high)
-- **Safety (2025 data):** 0% mortality; <4% AF, <2% VT/VF, 0.1% SCA; events more common during right coronary testing ([[sources/pharmacological-provocation-europace-2025]] — high)
-- **CAS as cause of out-of-hospital cardiac arrest:** 2% of OHCA survivors causally attributed to vasospasm; 30–75% of OHCA survivors may have positive coronary reactivity test — but causal attribution requires clinical context ([[sources/pharmacological-provocation-europace-2025]] — high)
-- **Contraindications to acetylcholine testing:** Haemodynamic instability, early AMI, AV block, NYHA III/IV HF, left main >50%, three-vessel obstructive CAD; **ergonovine also contraindicated in pregnancy, severe hypertension, severe LV dysfunction** ([[sources/pharmacological-provocation-europace-2025]] — high)
-- **Testing advised only when CAS is suspected to have a causal role** and all other tests are normal; test only by operators with established experience in specialist centres
-- Contemporary catheterization laboratory–based testing: acceptable safety profile — no reported procedure-related deaths; arrhythmias in 5% (comparable to spontaneous episodes) [[sources/minoca-aha-2019]] (high)
-- Ergonovine bedside testing (historical): associated with deaths in 1970s — no longer recommended for routine non-catheter use
-- Combined testing for epicardial spasm + microvascular dysfunction using acetylcholine is practical; see [[concepts/Coronary-Microvascular-Dysfunction]]
-- Blood toxicology and medication review (cocaine, ergotamine, fluorouracil) should accompany provocation testing
+## Detailed Discussion
 
-### Management
-| Agent | Evidence | Notes |
-|---|---|---|
-| Calcium channel blockers (dihydropyridine/non-DHP) | Cornerstone therapy | Suppress angina; absence is independent CV event predictor |
-| Dual CCBs (different receptor subtypes) | Refractory cases | Shown to alleviate symptoms in refractory vasospastic angina |
-| Sublingual/intracoronary nitrates | Acute spasm relief | Short-acting; intracoronary nitrates rapidly abort acute episodes |
-| Long-acting nitrates | Uncertain | Nitrate tolerance limits chronic utility |
-| Nicorandil | Alternative | Potassium channel opener with nitrate properties |
-| Cilostazol | Alternative | Phosphodiesterase-3 inhibitor |
-| β-blockers | **Contraindicated** | Unopposed alpha-adrenergic stimulation worsens spasm |
+### Pathophysiology, Triggers, and Epidemiology
 
-[[sources/minoca-aha-2019]] (high)
+- **Mechanisms:** Vascular smooth muscle cell hyperreactivity is the central mechanism, with growing recognition of endothelial dysfunction and adventitial inflammatory pathways ([[sources/minoca-aha-2019]], rating: high). First described by Prinzmetal et al. in patients with obstructive CAD, vasospasm is more commonly encountered in nonobstructive disease.
+- **Triggers:** Recognized precipitants include cocaine, 5-fluorouracil, ergotamine (migraine medications), sympathomimetics, and ergonovine, alongside spontaneous dysregulation of coronary vasomotor tone ([[sources/minoca-aha-2019]]). Blood toxicology and medication review (cocaine, ergotamine, fluorouracil) should accompany provocation testing.
+- **Prevalence and demographics:** Epicardial vasospasm was diagnosed in **46% of MINOCA patients** undergoing provocative testing (Montone et al., n=80, within 48 h of admission) ([[sources/minoca-aha-2019]], rating: high). A marked East Asian predilection exists: post-discharge vasospasm positivity reaches **81% in Japanese** and **61% in Korean** cohorts compared with **15% in White patients**. When systematic provocative testing is performed, vasospasm is a more frequent cause of MINOCA in Western populations than previously recognized.
+- **Relationship to MINOCA:** Vasospasm is the most common single identified cause of MINOCA when provocative testing is performed in specialized centers. Prolonged spasm causes transmural ischemia and troponin elevation, fulfilling the MINOCA definition; early provocative testing within 48 h is safe in selected MINOCA patients and directly changes management ([[sources/minoca-aha-2019]]).
 
-### Relationship to MINOCA
-- Vasospasm is the most common single identified cause of MINOCA when provocative testing is performed in specialized centres
-- Prolonged spasm → transmural ischemia → troponin elevation → fulfils MINOCA definition
-- Treat with calcium channel blockers (first-line); avoid β-blockers (can precipitate or worsen spasm)
-- Early provocative testing (within 48h) is safe in MINOCA patients and changes management
+### Provocation Diagnostic Criteria and Protocols
 
-## Contradictions / Open Questions
-- Routine provocative testing in Western centres remains uncommon despite acceptable safety data; practice patterns differ substantially from Asian centres [[sources/minoca-aha-2019]] (high)
-- Long-acting nitrates are standard practice in some centres despite limited evidence for chronic symptom benefit [[sources/minoca-aha-2019]] (high)
+Spontaneous episodes are occasionally captured on resting 12-lead or ambulatory ECG showing dynamic ST-elevation during angina at rest. Intracoronary acetylcholine provocation is the diagnostic gold standard and may be combined in the same procedure with microvascular functional testing (see [[concepts/Coronary-Microvascular-Dysfunction]]). Testing is advised only when coronary artery spasm (CAS) is suspected to have a causal role and other evaluations are normal, performed exclusively by experienced operators in specialist centers with resuscitation equipment immediately available ([[sources/pharmacological-provocation-europace-2025]], rating: high).
 
-## Connections
-- Related to [[concepts/MINOCA]] — vasospasm is leading identified cause; management diverges from standard AMI-CAD secondary prevention
-- Related to [[concepts/Coronary-Microvascular-Dysfunction]] — microvascular spasm is a distinct entity (ECG changes + symptoms on acetylcholine without epicardial spasm); both assessed with acetylcholine testing
-- Related to [[concepts/Drug-Induced-Arrhythmia]] — cocaine and fluorouracil are recognized drug triggers for coronary vasospasm-mediated MINOCA
-- Related to [[concepts/Pharmacological-Provocation-Testing]] — acetylcholine/ergonovine protocol, COVADIS criteria, safety data
+| Diagnostic Domain | Criteria / Protocol Details | Safety & Contraindications | Source |
+|---|---|---|---|
+| **COVADIS epicardial CAS** | Requires **all three**: (1) reproduction of usual chest pain, (2) ischemic ECG changes, AND (3) **≥90%** epicardial vasoconstriction leading to flow limitation | Gold-standard definition distinguishing true epicardial spasm from isolated endothelial dysfunction | [[sources/pharmacological-provocation-europace-2025\|EHRA 2025]]; [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024]] |
+| **Microvascular spasm (contrast)** | Reproduction of angina + ischemic ECG changes with **<90%** epicardial lumen reduction | Assessed during the same acetylcholine test; classified under microvascular angina (see [[concepts/Coronary-Microvascular-Dysfunction]]) | [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024]]; [[sources/minoca-aha-2019\|AHA 2019]] |
+| **Acetylcholine protocol (2025 EHRA)** | Manual escalating i.c. doses: **2 → 20 → 50 µg**; automated pump: **0.182 → 1.82 → 18.2 µg/mL** over 2-min steps; max **50 µg** for RCA/dominant left, up to **100 µg** for non-dominant left | Reversed promptly with **200–400 µg** i.c. GTN or ISDN; 0% mortality, <4% AF, <2% VT/VF, 0.1% SCA (events more common during RCA testing) | [[sources/pharmacological-provocation-europace-2025\|EHRA 2025]] |
+| **Acetylcholine protocol (ESC 2024 / AHA 2019)** | ESC 2024: **2–20 µg** (low dose) and **100–200 µg** (high dose) 60 s LAD boluses after ≥24 h CCB/nitrate washout, reversed with 200 µg i.c. nitroglycerin; AHA 2019: **20–100 µg** bolus over 20 s | Contemporary catheterization-laboratory series: 0 procedure-related deaths; arrhythmias in **5%** (comparable to spontaneous episodes) | [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024]]; [[sources/minoca-aha-2019\|AHA 2019]] |
+| **Ergonovine (catheter-based alternative)** | Used selectively in specialist laboratories when acetylcholine is unavailable; historical non-catheter bedside use abandoned | **Contraindicated in pregnancy**, severe hypertension, and severe LV dysfunction (in addition to acetylcholine contraindications below) | [[sources/pharmacological-provocation-europace-2025\|EHRA 2025]]; [[sources/minoca-aha-2019\|AHA 2019]] |
+| **Absolute contraindications (acetylcholine)** | Do not test in high-risk unstable anatomy or decompensated states | Hemodynamic instability, early acute MI, AV block, NYHA III/IV HF, left main >50%, three-vessel obstructive CAD | [[sources/pharmacological-provocation-europace-2025\|EHRA 2025]] |
 
-## Sources
+### Pharmacotherapy and Contraindicated Agents
+
+Management prioritizes suppression of smooth muscle hyperreactivity, rapid termination of acute episodes, trigger avoidance, and strict avoidance of vasoconstrictive or alpha-unopposed agents.
+
+| Drug Class / Agent | Role & Status | Mechanism & Clinical Notes | Guideline / Source Evidence |
+|---|---|---|---|
+| **Calcium channel blockers (DHP / non-DHP)** | **First-line cornerstone** (ESC **I/A**) | Suppress angina and prevent recurrent life-threatening arrhythmias; absence of CCB therapy is an independent predictor of adverse CV events; high-dose diltiazem up to 960 mg/day may be used | [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024]]; [[sources/minoca-aha-2019\|AHA 2019]]; [[sources/pharmacological-provocation-europace-2025\|EHRA 2025]] |
+| **Dual CCBs (non-DHP + DHP)** | **Refractory cases** | Combining agents acting on distinct receptor subtypes alleviates symptoms in refractory vasospastic angina | [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024]]; [[sources/minoca-aha-2019\|AHA 2019]] |
+| **Short-acting nitrates (sublingual / i.c.)** | **Acute spasm relief** (ESC **I/B**) | Rapidly abort acute spontaneous or provocation-induced episodes (200–400 µg i.c. GTN or ISDN during testing); contraindicated with PDE-5 inhibitors (ESC **III/B**, AHA/ACC **COR 3 Harm**) | [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024]]; [[sources/CCS-AHA-2023\|AHA/ACC 2023]]; [[sources/pharmacological-provocation-europace-2025\|EHRA 2025]] |
+| **Long-acting nitrates** | **Add-on / uncertain chronic benefit** (ESC **IIa/B**) | Used to prevent recurrence with a nitrate-free interval, though nitrate tolerance limits chronic efficacy | [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024]]; [[sources/minoca-aha-2019\|AHA 2019]] |
+| **Nicorandil** | **Alternative / add-on** (ESC **IIb/B**) | Potassium-channel opener with nitrate-like vasodilatory properties for persistent spasm | [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024]]; [[sources/minoca-aha-2019\|AHA 2019]] |
+| **Cilostazol** | **Alternative** (no dedicated ESC COR) | Phosphodiesterase-3 inhibitor reported as an adjunct in refractory vasospasm | [[sources/minoca-aha-2019\|AHA 2019]] |
+| **Nonselective beta-blockers** | **Contraindicated / avoid** | Unopposed alpha-adrenergic stimulation precipitates or worsens coronary spasm; avoid especially as monotherapy in isolated epicardial spasm | [[sources/minoca-aha-2019\|AHA 2019]]; [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024]] |
+| **High-dose aspirin** | **Avoid / caution** (mechanism-based; no dedicated COR) | High doses inhibit endothelial prostacyclin synthesis and may aggravate coronary vasoconstriction; routine antiplatelet use without obstructive atherosclerosis lacks trial support | [[sources/2024-ESC-Guidelines-EHJ-2024\|ESC 2024]] (evidence gap context) |
+| **Triptans and ergot alkaloids (e.g., ergotamine)** | **Avoid / contraindicated** (mechanism-based; no dedicated COR for triptans) | Ergotamine is a recognized vasospasm trigger; triptans (5-HT1B/1D agonists) likewise induce coronary vasoconstriction and should be avoided in documented vasospastic angina | [[sources/minoca-aha-2019\|AHA 2019]] (ergotamine trigger) |
+
+## Other Subtopics & Lower-Level Evidence
+
+- **Out-of-hospital cardiac arrest (OHCA):** Coronary vasospasm is causally attributed in **2%** of OHCA survivors; however, **30%–75%** of OHCA survivors may exhibit a positive coronary reactivity test, so causal attribution requires careful integration of clinical context (chest pain history, exertional circumstances, and normal structural workup) ([[sources/pharmacological-provocation-europace-2025]], rating: high).
+- **Historical bedside ergonovine testing:** Non-catheter bedside ergonovine administration in the 1970s was associated with procedural deaths and is no longer recommended for routine use outside the cardiac catheterization laboratory ([[sources/minoca-aha-2019]], rating: high).
+- **Pregnancy and lactation:** Provocation testing should generally be postponed until after delivery and lactation unless critical for immediate management, and ergonovine is strictly contraindicated in pregnancy ([[sources/pharmacological-provocation-europace-2025]]).
+- **Practice-pattern divergence:** Routine invasive provocative testing remains uncommon in Western centers despite contemporary catheterization-laboratory safety data, contrasting sharply with high utilization in East Asian centers ([[sources/minoca-aha-2019]]).
+
+## Knowledge Gaps
+
+- **Western underutilization vs safety evidence:** Optimal patient selection for routine provocative testing in Western centers and in unselected OHCA survivors without classic clinical spasm features remains unsettled ([[sources/minoca-aha-2019]], rating: high; [[sources/pharmacological-provocation-europace-2025]], rating: high).
+- **Long-acting nitrate efficacy:** Long-acting nitrates remain standard add-on therapy in many centers despite tolerance and limited evidence for durable chronic symptom benefit ([[sources/minoca-aha-2019]]).
+- **Protocol harmonization:** Maximum left-coronary acetylcholine doses differ between the 2024 ESC CCS guideline (100–200 µg LAD boluses) and the 2025 EHRA consensus (50 µg dominant left / up to 100 µg non-dominant left), complicating cross-study prevalence comparisons ([[sources/2024-ESC-Guidelines-EHJ-2024]]; [[sources/pharmacological-provocation-europace-2025]]).
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[concepts/MINOCA]]: vasospasm is the leading identified cause when systematic provocative testing is performed; management diverges from standard AMI-CAD secondary prevention
+- [[concepts/Coronary-Microvascular-Dysfunction]]: microvascular spasm is a distinct entity (ECG changes plus symptoms on acetylcholine with <90% epicardial constriction); both are assessed with acetylcholine testing
+- [[concepts/Drug-Induced-Arrhythmia]]: cocaine and 5-fluorouracil are recognized drug triggers for coronary vasospasm-mediated MINOCA
+- [[concepts/Pharmacological-Provocation-Testing]]: acetylcholine and ergonovine protocols, COVADIS criteria, and safety data
+- [[entities/Chronic-Coronary-Disease]]: vasospastic angina is included within both 2024 ESC CCS and 2023 AHA/ACC CCD frameworks
+
+### Sources
+
+- [[sources/2024-ESC-Guidelines-EHJ-2024]]
+- [[sources/CCS-AHA-2023]]
+- [[sources/2021-AHA-ACC-Circ-2021]]
+- [[sources/5thMI-AHA-2026]]
 - [[sources/minoca-aha-2019]]
 - [[sources/pharmacological-provocation-europace-2025]]
