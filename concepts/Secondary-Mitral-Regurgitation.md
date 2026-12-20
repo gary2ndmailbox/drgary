@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Secondary Mitral Regurgitation"
 tags: [valvular-heart-disease, mitral-regurgitation, heart-failure]
-last_updated: 2026-11-23
+last_updated: 2026-12-20
 aliases: ["Secondary MR", "Functional MR", "FMR", "M-TEER"]
 summary: "Secondary mitral regurgitation (SMR) is mitral regurgitation (MR) in which the valve apparatus is structurally near-normal but regurgitation results from left ventricular (LV) or left atrial (LA)..."
 ---
@@ -132,7 +132,7 @@ Secondary mitral regurgitation (SMR) is mitral regurgitation (MR) in which the v
 - Treat the underlying cause: atrial fibrillation with rhythm control, and heart failure with preserved ejection fraction with sodium-glucose cotransporter-2 inhibitors and diuretics. Rhythm control may reduce atrial SMR severity and reverse LA dilatation. ([[sources/vhd-esc-2025]], rating: very high)
 - **Class IIa B (new 2025):** mitral valve surgery plus surgical atrial fibrillation ablation plus left atrial appendage occlusion in symptomatic patients on optimal medical therapy.
 - **Class IIb B (new 2025):** TEER if ineligible for surgery after optimising medical therapy including rhythm control; the risk of increasing the transmitral gradient with planar coaptation must be assessed.
-- **Concomitant atrial fibrillation surgery:** surgical ablation is Class I A during mitral valve surgery, and surgical left atrial appendage occlusion is Class I B during valve surgery. ([[sources/AF-ESC-2024]], rating: very high)
+- **Concomitant atrial fibrillation surgery:** surgical ablation is Class I/A during first-time nonemergent mitral valve surgery to restore sinus rhythm and improve long-term outcomes, and surgical left atrial appendage obliteration is Class I/A in [[sources/Society-Thoracic-Surgeons-AnnThorac-2024|STS 2023]] (Class I/B in [[sources/AF-ESC-2024|ESC 2024 AF]]). In the randomized [[sources/Surgical-Ablation-Atrial-NEJM-2015|CTSN Mitral]] trial (n=260; persistent or long-standing persistent AF; universal LAA closure), concomitant surgical ablation increased 6- and 12-month freedom from AF (63.2% vs 29.4%, P<0.001; PVI 61.0% vs biatrial Maze 66.0%, P=0.60, underpowered to compare lesion sets) without excess 1-year mortality, at the cost of higher permanent pacemaker implantation (21.5 vs 8.1 per 100 patient-years; IRR 2.64, 95% CI 1.20–6.41; P=0.01). See [[concepts/Surgical-and-Hybrid-AF-Ablation]]. ([[sources/AF-ESC-2024]], rating: very high) ([[sources/Society-Thoracic-Surgeons-AnnThorac-2024]], rating: very high) ([[sources/Surgical-Ablation-Atrial-NEJM-2015]], rating: very high)
 
 ### Follow-up After Intervention
 
@@ -163,6 +163,7 @@ Secondary mitral regurgitation (SMR) is mitral regurgitation (MR) in which the v
 - Related to [[concepts/Valvular-Heart-Disease]] — Heart Team assessment before TEER or surgery
 - Related to [[entities/Heart-Failure]] — the syndrome that ventricular SMR complicates
 - Related to [[entities/Atrial-Fibrillation]] — the driver of atrial SMR and a target for concomitant ablation
+- Related to [[concepts/Surgical-and-Hybrid-AF-Ablation]] — concomitant Class I/A ablation, Cox-Maze IV, and LAA obliteration during mitral surgery
 - Related to [[entities/LAAO]] — appendage occlusion during mitral surgery
 - Related to [[concepts/Atrial-Failure]] — the atrial cardiomyopathy substrate behind atrial SMR
 
@@ -173,6 +174,8 @@ Secondary mitral regurgitation (SMR) is mitral regurgitation (MR) in which the v
 - [[sources/HF-ESC-2026]]
 - [[sources/CVD-CKD-ESC-2026]]
 - [[sources/AF-ESC-2024]]
+- [[sources/Society-Thoracic-Surgeons-AnnThorac-2024]]
+- [[sources/Surgical-Ablation-Atrial-NEJM-2015]]
 - [[sources/mvteer-coapt-nejm-2023]]
 - [[sources/mvteer-reshapehf2-nejm-2024]]
 - [[sources/mvteer-matterhorn-nejm-2024]]

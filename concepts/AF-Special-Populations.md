@@ -2,7 +2,7 @@
 dg-publish: true
 title: AF in Special Populations
 tags: [atrial-fibrillation, heart-failure, cardio-oncology, perioperative, acute-coronary-syndrome, stroke]
-last_updated: 2026-10-29
+last_updated: 2026-12-20
 ---
 
 # AF in Special Populations
@@ -56,6 +56,7 @@ General AF management assumes a patient whose comorbidities and competing antith
 - **Acute management** follows standard AF care: beta-blockers or calcium channel blockers first-line for rate, cardioversion for haemodynamic instability.
 - **Anticoagulation (COR 2a)** for AF persisting beyond 24–48 h, balancing post-operative bleeding against stroke risk and individualised with CHA₂DS₂-VASc.
 - **Follow-up (COR 2a).** All patients with new-onset POAF should have structured cardiology follow-up; Danish registry data showed a 48% reduction in thromboembolism with OAC in post-surgical AF, and prolonged ambulatory monitoring is reasonable where recurrence is suspected.
+- **Cardiac-surgery POAF distinction.** This section addresses *noncardiac* surgery POAF (0.4–40%, systemic/inflammatory triggers, COR 2a OAC after 24–48 h). For new-onset POAF after adult *cardiac* surgery (20–50% incidence, posterior pericardiotomy, oral amiodarone prophylaxis, and the more cautious COR IIb/B-NR OAC stance of [[sources/Society-Thoracic-Surgeons-AnnThorac-2026|STS 2026 POAF]]), see [[concepts/Postoperative-AF]].
 
 ### AF and ACS
 
@@ -122,6 +123,7 @@ In AF with stable coronary disease at least 6–12 months after the index event 
 - [[concepts/Cancer-Associated-Arrhythmia]] — the drug-by-drug cancer arrhythmia framework
 - [[concepts/Cardio-Oncology]] — HFA-ICOS risk stratification and cancer therapy toxicity
 - [[concepts/Perioperative-Cardiovascular-Assessment]] — the wider perioperative framework around POAF
+- [[concepts/Postoperative-AF]] — cardiac-surgery POAF prophylaxis, acute rate vs rhythm control, and bleeding-weighted anticoagulation (STS 2026)
 - [[concepts/Poststroke-AF-Monitoring]] — detection of AF after stroke
 - [[concepts/Antiarrhythmic-Drugs]] — the drugs whose safety differs by population
 - [[concepts/Catheter-Ablation-AF]] — ablation evidence including CASTLE-HTx in end-stage HF
@@ -139,6 +141,7 @@ In AF with stable coronary disease at least 6–12 months after the index event 
 - [[sources/Cardio-Oncology-ESC-2022]]
 - [[sources/arrhythmia-cardio-oncology-aha-2021]]
 - [[sources/periop-aha-2024]]
+- [[sources/Society-Thoracic-Surgeons-AnnThorac-2026]]
 - [[sources/ACS-AHA-2025]]
 - [[sources/CCS-AHA-2023]]
 - [[sources/edoxaban-af-cad-nejm-2024]]

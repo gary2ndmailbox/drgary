@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Primary Mitral Regurgitation"
 tags: [valvular-heart-disease, mitral-regurgitation]
-last_updated: 2026-11-23
+last_updated: 2026-12-20
 aliases: ["Primary MR", "Degenerative MR", "Organic MR"]
 summary: "Primary mitral regurgitation (PMR) is mitral regurgitation (MR) caused by intrinsic structural abnormality of one or more components of the mitral valve apparatus — leaflets, chordae tendineae, papillary..."
 ---
@@ -77,7 +77,7 @@ The American College of Cardiology/American Heart Association (ACC/AHA) A–D fr
 - **Durability is centre- and case-dependent.** Expert centres report 87.5% freedom from moderate or severe MR at 20 years ([[sources/vhd-esc-2025]], rating: very high), whereas complex repairs show 60% freedom at 15–20 years ([[sources/VHD-AHA-2020]], rating: very high).
 - **Operative mortality is 50% lower** in hospitals performing at least 50 mitral repairs per year; referral to high-volume repair centres is strongly recommended. ([[sources/VHD-AHA-2020]], rating: very high)
 - **Minimally invasive approaches** reduce hospital stay but are reserved for experienced centres (ESC Class IIb). ([[sources/vhd-esc-2025]], rating: very high)
-- **Concomitant atrial fibrillation surgery:** surgical ablation is Class I A during mitral valve surgery, and surgical left atrial appendage occlusion is Class I B during valve surgery. ([[sources/AF-ESC-2024]], rating: very high)
+- **Concomitant atrial fibrillation surgery:** surgical ablation is Class I/A during first-time nonemergent mitral valve surgery to restore sinus rhythm and improve long-term outcomes, and surgical left atrial appendage obliteration is Class I/A in [[sources/Society-Thoracic-Surgeons-AnnThorac-2024|STS 2023]] (Class I/B in [[sources/AF-ESC-2024|ESC 2024 AF]]). In the randomized [[sources/Surgical-Ablation-Atrial-NEJM-2015|CTSN Mitral]] trial (n=260; persistent or long-standing persistent AF; universal LAA closure), concomitant surgical ablation increased 6- and 12-month freedom from AF (63.2% vs 29.4%, P<0.001; PVI 61.0% vs biatrial Maze 66.0%, P=0.60, underpowered to compare lesion sets) without excess 1-year mortality, at the cost of higher permanent pacemaker implantation (21.5 vs 8.1 per 100 patient-years; IRR 2.64, 95% CI 1.20–6.41; P=0.01). See [[concepts/Surgical-and-Hybrid-AF-Ablation]]. ([[sources/AF-ESC-2024]], rating: very high) ([[sources/Society-Thoracic-Surgeons-AnnThorac-2024]], rating: very high) ([[sources/Surgical-Ablation-Atrial-NEJM-2015]], rating: very high)
 
 ### Transcatheter Edge-to-Edge Repair
 
@@ -119,6 +119,7 @@ The American College of Cardiology/American Heart Association (ACC/AHA) A–D fr
 - Related to [[concepts/Tricuspid-Regurgitation]] — concomitant tricuspid disease affects prognosis and surgical planning
 - Related to [[concepts/Valvular-Heart-Disease]] — volume–outcome relationships for complex repair
 - Related to [[entities/Atrial-Fibrillation]] — a marker for early surgery and a target for concomitant ablation
+- Related to [[concepts/Surgical-and-Hybrid-AF-Ablation]] — concomitant Class I/A ablation, Cox-Maze IV, and LAA obliteration during mitral surgery
 - Related to [[entities/Heart-Failure]] — the downstream consequence of chronic volume overload
 - Related to [[entities/Marfan-Syndrome]] — syndromic prolapse and aortopathy
 
@@ -128,3 +129,5 @@ The American College of Cardiology/American Heart Association (ACC/AHA) A–D fr
 - [[sources/VHD-AHA-2020]]
 - [[sources/vhd-mechanism-aha-2024]]
 - [[sources/AF-ESC-2024]]
+- [[sources/Society-Thoracic-Surgeons-AnnThorac-2024]]
+- [[sources/Surgical-Ablation-Atrial-NEJM-2015]]
