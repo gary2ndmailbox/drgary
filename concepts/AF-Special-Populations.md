@@ -34,8 +34,8 @@ General AF management assumes a patient whose comorbidities and competing antith
 
 | Letter | Domain | Content |
 |---|---|---|
-| **T** | Thrombotic risk | CHA₂DS₂-VASc plus cancer type and stage modifiers; OAC recommended at ≥2 (men) / ≥3 (women) (I/C), considered at 1 / 2 (IIa/C), may be considered at 0 / 1 after bleeding assessment (IIb/C) |
-| **B** | Bleeding risk | Thrombocytopenia; GI or GU malignancy; intracranial lesions; eGFR <30; HAS-BLED |
+| **T** | Thrombotic risk | • CHA₂DS₂-VASc plus cancer type and stage modifiers<br>• OAC recommended at ≥2 (men) / ≥3 (women) (I/C)<br>• Considered at 1 / 2 (IIa/C)<br>• May be considered at 0 / 1 after bleeding assessment (IIb/C) |
+| **B** | Bleeding risk | • Thrombocytopenia<br>• GI or GU malignancy<br>• Intracranial lesions<br>• eGFR <30<br>• HAS-BLED |
 | **I** | Interactions | P-glycoprotein and CYP3A4 interactions with anticancer agents |
 | **P** | Preferences | Patient preference and drug availability |
 

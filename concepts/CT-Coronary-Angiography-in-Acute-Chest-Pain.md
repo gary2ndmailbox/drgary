@@ -23,13 +23,13 @@ CT coronary angiography (CTCA) in acute chest pain is the use of a noninvasive c
 
 | Element | Detail |
 |---|---|
-| Population | 3,170 adults with suspected ACS, MI ruled out, maximum high-sensitivity troponin >5 ng/L and below the sex-specific 99th percentile; median age 61; 30.2% women |
+| Population | • 3,170 adults with suspected ACS, MI ruled out<br>• Maximum high-sensitivity troponin >5 ng/L and below the sex-specific 99th percentile<br>• Median age 61; 30.2% women |
 | Intervention | Outpatient CTCA-guided care plus standard care versus standard care alone |
 | CTCA delivery | 92.1% underwent CTCA, median 22 days after randomization |
-| CT findings | Normal 31.8%, nonobstructive disease 42.5%, obstructive disease 22.6% |
-| Primary outcome | Myocardial infarction or cardiac death at a median 3.0 years: 7.1% versus 7.3%; adjusted HR 0.95 (95% CI 0.73–1.23); P=0.71 |
-| Secondary outcomes | MI 5.9% versus 6.3%; cardiac death 1.4% versus 1.7%; all-cause death 4.6% versus 6.1% (not multiplicity-adjusted) |
-| Care change | Antiplatelet use 42.4% versus 32.8% and statin use 63.4% versus 48.5% at 90 days |
+| CT findings | • Normal 31.8%<br>• Nonobstructive disease 42.5%<br>• Obstructive disease 22.6% |
+| Primary outcome | • Myocardial infarction or cardiac death at a median 3.0 years: 7.1% versus 7.3%<br>• Adjusted HR 0.95 (95% CI 0.73–1.23); P=0.71 |
+| Secondary outcomes | • MI 5.9% versus 6.3%<br>• Cardiac death 1.4% versus 1.7%<br>• All-cause death 4.6% versus 6.1% (not multiplicity-adjusted) |
+| Care change | • Antiplatelet use 42.4% versus 32.8%<br>• Statin use 63.4% versus 48.5% (at 90 days) |
 | Safety | CTCA-related adverse events 0.4%, all mild |
 
 ([[sources/TARGET-CTCA-NEJM-2026]], rating: high)
@@ -53,13 +53,13 @@ Both the 2021 AHA/ACC Chest Pain Guideline ([[sources/2021-AHA-ACC-Circ-2021]], 
 | Clinical Scenario (Acute Chest Pain) | Recommendation / Operational Guidance | Class / LOE | Source |
 |---|---|---|---|
 | Low-risk acute chest pain (<1% 30-d MACE) | Discharge home without admission or urgent cardiac testing (including CCTA) | 2a / B-R | [[sources/2021-AHA-ACC-Circ-2021]] |
-| Intermediate-risk, no known CAD (negative/inconclusive ACS workup) | CCTA to exclude atherosclerotic plaque and obstructive CAD (preferred noninvasive test in ED when available) | 1 / A | [[sources/2021-AHA-ACC-Circ-2021]], [[sources/2022-ACC-Expert-JACC-2022]] |
+| Intermediate-risk, no known CAD (negative/inconclusive ACS workup) | • CCTA to exclude atherosclerotic plaque and obstructive CAD<br>• Preferred noninvasive test in ED when available | 1 / A | [[sources/2021-AHA-ACC-Circ-2021]], [[sources/2022-ACC-Expert-JACC-2022]] |
 | Intermediate-risk, prior mildly abnormal stress test (≤1 y) | CCTA is reasonable to diagnose obstructive CAD | 2a / C-LD | [[sources/2021-AHA-ACC-Circ-2021]] |
-| Intermediate-risk, inconclusive prior stress test | CCTA can be useful to exclude plaque and obstructive CAD (stress imaging if CCTA is inconclusive) | 2a / C-EO | [[sources/2021-AHA-ACC-Circ-2021]] |
-| Intermediate-risk, 40%–90% proximal/mid stenosis on CCTA | FFR-CT can be useful to assess vessel-specific ischemia and guide revascularization (discharge if FFR-CT >0.8) | 2a / B-NR | [[sources/2021-AHA-ACC-Circ-2021]], [[sources/2022-ACC-Expert-JACC-2022]] |
-| Intermediate-risk, known nonobstructive CAD (<50%) | CCTA can be useful to evaluate plaque progression and new obstructive CAD (stress imaging preferred if extensive plaque) | 2a / B-NR | [[sources/2021-AHA-ACC-Circ-2021]] |
-| Prior CABG without ACS | CCTA is effective to evaluate bypass graft stenosis or occlusion (99% sensitivity and specificity for complete occlusion) | 1 / C-LD | [[sources/2021-AHA-ACC-Circ-2021]] |
-| Standalone noncontrast CAC in acute chest pain | Not recommended without CCTA (cannot assess luminal stenosis, noncalcified plaque, or high-risk plaque) | Consensus against | [[sources/2022-ACC-Expert-JACC-2022]] |
+| Intermediate-risk, inconclusive prior stress test | • CCTA can be useful to exclude plaque and obstructive CAD<br>• Stress imaging if CCTA is inconclusive | 2a / C-EO | [[sources/2021-AHA-ACC-Circ-2021]] |
+| Intermediate-risk, 40%–90% proximal/mid stenosis on CCTA | • FFR-CT can be useful to assess vessel-specific ischemia and guide revascularization<br>• Discharge if FFR-CT >0.8 | 2a / B-NR | [[sources/2021-AHA-ACC-Circ-2021]], [[sources/2022-ACC-Expert-JACC-2022]] |
+| Intermediate-risk, known nonobstructive CAD (<50%) | • CCTA can be useful to evaluate plaque progression and new obstructive CAD<br>• Stress imaging preferred if extensive plaque | 2a / B-NR | [[sources/2021-AHA-ACC-Circ-2021]] |
+| Prior CABG without ACS | • CCTA is effective to evaluate bypass graft stenosis or occlusion<br>• 99% sensitivity and specificity for complete occlusion | 1 / C-LD | [[sources/2021-AHA-ACC-Circ-2021]] |
+| Standalone noncontrast CAC in acute chest pain | • Not recommended without CCTA<br>• Cannot assess luminal stenosis, noncalcified plaque, or high-risk plaque | Consensus against | [[sources/2022-ACC-Expert-JACC-2022]] |
 
 - **Pre-TARGET-CTCA diagnostic rationale and warranty period:** The 2021 AHA/ACC Class 1/A recommendation rested largely on pre-hs-cTn ED triage trials showing faster diagnosis and lower charges (CT-STAT: time to diagnosis 2.9 h vs 6.2 h with stress MPI, P<0.0001; median adjusted ED charges \$2,137 vs \$3,458, P<0.001) and one smaller outcome signal (CATCH: 18-month CAD events HR 0.62, 95% CI 0.40–0.98, P=0.04), whereas PROSPECT (40 months, P=0.29) showed similar MACE vs MPI. A completely normal CCTA (no plaque or stenosis) carries a **2-year warranty period** (vs 1 year for a normal stress test) if symptoms are unchanged. Routine "triple rule out" CT protocols are discouraged in favor of diagnosis-tailored imaging. ([[sources/2021-AHA-ACC-Circ-2021]])
 - **2022 ACC ED disposition and preventive-therapy rules:** In the ~25% of patients entering the hs-cTn observation zone (30-day death/MI 5%–22%), predischarge testing is best performed in an observation unit if serial 3–6 h hs-cTn is unchanged and low-risk discharge criteria (modified HEART ≤3 or EDACS <16 plus recent normal testing or chronic unchanged hs-cTn) are not met. Patients with no CAD or nonobstructive CAD (<50%) on ED CCTA can be discharged safely, whereas obstructive CAD (≥50%) generally warrants admission and invasive angiography (unless borderline stenosis has FFR-CT >0.8). Because roughly half of ED patients with nonobstructive CAD leave without preventive therapy, the 2022 ECDP advises initiating a **statin** from the ED for nonobstructive CAD or CAC ≥100, and considering **aspirin** if bleeding risk is low, with structured PCP communication for incidental CT findings. ([[sources/2022-ACC-Expert-JACC-2022]])

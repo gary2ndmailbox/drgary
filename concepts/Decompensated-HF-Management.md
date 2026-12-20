@@ -17,14 +17,14 @@ summary: "Acute and decompensated HF pathway (ESC 2026): four clinical categorie
 
 | Domain | Recommendation | Class / LOE | Guideline |
 |---|---|---|---|
-| First-line decongestion | Intravenous loop diuretics with objective response checks (2-h urine Na⁺ ≥70 mEq/L or 6-h output ≥100 mL/h) | I / A | [[sources/HF-ESC-2026|ESC 2026 HF]] |
-| Sequential nephron blockade | Short-term IV acetazolamide (500 mg daily × 3 d) or oral eGFR-dosed hydrochlorothiazide for volume overload/resistance | IIa / B1 | [[sources/HF-ESC-2026|ESC 2026 HF]] |
-| Natriuresis-guided titration | Serial spot urine Na⁺-guided loop escalation (<70 mmol/L threshold) to augment natriuresis/diuresis | IIb / B1 | [[sources/HF-ESC-2026|ESC 2026 HF]] |
-| In-hospital SGLT2i initiation | Start oral SGLT2 inhibitor in hospital after initial hemodynamic stabilization across LVEF and diabetes status | I / B1 | [[sources/HF-ESC-2026|ESC 2026 HF]] |
-| Rapid GDMT & 6-week transition | Pre-discharge GDMT initiation/escalation to ≥50% target, 100% by wk 2, with frequent visits over first 6 weeks | I / B2 | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-update-ESC-2023|ESC 2023 HF Update]] |
-| In-hospital ARNI initiation | Safe de novo or switch initiation of [[entities/Sacubitril-Valsartan]] once stabilized (SBP ≥100, off IV vasoactives) | Endorsed in HFrEF | [[sources/2024-ACC-Expert-JACC-2024|ACC 2024 HFrEF ECDP]] |
-| Vasoactive agents | IV vasodilators only if SBP >110 mm Hg; inotropes strictly for low-output hypoperfusion; norepinephrine first-line vasopressor | IIb / C each | [[sources/HF-ESC-2026|ESC 2026 HF]] |
-| Opiates & unselected MCS | Avoid routine opiates for dyspnea; avoid routine IABP or unselected temporary MCS in MI-related shock | III / C (opiates); III / B1 (MCS/IABP) | [[sources/HF-ESC-2026|ESC 2026 HF]] |
+| First-line decongestion | • Intravenous loop diuretics<br>• Objective response checks (2-h urine Na⁺ ≥70 mEq/L or 6-h output ≥100 mL/h) | I / A | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
+| Sequential nephron blockade | • Short-term IV acetazolamide (500 mg daily × 3 d)<br>• Or oral eGFR-dosed hydrochlorothiazide for volume overload/resistance | IIa / B1 | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
+| Natriuresis-guided titration | Serial spot urine Na⁺-guided loop escalation (<70 mmol/L threshold) to augment natriuresis/diuresis | IIb / B1 | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
+| In-hospital SGLT2i initiation | • Start oral SGLT2 inhibitor in hospital after initial hemodynamic stabilization<br>• Across LVEF and diabetes status | I / B1 | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
+| Rapid GDMT & 6-week transition | • Pre-discharge GDMT initiation/escalation to ≥50% target<br>• 100% by wk 2<br>• Frequent visits over first 6 weeks | I / B2 | • [[sources/HF-ESC-2026\|ESC 2026 HF]]<br>• [[sources/HF-update-ESC-2023\|ESC 2023 HF Update]] |
+| In-hospital ARNI initiation | • Safe de novo or switch initiation of [[entities/Sacubitril-Valsartan]]<br>• Once stabilized (SBP ≥100, off IV vasoactives) | Endorsed in HFrEF | [[sources/2024-ACC-Expert-JACC-2024\|ACC 2024 HFrEF ECDP]] |
+| Vasoactive agents | • IV vasodilators only if SBP >110 mm Hg<br>• Inotropes strictly for low-output hypoperfusion<br>• Norepinephrine first-line vasopressor | IIb / C each | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
+| Opiates & unselected MCS | • Avoid routine opiates for dyspnea<br>• Avoid routine IABP or unselected temporary MCS in MI-related shock | • III / C (opiates)<br>• III / B1 (MCS/IABP) | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
 
 ## Detailed Discussion
 
@@ -37,10 +37,10 @@ Use natriuretic peptides alongside clinical congestion assessment (noting lower 
 
 | Clinical Category | Predominant Hemodynamic Problem | Care Setting & Core Priority |
 |---|---|---|
-| Decompensated left-sided HF | Pulmonary and systemic congestion from LV dysfunction, often with low output | Ward or step-down unit; IV loop diuretics + GDMT continuation/initiation |
-| Decompensated right-sided HF | Systemic venous congestion (raised JVP, edema, ascites, hepatic/renal congestion) | Ward; balance cautious decongestion against RV preload dependence ([[concepts/Right-Ventricular-Failure]]) |
-| Acute pulmonary edema | Rapid alveolar flooding from acutely elevated pulmonary capillary pressure | Resuscitation area; noninvasive ventilation, IV loop diuretics, vasodilators if SBP >110 mm Hg |
-| [[concepts/Cardiogenic-Shock]] | End-organ hypoperfusion (lactate >2 mmol/L, oliguria, cool extremities; no fixed BP cutoff) | CICU + Shock Team (I/C); SCAI staging, vasoactives, selective microaxial pump (DanGer Shock) |
+| Decompensated left-sided HF | • Pulmonary and systemic congestion from LV dysfunction<br>• Often with low output | • Ward or step-down unit<br>• IV loop diuretics + GDMT continuation/initiation |
+| Decompensated right-sided HF | Systemic venous congestion (raised JVP, edema, ascites, hepatic/renal congestion) | • Ward<br>• Balance cautious decongestion against RV preload dependence ([[concepts/Right-Ventricular-Failure]]) |
+| Acute pulmonary edema | Rapid alveolar flooding from acutely elevated pulmonary capillary pressure | • Resuscitation area<br>• Noninvasive ventilation<br>• IV loop diuretics, vasodilators if SBP >110 mm Hg |
+| [[concepts/Cardiogenic-Shock]] | • End-organ hypoperfusion (lactate >2 mmol/L, oliguria, cool extremities)<br>• No fixed BP cutoff | • CICU + Shock Team (I/C)<br>• SCAI staging, vasoactives<br>• Selective microaxial pump (DanGer Shock) |
 
 Categories overlap and evolve rapidly; recognizing transition into normotensive hypoperfusion (rising lactate, falling urine output) is critical because it shifts care immediately to the shock pathway.
 
@@ -50,9 +50,9 @@ Intravenous loop diuretics are first-line (Class I/A), with bedside efficacy aud
 
 | Decongestion Trial | Regimen & Population | Primary Endpoint | Hard Clinical Outcomes | Principal Safety Trade-Off |
 |---|---|---|---|---|
-| [[sources/acetazolamide-acutehf-nejm-2022|ADVOR]] (rating: high) | IV acetazolamide 500 mg daily × 3 d + IV loop (2× oral) vs placebo (n=519; SGLT2i excluded) | Day-3 complete decongestion: **42.2% vs 30.5%** (RR 1.46, 1.17–1.82; P<0.001); LOS 8.8 vs 9.9 d | 3-mo death/HFH neutral: 29.7% vs 27.8% (HR 1.07) | No excess AKI, hypokalemia, hypotension, or severe acidosis |
-| [[sources/Combining-Loop-Thiazide-EHJ-2023|CLOROTIC]] (rating: high) | Oral eGFR-dosed HCTZ (25/50/100 mg for eGFR >50/20–50/<20) × 5 d + IV furosemide (n=230; median 83 y; 65.3% HFpEF; ≥80 mg/d baseline loop) | 72-h weight **−2.3 vs −1.5 kg** (adj diff −1.14 kg, P=0.002); 72-h dyspnea VAS neutral (P=0.497) | 90-d mortality (20.2% vs 16.4%, HR 1.26) & rehospitalization (37.7% vs 34.5%, HR 1.25) NS | Cr rise >26.5 µmol/L **46.5% vs 17.2%** (P<0.001); K⁺ ≤3.0 **40.6% vs 16.1%** (P<0.001) |
-| [[sources/push-ahf-natmed-2023|PUSH-AHF]] (rating: high) | Spot urine Na⁺ at 2, 6, 12, 18, 24, 36 h; escalate if <70 mmol/L or <150 mL/h (n=310) | 24-h natriuresis **409 vs 345 mmol** (+63 mmol, P=0.0061); 24-h diuresis +534 mL (P=0.0053); weight NS | 180-d death/HFH neutral: **31% vs 31%** (HR 0.92, 0.62–1.38; P=0.70) | ~2× loop dose (26 vs 15 mg bumetanide); no excess WRF (1% vs 1%); K⁺ trend 23% vs 15% |
+| [[sources/acetazolamide-acutehf-nejm-2022\|ADVOR]] (rating: high) | • IV acetazolamide 500 mg daily × 3 d + IV loop (2× oral) vs placebo<br>• n=519; SGLT2i excluded | • Day-3 complete decongestion: **42.2% vs 30.5%** (RR 1.46, 1.17–1.82; P<0.001)<br>• LOS 8.8 vs 9.9 d | 3-mo death/HFH neutral: 29.7% vs 27.8% (HR 1.07) | No excess AKI, hypokalemia, hypotension, or severe acidosis |
+| [[sources/Combining-Loop-Thiazide-EHJ-2023\|CLOROTIC]] (rating: high) | • Oral eGFR-dosed HCTZ (25/50/100 mg for eGFR >50/20–50/<20) × 5 d + IV furosemide<br>• n=230; median 83 y; 65.3% HFpEF; ≥80 mg/d baseline loop | • 72-h weight **−2.3 vs −1.5 kg** (adj diff −1.14 kg, P=0.002)<br>• 72-h dyspnea VAS neutral (P=0.497) | • 90-d mortality (20.2% vs 16.4%, HR 1.26) NS<br>• Rehospitalization (37.7% vs 34.5%, HR 1.25) NS | • Cr rise >26.5 µmol/L **46.5% vs 17.2%** (P<0.001)<br>• K⁺ ≤3.0 **40.6% vs 16.1%** (P<0.001) |
+| [[sources/push-ahf-natmed-2023\|PUSH-AHF]] (rating: high) | • Spot urine Na⁺ at 2, 6, 12, 18, 24, 36 h<br>• Escalate if <70 mmol/L or <150 mL/h (n=310) | • 24-h natriuresis **409 vs 345 mmol** (+63 mmol, P=0.0061)<br>• 24-h diuresis +534 mL (P=0.0053)<br>• Weight NS | 180-d death/HFH neutral: **31% vs 31%** (HR 0.92, 0.62–1.38; P=0.70) | • ~2× loop dose (26 vs 15 mg bumetanide)<br>• No excess WRF (1% vs 1%)<br>• K⁺ trend 23% vs 15% |
 
 For mechanisms of loop braking, distal tubular hypertrophy, and escalation to ultrafiltration or renal replacement, see [[concepts/Diuretic-Resistance]] and [[concepts/Cardiorenal-Syndrome]].
 
@@ -90,12 +90,12 @@ Stabilized hospitalization is the decisive launchpad for chronic disease-modifyi
 
 | Related Page | Relationship |
 |---|---|
-| [[entities/Heart-Failure]] | Parent hub: Stages A–D, CKD eGFR ceilings, Stage D advanced HF |
+| [[entities/Heart-Failure]] | • Parent hub: Stages A–D<br>• CKD eGFR ceilings, Stage D advanced HF |
 | [[entities/HFrEF]] · [[entities/HFpEF]] | Chronic phenotype pathways for post-discharge handover |
 | [[concepts/Cardiogenic-Shock]] | Fourth ESC 2026 category: SCAI staging, vasoactives, MCS trials |
 | [[concepts/Diuretic-Resistance]] · [[concepts/Cardiorenal-Syndrome]] | Sequential nephron blockade pharmacology, braking phenomenon, acute Cr rise |
 | [[concepts/Right-Ventricular-Failure]] | Mechanism and preload management of decompensated right-sided HF |
-| [[entities/Sacubitril-Valsartan]] · [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] · [[entities/Finerenone]] | Core inpatient-to-outpatient drug profiles |
+| [[entities/Sacubitril-Valsartan]] · [[concepts/Chronic-Kidney-Disease\|SGLT2 inhibitors in CKD]] · [[entities/Finerenone]] | Core inpatient-to-outpatient drug profiles |
 | [[concepts/Cardiac-Rehabilitation-HF]] · [[concepts/Remote-Patient-Monitoring]] | Post-discharge structured follow-up and PA pressure surveillance |
 
 Precipitants and mimics: [[entities/Acute-Coronary-Syndrome]], [[entities/Atrial-Fibrillation]], [[concepts/Aortic-Stenosis]], [[concepts/Tricuspid-Regurgitation]], [[concepts/Pulmonary-Hypertension]].

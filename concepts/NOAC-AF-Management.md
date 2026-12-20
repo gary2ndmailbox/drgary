@@ -17,17 +17,17 @@ Non-vitamin K antagonist oral anticoagulants (NOACs, also called direct oral ant
 
 | Domain | Major Clinical Stance | Consensus Grade | Key Differences ([[sources/2021-European-Heart-Europace-2021\|EHRA 2021]] · [[sources/AF-ESC-2024\|ESC 2024]] · [[sources/AF-AHA-2023\|AHA 2023]] · [[sources/AF2-APHRS-2026\|APHRS 2026]]) |
 |---|---|---|---|
-| **DOAC vs VKA** | Prefer DOACs over VKAs (~50% lower ICH); contraindicated in mechanical valves or mod–sev MS | **I/A** | Broad consensus across all four guides |
-| **Renal dosing & underdosing** | Dose by Cockcroft-Gault CrCl; never reduce dose outside validated criteria | **I/A** (**III/B** underdose) | Broad consensus; APHRS explicitly grades Cockcroft-Gault **I/A** and routine underdosing **III/B** |
-| **CKD stage 4 (CrCl 15–29)** | Prefer FXa inhibitor over dabigatran or VKA; stroke/bleeding scores unreliable <30 | **IIa/B1** | [[sources/CVD-CKD-ESC-2026\|ESC 2026 CVD-CKD]] grades scores <30 **III/B–C**; dabigatran contraindicated <30 (EU) |
-| **ESRD / dialysis (eGFR <15)** | Avoid routine VKA; individualize reduced-dose FXa inhibitor or LAAO | **IIa–IIb** (**III/B** VKA) | APHRS bans VKA (**III/B**), favors apixaban 2.5 mg BID / rivaroxaban 10 mg QD (**IIa/B**) · ESC individualizes (**IIa/C**; low-dose FXa **IIb/C**) |
-| **Very elderly & frail** | Use label-dosed DOAC; consider edoxaban 15 mg if ≥80 y and unsuitable for standard OAC | **IIa/B** | APHRS endorses edoxaban 15 mg ([[sources/Low-Dose-Edoxaban-NEJM-2020\|ELDERCARE-AF]], **IIa/B**) · ESC allows keeping stable VKA if ≥75 y + polypharmacy (**IIb/B**) |
-| **Cardioversion** | Prefer DOAC; give ≥3 wk OAC or TEE if AF >24–48 h, then ≥4 wk post-procedure | **I/A–B** | ESC & APHRS use >24 h cutoff (no early CV without OAC/TEE **III/C**) · AHA uses 48 h |
-| **Post-stroke DOAC start** | Start DOAC early (≤4 d) in minor–moderate AIS without significant HT; never bridge with heparin | **I/A–IIa** (**COR 3** bridge) | APHRS upgrades ≤4 d (NIHSS ≤15) to **I/A** · [[sources/ais-aha-2026\|AHA 2026 AIS]] assigns **IIa** |
-| **Post-ablation OAC** | Continue OAC ≥2–3 mo; long-term guided by stroke risk | **I** | ESC (≥2 mo) & AHA (≥3 mo): indefinite by score · APHRS (≥2 mo): **IIb/A stop** if score 0–2 & ≥1 y AF-free under surveillance |
-| **ACS / PCI timelines** | Keep triple therapy ≤1 wk (≤30 d high stent-thrombosis risk), then DOAC + P2Y12 to 6–12 mo, then DOAC alone | **I/A** | Broad consensus (ESC & APHRS **I/A**) · AHA grades chronic OAC mono >1 yr **IIb** |
-| **Bleeding reversal** | Give idarucizumab (dabigatran) or andexanet alfa (FXa) for life-threatening bleeding; 4F-PCC if unavailable | **I/B–IIa** | APHRS **I/B**, ESC **IIa/A–B**; withhold reversal agents in minor bleeding |
-| **Routine plasma assays** | Do not measure DOAC levels routinely or titrate doses by plasma level | **III/A** | Explicit **III/A** in APHRS; EHRA 2021 reserves assays for emergencies, extremes of weight, or complex DDIs |
+| **DOAC vs VKA** | • Prefer DOACs over VKAs (~50% lower ICH)<br>• Contraindicated in mechanical valves or mod–sev MS | **I/A** | Broad consensus across all four guides |
+| **Renal dosing & underdosing** | • Dose by Cockcroft-Gault CrCl<br>• Never reduce dose outside validated criteria | **I/A** (**III/B** underdose) | • Broad consensus<br>• APHRS explicitly grades Cockcroft-Gault **I/A** and routine underdosing **III/B** |
+| **CKD stage 4 (CrCl 15–29)** | • Prefer FXa inhibitor over dabigatran or VKA<br>• Stroke/bleeding scores unreliable <30 | **IIa/B1** | • [[sources/CVD-CKD-ESC-2026\|ESC 2026 CVD-CKD]] grades scores <30 **III/B–C**<br>• Dabigatran contraindicated <30 (EU) |
+| **ESRD / dialysis (eGFR <15)** | • Avoid routine VKA<br>• Individualize reduced-dose FXa inhibitor or LAAO | **IIa–IIb** (**III/B** VKA) | • APHRS bans VKA (**III/B**), favors apixaban 2.5 mg BID / rivaroxaban 10 mg QD (**IIa/B**)<br>• ESC individualizes (**IIa/C**; low-dose FXa **IIb/C**) |
+| **Very elderly & frail** | • Use label-dosed DOAC<br>• Consider edoxaban 15 mg if ≥80 y and unsuitable for standard OAC | **IIa/B** | • APHRS endorses edoxaban 15 mg ([[sources/Low-Dose-Edoxaban-NEJM-2020\|ELDERCARE-AF]], **IIa/B**)<br>• ESC allows keeping stable VKA if ≥75 y + polypharmacy (**IIb/B**) |
+| **Cardioversion** | • Prefer DOAC<br>• Give ≥3 wk OAC or TEE if AF >24–48 h, then ≥4 wk post-procedure | **I/A–B** | • ESC & APHRS use >24 h cutoff (no early CV without OAC/TEE **III/C**)<br>• AHA uses 48 h |
+| **Post-stroke DOAC start** | • Start DOAC early (≤4 d) in minor–moderate AIS without significant HT<br>• Never bridge with heparin | **I/A–IIa** (**COR 3** bridge) | • APHRS upgrades ≤4 d (NIHSS ≤15) to **I/A**<br>• [[sources/ais-aha-2026\|AHA 2026 AIS]] assigns **IIa** |
+| **Post-ablation OAC** | • Continue OAC ≥2–3 mo<br>• Long-term guided by stroke risk | **I** | • ESC (≥2 mo) & AHA (≥3 mo): indefinite by score<br>• APHRS (≥2 mo): **IIb/A stop** if score 0–2 & ≥1 y AF-free under surveillance |
+| **ACS / PCI timelines** | • Keep triple therapy ≤1 wk (≤30 d high stent-thrombosis risk)<br>• Then DOAC + P2Y12 to 6–12 mo, then DOAC alone | **I/A** | • Broad consensus (ESC & APHRS **I/A**)<br>• AHA grades chronic OAC mono >1 yr **IIb** |
+| **Bleeding reversal** | • Give idarucizumab (dabigatran) or andexanet alfa (FXa) for life-threatening bleeding<br>• 4F-PCC if unavailable | **I/B–IIa** | • APHRS **I/B**, ESC **IIa/A–B**<br>• Withhold reversal agents in minor bleeding |
+| **Routine plasma assays** | Do not measure DOAC levels routinely or titrate doses by plasma level | **III/A** | • Explicit **III/A** in APHRS<br>• EHRA 2021 reserves assays for emergencies, extremes of weight, or complex DDIs |
 
 ## Detailed Discussion
 
@@ -38,15 +38,15 @@ The [[sources/2021-European-Heart-Europace-2021|EHRA 2021 NOAC Guide]] (rating: 
 | Condition | 2018 EHRA Group | 2021 Table 1 Eligibility | Evidence and Practical Caveat |
 |---|---|---|---|
 | Mechanical prosthetic valve | Type 1 (VKA-mandatory) | **Contraindicated** | Worse outcomes than VKA, particularly with mechanical mitral valves |
-| Moderate-to-severe mitral stenosis (usually rheumatic) | Type 1 (VKA-mandatory) | **Contraindicated** | Excluded from pivotal RCTs; VKA standard (INVICTUS pending at 2021 publication) |
+| Moderate-to-severe mitral stenosis (usually rheumatic) | Type 1 (VKA-mandatory) | **Contraindicated** | • Excluded from pivotal RCTs<br>• VKA standard (INVICTUS pending at 2021 publication) |
 | Mild-to-moderate native VHD (degenerative AS, MR) | Type 2 (NOAC-eligible) | **Acceptable** | Consistent RCT outcomes (post hoc higher bleeding with rivaroxaban in ROCKET-AF VHD subgroup) |
-| Bioprosthetic valve or valve repair (>3 mo post-op) | Type 2 (NOAC-eligible) | **Acceptable** | Supported by RIVER (n=1,005, mitral bioprosthesis) and ENAVLE (n=220); mainly valid beyond 8–12 wk post-op |
-| Severe aortic stenosis | Type 2 (limited data) | **Limited data** | Excluded from RE-LY; no mechanistic basis for reduced efficacy; most undergo intervention |
-| TAVI with AF | Type 2 (NOAC-eligible) | **Acceptable (caveat)** | Small RCT favored OAC alone over OAC plus clopidogrel; see [[concepts/TAVI]] and GALILEO warning in Knowledge Gaps |
-| Percutaneous balloon aortic valvuloplasty | Type 2 | **With caution** | No prospective data; concomitant antiplatelet therapy may be required |
-| Hypertrophic cardiomyopathy (HCM) with AF | Type 2 (eligible) | **Acceptable** | Favorable observational data; OAC mandatory regardless of stroke risk score (ESC I/B) |
+| Bioprosthetic valve or valve repair (>3 mo post-op) | Type 2 (NOAC-eligible) | **Acceptable** | • Supported by RIVER (n=1,005, mitral bioprosthesis) and ENAVLE (n=220)<br>• Mainly valid beyond 8–12 wk post-op |
+| Severe aortic stenosis | Type 2 (limited data) | **Limited data** | • Excluded from RE-LY<br>• No mechanistic basis for reduced efficacy<br>• Most undergo intervention |
+| TAVI with AF | Type 2 (NOAC-eligible) | **Acceptable (caveat)** | • Small RCT favored OAC alone over OAC plus clopidogrel<br>• See [[concepts/TAVI]] and GALILEO warning in Knowledge Gaps |
+| Percutaneous balloon aortic valvuloplasty | Type 2 | **With caution** | • No prospective data<br>• Concomitant antiplatelet therapy may be required |
+| Hypertrophic cardiomyopathy (HCM) with AF | Type 2 (eligible) | **Acceptable** | • Favorable observational data<br>• OAC mandatory regardless of stroke risk score (ESC I/B) |
 | Antiphospholipid syndrome (APS) | Not highlighted | **Avoid (use VKA)** | Excess thromboembolism and major bleeding with rivaroxaban vs warfarin |
-| Pregnancy / pediatrics | Contraindicated / discouraged | **Contraindicated / discouraged** | Reliable contraception required; avoid in children (adolescents >50 kg case-by-case) |
+| Pregnancy / pediatrics | Contraindicated / discouraged | **Contraindicated / discouraged** | • Reliable contraception required<br>• Avoid in children (adolescents >50 kg case-by-case) |
 
 Four pharmacokinetic profiles drive every renal, interaction, and overdose decision ([[sources/2021-European-Heart-Europace-2021|EHRA 2021 NOAC Guide]]):
 
@@ -68,9 +68,9 @@ Four pharmacokinetic profiles drive every renal, interaction, and overdose decis
 
 | NOAC | Standard AF Dose | Reduced AF Dose | European SmPC / Trial-Validated Reduction Criteria |
 |---|---|---|---|
-| Apixaban | 5 mg BID | 2.5 mg BID | ≥2 of: age ≥80 yr, weight ≤60 kg, serum creatinine ≥133 µmol/L (1.5 mg/dL); OR single criterion CrCl 15–29 mL/min |
-| Dabigatran | 150 mg BID | 110 mg BID | No trial-mandated rule; SmPC 110 mg BID if age ≥80 yr (2018 guide cited >75 yr), concomitant verapamil, CrCl 30–49 mL/min, or high GI bleeding risk (US FDA approves 75 mg BID for CrCl 15–29 mL/min via PK modeling) |
-| Edoxaban | 60 mg QD | 30 mg QD | ≥1 of: weight ≤60 kg, CrCl 15–49 mL/min (Figure 7 dashed line at 50 mL/min), or potent P-gp inhibitor (dronedarone, cyclosporine, erythromycin, ketoconazole) |
+| Apixaban | 5 mg BID | 2.5 mg BID | • ≥2 of: age ≥80 yr, weight ≤60 kg, serum creatinine ≥133 µmol/L (1.5 mg/dL)<br>• OR single criterion CrCl 15–29 mL/min |
+| Dabigatran | 150 mg BID | 110 mg BID | • No trial-mandated rule<br>• SmPC 110 mg BID if age ≥80 yr (2018 guide cited >75 yr), concomitant verapamil, CrCl 30–49 mL/min, or high GI bleeding risk<br>• US FDA approves 75 mg BID for CrCl 15–29 mL/min via PK modeling |
+| Edoxaban | 60 mg QD | 30 mg QD | • ≥1 of: weight ≤60 kg, CrCl 15–49 mL/min (Figure 7 dashed line at 50 mL/min)<br>• OR potent P-gp inhibitor (dronedarone, cyclosporine, erythromycin, ketoconazole) |
 | Rivaroxaban | 20 mg QD | 15 mg QD | CrCl 15–49 mL/min (Figure 7 dashed line at 50 mL/min) |
 
 **Inappropriate off-label underdosing:** Off-label dose reduction is the most common prescribing error in this class, reaching ~30% in real-world Asian registries ([[sources/AF2-APHRS-2026|APHRS 2026 Part II]]). Only dabigatran 110 mg BID and lower-dose edoxaban (30/15 mg QD, unapproved) were tested as randomized lower-dose arms in phase 3 trials. In ENGAGE AF-TIMI 48, lower-dose edoxaban carried a **41% higher ischemic stroke risk** vs well-controlled warfarin (TTR >68%) and **43% higher risk** vs standard-dose edoxaban ([[sources/2021-European-Heart-Europace-2021|EHRA 2021 NOAC Guide]]). Across COMBINE AF in Asian patients, lower-dose DOACs cut major bleeding by 30% but raised ischemic stroke by **92%** ([[sources/AF2-APHRS-2026|APHRS 2026 Part II]]).
@@ -83,11 +83,11 @@ Four pharmacokinetic profiles drive every renal, interaction, and overdose decis
 |---|---|---|---|---|
 | United States | 75 mg BID if CrCl 15–30 mL/min | 15 mg QD if CrCl <50 mL/min | Standard global criteria | 30 mg QD if CrCl 15–50 mL/min |
 | Europe (EMA) | 110 mg BID if age ≥80 yr or verapamil | 15 mg QD if CrCl 15–50 mL/min | Standard global criteria | 30 mg QD (CrCl 15–50, ≤60 kg, or strong P-gp inh.) |
-| China | Follows EMA criteria | 15 mg QD if age >75 yr or low weight | Not approved in China | 30 mg QD (EMA); 15 mg QD (ELDERCARE-AF criteria) |
-| Hong Kong | Follows EMA criteria | Follows EMA criteria | Standard global criteria | 30 mg QD (EMA); 15 mg QD (ELDERCARE-AF criteria) |
-| Japan | 110 mg BID if ≥70 yr, CrCl 30–50, prior GI bleed, or oral P-gp inh. | **10 mg QD** if CrCl 15–50 mL/min (J-ROCKET AF; IIb/B) | Standard global criteria | 30 mg QD (EMA); 15 mg QD (ELDERCARE-AF criteria) |
-| South Korea | 110 mg BID if CrCl 30–50, ≥75 yr, high bleed risk, or NSAID/antiplatelet/P-gp inh. | Reduced dose if ≥80 yr or CrCl 15–50 | Standard global criteria | 30 mg QD (EMA); 15 mg QD (≥80 yr, high bleed risk, CrCl 15–30) |
-| Taiwan | 110 mg BID if CrCl 30–50, ≥75 yr, <50 kg, CHADS2 >3, or prior GI bleed | 10–15 mg QD if CrCl 15–50 mL/min | Standard global criteria | 30 mg QD (EMA); 15 mg QD (>80 yr, ELDERCARE-AF factor) |
+| China | Follows EMA criteria | 15 mg QD if age >75 yr or low weight | Not approved in China | • 30 mg QD (EMA)<br>• 15 mg QD (ELDERCARE-AF criteria) |
+| Hong Kong | Follows EMA criteria | Follows EMA criteria | Standard global criteria | • 30 mg QD (EMA)<br>• 15 mg QD (ELDERCARE-AF criteria) |
+| Japan | 110 mg BID if ≥70 yr, CrCl 30–50, prior GI bleed, or oral P-gp inh. | **10 mg QD** if CrCl 15–50 mL/min (J-ROCKET AF; IIb/B) | Standard global criteria | • 30 mg QD (EMA)<br>• 15 mg QD (ELDERCARE-AF criteria) |
+| South Korea | 110 mg BID if CrCl 30–50, ≥75 yr, high bleed risk, or NSAID/antiplatelet/P-gp inh. | Reduced dose if ≥80 yr or CrCl 15–50 | Standard global criteria | • 30 mg QD (EMA)<br>• 15 mg QD (≥80 yr, high bleed risk, CrCl 15–30) |
+| Taiwan | 110 mg BID if CrCl 30–50, ≥75 yr, <50 kg, CHADS2 >3, or prior GI bleed | 10–15 mg QD if CrCl 15–50 mL/min | Standard global criteria | • 30 mg QD (EMA)<br>• 15 mg QD (>80 yr, ELDERCARE-AF factor) |
 | Thailand | 110 mg BID if age ≥80 yr | 15 mg QD if CrCl 30–50 mL/min | Standard global criteria | 30 mg QD (EMA) |
 
 ### Organ Dysfunction, Extremes of Weight, Frailty, and Interactions
@@ -99,8 +99,8 @@ Four pharmacokinetic profiles drive every renal, interaction, and overdose decis
 | **>95** | 150/110 mg BID | 20 mg QD | **Caution** (FDA warning) | 5/2.5 mg BID | ESC 2026: DOAC > VKA at eGFR ≥30 (I/A; n=170,059: −14% TE, −19% bleeding) |
 | **50–95** | 150/110 mg BID | 20 mg QD | 60/30 mg QD | 5/2.5 mg BID | Standard label dosing |
 | **30–49** | 150/110 mg BID (110 if high bleed risk) | 15 mg QD | 30 mg QD | 5/2.5 mg BID | Recheck CrCl every 3–5 mo |
-| **15–29 (CKD 4)** | **Contraindicated in EU** (US: 75 mg BID) | 15 mg QD (caution) | 30 mg QD (caution) | 2.5 mg BID (caution) | [[sources/CVD-CKD-ESC-2026\|ESC 2026 CVD-CKD]]: FXa inhibitor preferred (IIa/B1) |
-| **<15 or dialysis (CKD 5)** | Avoid | Avoid | Avoid | ESC: 2.5 mg BID off dialysis; 5 mg BID on dialysis (unless ≤60 kg or ≥80 yr) | ESC 2026: individualized (IIa/C) or low-dose FXa (IIb/C). [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]]: **VKA banned (III/B)**; apixaban 2.5 mg BID or rivaroxaban 10 mg QD (IIa/B); LAAO (IIb/B) |
+| **15–29 (CKD 4)** | • **Contraindicated in EU**<br>• US: 75 mg BID | 15 mg QD (caution) | 30 mg QD (caution) | 2.5 mg BID (caution) | [[sources/CVD-CKD-ESC-2026\|ESC 2026 CVD-CKD]]: FXa inhibitor preferred (IIa/B1) |
+| **<15 or dialysis (CKD 5)** | Avoid | Avoid | Avoid | • ESC: 2.5 mg BID off dialysis<br>• 5 mg BID on dialysis (unless ≤60 kg or ≥80 yr) | • ESC 2026: individualized (IIa/C) or low-dose FXa (IIb/C)<br>• [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]]: **VKA banned (III/B)**<br>• Apixaban 2.5 mg BID or rivaroxaban 10 mg QD (IIa/B)<br>• LAAO (IIb/B) |
 
 [[sources/CVD-CKD-ESC-2026|ESC 2026 CVD-CKD]] (rating: very high) highlights that AF prevalence rises ~50% at eGFR 30–59, 2.4-fold below eGFR 30, and reaches 11.6% on kidney replacement therapy; existing stroke and bleeding scores are **not recommended below eGFR 30** (III/B and III/C; c-statistics 0.49–0.68). In VTE at eGFR ≥30, DOACs outperform LMWH plus VKA (I/B2; EINSTEIN major bleeding HR 0.54), with FXa inhibitors suggested at 15–29 and on dialysis (IIb/C). Antiarrhythmic dosing must adjust for renal clearance and QT (I/C): digoxin (~75% renal) requires major reduction below eGFR 30; amiodarone requires no adjustment and is not dialyzable; dronedarone reversibly raises creatinine (~9 µmol/L). On hemodialysis, RENAL-AF (n=154) and AXADIA-AFNET 8 stopped early with major bleeding exceeding ischemic events; VALKYRIE favored reduced-dose rivaroxaban over VKA; DANWARD and SACK are testing OAC vs no therapy (see [[concepts/Chronic-Kidney-Disease]]).
 
@@ -116,12 +116,12 @@ Four pharmacokinetic profiles drive every renal, interaction, and overdose decis
 
 | Weight / BMI Category | Practical Recommendation | Key Agent Nuances |
 |---|---|---|
-| **<50 kg (BMI <12.5 kg/m²)** | Caution; consider trough level or VKA | RE-LY showed higher bleeding with dabigatran at BMI <20; no RCT cutoff for off-label reduction |
-| **50–60 kg (BMI 12.5–17.5)** | Apixaban or edoxaban preferred | Dedicated dose-reduction criteria; check trough if using dabigatran/rivaroxaban |
+| **<50 kg (BMI <12.5 kg/m²)** | • Caution<br>• Consider trough level or VKA | • RE-LY showed higher bleeding with dabigatran at BMI <20<br>• No RCT cutoff for off-label reduction |
+| **50–60 kg (BMI 12.5–17.5)** | Apixaban or edoxaban preferred | • Dedicated dose-reduction criteria<br>• Check trough if using dabigatran/rivaroxaban |
 | **60–120 kg (BMI 17.5–40)** | All NOACs at approved doses | Well represented across ARISTOTLE, ENGAGE AF-TIMI 48, and ROCKET-AF |
-| **120–140 kg (BMI 40–50)** | Caution; consider trough level or VKA | Dabigatran trough ~21% lower >100 kg; FXa PK shifts modest |
+| **120–140 kg (BMI 40–50)** | • Caution<br>• Consider trough level or VKA | • Dabigatran trough ~21% lower >100 kg<br>• FXa PK shifts modest |
 | **>140 kg (BMI ≥50)** | Check trough level (preferred over peak) or VKA | Minimal clinical outcome data |
-| **Post-bariatric / gastric bypass** | Individualized; VKA often preferred | Avoid rivaroxaban 15/20 mg (5/7 subtherapeutic in small study); if NOAC used, repeat peak and trough assays |
+| **Post-bariatric / gastric bypass** | • Individualized<br>• VKA often preferred | • Avoid rivaroxaban 15/20 mg (5/7 subtherapeutic in small study)<br>• If NOAC used, repeat peak and trough assays |
 
 **Older adults, frailty, falls, and dementia:** More than 27,000 phase 3 participants were aged ≥75 yr (31%–43% of cohorts), yielding larger absolute risk reductions vs VKA ([[sources/2021-European-Heart-Europace-2021|EHRA 2021 NOAC Guide]]). On the CSHA Clinical Frailty Scale (Table 13), fit-to-mildly frail patients tolerate NOACs, whereas end-of-life/terminal illness (<6 mo expectancy) precludes OAC. Annual falls exceed 25% above age 75 yr, but falling alone is not a contraindication (1999 Markov model: ~295 falls/yr needed for VKA subdural risk to outweigh stroke benefit). In [[sources/Low-Dose-Edoxaban-NEJM-2020|ELDERCARE-AF]] (rating: high; 984 Japanese patients ≥80 yr, mean age 86.6±4.2 yr, mean weight 50.6 kg, mean CrCl 36.3 mL/min, unsuitable for standard OAC), very low-dose edoxaban 15 mg QD reduced stroke or systemic embolism versus placebo (15 [2.3%/pt-yr] vs 44 [6.7%/pt-yr]; HR 0.34, 95% CI 0.19–0.61, P<0.001; ARD −4.4 pp/pt-yr; NNT ~23 pt-yr) without statistically significant excess ISTH major bleeding (20 [3.3%/pt-yr] vs 11 [1.8%/pt-yr]; HR 1.87, 95% CI 0.90–3.89, P=0.09; ARD +1.5 pp/pt-yr), though gastrointestinal bleeding (2.3% vs 0.8%; HR 2.85, 95% CI 1.03–7.88) and CRNM bleeding (14.5% vs 8.9%; HR 1.62, 95% CI 1.14–2.30) increased and all-cause death was unchanged (9.9% vs 10.2%; HR 0.97). Generalizability beyond Japan remains unconfirmed, and [[sources/AF2-APHRS-2026|APHRS 2026 Part II]] cautions at age ≥90 yr with CrCl 15–29 mL/min. As supplementary evidence on *switching* rather than initiating therapy, [[sources/Safety-Switching-Vitamin-Circ-2024|FRAIL-AF]] (rating: medium; open-label pragmatic trial halted early in VKA-tolerant Dutch patients with TTR 65.3%–74.0%, 50.2% switched to rivaroxaban, underpowered for isolated major bleeding/stroke) found switching frail older AF patients (n=1,323, mean age 83.0 yr) from stable VKA to a NOAC increased ISTH major/CRNM bleeding over 344 days (15.3% vs 9.4%; ARD +5.9 pp; HR 1.69, 95% CI 1.23–2.32, P=0.00112), driven by CRNM bleeding (12.7% vs 7.4%; HR 1.77), with similar thromboembolism (2.4% vs 2.0%; HR 1.26). This supports avoiding routine unindicated switching of stable frail VKA users while preserving NOACs as first-line for new starts (see [[entities/Frailty-in-Cardiovascular-Disease]]).
 
@@ -166,9 +166,9 @@ Routine monitoring is **not recommended** ([[sources/AF2-APHRS-2026|APHRS 2026 P
 
 | Dosing Error / Situation | Twice-Daily Agent (Apixaban, Dabigatran) | Once-Daily Agent (Edoxaban, Rivaroxaban) |
 |---|---|---|
-| **Missed dose** | Take up to **6 h** late; skip thereafter (extend window to next dose if high stroke risk) | Take up to **12 h** late; skip thereafter (same caveat) |
-| **Double dose taken** | Skip next scheduled dose; restart 24 h after double dose | Continue normal schedule (do not skip next day) |
-| **Uncertain intake** | Do not take extra; resume next scheduled slot | If CHA2DS2-VASc ≥3, take another tablet 6–8 h later; if ≤2, wait until next dose |
+| **Missed dose** | • Take up to **6 h** late<br>• Skip thereafter (extend window to next dose if high stroke risk) | • Take up to **12 h** late<br>• Skip thereafter (same caveat) |
+| **Double dose taken** | • Skip next scheduled dose<br>• Restart 24 h after double dose | Continue normal schedule (do not skip next day) |
+| **Uncertain intake** | • Do not take extra<br>• Resume next scheduled slot | • If CHA2DS2-VASc ≥3, take another tablet 6–8 h later<br>• If ≤2, wait until next dose |
 
 **Overdose without bleeding:** Obtain plasma levels and consider **activated charcoal 30–50 g** within 2–3 h (rivaroxaban has an absorption ceiling ≥50 mg). Maintain diuresis; hemodialysis removes **50%–60%** of dabigatran but <14% of FXa inhibitors. Reserve reversal agents for bleeding or confirmed dangerously high levels.
 
@@ -184,11 +184,11 @@ Routine monitoring is **not recommended** ([[sources/AF2-APHRS-2026|APHRS 2026 P
 
 | Clinical Setting | Default Timeline | Key Modifiers and Evidence |
 |---|---|---|
-| **Elective PCI (CCS)** | Triple ≤1 wk → Dual (NOAC + clopidogrel) to 6 mo → NOAC monotherapy | New-generation DES + routine PPI; extend triple up to 30 d only if high stent-thrombosis risk |
-| **ACS with PCI** | Triple ≤1 wk → Dual to 12 mo (6 mo if high bleed risk) → NOAC monotherapy | Avoid ticagrelor/prasugrel in triple therapy; rivaroxaban 15 mg QD (10 mg CrCl 30–49) used in PIONEER AF-PCI |
+| **Elective PCI (CCS)** | Triple ≤1 wk → Dual (NOAC + clopidogrel) to 6 mo → NOAC monotherapy | • New-generation DES + routine PPI<br>• Extend triple up to 30 d only if high stent-thrombosis risk |
+| **ACS with PCI** | Triple ≤1 wk → Dual to 12 mo (6 mo if high bleed risk) → NOAC monotherapy | • Avoid ticagrelor/prasugrel in triple therapy<br>• Rivaroxaban 15 mg QD (10 mg CrCl 30–49) used in PIONEER AF-PCI |
 | **Medically managed NSTE-ACS** | Dual (NOAC + clopidogrel) → NOAC monotherapy at 6–12 mo | Avoid triple therapy |
-| **Chronic coronary syndrome (≥1 yr)** | **NOAC monotherapy** (Class I/A) | [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019\|AFIRE]] (rivaroxaban), [[sources/edoxaban-af-cad-nejm-2024\|EPIC-CAD]] (edoxaban ≥6 mo CCS), [[sources/adapt-af-des-nejm-2026\|ADAPT AF-DES]] (DOAC ≥12 mo) |
-| **Post-CABG / LV thrombus** | SAPT + NOAC then monotherapy at 1 yr (CABG); **VKA** for LV thrombus | Avoid triple post-CABG; reserve off-label NOAC in LV thrombus only if INR impossible |
+| **Chronic coronary syndrome (≥1 yr)** | **NOAC monotherapy** (Class I/A) | • [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019\|AFIRE]] (rivaroxaban)<br>• [[sources/edoxaban-af-cad-nejm-2024\|EPIC-CAD]] (edoxaban ≥6 mo CCS)<br>• [[sources/adapt-af-des-nejm-2026\|ADAPT AF-DES]] (DOAC ≥12 mo) |
+| **Post-CABG / LV thrombus** | • SAPT + NOAC then monotherapy at 1 yr (CABG)<br>• **VKA** for LV thrombus | • Avoid triple post-CABG<br>• Reserve off-label NOAC in LV thrombus only if INR impossible |
 
 As supplementary evidence toward even shorter dual therapy, [[sources/Month-Versus-12-Lancet-2026|OPTIMA-AF]] (rating: medium; open-label single-country Japanese CCS-dominant [~94%] trial with >99% intravascular imaging, low-dose prasugrel 3.75 mg, wide 5.0 pp margin vs 4.3% control rate, and numerically higher mortality 4.1% vs 2.8%) met noninferiority for death/thromboembolism (5.4% vs 4.3%; ARD +1.1 pp, 95% CI −1.5 to 3.6; HR 1.25) and superiority for ISTH major/CRNM bleeding (4.5% vs 8.8%; ARD −4.4 pp, 95% CI −7.3 to −1.4; HR 0.50, P=0.0041; NNT ~23) with 1-month vs 12-month dual therapy after everolimus-eluting stent PCI (see [[concepts/AF-Stable-CAD-Antithrombotic]]).
 
@@ -200,14 +200,14 @@ Phase 3 trials confirm fewer intracranial and fatal bleeds on NOACs than warfari
 
 | Severity Tier | Recommended Action and Exact Reversal Regimen | Caveats and Ineffective Agents |
 |---|---|---|
-| **Nuisance / minor** | Delay up to 1 dose; local hemostasis and antifibrinolytics (e.g., tranexamic acid) | Do not administer reversal agents (APHRS III/C) |
-| **Major, non-life-threatening** | Source control (endoscopy/surgery), fluid/RBC resuscitation, **tranexamic acid 1 g IV q6h**, **desmopressin 0.3 µg/kg IV**, maintain diuresis; activated charcoal 30–50 g if ingestion ≤2 h; hemodialysis for dabigatran only | Resume OAC promptly once reversible cause controlled (within 3–7 d after GI bleed if stable; APHRS IIa/B) |
-| **Life-threatening / critical site** | **Dabigatran:** **idarucizumab 5 g IV** (two consecutive 2.5 g infusions/boluses; RE-VERSE AD). **Apixaban / rivaroxaban** (edoxaban off-label): **andexanet alfa** (ANNEXA-4) **low dose** (400 mg IV bolus at 30 mg/min + 480 mg over 2 h [4 mg/min]) if apixaban ≤5 mg, rivaroxaban ≤10 mg, edoxaban ≤30 mg <8 h/unknown OR any dose ≥8 h ago; **high dose** (800 mg IV bolus + 960 mg over 2 h [8 mg/min]) if higher dose <8 h/unknown. **Fallback:** 4F-PCC or aPCC if specific reversal unavailable | Idarucizumab may allow low dabigatran rebound at 12–24 h. **Andexanet alfa binds UFH/LMWH (heparin resistance):** avoid before cardiopulmonary bypass (use PCC/aPCC or direct thrombin inhibitor); anti-FXa may rebound post-infusion. **FFP, vitamin K, and protamine are ineffective** for NOAC reversal |
+| **Nuisance / minor** | • Delay up to 1 dose<br>• Local hemostasis and antifibrinolytics (e.g., tranexamic acid) | Do not administer reversal agents (APHRS III/C) |
+| **Major, non-life-threatening** | • Source control (endoscopy/surgery), fluid/RBC resuscitation<br>• **Tranexamic acid 1 g IV q6h**, **desmopressin 0.3 µg/kg IV**, maintain diuresis<br>• Activated charcoal 30–50 g if ingestion ≤2 h<br>• Hemodialysis for dabigatran only | Resume OAC promptly once reversible cause controlled (within 3–7 d after GI bleed if stable; APHRS IIa/B) |
+| **Life-threatening / critical site** | • **Dabigatran:** **idarucizumab 5 g IV** (two consecutive 2.5 g infusions/boluses; RE-VERSE AD)<br>• **Apixaban / rivaroxaban** (edoxaban off-label): **andexanet alfa** (ANNEXA-4) **low dose** (400 mg IV bolus at 30 mg/min + 480 mg over 2 h [4 mg/min]) if apixaban ≤5 mg, rivaroxaban ≤10 mg, edoxaban ≤30 mg <8 h/unknown OR any dose ≥8 h ago; **high dose** (800 mg IV bolus + 960 mg over 2 h [8 mg/min]) if higher dose <8 h/unknown<br>• **Fallback:** 4F-PCC or aPCC if specific reversal unavailable | • Idarucizumab may allow low dabigatran rebound at 12–24 h<br>• **Andexanet alfa binds UFH/LMWH (heparin resistance):** avoid before cardiopulmonary bypass (use PCC/aPCC or direct thrombin inhibitor); anti-FXa may rebound post-infusion<br>• **FFP, vitamin K, and protamine are ineffective** for NOAC reversal |
 
 | Transition | Practical Switching Protocol (EHRA 2021 Figure 4) |
 |---|---|
-| **VKA → NOAC** | Stop VKA. Start NOAC immediately if INR ≤2.0; immediately or next day if 2.0–2.5; recheck in 1–3 d if 2.5–3.0; postpone if ≥3.0 |
-| **NOAC → VKA** | Co-administer until INR in range (use **half-dose edoxaban** bridge during overlap). Check INR after 3–5 d **before NOAC intake**: continue NOAC if <2.0; stop NOAC and recheck INR 1 d later if >2.0 |
+| **VKA → NOAC** | • Stop VKA<br>• Start NOAC immediately if INR ≤2.0; immediately or next day if 2.0–2.5<br>• Recheck in 1–3 d if 2.5–3.0; postpone if ≥3.0 |
+| **NOAC → VKA** | • Co-administer until INR in range (use **half-dose edoxaban** bridge during overlap)<br>• Check INR after 3–5 d **before NOAC intake**: continue NOAC if <2.0; stop NOAC and recheck INR 1 d later if >2.0 |
 | **NOAC → IV UFH** | Start UFH 12 h (BID NOAC) or 24 h (QD NOAC) after last dose (earlier if urgent, e.g., ACS) |
 | **NOAC → LMWH** | Start at next scheduled NOAC dose time |
 | **IV UFH → NOAC** | Start NOAC 2–4 h after stopping infusion |

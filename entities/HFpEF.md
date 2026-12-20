@@ -17,13 +17,13 @@ Heart failure with preserved ejection fraction (HFpEF) is defined by HF symptoms
 
 | Domain | Recommendation | Class / LOE (ESC 2026 vs US) | Guideline |
 |---|---|---|---|
-| Loop diuretics | Dynamic, individualized loop diuretic dosing titrated to lowest euvolemic dose for congestion | I / A (ESC); COR 1 (AHA) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
-| SGLT2 inhibitors | Empagliflozin or dapagliflozin across LVEF ≥50% to reduce HF hospitalizations and improve symptoms | I / A (ESC); COR 2a (AHA 2022); Core OMT (ACC 2026) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]] |
-| MRAs | Steroidal (spironolactone) or nonsteroidal ([[entities/Finerenone]]) MRA; ACC ECDP prefers finerenone | I / A (ESC); COR 2b (AHA 2022); Core OMT (ACC 2026) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]] |
-| Obesity-HFpEF incretins | [[entities/Semaglutide]] or [[entities/Tirzepatide]] for BMI ≥30 kg/m² regardless of diabetes; bariatric surgery if BMI ≥35 refractory | IIa / B1 (ESC); Recommended (ACC 2026); IIb/C surgery | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]] |
-| ARNI / ARB / ACEi | Conditional use for BP control or women / LVEF ≤57% (ACC prefers ARNI > ARB; ACEi not suitable) | IIb / C (ESC); COR 2b (AHA); Conditional (ACC 2026) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]] |
-| Beta-blockers | Not foundational therapy and not first-line for BP; limit to comorbidity indications (AF, angina, post-MI) | Comorbidity-only (ESC & ACC 2026) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]] |
-| Contraindicated / No Benefit | Avoid routine nitrates, PDE5 inhibitors, erythropoiesis-stimulating agents, and IV iron (lacks HFpEF data) | COR 3: No Benefit (nitrates/PDE5i); Avoid ESAs | [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]], [[sources/HF-ESC-2026|ESC 2026 HF]] |
+| Loop diuretics | Dynamic, individualized loop diuretic dosing titrated to lowest euvolemic dose for congestion | • I / A (ESC)<br>• COR 1 (AHA) | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HF-AHA-2022\|AHA/ACC/HFSA 2022]] |
+| SGLT2 inhibitors | Empagliflozin or dapagliflozin across LVEF ≥50% to reduce HF hospitalizations and improve symptoms | • I / A (ESC)<br>• COR 2a (AHA 2022)<br>• Core OMT (ACC 2026) | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026\|ACC 2026 HFpEF ECDP]] |
+| MRAs | • Steroidal (spironolactone) or nonsteroidal ([[entities/Finerenone]]) MRA<br>• ACC ECDP prefers finerenone | • I / A (ESC)<br>• COR 2b (AHA 2022)<br>• Core OMT (ACC 2026) | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026\|ACC 2026 HFpEF ECDP]] |
+| Obesity-HFpEF incretins | • [[entities/Semaglutide]] or [[entities/Tirzepatide]] for BMI ≥30 kg/m² regardless of diabetes<br>• Bariatric surgery if BMI ≥35 refractory | • IIa / B1 (ESC)<br>• Recommended (ACC 2026)<br>• IIb/C surgery | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026\|ACC 2026 HFpEF ECDP]] |
+| ARNI / ARB / ACEi | • Conditional use for BP control or women / LVEF ≤57%<br>• ACC prefers ARNI > ARB; ACEi not suitable | • IIb / C (ESC)<br>• COR 2b (AHA)<br>• Conditional (ACC 2026) | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026\|ACC 2026 HFpEF ECDP]] |
+| Beta-blockers | • Not foundational therapy and not first-line for BP<br>• Limit to comorbidity indications (AF, angina, post-MI) | Comorbidity-only (ESC & ACC 2026) | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HFpEF-ACC-JACC-2026\|ACC 2026 HFpEF ECDP]] |
+| Contraindicated / No Benefit | • Avoid routine nitrates<br>• PDE5 inhibitors<br>• Erythropoiesis-stimulating agents<br>• IV iron (lacks HFpEF data) | • COR 3: No Benefit (nitrates/PDE5i)<br>• Avoid ESAs | [[sources/HF-AHA-2022\|AHA/ACC/HFSA 2022]], [[sources/HF-ESC-2026\|ESC 2026 HF]] |
 
 ## Detailed Discussion
 
@@ -35,12 +35,12 @@ Always exclude [[concepts/Constrictive-Pericarditis]] and identify specific unde
 
 | Phenotype / Mimic | Prevalence / Feature in HFpEF | Targeted Management Action | Dedicated Page |
 |---|---|---|---|
-| Hypertensive & obesity-metabolic | Commonest substrates; overweight +38%, class 1 obesity +56% HFpEF risk | SBP <130 mm Hg (ARNI/ARB + MRA); incretin therapy if BMI ≥30 | [[entities/Hypertension]], [[entities/Obesity]], [[concepts/Visceral-Adiposity]] |
-| [[entities/ATTR-Amyloidosis]] / AL | 5–13% of HFpEF (14% biopsy series) | Mandatory 3-step screen; TTR stabilizers/silencers or hematology care | [[concepts/Cardiac-Amyloidosis-Imaging]], [[entities/AL-Amyloidosis]] |
-| Fabry & Danon storage disease | 40% of Fabry meet HF criteria (91% HFpEF); diastolic dysfunction precedes LVH | SGLT2i + enzyme/chaperone therapy; **never** use cardiac myosin inhibitors | [[concepts/Fabry-Cardiomyopathy]], [[concepts/Danon-Disease]] |
-| Sarcomeric HCM & valvular disease | Preserved-EF HCM; AS or MR elevating LAP | Dedicated SCD/LVOTO pathway or valve intervention | [[entities/HCM]], [[concepts/Aortic-Stenosis]], [[concepts/Mitral-Regurgitation]] |
-| Post-capillary PH (Group 2) | ≥50% of symptomatic HFpEF | Decongestion/GDMT; no pulmonary vasodilator (PDE5i/riociguat failed) | [[concepts/Pulmonary-Hypertension]], [[concepts/Pulmonary-Artery-Denervation]] |
-| COPD, CKD, CMD & high-output | COPD in 14–34% (mortality RR 1.62); microvascular ischemia; anemia/AVF/cirrhosis | Avoid non-indicated beta-blockers in COPD; manage eGFR ceilings; treat cause | [[entities/COPD]], [[concepts/Cardiorenal-Syndrome]], [[concepts/Coronary-Microvascular-Dysfunction]] |
+| Hypertensive & obesity-metabolic | • Commonest substrates<br>• Overweight +38%, class 1 obesity +56% HFpEF risk | • SBP <130 mm Hg (ARNI/ARB + MRA)<br>• Incretin therapy if BMI ≥30 | [[entities/Hypertension]], [[entities/Obesity]], [[concepts/Visceral-Adiposity]] |
+| [[entities/ATTR-Amyloidosis]] / AL | 5–13% of HFpEF (14% biopsy series) | • Mandatory 3-step screen<br>• TTR stabilizers/silencers or hematology care | [[concepts/Cardiac-Amyloidosis-Imaging]], [[entities/AL-Amyloidosis]] |
+| Fabry & Danon storage disease | • 40% of Fabry meet HF criteria (91% HFpEF)<br>• Diastolic dysfunction precedes LVH | • SGLT2i + enzyme/chaperone therapy<br>• **Never** use cardiac myosin inhibitors | [[concepts/Fabry-Cardiomyopathy]], [[concepts/Danon-Disease]] |
+| Sarcomeric HCM & valvular disease | • Preserved-EF HCM<br>• AS or MR elevating LAP | Dedicated SCD/LVOTO pathway or valve intervention | [[entities/HCM]], [[concepts/Aortic-Stenosis]], [[concepts/Mitral-Regurgitation]] |
+| Post-capillary PH (Group 2) | ≥50% of symptomatic HFpEF | • Decongestion/GDMT<br>• No pulmonary vasodilator (PDE5i/riociguat failed) | [[concepts/Pulmonary-Hypertension]], [[concepts/Pulmonary-Artery-Denervation]] |
+| COPD, CKD, CMD & high-output | • COPD in 14–34% (mortality RR 1.62)<br>• Microvascular ischemia<br>• Anemia/AVF/cirrhosis | • Avoid non-indicated beta-blockers in COPD<br>• Manage eGFR ceilings<br>• Treat cause | [[entities/COPD]], [[concepts/Cardiorenal-Syndrome]], [[concepts/Coronary-Microvascular-Dysfunction]] |
 
 ### Probabilistic Diagnosis and Provocation Testing
 
@@ -48,9 +48,9 @@ ESC 2026 adopts age-adjusted outpatient NT-proBNP thresholds (≥125 pg/mL <50 y
 
 | Diagnostic Score | Components | Thresholds & Practical Role |
 |---|---|---|
-| **H2FPEF** (0–9 pts) | Heavy (BMI >30: 2), Hypertensive (≥2 drugs: 1), AF (3), Filling (E/e′ >9: 1), Elderly (>60: 1), PASP >35 (1) | <2 low; 2–5 intermediate (40–80%); ≥6 high (OR 1.98/pt; c-stat 0.841). More sensitive — ACC 2026 suggests for initial screening |
-| **HFA-PEFF** (ESC) | Stepwise: pretest → echo + NP score → exercise echo / RHC if intermediate → etiology | More specific — ACC 2026 suggests for confirmation; perform stress testing when scores disagree |
-| **HFpEF-ABA** | Age, BMI, and AF exponential probability model | Primary-care screening (<25% low, 25–80% intermediate, >80% high); thresholds not yet formally validated |
+| **H2FPEF** (0–9 pts) | • Heavy (BMI >30: 2)<br>• Hypertensive (≥2 drugs: 1)<br>• AF (3)<br>• Filling (E/e′ >9: 1)<br>• Elderly (>60: 1)<br>• PASP >35 (1) | • <2 low; 2–5 intermediate (40–80%); ≥6 high (OR 1.98/pt; c-stat 0.841)<br>• More sensitive; ACC 2026 suggests for initial screening |
+| **HFA-PEFF** (ESC) | Stepwise: pretest → echo + NP score → exercise echo / RHC if intermediate → etiology | • More specific; ACC 2026 suggests for confirmation<br>• Perform stress testing when scores disagree |
+| **HFpEF-ABA** | Age, BMI, and AF exponential probability model | • Primary-care screening (<25% low, 25–80% intermediate, >80% high)<br>• Thresholds not yet formally validated |
 
 **ASE 2025 stepwise pathway and latent HFpEF:** After excluding noncardiac dyspnea and structural mimics on comprehensive echo, apply the left atrial pressure algorithm (e′, E/e′, TR velocity/PASP, with LARS ≤18% favored over LAVi; [[concepts/LV-Diastolic-Function]]). Because up to **50% of patients have normal resting filling pressures that rise only on exertion**, normal resting LAP in an intermediate-probability patient proceeds to diastolic exercise echocardiography or invasive [[concepts/Right-Heart-Catheterization]] ([[sources/echo-hfpef-ase-2025|ASE 2025 Diastolic]]; [[sources/lvdiastolic-echo-jaccimaging-2020|JACC Imaging 2020 Diastolic]], rating: high): resting PCWP >15 mm Hg (12–15 mm Hg grey zone), exercise peak PAWP ≥25 mm Hg (diagnostic), PAWP/CO slope >2 WU, 500 mL fluid challenge PAWP >18 mm Hg, or passive leg raise ≥19 mm Hg ([[sources/rhc-hf-ehj-2025|RHC in HF EHJ 2025]], rating: high).
 
@@ -60,14 +60,14 @@ No drug has reduced CV or all-cause mortality in HFpEF; every positive trial low
 
 | Trial | Agent | n (LVEF Entry) | Primary Endpoint Result | CV / All-Cause Death |
 |---|---|---|---|---|
-| [[sources/empagliflozin-hfpef-nejm-2021|EMPEROR-Preserved]] | Empagliflozin | 5,988 (>40%) | CV death/first HFH: HR 0.79 (0.69–0.90; NNT 31) | CV HR 0.91 (NS); all-cause 1.00 |
-| [[sources/dapagliflozin-deliver-nejm-2022|DELIVER]] | Dapagliflozin | 6,263 (>40%) | Worsening HF/CV death: HR 0.82 (0.73–0.92) | CV HR 0.88 (NS) |
-| [[sources/finerenone-hfpef-fineartshf-nejm-2024|FINEARTS-HF]] | [[entities/Finerenone]] | 6,001 (≥40%) | Total WHF events + CV death: RR 0.84 (0.74–0.95; P=0.007) | CV HR 0.93 (NS); all-cause 0.93 |
-| [[sources/spironolactone-hfpef-topcat-nejm-2014|TOPCAT]] | Spironolactone | 3,445 (≥45%) | CV death/arrest/HFH: HR 0.89 (0.77–1.04; P=0.14; BNP stratum HR 0.65) | CV HR 0.90 (NS); all-cause 0.91 |
-| [[sources/arni-paragon-hf-nejm-2019|PARAGON-HF]] | [[entities/Sacubitril-Valsartan]] vs valsartan | 4,796 (≥45%) | Total HFH + CV death: RR 0.87 (0.75–1.01; P=0.06) | CV HR 0.95 (NS) |
-| [[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]] | [[entities/Semaglutide]] | 529 (≥45%, BMI ≥30, no DM) | KCCQ-CSS +7.8 pts; weight −10.7 pp; SAEs 13.3% vs 26.7% | Underpowered |
-| [[sources/semaglutide-stephfpef-dm-nejm-2024|STEP-HFpEF DM]] | [[entities/Semaglutide]] | 616 (≥45%, BMI ≥30, T2DM) | KCCQ-CSS +7.3 pts; weight −6.4 pp; NT-proBNP fell | Underpowered |
-| [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]] | [[entities/Tirzepatide]] | 731 (≥50%, BMI ≥30) | CV death/WHF: HR 0.62 (0.41–0.95); KCCQ-CSS +6.9 pts | CV HR 1.58 (NS); all-cause 1.25 |
+| [[sources/empagliflozin-hfpef-nejm-2021\|EMPEROR-Preserved]] | Empagliflozin | 5,988 (>40%) | CV death/first HFH: HR 0.79 (0.69–0.90; NNT 31) | • CV HR 0.91 (NS)<br>• All-cause 1.00 |
+| [[sources/dapagliflozin-deliver-nejm-2022\|DELIVER]] | Dapagliflozin | 6,263 (>40%) | Worsening HF/CV death: HR 0.82 (0.73–0.92) | CV HR 0.88 (NS) |
+| [[sources/finerenone-hfpef-fineartshf-nejm-2024\|FINEARTS-HF]] | [[entities/Finerenone]] | 6,001 (≥40%) | Total WHF events + CV death: RR 0.84 (0.74–0.95; P=0.007) | • CV HR 0.93 (NS)<br>• All-cause 0.93 |
+| [[sources/spironolactone-hfpef-topcat-nejm-2014\|TOPCAT]] | Spironolactone | 3,445 (≥45%) | • CV death/arrest/HFH: HR 0.89 (0.77–1.04; P=0.14)<br>• BNP stratum HR 0.65 | • CV HR 0.90 (NS)<br>• All-cause 0.91 |
+| [[sources/arni-paragon-hf-nejm-2019\|PARAGON-HF]] | [[entities/Sacubitril-Valsartan]] vs valsartan | 4,796 (≥45%) | Total HFH + CV death: RR 0.87 (0.75–1.01; P=0.06) | CV HR 0.95 (NS) |
+| [[sources/semaglutide-stephfpef-nejm-2023\|STEP-HFpEF]] | [[entities/Semaglutide]] | 529 (≥45%, BMI ≥30, no DM) | • KCCQ-CSS +7.8 pts<br>• Weight −10.7 pp<br>• SAEs 13.3% vs 26.7% | Underpowered |
+| [[sources/semaglutide-stephfpef-dm-nejm-2024\|STEP-HFpEF DM]] | [[entities/Semaglutide]] | 616 (≥45%, BMI ≥30, T2DM) | • KCCQ-CSS +7.3 pts<br>• Weight −6.4 pp<br>• NT-proBNP fell | Underpowered |
+| [[sources/tirzepatide-hfpef-summit-nejm-2025\|SUMMIT]] | [[entities/Tirzepatide]] | 731 (≥50%, BMI ≥30) | • CV death/WHF: HR 0.62 (0.41–0.95)<br>• KCCQ-CSS +6.9 pts | • CV HR 1.58 (NS)<br>• All-cause 1.25 |
 
 **Stepwise management sequence** ([[sources/HF-ESC-2026|ESC 2026 HF]]; [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]]):
 1. **Decongest to euvolemia:** Individualized loop diuretics (I/A); avoid chronic outpatient thiazides due to occult electrolyte disturbance (reserve short-term add-on IIa for resistant edema; [[concepts/Diuretic-Resistance]]).

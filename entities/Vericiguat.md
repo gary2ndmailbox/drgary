@@ -19,15 +19,15 @@ Vericiguat (brand name: Verquvo) is an oral soluble guanylate cyclase (sGC) stim
 - **Distinction from related classes:** Unlike nitrates (exogenous NO donors prone to tolerance) and PDE5 inhibitors (require upstream cGMP generation), vericiguat stimulates cGMP synthesis directly even when endogenous NO bioavailability is severely reduced.
 
 ### Pivotal Phase 3 Trials: VICTORIA vs VICTOR
-| Feature | [[sources/vericiguat-victoria-nejm-2020|VICTORIA]] (NEJM 2020) | [[sources/Vericiguat-Chronic-Heart-Lancet-2025|VICTOR]] (Lancet 2025) |
+| Feature | [[sources/vericiguat-victoria-nejm-2020\|VICTORIA]] (NEJM 2020) | [[sources/Vericiguat-Chronic-Heart-Lancet-2025\|VICTOR]] (Lancet 2025) |
 |---|---|---|
-| Population | Worsening HFrEF (HFH ≤6 mo or IV diuretics ≤3 mo) | Ambulatory HFrEF without recent worsening (no HFH ≤6 mo or IV diuretics ≤3 mo) |
-| Sample size / Sites | n=5,050; 616 sites, 42 countries | n=6,105; 482 sites, 36 countries |
-| Eligibility LVEF / NT-proBNP | LVEF <45%; NT-proBNP ≥1,000 (SR) / ≥1,600 (AF), no upper cap | LVEF ≤40%; NT-proBNP 600–6,000 (SR) / 900–6,000 (AF) pg/mL |
-| Baseline severity | NYHA III–IV 41%; mean LVEF 29%; median NT-proBNP 2,816 pg/mL | NYHA II 79.0%; mean LVEF 30.4%; median NT-proBNP 1,375 pg/mL; 47.5% no prior HFH |
-| Background GDMT | 60% triple therapy; 15% ARNI; very few SGLT2i (enrolled 2016–2018) | 94.4% BB; 56.0% ARNI; 77.8% MRA; 59.1% SGLT2i; 44.4% quadruple therapy (enrolled 2021–2023) |
-| Median follow-up | 10.8 months | 18.5 months (primary) / 19.7 months (mortality) |
-| Target 10 mg dose at 12 mo | 90.3% | 86.9% (84.9% ever reached; mean dose 8.2 mg) |
+| Population | • Worsening HFrEF<br>• HFH ≤6 mo or IV diuretics ≤3 mo | • Ambulatory HFrEF without recent worsening<br>• No HFH ≤6 mo or IV diuretics ≤3 mo |
+| Sample size / Sites | • n=5,050<br>• 616 sites, 42 countries | • n=6,105<br>• 482 sites, 36 countries |
+| Eligibility LVEF / NT-proBNP | • LVEF <45%<br>• NT-proBNP ≥1,000 (SR) / ≥1,600 (AF), no upper cap | • LVEF ≤40%<br>• NT-proBNP 600–6,000 (SR) / 900–6,000 (AF) pg/mL |
+| Baseline severity | • NYHA III–IV 41%<br>• Mean LVEF 29%<br>• Median NT-proBNP 2,816 pg/mL | • NYHA II 79.0%<br>• Mean LVEF 30.4%<br>• Median NT-proBNP 1,375 pg/mL<br>• 47.5% no prior HFH |
+| Background GDMT | • 60% triple therapy<br>• 15% ARNI<br>• Very few SGLT2i<br>• Enrolled 2016–2018 | • 94.4% BB; 56.0% ARNI<br>• 77.8% MRA; 59.1% SGLT2i<br>• 44.4% quadruple therapy<br>• Enrolled 2021–2023 |
+| Median follow-up | 10.8 months | • 18.5 months (primary)<br>• 19.7 months (mortality) |
+| Target 10 mg dose at 12 mo | 90.3% | • 86.9% (84.9% ever reached)<br>• Mean dose 8.2 mg |
 | **Primary: CV death or first HFH** | **35.5% vs 38.5%; HR 0.90 (0.82–0.98); P=0.02** | **18.0% vs 19.1% (11.3 vs 12.2/100 pt-yr); HR 0.93 (0.83–1.04); P=0.22** |
 | First HF hospitalization | 27.4% vs 29.6%; HR 0.90 (0.81–1.00) | 11.4% vs 11.9% (7.2 vs 7.6/100 pt-yr); HR 0.95 (0.82–1.10) [nominal] |
 | Total HF hospitalizations | 38.3 vs 42.4/100 pt-yr; HR 0.91 (0.84–0.99); P=0.02 | 549 vs 597 events (10.7 vs 11.8/100 pt-yr); HR 0.90 (0.80–1.02) [nominal] |

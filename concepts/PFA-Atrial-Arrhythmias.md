@@ -62,12 +62,12 @@ Pulsed field ablation for atrial arrhythmias is the delivery of high-voltage, sh
 
 | Target | Status | Key limitation |
 |---|---|---|
-| **Posterior wall** | Feasible with pentaspline, lattice-tip and spherical-array systems; transmurality verified by epicardial mapping; no oesophageal injury reported; **lattice-tip roof 6/6 and box 10/10 durable at remapping** | **No 12-month benefit** with adjunctive ablation in MANIFEST-PF; PIFPAF-PFA testing prospectively; the lattice-tip durability was assessed at a median of only 58 days for box lesions |
-| **Superior vena cava** | Achievable with pentaspline and circular arrays | Empirical vs targeted isolation untested; safety may differ by platform |
-| **Mitral isthmus** | High acute block rates, especially with the dual-energy lattice tip; a later remap series found only **7/13 (54%)** durable | **4–10% clinical and up to 40% subclinical coronary spasm**; durable block only **5.5%** at appendage-occlusion remapping with pentaspline |
+| **Posterior wall** | • Feasible with pentaspline, lattice-tip and spherical-array systems<br>• Transmurality verified by epicardial mapping; no oesophageal injury reported<br>• **Lattice-tip roof 6/6 and box 10/10 durable at remapping** | • **No 12-month benefit** with adjunctive ablation in MANIFEST-PF<br>• PIFPAF-PFA testing prospectively<br>• The lattice-tip durability was assessed at a median of only 58 days for box lesions |
+| **Superior vena cava** | Achievable with pentaspline and circular arrays | • Empirical vs targeted isolation untested<br>• Safety may differ by platform |
+| **Mitral isthmus** | • High acute block rates, especially with the dual-energy lattice tip<br>• A later remap series found only **7/13 (54%)** durable | • **4–10% clinical and up to 40% subclinical coronary spasm**<br>• Durable block only **5.5%** at appendage-occlusion remapping with pentaspline |
 | **Left atrial appendage isolation** | Feasible (~16 applications) with low complication rate | **95% reconnection at 3 months** |
-| **Scar homogenisation** | 100% acute success, 64% freedom at 6 months in one focal-PFA series | No randomised data |
-| **CTI-dependent flutter** | 99.5% acute success with pentaspline off-label; 100% with lattice tip (mostly RF); **7/7 durable at remapping** | **Right coronary artery spasm, occasionally with malignant ventricular arrhythmias**; use IV nitroglycerine |
+| **Scar homogenisation** | • 100% acute success<br>• 64% freedom at 6 months in one focal-PFA series | No randomised data |
+| **CTI-dependent flutter** | • 99.5% acute success with pentaspline off-label<br>• 100% with lattice tip (mostly RF)<br>• **7/7 durable at remapping** | • **Right coronary artery spasm, occasionally with malignant ventricular arrhythmias**<br>• Use IV nitroglycerine |
 | **PSVT / AVNRT** | High acute and 6-month success in Chinese focal-PF cohorts | **Transient AV block in up to 17.5%** with one bipolar focal catheter |
 
 (All: [[sources/pfa-af-ehra-2026]], rating: very high)
@@ -87,7 +87,7 @@ Pulsed field ablation for atrial arrhythmias is the delivery of high-voltage, sh
 | Vascular access complications | 0–2.2% (**two-thirds lower with ultrasound**) | Similar |
 | Death | 0–0.3% | Thermal 0.02–0.46% |
 | Pericarditis | 0–0.3% (up to 4.4% when actively sought) | Thermal 0–10.2% |
-| Coronary vasospasm | 0.1–0.14% in AF registries; far higher for CTI, mitral isthmus and epicardial ventricular delivery | Not a thermal phenomenon |
+| Coronary vasospasm | • 0.1–0.14% in AF registries<br>• Far higher for CTI, mitral isthmus and epicardial ventricular delivery | Not a thermal phenomenon |
 | Haemolysis / AKI | Application-number and voltage dependent | Not a thermal phenomenon |
 
 (Table: [[sources/pfa-af-ehra-2026]], rating: very high)

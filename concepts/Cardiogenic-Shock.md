@@ -53,12 +53,12 @@ Diagnosis does **not** require invasive haemodynamics; clinical, laboratory and 
 
 | Letter | Domain | Threshold |
 |---|---|---|
-| **S** | Symptoms and signs | Altered mental status, cold/clammy extremities, pulse pressure <25% of systolic, raised JVP, crackles, orthopnoea |
+| **S** | Symptoms and signs | • Altered mental status, cold/clammy extremities<br>• Pulse pressure <25% of systolic<br>• Raised JVP, crackles, orthopnoea |
 | **U** | Urine output | <30 mL/h (<0.5 mL/kg·h) |
-| **S** | Sustained hypotension | SBP <90 or MAP <65 mmHg for >30 min, a fall of >30 mmHg from baseline, or support needed to maintain pressure |
-| **P** | Perfusion | Lactate >2 mmol/L; ALT >200 U/L; creatinine ≥2× ULN; pH <7.2 |
-| **E** | ECG and echocardiogram | Acute ischaemia, STEMI, wall-motion abnormality, LV/RV dysfunction, valvular pathology |
-| **C** | Congestion | Physical or haemodynamic evidence; LV versus RV versus biventricular |
+| **S** | Sustained hypotension | • SBP <90 or MAP <65 mmHg for >30 min<br>• A fall of >30 mmHg from baseline<br>• Or support needed to maintain pressure |
+| **P** | Perfusion | • Lactate >2 mmol/L<br>• ALT >200 U/L<br>• Creatinine ≥2× ULN<br>• pH <7.2 |
+| **E** | ECG and echocardiogram | • Acute ischaemia, STEMI, wall-motion abnormality<br>• LV/RV dysfunction, valvular pathology |
+| **C** | Congestion | • Physical or haemodynamic evidence<br>• LV versus RV versus biventricular |
 | **T** | Triage | Shock-team activation or transfer |
 
 ([[sources/cardiogenic-shock-acc-2025]], rating: very high)
@@ -71,21 +71,21 @@ The Society for Cardiovascular Angiography and Interventions system classifies s
 
 | Stage | Features |
 |---|---|
-| **A — At risk** | No signs of shock, but at risk (large MI, HF exacerbation); normal haemodynamics; lactate ≤2 mmol/L |
-| **B — Beginning** | Relative hypotension or tachycardia **without** hypoperfusion; filling pressures may be elevated; lactate ≤2 mmol/L |
-| **C — Classic** | Hypoperfusion requiring intervention; lactate >2 mmol/L; CI <2.2 L/min/m²; PCWP >15 mmHg |
-| **D — Deteriorating** | Rising or persistently elevated lactate; escalating pressors or addition of MCS; deterioration despite support |
-| **E — Extremis** | Lactate >8 mmol/L; profound hypotension despite maximal support; often cardiac arrest or CPR |
+| **A: At risk** | • No signs of shock, but at risk (large MI, HF exacerbation)<br>• Normal haemodynamics<br>• Lactate ≤2 mmol/L |
+| **B: Beginning** | • Relative hypotension or tachycardia **without** hypoperfusion<br>• Filling pressures may be elevated<br>• Lactate ≤2 mmol/L |
+| **C: Classic** | • Hypoperfusion requiring intervention<br>• Lactate >2 mmol/L<br>• CI <2.2 L/min/m²; PCWP >15 mmHg |
+| **D: Deteriorating** | • Rising or persistently elevated lactate<br>• Escalating pressors or addition of MCS<br>• Deterioration despite support |
+| **E: Extremis** | • Lactate >8 mmol/L<br>• Profound hypotension despite maximal support<br>• Often cardiac arrest or CPR |
 
 **Right heart catheterisation values map onto the stages:**
 
 | Phenotype | RAP | PAWP | CI (L/min/m²) | MAP | SVRi | Profile | Lactate |
 |---|---|---|---|---|---|---|---|
-| **A — At risk** | ≤10 mmHg | ≤15 mmHg | ≥2.5 | ≥60 mmHg | normal | warm and dry | normal |
-| **B — Beginning** | >10 mmHg | >15 mmHg | ≥2.5 | ≥60 mmHg | normal | warm and wet | normal |
-| **C — Classic** | >10 mmHg | >15 mmHg | **<2.5** | <60 mmHg | increased | cold and wet | **≥2 mmol/L** |
-| **D — Deteriorating** | >10 mmHg | >15 mmHg | **<2.2** | <60 mmHg | **decreased** | cold and wet | **≥2 mmol/L** |
-| **E — Extremis** | >10 mmHg | **>20 mmHg** | **<1.8** | <60 mmHg | **decreased** | cold and wet | **≥8 mmol/L** |
+| **A: At risk** | ≤10 mmHg | ≤15 mmHg | ≥2.5 | ≥60 mmHg | normal | warm and dry | normal |
+| **B: Beginning** | >10 mmHg | >15 mmHg | ≥2.5 | ≥60 mmHg | normal | warm and wet | normal |
+| **C: Classic** | >10 mmHg | >15 mmHg | **<2.5** | <60 mmHg | increased | cold and wet | **≥2 mmol/L** |
+| **D: Deteriorating** | >10 mmHg | >15 mmHg | **<2.2** | <60 mmHg | **decreased** | cold and wet | **≥2 mmol/L** |
+| **E: Extremis** | >10 mmHg | **>20 mmHg** | **<1.8** | <60 mmHg | **decreased** | cold and wet | **≥8 mmol/L** |
 
 ([[sources/rhc-hf-ehj-2025]], rating: high)
 
@@ -98,7 +98,7 @@ The Society for Cardiovascular Angiography and Interventions system classifies s
 |---|---|---|---|---|
 | **Vasodilatory** (septic, allergic) | **≤15 mmHg** | **≥2.5** | **decreased** | warm and dry |
 | **Mixed shock** | **>15 mmHg** | **<2.2 or ≥2.2** | decreased or normal | warm or cold and wet |
-| **Isolated right ventricular** | **<18 mmHg** (RAP:PAWP ≥0.8) | **<2.2** | increased | RAP >14 mmHg; RVSWI low |
+| **Isolated right ventricular** | **<18 mmHg** (RAP:PAWP ≥0.8) | **<2.2** | increased | • RAP >14 mmHg<br>• RVSWI low |
 
 - **Vasodilatory shock is the key discriminator from Stage C:** high CI with a *normal* PAWP and *low* SVRi, against low CI, high PAWP and high SVRi in classic cardiogenic shock.
 - **Isolated RV shock mimics cardiogenic shock clinically but not haemodynamically** — PAWP normal-to-low with markedly elevated RAP and RAP:PAWP ≥0.8 — so any staging that looks only at CI and PAWP will miss it.
@@ -134,13 +134,13 @@ The Society for Cardiovascular Angiography and Interventions system classifies s
 
 | Agent | Class | Key data | Caution |
 |---|---|---|---|
-| Norepinephrine | Vasopressor | First-line; balanced alpha/beta activity | — |
-| Dopamine | Vasopressor/inotrope | More arrhythmic events vs norepinephrine (n=1,679); no mortality difference | Avoid as first-line |
-| Epinephrine | Vasopressor/inotrope | Similar cardiac index to norepinephrine but worse heart rate and lactic acidosis | Metabolic confound |
+| Norepinephrine | Vasopressor | • First-line<br>• Balanced alpha/beta activity | None |
+| Dopamine | Vasopressor/inotrope | • More arrhythmic events vs norepinephrine (n=1,679)<br>• No mortality difference | Avoid as first-line |
+| Epinephrine | Vasopressor/inotrope | • Similar cardiac index to norepinephrine<br>• Worse heart rate and lactic acidosis | Metabolic confound |
 | Phenylephrine | Pure vasopressor | Reflex bradycardia reduces cardiac output | Strongly discouraged as first-line |
 | Dobutamine | Inotrope | Equivalent to milrinone (DOREMI) | Tachyarrhythmia |
-| Milrinone | Inodilator | Equivalent to dobutamine (DOREMI) | Renally cleared, long half-life — caution with worsening renal function |
-| Levosimendan | Calcium sensitiser / inodilator | Failed a dedicated VA-ECMO weaning RCT; the only inotrope with zero myocardial oxygen cost | Monotherapy only if SBP >90 mmHg |
+| Milrinone | Inodilator | Equivalent to dobutamine (DOREMI) | • Renally cleared, long half-life<br>• Caution with worsening renal function |
+| Levosimendan | Calcium sensitiser / inodilator | • Failed a dedicated VA-ECMO weaning RCT<br>• The only inotrope with zero myocardial oxygen cost | Monotherapy only if SBP >90 mmHg |
 
 - **Goal MAP >60–65 mmHg.** An RCT testing **55 versus 65 mmHg** is ongoing; the lower target may reduce LV afterload but risks organ hypoperfusion. ([[sources/cardiogenic-shock-nejm-2026]], rating: very high)
 - **Pure vasopressors as first-line are strongly discouraged** — reflex bradycardia reduces cardiac output and worsens tissue perfusion.

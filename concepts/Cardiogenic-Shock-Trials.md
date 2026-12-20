@@ -17,11 +17,11 @@ This page consolidates the randomised evidence in cardiogenic shock (CS), organi
 
 | Trial | Population | Comparison | Primary result | Main caveat |
 |---|---|---|---|---|
-| **CULPRIT-SHOCK** (NEJM 2017) | AMI-CS with multivessel CAD (n=706; 685 analyzed) | Culprit-only (optional staged) vs immediate multivessel PCI | 30d death or RRT: 45.9% vs 55.4% (RR 0.83, 95% CI 0.71–0.96, P=0.01; NNT 11); 30d death 43.3% vs 51.6% (RR 0.84, P=0.03; NNT 12) | Tested immediate vs deferred strategy; mandated acute CTO attempts (~23% CTOs); 12.5% culprit-only crossover |
-| **DOREMI** | CS, Society for Cardiovascular Angiography and Interventions (SCAI) stage B–E (n=192) | Dobutamine versus milrinone | No difference in the primary composite | Underpowered for mortality |
+| **CULPRIT-SHOCK** (NEJM 2017) | • AMI-CS with multivessel CAD<br>• n=706; 685 analyzed | Culprit-only (optional staged) vs immediate multivessel PCI | • 30d death or RRT: 45.9% vs 55.4% (RR 0.83, 95% CI 0.71–0.96, P=0.01; NNT 11)<br>• 30d death 43.3% vs 51.6% (RR 0.84, P=0.03; NNT 12) | • Tested immediate vs deferred strategy<br>• Mandated acute CTO attempts (~23% CTOs)<br>• 12.5% culprit-only crossover |
+| **DOREMI** | • CS, Society for Cardiovascular Angiography and Interventions (SCAI) stage B–E<br>• n=192 | Dobutamine versus milrinone | No difference in the primary composite | Underpowered for mortality |
 | **IABP-SHOCK II** | AMI-CS (n=600) | Intra-aortic balloon pump (IABP) plus standard care versus standard care | No 30-day or 6-year mortality benefit | Mechanical-complication niche is extrapolation |
-| **DanGer Shock** (NEJM 2024) | Selected STEMI-CS (n=360; 355 analyzed) | Early Impella CP + standard care vs standard care alone | 180d death: 45.8% vs 58.5% (HR 0.74, 95% CI 0.55–0.99, P=0.04; ARD 12.7%, NNT 8) | Composite safety 24.0% vs 6.2% (RR 4.74, NNH 6); RRT 41.9% vs 26.7%; only 5% of all CS and 32% of STEMI-CS eligible |
-| **ECLS-SHOCK** | AMI-CS (n=420) | Early venoarterial extracorporeal membrane oxygenation (VA-ECMO) versus medical therapy | 30-day mortality 47.8% versus 49.0% (RR 0.98) | Cardiac-arrest dilution; unloading unproven |
+| **DanGer Shock** (NEJM 2024) | • Selected STEMI-CS<br>• n=360; 355 analyzed | Early Impella CP + standard care vs standard care alone | 180d death: 45.8% vs 58.5% (HR 0.74, 95% CI 0.55–0.99, P=0.04; ARD 12.7%, NNT 8) | • Composite safety 24.0% vs 6.2% (RR 4.74, NNH 6)<br>• RRT 41.9% vs 26.7%<br>• Only 5% of all CS and 32% of STEMI-CS eligible |
+| **ECLS-SHOCK** | AMI-CS (n=420) | Early venoarterial extracorporeal membrane oxygenation (VA-ECMO) versus medical therapy | 30-day mortality 47.8% versus 49.0% (RR 0.98) | • Cardiac-arrest dilution<br>• Unloading unproven |
 | **Altshock-2** | HF-CS (n=101) | Early IABP versus standard care | No survival or bridge-to-replacement benefit at 60 days | Small and phenotypically heterogeneous |
 | **PACCS** | HF-CS, ongoing | Early pulmonary artery catheter (PAC) within 6 hours versus usual care | Pending | Current PAC evidence is observational |
 

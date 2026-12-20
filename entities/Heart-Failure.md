@@ -17,14 +17,14 @@ Heart failure (HF) is a clinical syndrome of symptoms (dyspnea, ankle swelling, 
 
 | Domain | Recommendation | Class / LOE | Guideline |
 |---|---|---|---|
-| Stage A prevention | Control hypertension to SBP <130 mm Hg; SGLT2i in T2DM at ASCVD risk or with CKD; finerenone in T2DM with CKD | I / A (GLP-1 RA IIa / A) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
-| Stage B pre-HF | ACEi/ARB if LVEF ≤40%; beta-blocker if LVEF <50% (ESC) or ≤40% (AHA); eplerenone post-MI with LVEF ≤40% + HF or T2DM | I / A (ACEi/ARB); I / B1 (BB, eplerenone) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
-| Universal foundational therapy | SGLT2i and MRA in all symptomatic HF regardless of LVEF (AHA still COR 2a SGLT2i / 2b MRA in HFpEF) | I / A (ESC); COR 1–2b (AHA) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
-| HFimpEF continuation | Continue GDMT indefinitely after LVEF recovery to prevent relapse (narrow ESC IIb/C exception for reversible causes) | I / C (ESC); COR 1 / B-R (AHA) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
-| Amyloidosis screening | Serum/urine immunofixation + free light chains → bone scintigraphy (PYP/DPD/HMDP) → TTR sequencing when red flags present | I / B (ESC); COR 1 (AHA) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
-| Genetic testing | Cascade screening/counseling in first-degree relatives of inherited cardiomyopathy; selected nonischemic cardiomyopathy testing | I / C (ESC); COR 1–2a / B-NR (AHA) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
-| Advanced HF (Stage D) | Early referral to advanced HF center (I/A); heart transplantation (I/C) and durable LVAD (upgraded to I/C in ESC 2026) | I / A (referral); I / C (HTx, LVAD) | [[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]] |
-| Perioperative care | Stabilize active decompensated HF before noncardiac surgery; continue chronic GDMT (COR 2a); hold SGLT2i 3–4 days pre-op | COR 1 (SGLT2i hold); COR 2a (GDMT) | [[sources/periop-aha-2024|AHA/ACC 2024 Periop]] |
+| Stage A prevention | • Control hypertension to SBP <130 mm Hg<br>• SGLT2i in T2DM at ASCVD risk or with CKD<br>• Finerenone in T2DM with CKD | • I / A<br>• GLP-1 RA: IIa / A | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HF-AHA-2022\|AHA/ACC/HFSA 2022]] |
+| Stage B pre-HF | • ACEi/ARB if LVEF ≤40%<br>• Beta-blocker if LVEF <50% (ESC) or ≤40% (AHA)<br>• Eplerenone post-MI with LVEF ≤40% + HF or T2DM | • I / A (ACEi/ARB)<br>• I / B1 (BB, eplerenone) | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HF-AHA-2022\|AHA/ACC/HFSA 2022]] |
+| Universal foundational therapy | • SGLT2i and MRA in all symptomatic HF regardless of LVEF<br>• AHA still COR 2a SGLT2i / 2b MRA in HFpEF | • I / A (ESC)<br>• COR 1–2b (AHA) | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HF-AHA-2022\|AHA/ACC/HFSA 2022]] |
+| HFimpEF continuation | • Continue GDMT indefinitely after LVEF recovery to prevent relapse<br>• Narrow ESC IIb/C exception for reversible causes | • I / C (ESC)<br>• COR 1 / B-R (AHA) | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HF-AHA-2022\|AHA/ACC/HFSA 2022]] |
+| Amyloidosis screening | • Serum/urine immunofixation + free light chains<br>• → bone scintigraphy (PYP/DPD/HMDP)<br>• → TTR sequencing when red flags present | • I / B (ESC)<br>• COR 1 (AHA) | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HF-AHA-2022\|AHA/ACC/HFSA 2022]] |
+| Genetic testing | • Cascade screening/counseling in first-degree relatives of inherited cardiomyopathy<br>• Selected nonischemic cardiomyopathy testing | • I / C (ESC)<br>• COR 1–2a / B-NR (AHA) | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HF-AHA-2022\|AHA/ACC/HFSA 2022]] |
+| Advanced HF (Stage D) | • Early referral to advanced HF center (I/A)<br>• Heart transplantation (I/C)<br>• Durable LVAD (upgraded to I/C in ESC 2026) | • I / A (referral)<br>• I / C (HTx, LVAD) | [[sources/HF-ESC-2026\|ESC 2026 HF]], [[sources/HF-AHA-2022\|AHA/ACC/HFSA 2022]] |
+| Perioperative care | • Stabilize active decompensated HF before noncardiac surgery<br>• Continue chronic GDMT (COR 2a)<br>• Hold SGLT2i 3–4 days pre-op | • COR 1 (SGLT2i hold)<br>• COR 2a (GDMT) | [[sources/periop-aha-2024\|AHA/ACC 2024 Periop]] |
 
 ## Detailed Discussion
 
@@ -35,8 +35,8 @@ Transatlantic classification diverged in 2026 when [[sources/HF-ESC-2026|ESC 202
 | Phenotype | ESC 2026 | AHA/ACC/HFSA 2022 | Clinical Consequence |
 |---|---|---|---|
 | [[entities/HFrEF]] | LVEF <50% + symptoms and/or signs | LVEF ≤40% + symptoms and/or signs | ESC places LVEF 41–49% on full Class I quadruple therapy |
-| HFmrEF | Abolished (absorbed into HFrEF) | LVEF 41–49% + raised filling pressures | AHA grades 41–49% as COR 2a SGLT2i and COR 2b other pillars |
-| [[entities/HFpEF]] | LVEF ≥50%, never previously <50%, + structural/functional abnormality + raised NP | LVEF ≥50% + raised filling pressures | ESC "never <50%" clause routes recovered EF strictly to HFimpEF |
+| HFmrEF | Abolished (absorbed into HFrEF) | LVEF 41–49% + raised filling pressures | • AHA grades 41–49% as COR 2a SGLT2i<br>• COR 2b other pillars |
+| [[entities/HFpEF]] | • LVEF ≥50%, never previously <50%<br>• Structural/functional abnormality<br>• Raised NP | LVEF ≥50% + raised filling pressures | ESC "never <50%" clause routes recovered EF strictly to HFimpEF |
 | HFimpEF | Prior LVEF <50% with ≥10% absolute rise to >40% | Prior LVEF ≤40% with follow-up >40% | Both frame recovery as remission requiring lifelong therapy |
 | Stages A–D | Adopted for the first time | Originators | Shared orthogonal framework spanning prevention to Stage D |
 
@@ -46,10 +46,10 @@ Stages A–D apply orthogonally to every LVEF phenotype ([[sources/HF-ESC-2026|E
 
 | Stage | Definition | Primary Clinical Actions |
 |---|---|---|
-| A (At risk) | Risk factors only; no structural disease, symptoms, or elevated biomarkers | SBP <130 mm Hg (I/A); SGLT2i in T2DM at risk or with CKD (I/A); finerenone in T2DM with CKD (I/A); GLP-1 RA (IIa/A) |
-| B (Pre-HF) | Structural disease, raised filling pressures, or elevated BNP/troponin without symptoms | ACEi/ARB if LVEF ≤40% (I/A); beta-blocker if LVEF <50% (ESC I/B1); eplerenone post-MI with LVEF ≤40% + HF/T2DM (I/B1) |
-| C (Symptomatic HF) | Structural disease with current or prior HF symptoms | Phenotype-directed FMT/GDMT ([[entities/HFrEF]] vs [[entities/HFpEF]]), devices, rehabilitation, comorbidity control |
-| D (Advanced HF) | Persistent severe symptoms and cardiogenic impairment despite optimal therapy | Early advanced HF center referral (I/A), heart transplantation (I/C), durable LVAD (I/C), palliative care |
+| A (At risk) | • Risk factors only<br>• No structural disease, symptoms, or elevated biomarkers | • SBP <130 mm Hg (I/A)<br>• SGLT2i in T2DM at risk or with CKD (I/A)<br>• Finerenone in T2DM with CKD (I/A)<br>• GLP-1 RA (IIa/A) |
+| B (Pre-HF) | Structural disease, raised filling pressures, or elevated BNP/troponin without symptoms | • ACEi/ARB if LVEF ≤40% (I/A)<br>• Beta-blocker if LVEF <50% (ESC I/B1)<br>• Eplerenone post-MI with LVEF ≤40% + HF/T2DM (I/B1) |
+| C (Symptomatic HF) | Structural disease with current or prior HF symptoms | • Phenotype-directed FMT/GDMT ([[entities/HFrEF]] vs [[entities/HFpEF]])<br>• Devices<br>• Rehabilitation<br>• Comorbidity control |
+| D (Advanced HF) | Persistent severe symptoms and cardiogenic impairment despite optimal therapy | • Early advanced HF center referral (I/A)<br>• Heart transplantation (I/C)<br>• Durable LVAD (I/C)<br>• Palliative care |
 
 **HFimpEF (remission, not cure).** In [[sources/Withdrawal-Pharmacological-Treatment-Lancet-2019|TRED-HF]] (rating: very high; n=51 recovered DCM, median LVEF 60%, normal CMR volumes), phased GDMT withdrawal caused relapse in 11/25 (44%) vs 0/26 (0%) during the 6-month randomized phase (P=0.0001) and 20/50 (40%) overall after crossover, with subclinical LVEF decline (−3.5%, P=0.019) even in non-relapsers. Guidelines therefore mandate indefinite GDMT continuation (ESC I/C; AHA COR 1/B-R), with only a narrow ESC IIb/C exception for gradual withdrawal after complete structural and biomarker normalization following a clearly reversible trigger.
 
@@ -71,13 +71,13 @@ Because SGLT2 inhibitors and MRAs span all LVEF phenotypes and kidney dysfunctio
 | Context | Drug Class | eGFR Threshold (mL/min/1.73 m²) and Grade | Practical Prescribing Note |
 |---|---|---|---|
 | Any LVEF | Loop diuretic | No lower threshold (I / A) | Titrate to lowest dose maintaining euvolemia |
-| Any LVEF | SGLT2 inhibitor | Initiate ≥20 (I / A); continue if established <20 (IIa / C) | Do not initiate <20 or on dialysis; expected early dip |
-| [[entities/HFrEF]] | ACEi, ARNI, or ARB; beta-blocker | ≥30 (I / A); 15–29 (IIb / C) | No RCT data <15 or dialysis; ARNI start 24/26 mg BID if <30 |
-| [[entities/HFrEF]] | Steroidal MRA | ≥30 (I / A); ACC contraindicates <30 or K⁺ >5.0 | Benefit persists if eGFR drifts <30 on stable therapy |
-| LVEF ≥40% | Steroidal or nonsteroidal MRA | ≥25 (IIa / B1 in CKD) | Effect attenuated at eGFR <60 ([[sources/finerenone-hfpef-fineartshf-nejm-2024|FINEARTS-HF]] CKD HR 0.91) |
+| Any LVEF | SGLT2 inhibitor | • Initiate ≥20 (I / A)<br>• Continue if established <20 (IIa / C) | • Do not initiate <20 or on dialysis<br>• Expected early dip |
+| [[entities/HFrEF]] | ACEi, ARNI, or ARB; beta-blocker | • ≥30 (I / A)<br>• 15–29 (IIb / C) | • No RCT data <15 or dialysis<br>• ARNI start 24/26 mg BID if <30 |
+| [[entities/HFrEF]] | Steroidal MRA | • ≥30 (I / A)<br>• ACC contraindicates <30 or K⁺ >5.0 | Benefit persists if eGFR drifts <30 on stable therapy |
+| LVEF ≥40% | Steroidal or nonsteroidal MRA | ≥25 (IIa / B1 in CKD) | Effect attenuated at eGFR <60 ([[sources/finerenone-hfpef-fineartshf-nejm-2024\|FINEARTS-HF]] CKD HR 0.91) |
 | Obese [[entities/HFpEF]] | Semaglutide or tirzepatide | ≥15 (IIa / B1) | Pair with resistance exercise and protein intake |
-| [[concepts/Decompensated-HF-Management|Decompensated HF]] | In-hospital SGLT2i / IV acetazolamide | SGLT2i >20 (I / B1); acetazolamide ≥20 (IIa / B1) | [[sources/SGLT2-Inhibitor-Empagliflozin-NatMed-2022|EMPULSE]] / [[sources/acetazolamide-acutehf-nejm-2022|ADVOR]] |
-| [[concepts/Decompensated-HF-Management|Decompensated HF]] | Continue decongestion despite Cr rise | Up to 50% Cr rise if eGFR >15 with good diuresis (I / C) | Acute Cr rise during decongestion does not equal tubular injury |
+| [[concepts/Decompensated-HF-Management\|Decompensated HF]] | In-hospital SGLT2i / IV acetazolamide | • SGLT2i >20 (I / B1)<br>• Acetazolamide ≥20 (IIa / B1) | • [[sources/SGLT2-Inhibitor-Empagliflozin-NatMed-2022\|EMPULSE]]<br>• [[sources/acetazolamide-acutehf-nejm-2022\|ADVOR]] |
+| [[concepts/Decompensated-HF-Management\|Decompensated HF]] | Continue decongestion despite Cr rise | Up to 50% Cr rise if eGFR >15 with good diuresis (I / C) | Acute Cr rise during decongestion does not equal tubular injury |
 | Stage D devices | Durable LVAD | Baseline eGFR <30 unlikely to recover without dual-organ option (III / C) | Evaluate simultaneous heart-kidney transplant if eGFR <45 |
 
 For full phenotype-specific pharmacotherapy, devices, and acute care, follow the dedicated pathways: [[entities/HFrEF]], [[entities/HFpEF]], and [[concepts/Decompensated-HF-Management]].

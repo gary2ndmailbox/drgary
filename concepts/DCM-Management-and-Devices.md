@@ -29,10 +29,10 @@ SCD risk is strongly genotype-dependent (*LMNA*, *FLNC*, and *RBM20* highest; de
 | Predictor | Effect |
 |---|---|
 | Annual sustained VA rate | 4.5% |
-| LGE on CMR | **HR 5.55 (4.02–7.67)** — strongest single predictor |
+| LGE on CMR | • **HR 5.55 (4.02–7.67)**<br>• Strongest single predictor |
 | Prior sustained VA | HR 4.15 (1.32–13.02) |
 | Hypertension | HR 1.95 (1.26–3.00) |
-| LVEF per 10% decrease | HR 1.45 (1.19–1.78) — echo only; nonsignificant when CMR + echo pooled |
+| LVEF per 10% decrease | • HR 1.45 (1.19–1.78)<br>• Echo only; nonsignificant when CMR + echo pooled |
 | LV dilatation (LVEDV or LVESV) per 10 mL/m² | HR 1.10 |
 | Younger age per 10-year increase | HR 0.82 (0.74–1.00) |
 
@@ -46,7 +46,7 @@ Non-pooled signals include NSVT (significant in 9/14 studies), T-wave alternans 
 | NYHA II–III, LVEF ≤35% after ≥3 months OMT | ICD | IIa (downgraded from I) | [[sources/VA-SCD-ESC-2022]] (very high) |
 | LVEF <50% plus ≥2 risk factors: syncope, LGE, inducible SMVT, *LMNA*/*PLN*/*FLNC*/*RBM20* | ICD | IIa | [[sources/VA-SCD-ESC-2022]] |
 | Hemodynamically tolerated SMVT | ICD | IIa | [[sources/VA-SCD-ESC-2022]] |
-| *LMNA*, *PLN*, *FLNC*, *RBM20*, *DES*, or *TMEM43* with LVEF >35% + risk factors (NSVT, syncope, LGE, male sex) | ICD should be considered | — | [[sources/esc-cmp-2023]] |
+| *LMNA*, *PLN*, *FLNC*, *RBM20*, *DES*, or *TMEM43* with LVEF >35% + risk factors (NSVT, syncope, LGE, male sex) | ICD should be considered | Not specified | [[sources/esc-cmp-2023]] |
 | *LMNA/C*, desmosomal, *PLN*, or *FLNC* variants with LVEF >35% or <3 months GDMT | ICD consideration | COR 2a | [[sources/HF-AHA-2022]] (very high) |
 
 - **VT substrate and ablation:** midwall/epicardial fibrosis forms two dominant nonischemic patterns: **intramural anteroseptal** (RBBB VT with inferior axis and positive concordance, or LBBB VT with transition ≤V3; higher ablation failure) and **subepicardial inferolateral** (RBBB VT with transition ≥V5; more amenable to epicardial ablation). Acute success is 38–73%, 1-year recurrence 46–60%, and complications up to 9% (one series: 69% VT-free survival at 60 months with repeat procedures in 36%) ([[sources/vt-dcm-hrs-2018]], rating: high). In a 93-patient nonrandomized study, **endo-epicardial scar homogenization** improved acute non-inducibility (69.4% vs 42.1%) and 14-month VA-free survival (64% vs 39%; adjusted HR 0.48), though septal/perivalvular recurrences persisted ([[sources/vt-ablation-nicm-jacc-2016]], rating: medium). In **HELP-VT**, 1-year VT-free survival was 40.5% in NICM vs 57.0% in ICM (p=0.039) ([[sources/vt-ablation-jaccep-2019]], rating: high); epicardial ablation is needed in **32–63%** of NICM cases ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high; [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy]]; [[concepts/Epicardial-VT-Ablation]]).
@@ -58,11 +58,11 @@ Low-to-moderate recreational exercise is integral to DCM care ([[sources/DCM-Lan
 | Population | Guidance | Source |
 |---|---|---|
 | Genotype-positive, phenotype-negative | Competitive sports reasonable | [[sources/competitive-sports-aha-2025]] (very high) |
-| Clinical DCM | Reasonable to consider after comprehensive expert shared decision-making; effect of vigorous exercise on progression/SCA unknown | [[sources/competitive-sports-aha-2025]] |
-| *LMNA* variant | Particular caution and longitudinal surveillance; higher cumulative lifetime exercise links to lower LVEF | [[sources/competitive-sports-aha-2025]] |
-| LVEF <40% or symptomatic | Higher risk; athletes must be explicitly informed before continuing | [[sources/competitive-sports-aha-2025]] |
+| Clinical DCM | • Reasonable to consider after comprehensive expert shared decision-making<br>• Effect of vigorous exercise on progression/SCA unknown | [[sources/competitive-sports-aha-2025]] |
+| *LMNA* variant | • Particular caution and longitudinal surveillance<br>• Higher cumulative lifetime exercise links to lower LVEF | [[sources/competitive-sports-aha-2025]] |
+| LVEF <40% or symptomatic | • Higher risk<br>• Athletes must be explicitly informed before continuing | [[sources/competitive-sports-aha-2025]] |
 | High-intensity eligibility (LVEF 45–50%, no complex VA, no LGE, exercise LVEF rise 10–15%, no *LMNA*/*FLNC*) | May be considered | [[sources/dcm-precision-hfreview-2022]] (high) |
-| *LMNA* or *FLNC* carrier, even phenotype-negative | High-intensity exercise prohibited — Class III | [[sources/VA-SCD-ESC-2022]] (very high) |
+| *LMNA* or *FLNC* carrier, even phenotype-negative | • High-intensity exercise prohibited<br>• Class III | [[sources/VA-SCD-ESC-2022]] (very high) |
 | Any DCM | Do not implant an ICD solely to enable sport | [[sources/competitive-sports-aha-2025]] |
 
 **Exercise echocardiography** separates DCM from athlete's heart (inability to raise LVEF >11% or peak LVEF >63% has >80% sensitivity and >90% specificity, outperforming resting ECG + BNP + Holter + CMR, which miss >30% of mild DCM in endurance athletes) ([[sources/dcm-precision-hfreview-2022]]). Contraindications requiring shared decision-making: LVEF <45%, unexplained syncope, extensive fibrosis, *LMNA*/*FLNC* genotype, or frequent VT ([[sources/DCM-Lancet-2023]]; [[concepts/Sports-Cardiology-SDM]]).

@@ -17,12 +17,12 @@ Spontaneous coronary artery dissection (SCAD) is a nonatherosclerotic, nontrauma
 
 | Domain | Recommendation | Class / LOE | Guideline / Statement |
 |---|---|---|---|
-| Nosology & classification | Classify SCAD as **Primary MI** (acute nonatherosclerotic coronary pathology; ICD-11 sixth-digit `_.2`); consider in women <50 years and in pregnancy/postpartum | Consensus taxonomy | 5th Universal Definition of MI ([[sources/5thMI-AHA-2026]], rating: very high) |
-| Acute revascularization | Conservative medical management preferred in clinically stable patients without high-risk anatomy; reserve PCI/CABG for ongoing ischemia, hemodynamic/electrical instability, or left main / proximal 2-vessel involvement | Expert consensus / Preferred | AHA/ACC CCD 2023 ([[sources/CCS-AHA-2023]], rating: very high); AHA Pregnancy 2020 ([[sources/cv-pregnancy-aha-2020]], rating: high); JACC Review 2020 ([[sources/Spontaneous-Coronary-Artery-JACC-2020]], rating: very high) |
-| Extracoronary arteriopathy screening | Evaluate for fibromuscular dysplasia (FMD) and extracoronary vascular abnormalities with one-time head-to-pelvis cross-sectional imaging (CTA or MRA) | COR 2a | AHA/ACC CCD 2023 ([[sources/CCS-AHA-2023]]); JACC Review 2020 ([[sources/Spontaneous-Coronary-Artery-JACC-2020]]) |
-| Beta-blocker therapy | Beta-blocker therapy may be considered to reduce recurrent SCAD (64% lower recurrence in a single observational cohort) and control blood pressure | COR 2b / C-LD | AHA/ACC CCD 2023 ([[sources/CCS-AHA-2023]]); JACC Review 2020 ([[sources/Spontaneous-Coronary-Artery-JACC-2020]]) |
-| Cardiac rehabilitation | Structured cardiac rehabilitation is recommended after SCAD to improve physical capacity and psychosocial recovery | COR 1 / C-LD | AHA/ACC CCD 2023 ([[sources/CCS-AHA-2023]]); AHA/ACC Sports 2025 ([[sources/competitive-sports-aha-2025]], rating: very high) |
-| Competitive sports | Risks likely outweigh benefits for competitive sports participation after SCAD; counsel toward regular moderate exercise instead | Consensus against | AHA/ACC Competitive Sports 2025 ([[sources/competitive-sports-aha-2025]]) |
+| Nosology & classification | • Classify SCAD as **Primary MI** (acute nonatherosclerotic coronary pathology; ICD-11 sixth-digit `_.2`)<br>• Consider in women <50 years and in pregnancy/postpartum | Consensus taxonomy | 5th Universal Definition of MI ([[sources/5thMI-AHA-2026]], rating: very high) |
+| Acute revascularization | • Conservative medical management preferred in clinically stable patients without high-risk anatomy<br>• Reserve PCI/CABG for ongoing ischemia, hemodynamic/electrical instability, or left main / proximal 2-vessel involvement | Expert consensus / Preferred | • AHA/ACC CCD 2023 ([[sources/CCS-AHA-2023]], rating: very high)<br>• AHA Pregnancy 2020 ([[sources/cv-pregnancy-aha-2020]], rating: high)<br>• JACC Review 2020 ([[sources/Spontaneous-Coronary-Artery-JACC-2020]], rating: very high) |
+| Extracoronary arteriopathy screening | Evaluate for fibromuscular dysplasia (FMD) and extracoronary vascular abnormalities with one-time head-to-pelvis cross-sectional imaging (CTA or MRA) | COR 2a | • AHA/ACC CCD 2023 ([[sources/CCS-AHA-2023]])<br>• JACC Review 2020 ([[sources/Spontaneous-Coronary-Artery-JACC-2020]]) |
+| Beta-blocker therapy | • Beta-blocker therapy may be considered to reduce recurrent SCAD (64% lower recurrence in a single observational cohort)<br>• Control blood pressure | COR 2b / C-LD | • AHA/ACC CCD 2023 ([[sources/CCS-AHA-2023]])<br>• JACC Review 2020 ([[sources/Spontaneous-Coronary-Artery-JACC-2020]]) |
+| Cardiac rehabilitation | Structured cardiac rehabilitation is recommended after SCAD to improve physical capacity and psychosocial recovery | COR 1 / C-LD | • AHA/ACC CCD 2023 ([[sources/CCS-AHA-2023]])<br>• AHA/ACC Sports 2025 ([[sources/competitive-sports-aha-2025]], rating: very high) |
+| Competitive sports | • Risks likely outweigh benefits for competitive sports participation after SCAD<br>• Counsel toward regular moderate exercise instead | Consensus against | AHA/ACC Competitive Sports 2025 ([[sources/competitive-sports-aha-2025]]) |
 
 ## Detailed Discussion
 
@@ -40,9 +40,9 @@ Coronary angiography is the primary diagnostic test and usually suffices in expe
 
 | Yip-Saw Type | Angiographic Appearance | Diagnostic Pitfalls & Frequency |
 |---|---|---|
-| Type 1 | Contrast dye staining of the arterial wall with multiple radiolucent lumens | Pathognomonic; minority of cases; must distinguish from atherosclerotic plaque rupture with linear thrombus or contrast streaming (pseudodissection) |
-| Type 2 | Long, smooth, diffuse luminal narrowing tapering distally, with distal reconstitution (2a) or extending into terminal branches (2b) | Most common presentation; often overlooked or misdiagnosed as normal vessels/MINOCA or vasospasm |
-| Type 3 | Focal or tubular stenosis mimicking atherosclerotic plaque | Least recognizable by angiography alone; requires high suspicion or intracoronary imaging |
+| Type 1 | Contrast dye staining of the arterial wall with multiple radiolucent lumens | • Pathognomonic; minority of cases<br>• Must distinguish from atherosclerotic plaque rupture with linear thrombus or contrast streaming (pseudodissection) |
+| Type 2 | Long, smooth, diffuse luminal narrowing tapering distally, with distal reconstitution (2a) or extending into terminal branches (2b) | • Most common presentation<br>• Often overlooked or misdiagnosed as normal vessels/MINOCA or vasospasm |
+| Type 3 | Focal or tubular stenosis mimicking atherosclerotic plaque | • Least recognizable by angiography alone<br>• Requires high suspicion or intracoronary imaging |
 | Hybrid / Type 4 | Combined Type 1/2 features or abrupt distal vessel occlusion mimicking coronary embolism | Distal small-caliber occlusions are unsafe for intravascular imaging |
 
 High-risk angiographic predictors of acute clinical deterioration during conservative management include isolated IMH (absence of intimal fenestration), multivessel involvement, and severe luminal stenosis (>80%) ([[sources/Spontaneous-Coronary-Artery-JACC-2020]]).
@@ -55,9 +55,9 @@ Thrombolysis is generally contraindicated in known SCAD because fibrinolysis can
 
 | Acute Clinical Scenario | Preferred Strategy | Key Procedural Risks & Outcomes |
 |---|---|---|
-| Clinically stable, no high-risk anatomy (preserved flow, distal/mid vessel) | Conservative therapy; inpatient monitoring 3–5 days | 84.3% managed conservatively; 95% heal ≥30 days; watch for early extension (days 1–7) |
-| Active/ongoing ischemia, hemodynamic or electrical instability, or progression to occlusion | PCI if technically feasible, or urgent CABG | PCI hematoma propagation in up to one-third of cases (unplanned stents), iatrogenic dissection, false-lumen wiring, late strut malapposition after IMH resorption; goal is minimal intervention to restore TIMI 3 flow |
-| Left main or severe proximal 2-vessel dissection (especially with ongoing ischemia) or failed PCI | Consider urgent CABG (conservative therapy may be considered if completely stable, though unstudied) | Fragile tissue limits distal grafting; Mayo series (n=20): 5% early mortality, 0% additional 5-year mortality despite only 5/16 grafts patent at median 3.5 years (competitive flow after native healing); venous conduits are reasonable high-flow bridges |
+| Clinically stable, no high-risk anatomy (preserved flow, distal/mid vessel) | • Conservative therapy<br>• Inpatient monitoring 3–5 days | • 84.3% managed conservatively<br>• 95% heal ≥30 days<br>• Watch for early extension (days 1–7) |
+| Active/ongoing ischemia, hemodynamic or electrical instability, or progression to occlusion | PCI if technically feasible, or urgent CABG | • PCI hematoma propagation in up to one-third of cases (unplanned stents), iatrogenic dissection, false-lumen wiring, late strut malapposition after IMH resorption<br>• Goal is minimal intervention to restore TIMI 3 flow |
+| Left main or severe proximal 2-vessel dissection (especially with ongoing ischemia) or failed PCI | • Consider urgent CABG<br>• Conservative therapy may be considered if completely stable, though unstudied | • Fragile tissue limits distal grafting<br>• Mayo series (n=20): 5% early mortality, 0% additional 5-year mortality despite only 5/16 grafts patent at median 3.5 years (competitive flow after native healing)<br>• Venous conduits are reasonable high-flow bridges |
 
 ### Medical Therapy and Secondary Prevention
 
@@ -105,7 +105,7 @@ Long-term MACE is driven primarily by recurrent SCAD (reported at 10%–30% acro
 
 | Topic | Relationship |
 |---|---|
-| [[entities/Acute-Coronary-Syndrome]] | Parent clinical entity; 5th UDMI classifies SCAD as Primary MI (`_.2`) |
+| [[entities/Acute-Coronary-Syndrome]] | • Parent clinical entity<br>• 5th UDMI classifies SCAD as Primary MI (`_.2`) |
 | [[entities/Acute-Coronary-Syndrome]] | Contrasts plaque-rupture ACS pathways against conservative-first SCAD management |
 | [[concepts/MINOCA]] | Overlapping working diagnosis when Type 2/3/4 SCAD is nonobstructive or initially missed |
 | [[concepts/Coronary-Vasospasm]] | Key angiographic mimic requiring intracoronary nitroglycerin differentiation |

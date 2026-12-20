@@ -21,17 +21,17 @@ Catheter ablation for atrial fibrillation (AF), centered on electrical pulmonary
 
 | Domain | Major Clinical Stance | Consensus Grade | Key Differences ([[sources/AF-ESC-2024\|ESC 2024]] · [[sources/AF-AHA-2023\|AHA 2023]] · [[sources/AF3-APHRS-2026\|APHRS 2026]]) |
 |---|---|---|---|
-| **Paroxysmal AF, first-line** | Offer catheter ablation as first-line rhythm control after shared decision-making | **I/A** | ESC & APHRS broad **I/A** · AHA **I/A** in younger/low-comorbidity patients (**IIa/B-R** broader) |
-| **Drug-refractory AF** | Perform ablation when AADs fail, are not tolerated, or are contraindicated | **I/A–B** | Paroxysmal **I/A** across all three · persistent **I/A** (AHA, APHRS) vs **I/B** (ESC) |
-| **Persistent AF, first-line** | Consider first-line ablation in selected symptomatic persistent AF | **IIa/B** | AHA (**IIa/B-R**) & APHRS (**IIa/B**, [[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026\|AVANT GUARD]]) stronger than ESC (**IIb/B**) |
-| **HFrEF & tachycardiomyopathy** | Ablate in probable tachycardiomyopathy and selected HFrEF on GDMT | **I/A–B** | AHA broad **I/A** · ESC **I/B** tachycardiomyopathy & **IIa** selected HFrEF · APHRS rhythm control **I/A** (prose cites [[sources/CA-AF-NEJM-2018\|CASTLE-AF]], [[sources/CA-HF-CASTLEHTx-NEJM-2023\|CASTLE-HTx]]) |
-| **HFpEF** | Consider ablation to improve symptoms and quality of life | **IIa** | AHA **IIa/B-NR** · APHRS rhythm control **IIa/C** · not separately graded in ESC ablation table |
-| **Repeat (redo) ablation** | Offer redo ablation (or AAD) for symptomatic recurrence | **I/B–IIa/B** | AHA (**I/B-NR**) & APHRS (**I/B**) stronger than ESC (**IIa/B**) |
-| **AF-related bradycardia / pauses** | Consider ablation to relieve symptoms and avoid pacemaker implantation | **IIa/C** | Endorsed in ESC (**IIa/C**) & APHRS (**IIa/C**) · no standalone AHA COR |
-| **PVI & adjunctive lesion sets** | Complete PVI is mandatory; adjunctive substrate ablation remains selective; avoid MRI-LGE-guided ablation | **I/A** (PVI) · **IIb** (adjunct) | APHRS details focal non-PV/linear block **I/B**, VOM/LVA/PWI **IIb/A**, non-PV mapping **IIb/B**, MRI-LGE **III/A** · AHA adjuncts **IIb/B-R** |
-| **Periprocedural & post-ablation OAC** | Perform on uninterrupted/minimally interrupted OAC; continue ≥2–3 mo, then by stroke risk | **I/A** | Minimum post-OAC: ESC/APHRS/[[sources/2024-European-Heart-Europace-2024\|EHRA/HRS 2024]] **≥2 mo** vs AHA **≥3 mo** · APHRS adds pre-imaging **IIa/B** & **IIb/A stop** if low-to-intermediate risk & ≥1 y AF-free · EHRA/HRS 2024 notes selective thrombus screening even after ≥3 wk OAC |
-| **Post-ablation blanking period** | Shorten early-recurrence blanking window from historical 3 mo to **8 weeks** | Consensus (94% avg approval) | [[sources/2024-European-Heart-Europace-2024\|EHRA/HRS 2024]] updates cutoff to **8 wk** (ADVICE, CIRCA-DOSE); avoid early reablation unless refractory and highly symptomatic |
-| **Ultrasound-guided venous access** | Use vascular ultrasound to cut groin complications and arterial punctures | **IIa/A** | Explicitly graded **IIa/A** in APHRS · endorsed in [[sources/2024-European-Heart-Europace-2024\|EHRA/HRS 2024]] · not separately graded in ESC/AHA |
+| **Paroxysmal AF, first-line** | Offer catheter ablation as first-line rhythm control after shared decision-making | **I/A** | • ESC & APHRS: broad **I/A**<br>• AHA: **I/A** in younger/low-comorbidity patients (**IIa/B-R** broader) |
+| **Drug-refractory AF** | Perform ablation when AADs fail, are not tolerated, or are contraindicated | **I/A–B** | • Paroxysmal: **I/A** across all three<br>• Persistent: **I/A** (AHA, APHRS) vs **I/B** (ESC) |
+| **Persistent AF, first-line** | Consider first-line ablation in selected symptomatic persistent AF | **IIa/B** | • AHA (**IIa/B-R**)<br>• APHRS (**IIa/B**, [[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026\|AVANT GUARD]])<br>• ESC (**IIb/B**, weaker) |
+| **HFrEF & tachycardiomyopathy** | Ablate in probable tachycardiomyopathy and selected HFrEF on GDMT | **I/A–B** | • AHA: broad **I/A**<br>• ESC: **I/B** tachycardiomyopathy & **IIa** selected HFrEF<br>• APHRS: rhythm control **I/A** (prose cites [[sources/CA-AF-NEJM-2018\|CASTLE-AF]], [[sources/CA-HF-CASTLEHTx-NEJM-2023\|CASTLE-HTx]]) |
+| **HFpEF** | Consider ablation to improve symptoms and quality of life | **IIa** | • AHA: **IIa/B-NR**<br>• APHRS: rhythm control **IIa/C**<br>• ESC: not separately graded in ablation table |
+| **Repeat (redo) ablation** | Offer redo ablation (or AAD) for symptomatic recurrence | **I/B–IIa/B** | • AHA (**I/B-NR**)<br>• APHRS (**I/B**)<br>• ESC (**IIa/B**, weaker) |
+| **AF-related bradycardia / pauses** | Consider ablation to relieve symptoms and avoid pacemaker implantation | **IIa/C** | • Endorsed in ESC (**IIa/C**) & APHRS (**IIa/C**)<br>• No standalone AHA COR |
+| **PVI & adjunctive lesion sets** | • Complete PVI is mandatory<br>• Adjunctive substrate ablation remains selective<br>• Avoid MRI-LGE-guided ablation | **I/A** (PVI) · **IIb** (adjunct) | • APHRS: focal non-PV/linear block **I/B**, VOM/LVA/PWI **IIb/A**, non-PV mapping **IIb/B**, MRI-LGE **III/A**<br>• AHA: adjuncts **IIb/B-R** |
+| **Periprocedural & post-ablation OAC** | • Perform on uninterrupted/minimally interrupted OAC<br>• Continue ≥2–3 mo, then by stroke risk | **I/A** | • Minimum post-OAC: ESC/APHRS/[[sources/2024-European-Heart-Europace-2024\|EHRA/HRS 2024]] **≥2 mo** vs AHA **≥3 mo**<br>• APHRS: adds pre-imaging **IIa/B** & **IIb/A stop** if low-to-intermediate risk & ≥1 y AF-free<br>• EHRA/HRS 2024: notes selective thrombus screening even after ≥3 wk OAC |
+| **Post-ablation blanking period** | Shorten early-recurrence blanking window from historical 3 mo to **8 weeks** | Consensus (94% avg approval) | • [[sources/2024-European-Heart-Europace-2024\|EHRA/HRS 2024]]: updates cutoff to **8 wk** (ADVICE, CIRCA-DOSE)<br>• Avoid early reablation unless refractory and highly symptomatic |
+| **Ultrasound-guided venous access** | Use vascular ultrasound to cut groin complications and arterial punctures | **IIa/A** | • Explicitly graded **IIa/A** in APHRS<br>• Endorsed in [[sources/2024-European-Heart-Europace-2024\|EHRA/HRS 2024]]<br>• Not separately graded in ESC/AHA |
 
 *(All three guidelines also note short-term AAD therapy post-ablation can reduce early recurrences and hospitalizations; AHA 2023 and APHRS 2026 Part III both assign Class IIa/A. End-stage HFrEF transplant/LVAD candidates from [[sources/CA-HF-CASTLEHTx-NEJM-2023|CASTLE-HTx]] are discussed in narrative text rather than standalone ablation-table rows.)*
 
@@ -61,7 +61,7 @@ At 36 months, AFEQT improved by 28.1±2.0 vs 24.8±2.0 points (difference 7.4±2
 | --- | --- | --- | --- |
 | 12-month treatment success | 56% | 30% | HR 0.46; P<0.001 |
 | Median AF burden | 0% | 0.2% | First RCT proving first-line ablation superiority in persistent AF |
-| Procedure-related stroke | 6 events (2%) | N/A | Trial paused; forced TEE/CT ≤24 h, uninterrupted OAC ≥4 wk, ACT ≥350 s, CHA2DS2-VASc ≥4 excluded; 0 strokes thereafter |
+| Procedure-related stroke | 6 events (2%) | N/A | • Trial paused<br>• Forced TEE/CT ≤24 h, uninterrupted OAC ≥4 wk, ACT ≥350 s, CHA2DS2-VASc ≥4 excluded<br>• 0 strokes thereafter |
 
 Persistent AF technique remains highly variable across centers, and [[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026|AVANT GUARD]] directly supported APHRS 2026 upgrading first-line persistent AF ablation to Class IIa/B.
 
@@ -83,7 +83,7 @@ At 60 months, Kaplan–Meier primary event rates were 38.0% vs 54.8%, median LVE
 | Endpoint | Ablation | Medical Therapy | Effect Estimate |
 | --- | --- | --- | --- |
 | Primary composite: death, LVAD, urgent transplantation | 8% | 30% | HR 0.24 (95% CI 0.11–0.52); P<0.001 |
-| All-cause mortality | 6% | 20% | HR 0.29 (0.12–0.72); 2-year KM 6% vs 23% |
+| All-cause mortality | 6% | 20% | • HR 0.29 (0.12–0.72)<br>• 2-year KM 6% vs 23% |
 | LVAD implantation | 1% | 10% | Cause-specific HR 0.09 (0.01–0.70) |
 | Urgent heart transplantation | 1% | 6% | Cause-specific HR 0.15 (0.02–1.25) |
 | LVEF at 12 months | +7.8 pp | +1.4 pp | Difference 6.4 pp (4.1–8.7) |
@@ -113,14 +113,14 @@ Overall major periprocedural complications occur in approximately 5% of cases in
 | Complication | EHRA/HRS 2024 Rate | Key Timing, Risk Factors, and Management |
 | --- | --- | --- |
 | Periprocedural death | **0.05%–0.1%** | Cardiac tamponade accounts for 25% of fatalities |
-| Atrioesophageal fistula (AEF) | **0.02%–0.1%** (surveys 0.016%–0.026%) | POTTER-AF (n=553,729): **0.025%** overall (0.038% RF vs 0.0015% cryo, P<0.0001); median onset 18 d, diagnosis 21 d; mortality **65.8%** (surgery 51.9%, endoscopic 56.5%, conservative 89.5%); IV contrast chest CT (no barium swallow; avoid air endoscopy) |
-| Cardiac tamponade | **0.4%–1.3%** (delayed 0.2%) | Higher in women; **4.85× higher perforation risk without ICE**; emergent pericardiocentesis with surgical backup/transfer protocol |
-| Permanent phrenic nerve palsy | **0.08%–0.1%** | Mainly cryoballoon/right PN; 97.0% recover by 12 mo (n=17,356 registry); monitor PN pacing and CMAP (≥30% drop) |
-| Vascular complications | **1%–4%** | Most common major event; prevented by routine ultrasound-guided puncture |
-| Periprocedural stroke or TIA | **0.15%–0.5%** | Usually ≤24 h (high-risk window 2 wk); prevent with uninterrupted/minimally interrupted OAC, thrombus screening, pre-TSP UFH, ACT >300 s |
-| Silent cerebral lesions (MRI) | **5%–30%** | FLAIR+/DWI lesions; HPSD may raise risk; **early PFA 3%**; no established 12-mo cognitive decline |
-| Severe PV stenosis (>70%) | **0%–0.5%** | CTA/CMR diagnosis; stenting preferred over balloon angioplasty alone |
-| Gastric hypomotility | **10%–18%** (endoscopic post-cryo) | Anterior vagal plexus injury; dietary and prokinetic therapy (≤12 wk) |
+| Atrioesophageal fistula (AEF) | **0.02%–0.1%** (surveys 0.016%–0.026%) | • POTTER-AF (n=553,729): **0.025%** overall (0.038% RF vs 0.0015% cryo, P<0.0001)<br>• Median onset 18 d, diagnosis 21 d<br>• Mortality **65.8%** (surgery 51.9%, endoscopic 56.5%, conservative 89.5%)<br>• IV contrast chest CT (no barium swallow; avoid air endoscopy) |
+| Cardiac tamponade | **0.4%–1.3%** (delayed 0.2%) | • Higher in women<br>• **4.85× higher perforation risk without ICE**<br>• Emergent pericardiocentesis with surgical backup/transfer protocol |
+| Permanent phrenic nerve palsy | **0.08%–0.1%** | • Mainly cryoballoon/right PN<br>• 97.0% recover by 12 mo (n=17,356 registry)<br>• Monitor PN pacing and CMAP (≥30% drop) |
+| Vascular complications | **1%–4%** | • Most common major event<br>• Prevented by routine ultrasound-guided puncture |
+| Periprocedural stroke or TIA | **0.15%–0.5%** | • Usually ≤24 h (high-risk window 2 wk)<br>• Prevent with uninterrupted/minimally interrupted OAC, thrombus screening, pre-TSP UFH, ACT >300 s |
+| Silent cerebral lesions (MRI) | **5%–30%** | • FLAIR+/DWI lesions; HPSD may raise risk<br>• **Early PFA 3%**<br>• No established 12-mo cognitive decline |
+| Severe PV stenosis (>70%) | **0%–0.5%** | • CTA/CMR diagnosis<br>• Stenting preferred over balloon angioplasty alone |
+| Gastric hypomotility | **10%–18%** (endoscopic post-cryo) | • Anterior vagal plexus injury<br>• Dietary and prokinetic therapy (≤12 wk) |
 
 Ultrasound-guided femoral venous access reduces vascular complications and arterial punctures (ULYSSES: 3.3% vs 0.6%), supporting the APHRS 2026 Class IIa/A recommendation and EHRA/HRS 2024 workflow standards. Initial unfractionated heparin bolus should be administered before transseptal puncture targeting ACT >300 s; absence of intracardiac echocardiography (ICE) carries a 4.85-fold higher perforation risk ([[sources/2024-European-Heart-Europace-2024|EHRA/HRS 2024]]). Energy-specific hazards include coronary vasospasm and hemolysis-related kidney injury with PFA, atrioesophageal fistula (more frequent with RF than cryo in POTTER-AF) and steam pops with high-power RF, and phrenic nerve palsy with cryoballoon ([[sources/pfa-af-ehra-2026|EHRA 2026 PFA]]).
 
@@ -137,7 +137,7 @@ All three guidelines mandate at least 3 weeks of therapeutic OAC pre-ablation in
 | Primary composite (stroke, SE, covert stroke ≥15 mm) | 5 (0.8%; 0.31/100 pt-yr) | 9 (1.4%; 0.66/100 pt-yr) | RR 0.56 (0.19–1.65); ARD −0.6 pp (−1.8 to 0.5); P=0.28 |
 | All stroke | 5 (0.8%) | 7 (1.1%) | RR 0.72 (0.23–2.25) |
 | New covert stroke ≥15 mm / infarcts <15 mm | 0 (0%) / 22/568 (3.9%) | 2 (0.3%) / 26/590 (4.4%) | ARD −0.3 pp / RR 0.89 (0.51–1.55) |
-| Fatal or major bleeding (0 fatal) | 10 (1.6%) | 4 (0.6%) | HR 2.51 (0.79–7.95); ICH 5 (0.8%) vs 1 (0.2%) |
+| Fatal or major bleeding (0 fatal) | 10 (1.6%) | 4 (0.6%) | • HR 2.51 (0.79–7.95)<br>• ICH 5 (0.8%) vs 1 (0.2%) |
 | Clinically relevant nonmajor bleeding | 35 (5.5%) | 10 (1.6%) | HR 3.51 (1.75–7.03); ARD +3.9 pp |
 | Minor bleeding / all-cause death | 74 (11.5%) / 10 (1.6%) | 20 (3.1%) / 7 (1.1%) | HR 3.71 (2.29–6.01) / HR 1.43 (0.55–3.74) |
 
@@ -171,8 +171,8 @@ The 18.1% bleeding rate in the OAC arm despite a mean HAS-BLED of 1.2 highlights
 
 | Variant | Population Studied | Reported Association with Ablation Outcome |
 | --- | --- | --- |
-| 4q25 rs2200733 | Vanderbilt AF Registry, European cohorts, meta-analyses | Reduced arrhythmia-free survival after RF; more post-ablation AAD use |
-| 4q25 rs10033464 | European cohorts, meta-analyses; negative in Turkish cohort | Larger LA diameter; conflicting ablation outcome associations |
+| 4q25 rs2200733 | Vanderbilt AF Registry, European cohorts, meta-analyses | • Reduced arrhythmia-free survival after RF<br>• More post-ablation AAD use |
+| 4q25 rs10033464 | • European cohorts, meta-analyses<br>• Negative in Turkish cohort | • Larger LA diameter<br>• Conflicting ablation outcome associations |
 | IL6R | Chinese, AAD-refractory AF | OR 1.84–1.92 for early and late recurrence |
 | RANKL | Chinese lone AF | HR 1.62 for recurrence after first ablation |
 | SCN10A rs6795970 | Chinese | OR 0.36 (protective) |
