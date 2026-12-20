@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Ischemic Stroke"
 tags: [acute-ischemic-stroke, endovascular-thrombectomy, thrombolysis, stroke-management, guidelines]
-last_updated: 2026-10-29
+last_updated: 2026-12-20
 aliases: ["AIS", "Acute Ischemic Stroke", "Stroke"]
 summary: "Acute ischemic stroke (AIS) results from sudden focal brain ischemia due to thromboembolism or in situ thrombosis of intracranial or extracranial vessels, causing neurological deficits corresponding to the..."
 ---
@@ -100,6 +100,7 @@ Acute ischemic stroke (AIS) results from sudden focal brain ischemia due to thro
 
 - **Severe stroke remains the weakest ground.** The guideline advice to delay ≥14 days after a large infarct with NIHSS >15 is consensus-based; ELAN's "early" major-stroke arm began at day 6–7 and excluded parenchymal haematoma, so neither the guideline delay nor a day 3 start has randomised support. ([[sources/ais-aha-2026]]; [[sources/elan-doac-timing-nejm-2023]])
 - **Heparin bridging — COR 3: Harm:** No benefit; increases ICH; not recommended while awaiting OAC
+- **Complementary noninferiority evidence:** In OPTIMAS (n=3,621 mITT across 96 UK hospitals), early DOAC initiation (≤4 days; mean 3.1 days) was noninferior to delayed initiation (7–14 days; mean 8.3 days) for the 90-day composite of recurrent ischemic stroke, symptomatic ICH, unclassifiable stroke, or systemic embolism: **3.3% vs 3.3%** (adjusted risk difference 0.000, 95% CI −0.011 to 0.012; noninferiority P=0.0003 vs 2 percentage-point margin; superiority P=0.96). Symptomatic ICH was **0.6% vs 0.7%** (adjusted RD 0.001, 95% CI −0.004 to 0.006; P=0.78), with no subgroup heterogeneity by NIHSS severity, reperfusion therapy, or prior anticoagulation ([[sources/Optimal-Timing-Anticoagulation-Lancet-2024|OPTIMAS]], rating: high — open-label, UK cohort, noninferiority design).
 - See [[entities/Atrial-Fibrillation]] for full AF anticoagulation framework
 
 ### DVT Prevention
@@ -147,6 +148,7 @@ Acute ischemic stroke (AIS) results from sudden focal brain ischemia due to thro
 ## Sources
 - [[sources/ais-aha-2026]]
 - [[sources/elan-doac-timing-nejm-2023]]
+- [[sources/Optimal-Timing-Anticoagulation-Lancet-2024]]
 - [[sources/pfo-jama-2025]]
 - [[sources/pfo-eso-2024]]
 - [[sources/pfo-jscai-2022]]

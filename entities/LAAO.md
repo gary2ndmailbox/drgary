@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Left Atrial Appendage Occlusion (LAAO)"
 tags: [atrial-fibrillation, stroke-prevention, devices, anticoagulation, interventional-cardiology]
-last_updated: 2026-11-16
+last_updated: 2026-12-20
 aliases: ["LAAC", "Left Atrial Appendage Occlusion", "Left Atrial Appendage Closure", "Watchman"]
 summary: "Percutaneous or surgical exclusion of the left atrial appendage to prevent cardioembolic stroke in atrial fibrillation."
 ---
@@ -19,7 +19,7 @@ Percutaneous or surgical exclusion of the left atrial appendage to prevent cardi
 - **The benefit is deferred; the harm is immediate.** Bleeding is concentrated in the procedural phase and the first six months of post-implant antithrombotic therapy, while stroke prevention accrues only once that therapy is withdrawn — the asymmetry that decided CLOSURE-AF. ([[sources/laao-closureaf-nejm-2026]])
 - **Three trials, three answers.** OPTION: non-inferior with 56% less bleeding after ablation. CHAMPION-AF: non-inferior with bleeding superiority in NOAC-eligible patients. CLOSURE-AF: non-inferiority failed in anticoagulation-unsuitable high-risk patients. ([[sources/laao-option-nejm-2025]]; [[sources/laao-championaf-nejm-2026]], rating: very high)
 - **The divergence is about the population and the post-implant drug, not the device.** Watchman FLX was used in all three trials — in CLOSURE-AF alongside several other permitted devices; what differed was baseline risk (CHA₂DS₂-VASc 3.5 versus 5.2) and whether the patient left on a NOAC or on DAPT.
-- **Surgical closure carries the strongest evidence on this page and percutaneous closure the weakest.** LAAOS III gives surgical closure Class I; percutaneous LAAO sits at Class IIa (AHA) and IIb (ESC), both pre-dating every trial above.
+- **Surgical closure carries the strongest evidence on this page and percutaneous closure the weakest.** [[sources/Left-Atrial-Appendage-NEJM-2021|LAAOS III]] gives surgical closure Class I; percutaneous LAAO sits at Class IIa (AHA) and IIb (ESC), both pre-dating every trial above.
 - **Implantation is reliable; seal and device thrombus are the weak points.** Deployment succeeds in ~98–99% of attempts, but complete seal and device-related thrombus rates depend heavily on the imaging modality used to measure them. ([[sources/laao-option-nejm-2025]])
 
 ## Indications and Guideline Recommendations
@@ -47,7 +47,7 @@ All rows rating: very high.
 | Amulet | Abbott (St. Jude Medical) | Lobe-and-disc | Used in CLOSURE-AF |
 | Amplatzer Cardiac Plug | Abbott (St. Jude Medical) | Lobe-and-disc predecessor of Amulet | Used at selected CLOSURE-AF sites |
 | LAmbre | LifeTech | Disc-and-umbrella | Bailout option at selected CLOSURE-AF sites |
-| Surgical ligation, stapling or epicardial clip (AtriClip) | — | Surgical exclusion | Concomitant cardiac surgery or stand-alone; driven by LAAOS III |
+| Surgical ligation, stapling or epicardial clip (AtriClip) | — | Surgical exclusion | Concomitant cardiac surgery or stand-alone; driven by [[sources/Left-Atrial-Appendage-NEJM-2021|LAAOS III]] |
 
 Device roles as reported in [[sources/laao-championaf-nejm-2026]], [[sources/laao-closureaf-nejm-2026]] and [[sources/AF-ESC-2024]], all rating: very high.
 
@@ -122,11 +122,11 @@ The practical reading: LAAO is non-inferior to a NOAC in a moderate-risk patient
 
 ## Surgical LAA Closure
 
-- **LAAOS III is the evidentiary anchor:** surgical LAA closure during cardiac surgery reduced ischaemic stroke or systemic embolism, HR 0.67 over 3.8 years, and drove the Class I recommendations in both major guidelines. ([[sources/AF-ESC-2024]], rating: very high)
+- **[[sources/Left-Atrial-Appendage-NEJM-2021|LAAOS III]] is the evidentiary anchor:** among 4,770 analyzed patients with AF and CHA2DS2-VASc ≥2 (mean 4.2, mean age 71 years) undergoing cardiac surgery with cardiopulmonary bypass, concomitant surgical LAA occlusion (cut and sew 55.7%, closure device 15.1%, internal closure 13.8%, stapler 11.2%) reduced ischemic stroke or systemic embolism over a mean 3.8 years from 7.0% (168/2,391) to 4.8% (114/2,379; HR 0.67, 95% CI 0.53-0.85; P=0.001; 5-year NNT 37, 95% CI 22-111), with a landmark effect concentrated beyond 30 days (HR 0.58, 95% CI 0.42-0.80 vs 0.82, 95% CI 0.57-1.18 in the first 30 days) and no excess major bleeding (10.4% vs 11.2%), heart failure hospitalization (7.7% vs 6.8%), or mortality (22.6% vs 22.5%), while 76.8% remained on oral anticoagulation at 3 years. ([[sources/Left-Atrial-Appendage-NEJM-2021|LAAOS III]], rating: very high; [[sources/AF-ESC-2024]], rating: very high)
 - **Concomitant surgical closure is an adjunct to OAC, not a replacement.** Only stand-alone epicardial closure is framed as filling an anticoagulation gap, and at Class IIb/C — far weaker than the Class I its concomitant counterpart carries.
 - **ESC VHD 2025 extended it to any valve surgery** in patients with AF, and to atrial secondary MR as part of a combined mitral surgery, AF ablation and LAAO strategy. ([[sources/vhd-esc-2025]], rating: very high)
 - **Stand-alone epicardial closure is far weaker evidence** — Class IIb/C with OAC contraindicated, IIa/C during endoscopic or hybrid ablation. ([[sources/AF-ESC-2024]])
-- **Surgical and percutaneous evidence are not interchangeable.** LAAOS III was performed inside an open chest at the time of another operation; its results do not transfer to catheter-based occlusion, and CHAMPION-AF and OPTION say nothing about surgery.
+- **Surgical and percutaneous evidence are not interchangeable.** [[sources/Left-Atrial-Appendage-NEJM-2021|LAAOS III]] was performed inside an open chest at the time of another operation; its results do not transfer to catheter-based occlusion, and CHAMPION-AF and OPTION say nothing about surgery.
 
 ## LAAO and Catheter Ablation
 
@@ -146,7 +146,7 @@ The practical reading: LAAO is non-inferior to a NOAC in a moderate-risk patient
 - **Generalisability is narrower than the headlines suggest.** CHAMPION-AF tested Watchman FLX only, was industry-sponsored by its manufacturer, and under-represented patients with CHA₂DS₂-VASc ≥5; CLOSURE-AF was conducted entirely in Germany. No trial informs lobe-and-disc devices, surgical closure as an alternative to OAC, or non-White populations. ([[sources/laao-championaf-nejm-2026]]; [[sources/laao-closureaf-nejm-2026]])
 - **Guideline reclassification is pending on both sides.** AHA 2023's IIa for OAC-contraindicated patients is directly challenged by CLOSURE-AF and expected to fall; CHAMPION-AF would justify a recommendation in NOAC-eligible patients that no guideline currently makes. The two guidelines already disagree (IIa versus IIb) on the same question. ([[sources/AF-AHA-2023]]; [[sources/AF-ESC-2024]], rating: very high)
 - **Whether LAAO can replace indefinite anticoagulation after ablation is not settled by OPTION alone.** OPTION showed non-inferiority to 36 months in a population with low absolute stroke rates (1.2% versus 1.3%), which limits the precision of the comparison, and durability of seal beyond 12 months is unknown. ([[sources/laao-option-nejm-2025]], rating: very high)
-- **The mechanism that should make LAAO work is confirmed; the strategy that delivers it is not.** Stroke reduction matched anticoagulation in OPTION and CLOSURE-AF, and LAAOS III demonstrated that anatomical exclusion prevents stroke, so the failures are periprocedural and antithrombotic harms layered on a working principle — but no trial has yet optimised those layers before testing the principle again.
+- **The mechanism that should make LAAO work is confirmed; the strategy that delivers it is not.** Stroke reduction matched anticoagulation in OPTION and CLOSURE-AF, and [[sources/Left-Atrial-Appendage-NEJM-2021|LAAOS III]] demonstrated that anatomical exclusion prevents stroke, so the failures are periprocedural and antithrombotic harms layered on a working principle — but no trial has yet optimised those layers before testing the principle again.
 
 ## Connections
 
@@ -160,6 +160,7 @@ The practical reading: LAAO is non-inferior to a NOAC in a moderate-risk patient
 
 - [[sources/AF-AHA-2023]]
 - [[sources/AF-ESC-2024]]
+- [[sources/Left-Atrial-Appendage-NEJM-2021]]
 - [[sources/laao-championaf-nejm-2026]]
 - [[sources/laao-closureaf-nejm-2026]]
 - [[sources/laao-option-nejm-2025]]

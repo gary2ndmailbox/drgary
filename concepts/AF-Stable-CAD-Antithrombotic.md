@@ -101,6 +101,8 @@ The first monotherapy trial restricted to patients with a **second- or third-gen
 - **Check the anticoagulant dose before accepting a bleeding signal.** Underdosing was nearly three times more common when clopidogrel was continued; some of the excess bleeding in combination arms may be a prescribing behaviour rather than an intrinsic drug effect. ([[sources/adapt-af-des-nejm-2026]])
 - East Asian populations may have higher innate bleeding risk than Western populations — the absolute magnitude of benefit may be smaller in Western populations, but the directional effect is expected to be the same.
 
+Post-PCI timing earlier than 6-12 months was explored in ([[sources/Month-Versus-12-Lancet-2026|OPTIMA-AF]], rating: medium — open-label, Japanese cohort), which randomized 1,079 patients with AF undergoing intravascular imaging-guided PCI (94% chronic coronary syndrome; STEMI and NSTEMI excluded) to 1-month versus 12-month dual antithrombotic therapy before DOAC monotherapy. At 12 months, 1-month dual therapy met prespecified noninferiority (5.0 percentage point margin) for all-cause death or thromboembolic events (5.4% vs 4.3%; absolute difference +1.1 percentage points, 95% CI -1.5 to 3.6; HR 1.25, 95% CI 0.73-2.17) and reduced ISTH major or clinically relevant nonmajor bleeding (4.5% vs 8.8%; absolute difference -4.4 percentage points, 95% CI -7.3 to -1.4; HR 0.50, 95% CI 0.30-0.81; P=0.0041), although efficacy interpretation requires caution given lower-than-anticipated control event rates and numerically higher all-cause mortality (4.1% vs 2.8%).
+
 ## Contradictions / Open Questions
 - **EPIC-CAD underpowered for ischemic events:** The trial was not designed to detect differences in MI, stroke, or CV death individually. HR 1.23 for ischemic events (95% CI 0.48–3.10) leaves open the possibility of a small but clinically meaningful excess ischemic risk with OAC monotherapy. All available trials lack statistical power to exclude this definitively. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high)
 - **East Asian–only population:** East Asians have a higher propensity for bleeding on antithrombotic therapy and a somewhat lower absolute ischemic event rate vs Western populations. The absolute magnitude of the bleeding reduction benefit from monotherapy may be smaller in Western cohorts. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high)
@@ -123,5 +125,6 @@ The first monotherapy trial restricted to patients with a **second- or third-gen
 - [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019]]
 - [[sources/edoxaban-af-cad-nejm-2024]]
 - [[sources/adapt-af-des-nejm-2026]]
+- [[sources/Month-Versus-12-Lancet-2026]]
 - [[sources/CCS-AHA-2023]]
 - [[sources/ACS-AHA-2025]]

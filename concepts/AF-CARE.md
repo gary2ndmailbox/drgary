@@ -2,7 +2,7 @@
 dg-publish: true
 title: "AF-CARE Framework"
 tags: [atrial-fibrillation, guidelines, management-framework]
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 aliases: ["ESC AF-CARE", "AF Management Pillars"]
 summary: "AF-CARE is the structured management framework introduced in the 2024 ESC Guidelines for atrial fibrillation, replacing the 2020 ABC (Anticoagulation, Better symptom management, Cardiovascular risk factor..."
 ---
@@ -10,7 +10,7 @@ summary: "AF-CARE is the structured management framework introduced in the 2024 
 # AF-CARE Framework
 
 ## Definition
-AF-CARE is the structured management framework introduced in the 2024 ESC Guidelines for atrial fibrillation, replacing the 2020 ABC (Anticoagulation, Better symptom management, Cardiovascular risk factor management) pathway. It consists of four sequential but interconnected pillars applied to all patients with AF: **[C]** Comorbidity and risk factor management, **[A]** Avoid stroke and thromboembolism, **[R]** Reduce symptoms by rate and rhythm control, and **[E]** Evaluation and dynamic reassessment.
+AF-CARE is the structured management framework introduced in the 2024 ESC Guidelines for atrial fibrillation, replacing the 2020 ABC (Anticoagulation, Better symptom management, Cardiovascular risk factor management) pathway. It consists of four sequential but interconnected pillars applied to all patients with AF: **[C]** Comorbidity and risk factor management, **[A]** Avoid stroke and thromboembolism, **[R]** Reduce symptoms by rate and rhythm control, and **[E]** Evaluation and dynamic reassessment. By contrast, [[sources/AF1-APHRS-2026|APHRS 2026 Part I]] (rating: very high) retains the three-pillar **ABC** pathway (Class I/A, backed by the Asian cluster RCTs mAFA-II and MIRACLE-AF; pooled aHR 0.72, 95% CI 0.56–0.93) while [[sources/AF4-APHRS-2026|APHRS 2026 Part IV]] (rating: very high) explicitly cross-maps ABC's "C" domain to AF-CARE and ACC/AHA's HEAD-2-TOES / SOS framework.
 
 ## Key Concepts
 
@@ -28,6 +28,16 @@ AF-CARE is the structured management framework introduced in the 2024 ESC Guidel
 | Secondary prevention with catheter ablation | 17 of 18 (18 comparisons) | **0.66 (0.59–0.75)** | P < 0.001; I² = 0.0% | 34% additional reduction beyond ablation alone across RF, cryoballoon, and PFA; driven by comprehensive LRFM (HR 0.65, 0.51–0.84; 6 comparisons) and hypertension management (HR 0.66, 0.52–0.83; 7 RCTs); lifestyle/comprehensive (HR 0.66) and pharmacological/device/procedural (HR 0.66) equally effective (P = 0.91); persisted after excluding renal denervation and moxonidine (HR 0.69, 0.59–0.80) |
 
 - **Peri-procedural integration and real-world delivery gap:** Adding LRFM to catheter ablation reduced recurrence in 17 of 18 trial comparisons, supporting systematic incorporation of the [C] pillar into peri-ablation pathways rather than treating it as an optional adjunct ([[sources/AF-Lifestyle-EHRA-Europace-2026]]). Weight-targeting interventions reduced BMI homogeneously (EMD −0.76 kg/m², 95% CI −1.30 to −0.22; I² = 0%) and body weight by 4.26 kg across 9 RCTs (95% CI −8.14 to −0.39; I² = 92%). In real-world EHRA surveys, however, only 42% of physicians report access to a comorbidity and lifestyle program, 39.9% judge their healthcare system poorly structured to deliver LRFM, and only 4% of patients in the PULSE survey reported shared decision-making involvement ([[sources/AF-Lifestyle-EHRA-Europace-2026]]).
+- **APHRS 2026 Part IV lifestyle/comorbidity alignment and Asia-Pacific differences:** [[sources/AF4-APHRS-2026|APHRS 2026 Part IV]] mirrors the [C] pillar with Class I/A recommendations for hypertension optimization, >10% weight loss in overweight/obese patients, and aerobic exercise up to 210 min/week, alongside Class I/B for alcohol abstinence (fallback ≤30 g/week) and tobacco cessation with pharmacotherapy, while highlighting regional considerations distinct from European guidance:
+
+| Domain | [[sources/AF4-APHRS-2026\|APHRS 2026 Part IV]] (Class/LOE) | Key Asia-Pacific / Guideline Distinction |
+|---|---|---|
+| Hypertension target | I/A (incidence), I/B (established AF); SBP 120–129 / DBP 70–79 mmHg | Relaxed target <140 mmHg if frail or ≥85 years, citing SPRINT dementia signal (HR 2.22; 95% CI 1.03–4.80) |
+| Obesity & GLP-1 RAs | >10% weight loss (I/A); bariatric surgery (IIb/B); GLP-1 RAs (IIb/B) | Adiposity risk accrues at lower BMI in Asian adults (positive GLP-1 RA ablation cohort at BMI >24 kg/m²) |
+| Diet & diabetes drugs | Mediterranean diet in Chinese cohort (IIa/B); SGLT2i for T2D AF/ablation (IIa/B); semaglutide (IIb/B) | Mediterranean diet evidence noted as Chinese-specific; high-sodium trends rising in Asia-Pacific |
+| Psychological health | Screen newly diagnosed AF with PHQ-2/GAD-2 (IIa/B); CBT or yoga (IIa/B) | Formalizes routine mental-health screening and yoga alongside CBT within integrated AF clinics |
+| Sleep-disordered breathing | Screen for SDB (IIb/B) | Notes CPAP trials have not clearly reduced AF recurrence, symptoms, or prognosis |
+| Polypharmacy & equity | Regular medication review (IIa/C); uninterrupted OAC access (I/C); telemedicine hub-and-spoke (IIa/B, [[sources/AF1-APHRS-2026\|APHRS 2026 Part I]]) | 30%–50% of older Asian AF patients take ≥5 drugs; rural China ABC adherence is 5%–10% and KERALA-AF mortality is 16.5% vs. 2.7% in APHRS-AF |
 
 ### [A] Avoid Stroke and Thromboembolism
 - Uses the **CHA2DS2-VA score** (sex category removed from CHA2DS2-VASc): OAC recommended if score ≥2; should be considered if score = 1 ([[sources/AF-ESC-2024]])
@@ -56,6 +66,8 @@ AF-CARE is the structured management framework introduced in the 2024 ESC Guidel
 - Whether anticoagulation can be safely stopped after successful catheter ablation is unresolved; current evidence does not support discontinuation based on rhythm outcome alone ([[sources/AF-ESC-2024]])
 - The definition of 30 seconds for clinical AF on ambulatory monitoring lacks validation against clinical outcomes ([[sources/AF-ESC-2024]])
 - **Arrhythmic efficacy versus unproven hard cardiovascular outcomes and single-domain gaps in [C]:** In the 2026 EHRA RCT meta-analysis, pooled secondary-prevention data showed no statistically significant reduction in stroke/TIA (HR 0.92, 95% CI 0.70–1.22; 4 RCTs) or AF-related hospitalization (RR 0.79, 95% CI 0.52–1.20; 5 comparisons), CPAP RCTs remained neutral across all strata (HR 1.00–1.46) despite Class IIb guideline endorsement, zero smoking-cessation RCTs met inclusion criteria, and non-ablation secondary trials showed funnel-plot asymmetry (Egger's P = 0.025) ([[sources/AF-Lifestyle-EHRA-Europace-2026]], rating: high)
+- **Framework naming, risk scores, and AHRE cutoffs (APHRS 2026 vs. ESC 2024):** APHRS retains the ABC acronym ([[sources/AF1-APHRS-2026|APHRS 2026 Part I]]) rather than AF-CARE, applies **CHA2DS2-VA** for targeted screening (≥65 y with risk factors/OSA, Class I/A) but retains **CHA2DS2-VASc** in several Part IV recommendations (e.g., device-detected AF ≥4 or vascular disease, Class IIa/B), and explicitly recommends against OAC for AHRE <5 min (Class III/B-NR), whereas [[sources/AF-ESC-2024|ESC 2024 AF]] omits duration cutoffs ([[sources/AF4-APHRS-2026|APHRS 2026 Part IV]]).
+- **VKA-to-DOAC switching in frail older adults:** FRAIL-AF and an Asian nationwide cohort found increased bleeding (and thromboembolism/mortality in the Asian cohort) when switching frail patients stably maintained on VKA to DOACs, contrasting with reduced major bleeding and thromboembolism in COMBINE-AF ([[sources/AF4-APHRS-2026|APHRS 2026 Part IV]]).
 
 ## Connections
 - Related to [[entities/Atrial-Fibrillation]]
@@ -66,6 +78,8 @@ AF-CARE is the structured management framework introduced in the 2024 ESC Guidel
 - Related to [[concepts/NOAC-Perioperative]] — procedural management of anticoagulated AF patients
 
 ## Sources
+- [[sources/AF1-APHRS-2026]]
+- [[sources/AF4-APHRS-2026]]
 - [[sources/AF-ESC-2024]]
 - [[sources/AF-Lifestyle-EHRA-Europace-2026]]
 - [[sources/noac-ehra-2018]]
