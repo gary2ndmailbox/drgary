@@ -15,34 +15,19 @@ Atrial fibrillation (AF) is the most prevalent sustained cardiac arrhythmia, cha
 
 ## Guideline Recommendations Summary
 
-| Domain | Recommendation | Class / LOE | Guideline |
+| Domain | Major Clinical Stance | Consensus Grade | Key Differences ([[sources/AF-ESC-2024\|ESC 2024]] · [[sources/AF-AHA-2023\|AHA 2023]] · [[sources/AF1-APHRS-2026\|APHRS 2026]]) |
 |---|---|---|---|
-| **Framework / staging** | AF-CARE (Comorbidity first, Avoid stroke, Reduce symptoms, Evaluation) | Core framework | [[sources/AF-ESC-2024\|ESC 2024 AF]] |
-| **Framework / staging** | 4-stage classification (Stage 1 At risk to Stage 4 Permanent) | Core framework | [[sources/AF-AHA-2023\|AHA 2023 AF]] |
-| **Framework / staging** | Integrated ABC pathway (Avoid stroke, Better symptom management, Comorbidities) | I/A | [[sources/AF1-APHRS-2026\|APHRS 2026 Part I]] |
-| **Screening** | Population ECG-based screening if ≥75 y, or ≥65 y with CHA2DS2-VA risk factors (physician review required; I/B for diagnosis) | IIa/B | [[sources/AF-ESC-2024\|ESC 2024 AF]] |
-| **Screening** | Targeted screening if ≥75 y, or ≥65 y with CHA2DS2-VA risk factors or OSA; validated wearable screening IIa/B; AI-wearable integration IIa/C | I/A | [[sources/AF1-APHRS-2026\|APHRS 2026 Part I]] |
-| **Stroke score & OAC** | CHA2DS2-VA (sex removed): OAC at ≥2 (I/C), consider at =1 (IIa/C); HCM/cardiac amyloidosis regardless of score (I/B) | I/C, IIa/C | [[sources/AF-ESC-2024\|ESC 2024 AF]] |
-| **Stroke score & OAC** | CHA2DS2-VASc (sex retained): OAC if ≥2%/y risk (I/A; ≥2 men I/A, ≥3 women I/B-NR), reasonable at 1–2%/y (IIa/A; =1 men IIa/B-NR); HCM treated as score 3 | I/A, IIa/B-NR | [[sources/AF-AHA-2023\|AHA 2023 AF]] |
-| **Stroke score & OAC** | CHA2DS2-VASc (I/A): OAC at ≥2 men / ≥3 women (I/A); single non-sex RF (IIa/B) guided by age 35 (HF), 50 (HTN/DM), 55 (vascular); HAS-BLED (I/A) | I/A, IIa/B | [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]] |
-| **SCAF / AHREs** | DOAC may be considered at high stroke risk and low bleeding risk (no duration cutoff) | IIb/B | [[sources/AF-ESC-2024\|ESC 2024 AF]] |
-| **SCAF / AHREs** | ≥24 h + score ≥2 (IIa/B-NR); 5 min–24 h + score ≥3 (IIb/B-NR); <5 min no OAC (III) | IIa–III | [[sources/AF-AHA-2023\|AHA 2023 AF]] |
-| **SCAF / AHREs** | 4S-DDAF approach (IIa/C): OAC for >24 h, symptoms, prior stroke, or CHA2DS2-VASc ≥4 / vascular disease (IIa/B); <5 min no OAC (III/B-NR) | IIa/B–C, III/B-NR | [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]], [[sources/AF4-APHRS-2026\|Part IV]] |
-| **DOACs, renal, ESRD** | DOAC over VKA except mechanical valve or moderate-to-severe MS (I/A); anti-underdosing (III/B); keep stable VKA if ≥75 y with polypharmacy (IIb/B) | I/A, III/B | [[sources/AF-ESC-2024\|ESC 2024 AF]] |
-| **DOACs, renal, ESRD** | DOAC over VKA (I/A); ESRD/dialysis shared decision-making | I/A | [[sources/AF-AHA-2023\|AHA 2023 AF]] |
-| **DOACs, renal, ESRD** | DOAC over VKA (I/A); Cockcroft-Gault CrCl dosing (I/A); anti-underdosing (III/B); edoxaban 15 mg if ≥80 y unsuitable for standard OAC (IIa/B); VKA in ESRD **III/B**, reduced-dose DOAC IIa/B | I/A, IIa/B, III/B | [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]] |
-| **Rate control** | Beta-blocker or non-DHP CCB (LVEF >40%; I/B); target resting HR <110 bpm; beta-blocker/digoxin only if LVEF ≤40% | I/B | [[sources/AF-ESC-2024\|ESC 2024 AF]] |
-| **Rate control** | Lenient resting HR <100–110 bpm without HF (IIa/B-R); acute beta-blocker/non-DHP CCB (I/B-R); avoid CCBs if LVEF <40% | I/B-R, IIa/B-R | [[sources/AF-AHA-2023\|AHA 2023 AF]] |
-| **Rate control** | Beta-blocker first-line (I/B), resting HR <110 bpm (IIa/B); IV landiolol highlighted for acute/low-LVEF instability (IIb/B) and POAF prophylaxis (IIa/B) | I/B, IIa/B | [[sources/AF3-APHRS-2026\|APHRS 2026 Part III]] |
-| **Early rhythm control** | Within 12 mo of diagnosis in selected patients to reduce CV events; HFrEF SGLT2i (I/A) | IIa/B | [[sources/AF-ESC-2024\|ESC 2024 AF]], [[sources/AF-AHA-2023\|AHA 2023 AF]] |
-| **Early rhythm control** | Within 12 mo of diagnosis for AF burden/CV outcomes/progression (IIa/B; IIb/B regardless of AF type) | IIa/B, IIb/B | [[sources/AF3-APHRS-2026\|APHRS 2026 Part III]] |
-| **Catheter ablation** | Paroxysmal first-line (I/A); persistent post-AAD (I/B), first-line persistent (IIb/B); HFrEF tachycardiomyopathy (I) / selected HFrEF (IIa) | I/A, I/B, IIb/B | [[sources/AF-ESC-2024\|ESC 2024 AF]] |
-| **Catheter ablation** | Younger/low-comorbidity first-line (I/A); broader paroxysmal/persistent first-line (IIa/B-R); HFrEF on GDMT (I/A) | I/A, IIa/B-R | [[sources/AF-AHA-2023\|AHA 2023 AF]] |
-| **Catheter ablation** | Paroxysmal first-line (I/A); AAD-refractory paroxysmal/persistent (I/A); persistent first-line (**IIa/B**); MRI LGE-guided (III/A) | I/A, IIa/B, III/A | [[sources/AF3-APHRS-2026\|APHRS 2026 Part III]] |
-| **Post-ablation OAC** | Minimum ≥2 mo (ESC) or ≥3 mo (AHA); continue indefinitely by stroke risk regardless of rhythm outcome | I | [[sources/AF-ESC-2024\|ESC 2024 AF]], [[sources/AF-AHA-2023\|AHA 2023 AF]] |
-| **Post-ablation OAC** | Minimum ≥2 mo (I/B); stop may be considered if low-to-intermediate risk (CHA2DS2-VASc 0–2) and ≥1 y arrhythmia-free under surveillance (**IIb/A**) | I/B, IIb/A | [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]], [[sources/AF3-APHRS-2026\|Part III]] |
-| **Surgical LAAO** | Concomitant surgical LAAO during cardiac surgery as adjunct to OAC (ESC I/B; AHA I/A; APHRS I/B at CHA2DS2-VASc ≥2) | I/A–B | All three guidelines |
-| **LRFM** | Weight loss ≥10% (ESC I/B; AHA I/B-R; APHRS I/A); aerobic exercise (ESC 150–300 min/wk I/B; AHA/APHRS ≤210 min/wk I/A); alcohol ≤3 drinks/wk (I/B) | I/A–B | All three guidelines |
+| **Care framework** | Treat comorbidities first, prevent stroke, control symptoms, reassess dynamically | Core / **I/A** | ESC: AF-CARE · AHA: Stages 1–4 · APHRS: ABC (I/A) + urban-rural equity |
+| **Risk factors & lifestyle** | Target ≥10% weight loss, regular aerobic exercise, BP control, alcohol ≤3 drinks/wk | **I/A–B** | Broad consensus; OSA CPAP is AHA I vs ESC/APHRS IIb/B ([[sources/AF4-APHRS-2026\|APHRS Part IV]]) |
+| **Screening & diagnosis** | Confirm AF on ≥30 s ECG; target age ≥75 y or ≥65 y with risk factors | **I/A–IIa/B** | APHRS upgrades targeted screening to **I/A** (ESC IIa/B), wearables IIa/B, AI-wearables IIa/C |
+| **Stroke risk & OAC start** | Base OAC on stroke score (never AF type); anticoagulate HCM/amyloidosis regardless | **I/A–C** | ESC drops sex (**CHA2DS2-VA**) · AHA & APHRS keep **CHA2DS2-VASc** · APHRS sets age 35/50/55 y cutoffs at score 1 ([[sources/AF2-APHRS-2026\|APHRS Part II]]) |
+| **DOAC choice & renal/ESRD** | Prefer label-dosed DOAC over VKA (except mechanical valve / mod–sev MS); avoid underdosing | **I/A** (**III/B** underdose) | APHRS bans VKA in ESRD (**III/B**) & supports edoxaban 15 mg if ≥80 y frail (IIa/B) · ESC allows stable VKA if ≥75 y + polypharmacy (IIb/B) |
+| **Subclinical AF (AHREs)** | Individualize OAC for higher-risk or longer episodes; skip <5 min | **IIa–IIb** | ESC: single IIb/B (no duration cutoff) · AHA: ≥24 h (IIa) / 5 min–24 h (IIb) · APHRS: 4S-DDAF (IIa/B–C) |
+| **Rate control** | Beta-blocker or non-DHP CCB (LVEF >40%) to lenient resting HR <110 bpm | **I/B–IIa/B** | Broad consensus (avoid CCBs if LVEF ≤40%) · APHRS highlights IV landiolol for acute/POAF ([[sources/AF3-APHRS-2026\|APHRS Part III]]) |
+| **Early rhythm control** | Consider rhythm control within 12 mo of diagnosis in elevated-risk patients | **IIa/B** | Broad consensus ([[sources/EAST-AFNET4-NEJM-2020\|EAST-AFNET 4]]) · APHRS adds IIb/B regardless of AF type |
+| **Catheter ablation** | First-line for symptomatic paroxysmal AF and selected HFrEF / tachycardiomyopathy | **I/A** | Persistent first-line: AHA IIa/B-R & APHRS **IIa/B** ([[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026\|AVANT GUARD]]) vs ESC IIb/B · APHRS MRI-LGE **III/A** |
+| **Post-ablation OAC** | Continue OAC ≥2–3 mo; long-term guided by stroke risk | **I** | ESC (≥2 mo) & AHA (≥3 mo): indefinite by score · APHRS (≥2 mo, I/B): **IIb/A stop** if score 0–2 & ≥1 y AF-free under surveillance |
+| **LAAO (surgical & device)** | Concomitant surgical LAAO as OAC adjunct; device LAAO when OAC infeasible | **I/A–B** (surg) · **IIa–IIb** (device) | Percutaneous: AHA IIa/B-NR vs ESC IIb/C & APHRS IIb/B (SDM I/A) |
 
 ## Detailed Discussion
 
@@ -89,14 +74,14 @@ Global and Asia-Pacific epidemiological metrics demonstrate rising prevalence dr
   - *Mediation and hard endpoints:* BMI fell homogeneously (EMD −0.76 kg/m²; I²=0%) and weight fell across 9 trials (EMD −4.26 kg; I²=92%), while SBP changes could not be pooled (I²=98.5%). No smoking-cessation RCTs were eligible; secondary-prevention stroke/TIA (HR 0.92, 0.70–1.22) and AF hospitalization (RR 0.79, 0.52–1.20) were not significantly reduced.
 - **APHRS 2026 Part IV regional alignment:** Highlights lower Asian BMI risk thresholds (including T2D ablation benefit at BMI >24 kg/m²), Chinese Mediterranean-diet evidence (IIa/B), aerobic exercise up to 210 min/week (I/A), tobacco cessation with pharmacotherapy (I/B), BP target 120–129/70–79 mmHg with caution after SPRINT post hoc dementia signal in established AF (HR 2.22, 1.03–4.80), SGLT2i in T2D/post-ablation (IIa/B), semaglutide option (IIb/B), and routine PHQ-2/GAD-2 psychological screening (IIa/B) given 15%–25% depression/anxiety prevalence ([[sources/AF4-APHRS-2026|APHRS 2026 Part IV]]). Note that symptom-based OSA screening is unreliable because most AF patients lack daytime sleepiness, supporting sleep study evaluation before rhythm control. See [[entities/Obesity]], [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]], [[concepts/OSA-Arrhythmogenic-Substrate]], [[entities/Obstructive-Sleep-Apnea]], [[entities/MASLD]], [[entities/Hypertension]], and [[concepts/Drug-Induced-Arrhythmia]].
 
-### Tri-Guideline Comparison (ESC 2024 vs AHA/ACC/HRS 2023 vs APHRS 2026)
+### Tri-Guideline Comparison (Granular Reference)
+
+Granular dosing, timing, and regional distinctions complementing the summary table above:
 
 | Domain | [[sources/AF-ESC-2024\|ESC 2024 AF]] | [[sources/AF-AHA-2023\|AHA/ACC/HRS 2023 AF]] | [[sources/AF1-APHRS-2026\|APHRS 2026 AF]] (Parts I–IV) |
 |---|---|---|---|
-| **Care framework** | AF-CARE (comorbidity pillar first) | 4-stage classification (Stages 1–4) | ABC pathway (I/A) + urban-rural equity |
-| **Stroke risk score** | CHA2DS2-VA (sex removed, LOE C) | CHA2DS2-VASc (sex retained) | CHA2DS2-VASc (I/A; sex as risk modifier; Part I notes CHA2DS2-VA for screening) |
 | **Single non-sex RF / age thresholds** | Score = 1: consider OAC (IIa/C) | Score = 1 (men) / 1–2%/y risk: reasonable (IIa/B-NR) | Score 1 men / 2 women (IIa/B): age ≥35 (HF), ≥50 (HTN/DM), ≥55 (vascular) |
-| **Bleeding score & renal dosing** | Modifiable factors emphasized (I/B); label dosing; anti-underdosing III/B | Modifiable factors; Cockcroft-Gault (CG) dosing | HAS-BLED (I/A, reassess IIa/B); explicit **CG CrCl I/A**; J-ROCKET AF rivaroxaban IIb/B |
+| **Bleeding score & renal dosing** | Modifiable factors (I/B); label dosing; anti-underdosing III/B | Modifiable factors; Cockcroft-Gault (CG) dosing | HAS-BLED (I/A, reassess IIa/B); explicit **CG CrCl I/A**; J-ROCKET AF rivaroxaban IIb/B |
 | **ESRD / dialysis** | No Class III VKA ban comparable to APHRS | Shared decision-making | **VKA Class III/B**; reduced-dose DOAC (IIa/B); LAAO (IIb/B) |
 | **SCAF / AHREs** | Single IIb/B at high stroke risk, no duration cutoff | ≥24 h + score ≥2 (IIa); 5 min–24 h + score ≥3 (IIb); <5 min (III) | **4S-DDAF** (IIa/C): >24 h, symptoms, prior stroke, or CHA2DS2-VASc ≥4 / vascular (IIa/B); <5 min (III/B-NR) |
 | **Cardioversion window** | ≥3 wk OAC or TEE if AF >24 h (I/B; III/C without); 48-h wait-and-see (IIa/B) | 48-h threshold in acute cardioversion framework | ≥3 wk OAC or TEE/contrast CT if AF >24 h or unknown (I/B); ≥4 wk post-CV (I/B) |

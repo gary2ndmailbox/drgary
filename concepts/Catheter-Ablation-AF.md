@@ -19,18 +19,18 @@ Catheter ablation for atrial fibrillation (AF), centered on electrical pulmonary
 
 ## Guideline Recommendations Summary
 
-| Scenario | [[sources/AF-ESC-2024\|ESC 2024 AF]] | [[sources/AF-AHA-2023\|AHA/ACC/HRS 2023 AF]] | [[sources/AF3-APHRS-2026\|APHRS 2026 Part III]] |
-| --- | --- | --- | --- |
-| Paroxysmal AF, first-line | **I/A** (shared decision; upgraded from IIa/B in 2020) | **I/A** in younger patients with few comorbidities; **IIa/B-R** broader population | **I/A** for symptomatic paroxysmal AF |
-| Paroxysmal AF, failed AAD | Covered by first-line **I/A** | **I/A** when AADs ineffective, contraindicated, not tolerated, or not preferred | **I/A** (paroxysmal or persistent AF resistant or intolerant to AAD) |
-| Persistent AF | **I/B** after failed AAD; **IIb/B** initial strategy | **IIa/B-R** first-line; **I/A** after failed/intolerant AAD | **IIa/B** first-line (cites [[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026\|AVANT GUARD]]); **I/A** after failed AAD |
-| HFrEF / tachycardiomyopathy | **I/B** if tachycardiomyopathy highly probable; **IIa** in selected HFrEF | **I/A** with optimized GDMT and reasonable expectation of benefit | No standalone ablation-table row; rhythm control **I/A** in AF-associated cardiomyopathy or HFrEF (prose cites [[sources/CA-AF-NEJM-2018\|CASTLE-AF]], [[sources/CA-HF-CASTLEHTx-NEJM-2023\|CASTLE-HTx]], CABANA) |
-| HFpEF | Not separately specified in ablation table | **IIa/B-NR** for symptoms and quality of life | No standalone ablation-table row; rhythm control **IIa/C** in HFpEF |
-| Repeat (redo) ablation | **IIa/B** if recurrence after initial symptom improvement or failed PVI | **I/B-NR** (repeat ablation or AAD therapy for symptomatic recurrence) | **I/B** (repeat ablation or AAD therapy for symptomatic recurrence) |
-| AF-related bradycardia / sinus pause | **IIa/C** to avoid pacemaker implantation | Not assigned a standalone ablation COR | **IIa/C** to improve symptoms and avoid pacemaker implantation |
-| PVI & adjunctive lesion sets | No strong endorsement beyond PVI | PVI **I/A**; additional targets beyond PVI (PWI, LVA, CFAE, rotors) **IIb/B-R** | PVI **I/A**; focal non-PV trigger **I/B**; block for linear lesions **I/B**; VOM ethanol, LVA, and PWI all **IIb/A**; non-PV trigger mapping **IIb/B**; MRI-LGE-guided **III/A** |
-| Periprocedural & post-ablation OAC | Pre-ablation ≥3 wk if elevated risk (**I/C**); uninterrupted OAC (**I/A**); ≥2 mo post-ablation (**I/C**); indefinite by CHA2DS2-VA | Uninterrupted warfarin (**I/B-NR**); continuous or minimally interrupted DOAC (**I/A**); ≥3 mo post-ablation (**I/B-NR**); indefinite by CHA2DS2-VASc ≥2 (**I/B-NR**) | Pre-ablation ≥3 wk if elevated risk (**I/C**); imaging (TEE/ICE/CT) despite OAC (**IIa/B**); uninterrupted/minimally interrupted OAC (**I/A**); ≥2 mo post-ablation (**I/B**); **IIb/A** cessation if low-to-intermediate risk and arrhythmia-free ≥1 yr |
-| Ultrasound-guided venous access | Not assigned a standalone COR | Not assigned a standalone COR | **IIa/A** to reduce vascular complications and arterial punctures |
+| Domain | Major Clinical Stance | Consensus Grade | Key Differences ([[sources/AF-ESC-2024\|ESC 2024]] · [[sources/AF-AHA-2023\|AHA 2023]] · [[sources/AF3-APHRS-2026\|APHRS 2026]]) |
+|---|---|---|---|
+| **Paroxysmal AF, first-line** | Offer catheter ablation as first-line rhythm control after shared decision-making | **I/A** | ESC & APHRS broad **I/A** · AHA **I/A** in younger/low-comorbidity patients (**IIa/B-R** broader) |
+| **Drug-refractory AF** | Perform ablation when AADs fail, are not tolerated, or are contraindicated | **I/A–B** | Paroxysmal **I/A** across all three · persistent **I/A** (AHA, APHRS) vs **I/B** (ESC) |
+| **Persistent AF, first-line** | Consider first-line ablation in selected symptomatic persistent AF | **IIa/B** | AHA (**IIa/B-R**) & APHRS (**IIa/B**, [[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026\|AVANT GUARD]]) stronger than ESC (**IIb/B**) |
+| **HFrEF & tachycardiomyopathy** | Ablate in probable tachycardiomyopathy and selected HFrEF on GDMT | **I/A–B** | AHA broad **I/A** · ESC **I/B** tachycardiomyopathy & **IIa** selected HFrEF · APHRS rhythm control **I/A** (prose cites [[sources/CA-AF-NEJM-2018\|CASTLE-AF]], [[sources/CA-HF-CASTLEHTx-NEJM-2023\|CASTLE-HTx]]) |
+| **HFpEF** | Consider ablation to improve symptoms and quality of life | **IIa** | AHA **IIa/B-NR** · APHRS rhythm control **IIa/C** · not separately graded in ESC ablation table |
+| **Repeat (redo) ablation** | Offer redo ablation (or AAD) for symptomatic recurrence | **I/B–IIa/B** | AHA (**I/B-NR**) & APHRS (**I/B**) stronger than ESC (**IIa/B**) |
+| **AF-related bradycardia / pauses** | Consider ablation to relieve symptoms and avoid pacemaker implantation | **IIa/C** | Endorsed in ESC (**IIa/C**) & APHRS (**IIa/C**) · no standalone AHA COR |
+| **PVI & adjunctive lesion sets** | Complete PVI is mandatory; adjunctive substrate ablation remains selective; avoid MRI-LGE-guided ablation | **I/A** (PVI) · **IIb** (adjunct) | APHRS details focal non-PV/linear block **I/B**, VOM/LVA/PWI **IIb/A**, non-PV mapping **IIb/B**, MRI-LGE **III/A** · AHA adjuncts **IIb/B-R** |
+| **Periprocedural & post-ablation OAC** | Perform on uninterrupted/minimally interrupted OAC; continue ≥2–3 mo, then by stroke risk | **I/A** | Minimum post-OAC: ESC/APHRS **≥2 mo** vs AHA **≥3 mo** · APHRS adds pre-imaging **IIa/B** & **IIb/A stop** if low-to-intermediate risk & ≥1 y AF-free |
+| **Ultrasound-guided venous access** | Use vascular ultrasound to cut groin complications and arterial punctures | **IIa/A** | Explicitly graded **IIa/A** in APHRS · not separately graded in ESC/AHA |
 
 *(All three guidelines also note short-term AAD therapy post-ablation can reduce early recurrences and hospitalizations; AHA 2023 and APHRS 2026 Part III both assign Class IIa/A. End-stage HFrEF transplant/LVAD candidates from [[sources/CA-HF-CASTLEHTx-NEJM-2023|CASTLE-HTx]] are discussed in narrative text rather than standalone ablation-table rows.)*
 

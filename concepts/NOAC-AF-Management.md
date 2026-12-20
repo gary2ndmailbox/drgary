@@ -15,19 +15,19 @@ Non-vitamin K antagonist oral anticoagulants (NOACs, also called direct oral ant
 
 ## Guideline Recommendations Summary
 
-| Domain | Recommendation | Class / LOE | Guideline |
+| Domain | Major Clinical Stance | Consensus Grade | Key Differences ([[sources/2021-European-Heart-Europace-2021\|EHRA 2021]] · [[sources/AF-ESC-2024\|ESC 2024]] · [[sources/AF-AHA-2023\|AHA 2023]] · [[sources/AF2-APHRS-2026\|APHRS 2026]]) |
 |---|---|---|---|
-| DOAC vs VKA | Prefer DOACs over VKAs in eligible AF patients (50% lower intracranial hemorrhage risk); contraindicated in mechanical valves and moderate-to-severe mitral stenosis | I / A | [[sources/AF-ESC-2024\|ESC 2024 AF]]; [[sources/AF-AHA-2023\|AHA 2023 AF]]; [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]] |
-| Renal dosing & underdosing | Calculate CrCl via Cockcroft-Gault (I/A); avoid routine off-label dose reduction outside validated criteria | III / B (anti-underdosing) | [[sources/AF-ESC-2024\|ESC 2024 AF]]; [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]] |
-| CKD stage 4 (eGFR/CrCl 15–29) | Prefer FXa inhibitor over dabigatran or VKA; traditional stroke/bleeding scores unreliable below eGFR 30 (III/B and III/C) | IIa / B1 | [[sources/CVD-CKD-ESC-2026\|ESC 2026 CVD-CKD]] |
-| ESRD / dialysis (eGFR <15) | Individualized decision (ESC IIa/C; low-dose FXa or apixaban IIb/C); APHRS prohibits VKA in ESRD and favors reduced-dose DOAC (apixaban 2.5 mg BID or rivaroxaban 10 mg QD; IIa/B) or LAAO (IIb/B) | III / B (VKA ban); IIa / B | [[sources/CVD-CKD-ESC-2026\|ESC 2026 CVD-CKD]]; [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]] |
-| Elderly / frail patients | Edoxaban 15 mg QD for very elderly (≥80 yr) unsuitable for standard OAC ([[sources/Low-Dose-Edoxaban-NEJM-2020\|ELDERCARE-AF]]); maintain stable VKA if ≥75 yr with polypharmacy considered in ESC (IIb/B) | IIa / B | [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]]; [[sources/AF-ESC-2024\|ESC 2024 AF]] |
-| Cardioversion | DOACs preferred over VKAs (I/A); ≥3 wk therapeutic OAC or TEE pre-cardioversion (I/B); avoid early cardioversion if AF >24 h without OAC/TEE (III/C); continue ≥4 wk post-procedure | I / A–B | [[sources/AF-ESC-2024\|ESC 2024 AF]]; [[sources/2021-European-Heart-Europace-2021\|EHRA 2021 NOAC Guide]] |
-| Post-stroke DOAC initiation | Early DOAC ≤4 d for minor-to-moderate ischemic stroke (NIHSS ≤15) without significant hemorrhagic transformation; avoid heparin bridging (COR 3) | I / A (APHRS); IIa ([[sources/ais-aha-2026\|AHA 2026 AIS]]) | [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]]; [[sources/ais-aha-2026\|AHA 2026 AIS]] |
-| Post-ablation long-term OAC | Continue ≥2–3 mo post-ablation, then by stroke risk score (ESC/AHA); APHRS adds cessation option at CHA2DS2-VASc 0–2 with continuous rhythm surveillance | I / C (continue) vs IIb / A (stop) | [[sources/AF-ESC-2024\|ESC 2024 AF]]; [[sources/AF-AHA-2023\|AHA 2023 AF]]; [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]] |
-| ACS / PCI timelines | Triple therapy (DOAC + aspirin + clopidogrel) ≤1 wk (up to 30 d if high stent-thrombosis risk), then dual therapy to 6 mo (CCS) or 12 mo (ACS), then DOAC monotherapy | I / A | [[sources/AF-ESC-2024\|ESC 2024 AF]]; [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]] |
-| Bleeding reversal | Specific antidotes for life-threatening bleeding (idarucizumab for dabigatran; andexanet alfa for FXa inhibitors); 4F-PCC if unavailable; withhold antidotes in minor bleeding | I / B (APHRS); IIa / A–B | [[sources/AF-ESC-2024\|ESC 2024 AF]]; [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]] |
-| Routine plasma assays | Routine DOAC concentration measurement and level-guided dose adjustment are not recommended | III / A | [[sources/AF2-APHRS-2026\|APHRS 2026 Part II]] |
+| **DOAC vs VKA** | Prefer DOACs over VKAs (~50% lower ICH); contraindicated in mechanical valves or mod–sev MS | **I/A** | Broad consensus across all four guides |
+| **Renal dosing & underdosing** | Dose by Cockcroft-Gault CrCl; never reduce dose outside validated criteria | **I/A** (**III/B** underdose) | Broad consensus; APHRS explicitly grades Cockcroft-Gault **I/A** and routine underdosing **III/B** |
+| **CKD stage 4 (CrCl 15–29)** | Prefer FXa inhibitor over dabigatran or VKA; stroke/bleeding scores unreliable <30 | **IIa/B1** | [[sources/CVD-CKD-ESC-2026\|ESC 2026 CVD-CKD]] grades scores <30 **III/B–C**; dabigatran contraindicated <30 (EU) |
+| **ESRD / dialysis (eGFR <15)** | Avoid routine VKA; individualize reduced-dose FXa inhibitor or LAAO | **IIa–IIb** (**III/B** VKA) | APHRS bans VKA (**III/B**), favors apixaban 2.5 mg BID / rivaroxaban 10 mg QD (**IIa/B**) · ESC individualizes (**IIa/C**; low-dose FXa **IIb/C**) |
+| **Very elderly & frail** | Use label-dosed DOAC; consider edoxaban 15 mg if ≥80 y and unsuitable for standard OAC | **IIa/B** | APHRS endorses edoxaban 15 mg ([[sources/Low-Dose-Edoxaban-NEJM-2020\|ELDERCARE-AF]], **IIa/B**) · ESC allows keeping stable VKA if ≥75 y + polypharmacy (**IIb/B**) |
+| **Cardioversion** | Prefer DOAC; give ≥3 wk OAC or TEE if AF >24–48 h, then ≥4 wk post-procedure | **I/A–B** | ESC & APHRS use >24 h cutoff (no early CV without OAC/TEE **III/C**) · AHA uses 48 h |
+| **Post-stroke DOAC start** | Start DOAC early (≤4 d) in minor–moderate AIS without significant HT; never bridge with heparin | **I/A–IIa** (**COR 3** bridge) | APHRS upgrades ≤4 d (NIHSS ≤15) to **I/A** · [[sources/ais-aha-2026\|AHA 2026 AIS]] assigns **IIa** |
+| **Post-ablation OAC** | Continue OAC ≥2–3 mo; long-term guided by stroke risk | **I** | ESC (≥2 mo) & AHA (≥3 mo): indefinite by score · APHRS (≥2 mo): **IIb/A stop** if score 0–2 & ≥1 y AF-free under surveillance |
+| **ACS / PCI timelines** | Keep triple therapy ≤1 wk (≤30 d high stent-thrombosis risk), then DOAC + P2Y12 to 6–12 mo, then DOAC alone | **I/A** | Broad consensus (ESC & APHRS **I/A**) · AHA grades chronic OAC mono >1 yr **IIb** |
+| **Bleeding reversal** | Give idarucizumab (dabigatran) or andexanet alfa (FXa) for life-threatening bleeding; 4F-PCC if unavailable | **I/B–IIa** | APHRS **I/B**, ESC **IIa/A–B**; withhold reversal agents in minor bleeding |
+| **Routine plasma assays** | Do not measure DOAC levels routinely or titrate doses by plasma level | **III/A** | Explicit **III/A** in APHRS; EHRA 2021 reserves assays for emergencies, extremes of weight, or complex DDIs |
 
 ## Detailed Discussion
 
