@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Antithrombotic Strategy in AF with Stable Coronary Artery Disease"
 tags: [atrial-fibrillation, coronary-artery-disease, anticoagulation, antithrombotic-therapy, edoxaban]
-last_updated: 2026-10-29
+last_updated: 2026-12-20
 aliases: ["AF + CAD Anticoagulation", "AFIRE", "EPIC-CAD"]
 summary: "Patients with atrial fibrillation and concomitant stable coronary artery disease (stable CAD) present an antithrombotic dilemma: AF mandates oral anticoagulation to prevent stroke/systemic embolism, while..."
 ---
@@ -29,7 +29,20 @@ Early RCTs establishing that dual therapy (OAC + P2Y12 without aspirin) reduces 
 
 ### Prior Evidence — OAC-ALONE and AFIRE Trials
 - **OAC-ALONE (2019, warfarin + antiplatelet vs OAC alone):** Japanese RCT comparing warfarin monotherapy vs warfarin + single antiplatelet in AF patients >1 year after coronary stent implantation. Terminated prematurely with only 696 of planned 2000 patients; noninferiority of OAC alone was not demonstrated (HR for MACE 1.16; 95% CI 0.79–1.72); inconclusive. ([[sources/CCS-AHA-2023]], rating: very high)
-- **AFIRE (2019, rivaroxaban):** Rivaroxaban monotherapy vs rivaroxaban + antiplatelet in AF + stable CAD (>1 year post-PCI or confirmed anatomic CAD) — rivaroxaban monotherapy was **noninferior** for ischemic events (HR 0.59; 95% CI 0.39–0.89) and **superior** for MACE and bleeding; however predominantly low-risk patients enrolled; used non-standard rivaroxaban dose (15 mg or 10 mg once daily; Japan-specific approved dose, not global standard); terminated early for efficacy. Limits generalizability. ([[sources/CCS-AHA-2023]], rating: very high; [[sources/edoxaban-af-cad-nejm-2024]], rating: high)
+- **[[sources/Antithrombotic-Therapy-Atrial-NEJM-2019|AFIRE]] (2019, NEJM, rivaroxaban):** Multicenter, open-label Japanese RCT enrolling 2,236 patients (2,215 mITT; mean age 74.3 years; median CHADS2 2, CHA2DS2-VASc 4, HAS-BLED 2) with AF and stable CAD (>1 year post-PCI [70.6%] or post-CABG [11.4%], or angiographically confirmed ≥50% stenosis not requiring revascularization) randomized to rivaroxaban monotherapy (Japan-approved 15 mg or 10 mg daily based on CrCl) versus rivaroxaban plus physician-selected antiplatelet therapy (aspirin 70.2%, P2Y12 inhibitor 26.8%). Stopped early by the DSMB in July 2018 (median follow-up 24.1 months) because of increased all-cause mortality in the combination-therapy arm. Rivaroxaban monotherapy met noninferiority for the primary efficacy composite and achieved superiority for ISTH major bleeding ([[sources/Antithrombotic-Therapy-Atrial-NEJM-2019|AFIRE]], rating: very high):
+
+| Outcome (per patient-year) | Rivaroxaban Monotherapy | Combination Therapy | HR (95% CI) | P Value |
+|---|---|---|---|---|
+| Primary efficacy (stroke, SE, MI, UA w/ revasc, or death) | 4.14% (n=89) | 5.75% (n=121) | 0.72 (0.55-0.95) | <0.001 noninferiority (sup. P=0.02*) |
+| Primary safety (ISTH major bleeding) | 1.62% (n=35) | 2.76% (n=58) | 0.59 (0.39-0.89) | 0.01 superiority |
+| All-cause death | 1.85% (n=41) | 3.37% (n=73) | 0.55 (0.38-0.81) | NR |
+| CV death / non-CV death | 1.17% / 0.68% | 1.99% / 1.39% | 0.59 (0.36-0.96) / 0.49 (0.27-0.92) | NR |
+| Ischemic stroke / hemorrhagic stroke | 0.96% / 0.18% | 1.31% / 0.60% | 0.73 (0.42-1.29) / 0.30 (0.10-0.92) | NR |
+| Myocardial infarction | 0.59% (n=13) | 0.37% (n=8) | 1.60 (0.67-3.87) | NR |
+| Net adverse clinical events | 3.90% (n=84) | 6.28% (n=131) | 0.62 (0.47-0.82) | NR |
+| Any bleeding | 7.22% (n=146) | 12.72% (n=238) | 0.58 (0.47-0.71) | NR |
+
+*Non-prespecified superiority test after meeting noninferiority (margin HR 1.46) and safety superiority; secondary endpoints unadjusted for multiplicity (derived rate differences: primary efficacy -1.61 pp/pt-yr, major bleeding -1.14 pp/pt-yr, NACE -2.38 pp/pt-yr). Limitations include open-label design, early stopping, Japan-specific rivaroxaban dosing, and single-country cohort ([[sources/Antithrombotic-Therapy-Atrial-NEJM-2019|AFIRE]]; [[sources/CCS-AHA-2023]], rating: very high; [[sources/edoxaban-af-cad-nejm-2024]], rating: high).*
 
 ### EPIC-CAD Trial — Edoxaban Monotherapy (2024, NEJM)
 The most definitive RCT to date, using **standard-dose edoxaban** in a broader stable CAD population.
@@ -76,7 +89,7 @@ The first monotherapy trial restricted to patients with a **second- or third-gen
 - OAC alone is biologically plausible as sufficient therapy: OAC prevents cardioembolic stroke and reduces the thrombin-dependent component of coronary thrombosis; antiplatelet therapy targets ADP/thromboxane pathways, which are most relevant in the immediate post-stent period. Beyond 12 months, these additional pathways contribute less incrementally. ([[sources/CCS-AHA-2023]], rating: very high)
 
 ### Guideline Position After EPIC-CAD and ADAPT AF-DES
-- 2023 AHA/ACC CCD Guideline: After 1 year post-PCI in patients with AF, **DOAC monotherapy may be considered (COR 2b/C-LD)** — a weak recommendation based on AFIRE. ([[sources/CCS-AHA-2023]], rating: very high)
+- 2023 AHA/ACC CCD Guideline: After 1 year post-PCI in patients with AF, **DOAC monotherapy may be considered (COR 2b/C-LD)** — a weak recommendation based on [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019|AFIRE]]. ([[sources/CCS-AHA-2023]], rating: very high)
 - EPIC-CAD and ADAPT AF-DES together give randomised support in the two populations the guidelines describe — stable CAD whether revascularised or medically managed, and DES-treated patients beyond one year — with consistent bleeding-driven net benefit. Guideline revision to a higher class is now supported by two independent trials, though neither has been incorporated into a published guideline. ([[sources/edoxaban-af-cad-nejm-2024]]; [[sources/adapt-af-des-nejm-2026]])
 - **Neither trial supports stopping anticoagulation** in favour of antiplatelet therapy, and neither tested dropping the antiplatelet earlier than 6–12 months.
 
@@ -92,7 +105,7 @@ The first monotherapy trial restricted to patients with a **second- or third-gen
 - **EPIC-CAD underpowered for ischemic events:** The trial was not designed to detect differences in MI, stroke, or CV death individually. HR 1.23 for ischemic events (95% CI 0.48–3.10) leaves open the possibility of a small but clinically meaningful excess ischemic risk with OAC monotherapy. All available trials lack statistical power to exclude this definitively. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high)
 - **East Asian–only population:** East Asians have a higher propensity for bleeding on antithrombotic therapy and a somewhat lower absolute ischemic event rate vs Western populations. The absolute magnitude of the bleeding reduction benefit from monotherapy may be smaller in Western cohorts. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high)
 - **Net clinical outcome endpoint bias:** NACE inherently favours the less potent antithrombotic when bleeding events are far more frequent than ischemic events. EPIC-CAD, AFIRE, and OAC-ALONE all used composite endpoints that include bleeding, which by design will reach statistical significance more easily than a pure ischemic endpoint. ([[sources/edoxaban-af-cad-nejm-2024]], rating: high)
-- **AFIRE non-standard dose:** AFIRE used rivaroxaban 10–15 mg vs the globally approved 20 mg/15 mg (renal) dose — the lower Japanese dose reduces bleeding but may also reduce ischemic protection. Direct comparability with EPIC-CAD (standard edoxaban) is limited. ([[sources/CCS-AHA-2023]], rating: very high)
+- **AFIRE non-standard dose, early stopping, and mortality signal:** [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019|AFIRE]] used Japan-approved rivaroxaban 10-15 mg daily (pharmacokinetic exposure modeled to approximate 20 mg in White patients) rather than the globally approved 20 mg/15 mg dose, limiting direct comparability with EPIC-CAD (standard edoxaban). The trial stopped early for increased all-cause mortality in the combination arm, with unanticipated reductions in noncardiovascular death (HR 0.49; 95% CI 0.27-0.92) that authors caution may reflect play of chance, while isolated MI was numerically higher with monotherapy (0.59% vs 0.37% per pt-yr; HR 1.60; 95% CI 0.67-3.87). ([[sources/Antithrombotic-Therapy-Atrial-NEJM-2019|AFIRE]], rating: very high; [[sources/CCS-AHA-2023]], rating: very high)
 - **Optimal antithrombotic timing — when to transition from dual to mono:** RCTs have tested the ≥6–12 months threshold (post-PCI or post-ACS). Whether transitioning earlier (e.g., at 3 months) is safe is untested. ([[sources/CCS-AHA-2023]], rating: very high)
 - **A second positive trial does not add ischaemic precision.** ADAPT AF-DES points the same way as EPIC-CAD, but stroke was numerically higher with monotherapy (5 versus 4 events) and the ischaemic composite CI spanned unity; the possibility of a small ischaemic cost is unresolved. ([[sources/adapt-af-des-nejm-2026]])
 - **Both trials are open-label, single-country (South Korean) and East Asian**, where bleeding risk on antithrombotic therapy is higher; the absolute benefit in Western cohorts may be smaller. ([[sources/adapt-af-des-nejm-2026]]; [[sources/edoxaban-af-cad-nejm-2024]])
@@ -107,6 +120,7 @@ The first monotherapy trial restricted to patients with a **second- or third-gen
 
 ## Sources
 - [[sources/noac-ehra-2018]]
+- [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019]]
 - [[sources/edoxaban-af-cad-nejm-2024]]
 - [[sources/adapt-af-des-nejm-2026]]
 - [[sources/CCS-AHA-2023]]

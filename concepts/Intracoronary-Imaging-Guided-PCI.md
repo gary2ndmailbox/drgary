@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Intracoronary Imaging-Guided PCI"
 tags: [ivus, oct, intracoronary-imaging, pci, coronary-artery-disease, complex-pci, left-main-pci]
-last_updated: 2026-11-16
+last_updated: 2026-12-20
 aliases: ["IVUS PCI", "OCT PCI"]
 summary: "Intracoronary imaging-guided PCI refers to the use of intravascular ultrasound (IVUS) or optical coherence tomography (OCT) during percutaneous coronary intervention to guide stent selection, sizing..."
 ---
@@ -39,10 +39,11 @@ Intracoronary imaging-guided PCI refers to the use of intravascular ultrasound (
 - **This is not a comparison of CCTA with angiography.** The comparator was IVUS, and the trial excluded left main disease, prior CABG, BMI ≥35, severe renal impairment and inadequate CT image quality.
 - The strategy and its limitations are on [[concepts/CCTA-Guided-PCI]].
 
-### Guideline Context (Pre-2026 Evidence)
-- **2024 ESC Chronic Coronary Syndromes Guidelines:** Class IA recommendation for intracoronary imaging (IVUS or OCT) for PCI of anatomically complex lesions including left main disease ([[sources/ACS-AHA-2025]], rating: very high)
-- **2025 ACC/AHA ACS Guidelines:** Class I/A for intracoronary imaging in left main or complex lesion PCI ([[sources/ACS-AHA-2025]], rating: very high)
-- Both guideline recommendations were established primarily on the basis of Asian RCT evidence and observational data; the 2026 European RCTs were not yet available at the time of guideline publication
+### Guideline Context (2024–2026)
+- **2024 ESC Chronic Coronary Syndromes Guidelines:** Class I/A recommendation for intracoronary imaging (IVUS or OCT) for PCI of anatomically complex lesions including left main disease ([[sources/2024-ESC-Guidelines-EHJ-2024|2024 ESC CCS]], rating: very high)
+- **2025 ACC/AHA ACS Guidelines:** Class I/A for intracoronary imaging in left main or complex lesion PCI ([[sources/ACS-AHA-2025|2025 ACC/AHA ACS]], rating: very high)
+- **2026 IMACE Hong Kong CCS Guideline (R11):** Conditional Recommendation FOR considering intracoronary imaging guidance (IVUS or OCT) to assist the decision for elective PCI when angiographic findings are inconclusive ([[sources/IMACE-CPG002-2026|IMACE 2026 HK]], rating: very high). Unlike the universal Class I/A mandates in ESC 2024 and ACC/AHA 2025 for complex and left main PCI, IMACE notes no substantial evidence supporting routine universal use and grades Table 4 all-cause mortality certainty of evidence as Very low for IVUS-guided and Moderate for OCT-guided revascularization (based on Giacoppo et al., *Circulation* 2024).
+- All three guidelines predate or do not incorporate the 2026 European RCTs ([[sources/ivus-chip-nejm-2026|IVUS-CHIP]] and [[sources/ivus-optimal-nejm-2026|IVUS-OPTIMAL]]).
 
 ### Possible Explanations for Neutral Western Results
 1. **Expertise and volume effect:** High-volume European centres with experienced operators have already internalised IVUS-derived principles (systematic lesion preparation, sizing algorithms, aggressive post-dilation) into their angiography-guided practice, narrowing the gap
@@ -52,7 +53,7 @@ Intracoronary imaging-guided PCI refers to the use of intravascular ultrasound (
 5. **Stent thrombosis signal preserved:** Both ILUMIEN IV and IVUS-CHIP showed numerically lower stent thrombosis with imaging despite neutral primary outcome — suggests mechanistic value in ensuring adequate apposition even without overall MACE benefit
 
 ## Contradictions / Open Questions
-- **Guideline vs 2026 RCT divergence:** Current Class IA recommendations for IVUS in complex and left main PCI are based on evidence that predates both IVUS-CHIP and IVUS-OPTIMAL (both published March 30, 2026, NEJM). Both large European RCTs failed to demonstrate superiority of routine IVUS guidance. Guideline updates may be needed. ([[sources/ivus-chip-nejm-2026]], rating: high; [[sources/ivus-optimal-nejm-2026]], rating: high)
+- **Guideline vs 2026 RCT divergence:** Current Class I/A recommendations for IVUS in complex and left main PCI in [[sources/2024-ESC-Guidelines-EHJ-2024|2024 ESC CCS]] and [[sources/ACS-AHA-2025|2025 ACC/AHA ACS]] predate both [[sources/ivus-chip-nejm-2026|IVUS-CHIP]] and [[sources/ivus-optimal-nejm-2026|IVUS-OPTIMAL]] (both published March 30, 2026, NEJM). Both large European RCTs failed to demonstrate superiority of routine IVUS guidance. By contrast, [[sources/IMACE-CPG002-2026|IMACE 2026 HK]] (R11) adopts a more selective Conditional FOR recommendation limited to inconclusive angiographic findings, though it also does not incorporate these two trials. Guideline updates may be needed. ([[sources/ivus-chip-nejm-2026]], rating: high; [[sources/ivus-optimal-nejm-2026]], rating: high; [[sources/IMACE-CPG002-2026]], rating: very high)
 - **Asian vs Western evidence discrepancy:** RENOVATE-COMPLEX-PCI (Korea) was positive; IVUS-CHIP and IVUS-OPTIMAL (Europe) were neutral using similar eligibility criteria. Whether this reflects operator expertise, case-mix differences, or population-level variation in baseline event rates is unresolved. IVUS-CHIP enrolled a substantially higher-risk population (severe calcification 42.2% vs 13.5% in RENOVATE-COMPLEX-PCI).
 - **Stent thrombosis vs hard outcomes:** Both ILUMIEN IV and IVUS-CHIP showed lower stent thrombosis with imaging guidance (HR ~0.20 in IVUS-CHIP) despite no primary composite benefit. Whether reduction in stent thrombosis — a severe but rare complication — justifies universal IVUS use is debated.
 - **OPTIMAL stroke signal:** Stroke was 3× higher in the IVUS arm of OPTIMAL (HR 3.11; 3.0% vs 1.0%); this is unexpected, unexplained, and may be a chance finding given low event numbers, but cannot be dismissed without further data. ([[sources/ivus-optimal-nejm-2026]], rating: high)
@@ -71,3 +72,5 @@ Intracoronary imaging-guided PCI refers to the use of intravascular ultrasound (
 - [[sources/ivus-optimal-nejm-2026]]
 - [[sources/CTCA-IVUS-PCI-NEJM-2026]]
 - [[sources/ACS-AHA-2025]]
+- [[sources/2024-ESC-Guidelines-EHJ-2024]]
+- [[sources/IMACE-CPG002-2026]]

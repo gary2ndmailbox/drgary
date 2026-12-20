@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Fractional Flow Reserve (FFR)"
 tags: [fractional-flow-reserve, coronary-physiology, coronary-artery-disease, pci-guidance, acute-coronary-syndrome]
-last_updated: 2026-10-17
+last_updated: 2026-12-20
 aliases: ["FFR"]
 summary: "Fractional flow reserve (FFR) is a pressure wire-based physiologic index measuring the ratio of maximum achievable coronary flow distal to a stenosis to the theoretical maximum without the stenosis..."
 ---
@@ -23,7 +23,15 @@ Fractional flow reserve (FFR) is a pressure wire-based physiologic index measuri
 ### Validation in Stable and Chronic Coronary Artery Disease
 - **DEFER trial:** FFR-guided deferral safe in stable CAD — 5-year MACE comparable to normal coronary arteries when FFR >0.75
 - **FAME trial (NEJM 2009):** FFR-guided vs angiography-guided PCI in multivessel stable CAD — fewer stents, lower MACE at 1 year
-- **FAME-2 trial (NEJM 2014):** FFR-guided PCI vs medical therapy in stable CAD — lower urgent revascularization; no all-cause mortality benefit
+- **FAME 2 5-Year (n=888 randomized, n=166 registry followed):** Among 1,220 patients with stable CAD and ≥50% stenoses, [[sources/Five-Year-PCI-NEJM-2018|FAME 2 5-Year]] (rating: very high) demonstrated sustained benefit at 5 years for FFR-guided PCI plus medical therapy vs medical therapy alone in patients with ≥1 lesion FFR ≤0.80. Enrollment stopped early (888 of 1,632 planned), 19 of 28 sites participated in the 5-year extension, and 51.0% of medical-therapy patients crossed over to PCI by 5 years.
+
+| Trial & Comparison | Primary Composite (5 Yr) | All-Cause Death | Myocardial Infarction | Stroke | Revascularization |
+|---|---|---|---|---|---|
+| [[sources/Five-Year-PCI-NEJM-2018|FAME 2 5-Year]] (FFR-guided PCI vs MT; n=888) | Death/MI/urgent revasc: 13.9% vs 27.0% (HR 0.46, 0.34–0.63; P<0.001; ARD −13.1 pp; NNT 8); registry 15.7% | 5.1% vs 5.2% (HR 0.98, 0.55–1.75) | 8.1% vs 12.0% (HR 0.66, 0.43–1.00; NS after Bonferroni α=0.0167) | 2.7% vs 1.6% (HR 1.69, 0.67–4.31) | Urgent: 6.3% vs 21.1% (HR 0.27, 0.18–0.41; P<0.001; NNT 7); any: 13.4% vs 51.0% |
+| [[sources/Fractional-Flow-Reserve-Lancet-2025|FAME 3 5-Year]] (FFR-guided DES-PCI vs CABG in 3VD; n=1,500) | Death/stroke/MI: 16.0% vs 14.1% (HR 1.16, 0.89–1.52; P=0.27; ARD +1.9 pp) | 7.2% vs 7.2% (HR 0.99, 0.67–1.46) | 8.2% vs 5.3% (HR 1.57, 1.04–2.36; ARD +2.9 pp; NNT ~35 with CABG) | 1.9% vs 3.0% (HR 0.65, 0.33–1.28) | Repeat: 15.6% vs 7.8% (HR 2.02, 1.46–2.79; ARD +7.8 pp; NNT ~13 with CABG) |
+
+- **FAME 2 registry & angina trajectory:** Patients with all lesions FFR >0.80 treated medically had 5-year primary event rates similar to PCI-treated randomized patients (15.7% vs 13.9%; HR 0.88, 95% CI 0.55–1.39) and nearly half the rate of randomized medical-therapy patients (HR 1.91, 95% CI 1.25–2.91). CCS class II–IV angina was lower with PCI through 3 years (P=0.014) but converged at 5 years (RR 0.72, 95% CI 0.45–1.18; P=0.19) after 51.0% crossover.
+- **FAME 3 5-Year (3-vessel CAD without left main, n=1,500):** In [[sources/Fractional-Flow-Reserve-Lancet-2025|FAME 3 5-Year]] (rating: very high), FFR was measured in 82% of lesions (24% deferred with FFR >0.80), radial access was used in ~70%, and zotarolimus-eluting stents were placed (median 3 stents). Although PCI did not meet 1-year noninferiority for the 4-component composite (5-year rate: 25.3% vs 18.2%; HR 1.44, 95% CI 1.15–1.81), the 5-year hard composite of death, stroke, or MI showed no significant difference, with no accrual of CABG benefit between years 1 and 5 (landmark HR 0.99, 95% CI 0.69–1.41). Sensitivity analysis using SCAI periprocedural MI criteria yielded 20.0% (PCI) vs 23.7% (CABG; HR 0.85, 95% CI 0.69–1.07). Low functional SYNTAX score (≤22; 50% of PCI patients) showed outcomes comparable to all CABG patients, whereas score >22 favored CABG.
 - Current guideline position: Class I recommendation (ESC) for intermediate stenoses 50–90% in stable/chronic CAD ([[sources/CCS-AHA-2023]], rating: high)
 
 ### FFR in ACS — Culprit vs Nonculprit Assessment
@@ -84,6 +92,7 @@ Fractional flow reserve (FFR) is a pressure wire-based physiologic index measuri
 - **Optimal FFR threshold in ACS:** The ≤0.80 cutoff was established in stable CAD; whether a lower threshold (e.g., ≤0.75) would improve specificity in the ACS setting and avoid the vulnerable-plaque problem remains unexplored
 - **vFFR detects more lesions than FFR (FAST III):** vFFR classified 40.9% vs 31.3% of lesions as functionally significant, driving a 9 pp higher revascularization rate (45% vs 36%) with equivalent outcomes. Whether this indicates vFFR better identifies prognostically relevant lesions, or systematically over-detects, adding stents without benefit, is unresolved — prespecified cost-effectiveness analysis pending ([[sources/vffr-fastiii-nejm-2026]], rating: very high)
 - **FFRangio repeats the pattern (ALL-RISE):** a higher significant-lesion rate (43.0% vs 37.0%) and more PCI (44.3% vs 35.4% of lesions) with identical 1-year outcomes. Two independent angiography-derived indices now show the same "more lesions, same outcomes" behaviour, which may be a class effect of geometry-based flow modelling rather than a defect of one product — but whether the extra stents help or harm beyond 1 year is untested ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
+- **FAME 3 5-year secondary endpoint vs 1-year failure and MI/revascularization gap:** [[sources/Fractional-Flow-Reserve-Lancet-2025|FAME 3 5-Year]] (rating: very high) did not meet 1-year noninferiority when repeat revascularization was included; the 5-year hard composite (death/stroke/MI) was an unpowered secondary endpoint without multiplicity adjustment. Despite survival parity (7.2% both arms), higher MI (8.2% vs 5.3%; HR 1.57) and repeat revascularization (15.6% vs 7.8%; HR 2.02) persisted with PCI, while only 25% of CABG patients received multiple arterial grafts and only 11%–12% of PCI patients underwent intravascular imaging.
 - **Which angiography-derived index to use is unresolved:** QFR failed noninferiority (FAVOR III Europe), while vFFR (FAST III) and FFRangio (ALL-RISE) succeeded. No trial compares them head to head, and the explanations offered — computational method, operator dependence, image quality — are hypotheses rather than demonstrated mechanisms ([[sources/ffrangio-allrise-nejm-2026]], rating: very high)
 
 ## Connections
@@ -95,6 +104,8 @@ Fractional flow reserve (FFR) is a pressure wire-based physiologic index measuri
 - Related to [[concepts/Myocardial-Viability]] — physiologic vs imaging approaches to assessing myocardial significance
 
 ## Sources
+- [[sources/Five-Year-PCI-NEJM-2018]]
+- [[sources/Fractional-Flow-Reserve-Lancet-2025]]
 - [[sources/ffrpci-mi-fullrevasc-nejm-2024]]
 - [[sources/PCI-TAVI-NOTION3-NEJM-2024]]
 - [[sources/vffr-fastiii-nejm-2026]]

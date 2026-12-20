@@ -2,7 +2,7 @@
 dg-publish: true
 title: "CCTA-Guided PCI"
 tags: [coronary-CT-angiography, FFR-CT, pci, pre-procedural-planning, target-vessel-failure, ivus]
-last_updated: 2026-11-16
+last_updated: 2026-12-20
 ---
 
 # CCTA-Guided PCI
@@ -63,6 +63,7 @@ CCTA-guided PCI is a strategy in which coronary CT angiography and CT-derived fr
 - IVUS and OCT remain the reference standards for stent optimization and are recommended for complex PCI. ([[sources/ivus-chip-nejm-2026]], rating: high)
 - CCTA guidance does not replace intravascular imaging during the procedure; it shifts planning upstream and uses stent-enhancement imaging for post-deployment assessment.
 - The choice between strategies may depend on local expertise, CT availability, lesion complexity and the need for intraprocedural imaging to assess stent expansion.
+- For upstream diagnostic CCTA in suspected stable angina, 10-year follow-up confirmed lower CHD death or nonfatal MI (6.6% vs 8.2%; ARD −1.6 pp; HR 0.79, 95% CI 0.63–0.99; P=0.044), driven by nonfatal MI (4.3% vs 6.0%; HR 0.72, 95% CI 0.55–0.94; P=0.017) with equivalent 10-year revascularization (15.2% vs 15.3%; HR 1.00) and higher year-10 preventive therapy (55.9% vs 49.0%; P=0.034) ([[sources/Coronary-CT-Angiography-Lancet-2025|SCOT-HEART 10-Year]], rating: medium — open-label, Scottish cohort). This long-term preventive benefit reflects diagnostic atherosclerosis detection rather than CCTA-based procedural PCI planning.
 
 ## Contradictions / Open Questions
 
@@ -73,6 +74,7 @@ CCTA-guided PCI is a strategy in which coronary CT angiography and CT-derived fr
 - **Generalizability is constrained by selection.** Patients with left main disease, prior CABG, severe renal impairment, BMI ≥35 or inadequate CT quality were excluded, and only 21.7% were women.
 - **The role of FFR-CT is inseparable from the strategy.** All patients had FFR-CT ≤0.80, so the trial does not tell us whether anatomical CCTA alone would perform as well or whether FFR-CT is essential to the planning benefit.
 - **Durability and cost-effectiveness are unknown.** The trial followed patients for 12 months; whether the strategy affects long-term outcomes or is cost-effective compared with IVUS or angiography is unresolved.
+- **Diagnostic CCTA durability does not establish PCI-planning durability.** While [[sources/Coronary-CT-Angiography-Lancet-2025|SCOT-HEART 10-Year]] (rating: medium — open-label, Scottish cohort, registry-coded endpoints without independent adjudication, primary HR upper CI 0.99) shows 10-year nonfatal MI reduction without excess revascularization, it evaluated diagnostic CCTA versus standard care rather than preprocedural CCTA-guided PCI versus IVUS.
 
 ## Connections
 
@@ -87,3 +89,4 @@ CCTA-guided PCI is a strategy in which coronary CT angiography and CT-derived fr
 
 - [[sources/CTCA-IVUS-PCI-NEJM-2026]]
 - [[sources/ivus-chip-nejm-2026]]
+- [[sources/Coronary-CT-Angiography-Lancet-2025]]

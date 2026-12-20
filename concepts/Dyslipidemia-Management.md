@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Dyslipidemia Management"
 tags: [dyslipidemia, ldl-c, statin, ezetimibe, PCSK9-inhibitors, bempedoic-acid, inclisiran, secondary-prevention, statin-intolerance]
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 aliases: ["Lipid Lowering", "Statin Therapy", "LDL Management"]
 summary: "Dyslipidemia management is the stepwise pharmacotherapy stack used to get a patient from baseline to an LDL-C goal: a statin first, ezetimibe second, then a PCSK9-directed agent, with bempedoic acid and..."
 ---
@@ -32,7 +32,7 @@ The three guideline frameworks in this wiki agree on the agents and on statin in
 - **Step 1 is not optional where an indication exists.** High-intensity statin therapy (atorvastatin 40–80 mg, rosuvastatin 20–40 mg) is COR 1/A in chronic coronary disease, aiming for ≥50% LDL-C reduction; generic formulations are cost-saving and rated high value ([[sources/CCS-AHA-2023]], rating: very high). Post-ACS it is Class I/A, benefit appears early, and therapy should not be de-escalated if tolerated ([[sources/ACS-AHA-2025]], rating: very high).
 - **Step 2 is ezetimibe, and the sequencing is in the recommendation wording.** The PCSK9 mAb recommendation specifies "maximum statin **plus ezetimibe**" as its precondition, so a PCSK9 inhibitor is not guideline-concordant as the first add-on. The economic argument points the same way: generic ezetimibe is rated high value, PCSK9 mAbs have uncertain economic value at current US prices ([[sources/CCS-AHA-2023]]).
 - **Step 3 carries the strongest outcome evidence below statins.** Both PCSK9 mAbs reduced MACE by 15% on top of optimised statin therapy (FOURIER, ODYSSEY OUTCOMES). Trial detail, subgroup data and safety are on [[concepts/PCSK9-Inhibitors]].
-- **Bempedoic acid and inclisiran are ranked below PCSK9 mAbs at COR 2b in CCS/AHA 2023**, reserved for when ezetimibe and a PCSK9 mAb are insufficient or not tolerated. Both rankings are now behind the evidence — CLEAR Outcomes reported a 13% MACE reduction (HR 0.87) after that guideline's literature cutoff. ESC 2025 goes further and makes bempedoic acid **COR I B** for patients unable to take a statin ([[sources/lipid-esc-2025]], rating: very high).
+- **Bempedoic acid and inclisiran are ranked below PCSK9 mAbs at COR 2b in CCS/AHA 2023**, reserved for when ezetimibe and a PCSK9 mAb are insufficient or not tolerated. Both rankings are now behind the evidence: [[sources/Bempedoic-Acid-Cardiovascular-NEJM-2023|CLEAR Outcomes]] (rating: very high) reported a 13% relative reduction in four-component MACE (11.7% vs 13.3%; HR 0.87; 95% CI 0.79-0.96; P=0.004) after that guideline's literature cutoff. ESC 2025 moved bempedoic acid to **COR I B** for patients unable to take a statin ([[sources/lipid-esc-2025]], rating: very high).
 
 **How early to combine is the live disagreement.** CCS/AHA 2023 sequences the agents and reassesses between steps. ESC 2025 recommends initiating high-intensity statin **plus ezetimibe together** at the index ACS hospitalisation in treatment-naive patients not expected to reach goal on a statin alone (COR IIa B), and intensifying LLT during the index admission for patients already on therapy (COR I C) — a strategy framed as "strike early and strong" ([[sources/lipid-esc-2025]]). ACC/AHA's own ACS guideline stops short of that, rating concurrent ezetimibe initiation Class IIb/B-R ([[sources/ACS-AHA-2025]]). No trial has compared early combination against sequential escalation on outcomes.
 
@@ -61,11 +61,18 @@ The percentage bands are the ACC/AHA definitions ([[sources/lipid-aha-2026]], ra
 | Evolocumab | 45–64% | SC every 2 weeks | FOURIER |
 | Alirocumab | 45–64% | SC every 2–4 weeks | ODYSSEY OUTCOMES |
 | Inclisiran | 48–52% | SC, then every 6 months | ORION-10/11; ORION-4 neutral by its own threshold |
-| Bempedoic acid | 21–24% alone; +17–18% with statin | Oral daily | CLEAR Outcomes (13% MACE reduction) |
+| Bempedoic acid | 21–24% alone; +17–18% with statin | Oral daily | [[sources/Bempedoic-Acid-Cardiovascular-NEJM-2023|CLEAR Outcomes]] (13% MACE reduction; HR 0.87) |
 | Bile acid sequestrants | 10–27% | Oral | Limited outcome data; GI side effects |
 | Obicetrapib (investigational) | ~30% add-on | Oral daily | BROADWAY; outcome trial ongoing |
 
-The reduction figures are the ACC/AHA class summary ([[sources/lipid-aha-2026]], rating: very high). Bempedoic acid is COR I B in ESC 2025 for statin-intolerant patients and COR IIa C as add-on to maximum tolerated statin ± ezetimibe, with hyperuricaemia/gout, raised liver enzymes and renal impairment as its characteristic adverse effects ([[sources/lipid-esc-2025]]). Obicetrapib is not approved and not guideline-recommended; see [[concepts/CETP-Inhibitors]].
+The reduction figures are the ACC/AHA class summary ([[sources/lipid-aha-2026]], rating: very high). Bempedoic acid is COR I B in ESC 2025 for statin-intolerant patients and COR IIa C as add-on to maximum tolerated statin ± ezetimibe ([[sources/lipid-esc-2025]]). Obicetrapib is not approved and not guideline-recommended; see [[concepts/CETP-Inhibitors]].
+
+#### Bempedoic Acid Primary Outcome Evidence (CLEAR Outcomes)
+In [[sources/Bempedoic-Acid-Cardiovascular-NEJM-2023|CLEAR Outcomes]] (rating: very high), 13,970 statin-intolerant patients (69.9% secondary prevention, 30.1% high-risk primary prevention; 48.2% female; 22.7% on very-low-dose statin; baseline mean LDL-C 139.0 mg/dL) were randomized to oral bempedoic acid 180 mg daily or placebo after a 4-week placebo run-in. At 6 months, bempedoic acid lowered observed mean LDL-C by 29.2 mg/dL more than placebo (107.0 vs 136.0 mg/dL; 21.1 percentage points observed difference; 20.3 percentage points pattern-mixture adjusted) and reduced median hsCRP by 21.6 percentage points (−22.2% vs +2.4%). Time-averaged LDL-C difference over the trial was 22.0 mg/dL (15.9 percentage points).
+
+Over a median follow-up of 40.6 months, bempedoic acid reduced the primary four-component MACE composite (CV death, nonfatal MI, nonfatal stroke, or coronary revascularization) in 819/6,992 (11.7%) vs 927/6,978 (13.3%) patients (ARD 1.6 percentage points; NNT 64; HR 0.87; 95% CI 0.79-0.96; P=0.004). Three-component MACE fell (8.2% vs 9.5%; ARD 1.3 pp; NNT 78; HR 0.85; 95% CI 0.76-0.96; P=0.006), as did fatal or nonfatal MI (3.7% vs 4.8%; NNT 95; HR 0.77; 95% CI 0.66-0.91; P=0.002) and coronary revascularization (6.2% vs 7.6%; NNT 74; HR 0.81; 95% CI 0.72-0.92; P=0.001). Stroke (1.9% vs 2.3%; HR 0.85; 95% CI 0.67-1.07; P=0.16) halted hierarchical testing; cardiovascular death (3.8% vs 3.7%; HR 1.04; 95% CI 0.88-1.24) and all-cause death (6.2% vs 6.0%; HR 1.03; 95% CI 0.90-1.18) were neutral.
+
+In the safety population (7,001 vs 6,964), myalgia (5.6% vs 6.8%), discontinuation for myalgia (1.8% vs 1.9%), confirmed CK >5× ULN (0.1% in both arms), and new-onset diabetes (11.1% vs 11.5% efficacy definition) did not increase. Characteristic excesses were hyperuricemia (10.9% vs 5.6%), gout (3.1% vs 2.1%; NNH ~98), cholelithiasis (2.2% vs 1.2%; NNH ~99), renal impairment (11.5% vs 8.6%; 6-month creatinine +0.05 vs +0.01 mg/dL), and elevated hepatic enzymes (4.5% vs 3.0%; confirmed ALT >3× ULN 1.2% vs 0.8%).
 
 ### PCSK9-Directed Therapy — Summary Only
 
@@ -140,7 +147,7 @@ Serious adverse events were identical, and the excess sits in non-serious catego
 
 ## Contradictions / Open Questions
 
-- **Bempedoic acid and inclisiran are ranked by a guideline written before their outcome data existed.** CCS/AHA 2023 places both at COR 2b and states explicitly that no MACE outcome data existed at publication; CLEAR Outcomes subsequently reported a 13% MACE reduction with bempedoic acid. ESC 2025 has already moved bempedoic acid to COR I B for statin intolerance. The two societies are now describing different drugs with the same name, and the ACC/AHA ranking should be treated as superseded rather than current ([[sources/CCS-AHA-2023]], [[sources/lipid-esc-2025]]).
+- **Bempedoic acid and inclisiran are ranked by a guideline written before their outcome data existed.** CCS/AHA 2023 places both at COR 2b and states explicitly that no MACE outcome data existed at publication; [[sources/Bempedoic-Acid-Cardiovascular-NEJM-2023|CLEAR Outcomes]] subsequently reported a 13% MACE reduction (11.7% vs 13.3%; HR 0.87; P=0.004) with bempedoic acid. ESC 2025 has already moved bempedoic acid to COR I B for statin intolerance. The two societies are now describing different drugs with the same name, and the ACC/AHA ranking should be treated as superseded rather than current ([[sources/CCS-AHA-2023]], [[sources/lipid-esc-2025]], [[sources/Bempedoic-Acid-Cardiovascular-NEJM-2023|CLEAR Outcomes]]).
 - **Inclisiran lowers LDL-C nearly as well as a PCSK9 mAb but has not shown the same outcome benefit.** ORION-4 missed its own pre-specified threshold (HR 0.84, P=0.01 against P<0.005) while FOURIER and ODYSSEY OUTCOMES were unequivocal. Whether this reflects the smaller absolute LDL-C reduction, a shorter effective exposure, or a population difference is unresolved. The practical consequence is that inclisiran is most defensible where adherence, not potency, is the limiting problem — twice-yearly administration by a clinician ([[sources/inclisiran-orion-nejm-2020]]).
 - **No trial has compared "reduce the statin dose and add a drug" against "switch statin" in statin-associated muscle symptoms.** Both ACC/AHA COR 1 rules in established ASCVD describe the add-on strategy, and bempedoic acid's CLEAR Outcomes population was largely statin-intolerant — so the add-on route has outcome support. Whether a patient who tolerates no statin at all is better served by bempedoic acid or by a PCSK9 mAb is a cost-and-access question the guidelines do not settle ([[sources/lipid-aha-2026]]).
 - **The early-combination question at ACS is answered differently by two guidelines published a year apart.** ESC 2025 gives statin plus ezetimibe at the index admission COR IIa B; ACC/AHA 2025 gives concurrent ezetimibe Class IIb/B-R. Neither is based on a trial of the timing strategy itself — IMPROVE-IT added ezetimibe at a median of 5 days post-ACS, which supports early use but does not compare early against delayed ([[sources/lipid-esc-2025]], [[sources/ACS-AHA-2025]]).
@@ -167,5 +174,6 @@ Serious adverse events were identical, and the excess sits in non-serious catego
 - [[sources/CCS-AHA-2023]]
 - [[sources/ACS-AHA-2025]]
 - [[sources/lipid-staree-nejm-2026]]
+- [[sources/Bempedoic-Acid-Cardiovascular-NEJM-2023]]
 - [[sources/pcsk9-inhibitors-nrc-2018]]
 - [[sources/inclisiran-orion-nejm-2020]]

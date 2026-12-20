@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Left Main Coronary Disease"
 tags: [left-main-pci, coronary-artery-disease, revascularization, ivus, pci, cabg]
-last_updated: 2026-10-15
+last_updated: 2026-12-20
 ---
 
 # Left Main Coronary Disease (LMCA Disease)
@@ -23,6 +23,23 @@ Unprotected left main coronary artery (LMCA) disease is defined as ≥50% stenos
 ### Revascularisation Strategy
 - **CABG preferred** for SYNTAX score >33 and/or diabetes with multivessel disease (COR 1/B-R per AHA guidelines) ([[sources/ACS-AHA-2025]], rating: very high)
 - **PCI acceptable** for low-to-intermediate complexity LMCA disease (SYNTAX ≤32–33; no diabetes + multivessel disease) — EXCEL, NOBLE, PRECOMBAT trials demonstrate similar MACE at 5 years ([[sources/ACS-AHA-2025]], rating: very high)
+- **4-Trial IPD Meta-Analysis (n=4,394):** The [[sources/Percutaneous-Coronary-Intervention-Lancet-2021|Sabatine LMCA IPD]] pooled individual patient data from SYNTAX (LMCA subgroup, n=705), PRECOMBAT (n=600), NOBLE (n=1,184 analyzed), and EXCEL (n=1,905) (2,197 DES-PCI vs 2,197 CABG; median SYNTAX score 25.0, IQR 18.0–31.0; 74.0% bifurcation lesions; 25.1% diabetes; 33.4% ACS; rating: high):
+
+| Endpoint | PCI (KM %, 95% CI) | CABG (KM %, 95% CI) | HR or OR (95% CI) | P Value | ARD (PCI − CABG) / NNT |
+|---|---|---|---|---|---|
+| 5-year all-cause death | 11.2% (9.9–12.6) | 10.2% (9.0–11.6) | HR 1.10 (0.91–1.32) | 0.33 | +0.9% (−0.9 to 2.8) |
+| Cardiovascular death (5 yr) | 6.2% (5.3–7.4) | 5.9% (4.9–7.0) | HR 1.07 (0.83–1.37) | 0.61 | +0.4% (−1.1 to 1.8) |
+| Non-CV death (5 yr) | 5.2% (4.3–6.3) | 4.5% (3.7–5.5) | HR 1.16 (0.88–1.54) | 0.30 | +0.7% (−0.6 to 2.0) |
+| 10-year all-cause death (SYNTAX + PRECOMBAT extended) | 22.4% (19.9–25.3) | 20.4% (17.9–23.2) | HR 1.10 (0.93–1.29) | 0.25 | +2.0% (−1.8 to 5.8) |
+| Spontaneous MI (5 yr) | 6.2% (5.2–7.3) | 2.6% (2.0–3.4) | HR 2.35 (1.71–3.23) | <0.0001 | +3.5% (2.3 to 4.8); NNT 29 (CABG) |
+| Procedural MI (protocol def.) | 3.2% (2.4–4.0) | 4.7% (3.7–5.7) | OR 0.65 (0.47–0.92) | 0.013 | −1.5% (−2.8 to −0.3) |
+| Procedural MI (universal def., SYNTAX + EXCEL) | 3.2% (2.3–4.3) | 2.3% (1.5–3.2) | OR 1.42 (0.88–2.30) | 0.15 | +0.9% (−0.3 to 2.2) |
+| Any MI (5 yr) | 8.9% (7.8–10.2) | 6.5% (5.5–7.6) | HR 1.34 (1.08–1.67) | 0.0087 | +2.4% (0.8 to 4.0) |
+| Stroke (5 yr) | 2.7% (2.0–3.5) | 3.1% (2.4–3.9) | HR 0.84 (0.59–1.21) | 0.36 | −0.4% (−1.4 to 0.6) |
+| Stroke (0–1 yr landmark) | 0.6% (0.4–1.0) | 1.6% (1.2–2.3) | HR 0.37 (0.19–0.69) | 0.0019 | −1.0% (−1.7 to −0.4) |
+| Repeat revascularization (5 yr) | 18.3% (16.7–20.0) | 10.7% (9.4–12.1) | HR 1.78 (1.51–2.10) | <0.0001 | +7.6% (5.5 to 9.8); NNT 14 (CABG) |
+
+- Bayesian analysis estimated an 85.7% probability that 5-year all-cause death is higher with PCI than CABG (95% CrI −0.8% to 2.8%), though more likely than not by <1.0% (<0.2%/year); probability of ≥2.5% excess was 5.2%. In landmark analysis, death curves crossed (0–1 yr HR 0.84 [0.59–1.18]; 1–5 yr HR 1.22 [0.98–1.52], P=0.072; logistic OR 1.24 [0.99–1.56]), without significant subgroup interaction for SYNTAX score (P=0.48), diabetes (P=0.87), or bifurcation disease (P=0.96).
 - Bifurcation strategy (provisional single-stent vs two-stent technique) selected at operator discretion; proximal optimisation technique (POT) recommended to ensure adequate proximal LMCA stent expansion
 - Heart team decision-making required (COR 1/B-NR per guidelines) ([[sources/ACS-AHA-2025]], rating: very high)
 
@@ -45,6 +62,7 @@ Unprotected left main coronary artery (LMCA) disease is defined as ≥50% stenos
 - **Class IA guideline vs OPTIMAL trial:** Current guidelines recommend IVUS/OCT as Class IA for LMCA PCI, based on pre-2026 observational and indirect evidence. OPTIMAL (NEJM 2026) found no superiority of IVUS guidance at 2.9 years in a dedicated LMCA RCT. This is the most direct contradiction of a current Class IA recommendation in the PCI field. Future guideline revision expected. ([[sources/ivus-optimal-nejm-2026]], rating: high; [[sources/ACS-AHA-2025]], rating: very high)
 - **Expertise confounding:** OPTIMAL operators used IVUS in 50–100% of LMCA PCIs in routine practice before the trial — the angiography arm may have benefited from operators who already internalised IVUS-derived anatomical knowledge. Whether IVUS guidance adds value in lower-expertise settings is unknown.
 - **SYNTAX score ≥33 subgroup:** OPTIMAL enrolled patients with mean SYNTAX 29.7; benefit of IVUS specifically in patients with very high SYNTAX (the highest-risk group least suited for CABG) is uncharacterised.
+- **Procedural MI definition dependence and late non-CV mortality:** In [[sources/Percutaneous-Coronary-Intervention-Lancet-2021|Sabatine LMCA IPD]] (rating: high), procedural MI favored PCI under protocol definitions (OR 0.65, P=0.013) but showed a nonsignificant trend favoring CABG under the universal definition (OR 1.42, P=0.15; SYNTAX and EXCEL only), while NOBLE ascertained procedural MI in 45.1% of patients. Additionally, the numeric 5-year mortality difference (11.2% vs 10.2%) was weighted toward non-cardiovascular death, and 10-year follow-up derives only from SYNTAX and PRECOMBAT (older-generation DES).
 - **PCI vs CABG decision not addressed:** OPTIMAL does not address the CABG vs PCI choice; SYNTAX score ≥33 still favours CABG regardless of imaging strategy.
 - **Stroke signal (HR 3.11):** Unexplained; onset 19 months post-procedure argues against periprocedural mechanism; possibly chance. Requires replication in future data. ([[sources/ivus-optimal-nejm-2026]], rating: high)
 
@@ -56,5 +74,6 @@ Unprotected left main coronary artery (LMCA) disease is defined as ≥50% stenos
 - Related to [[entities/Acute-Coronary-Syndrome]] — NSTEMI/UA account for 49.2% of OPTIMAL enrolment
 
 ## Sources
+- [[sources/Percutaneous-Coronary-Intervention-Lancet-2021]]
 - [[sources/ivus-optimal-nejm-2026]]
 - [[sources/ACS-AHA-2025]]

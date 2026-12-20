@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Colchicine in Cardiovascular Disease"
 tags: [colchicine, anti-inflammatory-therapy, secondary-prevention, acute-myocardial-infarction, coronary-artery-disease]
-last_updated: 2026-05-18
+last_updated: 2026-12-20
 ---
 
 # Colchicine in Cardiovascular Disease
@@ -27,11 +27,25 @@ Colchicine is an ancient anti-inflammatory alkaloid that inhibits neutrophil act
 - Excess pneumonia in colchicine arm; noncardiovascular death signal under surveillance
 - ([[sources/ACS-AHA-2025]], rating: very high)
 
-#### LoDoCo2 (Stable Chronic Coronary Disease)
-- n=5,522; colchicine 0.5 mg daily vs placebo; stable CAD; 451 primary-outcome events
-- Primary composite (CV death, MI, ischemic stroke, ischemia-driven revascularization): **31% RRR** (P<0.001)
-- Trend toward excess noncardiovascular death; no excess serious infection
-- ([[sources/CCS-AHA-2023]], rating: very high)
+#### LoDoCo2 (Stable Chronic Coronary Disease; NEJM 2020)
+- **Population and design:** 5,522 patients (2,762 colchicine 0.5 mg daily vs 2,760 placebo) at 43 centers in Australia and the Netherlands; age 35-82 years (mean 66; 15.3% female), CAD clinically stable ≥6 months, 84.4% prior ACS, high background therapy (99.7% antithrombotic, 96.6% lipid-lowering, 61.8% high-dose statin). A 1-month open-label colchicine run-in excluded 1,006 of 6,528 (15.4%), primarily for GI upset (437). Median follow-up 28.6 months; premature discontinuation 10.5% in each arm ([[sources/Colchicine-Chronic-Coronary-NEJM-2020|LoDoCo2]], rating: very high).
+- **Primary composite (CV death, spontaneous MI, ischemic stroke, or ischemia-driven coronary revascularization):** 187 (6.8%; 2.5/100 py) vs 264 (9.6%; 3.6/100 py); **ARD 2.8 percentage points; NNT 36; HR 0.69 (95% CI 0.57-0.83; P<0.001)**.
+- **Key secondary composite (CV death, spontaneous MI, or ischemic stroke):** 115 (4.2%; 1.5/100 py) vs 157 (5.7%; 2.1/100 py); **ARD 1.5 percentage points; NNT 66; HR 0.72 (95% CI 0.57-0.92; P=0.007)**.
+- **Components and hierarchy:** Spontaneous MI (3.0% vs 4.2%; HR 0.70, 95% CI 0.53-0.93; P=0.01) and ischemia-driven revascularization (4.9% vs 6.4%; HR 0.75, 95% CI 0.60-0.94; P=0.01) fell significantly; hierarchical testing stopped at ischemic stroke (0.6% vs 0.9%; HR 0.66, 95% CI 0.35-1.25; P=0.20). CV death (0.7% vs 0.9%; HR 0.80, 95% CI 0.44-1.44) and all-cause death (2.6% vs 2.2%; HR 1.21, 95% CI 0.86-1.71) did not decrease.
+- **Safety and gout:** Noncardiovascular death was numerically higher (1.9% vs 1.3%; 0.7 vs 0.5/100 py; HR 1.51, 95% CI 0.99-2.31). Cancer (4.3% vs 4.4%), infection hospitalization (5.0% vs 5.2%), pneumonia hospitalization (1.7% vs 2.0%), and GI hospitalization (1.9% vs 1.8%) were similar. Gout declined (1.4% vs 3.4%; CIR 0.40, 95% CI 0.28-0.58; NNT 48). Myalgia (Dutch cohort) was slightly higher (21.2% vs 18.5%; CIR 1.15, 95% CI 1.01-1.31).
+
+| Feature | [[sources/Colchicine-Chronic-Coronary-NEJM-2020|LoDoCo2]] (NEJM 2020) | [[sources/colchicine-ami-clear-nejm-2025|CLEAR]] (NEJM 2025) |
+|---|---|---|
+| Setting and sample size | Stable CCD ≥6 mo; N=5,522 | Acute MI (95.1% STEMI); N=7,062 |
+| Open-label run-in | Yes (1 mo; 15.4% excluded) | No |
+| Median follow-up | 28.6 months | 3.0 years |
+| Primary composite events | 451 (6.8% vs 9.6%) | 649 (9.1% vs 9.3%) |
+| Primary HR (95% CI); P | 0.69 (0.57-0.83); P<0.001 | 0.99 (0.85-1.16); P=0.93 |
+| ARD / NNT | 2.8 pp / NNT 36 | 0.1 pp / NS |
+| Post-randomization discontinuation | 10.5% vs 10.5% | 25.9% vs 25.5% |
+| Baseline/follow-up CRP | Not collected | Reduced by 1.28 mg/L at 3 mo |
+| Noncardiovascular death | 53 (1.9%) vs 35 (1.3%); HR 1.51 (0.99-2.31) | Numerically lower with colchicine (45 [1.3%]) |
+| Key GI / infection signal | GI hosp 1.9% vs 1.8%; pneumonia 1.7% vs 2.0% | Diarrhea 10.2% vs 6.6%; no infection excess |
 
 ### Negative Trial Evidence (Most Recent)
 
@@ -61,13 +75,13 @@ Colchicine is an ancient anti-inflammatory alkaloid that inhibits neutrophil act
 
 ### Key Safety Signals
 - Diarrhea: consistently ~3–4 percentage points higher with colchicine (confirmed across all trials)
-- Noncardiovascular death: signal in COPS trial (8 vs 1 deaths); not replicated in COLCOT, CLEAR, LoDoCo2, or CONVINCE; CLEAR showed lower noncardiovascular deaths in colchicine group
+- Noncardiovascular death: numerically higher in [[sources/Colchicine-Chronic-Coronary-NEJM-2020|LoDoCo2]] (1.9% vs 1.3%; HR 1.51, 95% CI 0.99-2.31) and elevated in COPS (8 vs 1 deaths), but not replicated in COLCOT, CONVINCE, or [[sources/colchicine-ami-clear-nejm-2025|CLEAR]] (where noncardiovascular deaths were numerically lower with colchicine).
 - Serious infections: no consistent excess; COLCOT showed excess pneumonia; LoDoCo2 and CLEAR did not
 - Drug interactions: CYP3A4 and P-glycoprotein interactions; avoid with strong inhibitors (clarithromycin, cyclosporin)
 - Avoid in severe renal impairment (eGFR <30 mL/min/m²)
 
 ## Contradictions / Open Questions
-- **COLCOT/LoDoCo2 vs CLEAR/CHANCE-3/CONVINCE divergence:** The two positive trials (COLCOT, LoDoCo2) enrolled earlier and showed meaningful MACE reduction; the three most recent trials (CLEAR, CHANCE-3, CONVINCE) are all neutral. The reason for divergence is unexplained. Possible explanations include: (1) background therapy intensity — CLEAR enrolled in a contemporary era with more complete revascularization, potent antiplatelet agents, and high-intensity statins; (2) CLEAR's predominantly STEMI population (95%) may respond differently to anti-inflammatory therapy than the mixed/stable population in LoDoCo2; (3) trial-period COVID-19 pandemic effects on adherence and event adjudication; (4) chance variation. ([[sources/colchicine-ami-clear-nejm-2025]], rating: very high; [[sources/CCS-AHA-2023]], rating: very high)
+- **COLCOT/LoDoCo2 vs CLEAR/CHANCE-3/CONVINCE divergence:** The two positive trials (COLCOT, [[sources/Colchicine-Chronic-Coronary-NEJM-2020|LoDoCo2]]) enrolled earlier and showed meaningful MACE reduction; the three most recent trials ([[sources/colchicine-ami-clear-nejm-2025|CLEAR]], CHANCE-3, CONVINCE) are all neutral. The reason for divergence is unexplained. Possible explanations include: (1) background therapy intensity and enrollment era (CLEAR enrolled 2018-2022 with contemporary revascularization and antiplatelets, though LoDoCo2 also had 99.7% antithrombotic and 96.6% lipid-lowering use); (2) disease phase (CLEAR's 95.1% acute STEMI population vs LoDoCo2's stable CCD ≥6 months); (3) selection differences (LoDoCo2's 1-month open-label run-in excluded 15.4%, yielding 10.5% discontinuation vs 25.9% in CLEAR); (4) COVID-19 pandemic effects; and (5) endpoint revisions (LoDoCo2 finalized endpoint hierarchy in January 2020 before unblinding) or chance variation. ([[sources/Colchicine-Chronic-Coronary-NEJM-2020|LoDoCo2]], rating: very high; [[sources/colchicine-ami-clear-nejm-2025|CLEAR]], rating: very high; [[sources/CCS-AHA-2023]], rating: very high)
 - **Biological-clinical dissociation in CLEAR:** Colchicine reduced CRP by 1.28 mg/L yet produced HR 0.99 for MACE. This raises fundamental questions about whether CRP reduction in post-MI patients is a valid surrogate for MACE reduction, or whether colchicine's mechanism does not target the dominant inflammatory pathways in this population.
 - **Twice-daily dosing subgroup in CLEAR:** Patients ≥70 kg who received twice-daily colchicine in the first 90 days had HR 0.68 (95% CI 0.46–0.99) — a significant signal. Whether higher-intensity early dosing produces benefit requires a dedicated trial; not conclusive from this post-hoc subgroup.
 - **Guideline recalibration needed:** ESC Class IIa and FDA approval both issued before CLEAR/CHANCE-3/CONVINCE. Future guideline updates will need to weigh all five large trials together; net benefit of colchicine in acute or stable coronary disease is now uncertain.
@@ -79,9 +93,10 @@ Colchicine is an ancient anti-inflammatory alkaloid that inhibits neutrophil act
 - Related to [[entities/Acute-Coronary-Syndrome]] — post-MI colchicine use; CLEAR, COLCOT
 - Related to [[entities/Chronic-Coronary-Disease]] — stable ASCVD colchicine use; LoDoCo2
 - Related to [[concepts/ASCVD-Risk-Assessment]] — residual inflammatory risk concept
-- Related to [[entities/Atrial-Cardiomyopathy]] — colchicine used for pericarditis management post-MI
+- Related to [[concepts/Atrial-Cardiomyopathy]] — colchicine used for pericarditis management post-MI
 
 ## Sources
+- [[sources/Colchicine-Chronic-Coronary-NEJM-2020]]
 - [[sources/colchicine-ami-clear-nejm-2025]]
 - [[sources/ACS-AHA-2025]]
 - [[sources/CCS-AHA-2023]]

@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Semaglutide"
 tags: [GLP-1-receptor-agonist, obesity, heart-failure-preserved-ejection-fraction, cardiovascular-outcomes, weight-management, type-2-diabetes, oral-semaglutide]
-last_updated: 2026-11-16
+last_updated: 2026-12-20
 aliases: ["Ozempic", "Wegovy"]
 ---
 
@@ -68,13 +68,17 @@ Semaglutide is a long-acting glucagon-like peptide-1 (GLP-1) receptor agonist ad
 ([[sources/masld-nejm-2025]], rating: high)
 
 ### SELECT Trial — CVD + Obesity Without T2DM (NEJM 2023)
-The SELECT trial is the landmark RCT establishing semaglutide MACE benefit in patients with obesity and CVD who do NOT have type 2 diabetes — directly supporting the ACC 2025 CCG recommendation for NuSH therapy in cardiovascular patients.
-- **Population:** n=17,604; established CVD; BMI >27 kg/m²; no T2DM; 3.3 years
-- **Treatment:** Semaglutide 2.4 mg SC weekly vs placebo
-- **Primary outcome (MACE: CV death/MI/stroke):** HR 0.80 (95% CI 0.72–0.90) — 20% relative reduction
-- **Weight change:** −9.1 kg (placebo-subtracted)
-- **HF hospitalization:** HR 0.79 (95% CI 0.60–1.03) — NS; no significant HF hospitalization benefit
-- **Implication:** First CVOT to demonstrate MACE benefit with semaglutide in non-diabetic obese CVD patients; supports cardiologist-initiated semaglutide prescribing for CVD risk reduction independent of diabetes status ([[sources/weight-mx-acc-2025]], rating: very high)
+[[sources/Semaglutide-Cardiovascular-Obesity-NEJM-2023|SELECT]] (rating: very high) is the landmark randomized controlled trial establishing cardiovascular superiority for once-weekly subcutaneous semaglutide 2.4 mg in patients with overweight or obesity and established cardiovascular disease without diabetes, supporting ACC 2025 NuSH therapy recommendations for cardiovascular risk reduction independent of diabetes status ([[sources/weight-mx-acc-2025]], rating: very high).
+
+- **Population and exposure:** 17,604 patients (8,803 semaglutide vs 8,801 placebo) across 804 sites in 41 countries; age ≥45 years, BMI ≥27 (mean 33.3; 71.5% BMI ≥30), established CVD (prior MI only 67.6%, prior stroke only 17.8%, PAD only 4.4%, ≥2 criteria 8.2%), no diabetes (HbA1c <6.5%; 66.4% prediabetes 5.7-6.4%). Mean follow-up 39.8±9.4 months; mean exposure 34.2±13.7 months; ~77% reached 2.4 mg/week by week 104. Background therapy: lipid-lowering 90.1%, antiplatelet 86.2%, beta-blockers 70.2%, ACEi 45.0%, ARB 29.5%.
+- **Primary outcome (3-point MACE: CV death, nonfatal MI, or nonfatal stroke):** 569 (6.5%) vs 701 (8.0%); **ARD 1.5 percentage points; NNT 67; HR 0.80 (95% CI 0.72-0.90; P<0.001)**.
+- **Confirmatory secondary outcomes (hierarchical testing stopped at CV death):**
+  - Cardiovascular death: 223 (2.5%) vs 262 (3.0%); HR 0.85 (95% CI 0.71-1.01; P=0.07 against nominal threshold 0.023).
+  - Heart failure composite (CV death, HF hospitalization, or urgent HF visit): 300 (3.4%) vs 361 (4.1%); HR 0.82 (95% CI 0.71-0.96).
+  - All-cause death: 375 (4.3%) vs 458 (5.2%); HR 0.81 (95% CI 0.71-0.93).
+- **Key supportive endpoints (unadjusted for multiplicity):** Nonfatal MI 234 (2.7%) vs 322 (3.7%; HR 0.72, 95% CI 0.61-0.85); coronary revascularization 473 (5.4%) vs 608 (6.9%; HR 0.77, 95% CI 0.68-0.87); nonfatal stroke 154 (1.7%) vs 165 (1.9%; HR 0.93, 95% CI 0.74-1.15); HF hospitalization or urgent visit 97 (1.1%) vs 122 (1.4%; HR 0.79, 95% CI 0.60-1.03); 5-component nephropathy composite 155 (1.8%) vs 198 (2.2%; HR 0.78, 95% CI 0.63-0.96); progression to HbA1c ≥6.5% 306 (3.5%) vs 1,059 (12.0%; HR 0.27, 95% CI 0.24-0.31).
+- **104-week cardiometabolic changes:** Body weight −9.39% vs −0.88% (difference −8.51 percentage points; 95% CI −8.75 to −8.27); waist circumference −7.56 vs −1.03 cm (difference −6.53 cm); systolic BP −3.82 vs −0.51 mm Hg (difference −3.31 mm Hg); hsCRP −39.12% vs −2.08% (difference −37.82%); triglycerides −18.34% vs −3.20% (difference −15.64%); LDL-C −5.25% vs −3.14% (difference −2.18%); heart rate +3.79 vs +0.69 beats/min (difference +3.10 beats/min).
+- **Safety:** Serious adverse events were lower with semaglutide (33.4% vs 36.4%; P<0.001), driven by fewer cardiac SAEs (11.5% vs 13.5%). Adverse events leading to permanent discontinuation were higher (16.6% vs 8.2%; P<0.001; NNH 12), mainly gastrointestinal disorders (10.0% vs 2.0%; P<0.001). Gallbladder-related disorders occurred in 2.8% vs 2.3% (P=0.04); acute kidney failure (1.9% vs 2.3%), adjudicated acute pancreatitis (0.2% vs 0.3%), and malignancy (4.8% vs 4.7%) did not differ significantly.
 
 ### Cardiovascular Outcomes Trials — Injectable Semaglutide
 - **SUSTAIN-6 (T2DM, high CV risk; n=3,297; 2 years):** Primary MACE HR 0.74 (P=0.02 for noninferiority; P=0.02 for superiority); nonfatal stroke HR 1.61 (NS)
@@ -132,6 +136,7 @@ The SELECT trial is the landmark RCT establishing semaglutide MACE benefit in pa
 - Related to [[sources/tirzepatide-hfpef-summit-nejm-2025]] — SUMMIT RCT; comparative context
 
 ## Sources
+- [[sources/Semaglutide-Cardiovascular-Obesity-NEJM-2023]]
 - [[sources/semaglutide-stephfpef-nejm-2023]]
 - [[sources/semaglutide-stephfpef-dm-nejm-2024]]
 - [[sources/tirzepatide-hfpef-summit-nejm-2025]]

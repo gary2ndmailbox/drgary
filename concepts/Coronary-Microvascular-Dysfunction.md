@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Coronary Microvascular Dysfunction"
 tags: [coronary-microvascular-dysfunction, MINOCA, ischemia, coronary-artery-disease, anoca-inoca]
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 aliases: ["CMD", "MVD", "INOCA", "ANOCA", "ANOCA/INOCA", "Microvascular Angina"]
 summary: "Coronary microvascular dysfunction (CMD) is structural or functional impairment of the coronary microcirculation (<0.5 mm vessels) underlying ANOCA/INOCA, HFpEF microvascular angina, and selected MINOCA presentations, diagnosed via invasive coronary functional testing (ESC 2024 Class I/B) and managed with endotype-guided therapy."
 ---
@@ -56,20 +56,21 @@ All patients with ANOCA/INOCA require lifestyle optimization (smoking cessation,
 
 | Endotype / Clinical Target | Recommended / Considered Pharmacotherapy | 2024 ESC Class / LOE & Evidence |
 |---|---|---|
-| **Overall ANOCA/INOCA strategy** | Stratified medical therapy guided by ICFT results | **IIa/A** (CorMicA: improved angina and QoL) |
+| **Overall ANOCA/INOCA strategy** | Stratified medical therapy guided by ICFT results | **IIa/A** ([[sources/Stratified-Medical-Therapy-JACC-2018|CorMicA]]: improved angina and QoL) |
 | **Endothelial dysfunction & coexisting atherosclerosis** | **ACE-I** (+ statins and aggressive risk-factor control) | **IIa/B** (ACE-I for symptom control) |
 | **Microvascular angina (impaired CFR / high IMR)** | **Beta-blockers** first-line; CCBs (e.g., amlodipine), **ranolazine**, trimetazidine, or ivabradine as alternatives/add-ons | **IIa/B** (demand-ischemia antianginals / beta-blockers) |
 | **Isolated vasospastic angina (epicardial or microvascular spasm)** | **Calcium channel blockers** first-line (high-dose diltiazem up to 960 mg/day or non-DHP + DHP CCB in severe spasm); **long-acting nitrates** or nicorandil to prevent recurrence | **I/A** (CCBs), **IIa/B** (nitrates) |
 | **Overlapping endotypes** | Combination therapy with nitrates, CCBs, and other vasodilators (e.g., ranolazine) | **IIb/B** |
 | **Adjunctive / refractory options (lower-level evidence)** | Dipyridamole, l-arginine, visceral analgesics (imipramine, aminophylline), spinal cord stimulation; coronary sinus reducer under evaluation (COSIMA, COSIRA-II) | Small RCT / observational evidence ([[sources/minoca-aha-2019]]; [[sources/2024-ESC-Guidelines-EHJ-2024]]) |
 
+- **Primary randomized evidence ([[sources/Stratified-Medical-Therapy-JACC-2018|CorMicA]], rating: high):** In this two-center Scottish sham-controlled trial of 151 outpatients with angina and nonobstructive CAD (73.5% women; median age 61.0 years; 134/151 [88.7%] with abnormal coronary vascular function: 51.7% isolated MVA, 16.6% isolated VSA, 20.5% mixed, 11.3% normal), disclosing IDP findings (FFR, CFR <2.0, IMR ≥25, and acetylcholine provocation) to guide stratified therapy improved the 6-month Seattle Angina Questionnaire summary score by 11.68 units (67.5 vs 51.8; 95% CI 4.99–18.37; P=0.001), reduced angina limitation (+14.50 U; P<0.001) and frequency (+9.29 U; P=0.040), and improved EQ-5D-5L index (+0.10; 95% CI 0.01–0.18; P=0.024) and VAS (+14.54; P<0.001) with better illness perception (B-IPQ −8.34; P=0.001). Disclosed testing reduced missed MVA/VSA diagnoses (2.7% vs 35.5%; RR 0.08, 95% CI 0.02–0.30; P<0.001), increased tailored antianginal therapy (86.5% vs 30.3%; RR 2.82; P<0.001), and increased 6-month use of CCBs (50.7% vs 21.1%; P=0.001), ACE inhibitors/ARBs (58.7% vs 36.8%; P=0.009), and statins (88.0% vs 53.9%; P<0.001). Six-month MACCE was identical (2.6% [2/75] vs 2.6% [2/76]; RR 1.01; P=1.000), with no IDP-related serious adverse events (1 persistent AF cardioverted same day; 8 [5.3%] self-limiting paroxysmal AF during ACh).
 - Conventional antianginals (especially nitrates) are generally less effective in isolated microvascular angina than in obstructive epicardial CAD, and oral diltiazem (up to 360 mg/day for 6 weeks) did not improve symptoms or QoL in a small CMD RCT despite reducing epicardial spasm ([[sources/2024-ESC-Guidelines-EHJ-2024]]; [[sources/minoca-aha-2019]]).
 - Ongoing outcome trials include **WARRIOR** (intensive statin + ACE-I/ARB vs usual care in symptomatic women with ANOCA) and **PRIZE** (zibotentan, an oral endothelin-A receptor antagonist, in microvascular angina) ([[sources/2024-ESC-Guidelines-EHJ-2024]]).
 
 ## Contradictions / Open Questions
 
-- **Transatlantic COR gap for ICFT:** 2024 ESC CCS upgrades ICFT to **Class I/B** in persistently symptomatic poor-QoL ANOCA/INOCA, whereas 2023 AHA/ACC CCD assigns **COR 2a/B-R** (based largely on CorMicA, n=151), reflecting differing thresholds for mandating invasive provocation without large multicenter outcome RCTs ([[sources/2024-ESC-Guidelines-EHJ-2024]], rating: very high).
-- **CFR threshold and modality discordance:** Historical AHA criteria use CFR <2.0, whereas 2024 ESC recommends **<2.5** for both Doppler and thermodilution because thermodilution <2.0 has low sensitivity; meanwhile, non-invasive MFR estimates across PET, CMR, MCE, and LAD Doppler show only modest inter-modality correlation and require calibration against invasive testing ([[sources/2024-ESC-Guidelines-EHJ-2024]]; [[sources/minoca-aha-2019]], rating: high).
+- **Transatlantic COR gap for ICFT:** 2024 ESC CCS upgrades ICFT to **Class I/B** in persistently symptomatic poor-QoL ANOCA/INOCA, whereas 2023 AHA/ACC CCD assigns **COR 2a/B-R** (based largely on [[sources/Stratified-Medical-Therapy-JACC-2018|CorMicA]], n=151, two Scottish centers, unblinded clinician awareness of allocation), reflecting differing thresholds for mandating invasive provocation without large multicenter outcome RCTs ([[sources/2024-ESC-Guidelines-EHJ-2024]], rating: very high; [[sources/Stratified-Medical-Therapy-JACC-2018]], rating: high).
+- **CFR threshold and modality discordance:** Historical AHA criteria and [[sources/Stratified-Medical-Therapy-JACC-2018|CorMicA]] use CFR <2.0, whereas 2024 ESC recommends **<2.5** for both Doppler and thermodilution because thermodilution <2.0 has low sensitivity; meanwhile, non-invasive MFR estimates across PET, CMR, MCE, and LAD Doppler show only modest inter-modality correlation and require calibration against invasive testing ([[sources/2024-ESC-Guidelines-EHJ-2024]]; [[sources/minoca-aha-2019]], rating: high).
 - **Empirical therapy and antithrombotic uncertainty:** Endotype-targeted pharmacotherapy remains largely empirical pending WARRIOR and PRIZE, and the role of antiplatelet therapy in ANOCA/INOCA without obstructive atherosclerosis is unestablished ([[sources/2024-ESC-Guidelines-EHJ-2024]]).
 - **CMD as cause vs consequence of MINOCA:** Directionality between microvascular dysfunction and myocardial injury in MINOCA remains unresolved without prospective mechanistic data ([[sources/minoca-aha-2019]]).
 
@@ -85,5 +86,6 @@ All patients with ANOCA/INOCA require lifestyle optimization (smoking cessation,
 ## Sources
 
 - [[sources/2024-ESC-Guidelines-EHJ-2024]]
+- [[sources/Stratified-Medical-Therapy-JACC-2018]]
 - [[sources/minoca-aha-2019]]
 - [[sources/Immune-Mediated-Myocardial-Circ-2026]]

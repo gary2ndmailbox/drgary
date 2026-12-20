@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Subclinical Atherosclerosis"
 tags: [subclinical-atherosclerosis, atherosclerosis, imaging, primary-prevention, coronary-artery-calcium, carotid-ultrasound]
-last_updated: 2026-11-16
+last_updated: 2026-12-20
 ---
 
 # Subclinical Atherosclerosis
@@ -68,6 +68,7 @@ The 40–49 and 50–59 strata were not reported separately in the abstract; the
 - Carotid ultrasound had the highest diagnostic yield, but 18% of people with femoral but not carotid plaque would be missed by carotid imaging alone.
 - Calcium scoring alone does not exclude early coronary atherosclerosis, and a score of 0 should not be interpreted as absence of disease in a young symptomatic or high-risk patient.
 - The 2026 ACC/AHA lipid guideline already uses CAC scoring to reclassify intermediate-risk adults; REACT extends the argument to earlier ages and to noncoronary territories. ([[sources/lipid-aha-2026]])
+- For symptomatic or catheterized patients with non-flow-limiting (FFR >0.80) high-risk vulnerable plaques detected by intracoronary imaging, focal preventive PCI plus optimal medical therapy lowered the 2-year composite of cardiac death, target-vessel MI, ischemia-driven TVR, or unstable/progressive angina hospitalization (0.4% vs 3.4%; ARD −3.0 pp; HR 0.11, 95% CI 0.03–0.36; P=0.0003; overall HR 0.54 over median 4.3–4.4 years) compared with optimal medical therapy alone ([[sources/Preventive-Percutaneous-Coronary-Lancet-2024|PREVENT]], rating: medium — open-label, predominantly East Asian, composite driven by ischemia-driven TVR). However, isolated cardiac death and target-vessel MI showed wide confidence intervals crossing unity, and these findings do not apply to asymptomatic screening.
 
 ## Contradictions / Open Questions
 
@@ -80,6 +81,7 @@ The 40–49 and 50–59 strata were not reported separately in the abstract; the
 - **Which territory should be imaged, and when?** Carotid ultrasound is the highest-yield single test in this cohort, but coronary CT adds coronary-specific information and femoral imaging catches a further 18%. The optimal screening package, interval and population are undefined.
 - **The sex-specific trajectory has no clinical algorithm.** Women develop plaque later but with a steeper midlife rise; whether screening should start later in women, or at the same age, is unresolved.
 - **Statin use may confound the calcium trajectory.** The marked increase in coronary calcification after age 50 may partly reflect higher statin use in older participants, particularly men, rather than disease progression alone.
+- **Focal vulnerable-plaque PCI versus systemic prevention remains unsettled.** Although [[sources/Preventive-Percutaneous-Coronary-Lancet-2024|PREVENT]] (rating: medium — open-label, predominantly East Asian, 84% stable CAD, composite driven by ischemia-driven TVR and angina hospitalization) reduced 2-year target-vessel events, observed rates were far below planned (0.4%/3.4% vs 8.5%/12.0%), one-third received withdrawn bioresorbable scaffolds, and Western/ACS confirmatory trials remain ongoing.
 
 ## Connections
 
@@ -94,3 +96,4 @@ The 40–49 and 50–59 strata were not reported separately in the abstract; the
 
 - [[sources/Silent-Atherosclerosis-NEJM-2026]]
 - [[sources/lipid-aha-2026]]
+- [[sources/Preventive-Percutaneous-Coronary-Lancet-2024]]
