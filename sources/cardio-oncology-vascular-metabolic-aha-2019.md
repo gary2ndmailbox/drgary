@@ -169,7 +169,7 @@ Cardio-oncology, vascular toxicity, venous thromboembolism, cancer-associated th
 - [[concepts/Cancer-Therapy-Related-CV-Toxicity]] — vascular mechanisms of traditional and targeted therapies
 - [[concepts/Cancer-Associated-VTE]] — 7–8× risk; Ottawa score; LMWH preference; DOAC emergence
 - [[concepts/Clonal-Hematopoiesis]] — CHIP as shared cancer/CVD risk factor; DNMT3A/ASXL1/TET2
-- [[concepts/Radiation-Vasculopathy]] — radiation-induced CAD, carotid, peripheral vascular, and autonomic disease
+- [[concepts/Cancer-Therapy-Related-CV-Toxicity|Radiation Vasculopathy]] — radiation-induced CAD, carotid, peripheral vascular, and autonomic disease
 - [[concepts/Preeclampsia]] — sFlt-1/VEGF inhibitor parallel mechanism
 
 ## Key Entities Mentioned

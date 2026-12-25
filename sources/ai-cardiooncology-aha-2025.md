@@ -139,9 +139,9 @@ Artificial intelligence, cardio-oncology, machine learning, precision medicine, 
 ## Key Concepts Mentioned
 - [[concepts/Cardio-Oncology]] — overarching discipline framework; AI as future priority
 - [[concepts/Cancer-Therapy-Related-CV-Toxicity]] — ICI myocarditis imaging, biomarker-guided cardioprotection, multi-omics
-- [[concepts/AI-in-Cardio-Oncology]] — primary concept page for this source
+- [[concepts/Cardio-Oncology|AI in Cardio-Oncology]] — primary concept page for this source
 - [[concepts/Late-Gadolinium-Enhancement]] — ICI myocarditis T1/T2 mapping
-- [[concepts/HFA-ICOS-Risk-Stratification]] — baseline risk stratification context
+- [[concepts/Cardio-Oncology|HFA-ICOS Risk Stratification]] — baseline risk stratification context
 - [[concepts/Torsades-de-Pointes]] — sotalol ECG AI quantification for TdP prediction
 - [[concepts/Drug-Induced-Arrhythmia]] — drug-induced ECG changes and AI prediction
 

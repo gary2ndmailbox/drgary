@@ -524,7 +524,7 @@ Cardio-oncology · Cardiovascular toxicity · Anthracycline · Atrial fibrillati
 ## Key Concepts Mentioned
 - [[concepts/Cardio-Oncology]] — the new clinical discipline integrating cardiology and oncology
 - [[concepts/Cancer-Therapy-Related-CV-Toxicity]] — CTRCD definitions, grading, monitoring, and management
-- [[concepts/HFA-ICOS-Risk-Stratification]] — pre-treatment CV toxicity risk tool
+- [[concepts/Cardio-Oncology|HFA-ICOS Risk Stratification]] — pre-treatment CV toxicity risk tool
 - [[concepts/CHA2DS2-VA]] — stroke risk score; note: this guideline uses CHA2DS2-VASc (older version); updated by ESC 2024 AF guidelines
 - [[concepts/Late-Gadolinium-Enhancement]] — CMR for CTRCD and ICI myocarditis diagnosis
 - [[entities/HFpEF]] — CTRCD may manifest as HFpEF phenotype

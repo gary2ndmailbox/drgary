@@ -111,7 +111,7 @@ AHA Scientific Statements; antiarrhythmic agents; anticoagulants; arrhythmias, c
 - [[concepts/Drug-Induced-Arrhythmia]] — QT prolongation and drug-induced TdP mechanisms
 - [[concepts/Torsades-de-Pointes]] — QT-prolongation complication, management
 - [[concepts/Cancer-Associated-Arrhythmia]] — central new concept
-- [[concepts/Autonomic-Dysfunction-in-Cancer]] — new concept
+- [[concepts/Cancer-Associated-Arrhythmia|Autonomic Dysfunction in Cancer]] — new concept
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — most common arrhythmia in cancer; cancer-specific management

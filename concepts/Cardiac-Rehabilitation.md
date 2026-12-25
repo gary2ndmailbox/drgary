@@ -147,7 +147,7 @@ Traditional CR was built for younger post-surgical patients, leaving older and f
 - [[concepts/Iron-Deficiency-in-HF]] · [[concepts/Cardiac-Resynchronization-Therapy]] · [[entities/COPD]]: key HF comorbidities and device synergy
 - [[concepts/Dyslipidemia]] · [[concepts/Heart-Healthy-Dietary-Patterns]] · [[entities/Obesity|Obesity Paradox]]: secondary-prevention risk-factor targets
 - [[entities/Frailty-in-Cardiovascular-Disease]]: SPPB screening, Otago program, and PIpELINe
-- [[concepts/Autonomic-Dysfunction-in-Cancer]]: cardio-oncology rehabilitation (CORE)
+- [[concepts/Cancer-Associated-Arrhythmia|Autonomic Dysfunction in Cancer]]: cardio-oncology rehabilitation (CORE)
 
 ### Sources
 - [[sources/cardiac-rehab-aha-2024]]

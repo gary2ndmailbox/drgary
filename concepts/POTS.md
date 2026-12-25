@@ -86,7 +86,7 @@ The 2020 CCS statement introduced a novel classification framework to address wi
 ## Connections
 - Related to [[concepts/Inappropriate-Sinus-Tachycardia]] — overlapping sinus tachycardia; POTS induced by orthostatic stress only; IST by any physiologic or emotional stress; 24h Holter distinguishes them
 - Related to [[concepts/Vasovagal-Syncope]] — diagnoses not mutually exclusive; many POTS patients faint occasionally; shared autonomic physiology
-- Related to [[concepts/Autonomic-Dysfunction-in-Cancer]] — overlapping autonomic neuropathy mechanisms
+- Related to [[concepts/Cancer-Associated-Arrhythmia|Autonomic Dysfunction in Cancer]] — overlapping autonomic neuropathy mechanisms
 
 ## Sources
 - [[sources/POTS-IST-VVS-HRS-2015]]

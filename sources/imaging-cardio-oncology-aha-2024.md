@@ -158,7 +158,7 @@ AHA Scientific Statements, amyloidosis, cardiac magnetic resonance imaging, card
 - [[concepts/Cardio-Oncology]] — integrated imaging framework across the cancer care continuum
 - [[concepts/Late-Gadolinium-Enhancement]] — CMR fibrosis/scar in ICI myocarditis and cardiotoxicity
 - [[concepts/Cardiac-Amyloidosis-Imaging]] — 99mTc-PYP SPECT for ATTR; CMR patterns
-- [[concepts/HFA-ICOS-Risk-Stratification]] — baseline risk stratification informing imaging intensity
+- [[concepts/Cardio-Oncology|HFA-ICOS Risk Stratification]] — baseline risk stratification informing imaging intensity
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — arrhythmia toxicity; ibrutinib-associated AF; imaging predictors
