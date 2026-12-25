@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Antithrombotic Strategy in AF with Stable Coronary Artery Disease"
 tags: [atrial-fibrillation, coronary-artery-disease, anticoagulation, antithrombotic-therapy, edoxaban]
-last_updated: 2026-12-20
+last_updated: 2026-12-25
 aliases: ["AF + CAD Anticoagulation", "AFIRE", "EPIC-CAD"]
 summary: "Patients with atrial fibrillation and concomitant stable coronary artery disease require oral anticoagulation for stroke prevention, raising the question of whether dropping antiplatelet therapy after 6–12 months reduces bleeding without ischemic penalty."
 ---
@@ -10,20 +10,23 @@ summary: "Patients with atrial fibrillation and concomitant stable coronary arte
 # Antithrombotic Strategy in AF with Stable Coronary Artery Disease
 
 ## Introduction
-Patients with atrial fibrillation (AF) and concomitant stable coronary artery disease (CAD) present a common antithrombotic trade-off: AF increases stroke risk 2–5× and requires long-term oral anticoagulation (OAC), while CAD conventionally uses antiplatelet therapy to prevent ischemic events. Combining OAC with antiplatelet therapy substantially increases bleeding risk. In the chronic stabilized phase (at least 6–12 months after index PCI or ACS), contemporary randomized trials evaluate whether direct oral anticoagulant (DOAC) monotherapy preserves ischemic protection while eliminating excess bleeding. For acute post-PCI management, see [[concepts/DAPT-Strategies]] and [[entities/Atrial-Fibrillation]].
+
+Atrial fibrillation (AF) with stable coronary artery disease (CAD) requires balancing stroke prevention via oral anticoagulation (OAC) against ischemic risk and bleeding from added antiplatelets. After 6–12 months post-PCI or ACS, randomized trials support direct oral anticoagulant (DOAC) monotherapy to lower bleeding without clear ischemic penalty. For acute post-PCI care, see [[concepts/DAPT-Strategies]] and [[entities/Atrial-Fibrillation]].
 
 ## Guideline Recommendations Summary
 
-| Clinical Phase / Scenario | Recommendation | Guideline (COR / LOE) | Key Evidence and Nuance |
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|
-| Early post-PCI triple therapy (OAC + aspirin + clopidogrel) | • Limit triple antithrombotic therapy (TAT) to the shortest duration (≤1 week per EHRA/ESC; 1–4 weeks per ACC/AHA)<br>• Do not switch DOAC to VKA post-PCI | • Class I/A ([[sources/2023-ESC-Guidelines-EHJ-2023\|ESC 2023]])<br>• Class I/B-R ([[sources/ACS-AHA-2025\|ACC/AHA 2025]])<br>• [[sources/noac-ehra-2018\|EHRA 2018]] | Extend up to 1 month only if high stent-thrombosis risk outweighs bleeding (ESC Class IIa/C) |
-| Post-PCI dual therapy (OAC + clopidogrel/P2Y12 inhibitor) | Transition to dual antithrombotic therapy (DAT) for 6–12 months after early TAT to balance stent thrombosis, stroke, and bleeding | • Class I ([[sources/ACS-AHA-2025\|ACC/AHA 2025]])<br>• [[sources/AF-ESC-2024\|ESC AF 2024]] long-term OAC | Supported by PIONEER AF-PCI and RE-DUAL PCI ([[sources/noac-ehra-2018\|EHRA 2018]]) |
-| Chronic stable phase (>12 months post-PCI/ACS or medically managed CAD) | • DOAC monotherapy (discontinuing antiplatelet) may be considered<br>• Do not stop OAC in favor of antiplatelet therapy alone | COR 2b/C-LD ([[sources/CCS-AHA-2023\|AHA/ACC 2023 CCD]]) | Pre-dates [[sources/edoxaban-af-cad-nejm-2024\|EPIC-CAD]] and [[sources/adapt-af-des-nejm-2026\|ADAPT AF-DES]], which strengthen randomized evidence beyond [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019\|AFIRE]] |
-| Ticagrelor or prasugrel in triple therapy | • Contraindicated / not recommended due to prohibitive bleeding risk<br>• Use clopidogrel when combining P2Y12 inhibition with OAC | Class III/C ([[sources/2023-ESC-Guidelines-EHJ-2023\|ESC 2023]]) | Applies to both TAT and routine DAT unless compelling thrombotic indication exists |
+| Early post-PCI triple therapy (OAC + aspirin + clopidogrel) | • Limit triple antithrombotic therapy (TAT) to the shortest duration (≤1 week per EHRA/ESC; 1–4 weeks per ACC/AHA)<br>• Do not switch DOAC to VKA post-PCI | • [[sources/2023-ESC-Guidelines-EHJ-2023\|ESC 2023]]: ≤1 week default; extend up to 1 month only if high stent-thrombosis risk outweighs bleeding (IIa/C)<br>• [[sources/ACS-AHA-2025\|ACC/AHA 2025]]: 1–4 weeks permitted<br>• [[sources/noac-ehra-2018\|EHRA 2018]]: advises against switching DOAC to VKA | I/A (ESC 2023); I/B-R (ACC/AHA 2025) |
+| Post-PCI dual therapy (OAC + clopidogrel/P2Y12 inhibitor) | Transition to dual antithrombotic therapy (DAT) for 6–12 months after early TAT to balance stent thrombosis, stroke, and bleeding | • Supported by PIONEER AF-PCI and RE-DUAL PCI ([[sources/noac-ehra-2018\|EHRA 2018]])<br>• [[sources/AF-ESC-2024\|ESC AF 2024]] reinforces long-term OAC across chronic management | Class I (ACC/AHA 2025) |
+| Chronic stable phase (>12 months post-PCI/ACS or medically managed CAD) | • DOAC monotherapy (discontinuing antiplatelet) may be considered<br>• Do not stop OAC in favor of antiplatelet therapy alone | • [[sources/CCS-AHA-2023\|AHA/ACC 2023 CCD]] predates [[sources/edoxaban-af-cad-nejm-2024\|EPIC-CAD]] and [[sources/adapt-af-des-nejm-2026\|ADAPT AF-DES]]<br>• Newer trials strengthen randomized support beyond [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019\|AFIRE]] | 2b/C-LD (AHA/ACC 2023 CCD) |
+| Ticagrelor or prasugrel in triple therapy | • Not recommended due to prohibitive bleeding risk<br>• Use clopidogrel when combining P2Y12 inhibition with OAC | • [[sources/2023-ESC-Guidelines-EHJ-2023\|ESC 2023]] advises against potent P2Y12 inhibitors in TAT and routine DAT<br>• Exception only if compelling thrombotic indication outweighs bleeding | III/C (ESC 2023) |
 
 ## Detailed Discussion
 
 ### Post-PCI to Chronic Phase Timeline Table
+
+Guidelines compress triple therapy to ≤1–4 weeks, prohibit ticagrelor/prasugrel in TAT, and transition through 6–12 months of dual therapy to chronic DOAC monotherapy because cumulative bleeding rises steeply with each added agent while stent-thrombosis risk falls rapidly after early healing.
 
 | Time Window | Preferred Regimen | Key Trial / Guideline Anchor | Practical Bedside Check |
 |---|---|---|---|
@@ -33,6 +36,8 @@ Patients with atrial fibrillation (AF) and concomitant stable coronary artery di
 | Beyond 12 months (or ≥6 months post-elective PCI in EPIC-CAD) | • DOAC monotherapy<br>• Discontinue aspirin or clopidogrel | [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019\|AFIRE]], [[sources/edoxaban-af-cad-nejm-2024\|EPIC-CAD]], [[sources/adapt-af-des-nejm-2026\|ADAPT AF-DES]] | • Never discontinue OAC in favor of antiplatelet monotherapy<br>• Confirm appropriate NOAC dosing |
 
 ### Landmark RCT Comparison Table (Stable CAD + AF)
+
+Three East Asian DOAC trials anchor the chronic-phase monotherapy recommendation: [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019|AFIRE]] (rivaroxaban), [[sources/edoxaban-af-cad-nejm-2024|EPIC-CAD]] (edoxaban), and [[sources/adapt-af-des-nejm-2026|ADAPT AF-DES]] (apixaban/rivaroxaban) each reduced major bleeding and NACE without clear ischemic excess, strengthening evidence beyond the halted warfarin trial OAC-ALONE.
 
 | Trial (Year, Journal) | Design and Population | Randomized Arms | Primary Outcome (Monotherapy vs Combo) | Bleeding Outcome | Ischemic Components and Key Caveats |
 |---|---|---|---|---|---|
@@ -56,7 +61,7 @@ Patients with atrial fibrillation (AF) and concomitant stable coronary artery di
 - **No stent-thrombosis penalty at >1 year:** Dropping clopidogrel beyond 1 year after contemporary DES yielded 0.4% stent thrombosis in both arms of [[sources/adapt-af-des-nejm-2026|ADAPT AF-DES]]. Both aspirin and P2Y12 inhibitors confer similar bleeding excess when paired with OAC in the chronic phase.
 - **Guideline trajectory:** Together, [[sources/edoxaban-af-cad-nejm-2024|EPIC-CAD]] (medically managed and revascularized CAD) and [[sources/adapt-af-des-nejm-2026|ADAPT AF-DES]] (DES ≥1 year vs clopidogrel) provide two independent randomized trials supporting a stronger recommendation class than the existing COR 2b/C-LD based on AFIRE, though neither has yet been incorporated into a published guideline.
 
-## Other Subtopics & Lower-Level Evidence
+## Other Subtopics & Evidences
 
 ### Foundational Dual vs Triple Therapy Trials (2018 EHRA)
 - **PIONEER AF-PCI (rivaroxaban):** Rivaroxaban 15 mg daily + P2Y12 inhibitor vs VKA triple therapy in AF + PCI significantly lowered clinically significant bleeding; used non-standard rivaroxaban dosing and was underpowered for ischemic efficacy ([[sources/noac-ehra-2018]], rating: high).
@@ -64,8 +69,7 @@ Patients with atrial fibrillation (AF) and concomitant stable coronary artery di
 - **2018 EHRA synthesis:** Limit triple therapy to ≤1 week, transition to OAC + P2Y12, and avoid switching to VKA post-PCI ([[sources/noac-ehra-2018]], rating: high).
 
 ### Earlier Transition Before 6–12 Months (OPTIMA-AF)
-- [[sources/Month-Versus-12-Lancet-2026|OPTIMA-AF]] (rating: medium; open-label Japanese cohort) randomized 1,079 AF patients undergoing intravascular imaging-guided PCI (94% chronic coronary syndrome; STEMI and NSTEMI excluded) to 1-month vs 12-month dual antithrombotic therapy before DOAC monotherapy.
-- At 12 months, 1-month dual therapy met prespecified noninferiority (5.0 pp margin) for all-cause death or thromboembolic events (5.4% vs 4.3%; difference +1.1 pp, 95% CI −1.5 to 3.6; HR 1.25, 95% CI 0.73–2.17) and reduced ISTH major or CRNM bleeding (4.5% vs 8.8%; difference −4.4 pp, 95% CI −7.3 to −1.4; HR 0.50, 95% CI 0.30–0.81; P=0.0041). Lower-than-expected control event rates and numerically higher all-cause death (4.1% vs 2.8%) warrant caution.
+- [[sources/Month-Versus-12-Lancet-2026|OPTIMA-AF]] (rating: medium; n=1,079; 94% CCS; STEMI/NSTEMI excluded) showed 1-month vs 12-month dual therapy before DOAC monotherapy met noninferiority for death/thromboembolism (5.4% vs 4.3%; HR 1.25, 95% CI 0.73–2.17) and halved major/CRNM bleeding (4.5% vs 8.8%; HR 0.50, 95% CI 0.30–0.81; P=0.0041). Lower-than-expected control event rates and numeric all-cause death imbalance (4.1% vs 2.8%) preclude routine early transition outside trials.
 
 ## Knowledge Gaps
 - **Limited statistical power for ischemic events:** In [[sources/edoxaban-af-cad-nejm-2024|EPIC-CAD]], ischemic events had HR 1.23 (95% CI 0.48–3.10); in [[sources/adapt-af-des-nejm-2026|ADAPT AF-DES]], stroke occurred in 5 vs 4 patients and the ischemic composite CI crossed unity (HR 0.84; 0.43–1.63). A small ischemic cost from stopping antiplatelet therapy cannot be excluded definitively.

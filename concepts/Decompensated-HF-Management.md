@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Decompensated Heart Failure Management"
 tags: [heart-failure, decompensated-heart-failure, acute-heart-failure, diuretics, pulmonary-edema, decongestion, guidelines]
-last_updated: 2026-12-20
+last_updated: 2026-12-25
 aliases: ["ADHF", "Acute Heart Failure", "AHF"]
 summary: "Acute and decompensated HF pathway (ESC 2026): four clinical categories, natriuretic peptide triage, natriuresis-guided decongestion (ADVOR, CLOROTIC, PUSH-AHF), in-hospital GDMT initiation (EMPULSE, DAPA ACT HF-TIMI 68, PIONEER-HF), and STRONG-HF 6-week transition."
 ---
@@ -11,26 +11,26 @@ summary: "Acute and decompensated HF pathway (ESC 2026): four clinical categorie
 
 ## Introduction
 
-[[sources/HF-ESC-2026|ESC 2026 HF]] (rating: very high) replaced "acute heart failure" with **decompensated heart failure (DHF)** — acute or gradual onset of symptoms and/or signs severe enough to require urgent attention and therapy escalation across inpatient, emergency, or unplanned ambulatory care — reflecting that most episodes represent failed compensation of chronic disease rather than isolated acute events. DHF carries 3–10% in-hospital mortality, 20–30% one-year mortality, >50% five-year mortality, and 35–44% one-year rehospitalization. ESC 2026 divides presentations into four overlapping categories: decompensated left-sided HF, decompensated right-sided HF, acute pulmonary edema, and [[concepts/Cardiogenic-Shock]] (managed in full on its dedicated page). Modern management integrates early objective decongestion with pre-discharge foundational therapy initiation and intensive six-week post-discharge up-titration ([[sources/Safety-Tolerability-Efficacy-Lancet-2022|STRONG-HF]], rating: very high).
+Decompensated heart failure (DHF) denotes acute or worsening HF symptoms requiring urgent escalation of therapy, replacing "acute heart failure" in [[sources/HF-ESC-2026|ESC 2026 HF]]. It carries 3–10% in-hospital mortality, 20–30% one-year mortality, and 35–44% one-year rehospitalization across four categories: left-sided HF, right-sided HF, pulmonary edema, and [[concepts/Cardiogenic-Shock]]. Modern care pairs objective decongestion with pre-discharge foundational therapy and six-week transition follow-up ([[sources/Safety-Tolerability-Efficacy-Lancet-2022|STRONG-HF]]).
 
 ## Guideline Recommendations Summary
 
-| Domain | Recommendation | Class / LOE | Guideline |
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|
-| First-line decongestion | • Intravenous loop diuretics<br>• Objective response checks (2-h urine Na⁺ ≥70 mEq/L or 6-h output ≥100 mL/h) | I / A | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
-| Sequential nephron blockade | • Short-term IV acetazolamide (500 mg daily × 3 d)<br>• Or oral eGFR-dosed hydrochlorothiazide for volume overload/resistance | IIa / B1 | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
-| Natriuresis-guided titration | Serial spot urine Na⁺-guided loop escalation (<70 mmol/L threshold) to augment natriuresis/diuresis | IIb / B1 | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
-| In-hospital SGLT2i initiation | • Start oral SGLT2 inhibitor in hospital after initial hemodynamic stabilization<br>• Across LVEF and diabetes status | I / B1 | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
-| Rapid GDMT & 6-week transition | • Pre-discharge GDMT initiation/escalation to ≥50% target<br>• 100% by wk 2<br>• Frequent visits over first 6 weeks | I / B2 | • [[sources/HF-ESC-2026\|ESC 2026 HF]]<br>• [[sources/HF-update-ESC-2023\|ESC 2023 HF Update]] |
-| In-hospital ARNI initiation | • Safe de novo or switch initiation of [[entities/Sacubitril-Valsartan]]<br>• Once stabilized (SBP ≥100, off IV vasoactives) | Endorsed in HFrEF | [[sources/2024-ACC-Expert-JACC-2024\|ACC 2024 HFrEF ECDP]] |
-| Vasoactive agents | • IV vasodilators only if SBP >110 mm Hg<br>• Inotropes strictly for low-output hypoperfusion<br>• Norepinephrine first-line vasopressor | IIb / C each | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
-| Opiates & unselected MCS | • Avoid routine opiates for dyspnea<br>• Avoid routine IABP or unselected temporary MCS in MI-related shock | • III / C (opiates)<br>• III / B1 (MCS/IABP) | [[sources/HF-ESC-2026\|ESC 2026 HF]] |
+| First-line decongestion | • Intravenous loop diuretics<br>• Objective response checks (2-h urine Na⁺ ≥70 mEq/L or 6-h output ≥100 mL/h) | [[sources/HF-ESC-2026\|ESC 2026 HF]]: I/A | Strong (I/A) |
+| Sequential nephron blockade | • Short-term IV acetazolamide (500 mg daily × 3 d)<br>• Or oral eGFR-dosed hydrochlorothiazide for volume overload/resistance | [[sources/HF-ESC-2026\|ESC 2026 HF]]: IIa/B1 | Moderate (IIa/B1) |
+| Natriuresis-guided titration | Serial spot urine Na⁺-guided loop escalation (<70 mmol/L threshold) to augment natriuresis/diuresis | [[sources/HF-ESC-2026\|ESC 2026 HF]]: IIb/B1 | Conditional (IIb/B1) |
+| In-hospital SGLT2i initiation | • Start oral SGLT2 inhibitor in hospital after initial hemodynamic stabilization<br>• Across LVEF and diabetes status | [[sources/HF-ESC-2026\|ESC 2026 HF]]: I/B1 | Strong (I/B1) |
+| Rapid GDMT & 6-week transition | • Pre-discharge GDMT initiation/escalation to ≥50% target<br>• 100% by wk 2<br>• Frequent visits over first 6 weeks | • [[sources/HF-ESC-2026\|ESC 2026 HF]]: I/B2<br>• [[sources/HF-update-ESC-2023\|ESC 2023 HF Update]]: I/B2 | Strong (I/B2) |
+| In-hospital ARNI initiation | Safe de novo or switch initiation of [[entities/Sacubitril-Valsartan]] once stabilized (SBP ≥100, off IV vasoactives) | [[sources/2024-ACC-Expert-JACC-2024\|ACC 2024 HFrEF ECDP]]: endorsed in HFrEF | Endorsed in HFrEF |
+| Vasoactive agents | • IV vasodilators only if SBP >110 mm Hg<br>• Inotropes strictly for low-output hypoperfusion<br>• Norepinephrine first-line vasopressor | [[sources/HF-ESC-2026\|ESC 2026 HF]]: IIb/C each | Conditional (IIb/C) |
+| Opiates & unselected MCS | • Avoid routine opiates for dyspnea<br>• Avoid routine IABP or unselected temporary MCS in MI-related shock | • [[sources/HF-ESC-2026\|ESC 2026 HF]]: opiates III/C<br>• Routine MCS/IABP III/B1 | Harm (III/B1–C) |
 
 ## Detailed Discussion
 
 ### Triage, Natriuretic Peptides, and Four Clinical Categories
 
-Use natriuretic peptides alongside clinical congestion assessment (noting lower levels in obesity and higher levels in AF and CKD; [[sources/HF-ESC-2026|ESC 2026 HF]]):
+Age-banded natriuretic peptides and hemodynamic phenotyping identify normotensive hypoperfusion early so patients are triaged immediately to ward, resuscitation, or shock-team care. Use natriuretic peptides alongside clinical congestion assessment (noting lower levels in obesity and higher levels in AF and CKD; [[sources/HF-ESC-2026|ESC 2026 HF]], rating: very high):
 - **Rule-out thresholds:** NT-proBNP <300 pg/mL, BNP <100 pg/mL, or MR-proANP <120 pg/mL.
 - **Age-banded rule-in:** NT-proBNP >450 pg/mL (<50 y), >900 pg/mL (50–74 y), or >1,800 pg/mL (>74 y).
 - **Very high risk:** NT-proBNP >5,000 pg/mL generally warrants hospital admission.
@@ -46,7 +46,7 @@ Categories overlap and evolve rapidly; recognizing transition into normotensive 
 
 ### Decongestion, Sequential Nephron Blockade, and Natriuresis Guidance
 
-Intravenous loop diuretics are first-line (Class I/A), with bedside efficacy audited objectively rather than assumed: **spot urine sodium ≥70 mEq/L at 2 hours** or **urine output ≥100 mL/h over the first 6 hours**. Monitor blood pressure, heart rate, oxygen saturation, respiratory rate, and input/output every 30–60 minutes during stabilization, alongside daily weights, creatinine, and electrolytes. Continue decongestion despite a creatinine rise up to 50% (if eGFR remains >15 mL/min/1.73 m²) when diuretic response is brisk ([[sources/CVD-CKD-ESC-2026|ESC 2026 CVD-CKD]], rating: very high).
+Auditing urine sodium and hourly output early replaces empiric dosing so diuretic resistance is detected and treated before discharge with persistent congestion. Intravenous loop diuretics are first-line (Class I/A), checked by **spot urine sodium ≥70 mEq/L at 2 hours** or **urine output ≥100 mL/h over the first 6 hours**. Monitor blood pressure, heart rate, oxygen saturation, respiratory rate, and input/output every 30–60 minutes during stabilization, alongside daily weights, creatinine, and electrolytes. Continue decongestion despite a creatinine rise up to 50% (if eGFR remains >15 mL/min/1.73 m²) when diuretic response is brisk ([[sources/CVD-CKD-ESC-2026|ESC 2026 CVD-CKD]], rating: very high).
 
 | Decongestion Trial | Regimen & Population | Primary Endpoint | Hard Clinical Outcomes | Principal Safety Trade-Off |
 |---|---|---|---|---|
@@ -58,20 +58,22 @@ For mechanisms of loop braking, distal tubular hypertrophy, and escalation to ul
 
 ### Vasoactive Agents and Right-Sided Decompensation
 
+Restricting vasoactives to specific hemodynamic phenotypes avoids hypotension, arrhythmias, and harm from routine vasodilators, inotropes, or opiates.
+
 - **Selective vasoactives (all ESC IIb/C):** Reserve IV vasodilators for hypertensive congestion (SBP >110 mm Hg), inotropes strictly for low-output end-organ hypoperfusion (arrhythmia and ischemia risk), and norepinephrine as first-line vasopressor for organ-threatening hypotension. Routine opiates are contraindicated (**Class III/C**) due to worse outcomes without benefit.
 - **Decompensated right-sided HF:** Identify RV-dominant congestion (elevated RAP with normal/low PCWP) before aggressive fluid removal, as excessive diuresis precipitates preload-dependent hypotension; conversely, relieving renal venous congestion often improves GFR when RV filling pressure is markedly elevated ([[concepts/Right-Ventricular-Failure]]).
 
 ### In-Hospital GDMT Initiation and the Six-Week Vulnerable Window
 
-Stabilized hospitalization is the decisive launchpad for chronic disease-modifying therapy (stabilization criteria: SBP ≥100 mm Hg without symptomatic hypotension, no IV inotropes for ≥24 h, and no IV vasodilators or loop diuretic escalation for ≥6–12 h):
+Using stabilized hospitalization as the initiation launchpad prevents therapy inertia and protects patients during the high-readmission six-week vulnerable phase (stabilization criteria: SBP ≥100 mm Hg without symptomatic hypotension, no IV inotropes for ≥24 h, and no IV vasodilators or loop diuretic escalation for ≥6–12 h).
 
-- **In-hospital SGLT2 inhibitors (Class I/B1) & 2025 post-guideline update:**
-  - In [[sources/SGLT2-Inhibitor-Empagliflozin-NatMed-2022|EMPULSE]] (rating: very high; n=530, 33% de novo, LVEF ≤40% and >40%, median day 3), empagliflozin 10 mg daily improved the 90-day hierarchical composite (death, HF events, ≥5-pt KCCQ-TSS) with **win ratio 1.36 (95% CI 1.09–1.68; P=0.0054; wins 53.9% vs 39.7%)**, enhanced diuretic response, and lowered SAEs (32.3% vs 43.6%) and acute renal failure (7.7% vs 12.1%) with zero DKA.
-  - In [[sources/Dapagliflozin-Hospitalized-Heart-Circ-2025|DAPA ACT HF-TIMI 68]] (rating: high; n=2,401 across 210 sites, 44.7% de novo, 30.6% discharge ARNI), 60-day dapagliflozin 10 mg daily did **not** meet its primary endpoint of CV death or worsening HF (**10.9% vs 12.7%; HR 0.86, 95% CI 0.68–1.08; P=0.20**; all-cause death 3.0% vs 4.5%, HR 0.66, 0.43–1.00), with slightly more hypotension (3.6% vs 2.2%) and worsening renal function (5.9% vs 4.7%). However, its prespecified meta-analysis pooling DAPA ACT HF-TIMI 68, EMPULSE, and inpatient SOLOIST-WHF (N=3,527) showed significant reductions in early CV death/WHF (**HR 0.71, 95% CI 0.54–0.93; P=0.012**) and all-cause death (**HR 0.57, 95% CI 0.41–0.80; P=0.001**).
-- **In-hospital ARNI initiation in HFrEF:** In [[sources/Angiotensin-Neprilysin-Inhibition-NEJM-2019|PIONEER-HF]] (rating: very high; n=881, LVEF ≤40%, 34.4% de novo, 52.1% RAASi-naive, 35.9% Black, median 68 h post-admission), inpatient [[entities/Sacubitril-Valsartan]] reduced time-averaged NT-proBNP by **−46.7% vs −25.3% (ratio 0.71, 95% CI 0.63–0.81; P<0.001)** by week 1 onward, with lower exploratory 8-week HF rehospitalization (**8.0% vs 13.8%; HR 0.56, 0.37–0.84**) and safety comparable to enalapril (WRF 13.6% vs 14.7%; K⁺ ≥5.5 11.6% vs 9.3%; hypotension 15.0% vs 12.7%; angioedema 0.2% vs 1.4%).
-- **Pre-discharge rapid titration & 6-week transition (Class I/B2):** In [[sources/Safety-Tolerability-Efficacy-Lancet-2022|STRONG-HF]] (rating: very high; n=1,078 across any LVEF, stopped early for efficacy), escalating RAASi, beta-blockers, and MRAs to ≥50% target pre-discharge and 100% by week 2 with structured visits at **weeks 1, 2, 3, and 6** (monitoring congestion, SBP ≥95, HR ≥55, K⁺ ≤5.0, eGFR ≥30, and NT-proBNP) cut 180-day all-cause death or HF readmission from **23.3% to 15.2% (ARD −8.1%, aRR 0.66, 95% CI 0.50–0.86; P=0.0021)** and HF readmissions from 17.1% to 9.5% (aRR 0.56), with similar SAEs (16% vs 17%) despite more non-serious hypotension/hyperkalemia alerts (41% vs 29%). Handover to long-term management continues on [[entities/HFrEF]], [[entities/HFpEF]], and [[concepts/Cardiac-Rehabilitation-HF]].
+- **In-hospital SGLT2 inhibitors (Class I/B1) & 2025 update:**
+  - In [[sources/SGLT2-Inhibitor-Empagliflozin-NatMed-2022|EMPULSE]] (n=530, LVEF ≤40% and >40%, median day 3), empagliflozin 10 mg daily improved the 90-day hierarchical clinical-benefit composite (win ratio 1.36, 95% CI 1.09–1.68; P=0.0054) with fewer SAEs (32.3% vs 43.6%) and no DKA.
+  - In [[sources/Dapagliflozin-Hospitalized-Heart-Circ-2025|DAPA ACT HF-TIMI 68]] (n=2,401), 60-day dapagliflozin 10 mg daily missed its primary CV death or worsening HF endpoint (10.9% vs 12.7%; HR 0.86, 95% CI 0.68–1.08; P=0.20). However, its prespecified inpatient meta-analysis (N=3,527) showed lower early CV death/WHF (HR 0.71, P=0.012) and all-cause death (HR 0.57, P=0.001).
+- **In-hospital ARNI initiation in HFrEF:** In [[sources/Angiotensin-Neprilysin-Inhibition-NEJM-2019|PIONEER-HF]] (n=881, LVEF ≤40%, median 68 h post-admission), inpatient [[entities/Sacubitril-Valsartan]] reduced time-averaged NT-proBNP (−46.7% vs −25.3%; ratio 0.71, P<0.001) with lower exploratory 8-week HF rehospitalization (8.0% vs 13.8%; HR 0.56). Safety (WRF, hyperkalemia, hypotension, angioedema) matched enalapril.
+- **Pre-discharge rapid titration & 6-week transition (Class I/B2):** In [[sources/Safety-Tolerability-Efficacy-Lancet-2022|STRONG-HF]] (n=1,078 across any LVEF), escalating RAASi, beta-blockers, and MRAs to ≥50% target pre-discharge and 100% by week 2 with visits at weeks 1, 2, 3, and 6 reduced 180-day death or HF readmission (15.2% vs 23.3%; ARD −8.1%, aRR 0.66, P=0.0021). Handover to long-term management continues on [[entities/HFrEF]], [[entities/HFpEF]], and [[concepts/Cardiac-Rehabilitation-HF]].
 
-## Other Subtopics & Lower-Level Evidence
+## Other Subtopics & Evidences
 
 - **Hong Kong Hospital Authority operational divergence:** [[sources/Handbook-HA-2024|HA Handbook v9.1]] (rating: high) still lists morphine 2–5 mg IV in acute pulmonary edema, conflicting directly with ESC 2026's **Class III/C** recommendation against routine opiates.
 - **VTE prophylaxis in DHF:** ESC 2026 issues no specific DHF-tailored anticoagulation recommendation beyond general hospitalized medical VTE prophylaxis because no dedicated DHF trial exists.
