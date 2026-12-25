@@ -134,11 +134,11 @@ Cardiac rehabilitation; exercise training; heart failure; HF-ACTION; FITT; exerc
 - Only 8–15% of prior ET RCTs sufficiently described exercise protocols, limiting evidence synthesis
 
 ## Key Concepts Mentioned
-- [[concepts/Cardiac-Rehabilitation-HF]] — comprehensive CR program for HF; main concept generated from this source
+- [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]] — comprehensive CR program for HF; main concept generated from this source
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — used for baseline evaluation and exercise prescription development in CR
 - [[concepts/Iron-Deficiency-in-HF]] — nutritional consideration in CR program planning
 - [[entities/COPD]] — COPD coexistence affects ET tolerance and prescription
-- [[concepts/CAM-in-Heart-Failure]] — yoga, tai chi mentioned as complementary exercise modalities in CR
+- [[entities/Heart-Failure|CAM in Heart Failure]] — yoga, tai chi mentioned as complementary exercise modalities in CR
 
 ## Key Entities Mentioned
 - HF-ACTION trial — largest RCT of ET in HFrEF; backbone of CR evidence

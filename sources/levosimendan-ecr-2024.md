@@ -134,7 +134,7 @@ Cardiogenic shock, levosimendan, calcium sensitiser, KATP channel, inotrope, mec
 - [[concepts/Cardiogenic-Shock]] — CS definition, pathophysiology, SCAI classification
 - [[concepts/Cardiogenic-Shock]] — A–E staging referenced throughout
 - [[concepts/Right-Ventricular-Failure]] — RV haemodynamic effects and pre-LVAD context
-- [[concepts/ECPELLA]] — VA-ECMO weaning evidence
+- [[concepts/Cardiogenic-Shock|ECPELLA]] — VA-ECMO weaning evidence
 
 ## Key Entities Mentioned
 - REVIVE trial — showed higher VT incidence vs placebo

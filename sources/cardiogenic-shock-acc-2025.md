@@ -171,7 +171,7 @@ Daily echo (POCUS minimum), chest X-ray as needed, daily shock team assessment.
 - [[concepts/Pulmonary-Artery-Pulsatility-Index]] — PAPi definition; RV failure marker; thresholds for AMI-CS and pre-LVAD
 
 ## Key Entities Mentioned
-- [[concepts/Cardiogenic-Shock-Trials]] — consolidated randomised evidence: DanGer Shock, IABP-SHOCK II, ECLS-SHOCK, DOREMI and PACCS
+- [[concepts/Cardiogenic-Shock|Cardiogenic Shock Trials]] — consolidated randomised evidence: DanGer Shock, IABP-SHOCK II, ECLS-SHOCK, DOREMI and PACCS
 
 ## Wiki Pages Updated
 - Created wiki/sources/cardiogenic-shock-acc-2025.md (this file)

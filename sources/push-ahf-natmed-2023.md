@@ -119,7 +119,7 @@ Acute heart failure, decompensated heart failure, loop diuretics, bumetanide, na
 - [[concepts/Decompensated-HF-Management]] — PUSH-AHF is the trial behind the ESC 2026 Class IIb/B1 recommendation for urinary-sodium-guided therapy
 - [[concepts/Cardiorenal-Syndrome]] — the congestion-versus-perfusion trade-off that the renal safety data speak to
 - [[concepts/Right-Ventricular-Failure]] — venous congestion as the driver of apparent diuretic failure
-- [[concepts/Cardiac-Rehabilitation-HF]] — not addressed by this trial, but the post-discharge window is where a decongestion benefit would have to act
+- [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]] — not addressed by this trial, but the post-discharge window is where a decongestion benefit would have to act
 
 ## Key Entities Mentioned
 - [[entities/Heart-Failure]] — the syndrome and its phenotypes

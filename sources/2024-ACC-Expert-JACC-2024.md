@@ -188,7 +188,7 @@ ACC Expert Consensus Decision Pathway, heart failure, HFrEF, guideline-directed 
 - [[concepts/Chronic-Kidney-Disease]]: dosing adjustments, eGFR monitoring, and hyperkalemia troubleshooting during GDMT titration
 - [[concepts/Cardiorenal-Syndrome]]: bidirectional HF-CKD interaction and hemodynamic assessment during worsening renal function
 - [[concepts/Iron-Deficiency-in-HF]]: diagnostic thresholds, IV iron for symptoms, lack of oral iron efficacy, and harm of ESAs
-- [[concepts/Cardiac-Rehabilitation-HF]]: structured exercise, symptom tracking (KCCQ), GDMT titration support, and telerehabilitation
+- [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]]: structured exercise, symptom tracking (KCCQ), GDMT titration support, and telerehabilitation
 - [[concepts/Remote-Patient-Monitoring]]: implantable PAP sensors (CHAMPION, GUIDE-HF, MONITOR-HF), intrathoracic impedance, and mobile health
 - [[concepts/Right-Heart-Catheterization]]: selective Class 2a hemodynamic assessment for refractory congestion or advanced HF evaluation
 - [[concepts/Adult-Immunization-CVD]]: influenza, COVID-19, and RSV vaccination in HFrEF

@@ -83,7 +83,7 @@ Maximal oxygen uptake (VO2max) is the finite rate of maximal oxygen transport fr
 ## Connections
 - Related to [[concepts/Athletes-Heart]] — LV compliance, EDV, pericardial constraint, Starling mechanism in elite athletes
 - Related to [[concepts/Cardiopulmonary-Exercise-Testing]] — VO2max measurement; peak VO2 as HF prognostic marker
-- Related to [[concepts/Cardiac-Rehabilitation-HF]] — peak VO2 as exercise prescription basis and CR outcome measure
+- Related to [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]] — peak VO2 as exercise prescription basis and CR outcome measure
 - Related to [[concepts/Pulmonary-Hypertension]] — exercise PH defined by mPAP/CO slope; peak VO2 in PAH risk stratification
 
 ## Sources

@@ -1,107 +1,79 @@
 ---
 dg-publish: true
 title: "Sacubitril–Valsartan (ARNI)"
-tags: [heart-failure, HFrEF, HFpEF, sacubitril-valsartan, angiotensin-neprilysin-inhibition]
-last_updated: 2026-12-20
-aliases: ["Entresto", "ARNI"]
+tags: [heart-failure, HFrEF, HFpEF, sacubitril-valsartan, angiotensin-neprilysin-inhibition, pharmacology]
+last_updated: 2026-12-25
+aliases: ["Entresto", "ARNI", "LCZ696"]
+summary: "First-in-class angiotensin receptor–neprilysin inhibitor (ARNI) that serves as foundational therapy in chronic and stabilized acute HFrEF, with selective lower-EF and women subgroup roles in HFpEF across ACC/AHA, ESC 2026, and CKM guidelines."
 ---
 
 # Sacubitril–Valsartan (ARNI)
 
-## Details
-Sacubitril–valsartan (brand name: Entresto; formerly LCZ696) is an angiotensin receptor–neprilysin inhibitor (ARNI) combining a neprilysin inhibitor prodrug (sacubitril, converted to LBQ657) and an AT1 receptor blocker (valsartan) in a single molecule. Neprilysin inhibition prevents degradation of natriuretic peptides (BNP, ANP, CNP), bradykinin, and adrenomedullin, amplifying their vasodilatory, natriuretic, and antifibrotic effects. Combined AT1R blockade prevents angiotensin II–mediated vasoconstriction and fluid retention. The combination suppresses the renin–angiotensin–aldosterone and sympathetic nervous systems while enhancing the natriuretic peptide system.
+## Introduction
+Sacubitril–valsartan (Entresto; LCZ696) is a first-in-class angiotensin receptor–neprilysin inhibitor (ARNI) combining the neprilysin inhibitor prodrug sacubitril with the AT1 receptor blocker valsartan. It simultaneously enhances vasoactive natriuretic peptides and suppresses the renin–angiotensin–aldosterone system. It is a foundational therapy for [[entities/HFrEF]] and has a selective role in [[entities/HFpEF]] and [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|CKM syndrome]].
 
-**Dosing (target):** Sacubitril 97 mg / valsartan 103 mg twice daily (titrated from sacubitril 24–26/valsartan 26–51 mg BID). Requires 36-hour washout after ACE inhibitor before initiation (angioedema risk).
-
-**Contraindications:** ACE inhibitor co-administration; history of angioedema with ACE inhibitor or ARNI; pregnancy.
-
-## Key Facts
-
-### HFrEF — PARADIGM-HF (Primary Evidence)
-- PARADIGM-HF (McMurray et al., 2014, NEJM): n=8,399 ITT (4,187 LCZ696 / 4,212 enalapril); LVEF ≤40% (amended to ≤35% during trial); NYHA II–IV; BNP ≥150 pg/mL; sacubitril–valsartan vs enalapril 10 mg BID; median 27 months; 1,043 centres, 47 countries; stopped early at third interim analysis for overwhelming benefit. ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
-- **Primary composite (CV death + first HF hospitalisation):** HR 0.80 (95% CI 0.73–0.87; P<0.001); 21.8% vs 26.5%; **NNT = 21**. ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
-- **CV death:** HR 0.80 (95% CI 0.71–0.89; P<0.001); 13.3% vs 16.5%; **NNT = 32.** ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
-- **HF hospitalisation:** HR 0.79 (95% CI 0.71–0.89; P<0.001); 12.8% vs 15.6%. ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
-- **All-cause death:** HR 0.84 (95% CI 0.76–0.93; P<0.001); 17.0% vs 19.8%. ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
-- **KCCQ at 8 months:** Between-group difference +1.64 points (P=0.001); +0.95 points (P=0.004) excluding imputed deaths — statistically significant but below the ~5-point MCID. ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
-- **Safety advantages over enalapril:** Less cough; less creatinine ≥2.5 mg/dL; less potassium >6.0 mmol/L; fewer renal impairment discontinuations (0.7% vs 1.4%, P=0.002); angioedema not significantly different (19 vs 10, P=0.13); more symptomatic hypotension but rare discontinuation for it. ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
-- **Consistent benefit across all 18 prespecified subgroups.** LCZ696 also lowered SBP by 3.2 mmHg more than enalapril, though BP as a time-dependent covariate did not explain the incremental outcome benefit. ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
-- This established sacubitril–valsartan as a pillar of HFrEF therapy — **Class I, Level A/B across all major guidelines.**
-
-### Acute Decompensated HFrEF — PIONEER-HF (In-Hospital Initiation)
-[[sources/Angiotensin-Neprilysin-Inhibition-NEJM-2019|PIONEER-HF]] (Velazquez et al., 2019, NEJM; rating: very high) evaluated in-hospital initiation of sacubitril–valsartan (starting 24/26 mg or 49/51 mg BID, target 97/103 mg BID, after a 36-hour washout and ≥6 hours post-dose observation) versus enalapril (target 10 mg BID) in 881 hemodynamically stabilized patients hospitalized for acute decompensated HFrEF (LVEF ≤40%; 34.4% de novo HF; 52.1% ACE inhibitor/ARB-naive at admission; 35.9% Black; median enrollment 68 hours after presentation; 129 U.S. centers). Eligibility required SBP ≥100 mm Hg for 6 hours with no IV diuretic escalation or IV vasodilators for 6 hours and no IV inotropes for 24 hours.
-
-| PIONEER-HF Endpoint (8 Weeks) | Sacubitril–Valsartan (N=440) | Enalapril (N=441) | Effect (95% CI) |
+## Guideline Recommendations Summary
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|
-| **Primary: Time-averaged NT-proBNP (weeks 4 & 8)** | −46.7% (ratio 0.53) | −25.3% (ratio 0.75) | Ratio 0.71 (0.63–0.81; P<0.001) |
-| NT-proBNP at week 1 | — | — | Ratio 0.76 (0.69–0.85) |
-| High-sensitivity troponin T | −36.6% | −25.2% | Ratio 0.85 (0.77–0.94) |
-| Worsening renal function | 60 (13.6%) | 65 (14.7%) | RR 0.93 (0.67–1.28) |
-| Hyperkalemia (K⁺ ≥5.5 mmol/L) | 51 (11.6%) | 41 (9.3%) | RR 1.25 (0.84–1.84) |
-| Symptomatic hypotension | 66 (15.0%) | 56 (12.7%) | RR 1.18 (0.85–1.64) |
-| Adjudicated angioedema | 1 (0.2%) | 6 (1.4%) | RR 0.17 (0.02–1.38) |
-| Exploratory serious clinical composite | 41 (9.3%) | 74 (16.8%) | HR 0.54 (0.37–0.79) |
-| Exploratory HF rehospitalization | 35 (8.0%) | 61 (13.8%) | HR 0.56 (0.37–0.84) |
-| Exploratory all-cause death | 10 (2.3%) | 15 (3.4%) | HR 0.66 (0.30–1.48) |
+| Chronic symptomatic HFrEF (LVEF ≤40%) | • Replaces ACEi or ARB as preferred renin–angiotensin-axis pillar<br>• Reduces CV death and HF hospitalization vs enalapril (PARADIGM-HF) | • [[sources/HF-AHA-2022\|AHA/ACC 2022]]: COR 1, LOE A for NYHA II–III HFrEF<br>• [[sources/HF-ESC-2026\|ESC 2026]]: Class I, Level A as FMT (ACEi or ARNI); Class I, Level B1 to switch from ACEi/ARB<br>• ESC 2026 defines HFrEF as LVEF <50%, subsuming former HFmrEF | Strong consensus (Class I / COR 1) |
+| Acute decompensated HFrEF (in-hospital initiation) | • Initiate before discharge once hemodynamically stabilized (SBP ≥100 mm Hg)<br>• Requires 36-hour ACEi washout and ≥6-hour post-dose observation | • [[sources/Angiotensin-Neprilysin-Inhibition-NEJM-2019\|PIONEER-HF]] proved greater NT-proBNP reduction and comparable safety vs enalapril<br>• [[sources/HF-ESC-2026\|ESC 2026]]: rapid pre-discharge FMT initiation/uptitration Class I, Level B2 | Strong support post-stabilization |
+| HFmrEF (LVEF 41–49%) | • Reasonable to consider for morbidity/mortality reduction<br>• Overlaps lower-EF boundary of PARAGON-HF | • [[sources/HF-AHA-2022\|AHA/ACC 2022]]: COR 2b, LOE B-R<br>• [[sources/HF-ESC-2021\|ESC 2021]]: Class IIb<br>• [[sources/HF-ESC-2026\|ESC 2026]]: abolished HFmrEF; treats LVEF <50% as HFrEF FMT | Moderate to strong (guideline-dependent) |
+| HFpEF (LVEF ≥50%) | • Not routine universal therapy; PARAGON-HF missed primary endpoint (P=0.06)<br>• Selective benefit signal in lower LVEF (≤57% to 65%) and women | • [[sources/HF-AHA-2022\|AHA/ACC 2022]]: COR 2b, LOE B-R<br>• [[sources/HF-ESC-2021\|ESC 2021]]: no convincing evidence<br>• [[sources/HF-ESC-2026\|ESC 2026]]: Class IIb, Level C (ACEi/ARB/ARNI)<br>• [[sources/HFpEF-ACC-JACC-2026\|ACC 2026 HFpEF ECDP]]: reasonable in women or LVEF ≤57%, especially for BP control | Selective / conditional (Class IIb / COR 2b) |
+| Stage 4 CKM: CKD + HFrEF (eGFR ≥30 mL/min/1.73 m²) | • Preferred over conventional RASi to lower CV death, HF hospitalization, and kidney function loss<br>• Monitor eGFR and K+ within 2 to 4 weeks | • [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN CKM 2026]]: COR 1, LOE A; rated cost-effective vs RASi (moderate certainty)<br>• Use other RASi only if ARNI cannot be initiated | Strong consensus (COR 1, LOE A) |
 
-- **Subgroup consistency and tolerability:** NT-proBNP reduction was consistent across de novo vs prior HF (ratio 0.65 vs 0.72; P-interaction 0.40), ACEi/ARB-naive vs prior users (0.72 vs 0.72; P-interaction 0.98), and Black vs White patients (0.72 vs 0.68; P-interaction 0.13); all 6 angioedema cases on enalapril occurred in Black patients versus 0 on sacubitril–valsartan (1 case in a White patient). Premature discontinuation excluding death was similar (19.6% vs 20.3%), with week-8 target dose reached in 55.2% vs 60.8%. ([[sources/Angiotensin-Neprilysin-Inhibition-NEJM-2019|PIONEER-HF]], rating: very high)
+## Detailed Discussion
 
-### HFrEF — Guideline Recommendation
-- **AHA 2022:** COR 1 in symptomatic HFrEF (LVEF ≤40%) to reduce CV death and HF hospitalisation; replaces ACE-I/ARB.
-- **ESC 2021/2023:** Class I, Level B in HFrEF tolerating ACE inhibitor/ARB; switch to ARNI to further reduce risk.
-- AHA 2022 also supports use in HFmrEF (COR 2b) and HFpEF at lower LVEF (COR 2b, based on PARAGON-HF subgroup).
+### Mechanism, Dosing, and Safety
+Sacubitril is metabolized to LBQ657, which inhibits neprilysin and prevents degradation of natriuretic peptides (BNP, ANP, CNP), bradykinin, and adrenomedullin, driving vasodilation, natriuresis, and antifibrotic signaling. Combined AT1 receptor blockade with valsartan counteracts angiotensin II-mediated vasoconstriction and fluid retention while limiting neurohormonal activation.
 
-### HFpEF — PARAGON-HF (Key Evidence)
-- PARAGON-HF (Solomon et al., 2019, NEJM): n=4,796, LVEF ≥45%, NYHA II–IV, elevated natriuretic peptides, structural heart disease; sacubitril–valsartan vs valsartan (active comparator); median 35 months. ([[sources/arni-paragon-hf-nejm-2019]], rating: very high)
-- **Primary outcome (total HF hospitalisations + CV death):** RR 0.87 (95% CI 0.75–1.01; **P=0.06**) — did not meet significance.
-- HF hospitalisations: RR 0.85 (95% CI 0.72–1.00) — borderline.
-- CV death: HR 0.95 (95% CI 0.79–1.16) — no difference.
-- **Secondary signals (exploratory after primary not met):**
-  - NYHA class improvement at 8 months: 15.0% vs 12.6% (OR 1.45, 95% CI 1.13–1.86)
-  - Worsening renal function: 1.4% vs 2.7% (HR 0.50, 95% CI 0.33–0.77) — significant renal protection
-  - KCCQ score: +1.0 point improvement (95% CI 0.0–2.1) — modest
-- **Subgroup signals:** Possible benefit in LVEF 45–57% (lower EF boundary, overlapping HFmrEF) and in women — hypothesis-generating only. ([[sources/arni-paragon-hf-nejm-2019]], rating: very high)
-- **Safety:** Higher hypotension and angioedema; lower hyperkalemia and elevated creatinine vs valsartan.
+- **Dosing and titration:** Initiate at sacubitril 24 mg / valsartan 26 mg (or 49/51 mg) orally twice daily and titrate to the target dose of sacubitril 97 mg / valsartan 103 mg twice daily every 2 to 4 weeks (or every 1 to 2 weeks per [[sources/HF-ESC-2026|ESC 2026]] rapid FMT uptitration guidance) as tolerated.
+- **Mandatory washout and contraindications:** Wait 36 hours after stopping any ACE inhibitor before initiating ARNI because dual neprilysin and ACE inhibition precipitates bradykinin-mediated angioedema. Contraindications include concurrent ACE inhibitor use, prior angioedema with an ACE inhibitor or ARNI, and pregnancy.
+- **Monitoring and tolerability:** Compared with enalapril, ARNI causes more symptomatic hypotension (rarely forcing discontinuation) but less cough, hyperkalemia (K+ >6.0 mmol/L), severe creatinine elevation (≥2.5 mg/dL), and renal-related drug discontinuation (0.7% vs 1.4%; P=0.002) ([[sources/arni-paradigm-hf-nejm-2014|PARADIGM-HF]], rating: very high). Recheck eGFR and serum potassium within 2 to 4 weeks of initiation or dose escalation ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|CKM 2026]], rating: very high).
 
-### HFpEF — Guideline Recommendation
-- **AHA 2022:** ARNi COR 2b, LOE B-R — "particularly in those with lower LVEF" (PARAGON-HF subgroup signal). Not a routine recommendation.
-- **ESC 2023:** Not specifically recommended for HFpEF; SGLT2 inhibitors received Class I, Level A.
-- **ESC 2021:** Listed as having no convincing evidence in HFpEF.
-- The PARAGON-HF result provided sufficient signal to shift guideline language toward COR 2b in selected patients (lower EF, women) but did not meet the bar for a strong recommendation.
-- **The 2026 ACC HFpEF expert consensus pathway gives ARNI a larger role than the guidelines.** It calls sacubitril-valsartan reasonable in women or patients with LVEF ≤57%, particularly when additional blood pressure control is needed, with ARBs as the fallback when ARNI is contraindicated or unaffordable. This is a consensus recommendation built on a subgroup signal, not a new randomized result. ([[sources/HFpEF-ACC-JACC-2026]], rating: very high)
+### Key Clinical Trials
 
-### COPD+HFpEF — Dual Cardiac and Pulmonary Mechanisms (Mechanistic)
-- In the COPD+HFpEF comorbid population, sacubitril/valsartan (ARNI) may offer dual benefit through cardiac and pulmonary mechanisms — no dedicated RCT exists; evidence is mechanistic and from PARAGON-HF subgroup data. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- **Sacubitril (neprilysin inhibitor) — pulmonary effects:**
-  - Prevents degradation of natriuretic peptides (BNP, ANP) → ↑bioavailability → vasodilation + ↓pulmonary artery smooth muscle cell proliferation — potentially beneficial for COPD-related pulmonary vascular changes. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-  - Induces bronchodilation by stimulating acetylcholine release from bronchial epithelial cells — direct airway benefit in COPD. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- **Valsartan+sacubitril combined — anti-remodelling:** Valsartan suppresses myocardial remodelling (guanine nucleotide-binding protein family inhibition); sacubitril prevents myocardial cell death (PTEN inhibition); additive effect → ↓LV extracellular matrix remodelling. ([[sources/copd-hfpef-eschf-2025]], rating: high)
-- These mechanisms support ARNI as a candidate for further clinical trial investigation specifically in the COPD+HFpEF population. ([[sources/copd-hfpef-eschf-2025]], rating: high)
+| Trial | Population & Design | Primary Outcome | Key Secondary / Safety Highlights |
+|---|---|---|---|
+| [[sources/arni-paradigm-hf-nejm-2014\|PARADIGM-HF]] (NEJM 2014) | • n=8,399 (4,187 ARNI vs 4,212 enalapril 10 mg BID)<br>• LVEF ≤40% (amended to ≤35%), NYHA II–IV, BNP ≥150 pg/mL<br>• Median 27 mo; 1,043 centers, 47 countries | • CV death or first HF hospitalization: 21.8% vs 26.5%<br>• HR 0.80 (95% CI 0.73–0.87; P<0.001); NNT = 21 | • CV death: 13.3% vs 16.5% (HR 0.80; NNT = 32)<br>• HF hospitalization: 12.8% vs 15.6% (HR 0.79)<br>• All-cause death: 17.0% vs 19.8% (HR 0.84)<br>• Angioedema: 19 vs 10 (P=0.13); KCCQ +1.64 at 8 mo |
+| [[sources/Angiotensin-Neprilysin-Inhibition-NEJM-2019\|PIONEER-HF]] (NEJM 2019) | • n=881 (440 ARNI vs 441 enalapril)<br>• Acute decompensated HFrEF (LVEF ≤40%), SBP ≥100 mm Hg<br>• 34.4% de novo HF; 52.1% ACEi/ARB-naive; 35.9% Black | • Time-averaged NT-proBNP (wk 4 & 8): −46.7% vs −25.3%<br>• Ratio 0.71 (95% CI 0.63–0.81; P<0.001) | • hs-troponin T ratio 0.85 (0.77–0.94)<br>• WRF 13.6% vs 14.7%; K+ ≥5.5 mmol/L 11.6% vs 9.3%<br>• Hypotension 15.0% vs 12.7%; angioedema 1 (0.2%) vs 6 (1.4%)<br>• Exploratory clinical composite HR 0.54 (0.37–0.79) |
+| [[sources/arni-paragon-hf-nejm-2019\|PARAGON-HF]] (NEJM 2019) | • n=4,796 (ARNI vs valsartan active comparator)<br>• LVEF ≥45%, NYHA II–IV, elevated natriuretic peptides<br>• Median 35 mo | • Total HF hospitalizations + CV death: RR 0.87 (95% CI 0.75–1.01; P=0.06)<br>• Did not meet prespecified alpha | • HF hospitalizations RR 0.85 (0.72–1.00); CV death HR 0.95 (0.79–1.16)<br>• WRF 1.4% vs 2.7% (HR 0.50; 0.33–0.77)<br>• NYHA improvement 15.0% vs 12.6% (OR 1.45)<br>• Subgroup signals: LVEF 45–57% and women |
 
-## Contradictions / Open Questions
-- **PARADIGM-HF stopped early:** Terminated at the third planned interim analysis. Trials stopped early for benefit systematically overestimate the true effect size; the true HR may be closer to 0.85–0.88 than the reported 0.80. ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
-- **KCCQ improvement below MCID:** The 1.64-point between-group KCCQ difference is statistically significant but below the ~5-point minimal clinically important difference, raising the question of whether the symptomatic benefit is clinically perceptible to individual patients. ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
-- **GDMT gap — SGLT2i not included:** PARADIGM-HF background therapy (2009–2014) did not include SGLT2i. It is unknown whether LCZ696 provides additive mortality benefit on top of quadruple GDMT (ARNI + beta-blocker + MRA + SGLT2i). Observational and subgroup data suggest benefit persists, but no dedicated RCT has tested this.
-- **Primary endpoint P=0.06 — negative or near-positive?** PARAGON-HF is considered "negative" by pre-specified alpha of 0.048, but the effect size (RR 0.87) and secondary signals raise the question of whether a different trial design (vs placebo, higher power, different EF threshold) would have reached significance. ([[sources/arni-paragon-hf-nejm-2019]], rating: very high)
-- **Active comparator bias:** Valsartan itself has a modest benefit signal in HFpEF (CHARM-Preserved), which may have attenuated the difference between arms — the trial may underestimate true ARNI benefit vs placebo. ([[sources/arni-paragon-hf-nejm-2019]], rating: very high)
-- **Run-in exclusion:** Sequential double run-in (enalapril then LCZ696) excluded ~12% of patients with adverse events (cough, hypotension, hyperkalemia, renal dysfunction), enriching the randomized population for tolerators of both drugs — reduces external validity and likely inflates observed tolerability vs unselected real-world patients. ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high)
-- **EF boundary problem:** PARAGON-HF enrolled LVEF ≥45%; the subgroup signal at LVEF 45–57% overlaps with HFmrEF, blurring whether ARNI benefits HFpEF proper or only the low-EF boundary. Subsequent DELIVER trial (dapagliflozin) showed SGLT2i benefit across the full LVEF spectrum, potentially relegating ARNI to a specific HFpEF niche.
-- **ATTR amyloidosis:** At higher EF (>57%), ATTR amyloid cardiomyopathy may account for reduced ARNI responsiveness — a confounding population not systematically excluded.
-- **The ECDP's broader ARNI recommendation is not a new trial result.** The 2026 ACC pathway extends ARNI to women and LVEF ≤57% on the basis of PARAGON-HF subgroups, while ESC 2026 keeps it at IIb/C. The disagreement is about how much weight to place on an exploratory subgroup, not about the primary result.
-- **PIONEER-HF primary endpoint was a surrogate biomarker with high early discontinuation:** Powered for 8-week NT-proBNP reduction rather than clinical outcomes, its serious clinical event composite (9.3% vs 16.8%; HR 0.54) was exploratory, added in May 2018 prior to database lock, and unadjusted for multiplicity. Nearly 20% in both arms discontinued therapy by week 8 (19.6% vs 20.3%), ~15% lacked follow-up NT-proBNP values, and strict stabilization gates (SBP ≥100 mm Hg without recent IV vasodilators or inotropes) exclude unstable hospitalized patients. ([[sources/Angiotensin-Neprilysin-Inhibition-NEJM-2019|PIONEER-HF]], rating: very high)
+- **PARADIGM-HF rationale:** Stopped early at the third interim analysis for overwhelming mortality and hospitalization benefit across all 18 prespecified subgroups; the 3.2 mm Hg extra SBP lowering did not explain the incremental outcome gain ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high).
+- **PIONEER-HF rationale:** Confirmed safe in-hospital initiation across 129 U.S. centers in ACEi/ARB-naive, de novo, and Black patients, with all 6 enalapril angioedema events occurring in Black patients vs 0 on ARNI (1 in a White patient). Week-8 target dose attainment was 55.2% vs 60.8%, with similar premature discontinuation (19.6% vs 20.3%) ([[sources/Angiotensin-Neprilysin-Inhibition-NEJM-2019]], rating: very high).
+- **PARAGON-HF rationale:** Although the primary endpoint narrowly missed significance against an active ARB comparator, renal protection and lower-EF/female subgroup signals drove AHA/ACC COR 2b, ESC 2026 Class IIb/C, and the 2026 ACC HFpEF ECDP consensus positioning ([[sources/arni-paragon-hf-nejm-2019]], rating: very high; [[sources/HFpEF-ACC-JACC-2026]], rating: very high).
 
-## Connections
-- Related to [[entities/HFpEF]] — primary evidence source; COR 2b basis
-- Related to [[entities/HFrEF]] — foundational therapy in chronic and hospitalized HFrEF
-- Related to [[entities/Heart-Failure]] — approved pillar therapy in HFrEF; investigational in HFpEF
-- Related to [[concepts/Decompensated-HF-Management]] — in-hospital initiation after stabilization in acute decompensated HFrEF
-- Related to [[concepts/Pulmonary-Hypertension]] — HFmrEF EF boundary relevant to PARAGON-HF subgroup
-- Related to [[sources/HF-AHA-2022]] — COR 2b recommendation context
-- Related to [[sources/HF-ESC-2021]] — failed to reduce morbidity/mortality in HFpEF (pre-PARAGON-HF)
+### Rationale for Guideline Differences
+The [[sources/HF-AHA-2022|2022 AHA/ACC/HFSA guideline]] keeps HFmrEF (LVEF 41–49%) as a separate COR 2b category, whereas [[sources/HF-ESC-2026|ESC 2026]] abolishes HFmrEF and extends Class I ARNI recommendations across LVEF <50%. In HFpEF, ESC 2026 remains conservative (IIb/C) while the [[sources/HFpEF-ACC-JACC-2026|2026 ACC HFpEF ECDP]] favors selective ARNI use in women and LVEF ≤57% using PARAGON-HF subgroup data and a PARADIGM-HF/PARAGON-HF pooled curve rather than a new randomized trial.
 
-## Sources
+## Other Subtopics & Evidences
+- **COPD + HFpEF dual mechanisms (mechanistic only):** No dedicated RCT exists, but preclinical and PARAGON-HF subgroup observations suggest potential dual benefit. Sacubitril elevates natriuretic peptides to promote vasodilation, lower pulmonary artery smooth muscle proliferation, and trigger bronchial epithelial acetylcholine-mediated bronchodilation; combined with valsartan, sacubitril (via PTEN inhibition) and valsartan (via G-protein family inhibition) attenuate left ventricular extracellular matrix remodeling ([[sources/copd-hfpef-eschf-2025]], rating: high).
+- **Renal and cardiorenal effects:** ARNI preserved renal function more favorably than enalapril in PARADIGM-HF and halved worsening renal function vs valsartan in PARAGON-HF (HR 0.50), supporting its COR 1, LOE A placement for Stage 4 CKM patients with HFrEF and eGFR ≥30 mL/min/1.73 m² ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026]], rating: very high).
+
+## Knowledge Gaps
+- **Early stopping and run-in bias in PARADIGM-HF:** Stopping at the third interim analysis can overestimate effect size (true HR may be 0.85–0.88 vs 0.80), and sequential enalapril/LCZ696 run-ins excluded ~12% of patients for intolerance, inflating real-world tolerability estimates ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high).
+- **Sub-MCID symptom gain:** The 8-month KCCQ difference (+1.64 points; +0.95 excluding imputed deaths) fell below the ~5-point minimal clinically important difference (MCID) ([[sources/arni-paradigm-hf-nejm-2014]], rating: very high).
+- **Incremental benefit atop SGLT2i quadruple GDMT:** PARADIGM-HF (2009–2014) predated SGLT2 inhibitors, leaving additive mortality gains of ARNI within modern quadruple therapy untested in a dedicated RCT.
+- **PARAGON-HF borderline result and EF boundary:** Valsartan active-comparator attenuation (cf. CHARM-Preserved), overlap with HFmrEF (LVEF 45–57%), unexcluded ATTR amyloidosis above LVEF 57%, and DELIVER showing SGLT2i benefit across all EF values leave ARNI's true HFpEF niche contested ([[sources/arni-paragon-hf-nejm-2019]], rating: very high; [[sources/HFpEF-ACC-JACC-2026]], rating: very high).
+- **PIONEER-HF surrogate endpoint:** Powered for 8-week NT-proBNP rather than clinical outcomes, its serious clinical event composite (HR 0.54) was exploratory and unadjusted for multiplicity; ~15% lacked follow-up NT-proBNP, ~20% discontinued early, and unstable patients (SBP <100 mm Hg or recent IV vasodilators/inotropes) were excluded ([[sources/Angiotensin-Neprilysin-Inhibition-NEJM-2019]], rating: very high).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[entities/HFrEF]]
+- [[entities/HFpEF]]
+- [[entities/Heart-Failure]]
+- [[entities/Cardiovascular-Kidney-Metabolic-Syndrome]]
+- [[concepts/Decompensated-HF-Management]]
+- [[concepts/Pulmonary-Hypertension]]
+- [[concepts/Chronic-Kidney-Disease]]
+
+### Sources
 - [[sources/arni-paradigm-hf-nejm-2014]]
 - [[sources/Angiotensin-Neprilysin-Inhibition-NEJM-2019]]
 - [[sources/arni-paragon-hf-nejm-2019]]
 - [[sources/copd-hfpef-eschf-2025]]
 - [[sources/HFpEF-ACC-JACC-2026]]
+- [[sources/HF-AHA-2022]]
+- [[sources/HF-ESC-2021]]
+- [[sources/HF-ESC-2026]]
+- [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026]]

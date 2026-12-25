@@ -87,7 +87,7 @@ Limiting beta-blockers and withholding unproven agents protects chronotropic res
 ## Other Subtopics & Evidences
 
 - **Hong Kong Hospital Authority handbook divergence:** [[sources/Handbook-HA-2024|HA Handbook v9.1]] (rating: high) groups HFmrEF and HFpEF under diuretics plus SGLT2i with MRA and ARNI listed only as "to be considered" (AHA 2022 stance), retains a single NT-proBNP <125 pg/mL rule-out rather than age-adjusted cutoffs, and omits ESC 2026's "never previously <50%" exclusion.
-- **Exercise training and cardiac rehabilitation:** Structured aerobic and resistance training improves peak VO₂ and KCCQ in HFpEF independent of LVEF and is essential alongside incretin therapy to prevent sarcopenia ([[concepts/Cardiac-Rehabilitation-HF]]; [[concepts/Cardiopulmonary-Exercise-Testing]]).
+- **Exercise training and cardiac rehabilitation:** Structured aerobic and resistance training improves peak VO₂ and KCCQ in HFpEF independent of LVEF and is essential alongside incretin therapy to prevent sarcopenia ([[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]]; [[concepts/Cardiopulmonary-Exercise-Testing]]).
 - **Refuting the obesity paradox:** Intentional pharmacologic weight loss in [[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]] and [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]] produced large symptom and HF-event benefits, confirming that observational "obesity paradox" survival curves reflected unintentional cardiac cachexia rather than harm from weight loss ([[concepts/Obesity-Paradox]]).
 
 ## Knowledge Gaps
@@ -112,7 +112,7 @@ Limiting beta-blockers and withholding unproven agents protects chronotropic res
 | [[concepts/Right-Heart-Catheterization]] · [[concepts/Pulmonary-Hypertension]] · [[concepts/Pulmonary-Artery-Denervation]] | Exercise/fluid provocation for latent HFpEF and Group 2 PH management |
 | [[entities/Finerenone]] · [[entities/Sacubitril-Valsartan]] · [[entities/Semaglutide]] · [[entities/Tirzepatide]] · [[concepts/NuSH-Therapies]] | HFpEF drug pharmacology, dosing, and outcome trial details |
 | [[entities/ATTR-Amyloidosis]] · [[concepts/Fabry-Cardiomyopathy]] · [[concepts/Constrictive-Pericarditis]] · [[concepts/Immune-Mediated-Myocardial-Inflammation]] | HFpEF mimics and infiltrative/inflammatory etiologies |
-| [[entities/Obesity]] · [[concepts/Obesity-Paradox]] · [[entities/COPD]] · [[concepts/Cardiorenal-Syndrome]] · [[concepts/Cardiac-Rehabilitation-HF]] | Core comorbidities and non-pharmacological care |
+| [[entities/Obesity]] · [[concepts/Obesity-Paradox]] · [[entities/COPD]] · [[concepts/Cardiorenal-Syndrome]] · [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]] | Core comorbidities and non-pharmacological care |
 
 ### Sources
 

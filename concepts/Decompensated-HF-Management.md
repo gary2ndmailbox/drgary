@@ -71,7 +71,7 @@ Using stabilized hospitalization as the initiation launchpad prevents therapy in
   - In [[sources/SGLT2-Inhibitor-Empagliflozin-NatMed-2022|EMPULSE]] (n=530, LVEF ≤40% and >40%, median day 3), empagliflozin 10 mg daily improved the 90-day hierarchical clinical-benefit composite (win ratio 1.36, 95% CI 1.09–1.68; P=0.0054) with fewer SAEs (32.3% vs 43.6%) and no DKA.
   - In [[sources/Dapagliflozin-Hospitalized-Heart-Circ-2025|DAPA ACT HF-TIMI 68]] (n=2,401), 60-day dapagliflozin 10 mg daily missed its primary CV death or worsening HF endpoint (10.9% vs 12.7%; HR 0.86, 95% CI 0.68–1.08; P=0.20). However, its prespecified inpatient meta-analysis (N=3,527) showed lower early CV death/WHF (HR 0.71, P=0.012) and all-cause death (HR 0.57, P=0.001).
 - **In-hospital ARNI initiation in HFrEF:** In [[sources/Angiotensin-Neprilysin-Inhibition-NEJM-2019|PIONEER-HF]] (n=881, LVEF ≤40%, median 68 h post-admission), inpatient [[entities/Sacubitril-Valsartan]] reduced time-averaged NT-proBNP (−46.7% vs −25.3%; ratio 0.71, P<0.001) with lower exploratory 8-week HF rehospitalization (8.0% vs 13.8%; HR 0.56). Safety (WRF, hyperkalemia, hypotension, angioedema) matched enalapril.
-- **Pre-discharge rapid titration & 6-week transition (Class I/B2):** In [[sources/Safety-Tolerability-Efficacy-Lancet-2022|STRONG-HF]] (n=1,078 across any LVEF), escalating RAASi, beta-blockers, and MRAs to ≥50% target pre-discharge and 100% by week 2 with visits at weeks 1, 2, 3, and 6 reduced 180-day death or HF readmission (15.2% vs 23.3%; ARD −8.1%, aRR 0.66, P=0.0021). Handover to long-term management continues on [[entities/HFrEF]], [[entities/HFpEF]], and [[concepts/Cardiac-Rehabilitation-HF]].
+- **Pre-discharge rapid titration & 6-week transition (Class I/B2):** In [[sources/Safety-Tolerability-Efficacy-Lancet-2022|STRONG-HF]] (n=1,078 across any LVEF), escalating RAASi, beta-blockers, and MRAs to ≥50% target pre-discharge and 100% by week 2 with visits at weeks 1, 2, 3, and 6 reduced 180-day death or HF readmission (15.2% vs 23.3%; ARD −8.1%, aRR 0.66, P=0.0021). Handover to long-term management continues on [[entities/HFrEF]], [[entities/HFpEF]], and [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]].
 
 ## Other Subtopics & Evidences
 
@@ -98,7 +98,7 @@ Using stabilized hospitalization as the initiation launchpad prevents therapy in
 | [[concepts/Diuretic-Resistance]] · [[concepts/Cardiorenal-Syndrome]] | Sequential nephron blockade pharmacology, braking phenomenon, acute Cr rise |
 | [[concepts/Right-Ventricular-Failure]] | Mechanism and preload management of decompensated right-sided HF |
 | [[entities/Sacubitril-Valsartan]] · [[concepts/Chronic-Kidney-Disease\|SGLT2 inhibitors in CKD]] · [[entities/Finerenone]] | Core inpatient-to-outpatient drug profiles |
-| [[concepts/Cardiac-Rehabilitation-HF]] · [[concepts/Remote-Patient-Monitoring]] | Post-discharge structured follow-up and PA pressure surveillance |
+| [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]] · [[concepts/Remote-Patient-Monitoring]] | Post-discharge structured follow-up and PA pressure surveillance |
 
 Precipitants and mimics: [[entities/Acute-Coronary-Syndrome]], [[entities/Atrial-Fibrillation]], [[concepts/Aortic-Stenosis]], [[concepts/Tricuspid-Regurgitation]], [[concepts/Pulmonary-Hypertension]].
 

@@ -83,7 +83,7 @@ Cardiogenic shock, mechanical circulatory support, IABP, VA-ECMO, Impella, ECPEL
 - Schrage 2020 (n=255 ECMELLA vs 255 VA-ECMO; propensity-matched): 30-day mortality HR 0.79 (95% CI 0.63–0.98; P=0.03); sub-analysis: early Impella within 2h of ECMO HR 0.76 (P=0.03); late >2h HR 0.77 (P=0.22, NS)
 - J-PVAD (ECPELLA; n=50 with LVEF data): mean LVEF improved 24.9% → 44.0% at Impella explant (P<0.001)
 - Cappannoli meta-analysis vs VA-ECMO alone: bleeding RR 1.45, hemolysis RR 1.71, limb ischemia RR 1.43, RRT RR 1.54 (all P significant); infections RR 1.26 (NS)
-- See [[concepts/ECPELLA]] for full detail
+- See [[concepts/Cardiogenic-Shock|ECPELLA]] for full detail
 
 ### Monitoring for tMCS
 - Basic: serial lactate, SVO2/ScVO2, urine output
@@ -136,7 +136,7 @@ Cardiogenic shock, mechanical circulatory support, IABP, VA-ECMO, Impella, ECPEL
 - [[concepts/Cardiogenic-Shock]] — device selection, escalation, weaning protocols
 - [[concepts/Cardiogenic-Shock]] — epidemiology, management framework
 - [[concepts/Cardiogenic-Shock]] — staging and device selection protocol
-- [[concepts/ECPELLA]] — combined VA-ECMO + Impella approach
+- [[concepts/Cardiogenic-Shock|ECPELLA]] — combined VA-ECMO + Impella approach
 
 ## Key Entities Mentioned
 - None requiring new entity pages

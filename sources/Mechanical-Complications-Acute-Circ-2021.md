@@ -83,9 +83,9 @@ Acute myocardial infarction, mechanical complications, papillary muscle rupture,
 
 - [[entities/Acute-Coronary-Syndrome]]
 - [[concepts/Cardiogenic-Shock]]
-- [[concepts/Cardiogenic-Shock-Trials]]
+- [[concepts/Cardiogenic-Shock|Cardiogenic Shock Trials]]
 - [[concepts/IABP]]
-- [[concepts/ECPELLA]]
+- [[concepts/Cardiogenic-Shock|ECPELLA]]
 - [[concepts/Mitral-Regurgitation]]
 - [[concepts/Primary-Mitral-Regurgitation]]
 - [[concepts/Secondary-Mitral-Regurgitation]]

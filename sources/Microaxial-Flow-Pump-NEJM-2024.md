@@ -97,9 +97,9 @@ Assigned patients underwent immediate Impella CP placement operated at the highe
 ## Key Concepts Mentioned
 
 - [[concepts/Cardiogenic-Shock]]
-- [[concepts/Cardiogenic-Shock-Trials]]
+- [[concepts/Cardiogenic-Shock|Cardiogenic Shock Trials]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[concepts/ECPELLA]]
+- [[concepts/Cardiogenic-Shock|ECPELLA]]
 - [[concepts/IABP]]
 - [[concepts/Acute-Limb-Ischemia]]
 - [[concepts/Right-Ventricular-Failure]]

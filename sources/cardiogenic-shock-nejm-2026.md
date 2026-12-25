@@ -186,7 +186,7 @@ Cardiogenic shock, SCAI staging, microaxial flow pump, DanGer Shock, ECLS-SHOCK,
 - [[concepts/Cardiogenic-Shock]] — updated with Altshock-2 (HF-CS IABP negative), VA-ECMO retrograde afterload harm, LV venting RCT (transseptal, negative), 4-trial VA-ECMO IPD meta-analysis (negative), 10-year DanGer Shock follow-up, real-world eligibility fractions, levosimendan VA-ECMO weaning failure
 
 ## Key Entities Mentioned
-- [[concepts/Cardiogenic-Shock-Trials]] — consolidated randomised evidence: DanGer Shock, ECLS-SHOCK, CULPRIT-SHOCK, Altshock-2 and IABP-SHOCK II
+- [[concepts/Cardiogenic-Shock|Cardiogenic Shock Trials]] — consolidated randomised evidence: DanGer Shock, ECLS-SHOCK, CULPRIT-SHOCK, Altshock-2 and IABP-SHOCK II
 
 ## Wiki Pages Updated
 - Created wiki/sources/cardiogenic-shock-nejm-2026.md (this file)

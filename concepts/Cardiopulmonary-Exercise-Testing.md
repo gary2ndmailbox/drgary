@@ -33,7 +33,7 @@ CPET integrates exercise testing with real-time analysis of respiratory gas volu
 - **Proven parametric ceiling:** VO2max is a true physiological ceiling — not a governor-mediated safety limit. Subjects performing >30% supramaximal anaerobic work never exceeded their VO2max (Hawkins 2007, n=156 tests). ([[sources/vo2max-jphysiol-2008]] — high)
 - Established prognostic marker in HFrEF; used for transplant listing decisions (typically <12–14 mL/kg/min on beta-blocker therapy); Weber et al. 1987 seminal paper ([[sources/vo2max-jphysiol-2008]] — high)
 - In HF+COPD, impaired peak VO2 reflects combined cardiopulmonary limitation rather than pure cardiac limitation
-- Peak VO2 improves ~15–17% with cardiac rehabilitation in HFrEF; see [[concepts/Cardiac-Rehabilitation-HF]]
+- Peak VO2 improves ~15–17% with cardiac rehabilitation in HFrEF; see [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]]
 - See [[concepts/VO2max]] for full physiological framework
 
 ### CPET in Cardiac Rehabilitation Exercise Prescription
@@ -49,7 +49,7 @@ CPET integrates exercise testing with real-time analysis of respiratory gas volu
 
 ## Connections
 - Related to [[entities/COPD]] — CPET as the primary diagnostic tool to identify COPD in HF
-- Related to [[concepts/Cardiac-Rehabilitation-HF]] — CPET used for baseline safety evaluation and exercise prescription in CR programs
+- Related to [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]] — CPET used for baseline safety evaluation and exercise prescription in CR programs
 - Related to [[concepts/VO2max]] — physiological basis of peak VO2; Fick equation; parametric limits
 - Related to [[concepts/Athletes-Heart]] — high peak VO2 in endurance athletes explained by large LV EDV and compliance
 - Related to [[entities/HFrEF]] — peak VO2 and VE/VCO2 slope as prognostic markers

@@ -127,7 +127,7 @@ Third, supportive HF guidance shifts toward cautious use of loop diuretics, MRAs
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]]
 - [[concepts/Diuretic-Resistance]]
 - [[concepts/CHA2DS2-VA]]
-- [[concepts/Cardiac-Rehabilitation-HF]]
+- [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]]
 - Plain-text clinical terms without dedicated pages: tafamidis, acoramidis, diflunisal, eplontersen, inotersen, cliramitug (NI006/ALX2220), coramitug (NNC6019-0001/PRX004), furosemide, torsemide, bumetanide, spironolactone, eplerenone, empagliflozin, dapagliflozin, bisoprolol, metoprolol, digoxin, verapamil, diltiazem, midodrine, droxidopa, ApoA-I, ApoA-IV.
 
 ## Wiki Pages Updated

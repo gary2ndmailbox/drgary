@@ -163,7 +163,7 @@ AHA Scientific Statements · coenzyme Q10 · complementary therapies · dietary 
 - Traditional Chinese medicine (dozens of active ingredients per formulation) excluded from scope
 
 ## Key Concepts Mentioned
-- [[concepts/CAM-in-Heart-Failure]] — main subject of document; evidence synthesis for CAM in HF
+- [[entities/Heart-Failure|CAM in Heart Failure]] — main subject of document; evidence synthesis for CAM in HF
 - [[concepts/Heart-Healthy-Dietary-Patterns]] — context for fish oil vs. omega-3 PUFA distinction
 - [[concepts/Drug-Induced-Arrhythmia]] — grapefruit juice interactions with QT-prolonging antiarrhythmics
 

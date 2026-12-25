@@ -168,7 +168,7 @@ Guidelines · European Society of Cardiology · heart failure · HFrEF · HFpEF 
 - [[concepts/NuSH-Therapies]]
 - [[concepts/Secondary-Mitral-Regurgitation]]
 - [[concepts/Cardiac-Amyloidosis-Imaging]]
-- [[concepts/Cardiac-Rehabilitation-HF]]
+- [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]]
 - [[concepts/Conduction-System-Pacing]]
 - [[concepts/Pacing-Induced-Cardiomyopathy]]
 - [[entities/Obstructive-Sleep-Apnea]]

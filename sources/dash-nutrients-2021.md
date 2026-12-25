@@ -100,10 +100,10 @@ Heart failure; dietary approaches to stop hypertension; DASH diet; diet pattern;
 
 ## Key Concepts Mentioned
 - [[concepts/Heart-Healthy-Dietary-Patterns]] — DASH diet as a named compliant pattern; comparison with Mediterranean diet; sodium and potassium mechanisms
-- [[concepts/Gut-Microbiome-in-HF]] — TMAO as adverse HF biomarker; dietary modulation of gut microbiome in HF
-- [[concepts/CAM-in-Heart-Failure]] — omega-3, CoQ10, and iron supplementation evidence in HF
+- [[entities/Heart-Failure|Gut Microbiome in HF]] — TMAO as adverse HF biomarker; dietary modulation of gut microbiome in HF
+- [[entities/Heart-Failure|CAM in Heart Failure]] — omega-3, CoQ10, and iron supplementation evidence in HF
 - [[concepts/Iron-Deficiency-in-HF]] — IV ferric carboxymaltose reducing recurrent HF hospitalizations
-- [[concepts/Cardiac-Rehabilitation-HF]] — exercise capacity improvements with DASH diet comparable to rehabilitation goals
+- [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]] — exercise capacity improvements with DASH diet comparable to rehabilitation goals
 
 ## Key Entities Mentioned
 - [[entities/HFpEF]] — specific DASH diet benefit in hypertensive HFpEF; metabolomic changes in HFpEF pilot study

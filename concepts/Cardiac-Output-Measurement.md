@@ -117,7 +117,7 @@ Calibrated pulse-contour systems (**Modelflow calibrated** ±17% limits, **LiDCO
 - Related to [[concepts/Pulmonary-Artery-Pulsatility-Index]] — PAPi derived from PAC hemodynamics
 - Related to [[concepts/Intracardiac-Shunts]] — COstatus Qp/Qs recirculation and thermodilution error
 - Related to [[entities/Heart-Failure]] — EVLW and ICU hemodynamic monitoring
-- Related to [[concepts/ECPELLA]] — pulse contour unreliable on VA-ECMO circuits
+- Related to [[concepts/Cardiogenic-Shock|ECPELLA]] — pulse contour unreliable on VA-ECMO circuits
 
 ## Sources
 - [[sources/co-indicator-anesthanalg-2010]]

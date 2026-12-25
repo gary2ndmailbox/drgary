@@ -157,7 +157,7 @@ ACC/AHA/SCAI guideline, coronary artery revascularization, percutaneous coronary
 - [[entities/Ischemic-Stroke]]
 - [[entities/Atrial-Fibrillation]]
 - [[concepts/Cardiogenic-Shock]]
-- [[concepts/Cardiogenic-Shock-Trials]]
+- [[concepts/Cardiogenic-Shock|Cardiogenic Shock Trials]]
 - [[concepts/Complete-Revascularization]]
 - [[concepts/DAPT-Strategies]]
 - [[concepts/STEMI-Management]]

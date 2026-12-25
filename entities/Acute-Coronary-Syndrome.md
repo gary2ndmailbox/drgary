@@ -17,7 +17,7 @@ Acute coronary syndromes (ACS) span unstable angina (UA), NSTEMI, and STEMI, typ
 - **[[concepts/NSTE-ACS-Management]]:** Serial hs-cTn pathways, GRACE 2.0/TIMACS timing, pretreatment avoidance, ISAR-REACT 5, SENIOR-RITA elderly care, and secondary MI.
 - **[[concepts/DAPT-Strategies]]:** P2Y12 selection, pretreatment, 1–3 month abbreviation, de-escalation, and OAC combinations.
 - **[[concepts/Complete-Revascularization]]:** COMPLETE, MULTISTARS AMI, FIRE, FULL REVASC, AIR-STEMI, iMODERN, and CULPRIT-SHOCK.
-- **[[concepts/Cardiogenic-Shock]] · [[concepts/Cardiogenic-Shock-Trials]]:** SCAI staging, CULPRIT-SHOCK, DanGer-SHOCK, and mechanical circulatory support.
+- **[[concepts/Cardiogenic-Shock]] · [[concepts/Cardiogenic-Shock|Cardiogenic Shock Trials]]:** SCAI staging, CULPRIT-SHOCK, DanGer-SHOCK, and mechanical circulatory support.
 - **[[concepts/Beta-Blocker-Post-MI]]:** 2026 LVEF-stratified reversal across ≤40%, 40%–49%, and ≥50% (IPD-MA, SMART-DECISION, ABYSS).
 - **[[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]]:** EPHESUS vs CLEAR SYNERGY spironolactone and ALBATROSS.
 - **[[concepts/Spontaneous-Coronary-Artery-Dissection]]:** Saw types 1–3, conservative-first therapy, PCI hazards, FMD screening, and pregnancy SCAD.
@@ -97,7 +97,7 @@ Post-discharge recommendations reconverge around atherosclerotic plaque stabiliz
 | [[concepts/NSTE-ACS-Management]] | hs-cTn CDPs, GRACE/TIMACS timing, ACCOAST pretreatment harm, ISAR-REACT 5, SENIOR-RITA, and secondary MI |
 | [[concepts/DAPT-Strategies]] | P2Y12 selection, pretreatment, 1–3 mo abbreviation, de-escalation, and OAC combinations |
 | [[concepts/Complete-Revascularization]] | COMPLETE, MULTISTARS AMI, FIRE, FULL REVASC, AIR-STEMI, iMODERN, and CULPRIT-SHOCK |
-| [[concepts/Cardiogenic-Shock]] · [[concepts/Cardiogenic-Shock-Trials]] | SCAI staging, CULPRIT-SHOCK, DanGer-SHOCK, and MCS |
+| [[concepts/Cardiogenic-Shock]] · [[concepts/Cardiogenic-Shock|Cardiogenic Shock Trials]] | SCAI staging, CULPRIT-SHOCK, DanGer-SHOCK, and MCS |
 | [[concepts/Beta-Blocker-Post-MI]] | 2026 LVEF-stratified reversal (≤40%, 40%–49%, ≥50% IPD-MA, SMART-DECISION, ABYSS) |
 | [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] | EPHESUS vs CLEAR SYNERGY spironolactone and ALBATROSS |
 | [[concepts/Spontaneous-Coronary-Artery-Dissection]] | Saw types 1–3, conservative-first therapy, PCI hazards, FMD screening, and pregnancy SCAD |

@@ -94,7 +94,7 @@ In the culprit-lesion-only group, nonculprit lesions were left untreated at the 
 ## Key Concepts Mentioned
 
 - [[concepts/Cardiogenic-Shock]]
-- [[concepts/Cardiogenic-Shock-Trials]]
+- [[concepts/Cardiogenic-Shock|Cardiogenic Shock Trials]]
 - [[concepts/Complete-Revascularization]]
 - [[entities/Acute-Coronary-Syndrome]]
 - [[concepts/IABP]]

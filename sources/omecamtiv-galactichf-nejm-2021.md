@@ -93,10 +93,10 @@ Omecamtiv mecarbil, cardiac myosin activator, myotrope, heart failure with reduc
 
 ## Key Concepts Mentioned
 - [[entities/HFrEF]] — population; GDMT background; LVEF ≤35% criterion
-- [[entities/Omecamtiv-Mecarbil]] — agent studied; mechanism; outcomes
+- [[entities/HFrEF|Omecamtiv Mecarbil]] — agent studied; mechanism; outcomes
 
 ## Key Entities Mentioned
-- [[entities/Omecamtiv-Mecarbil]] — primary subject; cardiac myosin activator; GALACTIC-HF results
+- [[entities/HFrEF|Omecamtiv Mecarbil]] — primary subject; cardiac myosin activator; GALACTIC-HF results
 - [[entities/HFrEF]] — population and treatment context
 
 ## Wiki Pages Updated

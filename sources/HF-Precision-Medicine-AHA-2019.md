@@ -181,7 +181,7 @@ Heart failure, precision medicine, genomics, pharmacogenomics, epigenomics, prot
 - [[concepts/Gene-Silencing-Therapy]] — ncRNA therapeutic strategies (antagomirs, GapmeRs, miRNA mimics)
 - [[entities/HFpEF]] — metabolomic and proteomic profiles; acylcarnitine and ketone body distinctions from HFrEF
 - [[concepts/Pharmacogenomics-in-HF]] — ADRB1/GRK5/GNB3 beta-blocker genetics; CYP2D6/CYP3A5 metabolism
-- [[concepts/Gut-Microbiome-in-HF]] — gut dysbiosis mechanism; TMAO biomarker; uremic toxins; dietary/probiotic interventions
+- [[entities/Heart-Failure|Gut Microbiome in HF]] — gut dysbiosis mechanism; TMAO biomarker; uremic toxins; dietary/probiotic interventions
 
 ## Key Entities Mentioned
 - [[entities/Heart-Failure]] — precision medicine framework across all omics domains; omics landscape overview

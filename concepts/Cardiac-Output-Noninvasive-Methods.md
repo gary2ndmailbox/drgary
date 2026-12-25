@@ -66,7 +66,7 @@ esCCO (Nihon Kohden) estimates continuous noninvasive CO from the ECG R-wave to 
 ## Connections
 - Part of [[concepts/Cardiac-Output-Measurement]] — the parent overview covering statistical criteria, Fick, invasive indicator dilution, and setting-based selection
 - Related to [[concepts/Cardiogenic-Shock]] — failure of bioreactance (NICOM) and uncalibrated pulse contour in low-flow states
-- Related to [[concepts/ECPELLA]] — pulse contour limitations on mechanical circulatory support
+- Related to [[concepts/Cardiogenic-Shock|ECPELLA]] — pulse contour limitations on mechanical circulatory support
 
 ## Sources
 - [[sources/co-bjcp-2010]]

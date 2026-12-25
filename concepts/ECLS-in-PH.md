@@ -81,7 +81,7 @@ Extracorporeal life support (ECLS) in pulmonary hypertension refers to the use o
 - Related to [[concepts/Right-Ventricular-Failure]] — ECLS for refractory RV failure
 - Related to [[concepts/Pulmonary-Hypertension]] — ECLS context within PAH management
 - Related to [[concepts/Lung-Transplantation-PAH]] — ECLS as bridge to Tx and perioperative strategy
-- Related to [[concepts/ECPELLA]] — combined ECMO + Impella for cardiogenic shock (different population)
+- Related to [[concepts/Cardiogenic-Shock|ECPELLA]] — combined ECMO + Impella for cardiogenic shock (different population)
 - Related to [[concepts/Cardiogenic-Shock]] — vasopressin and other vasopressors used concurrent with ECLS in PH
 
 ## Sources

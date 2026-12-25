@@ -59,7 +59,7 @@ Pharmacogenomics in HF evaluates how inherited genetic variation influences drug
 
 ## Connections
 - Related to [[entities/Heart-Failure]]
-- Related to [[concepts/Gut-Microbiome-in-HF]]
+- Related to [[entities/Heart-Failure|Gut Microbiome in HF]]
 - Related to [[sources/HF-Precision-Medicine-AHA-2019]]
 - Related to [[sources/consumer-genetictest-aha-2025]]
 

@@ -58,7 +58,7 @@ Thresholds are context-specific and derived from studies with significant select
   - Minimum VA-ECMO flow 1–1.5 L/min before decannulation trial
   - If PAPi <1.0: do not proceed; investigate RV failure, consider RV-targeted therapy
 - VA-ECMO preload caveat: retrograde aortic flow augments venous return → artificially elevates RAP denominator → may lower PAPi even with adequate RV function [[sources/mcs-jic-2023]] (high)
-- See [[concepts/ECPELLA]] for the full weaning protocol
+- See [[concepts/Cardiogenic-Shock|ECPELLA]] for the full weaning protocol
 
 ### Setting-Specific Behaviour of PAPi
 
@@ -87,7 +87,7 @@ Thresholds are context-specific and derived from studies with significant select
 
 ## Connections
 - Related to [[concepts/Cardiogenic-Shock]]
-- Related to [[concepts/ECPELLA]]
+- Related to [[concepts/Cardiogenic-Shock|ECPELLA]]
 - Related to [[concepts/RHC-Haemodynamic-Interpretation]] — how the index is derived and where its thresholds come from
 - Related to [[concepts/Right-Ventricular-Failure]]
 - Related to [[concepts/RV-PA-Coupling]]

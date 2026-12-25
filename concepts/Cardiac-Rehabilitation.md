@@ -2,227 +2,159 @@
 dg-publish: true
 title: "Cardiac Rehabilitation"
 tags: [cardiac-rehabilitation, secondary-prevention, exercise-training, heart-failure, cardiovascular-disease]
-last_updated: 2026-10-26
+aliases: ["Cardiac Rehabilitation in Heart Failure", "CR in HF"]
+summary: "Comprehensive review of multidisciplinary cardiac rehabilitation across coronary disease, heart failure (HFrEF, HFpEF, post-acute, LVAD), and frail older adults, covering AHA/AACVPR 2024 and ESC 2026 guidelines, FITT exercise prescription, delivery models, CMS coverage, and implementation barriers."
+last_updated: 2026-12-25
 ---
 
 # Cardiac Rehabilitation
 
-**Contents.** [[#Introduction]] · [[#Definition]] · [[#Key Concepts]] · [[#Epidemiology and Access]] · [[#Indications and Reimbursement]] · [[#Programme Structure and Phases]] · [[#Core Components]] · [[#Exercise Prescription]] · [[#Delivery Models]] · [[#Special Populations]] · [[#Rehabilitation in Heart Failure]] · [[#Rationale and Evidence]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
-
-**Detailed pages.**
-
-| Detailed page | Covers |
-|---|---|
-| [[concepts/Cardiac-Rehabilitation-HF]] | Exercise-based rehabilitation in heart failure: components, trials and delivery |
-
 ## Introduction
 
-Cardiac rehabilitation is a supervised, multidisciplinary secondary-prevention service built around exercise training. It is recommended far more widely than it is reimbursed, and reimbursed far more widely than it is delivered.
+Cardiac rehabilitation (CR) is a medically supervised, multidisciplinary secondary-prevention program built around individualized exercise training across cardiovascular disease populations, including heart failure (HF). Both US and European guidelines assign strong recommendations for CR, yet access and referral remain major quality gaps worldwide. This page synthesizes guideline definitions, program phases, FITT exercise prescriptions, delivery models, and condition-specific evidence across coronary disease, HF, and frail older adults.
 
-- **What it is.** In US statute CR requires a physician medical director, day-to-day practitioner supervision, and every core component delivered through an individualised treatment plan updated every 30 days. ESC 2026 defines it more broadly as a multimodal, patient-centred intervention across Phases 0–III, and drops the "exercise-based" and "comprehensive" qualifiers rather than renaming the field. ([[sources/cardiac-rehab-aha-2024]], rating: very high; [[sources/CRP-ESC-2026]], rating: very high)
-- **The dose floor.** Whatever the mode of delivery, ESC 2026 sets a minimum of **24 sessions over 12 weeks**, typically two per week. ([[sources/CRP-ESC-2026]])
-- **It is grossly under-delivered.** 24% of eligible US patients took part in 2020, and European capacity is **one place for every seven patients in need**. ([[sources/crp-nejm-2024]], rating: high)
-- **The outcome evidence is narrower than the class of recommendation.** CR reduces cardiovascular mortality, MI and hospitalisation in ACS and CCS, but pooled randomised data show no all-cause mortality reduction; the survival signal is from registries. ESC 2026 grades it I A regardless. ([[sources/CRP-ESC-2026]])
-- **Referral, not motivation, is the bottleneck.** Automatic referral plus a clinician liaison reaches 73.5% enrolment against 29.0% with usual referral — OR 8.41 in 2,635 inpatients. ([[sources/CRP-ESC-2026]])
-- **Delivery mode is genuinely contested.** Telerehabilitation carries IIa B1 across five populations, yet an HF network meta-analysis found **only centre-based** CR reduced HF hospitalisation and mortality. ([[sources/CRP-ESC-2026]])
-- **Frailty is not a reason to withhold it.** Withholding CR because of frailty or comorbidity is **III C**, and PIpELINe showed benefit at a median age of 80. ([[sources/pipeline-mi-nejm-2025]], rating: very high)
-## Definition
+## Guideline Recommendations Summary
 
-Cardiac rehabilitation is a medically supervised, multidisciplinary secondary-prevention programme for patients with cardiovascular disease. The US statutory definition — physician medical director, day-to-day physician or nonphysician practitioner supervision, and all core components delivered through individualised treatment plans updated every 30 days — is narrower than the clinical definition, and it is the one that determines reimbursement. ([[sources/cardiac-rehab-aha-2024]], rating: very high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Definition and core scope | • Supervised, multidisciplinary intervention with structured exercise and risk-factor control<br>• Functioning and HRQoL elevated alongside mortality and morbidity ([[sources/CRP-ESC-2026\|ESC 2026 CR]]) | • US statute requires a physician medical director, practitioner supervision, and 30-day ITP updates across 9 core components ([[sources/cardiac-rehab-aha-2024\|AHA/AACVPR 2024]])<br>• ESC 2026 drops "exercise-based" and "comprehensive" qualifiers and spans Phases 0 to III | Standard of care |
+| ACS and CCS indications | • Strongly recommended for cardiovascular mortality, MI, hospitalization, peak VO2, and HRQoL ([[sources/CRP-ESC-2026\|ESC 2026 CR]])<br>• Minimum dose floor of 24 sessions over 12 weeks (typically 2 sessions/week) | • Medicare covers 7 diagnoses including acute MI within 12 months, CABG, PCI, valve repair/replacement, transplant, and stable angina<br>• US programs typically target up to 36 visits | I A (CV mortality, MI) / I B1 (hospitalization, VO2peak, HRQoL) |
+| Heart failure indications | • Patient-tailored exercise training within multidisciplinary CR for stable HF ([[sources/HF-ESC-2026\|ESC 2026 HF]])<br>• Recommended for HFrEF, HFpEF, LVAD, and post-transplant; decompensated HF once safe | • ACC/AHA grades CR Class I A for ambulatory Stage C NYHA II to III HF on GDMT ([[sources/crp-hf-jacc-2021\|JACC 2021]])<br>• CMS covers only LVEF <=35%, NYHA II to IV after >=6 weeks optimal therapy, with no HFpEF coverage | I B1 (stable HF, HFrEF, HFpEF, LVAD) / IIa B1 (decompensated HF) |
+| Other cardiac and non-cardiac populations | • Recommended after SAVR/TAVI, ACHD with reduced fitness, ICD/CRT implantation, and frail patients ([[sources/CRP-ESC-2026\|ESC 2026 CR]])<br>• Considered in AF (including post-ablation), PAH with RV dysfunction, and high-risk cancer therapy | • Medicare reimbursement excludes AF, PAH, ACHD, and cardio-oncology indications<br>• Withholding CR solely for frailty or comorbidity is explicitly contraindicated | I B1 (SAVR/TAVI, ACHD, ICD/CRT) / IIa B1 (AF, PAH, cancer) / I B2 (frailty) / III C (withholding) |
+| Exercise prescription and intensity | • Combine aerobic endurance and resistance training; add inspiratory muscle training (IMT) in chronic HF ([[sources/CRP-ESC-2026\|ESC 2026 CR]])<br>• Maintain target HR >=10 bpm below ischemic, arrhythmic, or hemodynamic thresholds | • US framework uses 40 to 89% HRR and RPE ([[sources/cardiac-rehab-aha-2024\|AHA/AACVPR 2024]])<br>• ESC 2026 prefers ventilatory thresholds (VT1, VT2), rejects MET-based tiers, and caps HIIT at IIb B1 | Strong consensus on multimodal training / IIb B1 (HIIT) |
+| Delivery models | In-person center-based, virtual, remote, and hybrid models expand reach while requiring medical oversight and core components ([[sources/cardiac-rehab-aha-2024\|AHA/AACVPR 2024]]) | • ESC 2026 endorses telerehabilitation or hybrid CR at IIa B1 across 5 populations, and non-digital home-based CR at IIb B1<br>• HF network meta-analysis favors center-based delivery for hard outcomes | IIa B1 (telerehab/hybrid) / IIb B1 (non-digital home-based) |
 
-**The European definition is broader and now unqualified.** ESC 2026 defines CR as a multimodal, multidisciplinary, patient-centred intervention delivered across Phases 0–III, and states that the term should no longer carry the qualifiers "exercise-based" or "comprehensive". It elevates **functioning and health-related quality of life to independent primary outcomes** alongside mortality and morbidity, and applies well beyond the seven Medicare diagnoses — see [[#Indications and Reimbursement]]. ([[sources/CRP-ESC-2026]], rating: very high)
+## Detailed Discussion
 
-## Key Concepts
+### Epidemiology, Access, and Referral Barriers
 
-- **A continuous care pathway, not a course.** Prehabilitation (Phase 0) runs into inpatient rehabilitation (Phase I), supervised post-acute rehabilitation (Phase II), and long-term maintenance (Phase III); the US model adds a fourth maintenance phase. The two numbering schemes are not interchangeable.
-- **Nine core components define a programme.** Patient assessment, nutrition, weight and body composition, risk-factor management, psychosocial care, aerobic training, resistance training, physical-activity counselling, and programme quality. A service that omits the medical supervision or the core components is not CR.
-- **Intensity is prescribed two different ways.** The US tradition uses %HRR and RPE; ESC 2026 prefers ventilatory thresholds and rejects MET-based classification. No head-to-head outcome comparison exists.
-- **The indication list is broad and the reimbursement list is narrow.** Medicare funds seven diagnoses; ESC 2026 recommends CR across a dozen populations and makes withholding it on grounds of frailty or comorbidity a Class III recommendation.
-- **Access and referral, not patient motivation, determine uptake.** Automatic referral is the single most effective lever, and programme capacity is the binding constraint.
-- **Delivery mode is unsettled.** Centre-based, home-based and hybrid models are all endorsed, but the network meta-analyses disagree about whether home delivery preserves the outcome benefit.
+CR remains one of the largest implementation gaps in cardiovascular medicine, with **underuse driven primarily by referral and capacity constraints rather than patient motivation** ([[sources/crp-nejm-2024|NEJM 2024]], [[sources/CRP-ESC-2026|ESC 2026 CR]]). In the United States, only ~24% of eligible patients participated in 2020; just 24% enrolled within 21 days of the qualifying event, 27% completed 36 sessions, and national capacity covers only ~37% of demand ([[sources/crp-nejm-2024|NEJM 2024]]). Participation varies steeply by subgroup (women 18.9%, age >85 years 9.8%, non-Hispanic Black 13.6%, Hispanic 13.2%, dual Medicare-Medicaid 6.9%) and census division (39% West North Central vs 20% East South Central, West South Central, Middle Atlantic, and Pacific). Between 1997 and 2020, uptake rose for CABG (31% to 55%) and post-MI PCI (21% to 33%), but fell for medically managed MI (11% to 7%).
 
-### Epidemiology and Access
+Global capacity is similarly strained: Europe provides only one place for every seven eligible patients (~3 million additional places needed yearly), and ~40% of European programs lack social-security funding; globally, only 1 in 18 patients has access ([[sources/CRP-ESC-2026|ESC 2026 CR]]). In HF specifically, worldwide participation is 10 to 30% despite Class I status, compounded by low clinician awareness, travel/cost burdens, poor reimbursement, and the mandatory 6-week CMS wait period ([[sources/crp-hf-jacc-2021|JACC 2021]]). Even in the supervised HF-ACTION trial, long-term adherence fell below 30%.
 
-- Only ~24% of eligible US patients participated in CR in 2020 — one of the largest quality gaps in cardiovascular medicine. Only 24% enrolled within 21 days of the qualifying event, only 27% completed the full 36-session course, and estimated programme capacity is sufficient for 37% of eligible patients. ([[sources/crp-nejm-2024]], rating: high)
-- Disparities by subgroup: women 18.9%; age >85 years 9.8%; non-Hispanic Black 13.6%; Hispanic 13.2%; dual Medicare–Medicaid 6.9%. Geography is as strong as any of these — 39% participation in the West North Central census division against 20% in the East South Central, West South Central, Middle Atlantic and Pacific divisions. ([[sources/crp-nejm-2024]])
-- Trends 1997→2020: CABG 31%→55%; post-MI with PCI 21%→33%; post-MI without revascularisation fell from 11% to 7%. ([[sources/crp-nejm-2024]])
-- **European capacity is one place for every seven patients in need.** CR is available in 91% of European countries but would require ~**3 million additional places per year** to meet demand; globally only **1 in 18** patients has access. Participation runs 9%–50% of eligible patients, referral and attendance 4.5%–71.1%, adherence 4%–62%, and roughly **40% of European programmes lack social-security funding**. ([[sources/CRP-ESC-2026]], rating: very high)
-- **Automatic referral plus clinician liaison is the single most effective enrolment intervention:** 85.8% referral and 73.5% enrolment versus 32.2% and 29.0% with usual referral (OR 8.41), in 2,635 CAD inpatients. Automatic referral alone gives OR 3.27, liaison alone OR 3.35, and inviting the patient to an initial assessment OR 4.22 in men and 4.03 in women. ([[sources/CRP-ESC-2026]])
-- **Timing matters more than almost anything else.** Participation falls 1% for every 1-day delay in enrolment; ideal enrolment is within 1–2 weeks of the event, and enrolling within 15 days rather than after 30 days yields 67% greater improvement in exercise capacity. ([[sources/crp-nejm-2024]])
-- **Correctable system levers.** Automatic referral systems with patient navigators raise participation from 30% to 74%; moderate financial incentives double completion among Medicaid-covered patients; removing cost-sharing adds ~6 sessions, theoretically worth a 6–12% mortality reduction at 1–2% per session attended. ([[sources/crp-nejm-2024]])
-- **Quality is measured at three levels** — system referral rates, programme enrolment and completion, and patient fitness, risk factors and psychosocial outcomes. The Million Hearts target is 70% enrolment from a 20% baseline, and AACVPR patient-level measures are submitted with triennial certification. ([[sources/cardiac-rehab-aha-2024]], rating: very high)
+**Clinical rationale for system-level referral standards.** Timing and structured referral strongly predict uptake: participation drops 1% for every 1-day enrollment delay, and enrolling within 15 days rather than after 30 days yields 67% greater exercise capacity gain ([[sources/crp-nejm-2024|NEJM 2024]]). Automatic referral paired with a clinician liaison reached 85.8% referral and 73.5% enrollment versus 32.2% and 29.0% with usual care (OR 8.41 in 2,635 CAD inpatients), while automatic EHR referral alone doubled enrollment in HF ([[sources/CRP-ESC-2026|ESC 2026 CR]], [[sources/crp-hf-jacc-2021|JACC 2021]]). Automatic referral alone (OR 3.27), liaison alone (OR 3.35), and inviting patients to an initial assessment (OR 4.22 men, 4.03 women) also improve uptake; patient navigators raise participation from 30% to 74%, moderate incentives double Medicaid completion, and removing cost-sharing adds ~6 sessions ([[sources/crp-nejm-2024|NEJM 2024]]). Quality is tracked across system, program, and patient levels (Million Hearts target: 70% enrollment from a 20% baseline; AACVPR triennial certification) ([[sources/cardiac-rehab-aha-2024|AHA/AACVPR 2024]]).
 
-### Indications and Reimbursement
+### Indications, Reimbursement, and Statutory Scope
 
-Medicare-defined qualifying diagnoses:
+The clinical rationale for broad European indications versus narrower US Medicare coverage reflects differing evidentiary bars: ESC 2026 accepts validated functional and HRQoL gains as independent primary outcomes, whereas payer policy hinges on historical statutory diagnoses ([[sources/CRP-ESC-2026|ESC 2026 CR]], [[sources/cardiac-rehab-aha-2024|AHA/AACVPR 2024]]). In US statute, CR requires a physician medical director, day-to-day practitioner supervision, and all core components within an individualized treatment plan updated every 30 days.
 
+**Medicare qualifying diagnoses (US):**
 - Acute MI within the past 12 months
-- Coronary artery bypass grafting
-- Coronary angioplasty or stenting
+- Coronary artery bypass grafting (CABG)
+- Coronary angioplasty or stenting (PCI)
 - Heart valve repair or replacement
-- Heart or heart–lung transplantation
+- Heart or heart-lung transplantation
 - Stable angina
-- Stable chronic heart failure: LVEF ≤35% with NYHA II–IV symptoms despite ≥6 weeks of optimal therapy
+- Stable chronic HF: LVEF <=35% with NYHA II to IV symptoms despite >=6 weeks of optimal HF therapy (no major CV hospitalization/procedure in the preceding 6 weeks or planned within 6 months; up to 36 sessions) ([[sources/crp-hf-jacc-2021|JACC 2021]])
 
-**The ESC 2026 list is much broader than the reimbursement list.** ([[sources/CRP-ESC-2026]], rating: very high)
+**Expanded ESC 2026 scope:** Beyond ACS/CCS and HF, ESC 2026 recommends CR for aortic stenosis after SAVR or TAVI (I B1, even though a 2021 meta-analysis of 10 valve RCTs found mortality, hospitalization, and HRQoL effects uncertain), ACHD with reduced fitness (I B1), post-ICD/CRT implantation (I B1), AF including post-ablation (IIa B1), PAH with RV dysfunction (IIa B1), cancer at high cardiotoxicity risk (IIa B1), and MINOCA ([[sources/CRP-ESC-2026|ESC 2026 CR]]). **Contraindications to initiating HF exercise training** include refractory or unstable angina, high-grade arrhythmias, active decompensated HF, active thromboembolic disease, and unstable non-cardiac illness (active infection, uncontrolled diabetes, end-stage cancer, or COPD exacerbation); training begins once foundational medical therapy is underway ([[sources/HF-ESC-2026|ESC 2026 HF]]).
 
-| Population | Class / LOE |
-|---|---|
-| ACS and CCS | I A (CV mortality, MI); I B1 (hospitalisation, VO2peak, HRQoL) |
-| Chronic HFrEF; HFpEF | I B1 |
-| Advanced HF with LVAD or after transplantation | I B1 |
-| Decompensated HF, once safe | IIa B1 |
-| Aortic stenosis after SAVR or TAVI | I B1 |
-| ACHD with reduced fitness | I B1 |
-| After ICD or CRT implantation | I B1 |
-| Atrial fibrillation, including after ablation | IIa B1 |
-| PAH with right ventricular dysfunction | IIa B1 |
-| Cancer, especially at high CTR-CVT risk | IIa B1 |
-| Frailty | I B2 |
-| **Withholding CR because of frailty or comorbidity** | **III C** |
+### Program Structure, Phases, and Core Components
 
-Benefit also extends to MINOCA, and several entries rest on functional rather than clinical endpoints. A 2021 meta-analysis of 10 RCTs in valve disease found the impact on mortality, hospitalisation and HRQoL **uncertain**, yet aortic stenosis after SAVR or TAVI still carries Class I B1. ([[sources/CRP-ESC-2026]])
+Phase numbering differs between Europe (Phases 0 to III, starting with prehabilitation) and the United States (Phases I to IV, ending with indefinite maintenance), so cross-national program comparisons require mapping phases by timing rather than label ([[sources/CRP-ESC-2026|ESC 2026 CR]], [[sources/crp-jcm-2025|JCM 2025]]).
 
-### Programme Structure and Phases
+| Phase | Setting and Timing | Core Content | Supporting Evidence |
+| --- | --- | --- | --- |
+| Phase 0: Prehabilitation (ESC only) | Before planned elective CABG, TAVI, or transplant | Exercise and physiological optimization while waiting | Improves short-term outcomes before elective transplantation; otherwise limited data |
+| Phase I: Inpatient | During index hospitalization | Early sitting, limb function tests, short walks, risk-factor education, psychosocial support | Exercise day 3 to 7 post-PCI reduces remodeling and raises LVEF; lowers 1-year revascularization by 20% and readmission by 19% |
+| Phase II: Early post-discharge | Starts 1 to 4 weeks post-discharge; 6 to 12 weeks (Europe) or 6 to 36 visits (US); minimum 24 sessions | Supervised exercise training plus comprehensive risk-factor control | Three-month supervised CR plus 9-month community self-management lowered MACE and improved LVEF and 6MWD ([[sources/crp-jcm-2025\|Xiao 2021]]) |
+| Phase III: Long-term outpatient | Reduced supervision | Consolidating Phase II behavioral and exercise gains | Mixed: 8-week program showed neutral MI/HF outcomes at 5.6 years (Brawner 2017); 3-year multifactorial education reduced cardiac events ([[sources/crp-jcm-2025\|GOSPEL 2008]]) |
+| Phase IV: Maintenance (US only) | Indefinite | Sustaining long-term lifestyle habits | Sparse literature; recidivism is common after formal program completion |
 
-Two conventions are in use and they are not the same. ESC 2026 describes Phases 0–III, beginning with prehabilitation; the US model describes four phases I–IV, ending with indefinite maintenance. ([[sources/CRP-ESC-2026]], rating: very high; [[sources/crp-jcm-2025]], rating: medium)
+Illness perception shapes Phase II adherence: Brief Illness Perception Questionnaire scores improve early in Phase II but may dip as awareness of chronicity triggers emotional distress (Darsin Singh 2023, n=450) ([[sources/crp-jcm-2025|JCM 2025]]).
 
-| Phase | Setting and timing | Content | Evidence |
-|---|---|---|---|
-| **Phase 0 — prehabilitation** (ESC only) | Before a planned intervention such as elective CABG or TAVI | Exercise and optimisation while waiting | Multimodal prehabilitation improves short-term outcomes before elective transplantation; the evidence base is otherwise thin |
-| **Phase I — inpatient** | During the index admission | Sitting up, upper- and lower-limb function tests, short walks, risk-factor education, psychosocial support | Exercise from day 3–7 post-PCI reduces remodelling and raises LVEF; early rehabilitation within 3 days shortens stay; Phase I lowers revascularisation −20% and readmission −19% at ~1 year, dose-dependently |
-| **Phase II — early post-discharge** | Begins 1–4 weeks after discharge; 6–12 weeks in Europe, 6–36 visits in the US, minimum 24 sessions | Supervised exercise with risk-factor control | A 3-month supervised programme plus 9 months of community self-management lowered MACE and improved LVEF and 6MWD versus medical therapy alone (Xiao 2021, n=164) |
-| **Phase III — long-term outpatient** | Reduced supervision | Consolidating the Phase II lifestyle change | Sparse and inconsistent: an 8-week Phase III programme had no effect on non-fatal MI or HF hospitalisation at 5.6 years (Brawner 2017, n=230), whereas a 3-year multifactorial educational programme did reduce cardiac events (GOSPEL 2008, n=3,241) |
-| **Phase IV — maintenance** (US only) | Indefinite | Sustaining heart-healthy behaviour | Little literature; patients commonly revert after programme completion |
+The **9 AHA/AACVPR 2024 core components** separate strength training from aerobic training and add program quality ([[sources/cardiac-rehab-aha-2024|AHA/AACVPR 2024]]):
 
-(Table: [[sources/crp-jcm-2025]], rating: medium)
+| Component | Key Operational Content |
+| --- | --- |
+| Patient assessment | Medical, functional, social, and home-environment evaluation; entry ITP; completion outcomes report |
+| Nutritional counseling | Validated food-frequency tool; DASH, Mediterranean, or plant-based pattern; SMART goals; dietitian referral |
+| Weight and body composition | Target body fat-to-lean ratio; waist circumference for field tracking; HIIT strongest exercise lever for composition |
+| CVD and risk-factor management | SBP <130 and DBP <80 mmHg; LDL-C <70 mg/dL (<55 mg/dL very high risk); HbA1c <7% for most; smoking cessation |
+| Psychosocial management | Validated screening for depression, stress, anxiety, loneliness, substance use; CBT and stress reduction |
+| Aerobic exercise training | 3 to 5 days/week, 20 to 60 min, moderate to vigorous intensity |
+| Strength training | 2 to 3 non-consecutive days/week, 40 to 60% 1-RM, 8 to 10 exercises, 10 to 15 reps (frailty and fall prevention) |
+| Physical-activity counseling | >=150 min/week moderate or >=75 min/week vigorous; step tracking; reduce sedentary time |
+| Program quality | Annual system, program, and patient-level assessment; equity focus; 70% enrollment target |
 
-**Illness perception drives Phase II adherence.** Patients who understand their condition sustain motivation longer; BIPQ scores improve early in Phase II then may fall again as awareness of chronicity raises emotional concerns (Darsin Singh 2023, n=450). ([[sources/crp-jcm-2025]])
+### Exercise Prescription and FITT Framework
 
-### Core Components
+Structured exercise works through combined central and peripheral adaptations: lowering filling pressures, improving endothelial function, restoring sympathovagal balance, blunting the ergoreflex, and reversing skeletal-muscle fiber and oxidative-capacity deficits ([[sources/CRP-ESC-2026|ESC 2026 CR]], [[sources/crp-hf-jacc-2021|JACC 2021]]). These peripheral adaptations explain why peak VO2 and quality of life rise even when LVEF does not change.
 
-The 2024 AHA/AACVPR statement defines nine core components. Strength training was separated from aerobic training as its own component, and programme quality was added as a new one. ([[sources/cardiac-rehab-aha-2024]], rating: very high)
+| FITT Parameter | General Aerobic Training (AHA/AACVPR 2024) | General Resistance Training (AHA/AACVPR 2024) | HF-Specific Protocol (HF-ACTION / JACC 2021 / ESC 2026) |
+| --- | --- | --- | --- |
+| Frequency | 3 to 5 days/week (3 supervised plus home days, >=5 total) | 2 to 3 non-consecutive days/week | Supervised 3x/week (36 sessions); home maintenance 5x/week; IMT 3 to 5x/week up to daily |
+| Intensity | Moderate 40 to 59% HRR (RPE 12 to 13); vigorous 60 to 89% HRR (RPE 14 to 17) | 40 to 60% 1-RM; RPE 11 to 13 | Initial 6 sessions at 60% HRR, then 60 to 70% HRR (50 to 80% peak); start at 50% HRR in advanced HF; Borg 12 to 14 if AF, frequent ectopy, or beta-blocked |
+| Time and volume | 20 to 60 min including warm-up and cool-down | 1 to 3 sets x 8 to 10 exercises x 10 to 15 reps | Home phase 40 min with 10-min warm-up/cool-down; advanced HF 15 to 30 min with rest periods; IMT 20 to 30 min at 30 to 60% MIP |
+| Progression | Extend duration 1 to 5 min/session first, then raise intensity 5 to 10% | Add ~5% upper-body or 10 to 20% lower-body load when reps feel comfortable | Lifestyle exercise: start <60% HRR or resting HR + 30 bpm, advance duration every 2 to 4 weeks to 45 min, then intensity |
+| Type and goals | Treadmill, cycle, elliptical, row, stairs, ergometry; target >=15% peak VO2, >=40% MET, >=10% 6MWD | Machines, free weights, elastic bands, body weight; lean mass, strength, fall prevention | 2/3 endurance + 1/3 resistance + IMT (>1,000 kcal/week; 1,000 to 2,000 kcal/week in ACS/CCS); elastic bands or localized training for frail/severe HF |
 
-| Component | Key content |
-|---|---|
-| **Patient assessment** | Comprehensive medical, functional, social and home-environment evaluation; ITP at entry; outcomes report at completion |
-| **Nutritional counselling** | Validated food-frequency questionnaire; DASH, Mediterranean or plant-based pattern; SMART goals; explicit dietitian referral criteria |
-| **Weight and body composition** | Body fat-to-lean ratio as the primary target; waist circumference the most feasible field measure; programmes have limited effect on weight overall, and HIIT is the strongest exercise lever for body composition |
-| **CVD and risk-factor management** | SBP <130 and DBP <80 mmHg; LDL-C <70 mg/dL, <55 mg/dL at very high risk; HbA1c <7% for most; cessation support for every current or recent smoker |
-| **Psychosocial management** | Validated screening for depression, stress, anxiety, loneliness and substance use; CBT and stress-management techniques; persisting depression at completion predicts higher post-CR mortality |
-| **Aerobic exercise training** | 3–5 days/week, 20–60 min, moderate to vigorous — see the prescription table below |
-| **Strength training** | 2–3 non-consecutive days/week, 40–60% 1-RM, 8–10 exercises, 10–15 reps — aimed at frailty and fall prevention |
-| **Physical-activity counselling** | ≥150 min/week moderate or ≥75 min/week vigorous; step-count monitoring; minimising sedentary time |
-| **Programme quality** | Annual assessment at system, programme and patient level; equity focus; 70% enrolment target |
+**Safety limits and frailty screening:** Set the target HR **10 bpm below** the threshold for angina, cardiovascular insufficiency, SBP plateau/fall, SBP >240 or DBP >110 mmHg, >1 mm horizontal/downsloping ST depression, inducible ischemia or moderate-to-severe wall-motion abnormality, increased or complex ventricular ectopy, second- or third-degree AV block, AF, or SVT ([[sources/cardiac-rehab-aha-2024|AHA/AACVPR 2024]]). Resting HR + 20 to 30 bpm and age-predicted maximum HR are discouraged for formal CR prescription due to individual inaccuracy. During remote resistance training, instruct patients to exhale on contraction and inhale on relaxation. Entry frailty and fall tests include Timed Up and Go (>=12 s indicates fall risk), 30-Second Chair Stand, 4-Stage Balance Test, and Berg Balance Scale (41 to 56 independent, 21 to 40 assisted walking, 0 to 20 wheelchair-bound).
 
-### Exercise Prescription
-
-| Parameter | Aerobic training | Resistance training |
-|---|---|---|
-| **Frequency** | 3–5 days/week — 3 supervised plus home exercise on non-CR days, ≥5 total | 2–3 non-consecutive days/week |
-| **Intensity** | Moderate 40–59% HRR, RPE 12–13; vigorous 60–89% HRR, RPE 14–17. Do not use resting HR + 20–30 bpm or age-predicted maximum — both are too inaccurate in an individual | 40–60% of 1-RM; RPE 11–13 |
-| **Time and volume** | 20–60 min per session including warm-up and cool-down | 1–3 sets × 8–10 exercises × 10–15 reps, advancing to 3 sets |
-| **Progression** | Lengthen by 1–5 min per session to the goal duration first, then raise intensity in 5–10% steps | Add ~5% load for upper-body and 10–20% for lower-body work once the top of the rep range is comfortable |
-| **Type** | Treadmill, cycle, elliptical, rowing, stair climbing, arm or leg ergometry | Machines, free weights, elastic bands or body weight; multijoint movements first when time is short |
-| **Goals** | ≥15% rise in peak VO2, ≥40% rise in peak MET, ≥10% rise in 6MWD | Lean mass, strength, reduced fall risk |
-
-(Table: [[sources/cardiac-rehab-aha-2024]], rating: very high)
-
-- **Safety ceiling.** Set the target 10 bpm below the heart rate at which any of the following appears: angina or other symptoms of cardiovascular insufficiency; a plateau or fall in systolic pressure, SBP >240 mmHg or DBP >110 mmHg; ST depression >1 mm horizontal or downsloping; reversible ischaemia or moderate–severe wall-motion abnormality on imaging; increased ventricular ectopy; second- or third-degree AV block, AF, SVT or complex ventricular ectopy; or any other sign of exertional intolerance. ([[sources/cardiac-rehab-aha-2024]])
-- **Breathing instruction** for resistance work — exhale on contraction, inhale on relaxation — is the critical safety point when the session is delivered remotely. ([[sources/cardiac-rehab-aha-2024]])
-- **Frailty and fall assessment at entry:** Timed Up and Go (≥12 s = fall risk); 30-Second Chair Stand against age and sex norms; 4-Stage Balance Test; Berg Balance Scale (41–56 independent, 21–40 walking assistance, 0–20 wheelchair-bound). ([[sources/cardiac-rehab-aha-2024]])
-
-**ESC 2026 rejects the percentage-of-maximum paradigm.** It prefers **ventilatory thresholds** over %HRpeak, %HRR or %VO2peak, and discourages MET-based classification because MET 4–6 may be supramaximal for many cardiac patients; thresholds can be estimated from resting and peak heart rate when gas exchange is unavailable. Low-capacity or recently decompensated patients start at **40% VO2peak** and progress to VT1 (50–60%) then VT2 (65–90%). Sessions are **two-thirds endurance, one-third resistance**, with a weekly energy target of 1000–2000 kcal in ACS and CCS and >1000 kcal in chronic HF. In chronic HF, **IMT** is added at 3–5 sessions/week up to daily, 20–30 min, from 30% to 60% of maximal inspiratory pressure. HIIT is superior or more time-efficient for VO2peak but capped at **IIb B1** — protocol uncertainty and absent unsupervised safety data confine it to supervised, medically cleared patients. ([[sources/CRP-ESC-2026]], rating: very high)
+**Why ESC 2026 shifts away from percentage-of-maximum targets:** Fixed MET tiers (4 to 6 METs) can be supramaximal for cardiac patients, and percentages of peak HR or VO2 vary widely relative to anaerobic thresholds ([[sources/CRP-ESC-2026|ESC 2026 CR]]). ESC 2026 therefore anchors progression to ventilatory thresholds (low-capacity or recently decompensated patients start at 40% VO2peak, advancing to VT1 at 50 to 60% and VT2 at 65 to 90%), using resting and peak HR estimates when gas exchange is unavailable.
 
 ### Delivery Models
 
-- **Four modes:** in-person; virtual, with real-time audiovisual contact throughout the session; remote, where wearables and digital platforms relay data with no real-time interaction; and hybrid, the most likely route to closing the enrolment gap.
-- Virtual and remote CR match in-person CR for efficacy and safety in low-to-moderate-risk patients, but any model lacking physician oversight and the full core components is **not CR** and is not an acceptable substitute. ([[sources/cardiac-rehab-aha-2024]], rating: very high)
-- **ESC 2026 sets a floor of 24 sessions over 12 weeks, two per week, regardless of mode**, and endorses cardiac telerehabilitation or hybrid delivery at **IIa B1** in ACS/CCS, HF, ACHD, AF and cancer. Home-based CR without digital support is only **IIb B1**. ([[sources/CRP-ESC-2026]], rating: very high)
-- **The mode evidence conflicts.** A Cochrane meta-regression found consistent benefit irrespective of mode, and a telerehabilitation-versus-hybrid review found full telerehabilitation slightly superior for exercise capacity with 87% adherence and severe adverse events at 1 per 23,823 patient-hours. Against that, a CAD network meta-analysis found exercise effectiveness **considerably reduced when home-delivered**, and an HF network meta-analysis (139 RCTs, 18,670 patients) found that **only centre-based CR significantly reduced HF hospitalisation and mortality, by ~60%**. ([[sources/CRP-ESC-2026]])
+Four delivery modes exist: **in-person** center-based, **virtual** (real-time audiovisual supervision), **remote** (wearables/digital relay without live video), and **hybrid** (combining in-person and remote sessions) ([[sources/cardiac-rehab-aha-2024|AHA/AACVPR 2024]]). Virtual and remote programs match in-person efficacy and safety in low-to-moderate-risk patients only when physician oversight and all core components are preserved; programs lacking these are not CR.
 
-### Special Populations
+**Clinical rationale for diverging delivery recommendations.** ESC 2026 sets a uniform floor of 24 sessions over 12 weeks (2 per week) and endorses telerehabilitation or hybrid CR (IIa B1) in ACS/CCS, HF, ACHD, AF, and cancer, whereas non-digital home-based CR is IIb B1 ([[sources/CRP-ESC-2026|ESC 2026 CR]]). A Cochrane meta-regression found consistent benefit across modes, and telerehabilitation reviews report 87% adherence with severe adverse events at 1 per 23,823 patient-hours. Conversely, a CAD network meta-analysis noted reduced effectiveness for home delivery, and an HF network meta-analysis (139 RCTs, 18,670 patients) found **only center-based CR** significantly lowered HF hospitalization and mortality (by ~60%) — explaining why supervision remains particularly important in higher-risk HF populations.
 
-**Elderly and frail patients.** Traditional programmes were designed for younger post-surgical patients; older and frail patients participate less, withdraw earlier, and gain less from conventional intensive protocols. After age 70 aerobic capacity declines by >20% per decade, and the median age in home-based CR studies is ~68 years — well below the elderly post-MI population. ([[sources/pipeline-mi-nejm-2025]], rating: very high)
+### Rehabilitation in Heart Failure
 
-| PIpELINe (NEJM 2025, n=512, median age 80, 2:1 allocation) | Result |
-|---|---|
-| Primary outcome — CV death or unplanned CV hospitalisation at 1 year | HR 0.57 (95% CI 0.36–0.89), P=0.01; NNT ≈12.5 |
-| HF hospitalisation | HR 0.20 (95% CI 0.07–0.56) |
-| CV death | HR 0.69 (NS) |
-| Unplanned CV hospitalisation | HR 0.48 |
-| Physical performance and QoL (SPPB, gait speed, grip strength, EQ-5D-5L) | Improved at 6 and 12 months |
-| Safety and adherence | No serious adverse events; 71% compliance |
+Exercise intolerance in HF reflects inadequate cardiac output, high filling pressures, early anaerobic metabolism, skeletal muscle dysfunction (fiber-type shifts, reduced oxidative capacity, impaired oxygen extraction), endothelial dysfunction, heightened sympathetic tone, and inflammatory cytokines; chronotropic incompetence is a prominent limiter in HFpEF ([[sources/crp-hf-jacc-2021|JACC 2021]]). Training partially reverses these neurohormonal, inflammatory, vascular, and skeletal-muscle abnormalities.
 
-- **The intervention was low-intensity and session-limited:** 12-month multidomain care — risk-factor management, dietary counselling and exercise training — in patients ≥65 with SPPB 4–9 at one month after MI. Benefit was consistent across diabetes, CKD, LVEF ≤40%, prefrail and NSTEMI subgroups. ([[sources/pipeline-mi-nejm-2025]])
-- **Exercise design for this group (Otago):** balance plus upper- and lower-limb functional strength work, ≥20 min moderate walking ≥4×/week, 6 supervised sessions over 12 months with individualised home prescription between them, intensity set from a 1-km treadmill test. ([[sources/pipeline-mi-nejm-2025]])
-- **Patient selection.** SPPB 4–9 identifies the actionable zone — neither too fit for benefit to be measurable nor too compromised for it to be achievable. Goals extend beyond survival to functional independence and autonomy, and the HF hospitalisation reduction carries substantial socioeconomic value. ([[sources/pipeline-mi-nejm-2025]])
-- **Beyond coronary disease, the same core components apply** to cancer during or after cardiotoxic therapy (evolving into cardio-oncology rehabilitation, CORE), AF, ACHD, PAH with right ventricular dysfunction and CIED recipients. ([[sources/CRP-ESC-2026]], rating: very high)
+- **Modalities:** Moderate continuous training (MCT) is the mainstay, suitable below 3 METs and safer in LVAD and early post-transplant patients. Resistance training complements (not replaces) aerobic work to restore strength and QOL, especially in older, female, and sarcopenic patients. Inspiratory muscle training (IMT) targets widespread respiratory muscle weakness, improving 6MWD, peak VO2, minute ventilation, dyspnea, and QOL. Localized muscle training builds peripheral oxidative capacity without demanding higher cardiac output in severely disabled patients ([[sources/crp-hf-jacc-2021|JACC 2021]]).
+- **HIIT vs MCT:** In SMARTEX-HF, HIIT was not superior to MCT for LV remodeling or peak VO2 in HFrEF ([[sources/crp-hf-jacc-2021|JACC 2021]]). While meta-analyses suggest slightly higher peak VO2 gains with comparable safety, protocol variability and absent unsupervised safety data keep HIIT at IIb B1 in ESC 2026 ([[sources/CRP-ESC-2026|ESC 2026 CR]]).
+- **HFrEF outcomes:** CR raises peak VO2 by ~15 to 17% and improves HRQoL; LVEF changes are modest and inconsistent, so **LVEF is not a valid marker of benefit** ([[sources/crp-hf-jacc-2021|JACC 2021]]). A systematic review of 60 RCTs (n=8,728; mean age 63, mean LVEF 32%) confirmed better functional capacity, QOL, and fewer HF hospitalizations with no all-cause mortality reduction ([[sources/HF-ESC-2026|ESC 2026 HF]]). In HF-ACTION (n=2,331), unadjusted primary outcomes were non-significant, whereas prespecified adjustment showed reductions in CV death and HF hospitalization ([[sources/crp-nejm-2024|NEJM 2024]], [[sources/HF-ESC-2026|ESC 2026 HF]]).
+- **HFpEF outcomes:** Exercise training reliably improves exercise capacity and HRQoL, without material changes in diastolic function, arterial stiffness, or vascular function; clinical-event trials remain too small and short ([[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/crp-hf-jacc-2021|JACC 2021]]). Despite ESC Class I B1 status, Medicare does not cover HFpEF.
+- **Post-acute HF hospitalization:** EJECTION-HF showed supervised training after acute HF admission was safe and feasible but did not reduce death or readmission ([[sources/crp-hf-jacc-2021|JACC 2021]]). REHAB-HF evaluates a multidomain physical-function intervention (balance, mobility, strength, endurance) tailored to older hospitalized HF patients.
+- **Advanced HF and LVAD:** In Rehab-VAD, moderate-intensity aerobic training was safe in continuous-flow LVAD recipients, improving health status, treadmill time, and leg strength without significantly raising peak VO2 ([[sources/crp-hf-jacc-2021|JACC 2021]]). MCT is preferred over HIIT because of autonomic and circulatory hysteresis.
 
-## Rehabilitation in Heart Failure
+### Special Populations and Evidence Synthesis
 
-Full detail: [[concepts/Cardiac-Rehabilitation-HF]].
+Traditional CR was built for younger post-surgical patients, leaving older and frail adults underserved even though aerobic capacity drops >20% per decade after age 70 and median age in home-based CR studies is ~68 years ([[sources/pipeline-mi-nejm-2025|PIpELINe 2025]]). In PIpELINe (n=512, median age 80, SPPB 4 to 9 at 1 month post-MI), a low-intensity 12-month Otago-based multidomain program (balance, functional strength, >=20 min walking >=4x/week, 6 supervised sessions) reduced CV death or unplanned CV hospitalization at 1 year (HR 0.57, 95% CI 0.36 to 0.89, P=0.01; NNT ~12.5) and HF hospitalization (HR 0.20, 95% CI 0.07 to 0.56), with improved SPPB, gait speed, grip strength, and EQ-5D-5L, 71% compliance, and no serious adverse events. Benefits were consistent across diabetes, CKD, LVEF <=40%, and NSTEMI, though stronger in prefrail (HR 0.48) than frail (HR 0.87) subgroups and neutral in PAD (HR 1.06). Beyond coronary disease, the same core components extend to cardio-oncology rehabilitation (CORE), AF, ACHD, PAH with RV dysfunction, and CIED recipients ([[sources/CRP-ESC-2026|ESC 2026 CR]]).
 
-- **Class and coverage.** Patient-tailored exercise training within multidisciplinary exercise-based CR is **I B1** for all stable HF patients, and outside CR **I B2**; CR is **I B1** in LVAD recipients and **IIa B1** in decompensated HF once safe. ([[sources/HF-ESC-2026]], rating: very high)
-- **What it achieves.** Exercise training improves exercise capacity and HRQoL and reduces HF hospitalisation; it does not reduce all-cause mortality. In HFrEF peak VO2 rises ~15–17% with modest, inconsistent LVEF change — LVEF is not a valid marker of benefit. ([[sources/crp-hf-jacc-2021]], rating: high)
-- **HFpEF.** Exercise capacity and QoL improve reliably; diastolic function, arterial stiffness and vascular function do not change materially. ([[sources/HF-ESC-2026]])
-- **Composition.** Endurance plus resistance plus inspiratory muscle training is the HF-specific template, rather than endurance alone. ([[sources/crp-hf-jacc-2021]])
-- **Interval training is not established as superior.** SMARTEX-HF found HIIT no better than moderate continuous training for LV remodelling or aerobic capacity; MCT is preferred in LVAD because of autonomic and circulatory hysteresis. ([[sources/crp-hf-jacc-2021]])
-- **Supervision matters in HF more than elsewhere** — this population contributes most of the evidence that centre-based delivery outperforms home-based. See [[#Contradictions / Open Questions]].
+| Evidence Source | Population | Primary Finding |
+| --- | --- | --- |
+| Randomized trial systematic review | Coronary heart disease | Little or no reduction in all-cause mortality ([[sources/crp-nejm-2024\|NEJM 2024]]) |
+| 2023 meta-analysis (n=23,172) | ACS and CCS | Lower CV mortality, MI, and all-cause hospitalization; no all-cause mortality or revascularization drop ([[sources/CRP-ESC-2026\|ESC 2026 CR]]) |
+| HF-ACTION (n=2,331) | HFrEF, NYHA II to IV | Non-significant unadjusted primary endpoint; adjusted CV death and HF hospitalization reduced ([[sources/HF-ESC-2026\|ESC 2026 HF]]) |
+| HF systematic review (60 RCTs, n=8,728) | Heart failure | Improved peak VO2, HRQoL, and HF hospitalization; no all-cause mortality reduction ([[sources/HF-ESC-2026\|ESC 2026 HF]]) |
+| SWEDEHEART and Medicare registries | Post-MI, post-PCI | Dose-dependent 1 to 2% mortality reduction per session attended ([[sources/crp-nejm-2024\|NEJM 2024]]) |
 
-## Rationale and Evidence
+## Other Subtopics & Evidences
 
-Training works through central and peripheral adaptations at once: it lowers filling pressures, improves endothelial function, restores sympathovagal balance, blunts the ergoreflex, and reverses skeletal-muscle fibre-type and oxidative-capacity changes. That is why functional capacity improves even when LVEF does not. ([[sources/CRP-ESC-2026]], rating: very high)
+- **Policy and access reform:** Removing the mandatory 6-week CMS wait period for HF would allow concurrent GDMT optimization and earlier CR enrollment ([[sources/crp-hf-jacc-2021|JACC 2021]]).
+- **Digital health and wearables:** Wearable and implantable activity sensors may curb post-CR recidivism, though long-term outcomes remain immature. In the RESILIENT RCT, mobile-health CR did not improve 6MWD, health status, or daily activities in older adults with ischemic heart disease ([[sources/crp-jcm-2025|JCM 2025]]).
+- **Complementary movement modalities:** Mind-body practices such as yoga and tai chi are being evaluated as adjuncts to conventional exercise training in HF ([[sources/alt-medicine-hf-aha-2023|AHA 2023 CAM Statement]], [[entities/Heart-Failure|Heart Failure]]).
 
-| Evidence | Population | Finding |
-|---|---|---|
-| Systematic review of randomised trials | Coronary heart disease | Little or no effect on all-cause mortality |
-| Meta-analysis 2023 (n=23,172) | ACS and CCS | Reduced CV mortality, MI and all-cause hospitalisation; **no** reduction in all-cause mortality or revascularisation |
-| HF-ACTION (n=2,331) | HFrEF, NYHA II–IV | Supervised training plus usual care: non-significant reductions in all-cause death and hospitalisation; prespecified adjustment showed reductions in CV death and HF hospitalisation |
-| Systematic review (n=8,728) | HF | Improved functional capacity, QoL and HF hospitalisation; no mortality reduction |
-| SWEDEHEART, Medicare post-PCI registries | Post-MI, post-PCI | 1–2% mortality reduction per session attended, dose-dependent |
+## Knowledge Gaps
 
-(Sources: [[sources/crp-nejm-2024]], rating: high; [[sources/CRP-ESC-2026]], rating: very high)
+- **RCT vs registry mortality divergence:** Pooled RCTs show no all-cause mortality reduction, whereas registries show 1 to 2% lower mortality per session attended. Whether modern background therapy, older trial design, or healthy-participant bias drives the gap remains unresolved, yet ESC 2026 assigns Class I A ([[sources/crp-nejm-2024|NEJM 2024]], [[sources/CRP-ESC-2026|ESC 2026 CR]]).
+- **Center-based vs remote/home delivery:** Meta-analyses diverge sharply, with HF network meta-analysis data showing hospitalization and mortality reductions only for center-based programs despite IIa B1 telerehabilitation endorsements ([[sources/CRP-ESC-2026|ESC 2026 CR]]).
+- **HFpEF guideline-payer mismatch:** ESC 2026 endorses CR in HFpEF at Class I B1 based on functional and HRQoL gains, while CMS provides zero HFpEF reimbursement; large event-driven HFpEF CR trials are lacking ([[sources/HF-ESC-2026|ESC 2026 HF]], [[sources/crp-hf-jacc-2021|JACC 2021]]).
+- **Post-acute HF and optimal HIIT selection:** EJECTION-HF did not lower readmissions or mortality, leaving post-discharge timing and coverage unresolved; HIIT superiority over MCT remains unproven in large HF trials, and safety in high-risk/recent-ACS/advanced-HF cohorts is limited ([[sources/crp-hf-jacc-2021|JACC 2021]], [[sources/CRP-ESC-2026|ESC 2026 CR]]).
+- **Intensity paradigm and phase standardization:** No head-to-head outcome trials compare US %HRR/RPE prescription with ESC ventilatory-threshold dosing, and incompatible Phase 0 to III vs I to IV numbering complicates international benchmarking ([[sources/cardiac-rehab-aha-2024|AHA/AACVPR 2024]], [[sources/CRP-ESC-2026|ESC 2026 CR]], [[sources/crp-jcm-2025|JCM 2025]]).
+- **Frailty cutoffs and body-composition metrics:** Despite Class III against withholding CR for frailty, optimal SPPB thresholds and futility boundaries remain undefined ([[sources/pipeline-mi-nejm-2025|PIpELINe 2025]]). Waist circumference, bioimpedance, and DXA thresholds lack ancestry-specific validation, and standard CR achieves limited weight change ([[sources/cardiac-rehab-aha-2024|AHA/AACVPR 2024]]).
+- **Digital delivery in older adults:** Psychosocial care delivered remotely lacks proven equivalence to face-to-face counseling, and mHealth CR underperformed in older ischemic heart disease patients ([[sources/crp-jcm-2025|JCM 2025]]).
 
-The gap between the randomised and observational columns is the central interpretive problem here, and is the first contradiction below. Set against it, CR reliably improves functional capacity, psychological health, adherence, risk-factor control and return to work, and appears cost-effective. ([[sources/CRP-ESC-2026]]; [[sources/crp-nejm-2024]])
+## Related Topics & Sources
 
-## Contradictions / Open Questions
+### Related Topics
+- [[entities/Acute-Coronary-Syndrome]]: post-MI/PCI discharge referral
+- [[entities/Heart-Failure]] · [[entities/HFpEF]] · [[concepts/Decompensated-HF-Management]]: HF indications, phenotypes, and delivery-mode debate
+- [[concepts/Cardiopulmonary-Exercise-Testing]] · [[concepts/VO2max]] · [[concepts/HCM-Exercise]]: threshold testing and exercise physiology
+- [[concepts/Iron-Deficiency-in-HF]] · [[concepts/Cardiac-Resynchronization-Therapy]] · [[entities/COPD]]: key HF comorbidities and device synergy
+- [[concepts/Dyslipidemia]] · [[concepts/Heart-Healthy-Dietary-Patterns]] · [[concepts/Obesity-Paradox]]: secondary-prevention risk-factor targets
+- [[entities/Frailty-in-Cardiovascular-Disease]]: SPPB screening, Otago program, and PIpELINe
+- [[concepts/Autonomic-Dysfunction-in-Cancer]]: cardio-oncology rehabilitation (CORE)
 
-- **The randomised and observational mortality evidence diverge, and the guideline grades around the gap.** Systematic review of CR trials shows little or no effect on all-cause mortality; registries show a 1–2% reduction per session attended. Better usual care, older trial quality, or healthy-participant bias could each explain it. ESC 2026 nonetheless assigns I A for cardiovascular mortality and MI in ACS/CCS and blames modern background therapy for the discrepancy — a class implying more certainty than the randomised evidence carries. ([[sources/crp-nejm-2024]], rating: high; [[sources/CRP-ESC-2026]], rating: very high)
-- **Centre-based versus home-based delivery is unresolved and the analyses point opposite ways.** Telerehabilitation carries IIa B1 across five populations, yet the HF network meta-analysis found **only centre-based** CR reduced HF hospitalisation and mortality, and the CAD network meta-analysis found exercise effectiveness "considerably reduced" when home-delivered. The guideline notes the comparisons are difficult without reconciling them.
-- **The exercise-intensity paradigm is changing.** The US tradition prescribes by %HRR and RPE; ESC 2026 prefers ventilatory thresholds and discourages MET-based classification. Both remain in the literature, and no head-to-head outcome comparison exists.
-- **The phase numbering is inconsistent between the two frameworks.** ESC 2026 runs Phase 0–III from prehabilitation; the US model runs I–IV to indefinite maintenance. A "Phase IV" programme in one scheme is a "Phase III" activity in the other, which matters for comparing programme data across countries.
-- **A Class III recommendation runs against referral practice.** Frailty and comorbidity are explicit reasons *not* to withhold CR, yet the guideline also records both as prevalent in referrals and both discouraging referral — an implementation gap dressed as an evidence gap.
-- **Digital delivery is weakest exactly where the need is greatest.** Short-term equivalence is established, but long-term outcome data are thin, phone- and internet-based psychosocial interventions are not clearly equivalent to face-to-face care, and the RESILIENT RCT found mobile-health CR did not improve 6MWD, health status or daily activities in older adults with ischaemic heart disease. ([[sources/crp-jcm-2025]], rating: medium)
-- **Body-composition targets are unvalidated across populations.** Waist circumference and bioelectrical-impedance cut-offs have not been validated across racial and ethnic subgroups, and DXA thresholds for adiposity and sarcopenia may differ by ancestry — while standard CR programmes have only limited effect on weight and composition anyway. ([[sources/cardiac-rehab-aha-2024]], rating: very high)
-- **HIIT in high-risk patients is unproven.** HIIT is safe and effective in low-to-moderate-risk patients but the evidence in recent ACS, advanced HF, complex arrhythmia and severe frailty is limited. PIpELINe provides the counter-example that low-intensity, session-limited work achieves meaningful outcomes in patients at median age 80 with SPPB 4–9. ([[sources/pipeline-mi-nejm-2025]], rating: very high)
-- **The frailty threshold that predicts benefit is undefined.** PIpELINe paradoxically showed a stronger effect in prefrail (HR 0.48) than frail patients (HR 0.87), and no benefit in the PAD subgroup (HR 1.06). The optimal SPPB or frailty-phenotype cut-off, and the point at which comorbidity makes rehabilitation futile, remain unknown. ([[sources/pipeline-mi-nejm-2025]])
-- **HFpEF is recommended in Europe and unfunded in the United States.** ESC 2026 gives CR in HFpEF **I B1** on the strength of exercise-capacity and QoL data, while CMS provides no coverage for HFpEF at all — the widest gap on this page between guideline class and payer policy. ([[sources/HF-ESC-2026]], rating: very high; [[sources/crp-hf-jacc-2021]], rating: high)
-
-## Connections
-
-- **Secondary prevention after an event:** [[entities/Acute-Coronary-Syndrome]] — referral before discharge is Class I/A, and home-based CR is equivalent for eligible low-risk patients
-- **Heart failure:** [[entities/Heart-Failure]] · [[entities/HFpEF]] · [[concepts/Decompensated-HF-Management]] — where the outcome evidence and the delivery-mode controversy are strongest
-- **Exercise physiology and testing:** [[concepts/Cardiopulmonary-Exercise-Testing]] · [[concepts/VO2max]] · [[concepts/HCM-Exercise]] — the FITT framework and threshold-based prescription applied outside secondary prevention
-- **Risk factors and lifestyle:** [[concepts/Dyslipidemia]] · [[concepts/Heart-Healthy-Dietary-Patterns]] · [[concepts/Obesity-Paradox]] — CR targets are the secondary-prevention guideline targets
-- **Frailty and the older patient:** [[entities/Frailty-in-Cardiovascular-Disease]] — SPPB, the Otago programme and PIpELINe
-- **Rehabilitation beyond coronary disease:** [[concepts/Autonomic-Dysfunction-in-Cancer]] — the CORE model for patients on cardiotoxic therapy
-
-## Sources
-
-**US framework**
+### Sources
 - [[sources/cardiac-rehab-aha-2024]]
-
-**European framework**
 - [[sources/CRP-ESC-2026]]
 - [[sources/HF-ESC-2026]]
-
-**Access, delivery and epidemiology**
 - [[sources/crp-nejm-2024]]
 - [[sources/crp-jcm-2025]]
-
-**Special populations**
 - [[sources/pipeline-mi-nejm-2025]]
-
-**Heart failure detail page**
 - [[sources/crp-hf-jacc-2021]]
+- [[sources/alt-medicine-hf-aha-2023]]
