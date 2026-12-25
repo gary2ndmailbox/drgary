@@ -20,7 +20,7 @@ summary: "Thoracoscopic preganglionic resection of the lower half of the left st
 
 Left cardiac sympathetic denervation (LCSD) is a thoracoscopic surgical procedure resecting the lower half of the left stellate ganglion together with the first four thoracic ganglia (T1–T4) ([[sources/inherited-arrhythmias-nrdp-2020|Schwartz NRDP 2020]]; [[sources/lqts-nejm-2025|Schwartz & Crotti NEJM 2025]]). By disrupting dominant left-sided cardiac sympathetic input, it reduces norepinephrine release and raises the ventricular fibrillation threshold without causing reinnervation or supersensitivity. It serves as an established antiarrhythmic intervention in LQTS, CPVT, and refractory electrical storm.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

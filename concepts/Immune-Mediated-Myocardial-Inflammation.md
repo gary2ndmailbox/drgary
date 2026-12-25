@@ -13,7 +13,7 @@ summary: "AHA 2026 phenotype-based framework replacing binary myocarditis labels
 
 Immune-mediated myocardial inflammation is a continuous spectrum of cardiac injury driven by dysregulated innate and adaptive immune activation affecting cardiomyocytes, coronary microvasculature, and the extracellular matrix ([[sources/Immune-Mediated-Myocardial-Circ-2026|AHA 2026 Inflammation]]). Replacing binary myocarditis labels, the framework spans acute myocarditis, cardiac sarcoidosis, autoimmune myocardial disease, and immune checkpoint inhibitor (ICI) cardiotoxicity. It classifies patients across 4 mechanistic phenotypes using stepwise multimodality imaging, including CMR and FDG-PET, to align therapy with active versus fibrotic disease.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

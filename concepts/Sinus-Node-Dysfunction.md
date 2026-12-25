@@ -13,7 +13,7 @@ summary: "Sinus node dysfunction encompasses impaired sinoatrial impulse formati
 
 Sinus node dysfunction (SND), historically termed sick sinus syndrome, encompasses abnormalities in sinoatrial impulse formation and propagation, including sinus bradycardia (<50 bpm), ectopic atrial bradycardia, sinoatrial exit block, sinus pause (>3 s), sinus arrest, tachy-brady syndrome, and chronotropic incompetence. Diagnosis requires both documented bradyarrhythmia and temporally correlated symptoms; isolated bradycardia or pauses do not establish the disorder. Management focuses on excluding reversible triggers, relieving symptoms with atrial-based permanent pacing, and investigating cardioneuroablation for extrinsic vagal phenotypes.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

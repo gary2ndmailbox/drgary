@@ -16,7 +16,7 @@ summary: "Right ventricular to pulmonary arterial (RV–PA) coupling quantifies 
 ## Introduction
 Right ventricular to pulmonary arterial (RV–PA) coupling measures the mechanical match between RV contractility and pulmonary arterial afterload, expressed as the ratio of end-systolic elastance (Ees) to arterial elastance (Ea) ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). When Ea rises beyond RV contractile reserve, uncoupling drives stroke volume loss, elevated filling pressures, and clinical [[concepts/Right-Ventricular-Failure|right ventricular failure]], making coupling assessment central to phenotyping and therapy monitoring in pulmonary hypertension (PH).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

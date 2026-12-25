@@ -12,7 +12,7 @@ summary: "Clinical overview of POTS diagnosis, CCS 2020 nomenclature, overlappin
 ## Introduction
 Postural tachycardia syndrome (POTS) is a heterogeneous chronic orthostatic intolerance syndrome (≥3 months) marked by standing symptoms, sustained heart rate (HR) rise ≥30 bpm within 10 minutes of standing (≥40 bpm in ages 12–19), and absence of orthostatic hypotension (OH). It affects ~0.1–1.0% of the general population, predominantly females (>90%) aged 13–40 years, with no excess mortality. Diagnosis excludes secondary causes of tachycardia and guides structured, non-pharmacological-first therapy.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

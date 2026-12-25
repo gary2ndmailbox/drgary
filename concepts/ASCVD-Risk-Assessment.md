@@ -13,7 +13,7 @@ summary: "Multivariable cardiovascular risk prediction for primary prevention ac
 
 Atherosclerotic cardiovascular disease (ASCVD) risk assessment estimates absolute probability of a first major event to guide primary prevention. Accurate calibration prevents under-treatment and unnecessary exposure, anchoring [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|CKM syndrome]] staging. Contemporary practice rests on three equal flagship frameworks: IMACE 2026 (Hong Kong), ACC/AHA 2026 (United States), and ESC 2023/2025 (Europe), alongside ADA 2027 diabetes standards.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

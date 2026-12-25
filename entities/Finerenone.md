@@ -12,7 +12,7 @@ summary: "Selective nonsteroidal mineralocorticoid receptor antagonist with prov
 ## Introduction
 Finerenone (Kerendia) is a selective nonsteroidal mineralocorticoid receptor antagonist (MRA) with minimal off-target steroid receptor binding, a shorter half-life, and no active metabolites compared with spironolactone. Initially established for albuminuric [[concepts/Chronic-Kidney-Disease|CKD]] in [[entities/Type-2-Diabetes|type 2 diabetes]], it now spans [[entities/HFpEF|HFmrEF/HFpEF]], non-diabetic CKD, and [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|CKM]] cardiorenal prevention.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|
 | HFpEF and HFmrEF (LVEF ≥40% / ≥50%) | • Reduces total worsening HF events and CV death (FINEARTS-HF), driven by HF hospitalizations<br>• No reduction in CV or all-cause mortality | • [[sources/HF-ESC-2026\|ESC 2026]]: Class I, Level A MRA (spironolactone or finerenone) for symptomatic HFpEF (LVEF ≥50%), based on TOPCAT + FINEARTS-HF meta-analysis<br>• [[sources/HFpEF-ACC-JACC-2026\|ACC 2026 HFpEF ECDP]]: preferred MRA over spironolactone<br>• [[sources/HF-AHA-2022\|AHA/ACC 2022]] (pre-FINEARTS-HF): COR 2b, LOE B-R for MRA | Divergent (ESC Class I/A vs AHA 2022 COR 2b) |

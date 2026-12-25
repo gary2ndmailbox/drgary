@@ -13,7 +13,7 @@ summary: "Initiation, continuation, and discontinuation of beta-blocker therapy 
 
 Beta-blocker therapy after acute myocardial infarction (MI) is stratified by left ventricular ejection fraction (LVEF), clinical stability, and competing indications. Treatment remains a cornerstone for LVEF ≤40% or heart failure (HF), with benefit extending to LVEF 40%–49%. In stable patients with LVEF ≥50% and no competing indication, contemporary trials and the 2026 ACC Scientific Statement advise against routine use.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

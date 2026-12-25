@@ -13,7 +13,7 @@ summary: "Acute and decompensated HF pathway (ESC 2026): four clinical categorie
 
 Decompensated heart failure (DHF) denotes acute or worsening HF symptoms requiring urgent escalation of therapy, replacing "acute heart failure" in [[sources/HF-ESC-2026|ESC 2026 HF]]. It carries 3–10% in-hospital mortality, 20–30% one-year mortality, and 35–44% one-year rehospitalization across four categories: left-sided HF, right-sided HF, pulmonary edema, and [[concepts/Cardiogenic-Shock]]. Modern care pairs objective decongestion with pre-discharge foundational therapy and six-week transition follow-up ([[sources/Safety-Tolerability-Efficacy-Lancet-2022|STRONG-HF]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|
@@ -98,7 +98,7 @@ Using stabilized hospitalization as the initiation launchpad prevents therapy in
 | [[concepts/Diuretic-Resistance]] · [[concepts/Cardiorenal-Syndrome]] | Sequential nephron blockade pharmacology, braking phenomenon, acute Cr rise |
 | [[concepts/Right-Ventricular-Failure]] | Mechanism and preload management of decompensated right-sided HF |
 | [[entities/Sacubitril-Valsartan]] · [[concepts/Chronic-Kidney-Disease\|SGLT2 inhibitors in CKD]] · [[entities/Finerenone]] | Core inpatient-to-outpatient drug profiles |
-| [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]] · [[concepts/Remote-Patient-Monitoring]] | Post-discharge structured follow-up and PA pressure surveillance |
+| [[concepts/Cardiac-Rehabilitation\|Cardiac Rehabilitation in HF]] · [[concepts/Remote-Patient-Monitoring]] | Post-discharge structured follow-up and PA pressure surveillance |
 
 Precipitants and mimics: [[entities/Acute-Coronary-Syndrome]], [[entities/Atrial-Fibrillation]], [[concepts/Aortic-Stenosis]], [[concepts/Tricuspid-Regurgitation]], [[concepts/Pulmonary-Hypertension]].
 

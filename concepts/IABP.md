@@ -13,7 +13,7 @@ summary: "Descending-aorta counterpulsation catheter delivering ~1 L/min support
 
 The intra-aortic balloon pump (IABP) is the most widely used temporary mechanical circulatory support device, applying counterpulsation in the descending thoracic aorta. Diastolic inflation raises coronary and systemic perfusion pressure, while presystolic deflation lowers left ventricular afterload to add modest (~1 L/min) cardiac output. Randomized trials show no mortality benefit for routine use in cardiogenic shock, restricting IABP to selective niches.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

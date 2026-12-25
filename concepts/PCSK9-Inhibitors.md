@@ -13,7 +13,7 @@ summary: "PCSK9 inhibitors prevent hepatic LDLR degradation to increase LDL-C cl
 
 Proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors prevent degradation of hepatic LDL receptors (LDLR), increasing LDL-C clearance and lowering cardiovascular risk in patients with ASCVD or familial hypercholesterolemia. The approved class includes two fully human monoclonal antibodies ([[entities/Evolocumab|evolocumab]] and alirocumab) and a hepatocyte-targeted GalNAc-siRNA ([[entities/Inclisiran|inclisiran]]). Added to maximally tolerated statin therapy, monoclonal antibodies reduce LDL-C by ~60% and inclisiran reduces LDL-C by ~50%, while single-infusion base editing (VERVE-102) remains investigational.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

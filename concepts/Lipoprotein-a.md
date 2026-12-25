@@ -13,7 +13,7 @@ summary: "LDL-like particle with apo(a) bound to ApoB-100; covers structure, kri
 
 Lipoprotein(a) [Lp(a)] is an LDL-like particle containing apolipoprotein(a) covalently linked to ApoB-100, with circulating levels 80-90% genetically determined by the LPA locus and stable across the lifespan. Lp(a) is an independent, causal risk factor for ASCVD and calcific aortic valve disease across ancestries. Guidelines endorse universal once-in-a-lifetime measurement, risk intensification for elevated levels, and await phase 3 outcomes trials of targeted Lp(a)-lowering agents.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Major stances synthesize [[sources/lipid-aha-2026|ACC/AHA 2026]], [[sources/lipid-esc-2025|ESC 2025]], and [[sources/lpa-aha-2021|AHA 2021 Lp(a) Statement]].
 

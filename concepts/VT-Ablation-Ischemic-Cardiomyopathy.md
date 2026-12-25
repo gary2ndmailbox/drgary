@@ -13,7 +13,7 @@ summary: "Catheter ablation targets post-infarction subendocardial scar channels
 
 Post-myocardial infarction scar forms fixed anatomical barriers and slow-conduction channels that sustain reentrant monomorphic ventricular tachycardia (VT). Four major trials—VANISH, PAUSE-SCD, SURVIVE-VT, and VANISH2—establish catheter ablation as superior to drug escalation and competitive or superior as first-line therapy in ischemic cardiomyopathy (ICM), primarily by preventing VT recurrence and antiarrhythmic drug (AAD) toxicity without proving a survival advantage.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

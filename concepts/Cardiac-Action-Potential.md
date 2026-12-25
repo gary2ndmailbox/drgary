@@ -13,7 +13,7 @@ summary: "The cardiac action potential is the coordinated five-phase sequence of
 
 The cardiac action potential (AP) is the five-phase sequence of voltage changes across the cardiomyocyte membrane driven by coordinated opening and closing of ion channels, exchangers, and pumps. It governs the timing of electrical excitation, mechanical contraction, and relaxation throughout the heart. Regional heterogeneity in ionic currents shapes normal ECG waveforms, determines responses to antiarrhythmic drugs, and underlies inherited and acquired arrhythmias.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

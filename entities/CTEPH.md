@@ -20,7 +20,7 @@ summary: "Group 4 pulmonary hypertension defined by persistent organized pulmona
 
 Chronic thromboembolic pulmonary hypertension (CTEPH) is Group 4 pulmonary hypertension caused by persistent organized thromboembolic obstructions in the pulmonary arteries causing precapillary PH (mPAP >20 mmHg, PAWP <=15 mmHg, PVR >2 WU) beyond 3 months of adequate anticoagulation. It develops most commonly after acute pulmonary embolism (PE), with a registry prevalence of 26 to 38 cases per million adults. Multimodal therapy pairs surgical pulmonary endarterectomy (PEA) for operable disease with [[concepts/Balloon-Pulmonary-Angioplasty|balloon pulmonary angioplasty (BPA)]], riociguat, and lifelong anticoagulation.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

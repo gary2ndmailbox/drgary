@@ -13,7 +13,7 @@ summary: "Cuffless BP monitoring estimates blood pressure via optical, tonometri
 
 Cuffless blood pressure (BP) monitoring estimates BP without an inflatable arm cuff using photoplethysmography, tonometry, or electrocardiography sensors coupled with machine learning algorithms. Despite commercial availability and FDA 510(k) clearances, no cuffless device has achieved clinical validation sufficient for diagnosing or managing [[entities/Hypertension|hypertension]]. The 2025 AHA/ACC guideline issues a Class 3: No Benefit recommendation against clinical use, reinforced by the 2026 AHA Scientific Statement.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

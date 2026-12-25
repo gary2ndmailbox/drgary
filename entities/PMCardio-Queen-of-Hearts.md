@@ -19,7 +19,7 @@ summary: "Deep-learning 12-lead ECG model developed by Powerful Medical to detec
 
 PMCardio Queen of Hearts is a deep-learning 12-lead ECG model developed by Powerful Medical (Slovakia) to identify acute coronary occlusion myocardial infarction (OMI), including presentations that fail to meet standard STEMI millimeter criteria. The accompanying PMcardio platform also performs automated ECG feature extraction and median-beat construction, enabling quantitative metrics such as the hyperacute T-wave (HATW) score.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

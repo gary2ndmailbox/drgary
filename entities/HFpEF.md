@@ -13,7 +13,7 @@ summary: "Unified HFpEF clinical playbook (LVEF ≥50% never previously <50%): p
 
 Heart failure with preserved ejection fraction (HFpEF) combines HF symptoms or signs, LVEF ≥50% never previously <50%, and objective diastolic dysfunction or raised filling pressures ([[sources/HF-ESC-2026|ESC 2026 HF]]; [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]]). Comprising nearly half of community HF, it requires probabilistic diagnosis because resting filling pressures and natriuretic peptides can be normal ([[sources/echo-hfpef-ase-2025|ASE 2025 Diastolic]]). SGLT2 inhibitors and MRAs anchor therapy, paired with incretins for obesity-HFpEF and mimic exclusion ([[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Always exclude [[concepts/Constrictive-Pericarditis]] and identify specific unde
 
 | Phenotype / Mimic | Prevalence / Feature in HFpEF | Targeted Management Action | Dedicated Page |
 |---|---|---|---|
-| Hypertensive & obesity-metabolic | • Commonest substrates<br>• Overweight +38%, class 1 obesity +56% HFpEF risk | • SBP <130 mm Hg (ARNI/ARB + MRA)<br>• Incretin therapy if BMI ≥30 | [[entities/Hypertension]], [[entities/Obesity]], [[entities/Obesity|Visceral Adiposity]] |
+| Hypertensive & obesity-metabolic | • Commonest substrates<br>• Overweight +38%, class 1 obesity +56% HFpEF risk | • SBP <130 mm Hg (ARNI/ARB + MRA)<br>• Incretin therapy if BMI ≥30 | [[entities/Hypertension]], [[entities/Obesity]], [[entities/Obesity\|Visceral Adiposity]] |
 | [[entities/ATTR-Amyloidosis]] / AL | 5–13% of HFpEF (14% biopsy series) | • Mandatory 3-step screen<br>• TTR stabilizers/silencers or hematology care | [[concepts/Cardiac-Amyloidosis-Imaging]], [[entities/AL-Amyloidosis]] |
 | Fabry & Danon storage disease | • 40% of Fabry meet HF criteria (91% HFpEF)<br>• Diastolic dysfunction precedes LVH | • SGLT2i + enzyme/chaperone therapy<br>• **Never** use cardiac myosin inhibitors | [[concepts/Fabry-Cardiomyopathy]], [[concepts/Danon-Disease]] |
 | Sarcomeric HCM & valvular disease | • Preserved-EF HCM<br>• AS or MR elevating LAP | Dedicated SCD/LVOTO pathway or valve intervention | [[entities/HCM]], [[concepts/Aortic-Stenosis]], [[concepts/Mitral-Regurgitation]] |
@@ -110,9 +110,9 @@ Limiting beta-blockers and withholding unproven agents protects chronotropic res
 | [[concepts/Decompensated-HF-Management]] | Acute decongestion (65.3% of CLOROTIC were elderly HFpEF), EMPULSE, STRONG-HF |
 | [[concepts/LV-Diastolic-Function]] · [[concepts/Atrial-Cardiomyopathy\|left atrial strain]] · [[concepts/Atrial-Cardiomyopathy]] | ASE 2025 diastolic algorithm, LARS ≤18%, and atrial failure markers |
 | [[concepts/Right-Heart-Catheterization]] · [[concepts/Pulmonary-Hypertension]] · [[concepts/Pulmonary-Artery-Denervation]] | Exercise/fluid provocation for latent HFpEF and Group 2 PH management |
-| [[entities/Finerenone]] · [[entities/Sacubitril-Valsartan]] · [[entities/Semaglutide]] · [[entities/Tirzepatide]] · [[concepts/GLP-1-Receptor-Agonists|NuSH Therapies]] | HFpEF drug pharmacology, dosing, and outcome trial details |
+| [[entities/Finerenone]] · [[entities/Sacubitril-Valsartan]] · [[entities/Semaglutide]] · [[entities/Tirzepatide]] · [[concepts/GLP-1-Receptor-Agonists\|NuSH Therapies]] | HFpEF drug pharmacology, dosing, and outcome trial details |
 | [[entities/ATTR-Amyloidosis]] · [[concepts/Fabry-Cardiomyopathy]] · [[concepts/Constrictive-Pericarditis]] · [[concepts/Immune-Mediated-Myocardial-Inflammation]] | HFpEF mimics and infiltrative/inflammatory etiologies |
-| [[entities/Obesity]] · [[entities/Obesity|Obesity Paradox]] · [[entities/COPD]] · [[concepts/Cardiorenal-Syndrome]] · [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]] | Core comorbidities and non-pharmacological care |
+| [[entities/Obesity]] · [[entities/Obesity\|Obesity Paradox]] · [[entities/COPD]] · [[concepts/Cardiorenal-Syndrome]] · [[concepts/Cardiac-Rehabilitation\|Cardiac Rehabilitation in HF]] | Core comorbidities and non-pharmacological care |
 
 ### Sources
 

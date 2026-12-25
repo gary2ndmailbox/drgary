@@ -17,7 +17,7 @@ Cancer therapy-related cardiovascular toxicity (CTR-CVT) encompasses cardiac, va
 - **Discipline hub:** [[concepts/Cardio-Oncology]] (HFA-ICOS scoring tables, care pathways, AI/multi-omics).
 - **Adjacent toxicities:** [[concepts/Cancer-Associated-Arrhythmia]], [[concepts/Hormonal-Therapy-CV-Risk]], [[concepts/Cancer-Associated-VTE]], [[concepts/Clonal-Hematopoiesis]] (therapy-related TP53/PPM1D CH), and [[concepts/Immune-Mediated-Myocardial-Inflammation]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

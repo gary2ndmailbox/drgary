@@ -13,7 +13,7 @@ summary: "Myocardial viability, at the cellular level, refers to cardiomyocytes 
 
 Myocardial viability denotes alive cardiomyocytes with intact cellular, metabolic, and contractile function, encompassing hibernating or stunned myocardium capable of recovery after revascularization ([[sources/imaging-viability-aha-2020|AHA 2020]]). Noninvasive LGE-CMR, dobutamine stress, PET, and SPECT reliably predict segmental contractile recovery. However, [[sources/Coronary-Artery-Bypass-NEJM-2016|STICHES]] and [[sources/pci-hf-revived-bcis2-nejm-2022|REVIVED-BCIS2]] demonstrate that binary viability testing does not identify survival responders over contemporary GDMT.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

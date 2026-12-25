@@ -27,7 +27,7 @@ Ventricular tachycardia (VT) management integrates acute termination with chroni
 - [[concepts/Drug-Induced-Arrhythmia]]: Proarrhythmic mechanisms, Class IC hazards, and culprit medications
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]]: Surgical autonomic modulation for refractory VT and channelopathies
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

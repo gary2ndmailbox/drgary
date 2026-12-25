@@ -24,7 +24,7 @@ Chronic coronary disease (CCD), or chronic coronary syndromes (CCS), encompasses
 - [[concepts/Coronary-Vasospasm]]: spasm provocation and CCB therapy
 - [[concepts/Myocardial-Viability]]: CMR/DSE/PET viability in ischemic LV dysfunction
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

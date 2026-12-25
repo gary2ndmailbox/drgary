@@ -13,7 +13,7 @@ summary: "Non-iodinated amiodarone derivative (400 mg BID) for paroxysmal or per
 
 Dronedarone is a non-iodinated benzofuran derivative of amiodarone developed to preserve multichannel antiarrhythmic activity while eliminating iodine-related thyroid, pulmonary, and neurological toxicity ([[sources/dronedarone-circ-2009|Circ 2009 Dronedarone]]). In high-risk paroxysmal or persistent atrial fibrillation (AF) or atrial flutter (AFL), [[sources/Dronedarone-ATHENA-NEJM-2009|ATHENA]] demonstrated lower cardiovascular hospitalization or death, whereas [[sources/Dronedarone-High-Risk-NEJM-2011|PALLAS]] and ANDROMEDA established contraindications in permanent AF and severe systolic heart failure.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

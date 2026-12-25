@@ -13,7 +13,7 @@ summary: "Atrial standstill is complete absence of atrial electrical and mechani
 
 Atrial standstill (AS) is the complete absence of atrial electrical and mechanical activity resulting from diffuse atrial myocardial disease rather than sinus node failure. Its defining hallmark is atrial inexcitability: intracardiac recordings show absent atrial electrograms and maximal-output pacing (≥10 mA, 2 ms) fails to capture. It represents a syndrome converging from distinct molecular pathways (*SCN5A* ± *GJA5*, *NPPA*, and *EMD*/*LMNA*), where thromboembolism drives mortality and genotype dictates device selection.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

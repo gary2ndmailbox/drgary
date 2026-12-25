@@ -13,7 +13,7 @@ summary: "Hyperacute T-waves are disproportionately large, broad, symmetric T-wa
 
 Hyperacute T-waves (HATWs) are tall, broad, often symmetric T-waves that arise during early acute myocardial ischemia and frequently substitute for, rather than precede, diagnostic ST-segment elevation. Defined by proportionality to the QRS complex rather than peak amplitude alone, HATWs are the most common ECG sign in subtle occlusion myocardial infarction (OMI). The 2022 ACC Chest Pain pathway classifies both HATWs and the de Winter variant as STEMI equivalents warranting emergent angiography evaluation.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

@@ -13,7 +13,7 @@ summary: "Obesity is a chronic, multifactorial disease initiating Stage 1 CKM sy
 
 Obesity is a chronic, multifactorial disease affecting nearly two-fifths of adults globally and underlying 90% to 95% of US [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|CKM syndrome]] burden (Stages 1 to 4). Excess visceral and ectopic adiposity initiates CKM Stage 1 and directly drives ASCVD, [[entities/HFpEF|HFpEF]], [[entities/Atrial-Fibrillation|atrial fibrillation]], [[concepts/Sudden-Cardiac-Death|sudden cardiac death]], and premature mortality. Contemporary care integrates intensive behavioral therapy, organ-protective incretin pharmacotherapy, metabolic and bariatric surgery, and population-appropriate anthropometric staging.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 The matrix below synthesizes obesity and weight-management recommendations across [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]], [[sources/weight-mx-acc-2025|ACC 2025]], [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027 (Section 10)]], and [[sources/BMI-Thresholds-PREVENT-JACCAsia-2026|Li et al. (2026)]].
 

@@ -17,7 +17,7 @@ summary: "Torsades de pointes (TdP) is a QT-prolongation-dependent polymorphic v
 ## Introduction
 Torsades de pointes (TdP) is a polymorphic ventricular tachycardia characterized by a twisting QRS axis around the isoelectric baseline in the setting of abnormal repolarization prolongation. It is the hallmark arrhythmia of inherited long QT syndrome (LQTS) and the most dangerous drug-induced arrhythmia, capable of degenerating into ventricular fibrillation and sudden cardiac death (SCD). Acute care pairs trigger withdrawal and IV magnesium with rate acceleration to suppress pause-dependent early afterdepolarizations (see [[concepts/VT-Management]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

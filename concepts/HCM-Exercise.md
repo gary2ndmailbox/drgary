@@ -13,7 +13,7 @@ summary: "Evidence-based framework for physical activity, competitive sports, ex
 
 Exercise and sports participation guidance in hypertrophic cardiomyopathy (HCM) has shifted from blanket prohibition toward individualized shared decision-making (SDM) anchored by annual expert evaluation. Contemporary North American guidance rejects universal exercise restriction for most patients, emphasizing the cardiovascular health benefits of regular activity alongside structured risk review. Exercise testing and cardiac rehabilitation frameworks further guide safe intensity thresholds and post-procedure recovery.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

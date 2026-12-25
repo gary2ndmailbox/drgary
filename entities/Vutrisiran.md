@@ -17,7 +17,7 @@ Transthyretin (TTR) RNA interference (RNAi) silencers degrade hepatic wild-type 
 - **Disease hub & comparators:** [[entities/ATTR-Amyloidosis]] · [[concepts/TTR-Stabilizer-Therapy]] (tafamidis, acoramidis) · [[entities/Nexiguran-Ziclumeran]] (in vivo CRISPR-Cas9) · [[concepts/Gene-Silencing-Therapy]]
 - **Diagnostics & HF context:** [[concepts/Cardiac-Amyloidosis-Imaging]] · [[entities/Heart-Failure]] · [[entities/HFpEF]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -21,7 +21,7 @@ summary: "Disease-driven, adaptive or maladaptive remodeling of cardiac ion chan
 
 Electrical remodeling describes disease-driven, adaptive or maladaptive changes in cardiac ion channel density, expression, and function that alter action potential (AP) morphology, conduction, and repolarization. Unlike structural remodeling (fibrosis and hypertrophy), electrical remodeling is often an early and potentially reversible driver of arrhythmia susceptibility organized around the depletion of repolarization reserve ([[sources/membrane-potential-physrev-2021|Varró 2021 Physiol Rev]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

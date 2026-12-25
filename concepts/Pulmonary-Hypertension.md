@@ -17,7 +17,7 @@ Pulmonary hypertension (PH) is a hemodynamic state defined by a resting mean pul
 - **CTEPH & Procedures:** [[entities/CTEPH|CTEPH]] · [[concepts/Balloon-Pulmonary-Angioplasty|Balloon Pulmonary Angioplasty]] · [[concepts/Pulmonary-Artery-Denervation|Pulmonary Artery Denervation]]
 - **Hemodynamics & RV:** [[concepts/Right-Heart-Catheterization|Right Heart Catheterization]] · [[concepts/RHC-Haemodynamic-Interpretation|RHC Hemodynamic Interpretation]] · [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]] · [[concepts/RV-PA-Coupling|RV-PA Coupling]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

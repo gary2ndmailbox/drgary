@@ -13,7 +13,7 @@ summary: "Framework for classifying primary versus secondary ST-T abnormalities,
 
 ST-T abnormalities reflect deviations of the ST segment or T-wave morphology caused by **primary** myocardial processes (ischemia, electrolytes, drugs, tachycardia) with a normal preceding QRS, or **secondary** repolarization shifts following abnormal depolarization (LBBB, LVH, pre-excitation, PVCs, pacing) ([[sources/STT-mechanism-ACA-2026|ST-T Mechanism ACA 2026]]). Accurate interpretation requires standardized PR-baseline measurement, age- and sex-specific limits, and recognition of occlusion myocardial infarction (OMI) patterns that fail conventional STEMI thresholds ([[sources/ecg-sttu-aha-2009|AHA/ACCF/HRS 2009 ST-T/U]]; [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025|LAD OMI EHJACC 2025]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

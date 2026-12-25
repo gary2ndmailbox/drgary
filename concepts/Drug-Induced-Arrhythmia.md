@@ -12,7 +12,7 @@ summary: "Drug-induced arrhythmia encompasses bradyarrhythmias, supraventricular
 ## Introduction
 Drug-induced arrhythmia refers to any cardiac rhythm disturbance caused or exacerbated by a pharmacological agent, spanning bradyarrhythmias, supraventricular arrhythmias, monomorphic ventricular tachycardia, Brugada syndrome unmasking, and torsades de pointes (TdP). Recognizing iatrogenic proarrhythmia is essential for safe prescribing across structural heart disease, atrial fibrillation, and latent channelopathies ([[sources/drug-arrhythmia-aha-2020|AHA 2020 Drug-Induced Arrhythmias]], rating: very high).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

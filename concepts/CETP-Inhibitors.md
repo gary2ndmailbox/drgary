@@ -12,7 +12,7 @@ summary: "Mechanism, predecessor trial failures (torcetrapib, dalcetrapib, evace
 
 Cholesteryl ester transfer protein (CETP) inhibitors block cholesteryl ester exchange from HDL to ApoB-containing lipoproteins, raising HDL-C and, with selective agents, lowering LDL-C and Lp(a). After multiple predecessor failures, obicetrapib (a hydrophilic, highly selective oral agent) is the lead surviving candidate based on the BROADWAY phase 3 trial. No current guideline endorses CETP inhibitors pending definitive cardiovascular outcomes data from BROOKLYN.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 No major society guideline currently recommends CETP inhibitors for clinical use; clinical positioning draws on [[sources/obicetrapib-broadway-nejm-2025|BROADWAY (NEJM 2025)]].
 

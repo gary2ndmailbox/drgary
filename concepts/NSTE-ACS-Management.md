@@ -13,7 +13,7 @@ summary: "Dedicated NSTE-ACS (NSTEMI and unstable angina) pathway: hs-cTn 0/1h a
 
 Non-ST-elevation acute coronary syndrome (NSTE-ACS) includes NSTEMI (subendocardial ischemia with myocardial injury) and unstable angina (rest or crescendo ischemia with normal serial hs-cTn). ([[sources/ACS-AHA-2025]], rating: very high; [[sources/2023-ESC-Guidelines-EHJ-2023]], rating: very high) Unlike [[concepts/STEMI-Management]], fibrinolysis is harmful and routine P2Y12 pretreatment before early angiography adds bleeding without ischemic benefit. Invasive timing follows clinical instability and GRACE 2.0 risk alongside bleeding-calibrated antithrombotics, selective complete revascularization, frailty-guided care, and secondary MI management. ([[sources/Pharmacologic-Management-Myocardial-JACC-2026]], rating: very high)
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

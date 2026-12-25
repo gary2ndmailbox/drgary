@@ -13,7 +13,7 @@ summary: "Dynamic subaortic obstruction in hypertrophic cardiomyopathy (HCM) dri
 
 Left ventricular outflow tract obstruction (LVOTO) is dynamic subaortic narrowing in hypertrophic cardiomyopathy (HCM), usually caused by systolic anterior motion (SAM) of the mitral valve contacting the hypertrophied septum. It affects roughly 70% of patients at rest or with provocation and defines hypertrophic obstructive cardiomyopathy (HOCM). A peak Doppler gradient of 30 mmHg or greater defines obstruction, while 50 mmHg or greater is hemodynamically significant and guides advanced therapy.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

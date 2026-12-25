@@ -12,7 +12,7 @@ summary: "Diagnosis of exclusion in sudden cardiac arrest survivors with documen
 ## Introduction
 Idiopathic ventricular fibrillation (IVF) is a diagnosis of exclusion assigned to sudden cardiac arrest survivors with documented VF after structural heart disease, primary channelopathies, metabolic derangements, and toxicologic causes are ruled out. It is a major cause of sudden cardiac death in young patients, typically triggered by short-coupled Purkinje-derived premature ventricular complexes falling on the T wave ([[sources/channelopathies-jaha-2025|JAHA 2025 Channelopathies]], rating: high; [[sources/VA-SCD-ESC-2022|ESC 2022 VA/SCD]], rating: very high).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

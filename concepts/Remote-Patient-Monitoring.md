@@ -12,7 +12,7 @@ summary: "Overview of wearable, nonwearable, and implantable remote patient moni
 ## Introduction
 Remote patient monitoring (RPM) transmits out-of-office health data from wearable, nonwearable, and implantable digital health technologies (DHTs) to guide cardiovascular care. By shifting management from episodic clinic visits to continuous or semicontinuous tracking, RPM targets three core conditions: hypertension, heart failure, and atrial fibrillation. Evidence supports short-term physiological tracking and arrhythmia detection, though long-term hard cardiovascular outcome trials remain lacking.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

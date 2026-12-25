@@ -13,7 +13,7 @@ summary: "Cardiac repolarization restores the cardiomyocyte resting membrane pot
 
 Cardiac repolarization is the restoration of the cardiomyocyte resting membrane potential following depolarization, driven by outward K⁺ currents (*I*Ks, *I*Kr, *I*K1) overcoming residual inward Ca²⁺ and Na⁺ currents during action potential phases 2 and 3. On the surface ECG, ventricular repolarization manifests as the T-wave and its duration is approximated by the QT interval. Perturbations of repolarizing currents or activation sequence generate primary or secondary ST-T abnormalities and substrates for torsades de pointes (TdP).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

@@ -13,7 +13,7 @@ summary: "Autosomal recessive GAA deficiency causing lysosomal glycogen storage,
 
 Pompe disease (glycogen storage disease type II) is an autosomal recessive lysosomal disorder caused by biallelic *GAA* mutations impairing acid α-glucosidase (GAA). Lysosomal glycogen accumulates in cardiac muscle, skeletal muscle, and, in severe forms, the central nervous system ([[sources/aav9-pompe-nejm-2025|NEJM 2025 GC301]]). Untreated infantile-onset Pompe disease causes rapid cardiomegaly and respiratory failure, with median survival of approximately 2 months after diagnosis.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

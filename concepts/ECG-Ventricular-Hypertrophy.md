@@ -13,7 +13,7 @@ summary: "AHA/ACCF/HRS 2009 voltage, point-score, and morphology criteria for le
 
 ECG ventricular hypertrophy criteria apply QRS voltage, duration, and repolarization rules to infer increased ventricular muscle mass from the 12-lead ECG ([[sources/ecg-chambers-aha-2009|AHA/ACCF/HRS 2009 Chambers]]). Across populations, LVH voltage criteria yield low sensitivity (<50%) but high specificity (85–90%), while RVH accuracy depends heavily on underlying cardiopulmonary disease. Atrial P-wave abnormalities provide complementary diagnostic context for elevated atrial pressure, enlargement, and conduction delay.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

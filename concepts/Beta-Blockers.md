@@ -13,7 +13,7 @@ last_updated: 2026-12-25
 
 Beta-adrenergic receptor antagonists competitively block catecholamine binding at β1 (cardiac) and β2 (bronchial and vascular) receptors, lowering heart rate, contractility, AV nodal conduction, and renin release. Class members vary widely in β1 selectivity, lipophilicity, intrinsic sympathomimetic activity, and ancillary vasodilatory or ion-channel effects. This page reviews class-level pharmacology, established heart failure and cardiovascular indications, post-MI de-escalation, and COPD safety; detailed post-MI continuation data appear on [[concepts/Beta-Blocker-Post-MI]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

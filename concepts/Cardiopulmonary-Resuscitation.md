@@ -13,7 +13,7 @@ summary: "Organized response to cardiac arrest centered on high-quality chest co
 
 Cardiopulmonary resuscitation (CPR) is the organized emergency response to cardiac arrest, pairing high-quality chest compressions and ventilation with early defibrillation, targeted pharmacotherapy, airway control, and correction of reversible causes ([[sources/Part-Adult-Advanced-Circ-2025|AHA 2025 ALS]], rating: very high; [[sources/Handbook-HA-2024|HA Handbook 2024]], rating: high). Survival depends primarily on minimizing compression interruptions and rapidly shocking shockable rhythms rather than any isolated drug.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

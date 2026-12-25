@@ -13,7 +13,7 @@ summary: "Zilebesiran is an investigational GalNAc-conjugated siRNA targeting he
 
 Zilebesiran is an investigational small interfering RNA (siRNA) conjugated to *N*-acetylgalactosamine (GalNAc) that silences hepatic angiotensinogen (AGT) mRNA to suppress the renin-angiotensin-aldosterone system. Administered by subcutaneous injection, a single dose achieves sustained AGT knockdown supporting quarterly or twice-yearly (Q3–Q6 mo) dosing. Early clinical evidence rests on a phase 1 NEJM 2023 study in 107 adults with stage 1 to 2 [[entities/Hypertension|hypertension]], with no approval for clinical use.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

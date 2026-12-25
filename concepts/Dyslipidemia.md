@@ -17,7 +17,7 @@ Dyslipidemias are disorders of blood lipids encompassing elevated LDL-C and tota
 - **Genetic & residual-risk disorders:** [[concepts/Familial-Hypercholesterolemia]] (HeFH/HoFH, cascade screening, targets) · [[concepts/Lipoprotein-a]] (structure, LPA genetics, thresholds, pipeline) · [[concepts/Hypertriglyceridemia-Management]] (pancreatitis thresholds, fibrates, icosapent ethyl, APOC3 inhibition)
 - **Targeted & emerging lipid therapies:** [[concepts/PCSK9-Inhibitors]] · [[entities/Evolocumab]] · [[entities/Inclisiran]] · [[concepts/ANGPTL3-Inhibition]] · [[concepts/CETP-Inhibitors]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Major stances synthesize [[sources/lipid-aha-2026|ACC/AHA 2026]], [[sources/lipid-esc-2025|ESC 2025]], [[sources/CCS-AHA-2023|CCS/AHA 2023]], and [[sources/diet-aha-2026|AHA 2026 Diet]].
 

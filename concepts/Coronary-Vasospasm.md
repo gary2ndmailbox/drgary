@@ -13,7 +13,7 @@ summary: "Coronary vasospasm (epicardial coronary vasospasm) is intense vasocons
 
 Coronary vasospasm is intense epicardial vasoconstriction (>90% luminal reduction) impairing myocardial blood flow, causing rest angina with dynamic ischemic ST changes and potentially MINOCA or arrhythmias. Under the Fifth Universal Definition ([[sources/5thMI-AHA-2026|AHA 2026]]), vasospasm represents primary MI from acute coronary pathology (ICD-11 BA41._4) rather than secondary supply-demand mismatch. Angiographic prevalence ranges from 1% to 20%, and invasive provocation with calcium channel blockade anchors care ([[sources/minoca-aha-2019|AHA 2019]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

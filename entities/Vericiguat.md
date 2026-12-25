@@ -12,7 +12,7 @@ summary: "Oral soluble guanylate cyclase (sGC) stimulator for worsening symptoma
 ## Introduction
 Vericiguat (Verquvo) is an oral soluble guanylate cyclase (sGC) stimulator that restores nitric oxide–cGMP signaling independently of neurohormonal blockade. It is indicated for high-risk symptomatic [[entities/HFrEF]] (LVEF <45%) after recent worsening heart failure ([[sources/vericiguat-victoria-nejm-2020|VICTORIA]]). In lower-risk ambulatory HFrEF on modern quadruple therapy, [[sources/Vericiguat-Chronic-Heart-Lancet-2025|VICTOR]] missed its primary composite despite nominal mortality reductions.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|
 | Worsening HFrEF (LVEF <45%) despite GDMT/FMT | • Adjunctive therapy to reduce HF hospitalization and CV death composite after recent HFH or IV diuretic event<br>• Not a foundational pillar | • [[sources/HF-AHA-2022\|AHA/ACC 2022]]: COR 2b, LOE B-R for selected high-risk NYHA II–IV patients with recent worsening HF<br>• [[sources/HF-ESC-2026\|ESC 2026]]: Class IIb, Level B1 for symptomatic HFrEF with LVEF <45% despite optimal FMT | Consensus conditional add-on (Class IIb / COR 2b) |

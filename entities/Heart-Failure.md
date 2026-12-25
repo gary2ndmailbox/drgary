@@ -20,7 +20,7 @@ Heart failure (HF) is a clinical syndrome of congestion or impaired perfusion fr
 - **Comorbidities & rehab:** [[concepts/Iron-Deficiency-in-HF]] (ferritin/TSAT cutoffs, IV iron trials) · [[concepts/Cardiac-Rehabilitation]] (exercise training across phenotypes) · [[concepts/Pulmonary-Hypertension]] · [[concepts/Pulmonary-Artery-Denervation]] · [[concepts/Cardio-Oncology]] · [[concepts/Perioperative-Cardiovascular-Assessment]]
 - **Core pharmacotherapy:** [[entities/Sacubitril-Valsartan]] · [[entities/Finerenone]] · [[entities/Vericiguat]] · [[concepts/Beta-Blockers]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

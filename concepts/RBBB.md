@@ -13,7 +13,7 @@ summary: "AHA/ACCF/HRS 2009 RBBB criteria, epidemiology, etiologies, preserved M
 
 Right bundle branch block (RBBB) occurs when conduction fails along the right bundle branch, forcing right ventricular depolarization via slow trans-myocardial spread from the left ventricle. Because the initial 30–40 ms of left ventricular septal activation remain normal, RBBB preserves standard Q- and R-wave criteria for myocardial infarction. It is usually benign in structurally normal hearts but independently predicts all-cause mortality when paired with cardiovascular disease.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

@@ -12,7 +12,7 @@ summary: "Clinical guide to initial, classic, delayed, and neurogenic orthostati
 ## Introduction
 Orthostatic hypotension (OH) is defined as a sustained drop in systolic BP ≥20 mmHg or diastolic BP ≥10 mmHg upon assuming an upright posture from supine. Subtypes include initial (immediate, within 15 seconds), classic (within 3 minutes), delayed (>3 minutes), and neurogenic OH caused by central or peripheral autonomic failure rather than dehydration or medications alone. OH accounts for roughly 9% of community syncope presentations and carries substantially elevated mortality when autonomic failure is present.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

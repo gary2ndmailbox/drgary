@@ -13,7 +13,7 @@ summary: "X-linked dominant LAMP2 deficiency causing autophagic vacuole accumula
 
 Danon disease is a rare X-linked dominant lysosomal storage disorder caused by loss-of-function variants in *LAMP2*, which mediates autophagosome-lysosome fusion. Resulting autophagic vacuole accumulation produces severe hypertrophic cardiomyopathy, preexcitation, skeletal myopathy, and variable neurocognitive deficits ([[sources/aav9-danon-nejm-2025|NEJM 2025 RP-A501]]). Without intervention, affected males typically die or require cardiac transplantation by age 19–21 years, making disease-modifying gene therapy a major clinical focus.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

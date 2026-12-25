@@ -13,7 +13,7 @@ summary: "Structured post-stroke atrial fibrillation (AF) monitoring framework a
 
 Post-stroke atrial fibrillation (AF) monitoring systematically screens for occult AF after ischemic stroke or transient ischemic attack (TIA) to guide switching from antiplatelet therapy to anticoagulation. The [[sources/arrhythmia-monitoring-stroke-acc-2024|ACC 2024 ECDP]] stratifies monitoring intensity across three etiologic populations. Because prolonged surveillance detects brief episodes of uncertain causality, decisions integrate [[concepts/Subclinical-AF|Subclinical AF & AF Burden]] thresholds and individualized bleeding risk.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

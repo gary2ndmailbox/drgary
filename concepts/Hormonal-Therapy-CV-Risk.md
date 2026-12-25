@@ -13,7 +13,7 @@ last_updated: 2026-12-25
 
 Hormonal therapies for breast and prostate cancer substantially increase cardiovascular morbidity and mortality, driven by metabolic derangements, endothelial dysfunction, thrombosis, hypertension, and QT prolongation. Risk varies by drug class, combination partner, treatment duration, baseline cardiovascular burden, and racial or ethnic background. This page summarizes cardiovascular toxicity profiles across endocrine therapy, androgen deprivation therapy (ADT), and targeted combinations, alongside monitoring protocols, ABCDE cardioprotection, and equity considerations.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

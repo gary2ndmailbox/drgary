@@ -12,7 +12,7 @@ summary: "AHA's 8-metric construct for measuring and promoting cardiovascular he
 ## Introduction
 Life's Essential 8 (LE8) is the American Heart Association's 2022 construct for measuring and promoting cardiovascular health (CVH), updating Life's Simple 7. It scores eight metrics (diet, physical activity, sleep, nicotine, BMI, blood pressure, non-HDL cholesterol, and glucose) from 0 to 100 points each. The [[sources/2026-ACC-AHA-Circ-2026|2026 ACC/AHA Primary Prevention Guideline]] elevates routine LE8 assessment across childhood and adulthood.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

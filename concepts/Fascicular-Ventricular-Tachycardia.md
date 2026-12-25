@@ -12,7 +12,7 @@ summary: "Idiopathic verapamil-sensitive macroreentrant VT arising from the left
 ## Introduction
 Fascicular ventricular tachycardia (FVT), the commonest form of idiopathic left ventricular tachycardia (Belhassen VT), arises from macroreentry within the left Purkinje fascicular network in structurally normal hearts. Defining hallmarks are RBBB-pattern QRS with axis deviation, IV verapamil sensitivity, and EP inducibility; rapid Purkinje-mediated initial activation causes all standard [[concepts/Wide-Complex-Tachycardia|wide-complex tachycardia (WCT) algorithms]] to misclassify it as SVT with aberrancy ([[sources/lpfvt-svt-circep-2017|Circ EP 2017 LPF-VT]], rating: high).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

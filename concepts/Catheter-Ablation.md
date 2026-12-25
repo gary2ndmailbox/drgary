@@ -29,7 +29,7 @@ Catheter ablation delivers intravascular energy to destroy a defined arrhythmoge
 **Energy platform spoke**
 - [[concepts/Pulsed-Field-Ablation]]: electroporation biophysics, device classification, platforms, and Sphere-9 dual-energy lattice-tip data.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

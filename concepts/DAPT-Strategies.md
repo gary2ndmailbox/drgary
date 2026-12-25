@@ -13,7 +13,7 @@ summary: "Dual antiplatelet therapy (DAPT) combines aspirin and an oral P2Y12 re
 
 Dual antiplatelet therapy (DAPT) pairs aspirin with an oral P2Y12 inhibitor (clopidogrel, prasugrel, or ticagrelor) to prevent recurrent atherothrombosis after ACS or PCI. Care balances ischemic protection (longer or more potent therapy) against bleeding risk (abbreviated or de-escalated regimens). This page synthesizes US and European DAPT, de-escalation, extended therapy, and long-term SAPT recommendations alongside perioperative and stroke intersections.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

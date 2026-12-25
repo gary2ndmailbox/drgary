@@ -17,7 +17,7 @@ summary: "Catheter ablation centered on pulmonary vein isolation is the primary 
 
 Catheter ablation for atrial fibrillation (AF), centered on pulmonary vein isolation (PVI), is the most effective rhythm-control therapy for paroxysmal, persistent, and selected heart failure-associated AF. Guidance integrates [[sources/AF-ESC-2024|ESC 2024]], [[sources/AF-AHA-2023|AHA/ACC/HRS 2023]], [[sources/AF3-APHRS-2026|APHRS 2026 Part III]], [[sources/2024-European-Heart-Europace-2024|EHRA/HRS 2024]], and [[sources/pfa-af-ehra-2026|EHRA 2026 PFA]]. Decisions weigh durable suppression of AF burden and progression against procedural risk, platform durability, and evolving post-ablation anticoagulation options.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences ([[sources/AF-ESC-2024\|ESC 2024]] · [[sources/AF-AHA-2023\|AHA 2023]] · [[sources/AF3-APHRS-2026\|APHRS 2026]]) | Consensus Grade |
 |---|---|---|---|

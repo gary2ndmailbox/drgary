@@ -19,7 +19,7 @@ Supraventricular tachycardia (SVT) encompasses tachycardias above 100 bpm at res
 - [[entities/Atrial-Flutter|Atrial Flutter]]: macroreentrant atrial tachycardia requiring thromboembolism assessment and CTI ablation.
 - [[concepts/Wide-Complex-Tachycardia|Wide-Complex Tachycardia]]: urgent differentiation framework between VT and aberrantly conducted or pre-excited SVT.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

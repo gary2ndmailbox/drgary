@@ -13,7 +13,7 @@ summary: "Reversible LV systolic dysfunction caused or worsened by frequent PVCs
 
 Premature ventricular complex-induced cardiomyopathy (PVC-CM) is a reversible form of left ventricular systolic dysfunction caused solely by frequent PVCs, mediated primarily by ventricular dyssynchrony and altered calcium handling ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]). It is one of the three subtypes of [[concepts/Arrhythmia-Induced-Cardiomyopathy]]. Diagnosis requires excluding structural alternatives, and LVEF recovery following PVC suppression confirms causality.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

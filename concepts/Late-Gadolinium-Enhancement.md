@@ -13,7 +13,7 @@ summary: "Cardiac MRI technique detecting myocardial fibrosis, scar, and infiltr
 
 Late gadolinium enhancement (LGE) is a cardiac MRI technique that detects myocardial fibrosis, scar, or infiltration using inversion-recovery T1-weighted sequences 5–20 minutes after gadolinium injection ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Whereas ischemic scar progresses subendocardially to transmurally in coronary territories, nonischemic LGE displays characteristic patterns that guide cardiomyopathy etiology, viability assessment, and sudden cardiac death risk stratification.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Late gadolinium enhancement (LGE) is a cardiac MRI technique that detects myocar
 | Ischemic MI / viability | Subendocardial to transmural (coronary territory) | Transmurality >50%: <10% recovery; <25%: >90% recovery (sens 95%, NPV 90%) |
 | [[entities/HCM]] | Patchy midwall in hypertrophied segments and RV insertion points (~65%) | ≥15% LV mass: 2.32× SCD risk (ICD shared decision-making) |
 | [[entities/DCM]] / [[entities/NDLVC]] | Septal midwall (*LMNA*), ring-like subepicardial (*DSP*, *FLNC*, *PLN*), lateral epicardial (dystrophin) | Strongest VA predictor in DCM (HR 5.55; LGE + QRS ≥120 ms HR 9.53) |
-| [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] | Transmural RV + subepicardial/midwall LV free wall | Detects LV involvement missed by echo or Task Force Criteria |
+| [[concepts/Arrhythmogenic-Cardiomyopathy\|ARVC]] | Transmural RV + subepicardial/midwall LV free wall | Detects LV involvement missed by echo or Task Force Criteria |
 | [[entities/ATTR-Amyloidosis]] / [[entities/AL-Amyloidosis]] | Diffuse subendocardial (AL) or transmural (ATTR), basal predilection | PSIR mandatory (myocardium nulls before blood pool); ECV >0.40 rises early |
 | [[entities/Anderson-Fabry-Disease]] | Basal inferolateral midwall | Low native T1 + basal inferolateral LGE (pathognomonic) |
 | [[concepts/Immune-Mediated-Myocardial-Inflammation]] | Nonischemic subepicardial/midwall (basal septum ± inferolateral in sarcoid) | Pair with T2 mapping or FDG-PET to distinguish active injury from scar |

@@ -24,7 +24,7 @@ Acute coronary syndromes (ACS) span unstable angina (UA), NSTEMI, and STEMI, typ
 - **[[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]]:** AHA 2021 / ACC 2022 ED CCTA pathways vs TARGET-CTCA.
 - **[[concepts/ST-T-Changes]] · [[concepts/Hyperacute-T-waves]] · [[concepts/Sgarbossa-Criteria]]:** STEMI equivalents, HATW score, and LBBB/paced occlusion criteria.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

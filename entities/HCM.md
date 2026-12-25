@@ -20,7 +20,7 @@ Dedicated subtopic spokes extend each clinical domain:
 - **Risk and arrhythmia:** [[concepts/HCM-Risk-SCD|HCM Risk-SCD]] compares calculators and ICD thresholds; [[concepts/VT-in-HCM|VT in HCM]] covers scar-mediated circuits, ablation by site, and electrical storm.
 - **Biology and peer hubs:** [[concepts/HCM-Mechanism|HCM mechanism]] links sarcomere dysfunction to ion channel remodeling and calcium overload; [[entities/Cardiomyopathy|Cardiomyopathy]] anchors the broader phenotype-first framework, alongside [[concepts/Late-Gadolinium-Enhancement|late gadolinium enhancement]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Comparison integrates [[sources/esc-cmp-2023|ESC 2023 CMP]], [[sources/VA-SCD-ESC-2022|ESC 2022 VA-SCD]], [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]], and the verbatim December 2026 reaffirmation [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]].
 

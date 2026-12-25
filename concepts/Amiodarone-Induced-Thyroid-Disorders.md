@@ -12,7 +12,7 @@ summary: "Spectrum of thyroid dysfunction affecting ~20% of amiodarone-treated p
 ## Introduction
 Amiodarone-induced thyroid disorders (AITD) affect ~20% of treated patients (2–24%) via both iodine overload and direct cytotoxicity. Neither amiodarone-induced hypothyroidism (AIH) nor thyrotoxicosis (AIT: Type 1, Type 2, or mixed) is dose-dependent, and onset may occur at any time during treatment or up to 16 months after discontinuation.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -13,7 +13,7 @@ summary: "Cardiac manifestation of Anderson-Fabry disease driven by lysosomal Gb
 
 Fabry cardiomyopathy is the cardiac manifestation of [[entities/Anderson-Fabry-Disease|Anderson-Fabry disease]] (AFD), caused by progressive Gb3 glycolipid accumulation in cardiomyocytes, intramyocardial vessels, valves, and conduction tissue. Presenting as a hypertrophic cardiomyopathy genocopy indistinguishable from sarcomeric disease without multimodality imaging, it accounts for most morbidity and mortality in both sexes ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]). Early recognition using native T1 mapping and inferolateral late gadolinium enhancement enables timely disease-specific therapy before irreversible fibrosis develops.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

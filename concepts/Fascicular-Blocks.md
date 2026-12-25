@@ -13,7 +13,7 @@ summary: "Conduction blocks of the anterior (LAFB/LAH) and posterior (LPFB/LPH) 
 
 Fascicular blocks (hemiblocks) disrupt conduction in the anterior (LAFB/LAH) or posterior (LPFB/LPH) divisions of the left bundle branch, reflecting Rosenbaum's 1968 trifascicular model. Left anterior fascicular block is common and usually benign in isolation, whereas isolated left posterior fascicular block is extremely rare and almost always accompanies right bundle branch block. Their principal clinical hazard is simulating or concealing myocardial infarction, masking RBBB, and signaling extensive conduction disease.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

@@ -13,7 +13,7 @@ last_updated: 2026-12-25
 
 Cardiac rehabilitation (CR) is a medically supervised, multidisciplinary secondary-prevention program built around individualized exercise training across cardiovascular disease populations, including heart failure (HF). Both US and European guidelines assign strong recommendations for CR, yet access and referral remain major quality gaps worldwide. This page synthesizes guideline definitions, program phases, FITT exercise prescriptions, delivery models, and condition-specific evidence across coronary disease, HF, and frail older adults.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

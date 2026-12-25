@@ -13,7 +13,7 @@ summary: "Hypertensive crisis is severe blood pressure elevation (>180/120 mmHg)
 
 Hypertensive crisis is severe blood pressure elevation (>180/120 mmHg) stratified by acute target-organ damage rather than the absolute reading. Hypertensive emergency involves new or worsening organ injury requiring monitored intravenous titration, whereas hypertensive urgency represents stable elevation managed with oral therapy. Acute lowering rates depend on whether compelling conditions such as aortic dissection, eclampsia, or pheochromocytoma crisis are present.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

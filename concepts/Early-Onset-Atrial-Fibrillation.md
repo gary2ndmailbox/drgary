@@ -13,7 +13,7 @@ summary: "Early-onset atrial fibrillation (EOAF), operationally defined as AF di
 
 Early-onset atrial fibrillation (EOAF), operationally defined as AF diagnosed before age 66 years, carries substantially higher monogenic risk than older-onset AF. Pathogenic variants predominantly affect cardiomyopathy genes rather than ion channels, meaning EOAF often represents the first clinical presentation of inherited structural heart disease. Genetic and phenotypic evaluation directly shapes longitudinal surveillance, anticoagulation, device therapy, and cascade screening within [[entities/Atrial-Fibrillation]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -13,7 +13,7 @@ summary: "Evolocumab (Repatha) is a fully human IgG2 PCSK9 monoclonal antibody a
 
 Evolocumab (Repatha) is a fully human monoclonal IgG2 antibody that binds circulating PCSK9 to prevent hepatic LDL receptor (LDLR) degradation and lower plasma LDL-C by ~60%. It is FDA-approved for hypercholesterolemia, heterozygous and homozygous familial hypercholesterolemia, and ASCVD risk reduction, administered subcutaneously at 140 mg every 2 weeks or 420 mg monthly. In the [[sources/pcsk9-inhibitors-nrc-2018|FOURIER]] outcome trial, evolocumab reduced major adverse cardiovascular events without increasing new-onset diabetes or neurocognitive events.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

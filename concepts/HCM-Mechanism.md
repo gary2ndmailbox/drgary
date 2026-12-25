@@ -13,7 +13,7 @@ summary: "Hypertrophic cardiomyopathy (HCM) originates from sarcomeric mutations
 
 Hypertrophic cardiomyopathy (HCM) begins with a sarcomeric protein that generates excessive force by increasing myofilament calcium sensitivity, slowing relaxation, and driving hypertrophy, myocyte disarray, and interstitial fibrosis. Electrical vulnerability evolves on an earlier clock: ion channel and calcium-handling remodeling precede visible hypertrophy in mutation carriers. That dissociation explains why therapies lowering contractility relieve obstruction without proven prevention of sudden cardiac death.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Mechanistic evidence informs diagnosis, counseling, and emerging therapeutics rather than standalone Class I recommendations; key translational stances compare preclinical and clinical synthesis.
 

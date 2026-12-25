@@ -13,7 +13,7 @@ last_updated: 2026-12-25
 
 Left ventricular (LV) diastolic function comprises active myocardial relaxation and passive chamber stiffness, which together govern LV filling pressures. Echocardiography evaluates diastolic dysfunction and estimates left atrial pressure (LAP) using integrated Doppler, tissue velocity, and strain parameters. This page summarizes the ASE 2025 diagnostic and LAP estimation algorithms, grading criteria, diastolic stress testing, special-population modifications, and prognostic implications including arrhythmic risk.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

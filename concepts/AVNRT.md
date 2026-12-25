@@ -13,7 +13,7 @@ summary: "Most common SVT, driven by dual AV nodal pathway reentry and treated d
 
 Atrioventricular nodal reentrant tachycardia (AVNRT) is the most common SVT, accounting for over 60% of cases in women. It arises from dual AV nodal physiology using functionally distinct slow and fast pathways within or near Koch's triangle. Typical slow-fast AVNRT produces a regular short-RP tachycardia, and slow-pathway catheter ablation provides first-line curative therapy.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

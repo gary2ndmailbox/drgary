@@ -13,7 +13,7 @@ summary: "Reversible dyssynchrony-mediated LV systolic dysfunction caused by fre
 
 Pacing-induced cardiomyopathy (PICM) is a dyssynchrony-mediated left ventricular systolic dysfunction caused by frequent right ventricular (RV) pacing after excluding alternative etiologies ([[sources/pacing-induced-cmp-hrs-2014|Khurshid 2014]]). The most widely cited definition requires a ≥10% fall in LVEF to <50% without myocardial infarction, ischemia, severe valvular disease, uncontrolled tachyarrhythmia, >20% PVCs, or uncontrolled hypertension. It is frequently reversible after upgrading to biventricular or conduction-system pacing ([[sources/cardiac-physiologic-pacing-hrs-2023|HRS/APHRS/LAHRS 2023 CPP]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -12,7 +12,7 @@ summary: "Evidence-based synthesis of heart-healthy dietary patterns including t
 ## Introduction
 Heart-healthy dietary patterns represent overall food and beverage habits associated with lower cardiovascular disease (CVD) morbidity and mortality. Evidence prioritizes whole dietary patterns rather than isolated nutrients because foods interact within a complete nutritional matrix. The [[sources/diet-aha-2026|2026 AHA Scientific Statement]] defines a 9-feature framework applicable across the life course, treating DASH, Mediterranean-style, pescatarian, and vegetarian patterns as equivalent when properly implemented.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

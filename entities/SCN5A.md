@@ -12,7 +12,7 @@ summary: "Encodes Nav1.5 cardiac voltage-gated sodium channel; gain-of-function 
 ## Introduction
 SCN5A encodes Nav1.5, the alpha-subunit of the primary cardiac voltage-gated sodium channel located on chromosome 3p21–p24 (28 exons). It is the single most clinically important gene in cardiac channelopathies because opposite gating defects produce distinct syndromes: gain-of-function causes long QT syndrome type 3 (LQT3) and multifocal ectopic Purkinje-related premature contractions (MEPPC), whereas loss-of-function causes [[entities/Brugada-Syndrome|Brugada syndrome]], progressive cardiac conduction disease, sick sinus syndrome, atrial standstill, and dilated cardiomyopathy ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]], rating: high).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

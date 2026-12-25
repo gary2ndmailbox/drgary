@@ -13,7 +13,7 @@ summary: "P-wave duration >=120 ms reflecting delayed inter-atrial conduction (t
 
 Inter-atrial block (IAB) is defined by a P-wave duration ≥120 ms on standard ECG, reflecting delayed conduction across the inter-atrial septum, typically through Bachmann's bundle. Partial IAB shows bimodal positive inferior P waves, whereas advanced IAB produces biphasic P waves in ≥2 inferior leads and defines Bayes syndrome when paired with new-onset supraventricular arrhythmias. Within the 2025 ESC/HFA consensus, IAB is a core electrical marker of atrial cardiomyopathy (AtCM).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

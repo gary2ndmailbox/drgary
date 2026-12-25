@@ -19,7 +19,7 @@ Atrial fibrillation (AF) is the most prevalent sustained cardiac arrhythmia, con
 - **Ablation and perioperative care:** [[concepts/Catheter-Ablation-AF]] (PVI, 8-week blanking, sham trials, and post-ablation OAC) · [[concepts/PFA-Atrial-Arrhythmias]] (pulsed-field ablation platform and AVANT GUARD) · [[concepts/Surgical-and-Hybrid-AF-Ablation]] (concomitant Cox-Maze IV, thoracoscopic, and hybrid convergent ablation) · [[concepts/Postoperative-AF]] (cardiac-surgery POAF prophylaxis, acute care, and OAC)
 - **Detection and special phenotypes:** [[concepts/Subclinical-AF]] (device-detected AHREs, 4S-DDAF stratification, and AF burden) · [[concepts/Poststroke-AF-Monitoring]] (extended monitoring after cryptogenic or ischemic stroke) · [[concepts/Early-Onset-Atrial-Fibrillation]] (monogenic cardiomyopathy yield and workup in young AF) · [[concepts/AF-Special-Populations]] (HF, cancer, pregnancy, ACHD, athletes, and noncardiac perioperative AF)
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences ([[sources/AF-ESC-2024\|ESC 2024]] · [[sources/AF-AHA-2023\|AHA 2023]] · [[sources/AF1-APHRS-2026\|APHRS 2026]]) | Consensus Grade |
 |---|---|---|---|

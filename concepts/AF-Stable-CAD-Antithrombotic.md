@@ -13,7 +13,7 @@ summary: "Patients with atrial fibrillation and concomitant stable coronary arte
 
 Atrial fibrillation (AF) with stable coronary artery disease (CAD) requires balancing stroke prevention via oral anticoagulation (OAC) against ischemic risk and bleeding from added antiplatelets. After 6–12 months post-PCI or ACS, randomized trials support direct oral anticoagulant (DOAC) monotherapy to lower bleeding without clear ischemic penalty. For acute post-PCI care, see [[concepts/DAPT-Strategies]] and [[entities/Atrial-Fibrillation]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

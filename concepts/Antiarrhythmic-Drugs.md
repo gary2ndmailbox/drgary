@@ -20,7 +20,7 @@ Antiarrhythmic drugs (AADs) modify cardiac ion channel function, automaticity, c
 - [[concepts/Amiodarone-Induced-Thyroid-Disorders]]: Type 1, Type 2, mixed AIT, and hypothyroidism management
 - [[concepts/Drug-Induced-Arrhythmia]]: acquired QTc prolongation, Class IC flutter, and proarrhythmia mechanisms
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -13,7 +13,7 @@ summary: "Chronic arterial plaque pathophysiology, PCSK9 and inflammatory signal
 
 Atherosclerosis is a chronic inflammatory disease of large and medium-sized arteries driven by intimal lipid retention, lipoprotein oxidation, macrophage foam cell formation, and sustained immune activation. Population imaging shows that silent plaque emerges in early adulthood and becomes nearly universal by age 60–70, often decades before symptoms or high risk-score thresholds. Management centers on risk-stratified lipid lowering, selective coronary artery calcium scoring, and ongoing investigation of focal vulnerable-plaque intervention.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

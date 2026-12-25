@@ -13,7 +13,7 @@ summary: "Unified synthesis of intravascular ultrasound (IVUS), optical coherenc
 
 Imaging-guided percutaneous coronary intervention (PCI) uses intravascular ultrasound (IVUS), optical coherence tomography (OCT), or preprocedural coronary CT angiography (CCTA) with FFR-CT to optimize lesion sizing, stent placement, and post-deployment expansion. While pre-2026 guidelines upgraded IVUS and OCT to Class I/A for complex and left main lesions, neutral 2026 European trials and P4 have sharpened debate over routine versus selective use. Part of the [[concepts/Coronary-Revascularization]] pathway.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

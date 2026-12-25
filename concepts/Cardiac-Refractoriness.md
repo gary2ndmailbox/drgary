@@ -13,7 +13,7 @@ summary: "Cardiac refractoriness is the post-excitation period during which myoc
 
 Cardiac refractoriness is the post-excitation interval during which cardiac tissue prevents or impairs re-excitation. It is quantified clinically by the effective refractory period (ERP) and relative refractory period (RRP), both of which shorten with faster steady-state heart rates. Beyond creating dispersion that enables reentry, refractoriness differentials between the His-Purkinje system (HPS) and adjacent ventricular myocardium are exploited clinically to diagnose left bundle branch (LBB) capture during conduction system pacing.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

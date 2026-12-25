@@ -13,7 +13,7 @@ summary: "Low-dose colchicine (0.5 mg daily) targets NLRP3 inflammasome-mediated
 
 Low-dose colchicine (0.5 mg daily) disrupts microtubules, inhibits neutrophil activation, and suppresses NLRP3 inflammasome signaling (IL-1β, IL-6), consistently lowering C-reactive protein. Earlier coronary trials (COLCOT and LoDoCo2) demonstrated lower major adverse cardiovascular events (MACE), prompting regulatory approval and guideline endorsements. Three newer or larger trials (CLEAR, CHANCE-3, and CONVINCE) were neutral, leaving its net preventive role under active re-evaluation.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

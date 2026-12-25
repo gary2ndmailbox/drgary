@@ -13,7 +13,7 @@ last_updated: 2026-12-25
 
 Iron deficiency affects roughly 30–50% of patients with HFrEF and up to 50–80% with HFpEF, impairing mitochondrial energetics, exercise capacity, and clinical outcomes even without anemia. Major trials historically defined deficiency using serum ferritin and transferrin saturation (TSAT), whereas the 2026 ESC guideline now endorses TSAT <20% alone. Intravenous ferric carboxymaltose or ferric derisomaltose improves symptoms and may reduce HF hospitalizations in selected HFrEF patients, while oral iron is ineffective.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

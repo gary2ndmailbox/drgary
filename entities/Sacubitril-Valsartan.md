@@ -12,7 +12,7 @@ summary: "First-in-class angiotensin receptor–neprilysin inhibitor (ARNI) that
 ## Introduction
 Sacubitril–valsartan (Entresto; LCZ696) is a first-in-class angiotensin receptor–neprilysin inhibitor (ARNI) combining the neprilysin inhibitor prodrug sacubitril with the AT1 receptor blocker valsartan. It simultaneously enhances vasoactive natriuretic peptides and suppresses the renin–angiotensin–aldosterone system. It is a foundational therapy for [[entities/HFrEF]] and has a selective role in [[entities/HFpEF]] and [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|CKM syndrome]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|
 | Chronic symptomatic HFrEF (LVEF ≤40%) | • Replaces ACEi or ARB as preferred renin–angiotensin-axis pillar<br>• Reduces CV death and HF hospitalization vs enalapril (PARADIGM-HF) | • [[sources/HF-AHA-2022\|AHA/ACC 2022]]: COR 1, LOE A for NYHA II–III HFrEF<br>• [[sources/HF-ESC-2026\|ESC 2026]]: Class I, Level A as FMT (ACEi or ARNI); Class I, Level B1 to switch from ACEi/ARB<br>• ESC 2026 defines HFrEF as LVEF <50%, subsuming former HFmrEF | Strong consensus (Class I / COR 1) |

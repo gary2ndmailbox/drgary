@@ -13,7 +13,7 @@ summary: "Diagnosis of exclusion characterized by resting sinus heart rate >100 
 
 Inappropriate sinus tachycardia (IST) is a diagnosis of exclusion defined by a resting sinus heart rate above 100 bpm and a mean 24-hour rate above 90 bpm with distressing palpitations. It lacks primary physiological or secondary causes such as hyperthyroidism, anemia, hypovolemia, or POTS. Ivabradine is the most evidence-based pharmacotherapy, whereas routine sinus node modification or catheter ablation is not recommended.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

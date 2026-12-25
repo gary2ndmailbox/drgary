@@ -13,7 +13,7 @@ summary: "Class I/A strategy in hemodynamically stable MI with multivessel CAD; 
 
 Complete revascularization treats both the culprit artery and significant nonculprit lesions in patients with myocardial infarction and multivessel coronary disease (40%–50% of STEMI cases). Guidelines endorse it in hemodynamically stable STEMI (Class I/A) and NSTE-ACS (Class I/B-R), while immediate multivessel PCI is Class III: Harm in cardiogenic shock. Contemporary decisions center on lesion selection and immediate versus staged timing within the [[concepts/Coronary-Revascularization]] pathway.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -17,7 +17,7 @@ Transthyretin (TTR) stabilizers bind the thyroxine (T4)-binding pockets at the d
 - **Disease hub:** [[entities/ATTR-Amyloidosis]]
 - **Competing/complementary classes:** [[entities/Vutrisiran]] (RNAi silencers, including [[entities/Vutrisiran|patisiran]]) · [[entities/Nexiguran-Ziclumeran]] (CRISPR-Cas9 editing) · [[concepts/Cardiac-Amyloidosis-Imaging]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

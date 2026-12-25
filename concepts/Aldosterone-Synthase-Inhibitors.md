@@ -13,7 +13,7 @@ summary: "Aldosterone synthase inhibitors (baxdrostat, lorundrostat) selectively
 
 Aldosterone synthase inhibitors (ASIs) selectively block CYP11B2, suppressing adrenal aldosterone biosynthesis upstream of mineralocorticoid receptor activation. Unlike mineralocorticoid receptor antagonists (MRAs), ASIs avoid reactive aldosterone surges and antiandrogenic adverse effects while lowering blood pressure in uncontrolled and resistant [[entities/Hypertension|hypertension]]. Phase 2 and phase 3 trials of baxdrostat and lorundrostat show clinically meaningful reductions, although guideline placement and cardiovascular outcome benefits remain pending.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

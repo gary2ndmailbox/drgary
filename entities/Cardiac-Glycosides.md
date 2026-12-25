@@ -13,7 +13,7 @@ summary: "Na+/K+-ATPase inhibitors (digoxin, digitoxin) providing positive inotr
 
 Cardiac glycosides (*Digitalis purpurea* and *Digitalis lanata* derivatives) inhibit cardiomyocyte Na⁺/K⁺-ATPase, raising intracellular Ca²⁺ for positive inotropy and enhancing vagal tone to slow AV nodal conduction ([[sources/cardiac-glycosides-hfrEF-fcvm-2026|FCVM 2026 Cardiac Glycosides]]). Digoxin and digitoxin share identical pharmacodynamics but differ in clearance and therapeutic monitoring. They remain fourth-line adjuncts for symptomatic HFrEF and rate-control options in atrial fibrillation (AF), reducing heart failure hospitalization without lowering mortality ([[sources/digitoxin-hfref-digithf-nejm-2025|DIGIT-HF]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

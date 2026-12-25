@@ -13,7 +13,7 @@ summary: "Class IC Na+ channel blocker with slow unbinding kinetics for AF cardi
 
 Flecainide is a class IC antiarrhythmic drug that inhibits fast inward Na+ current (INa) and IKr with marked use-dependence and slow diastolic unbinding kinetics ([[sources/flecainide-af-europace-2011|Europace 2011 Flecainide]]). It is effective for acute cardioversion and sinus-rhythm maintenance in atrial fibrillation (AF) without structural heart disease and as first add-on therapy in catecholaminergic polymorphic ventricular tachycardia (CPVT). Its use post-myocardial infarction is contraindicated after [[sources/Flecainide-CAST-NEJM-1991|CAST]] demonstrated excess arrhythmic and all-cause mortality.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

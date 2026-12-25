@@ -13,7 +13,7 @@ summary: "Quantitative sudden cardiac death risk stratification in hypertrophic 
 
 Quantitative sudden cardiac death (SCD) risk stratification guides primary prevention implantable cardioverter-defibrillator (ICD) selection after [[entities/HCM|hypertrophic cardiomyopathy (HCM)]] is diagnosed. HCM Risk-SCD estimates five-year SCD probability in adults aged ≥16 years, while HCM Risk-Kids serves pediatric patients under 16. Comparing European calculator thresholds with American major risk factor criteria clarifies where transvenous or subcutaneous ICD recommendations converge and diverge.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Comparison integrates [[sources/esc-cmp-2023|ESC 2023 CMP]], [[sources/VA-SCD-ESC-2022|ESC 2022 VA-SCD]], [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]], and the December 2026 reaffirmation [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]].
 

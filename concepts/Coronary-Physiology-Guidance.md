@@ -13,7 +13,7 @@ summary: "Unified synthesis of hyperemic pressure-wire (FFR), resting diastolic 
 
 Coronary physiology quantifies the hemodynamic significance of epicardial stenoses to guide revascularization beyond visual angiography. Validated tools span hyperemic fractional flow reserve (FFR ≤0.80), resting wave-free ratios (iFR ≤0.89), and wire-free angiography-derived indices (vFFR, FFRangio, QFR). While physiology reliably guides stable intermediate lesions, acute coronary syndrome and platform-specific trials show meaningful differences in lesion detection and outcomes within the [[concepts/Coronary-Revascularization]] pathway.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

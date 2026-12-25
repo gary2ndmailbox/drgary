@@ -13,7 +13,7 @@ summary: "AF-CARE is the four-pillar atrial fibrillation management framework in
 
 AF-CARE is the four-pillar atrial fibrillation (AF) management framework introduced in the 2024 ESC guidelines, replacing the 2020 ABC pathway. It places comorbidity and risk-factor management (**[C]**) first before stroke prevention (**[A]**), symptom control (**[R]**), and dynamic evaluation (**[E]**). By contrast, [[sources/AF1-APHRS-2026|APHRS 2026 Part I]] retains the three-pillar **ABC** pathway, while [[sources/AF4-APHRS-2026|APHRS 2026 Part IV]] cross-maps its "C" domain to AF-CARE and ACC/AHA's HEAD2-TOES framework.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

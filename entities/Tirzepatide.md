@@ -13,7 +13,7 @@ summary: "Tirzepatide is a once-weekly dual GIP/GLP-1 receptor agonist producing
 
 Tirzepatide is a long-acting, once-weekly subcutaneous dual agonist of glucose-dependent insulinotropic polypeptide (GIP) and glucagon-like peptide-1 (GLP-1) receptors approved for type 2 diabetes (Mounjaro) and chronic weight management (Zepbound). Adding GIP agonism drives greater weight loss than GLP-1 monotherapy (15-21% in obesity trials). In [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]], tirzepatide became the first pharmacotherapy reducing hard cardiovascular death or worsening heart failure events in obesity-phenotype [[entities/HFpEF|HFpEF]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

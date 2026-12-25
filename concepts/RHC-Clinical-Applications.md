@@ -13,7 +13,7 @@ summary: "Disease-specific applications of right heart catheterization across pu
 
 Right heart catheterization (RHC) measures the same core variables in every setting, yet actionable thresholds shift sharply with the clinical question. In pulmonary hypertension (PH) it confirms diagnosis and vasoreactivity; in shock it maps ventricular failure and perfusion; and before transplantation or left ventricular assist device (LVAD) implantation it evaluates right ventricular (RV) resilience and pulmonary vascular reversibility.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

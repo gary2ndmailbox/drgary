@@ -13,7 +13,7 @@ summary: "Comprehensive clinical synthesis of new-onset postoperative atrial fib
 
 New-onset postoperative atrial fibrillation (POAF) is the most common arrhythmia after adult cardiac surgery, triggered by surgical trauma, inflammation, effusion, and autonomic shifts on vulnerable atrial substrate. Within [[entities/Atrial-Fibrillation]], cardiac POAF differs from nonsurgical AF because early surgical bleeding competes with uncertain thromboembolic benefit from anticoagulation. Anchored by [[sources/Society-Thoracic-Surgeons-AnnThorac-2026|STS 2026 POAF]] and major guidelines, this page complements noncardiac POAF in [[concepts/AF-Special-Populations]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

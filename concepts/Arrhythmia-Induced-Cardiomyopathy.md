@@ -13,7 +13,7 @@ summary: "Reversible nonischemic LV systolic dysfunction caused or worsened by s
 
 Arrhythmia-induced cardiomyopathy (AiCM) is a reversible nonischemic left ventricular systolic dysfunction caused solely or partly by an arrhythmia, where arrhythmia elimination improves or normalizes LVEF ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]; [[sources/svt-esc-2019|ESC 2019 SVT]]). The umbrella encompasses tachycardia-induced cardiomyopathy (T-CM), atrial fibrillation-induced cardiomyopathy (AF-CM), and premature ventricular contraction-induced cardiomyopathy (PVC-CM). It excludes pacing-, LBBB-, or pre-excitation-related dyssynchrony cardiomyopathies (see [[concepts/Pacing-Induced-Cardiomyopathy]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

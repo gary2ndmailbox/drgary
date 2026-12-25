@@ -19,7 +19,7 @@ summary: "Percutaneous catheter-based dilation of obstructed pulmonary arterial 
 
 Balloon pulmonary angioplasty (BPA) is a percutaneous catheter-based procedure that dilates obstructed pulmonary arterial branches caused by chronic thromboembolic disease using undersized balloons. It is indicated for patients with [[entities/CTEPH|CTEPH]] who are technically inoperable or have persistent or recurrent pulmonary hypertension (PH) after pulmonary endarterectomy (PEA). Supported by the RACE and MR BPA randomized trials, BPA holds a Class I recommendation from [[sources/PHT-ESC-2022|ESC/ERS 2022 PH]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

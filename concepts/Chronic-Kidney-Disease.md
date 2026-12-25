@@ -12,7 +12,7 @@ summary: "Flagship cardiorenal spoke synthesizing KDIGO 2024, ESC/ERA 2026, AHA/
 
 Chronic kidney disease (CKD) is defined by eGFR <60 mL/min/1.73 m2 and/or kidney damage markers such as UACR >=30 mg/g persisting >=3 months, affecting ~800 million adults globally (over half without diabetes). Within [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|CKM syndrome]], CKD amplifies cardiovascular mortality above kidney-failure risk across most stages. This page integrates KDIGO 2024, ESC/ERA 2026, AHA/ACC/ADA/ASN 2026 CKM, and ESC 2023 guidelines with pivotal four-pillar cardiorenal trial evidence.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 The matrix below harmonizes key stances across [[sources/Executive-Summary-KDIGO-KidneyInt-2024|KDIGO 2024]], [[sources/CVD-CKD-ESC-2026|ESC/ERA 2026]], [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026 CKM]], and [[sources/Cardiovascular-Disease-Diabetes-EHJ-2023|ESC 2023 Diabetes]].
 

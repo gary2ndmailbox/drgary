@@ -13,7 +13,7 @@ summary: "Attenuation of maximal natriuretic and diuretic response despite escal
 
 Diuretic resistance is the attenuation of maximal diuretic efficacy that limits sodium and chloride excretion despite escalating doses of loop diuretics. Common in acute decompensated heart failure (ADHF) and [[concepts/Cardiorenal-Syndrome|cardiorenal syndrome]], it independently predicts worsening renal function, rehospitalization, and mortality. Management centers on optimizing loop-diuretic pharmacokinetics, tracking objective natriuretic response, and adding sequential nephron blockade when decongestion stalls.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

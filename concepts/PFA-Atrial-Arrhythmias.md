@@ -12,7 +12,7 @@ summary: "Pulsed field ablation for atrial arrhythmias delivers high-voltage, sh
 
 Pulsed field ablation (PFA) delivers high-voltage, short-duration electrical pulses to atrial myocardium to achieve irreversible electroporation, enabling pulmonary vein isolation (PVI) and selected extra-pulmonary vein lesions with relative tissue selectivity. Shared biophysics, device platforms, dosing, and sedation workflows reside on [[concepts/Pulsed-Field-Ablation]]. This page synthesizes atrial clinical trials, registry safety, the blanking period, redo durability, and non-PVI applications anchored by [[sources/pfa-af-ehra-2026|EHRA 2026 PFA]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

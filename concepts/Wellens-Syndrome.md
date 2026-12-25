@@ -13,7 +13,7 @@ summary: "Wellens syndrome is a high-risk post-ischemic anterior ECG pattern (bi
 
 Wellens syndrome (Wellens T-wave pattern, pre-infarction pattern) is a high-risk ECG finding characterized by biphasic or deeply inverted T waves in the anterior precordial leads (V2 to V4, occasionally V5) recorded during a pain-free period after resolution of chest pain. It signifies critical proximal left anterior descending (LAD) coronary artery stenosis with collateral flow and places patients at high short-term risk of extensive anterior STEMI. Stress testing is contraindicated because provocation can precipitate complete LAD occlusion.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

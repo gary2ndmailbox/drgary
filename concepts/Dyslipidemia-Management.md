@@ -13,7 +13,7 @@ summary: "Stepwise lipid-lowering pharmacotherapy covering statin intensity, eze
 
 Dyslipidemia management applies a stepwise pharmacotherapy stack to achieve risk-stratified LDL-C and non-HDL-C goals, starting with statins and adding ezetimibe, PCSK9-directed therapy, or bempedoic acid. It complements [[concepts/Dyslipidemia|Dyslipidemia]], which covers screening, risk thresholds, and lipid targets. Major guidelines agree on statin intensity and core drug classes, but differ on upfront combination therapy in ACS and nonstatin ranking.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Recommendations integrate [[sources/2026-ACC-AHA-Circ-2026|ACC/AHA 2026 Primary Prevention]], [[sources/lipid-aha-2026|ACC/AHA 2026 Dyslipidemia]], [[sources/lipid-esc-2025|ESC 2025]], [[sources/CCS-AHA-2023|CCS/AHA 2023]], and [[sources/ACS-AHA-2025|ACC/AHA 2025 ACS]].
 

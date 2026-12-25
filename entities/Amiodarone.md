@@ -12,7 +12,7 @@ summary: "Iodine-rich benzofuran Class III antiarrhythmic affecting all four pha
 ## Introduction
 Amiodarone is a benzofuran-derived, iodine-rich Class III antiarrhythmic that uniquely affects all four phases of the cardiac action potential. Its broad efficacy makes it the most widely used agent for ventricular arrhythmias and atrial fibrillation (AF) in structural heart disease, although multisystem toxicity requires lifelong structured monitoring.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

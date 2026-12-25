@@ -13,7 +13,7 @@ summary: "Compares AHA/ACCF/HRS 2009, Strauss strict, ESC 2013, and CRT trial (C
 
 Left bundle branch block (LBBB) results from conduction failure across the anterior, mid, and posterior left fascicles of the His-Purkinje system. Conventional AHA/ACCF/HRS 2009 criteria (QRS ≥120 ms) offer high sensitivity but low specificity, misclassifying roughly one-third of cases as true LBBB. Strauss' strict sex-specific criteria and vectorcardiographic QRS area better isolate true septal block to predict cardiac resynchronization therapy (CRT) response, while negative concordance anchors [[concepts/Sgarbossa-Criteria|modified Sgarbossa criteria]] for STEMI in LBBB.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

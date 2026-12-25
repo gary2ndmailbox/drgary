@@ -13,7 +13,7 @@ summary: "Diagnostic ECG rules for acute MI in complete LBBB and ventricular pac
 
 The Sgarbossa criteria identify acute myocardial infarction (MI) in complete left bundle-branch block (LBBB) and ventricular paced rhythms, where discordant secondary ST-T changes obscure ischemic injury currents. Original GUSTO-I (1996) criteria combine concordant ST deviations with an absolute ≥5 mm discordant cutoff; the Smith-modified rule substitutes a proportional ST/S ratio. Contemporary pathways treat positive criteria as STEMI equivalents, whereas new LBBB alone is not.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

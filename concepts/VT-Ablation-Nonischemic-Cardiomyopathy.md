@@ -13,7 +13,7 @@ summary: "Catheter ablation in nonischemic cardiomyopathy targets patchy midmyoc
 
 Catheter ablation for ventricular tachycardia (VT) in nonischemic cardiomyopathy (NICM) targets patchy midmyocardial or epicardial fibrosis rather than the subendocardial post-infarction scar typical of ischemic disease ([[sources/vt-dcm-hrs-2018|Tung 2018]], rating: high). Basal, perivalvular, septal, and intramural locations frequently limit endocardial radiofrequency (RF) access, making outcomes inferior to ischemic cardiomyopathy (ICM) and driving greater reliance on epicardial approaches.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

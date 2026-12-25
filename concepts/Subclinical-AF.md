@@ -13,7 +13,7 @@ summary: "Subclinical atrial fibrillation (SCAF) and atrial fibrillation (AF) bu
 
 Subclinical atrial fibrillation (SCAF) encompasses asymptomatic atrial tachyarrhythmias, including atrial high-rate episodes (AHREs), detected by cardiac implantable electronic devices (CIEDs) or wearables without prior ECG documentation. AF burden quantifies arrhythmia exposure as percentage of monitored time rather than a binary diagnosis, uniting device-detected and clinical AF frameworks. Management integrates episode duration, thromboembolic and bleeding risk, electrogram verification, and lifestyle risk-factor modification.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

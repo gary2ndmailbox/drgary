@@ -13,7 +13,7 @@ summary: "Practical clinical reference for eligibility, Cockcroft-Gault dosing, 
 
 Direct oral anticoagulants (DOACs, also called NOACs) comprise dabigatran, apixaban, edoxaban, and rivaroxaban, preferred over vitamin K antagonists except in mechanical valves or moderate-to-severe mitral stenosis. Management anchors on [[sources/2021-European-Heart-Europace-2021|EHRA 2021]] alongside [[sources/AF-ESC-2024|ESC 2024]], [[sources/AF-AHA-2023|AHA/ACC/HRS 2023]], and [[sources/AF2-APHRS-2026|APHRS 2026]]. Core practice centers on label-concordant dosing via Cockcroft-Gault creatinine clearance (CrCl) and validated clinical reduction criteria, avoiding off-label underdosing.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -13,7 +13,7 @@ summary: "Clonal hematopoiesis (CH) and CHIP (VAF ≥2%) drive elevated ASCVD, h
 
 Clonal hematopoiesis (CH) is the benign expansion of hematopoietic stem cell (HSC) clones carrying leukemia-associated somatic mutations. When variant allele frequency (VAF) reaches ≥2% without cytopenia, dysplasia, or neoplasia, it is termed clonal hematopoiesis of indeterminate potential (CHIP), a WHO-recognized premalignant state. CH is nearly universal above age 70 and confers elevated risks of hematologic malignancy, atherosclerotic cardiovascular disease (ASCVD), heart failure (HF), and all-cause mortality.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

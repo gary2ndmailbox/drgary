@@ -13,7 +13,7 @@ summary: "ESC 2023 cardiomyopathy phenotype defined by non-ischemic LV scar or f
 
 Non-dilated LV cardiomyopathy (NDLVC) is a phenotypic category introduced in the ESC 2023 cardiomyopathy guidelines to replace hypokinetic non-dilated cardiomyopathy ([[sources/esc-cmp-2023|ESC 2023 CMP]]). It is defined by non-ischemic scar/fatty replacement of the left ventricle (with or without wall-motion abnormalities) or isolated global LV hypokinesia without LV dilation. Patients face substantial risk of malignant ventricular arrhythmias and sudden cardiac death (SCD), often disproportionate to the severity of systolic dysfunction.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

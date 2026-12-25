@@ -21,7 +21,7 @@ summary: "Clinical syndrome of inadequate right ventricular output relative to v
 ## Introduction
 Right ventricular (RV) failure is a clinical syndrome of inadequate RV output relative to venous return caused by abnormalities of preload, afterload, contractility, lusitropy, or a combination thereof, manifesting as systemic venous congestion and/or reduced cardiac output ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). Because RV function drives prognosis across left heart failure, pulmonary hypertension (PH), acute pulmonary embolism (PE), and cardiogenic shock, accurate hemodynamic characterization, including the pulmonary artery pulsatility index (PAPi), guides mechanism-specific therapy.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

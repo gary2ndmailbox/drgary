@@ -13,7 +13,7 @@ summary: "Cardiorenal syndrome (CRS) describes the bidirectional pathophysiologi
 
 Cardiorenal syndrome (CRS) describes bidirectional heart-kidney dysfunction in which acute or chronic failure of one organ injures the other, affecting more than two-thirds of patients with advanced [[entities/Heart-Failure|heart failure]]. Spanning ADQI Types 1 through 5, CRS maps into [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|CKM syndrome]] Stages 2 to 4 (including Stage 4b kidney failure). Effective management prioritizes venous decongestion, tolerates protective hemodynamic eGFR dips, and layers foundational disease-modifying cardiorenal therapies.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

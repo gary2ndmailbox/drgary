@@ -13,7 +13,7 @@ summary: "Evidence synthesis on coronary CT angiography (CCTA) in acute chest pa
 
 Coronary CT angiography (CCTA) in acute chest pain is used primarily after high-sensitivity cardiac troponin excludes myocardial infarction to identify coronary artery disease, guide preventive therapy, and triage downstream testing. Although major guidelines endorse CCTA for intermediate-risk patients, the TARGET-CTCA trial showed no reduction in three-year myocardial infarction or cardiac death. Its established role therefore centers on rapid diagnostic exclusion and triage rather than hard-event prevention.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -13,7 +13,7 @@ summary: "Atrial cardiomyopathy (AtCM) is a graded disorder of electrical and me
 
 Atrial cardiomyopathy (AtCM) is electrical and mechanical atrial dysfunction from underlying enlargement or fibrosis, progressing from subclinical disease to end-stage atrial failure. The 2025 ESC/HFA consensus pairs mandatory P-wave abnormality with imaging markers, notably left atrial reservoir strain (LASr <23%) or volume index, framing [[entities/Atrial-Fibrillation|atrial fibrillation]] and [[entities/Heart-Failure|heart failure]] as late consequences. Primary genetic forms, including sarcomeric hypertrophic cardiomyopathy, independently accelerate remodeling and stroke risk.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

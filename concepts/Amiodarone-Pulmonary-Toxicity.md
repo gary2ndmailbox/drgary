@@ -12,7 +12,7 @@ summary: "Drug-induced lung injury affecting 1-15% of amiodarone-treated patient
 ## Introduction
 Amiodarone pulmonary toxicity (APT) affects 1–15% of treated patients (4.2%/7.8%/10.6% at 1/3/5 years) due to 100–500× lung sequestration of amiodarone and desethylamiodarone. Crucially, the ubiquitous asymptomatic "amiodarone effect" (lipoid pneumonia) is distinct from inflammatory "amiodarone toxicity" requiring intervention. Diagnosis is by exclusion, hospitalization mortality is 21–33%, and ARDS mortality approaches 50%.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

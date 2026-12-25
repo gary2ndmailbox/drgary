@@ -13,7 +13,7 @@ summary: "Multiparametric assessment of ventricular arrhythmia and SCD risk in n
 
 Risk stratification for ventricular arrhythmias (VA) and sudden cardiac death (SCD) in nonischemic dilated cardiomyopathy (DCM) identifies patients most likely to benefit from implantable cardioverter-defibrillator (ICD) therapy. The traditional LVEF ≤35% cutoff, extrapolated from ischemic disease, fails to capture many high-risk DCM patients with preserved or mildly reduced ejection fraction ([[sources/VA-DCM-Sammani-2020|Sammani 2020]], rating: high; [[sources/esc-cmp-2023|ESC 2023 CMP]], rating: very high).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

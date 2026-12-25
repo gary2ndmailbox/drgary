@@ -22,7 +22,7 @@ summary: "Three-dimensional dipole representation of cardiac electrical activity
 
 Vectorcardiography (VCG) represents the cardiac electrical generator as an equivalent dipole (electric heart vector, EHV), displaying continuous P, QRS, and T loops across three mutually perpendicular planes. Unlike the time-domain 12-lead ECG, VCG captures three-dimensional spatial sequence, direction, and magnitude of depolarization and repolarization. Although more sensitive than standard ECG in selected contexts, VCG is not routinely acquired in clinical practice.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

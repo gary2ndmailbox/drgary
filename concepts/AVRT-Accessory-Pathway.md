@@ -13,7 +13,7 @@ summary: "Macroreentrant tachycardia using an extranodal accessory pathway acros
 
 Atrioventricular reentrant tachycardia (AVRT) is a macroreentrant arrhythmia requiring an extranodal accessory pathway connecting atrial and ventricular myocardium across the AV groove. Manifest pathways produce pre-excitation (short PR, delta wave) and define Wolff-Parkinson-White syndrome when paired with SVT, whereas concealed pathways conduct only retrogradely. Catheter ablation is first-line definitive therapy, while AV nodal blocking agents are contraindicated in pre-excited atrial fibrillation.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

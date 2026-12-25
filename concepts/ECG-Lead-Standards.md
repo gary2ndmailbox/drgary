@@ -22,7 +22,7 @@ summary: "Technical standards for 12-lead ECG acquisition, electrode placement, 
 
 ECG lead standards define the technical requirements for recording, displaying, and measuring the 12-lead electrocardiogram (ECG), including electrode placement, lead anatomy, display sequence, alternative lead sets, and digital signal processing. The 2007 AHA/ACCF/HRS Part I scientific statement establishes the multi-society benchmark underpinning subsequent ECG diagnostic criteria.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

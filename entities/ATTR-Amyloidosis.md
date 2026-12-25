@@ -18,7 +18,7 @@ Transthyretin amyloidosis (ATTR) results from dissociation of the hepatic transt
 - **Disease-modifying therapy:** [[concepts/TTR-Stabilizer-Therapy]] (tafamidis, acoramidis) · [[entities/Vutrisiran]] (GalNAc-siRNA and [[entities/Vutrisiran|patisiran]]) · [[entities/Nexiguran-Ziclumeran]] (in vivo CRISPR-Cas9 editing)
 - **Hubs & genetics:** [[entities/Cardiomyopathy]] (peer master hub) · [[entities/Heart-Failure]] · [[entities/HFpEF]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

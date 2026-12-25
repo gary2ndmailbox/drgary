@@ -15,7 +15,7 @@ Constrictive pericarditis (CP) results from loss of pericardial elasticity impai
 
 **Related hubs and mimics:** [[entities/RCM]] (restrictive cardiomyopathy phenotype and genetics) · [[entities/Cardiomyopathy]] (master phenotype hub) · [[concepts/Cardiac-Tamponade]] · [[concepts/Pericarditis]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

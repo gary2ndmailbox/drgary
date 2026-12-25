@@ -13,7 +13,7 @@ summary: "Invasive relief of drug-refractory left ventricular outflow tract obst
 
 Septal reduction therapy (SRT) comprises invasive procedures that reduce basal interventricular septal mass to relieve left ventricular outflow tract obstruction (LVOTO) in hypertrophic cardiomyopathy (HCM). Its two primary modalities are surgical ventricular septal myectomy and percutaneous alcohol septal ablation (ASA). Both are Class I options for patients with gradients of 50 mmHg or greater and severe symptoms refractory to maximal medical therapy.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

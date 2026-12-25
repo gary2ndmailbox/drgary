@@ -13,7 +13,7 @@ summary: "Unexpected cardiovascular death within 1 hour of witnessed symptom ons
 
 Sudden cardiac death (SCD) is an unexpected cardiovascular death occurring within 1 hour of witnessed symptom onset or within 24 hours of being last seen alive when unwitnessed ([[sources/VA-SCD-ESC-2022|ESC 2022 VA/SCD]], rating: very high; [[sources/va-scd-aha-2017|AHA/ACC/HRS 2017 VA/SCD]], rating: very high). Accounting for roughly 50% of all cardiovascular deaths, its etiology shifts from inherited electrical disorders and cardiomyopathies in younger patients to coronary artery disease (CAD) from the fourth decade onward.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

@@ -17,7 +17,7 @@ Multimodality imaging integrates echocardiography, cardiovascular magnetic reson
 - **Disease hubs:** [[entities/ATTR-Amyloidosis]] · [[entities/AL-Amyloidosis]] · [[entities/Cardiomyopathy]]
 - **Related imaging & clinical domains:** [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/LV-Diastolic-Function]] · [[concepts/Aortic-Stenosis]] · [[concepts/Cancer-Therapy-Related-CV-Toxicity]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

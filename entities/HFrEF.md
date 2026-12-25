@@ -13,7 +13,7 @@ summary: "Unified HFrEF clinical playbook (LVEF <50% in ESC 2026; ≤40% in AHA 
 
 Heart failure with reduced ejection fraction (HFrEF) combines HF symptoms or signs with LVEF <50% under [[sources/HF-ESC-2026|ESC 2026 HF]] or ≤40% under [[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]]. Representing ~60% of outpatient HF, it reflects eccentric remodeling and neurohormonal excess with ~20% one-year and 53–67% five-year mortality ([[sources/HF-ESC-2021|ESC 2021 HF]]). Quadruple pharmacotherapy (~73% mortality reduction) and selected devices carry randomized survival proof ([[sources/2024-ACC-Expert-JACC-2024|ACC 2024 HFrEF ECDP]]), anchored to the [[entities/Heart-Failure]] hub.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|
@@ -37,10 +37,10 @@ Because HFrEF is a final common pathway, identifying etiology directly alters th
 | Etiological Group | Phenotype | Distinguishing Feature | Dedicated Page |
 |---|---|---|---|
 | Ischemic | Ischemic cardiomyopathy | • Post-MI remodeling; commonest cause<br>• Viability does not select revascularization survival | [[entities/Chronic-Coronary-Disease]], [[concepts/Myocardial-Viability]] |
-| Nonischemic myocardial | Dilated cardiomyopathy (DCM) | • Unexplained LV dilatation<br>• ~30% monogenic ([[entities/TTN]]tv ~70% reverse remodeling) | [[entities/DCM]], [[entities/DCM|DCM Management and Devices]] |
+| Nonischemic myocardial | Dilated cardiomyopathy (DCM) | • Unexplained LV dilatation<br>• ~30% monogenic ([[entities/TTN]]tv ~70% reverse remodeling) | [[entities/DCM]], [[entities/DCM\|DCM Management and Devices]] |
 | Nonischemic myocardial | Arrhythmogenic & peripartum CMP | • Desmoplakin/ALVC high SCD risk<br>• PPCM LVEF <45% late pregnancy to 5 mo postpartum (~15% DCM genes) | [[concepts/Arrhythmogenic-Cardiomyopathy]], [[entities/Peripartum-Cardiomyopathy]] |
 | Arrhythmic | Arrhythmia-induced cardiomyopathy | Reversible LV dysfunction from rapid AF, tachycardia, or frequent PVCs | [[concepts/Arrhythmia-Induced-Cardiomyopathy]], [[concepts/PVC-Induced-Cardiomyopathy]] |
-| Toxic / metabolic | Alcoholic CMP & CTRCD | • Chronic heavy alcohol (TTNtv vulnerability)<br>• Anthracycline/HER2/ICI toxicity | [[entities/DCM|Alcoholic Cardiomyopathy]], [[concepts/Cancer-Therapy-Related-CV-Toxicity]] |
+| Toxic / metabolic | Alcoholic CMP & CTRCD | • Chronic heavy alcohol (TTNtv vulnerability)<br>• Anthracycline/HER2/ICI toxicity | [[entities/DCM\|Alcoholic Cardiomyopathy]], [[concepts/Cancer-Therapy-Related-CV-Toxicity]] |
 | Infiltrative / valvular | ATTR/Fabry, burned-out HCM, VHD | • Usually HFpEF initially<br>• Severe AS or secondary MR as cause or amplifier | [[entities/ATTR-Amyloidosis]], [[entities/HCM]], [[concepts/Aortic-Stenosis]], [[concepts/Secondary-Mitral-Regurgitation]] |
 
 **HFimpEF (remission, not cure).** Defined as prior LVEF ≤40% (AHA) or <50% (ESC) rising by ≥10% to >40%. In [[sources/Withdrawal-Pharmacological-Treatment-Lancet-2019|TRED-HF]] (n=51 recovered DCM, median LVEF 60%), phased withdrawal caused 6-month relapse in 11/25 (44%) vs 0/26 (0%; P=0.0001) and 40% (20/50) overall after crossover, with subclinical LVEF loss (−3.5%, P=0.019) in non-relapsers. Continue all GDMT indefinitely (AHA COR 1/B-R; ESC I/C); ESC permits IIb/C gradual withdrawal only after complete LV, volume, and biomarker normalization following a clearly reversible trigger.
@@ -135,7 +135,7 @@ Comorbidity selection and strict avoidance of negative inotropes prevent hemodyn
 | [[concepts/Decompensated-HF-Management]] | Acute decompensation, PIONEER-HF, EMPULSE, STRONG-HF 6-week window |
 | [[entities/ICD]] · [[entities/S-ICD]] · [[entities/CRT-Devices]] · [[concepts/Conduction-System-Pacing]] | Device programming, AUC 2025 scenarios, and LBBAP vs BiV-CRT evidence |
 | [[entities/Sacubitril-Valsartan]] · [[entities/Vericiguat]] · [[entities/Amiodarone]] · [[entities/Cardiac-Glycosides]] · [[concepts/Beta-Blockers]] | Individual drug pharmacology, trials, and safety profiles |
-| [[entities/DCM]] · [[entities/DCM|DCM Management and Devices]] · [[concepts/Myocardial-Viability]] · [[concepts/Secondary-Mitral-Regurgitation]] | Etiology-specific cardiomyopathy, viability, and structural interventions |
+| [[entities/DCM]] · [[entities/DCM\|DCM Management and Devices]] · [[concepts/Myocardial-Viability]] · [[concepts/Secondary-Mitral-Regurgitation]] | Etiology-specific cardiomyopathy, viability, and structural interventions |
 | [[concepts/Iron-Deficiency-in-HF]] · [[concepts/Cardiorenal-Syndrome]] · [[entities/COPD]] · [[concepts/Cardiac-Rehabilitation]] | Comorbidities, renal limits, and exercise therapy |
 
 ### Sources

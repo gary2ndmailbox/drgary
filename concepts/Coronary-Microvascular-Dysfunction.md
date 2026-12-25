@@ -13,7 +13,7 @@ summary: "Coronary microvascular dysfunction (CMD) is structural or functional i
 
 Coronary microvascular dysfunction (CMD) is impaired structural or functional regulation of vessels <0.5 mm, which generate ~70% of coronary resistance without obstructive CAD. Manifesting as impaired flow reserve, elevated resistance, microvascular spasm, or slow flow, CMD drives ANOCA/INOCA, frequently coexists with HFpEF, and represents one of six MINOCA causes ([[sources/2024-ESC-Guidelines-EHJ-2024|ESC 2024 CCS]], [[sources/minoca-aha-2019|AHA 2019]]). Guidelines favor functional endotyping to direct targeted medical therapy.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -13,7 +13,7 @@ summary: "Regular tachycardia with QRS >=120 ms (VT in 50-80% depending on clini
 
 Wide QRS complex tachycardia (WCT) is a regular tachycardia with a QRS duration ≥120 ms and represents a diagnostic emergency. Ventricular tachycardia (VT) accounts for 50–80% of cases depending on clinical setting, with the remainder due to supraventricular tachycardia (SVT) with aberrancy, pre-excited SVT, pacing, or toxic-metabolic widening. Misdiagnosing VT or pre-excited arrhythmias as benign SVT risks hemodynamic collapse or ventricular fibrillation, so uncertainty favors treating as VT.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

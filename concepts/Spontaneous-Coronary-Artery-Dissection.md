@@ -13,7 +13,7 @@ summary: "Nonatherosclerotic, nontraumatic epicardial coronary intramural hemato
 
 Spontaneous coronary artery dissection (SCAD) is a nonatherosclerotic, nontraumatic cause of [[entities/Acute-Coronary-Syndrome|ACS]] and [[concepts/Sudden-Cardiac-Death|sudden cardiac death]] driven by an intramural hematoma compressing the true lumen. Predominantly affecting middle-aged and peripartum women, it causes up to 35% of ACS in women ≤50 years and is classified as primary MI. Because spontaneous healing is common and revascularization carries high risk, conservative management with arteriopathy screening, blood pressure control, and cardiac rehabilitation defines care.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

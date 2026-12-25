@@ -16,7 +16,7 @@ summary: "Electrical storm (ES) is defined as three or more episodes of sustaine
 ## Introduction
 Electrical storm (ES) is a life-threatening emergency defined by three or more episodes of sustained ventricular tachycardia (VT), ventricular fibrillation (VF), or appropriate implantable cardioverter-defibrillator (ICD) shocks within 24 hours. It occurs predominantly in ICD recipients with structural heart disease and independently increases long-term mortality beyond underlying cardiomyopathy and shock count. Acute stabilization pairs reversible-trigger correction and sympathetic suppression with etiology-specific antiarrhythmics, ablation, and autonomic modulation (see [[concepts/VT-Management]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

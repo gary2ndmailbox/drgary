@@ -13,7 +13,7 @@ summary: "Aficamten (CK-3773274) is a selective allosteric cardiac myosin inhibi
 
 Aficamten (CK-3773274) is a selective allosteric cardiac myosin inhibitor developed for symptomatic hypertrophic cardiomyopathy (HCM). It stabilizes myosin in its folded-back off state to reduce active actin-myosin cross-bridges, hypercontractility, and dynamic left ventricular outflow tract obstruction (LVOTO). Unlike mavacamten, aficamten has a shallow dose-response curve enabling individualized titration without clinically important drug-drug interactions.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

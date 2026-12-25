@@ -13,7 +13,7 @@ summary: "Inclisiran (Leqvio) is a twice-yearly GalNAc-conjugated siRNA targetin
 
 Inclisiran (Leqvio) is a chemically synthesized, *N*-acetylgalactosamine (GalNAc)-conjugated small interfering RNA (siRNA) that silences hepatic PCSK9 mRNA to increase LDL receptor recycling and reduce LDL-C. Administered subcutaneously by a health care professional at 284 mg on day 1, day 90, and every 6 months thereafter, it lowers LDL-C by ~50% on maximally tolerated statin therapy. Unlike [[entities/Evolocumab|evolocumab]] and [[concepts/PCSK9-Inhibitors|alirocumab]], dedicated cardiovascular outcome data from ORION-4 were statistically neutral by pre-specified criteria.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

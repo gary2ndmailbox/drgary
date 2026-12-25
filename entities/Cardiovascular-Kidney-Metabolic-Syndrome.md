@@ -19,7 +19,7 @@ Core wiki spokes across the CKM continuum:
 - **Organ damage and risk tools:** [[concepts/Chronic-Kidney-Disease|chronic kidney disease]] (eGFR <60 mL/min/1.73 m2 or UACR >=30 mg/g) amplifies CVD risk, [[concepts/Cardiorenal-Syndrome|cardiorenal syndrome]] links heart-kidney crosstalk, and [[concepts/ASCVD-Risk-Assessment|ASCVD risk assessment]] applies PREVENT, SCORE2-Diabetes, SCORE2 Asia Pacific, and China-PAR.
 - **Lifestyle and incretin pillars:** [[concepts/Heart-Healthy-Dietary-Patterns|heart-healthy dietary patterns]] anchor care across all stages, while [[concepts/GLP-1-Receptor-Agonists|incretin (NuSH) therapies]] span GLP-1 RAs, dual GIP/GLP-1 RAs (tirzepatide), and multi-agonists.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Equal flagship stances across [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]] (COR/LOE), [[sources/Cardiovascular-Disease-Diabetes-EHJ-2023|ESC 2023 Diabetes]] (Class/LOE), [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]] (A/B/C/E), [[sources/Executive-Summary-KDIGO-KidneyInt-2024|KDIGO 2024 CKD]] (GRADE 1/2, A-D), and [[sources/Risk-Assessment-IMACE-2026|IMACE 2026 (Hong Kong)]] (SIGN 50, 2025 edition, no per-recommendation certainty badges).
 

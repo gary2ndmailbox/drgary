@@ -13,7 +13,7 @@ summary: "Comprehensive management of hypertrophic cardiomyopathy organized by p
 
 Hypertrophic cardiomyopathy (HCM) management follows three sequential questions: whether left ventricular outflow tract obstruction (LVOTO) is present, whether sudden cardiac death (SCD) risk warrants defibrillator protection, and which physiological stage predominates. Hypercontractile obstructive disease targets gradient relief, whereas fibrotic or burned-out disease (LVEF <50%) requires systolic heart failure therapy. This page synthesizes guideline-directed therapy, pivotal cardiac myosin inhibitor trials, interventional care, arrhythmias, and special-population protocols.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Comparison integrates [[sources/esc-cmp-2023|ESC 2023 CMP]], [[sources/VA-SCD-ESC-2022|ESC 2022 VA-SCD]], [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]], and the December 2026 reaffirmation [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]].
 

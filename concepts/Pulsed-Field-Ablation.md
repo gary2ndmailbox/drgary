@@ -13,7 +13,7 @@ summary: "Master energy page for pulsed-field ablation (irreversible electropora
 
 Pulsed-field ablation (PFA) delivers high-voltage, microsecond-to-nanosecond electrical pulses to induce irreversible electroporation without relying on thermal injury. Across more than 500,000 atrial procedures, it has reshaped procedural speed and esophageal safety, though waveform heterogeneity prevents treating PFA as a uniform class effect. This master energy page also integrates the dual-energy **Sphere-9 (Affera) lattice-tip platform**, linking [[concepts/PFA-Atrial-Arrhythmias]] and [[concepts/Ventricular-PFA]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

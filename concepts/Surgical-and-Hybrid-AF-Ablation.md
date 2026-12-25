@@ -13,7 +13,7 @@ summary: "Surgical and hybrid epicardial-endocardial ablation strategies address
 
 Surgical and hybrid ablation create durable transmural lesions and exclude the left atrial appendage (LAA) in [[entities/Atrial-Fibrillation|atrial fibrillation (AF)]] during cardiac surgery, standalone thoracoscopy, or combined epicardial-endocardial procedures. As the surgical counterpart to [[concepts/Catheter-Ablation-AF|catheter ablation]], recommendations span [[sources/Society-Thoracic-Surgeons-AnnThorac-2024|STS 2023]], [[sources/AF-ESC-2024|ESC 2024 AF]], [[sources/AF-AHA-2023|AHA/ACC/HRS 2023 AF]], [[sources/AF3-APHRS-2026|APHRS 2026 Part III]], and [[sources/2024-European-Heart-Europace-2024|EHRA/HRS 2024 Consensus]]. Selection balances rhythm durability and LAA closure against morbidity, permanent pacemaker (PPM) risk, and continued oral anticoagulation (OAC).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -13,7 +13,7 @@ summary: "CHA2DS2-VA is the sex-neutral thromboembolic risk stratification score
 
 CHA2DS2-VA is the updated thromboembolic risk stratification score introduced in the 2024 ESC atrial fibrillation (AF) guidelines to guide oral anticoagulation (OAC). It removes the sex category from CHA2DS2-VASc because female sex alone does not independently increase AF-related stroke risk, whereas [[sources/AF-AHA-2023|ACC/AHA 2023]] and [[sources/AF2-APHRS-2026|APHRS 2026]] retain CHA2DS2-VASc as a sex-modified framework. Regardless of scoring tool, AF pattern never justifies withholding OAC, and periodic reassessment is required as risk factors accrue.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

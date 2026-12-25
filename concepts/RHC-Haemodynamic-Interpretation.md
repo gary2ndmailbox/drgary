@@ -13,7 +13,7 @@ summary: "Diagnostic interpretation of right heart catheterization measurements 
 
 Hemodynamic interpretation assigns measured pressures and flow to diagnostic phenotypes across two core axes: pulmonary artery wedge pressure (PAWP) separating pre-capillary from post-capillary physiology, and cardiac output (CO) distinguishing compensated circulation from shock. Because resting values drift with posture, volume status, and exertion, borderline pressures between 12 and 18 mmHg require provocative testing rather than repeated rest studies.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

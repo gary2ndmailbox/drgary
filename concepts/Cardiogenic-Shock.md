@@ -13,7 +13,7 @@ summary: "Cardiac disorder causing clinical and biochemical tissue hypoperfusion
 
 Cardiogenic shock (CS) is a cardiac disorder producing clinical and biochemical evidence of sustained tissue hypoperfusion (typically lactate >2 mmol/L), irrespective of blood pressure. It carries 30%–40% in-hospital mortality and ~50% one-year mortality, with non-infarction causes now outnumbering acute myocardial infarction-related shock (AMI-CS). This page integrates recognition, SCAI staging, SARC phenotypes, Shock Team systems, monitoring, vasoactive therapy, revascularization, temporary mechanical circulatory support (tMCS) trials, and ECPELLA.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

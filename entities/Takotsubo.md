@@ -13,7 +13,7 @@ summary: "Acute reversible LV dysfunction syndrome excluded from ESC 2023 cardio
 
 Takotsubo syndrome (TTS; stress cardiomyopathy; apical ballooning syndrome) is an acute, transient left ventricular dysfunction syndrome characterized by morbidity and mortality matching acute coronary syndrome ([[sources/takotsubo-nejm-2015|InterTAK NEJM 2015]]). Although historically termed a cardiomyopathy, [[sources/esc-cmp-2023|ESC 2023 CMP]] explicitly excludes TTS from the cardiomyopathy classification because of its reversible, acute heart failure course.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

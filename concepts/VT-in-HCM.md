@@ -18,7 +18,7 @@ summary: "Clinical phenotypes, three-dimensional scar substrate distribution, ap
 
 Ventricular tachycardia (VT) in [[entities/HCM|hypertrophic cardiomyopathy (HCM)]] encompasses two distinct arrhythmia syndromes: polymorphic VT or ventricular fibrillation in younger patients with myocyte disarray, and scar-mediated monomorphic VT in older patients, dilated-phase HCM, or apical aneurysms. Because monomorphic VT is mappable and ablatable whereas polymorphic VT requires defibrillation, substrate recognition guides therapy alongside [[concepts/HCM-Risk-SCD|HCM sudden cardiac death risk stratification]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Evidence on HCM-VT ablation and electrical storm derives primarily from observational cohorts and meta-analysis ([[sources/hcm-vt-ablation-jacep-2025|JACCEP 2025 VT]]; [[sources/hcm-vt-ablation-meta-jce-2023|JCE 2023 Meta]]; [[sources/apical-hcm-vt-ablation-jacep-2018|JACCEP 2018 Apical]]; [[sources/hcm-electrical-storm-jacep-2025|JACCEP 2025 Storm]]). Full guideline ICD and antiarrhythmic recommendations appear on [[concepts/HCM-Risk-SCD|HCM Risk-SCD]] and [[concepts/HCM-Management|HCM Management]].
 

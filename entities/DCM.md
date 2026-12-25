@@ -18,7 +18,7 @@ Dilated cardiomyopathy (DCM) is left ventricular dilation with global or regiona
 - **Arrhythmia & devices:** [[concepts/VA-Risk-Stratification-DCM]] · [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy]] · [[concepts/Epicardial-VT-Ablation]] · [[concepts/VT-Management]] · [[entities/ICD]]
 - **Genetics, lifestyle & pregnancy:** [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Sports-Cardiology-SDM]] · [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] · [[concepts/Late-Gadolinium-Enhancement]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -21,7 +21,7 @@ summary: "Extrinsic autonomic signaling from the suprachiasmatic nucleus and int
 
 The 24-hour circadian system regulates cardiac electrophysiology through two parallel pathways: extrinsic signaling via the suprachiasmatic nucleus (SCN) and autonomic nervous system (ANS), and intrinsic transcriptional control via the cardiomyocyte *BMAL1*/*CLOCK* molecular clock. Together, these pathways produce time-of-day variation in ion channel expression, heart rate, QT interval, and the protective properties of the myocardial substrate against triggered arrhythmias and reentry ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -17,7 +17,7 @@ The 12-lead electrocardiogram (ECG) records cardiac surface potentials across si
 - **Conduction & hypertrophy:** [[concepts/ECG-Conduction-Disturbances|Conduction Disturbances]], [[concepts/LBBB-Criteria|LBBB Criteria]], [[concepts/RBBB|RBBB]], [[concepts/Fascicular-Blocks|Fascicular Blocks]], [[concepts/Inter-Atrial-Block|Inter-Atrial Block]], and [[concepts/ECG-Ventricular-Hypertrophy|Ventricular Hypertrophy]].
 - **Rhythm, standards & emerging tools:** [[concepts/Wide-Complex-Tachycardia|Wide-Complex Tachycardia]], [[concepts/ECG-Lead-Standards|ECG Lead Standards]], [[entities/Vectorcardiography|Vectorcardiography]], and [[entities/PMCardio-Queen-of-Hearts|PMCardio Queen of Hearts]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

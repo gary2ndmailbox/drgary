@@ -13,7 +13,7 @@ summary: "Intravenous pyridazinone-dinitrile calcium sensitizer and KATP channel
 
 Levosimendan is an intravenous pyridazinone-dinitrile inodilator that enhances myocardial contractility through calcium-dependent troponin C sensitization while inducing arterial, venous, and coronary vasodilation via ATP-sensitive potassium (KATP) channel opening. Unlike catecholamines and phosphodiesterase-3 inhibitors, therapeutic dosing avoids increasing intracellular calcium or myocardial oxygen consumption. Its active metabolite OR-1896 persists for 10 to 14 days, supporting both acute low-output management and intermittent outpatient infusion strategies in selected advanced heart failure patients outside the United States.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

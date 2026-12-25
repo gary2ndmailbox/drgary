@@ -17,7 +17,7 @@ AL amyloidosis is a systemic plasma-cell dyscrasia in which misfolded immunoglob
 - **Differential & imaging:** [[entities/ATTR-Amyloidosis]] (distinct pathophysiology, staging, and therapy) · [[concepts/Cardiac-Amyloidosis-Imaging]] (scintigraphy pitfalls, CMR tissue mapping)
 - **Cardiac complications:** [[entities/Atrial-Fibrillation]] · [[entities/Heart-Failure]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

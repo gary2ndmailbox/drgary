@@ -13,7 +13,7 @@ summary: "Authoritative perioperative reference for NOAC/DOAC interruption, brid
 
 Perioperative management of non-vitamin K antagonist oral anticoagulants (NOACs, also called DOACs) balances thromboembolic risk against procedural bleeding across atrial fibrillation (AF) and venous thromboembolism (VTE). Preoperative interruption depends on procedural bleeding risk, Cockcroft-Gault creatinine clearance (CrCl), and drug-specific renal clearance without routine heparin bridging. Guidance anchors on the [[sources/2021-European-Heart-Europace-2021|2021 EHRA Practical Guide]], [[sources/AF2-APHRS-2026|APHRS 2026 Part II]], and the historical [[sources/noac-ehra-2018|2018 EHRA Guide]], supplemented by [[sources/Handbook-HA-2024|HK Hospital Authority]] formulary protocols.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

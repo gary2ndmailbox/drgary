@@ -13,7 +13,7 @@ summary: "Mavacamten (Camzyos) is a first-in-class cardiac myosin ATPase inhibit
 
 Mavacamten (Camzyos, formerly MYK-461) is a first-in-class selective cardiac myosin adenosine triphosphatase (ATPase) inhibitor approved for adults with symptomatic obstructive hypertrophic cardiomyopathy (HCM). By reducing actin-myosin cross-bridge formation, it attenuates sarcomeric hypercontractility, lowers dynamic left ventricular outflow tract obstruction (LVOTO) gradients, and improves myocardial energetics. It is dispensed under a mandatory Risk Evaluation and Mitigation Strategy (REMS) program requiring serial echocardiographic left ventricular ejection fraction (LVEF) surveillance.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

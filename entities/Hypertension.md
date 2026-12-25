@@ -19,7 +19,7 @@ Focused subtopic spokes extend specialized protocols and emerging therapies:
 - **Resistant hypertension and emerging modalities:** [[concepts/Aldosterone-Synthase-Inhibitors|Aldosterone synthase inhibitors]] (baxdrostat, lorundrostat), [[concepts/Renal-Denervation|renal denervation]] (RF and ultrasound catheter ablation), and [[entities/Zilebesiran|zilebesiran]] (depot AGT siRNA).
 - **Diagnostics and measurement:** [[concepts/Cuffless-BP-Monitoring|Cuffless BP monitoring]] details AHA 2026 validation gaps for wearables and smartwatches.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Flagship recommendations compare [[sources/ht-esc-2024|ESC 2024]] (Class/LOE) and [[sources/HT-AHA-2025|AHA 2025]] (COR/LOE), alongside specialty guidelines where noted.
 

@@ -13,7 +13,7 @@ last_updated: 2026-12-25
 
 Cardiac arrhythmias and autonomic dysfunction (AD) complicate cancer therapy through direct electrophysiological toxicity, secondary cardiotoxicity such as heart failure or myocarditis, electrolyte abnormalities, and cancer-associated inflammation. Atrial fibrillation (AF), QT prolongation, ventricular arrhythmia, conduction disease, and dysautonomia occur across major drug classes and survivorship stages. This page synthesizes agent-specific risks, CYP3A4 and P-glycoprotein interactions, arrhythmia management, and AD rehabilitation, cross-linking [[concepts/AF-Special-Populations]] for AF anticoagulation pathways.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

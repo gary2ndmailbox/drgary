@@ -12,7 +12,7 @@ summary: "Evidence-based guidance for influenza, pneumococcal, COVID-19, RSV, an
 ## Introduction
 Adult immunization in cardiovascular disease (CVD) uses respiratory and systemic vaccines as secondary prevention against infection-triggered cardiac events. Patients with CVD face heightened morbidity and mortality from influenza, pneumococcal pneumonia, COVID-19, respiratory syncytial virus (RSV), and herpes zoster. The [[sources/immunization-acc-2025|2025 ACC Concise Clinical Guidance]] synthesizes randomized, observational, and guideline evidence showing that vaccination benefits substantially outweigh rare adverse effects.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

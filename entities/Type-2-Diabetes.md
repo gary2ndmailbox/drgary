@@ -13,7 +13,7 @@ summary: "Comprehensive cardiovascular-kidney-metabolic management of type 2 dia
 
 Type 2 diabetes mellitus (T2DM) accounts for roughly 90% of global diabetes, affecting 537 million adults and driving a two- to four-fold higher cardiovascular risk. Within [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|CKM syndrome]], T2DM is a core Stage 2 risk state often accompanied by [[entities/Hypertension|hypertension]], [[entities/Obesity|obesity]], and [[concepts/Chronic-Kidney-Disease|chronic kidney disease]]. This page synthesizes ESC 2023, ADA 2027 (Section 10), AHA/ACC/ADA/ASN 2026 CKM, and KDIGO 2024 guidelines around organ-protection-first care.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 The table below harmonizes core T2DM cardiovascular-kidney-metabolic recommendations across [[sources/Cardiovascular-Disease-Diabetes-EHJ-2023|ESC 2023]], [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027 (Section 10)]], [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026 CKM]], and [[sources/Executive-Summary-KDIGO-KidneyInt-2024|KDIGO 2024]].
 

@@ -27,7 +27,7 @@ Arrhythmogenic cardiomyopathy (ACM) is a structural heart muscle disease affecti
 - **Lifestyle & imaging:** [[concepts/Exercise-Restriction-in-ARVC]] (dose-dependent risk, *PKP2* vs non-*PKP2* sport guidance) · [[concepts/Late-Gadolinium-Enhancement]] (ring-like subepicardial/mid-myocardial scar patterns)
 - **Genetics & screening:** [[concepts/ClinGen-Gene-Disease-Validity]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Sudden-Cardiac-Death]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

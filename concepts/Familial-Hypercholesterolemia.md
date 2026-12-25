@@ -13,7 +13,7 @@ summary: "Autosomal codominant LDL-receptor disorder causing lifelong severe hyp
 
 Familial hypercholesterolemia (FH) is a common autosomal codominant disorder causing severely elevated LDL-C from birth due to impaired LDL receptor function. Heterozygous FH affects 1 in 250-300 people (~20 million in the US), homozygous FH affects ~1 in 300,000, and up to 90% remain undiagnosed. Early detection, cascade screening, and lifelong lipid-lowering therapy are essential to prevent premature ASCVD.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Major stances synthesize [[sources/lipid-aha-2026|ACC/AHA 2026]], [[sources/lipid-esc-2025|ESC 2025]], and [[sources/genetic-test-aha-2020|AHA 2020 Genetic Testing Statement]].
 

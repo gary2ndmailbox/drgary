@@ -13,7 +13,7 @@ summary: "Comprehensive hub for GLP-1 receptor agonists, dual GIP/GLP-1 receptor
 
 Glucagon-like peptide-1 (GLP-1) receptor agonists and broader nutrient-stimulated hormone (NuSH) therapies mimic endogenous incretin pathways to stimulate insulin secretion, suppress glucagon, delay gastric emptying, and regulate appetite. FDA-approved agents include liraglutide, semaglutide, dulaglutide, and the dual GIP/GLP-1 agonist tirzepatide; triple agonism with retatrutide remains investigational. Across [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|CKM syndrome]], these drugs reduce atherosclerotic events, kidney failure, HFpEF symptoms, and steatohepatitis.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 The matrix below harmonizes stances across [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026 CKM]], [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027 (Section 10)]], [[sources/Executive-Summary-KDIGO-KidneyInt-2024|KDIGO 2024 CKD]], [[sources/weight-mx-acc-2025|ACC 2025 NuSH CCG]], and [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]].
 

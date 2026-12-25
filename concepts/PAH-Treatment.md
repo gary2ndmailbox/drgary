@@ -13,7 +13,7 @@ summary: "Risk-adapted management of Group 1 pulmonary arterial hypertension spa
 
 PAH treatment is the risk-adapted use of vasodilator, remodeling, and advanced therapies exclusively for Group 1 pulmonary arterial hypertension. Care follows a treat-to-target loop: confirm pre-capillary physiology by right heart catheterization, match initial therapy to baseline risk, and reassess every 3–6 months. Refractory patients failing medical optimization escalate to parenteral prostacyclins, [[entities/Sotatercept|sotatercept]], extracorporeal life support (ECLS), or bilateral lung transplantation.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -13,7 +13,7 @@ summary: "Rare cardiomyopathy phenotype defined by restrictive ventricular physi
 
 Restrictive cardiomyopathy (RCM) is a rare cardiomyopathy phenotype defined by restrictive LV and/or RV pathophysiology with normal or reduced diastolic and systolic volumes and normal ventricular wall thickness ([[sources/esc-cmp-2023|ESC 2023 CMP]]). It typically presents with biatrial enlargement, preserved initial LVEF, and progressive dyspnea. Rapid clinical deterioration frequently leads to end-stage heart failure requiring cardiac transplantation.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

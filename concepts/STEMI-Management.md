@@ -13,7 +13,7 @@ summary: "Dedicated STEMI acute care pathway: 10-minute ECG and STEMI equivalent
 
 ST-elevation myocardial infarction (STEMI) is acute transmural ischemia, usually from complete epicardial coronary occlusion, where reperfusion gated solely by the 10-minute ECG governs survival. ([[sources/ACS-AHA-2025]], rating: very high; [[sources/2023-ESC-Guidelines-EHJ-2023]], rating: very high) Radial primary percutaneous coronary intervention (PPCI) within strict system timelines is standard, with pharmacoinvasive fibrinolysis when transfer exceeds 120 minutes. Care diverges from [[concepts/NSTE-ACS-Management]] on fibrinolysis, pretreatment, anticoagulation, multivessel PCI, cardiogenic shock support, and mechanical or LV-thrombus complications. ([[sources/Pharmacologic-Management-Myocardial-JACC-2026]], rating: very high)
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

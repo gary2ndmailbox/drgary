@@ -13,7 +13,7 @@ summary: "Epicardial VT ablation targets epicardial and subepicardial substrates
 
 Epicardial VT ablation maps and ablates the outer ventricular surface via percutaneous or surgical pericardial access when substrates lie epicardially or midmyocardially beyond endocardial reach. Because access carries distinct bleeding, coronary, and abdominal hazards, most centers perform endocardial mapping first and reserve epicardial access for high-probability cardiomyopathies or failed endocardial procedures. This page synthesizes patient selection, access techniques, safety protocols, and emerging transmural energy alternatives.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

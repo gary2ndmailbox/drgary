@@ -13,7 +13,7 @@ summary: "Post-infarction Q-wave remodeling denotes progressive regression of pa
 
 Post-infarction Q-wave remodeling is the progressive regression (loss) of pathological Q waves on the 12-lead ECG following reperfused myocardial infarction. This process represents pseudo-normalization rather than myocardial healing: late gadolinium enhancement cardiac magnetic resonance (LGE-CMR) confirms persistent irreversible scar despite a normal-appearing tracing. Smaller residual infarct sizes in the primary PCI era make Q-wave loss increasingly common and limit the ECG for excluding prior infarction.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

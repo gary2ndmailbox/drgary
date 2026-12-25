@@ -13,7 +13,7 @@ summary: "Ventricular pulsed-field ablation targets VT, PVCs, and VF within thic
 
 Ventricular pulsed-field ablation (PFA) applies electroporation energy to ventricular myocardium for ventricular tachycardia (VT), premature ventricular complexes (PVCs), or ventricular fibrillation (VF). Unlike thin atrial walls, the left ventricle is thick and frequently scarred or fatty, exposing a 6 to 8 mm monopolar depth ceiling across catheters. Consequently, every technical strategy targets deeper lesions through larger tips, higher voltage, repeated delivery, epicardial access, RF+PF stacking, or bipolar configurations.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

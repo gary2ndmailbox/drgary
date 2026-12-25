@@ -20,7 +20,7 @@ summary: "Contemporary clinical framework governing competitive sports participa
 
 Sports cardiology and shared decision-making (SDM) form the contemporary clinical framework governing competitive sports participation for athletes with cardiovascular disease (CVD). Replacing prior paternalistic blanket restrictions, the 2025 AHA/ACC scientific statement establishes individualized, athlete-centered SDM between clinician and patient ([[sources/competitive-sports-aha-2025|AHA/ACC 2025]]). It integrates risk stratification, preparticipation screening, emergency preparedness, and athlete values across all cardiovascular phenotypes.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

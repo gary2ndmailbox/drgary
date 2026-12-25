@@ -18,7 +18,7 @@ Intraventricular conduction disturbances (IVCDs) are defined by QRS duration, fr
 - [[concepts/Fascicular-Blocks|Fascicular Blocks]]: LAFB and LPFB criteria, myocardial infarction masking, and near-trifascicular disease.
 - [[concepts/Inter-Atrial-Block|Inter-Atrial Block]]: P-wave criteria, Bayes syndrome, and atrial cardiomyopathy.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

@@ -19,7 +19,7 @@ Cardio-oncology integrates cardiology, oncology, and hematology to enable optima
 - **Thrombosis & shared biology:** [[concepts/Cancer-Associated-VTE]] covers malignancy-associated thrombosis; [[concepts/Clonal-Hematopoiesis]] covers CHIP and therapy-related clonal hematopoiesis.
 - **Core cardiac entities:** [[entities/Heart-Failure]] and [[entities/Cardiomyopathy]] anchor downstream dysfunction and guideline-directed therapy.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

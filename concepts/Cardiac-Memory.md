@@ -13,7 +13,7 @@ summary: "Persistent secondary T-wave inversion after normal ventricular activat
 
 Cardiac memory is the **persistence of T-wave changes after ventricular activation returns to normal**, representing a secondary repolarization abnormality that outlasts ventricular pacing, intermittent LBBB, ventricular tachycardia, frequent ectopy, or pre-excitation ([[sources/Cardiac-Memory-JACC-1993|Geller & Rosen Circ 1993]]). Because it produces T-wave inversion during a normal QRS complex, it closely mimics primary myocardial ischemia unless prior tracings or recent altered activation are recognized ([[sources/ecg-sttu-aha-2009|AHA/ACCF/HRS 2009 ST-T/U]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

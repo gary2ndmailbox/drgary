@@ -16,7 +16,7 @@ Syncope is abrupt, transient, complete loss of consciousness (TLOC) caused by gl
 - **Orthostatic causes:** [[concepts/Orthostatic-Hypotension]] and related [[concepts/POTS]] (typically non-syncopal orthostatic intolerance)
 - **Cardiac conduction disease:** [[concepts/Atrioventricular-Block]] and [[concepts/Sinus-Node-Dysfunction]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

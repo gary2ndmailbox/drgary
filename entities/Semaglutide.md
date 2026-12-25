@@ -13,7 +13,7 @@ summary: "Semaglutide is a long-acting GLP-1 receptor agonist (weekly SC and dai
 
 Semaglutide is a long-acting glucagon-like peptide-1 (GLP-1) receptor agonist available as a once-weekly subcutaneous injection (Ozempic, Wegovy) and a once-daily oral tablet (Rybelsus). It induces sustained weight loss via central appetite suppression and peripheral metabolic signaling. Across landmark randomized trials, semaglutide lowers MACE with or without diabetes, protects kidney function in diabetic [[concepts/Chronic-Kidney-Disease|CKD]], improves obesity-related [[entities/HFpEF|HFpEF]], and resolves pre-cirrhotic MASH.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

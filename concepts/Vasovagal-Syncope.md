@@ -12,7 +12,7 @@ summary: "Comprehensive clinical guide to vasovagal syncope integrating HRS 2015
 ## Introduction
 Vasovagal syncope (VVS) is the most common form of reflex (neurally mediated) syncope, typically triggered by upright posture >30 seconds, emotional stress, pain, or medical settings. Characteristic episodes feature a prodrome of diaphoresis, warmth, nausea, and pallor, accompanied by hypotension and relative bradycardia, followed by rapid spontaneous recovery and fatigue. Prognosis is benign without excess mortality, though frequent recurrences markedly impair quality of life and motivate targeted conservative, pacing, or emerging ablation therapies.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

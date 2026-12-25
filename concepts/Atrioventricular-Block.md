@@ -12,7 +12,7 @@ summary: "Atrioventricular (AV) block encompasses conduction delay or interrupti
 ## Introduction
 Atrioventricular (AV) block is impaired or absent electrical conduction between the atria and ventricles, classified by anatomical site (AV nodal, intra-Hisian, infra-Hisian) and ECG severity (first- through third-degree). Unlike [[concepts/Sinus-Node-Dysfunction]], where symptom-bradycardia correlation governs therapy, acquired infranodal AV block requires permanent pacing regardless of symptoms because progression can be abrupt and escape rhythms unreliable. This master page also integrates paroxysmal AV block (PAVB), including intrinsic tachycardia- and pause-dependent, extrinsic vagal, and idiopathic adenosine-sensitive subtypes.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

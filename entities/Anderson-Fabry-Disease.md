@@ -13,7 +13,7 @@ summary: "X-linked lysosomal storage disorder from GLA variants and alpha-galact
 
 Anderson-Fabry disease (AFD) is a rare X-linked lysosomal storage disorder caused by pathogenic *GLA* variants causing deficiency or dysfunction of alpha-galactosidase A (α-Gal A). Progressive lysosomal accumulation of globotriaosylceramide (Gb3) and globotriaosylsphingosine (Lyso-Gb3) drives multiorgan cardiac, renal, and neurologic injury, with cardiac disease causing most mortality in both sexes ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]; [[sources/esc-cmp-2023|ESC 2023 CMP]]). AFD accounts for 0.5–1% of hypertrophic cardiomyopathy diagnoses and approximately 0.9% of screened left ventricular hypertrophy cohorts.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

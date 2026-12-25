@@ -11,7 +11,7 @@ last_updated: 2026-12-25
 
 General atrial fibrillation (AF) management assumes competing antithrombotic and arrhythmic risks remain balanced during routine follow-up. In special populations, organ dysfunction, bleeding vulnerability, drug interactions, or physiologic shifts overturn standard rules for anticoagulation, rate control, and rhythm control. This page synthesizes evidence and guideline consensus for cancer, acute ischemic stroke, chronic kidney disease (CKD) and dialysis, pregnancy, and frailty, with concise pointers to dedicated heart failure, perioperative AF, and coronary disease pages.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

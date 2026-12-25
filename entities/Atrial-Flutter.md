@@ -13,7 +13,7 @@ summary: "Atrial flutter (AFL) is a common macro-reentrant atrial tachyarrhythmi
 
 Atrial flutter (AFL) is a common macro-reentrant atrial tachyarrhythmia, typically dependent on the cavo-tricuspid isthmus (CTI). It shares thromboembolic risk with [[entities/Atrial-Fibrillation|atrial fibrillation (AF)]], and over half of patients eventually develop AF. Because medication-based rate control is difficult, guidelines favor CTI ablation alongside AF-equivalent anticoagulation and [[concepts/AF-CARE|AF-CARE]] comorbidity management.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

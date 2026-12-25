@@ -13,7 +13,7 @@ summary: "Evidence synthesis and guideline guidance for complex coronary PCI sub
 
 Complex percutaneous coronary intervention (PCI) targets high-risk anatomic subsets requiring tailored lesion preparation, stent architecture, and intracoronary imaging rather than routine stenting. Contemporary evidence favors stepwise provisional bifurcation stenting, balloon-first calcium modification, and drug-eluting stents (DES) for most de novo disease, reserving upfront two-stent techniques, atheroablation, or drug-coated balloons (DCBs) for selected lesions. Within the [[concepts/Coronary-Revascularization|Coronary Revascularization]] hub, Heart Team discussion guides decisions whenever surgery is an alternative.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

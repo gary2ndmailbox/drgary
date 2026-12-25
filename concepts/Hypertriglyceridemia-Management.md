@@ -13,7 +13,7 @@ summary: "Classification, guideline management, conventional pharmacotherapy, AP
 
 Hypertriglyceridemia is defined by elevated fasting triglycerides (TG) and drives atherosclerotic cardiovascular disease (ASCVD) risk through triglyceride-rich lipoprotein (TRL) remnants, plus acute pancreatitis when severely elevated. This page integrates classification, conventional therapies, and apolipoprotein C-III (APOC3) inhibition, including olezarsen, volanesorsen, and plozasiran. Major guidelines agree on lifestyle foundations and severe TG pancreatitis prevention, while diverging on icosapent ethyl weighting and regional FCS biologics.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Recommendations integrate [[sources/lipid-aha-2026|ACC/AHA 2026]] and [[sources/lipid-esc-2025|ESC 2025]].
 

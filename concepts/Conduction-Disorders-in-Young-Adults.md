@@ -12,7 +12,7 @@ summary: "Acquired, congenital, neuromuscular, and genetic cardiac conduction di
 ## Introduction
 Cardiac conduction disorders (CCDs) in young adults are unexplained progressive conduction abnormalities presenting before age 50 years with structurally normal hearts and no skeletal myopathy (HRS/EHRA/APHRS). Representing ~13% of all CCDs, non-ischemic etiologies predominate (post-surgical, congenital, infectious, infiltrative, genetic), while ~50% remain idiopathic. First pacemaker implantation before age 50 carries a 3- to 4-fold higher 5-year adverse event risk, making etiologic and genetic characterization vital before device choice.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

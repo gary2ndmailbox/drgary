@@ -13,7 +13,7 @@ summary: "Working diagnosis for acute myocardial infarction or injury with <50% 
 
 Myocardial infarction with nonobstructive coronary arteries (MINOCA) is a working diagnosis for acute presentation with cardiac troponin elevation, <50% epicardial coronary stenosis, and no clinically overt alternative cause. In 2026, the Fifth Universal Definition reframed MINOCA as myocardial injury with nonobstructive coronary arteries to emphasize active etiologic workup rather than a final diagnosis. Cardiac MRI and targeted intracoronary testing guide cause-specific therapy.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

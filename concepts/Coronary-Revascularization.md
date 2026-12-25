@@ -21,7 +21,7 @@ Coronary revascularization via PCI or CABG restores epicardial blood flow across
 
 Cross-domain links: [[concepts/Myocardial-Viability]], [[concepts/PCI-Before-TAVI]], [[concepts/DAPT-Strategies]], and [[concepts/AF-Stable-CAD-Antithrombotic]].
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

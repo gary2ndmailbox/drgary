@@ -13,7 +13,7 @@ summary: "Catheter ablation eliminates reentrant or focal myocardial substrate t
 
 Catheter ablation destroys the myocardial substrate supporting reentrant or focal ventricular tachycardia (VT), complementing implantable cardioverter-defibrillators (ICDs) that terminate rather than prevent arrhythmias ([[sources/vt-ablation-jaccep-2019|Cronin 2019]], rating: high). Randomized trials—including VANISH, PAUSE-SCD, SURVIVE-VT, and VANISH2—establish reductions in recurrent VT, ICD therapies, and antiarrhythmic drug (AAD) toxicity, without proving an all-cause mortality benefit.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

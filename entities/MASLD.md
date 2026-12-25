@@ -13,7 +13,7 @@ summary: "MASLD (formerly NAFLD) affects up to 38% of adults worldwide and 65% o
 
 MASLD (formerly NAFLD) is the most common chronic liver disease, affecting up to 38% of adults worldwide and 65% with [[entities/Type-2-Diabetes|type 2 diabetes]]. Defined by hepatic steatosis plus at least one metabolic syndrome trait (overweight/obesity, abdominal obesity, hypertension, dysglycemia, or atherogenic dyslipidemia) without significant alcohol intake or secondary causes, roughly 30% progress to inflammatory MASH. Cardiovascular disease is the leading cause of death, making integrated fibrosis staging and cardiometabolic risk reduction essential.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 The matrix below integrates MASLD screening and management recommendations from [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]] and contemporary clinical evidence synthesized in [[sources/masld-nejm-2025|NEJM 2025]].
 

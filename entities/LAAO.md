@@ -13,7 +13,7 @@ summary: "Percutaneous or surgical exclusion of the left atrial appendage to pre
 
 Left atrial appendage occlusion (LAAO) mechanically excludes the LAA, source of ~90% of [[entities/Atrial-Fibrillation|AF]]-related left atrial thrombi, to reduce stroke while limiting long-term oral anticoagulation (OAC) bleeding ([[sources/EHRA-EAPCI-Expert-Europace-2020|EHRA/EAPCI 2020]]; [[sources/laao-closureaf-nejm-2026|CLOSURE-AF]]). Direct oral anticoagulants (DOACs) remain first-line because percutaneous LAAO succeeded in moderate-risk trials ([[sources/laao-option-nejm-2025|OPTION]]; [[sources/laao-championaf-nejm-2026|CHAMPION-AF]]) yet missed noninferiority in frail, OAC-unsuitable patients ([[sources/laao-closureaf-nejm-2026|CLOSURE-AF]]). Guidelines reserve percutaneous LAAO for selected patients and give concomitant surgical closure Class I ([[sources/2025-SCAI-HRS-HR-2025|SCAI/HRS 2025]]; [[sources/AF-ESC-2024|ESC 2024]]; [[sources/AF-AHA-2023|AHA 2023]]; [[sources/AF2-APHRS-2026|APHRS 2026 Part II]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -16,7 +16,7 @@ Right heart catheterization (RHC) is the invasive reference standard for measuri
 - **Core RHC spokes:** [[concepts/RHC-Technique-and-Measurement|Technique and Measurement]] · [[concepts/RHC-Haemodynamic-Interpretation|Hemodynamic Interpretation]] · [[concepts/RHC-Clinical-Applications|Clinical Applications]]
 - **Related hemodynamic syndromes:** [[concepts/Pulmonary-Hypertension|Pulmonary Hypertension]] · [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]] · [[concepts/RV-PA-Coupling|RV-PA Coupling]]
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

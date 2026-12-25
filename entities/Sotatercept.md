@@ -13,7 +13,7 @@ summary: "Sotatercept (Winrevair) is a first-in-class ACTRIIA-Fc activin signali
 
 Sotatercept (brand name: Winrevair) is a first-in-class activin signaling inhibitor—an ACTRIIA-Fc fusion protein—that sequesters pro-proliferative TGF-β superfamily ligands to rebalance activin/GDF and BMP signaling. FDA-approved for Group 1 pulmonary arterial hypertension (PAH), it targets underlying pulmonary vascular remodeling rather than vascular tone alone. Across Phase 3 trials on stable background therapy, subcutaneous sotatercept markedly reduced clinical worsening events.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

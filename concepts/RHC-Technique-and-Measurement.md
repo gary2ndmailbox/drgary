@@ -13,7 +13,7 @@ summary: "Standardized acquisition protocol for right heart catheterization cove
 
 Accurate right heart catheterization (RHC) depends on a disciplined sequence of technical decisions: venous access, patient posture, transducer zeroing, respiratory and cardiac-cycle timing, and cardiac output (CO) methodology. Errors introduced at acquisition—especially in pulmonary artery wedge pressure (PAWP) and CO—propagate directly into pulmonary vascular resistance (PVR) and downstream diagnoses.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

@@ -13,7 +13,7 @@ summary: "Catheter ablation is established first-line therapy for symptomatic PV
 
 Catheter ablation is established first-line therapy for symptomatic premature ventricular complexes (PVCs), PVC-induced cardiomyopathy, and PVC-triggered ventricular fibrillation (VF) ([[sources/PVC-ablation-jaccep-2024|Enriquez 2024]], rating: high). Accurate preprocedural 12-lead ECG localization of the anatomic site of origin (SOO) guides vascular access, risk counseling, and ablation strategy across outflow tract and non-outflow tract sites ([[sources/RVOT-LVOT-circ-ep-2019|Anderson 2019]], rating: high).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

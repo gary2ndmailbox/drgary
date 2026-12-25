@@ -13,7 +13,7 @@ summary: "Head-to-head comparison of PCI versus CABG across unprotected left mai
 
 Selecting between PCI and CABG balances lower early morbidity and stroke with PCI against superior long-term protection from spontaneous MI and repeat revascularization with CABG. Mortality parity in selected left main disease contrasts with durable surgical survival advantages in diabetes with multivessel disease, complex three-vessel disease, and severe ischemic left ventricular dysfunction. Within the [[concepts/Coronary-Revascularization|Coronary Revascularization]] hub, guidelines anchor modality choice on Heart Team review, surgical risk, anatomy, completeness, and patient preferences.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

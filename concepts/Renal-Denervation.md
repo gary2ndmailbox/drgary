@@ -13,7 +13,7 @@ summary: "Renal denervation (RDN) is a catheter-based procedure ablating renal s
 
 Renal denervation (RDN) is a catheter-based procedure that ablates perivascular renal sympathetic nerves to lower blood pressure in uncontrolled and resistant [[entities/Hypertension|hypertension]]. Approved by the FDA in November 2023 as adjunctive therapy, second-generation radiofrequency and ultrasound systems deliver office and ambulatory reductions comparable to one antihypertensive agent. Both ESC 2024 and AHA/ACC 2025 guidelines endorse selective Class IIb/COR 2b use without recommending RDN as first-line treatment.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

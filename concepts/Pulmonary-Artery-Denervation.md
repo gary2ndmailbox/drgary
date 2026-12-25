@@ -19,7 +19,7 @@ summary: "Transcatheter radiofrequency ablation of pulmonary arterial sympatheti
 
 Pulmonary artery denervation (PADN) is a transcatheter procedure that delivers radiofrequency energy inside the pulmonary arterial lumen to ablate sympathetic nerves and lower pulmonary vascular tone. It targets sympathetic overactivation driving vasoconstriction, remodeling, and [[concepts/RV-PA-Coupling|RV-PA uncoupling]] in pulmonary hypertension (PH). PADN has been investigated in WHO Group 1 PAH and most substantially in Group 2 PH due to left heart disease, where no approved pulmonary-vascular pharmacotherapy exists ([[sources/padn-hf-ph-nejm-2026|PADN-HF-PH (NEJM 2026)]]).
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |

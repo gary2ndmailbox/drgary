@@ -13,7 +13,7 @@ summary: "Multiparameter risk stratification guides initial therapy, reassessmen
 
 PAH risk stratification is the systematic, multiparameter assessment of prognosis and treatment response in Group 1 pulmonary arterial hypertension. The 2022 ESC/ERS guidelines pair a 3-strata model at diagnosis with a 4-strata model at follow-up, targeting low-risk status. Recent trials have operationalized REVEAL Lite 2 and COMPERA 2.0 cutoffs to guide add-on sotatercept escalation.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|

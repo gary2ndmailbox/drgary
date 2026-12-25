@@ -13,7 +13,7 @@ summary: "Biology, genetic validation, evinacumab HoFH/refractory trials and gui
 
 Angiopoietin-like protein 3 (ANGPTL3) is a liver-derived hepatokine that inhibits lipoprotein lipase (LPL) and endothelial lipase (EL), raising plasma triglycerides (TG) and HDL-C. Pharmacological inhibition lowers LDL-C independently of the LDL receptor and underpins evinacumab for homozygous familial hypercholesterolemia (HoFH), alongside investigational RNA and gene-editing therapies. Major guidelines endorse evinacumab in refractory HoFH but differ on recommendation strength and pediatric age cutoffs.
 
-## Guideline Recommendations Summary
+## Summary of Guidelines and Expert Consensus
 
 Recommendations integrate [[sources/lipid-aha-2026|ACC/AHA 2026]] and [[sources/lipid-esc-2025|ESC 2025]].
 
