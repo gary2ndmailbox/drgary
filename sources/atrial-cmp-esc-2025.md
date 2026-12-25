@@ -110,14 +110,14 @@ Atrial cardiomyopathy • Atrial fibrosis • Heart failure • Atrial fibrillat
 
 ## Key Concepts Mentioned
 - [[concepts/Atrial-Cardiomyopathy]] — primary subject; new ESC/HFA diagnostic framework
-- [[concepts/Atrial-Failure]] — end-stage AtCM; new clinical entity defined
+- [[concepts/Atrial-Cardiomyopathy|atrial failure]] — end-stage AtCM; new clinical entity defined
 - [[concepts/Inter-Atrial-Block]] — key ECG marker for electrical atrial dysfunction; P-wave scoring
-- [[concepts/Left-Atrial-Strain]] — LASr <23% threshold; primary imaging marker for AtCM
+- [[concepts/Atrial-Cardiomyopathy|left atrial strain]] — LASr <23% threshold; primary imaging marker for AtCM
 - [[concepts/Late-Gadolinium-Enhancement]] — atrial fibrosis detection via CMR-LGE; limited by resolution
 - [[entities/HFpEF]] — AtCM/atrial failure predicts outcomes independently of AF in HFpEF
-- [[concepts/HCM-Atrial-Myopathy]] — primary atrial myopathy as subset of AtCM
+- [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]] — primary atrial myopathy as subset of AtCM
 - [[concepts/AF-CARE]] — referenced for comorbidity management parallels
-- [[concepts/AF-Staging]] — AtCM framework extends beyond current AF staging
+- [[entities/Atrial-Fibrillation|AF staging]] — AtCM framework extends beyond current AF staging
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — key consequence and manifestation of advanced AtCM; also potential cause

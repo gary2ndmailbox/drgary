@@ -68,7 +68,7 @@ Remote patient monitoring (RPM) uses remotely collected and transmitted health d
 - Related to [[concepts/Cuffless-BP-Monitoring]] — wrist oscillometric and cuffless BP technologies; validation gap
 - Related to [[entities/Heart-Failure]] — principal RPM target; GUIDE-IT/CHAMP-HF evidence context
 - Related to [[entities/Atrial-Fibrillation]] — rhythm and burden monitoring as key RPM application
-- Related to [[concepts/AF-Staging]] — continuous monitoring enables earlier AF stage identification
+- Related to [[entities/Atrial-Fibrillation|AF staging]] — continuous monitoring enables earlier AF stage identification
 
 ## Sources
 - [[sources/wearable-cv-nejm-2024]]

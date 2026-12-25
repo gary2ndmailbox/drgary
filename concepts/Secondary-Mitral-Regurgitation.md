@@ -165,7 +165,7 @@ Secondary mitral regurgitation (SMR) is mitral regurgitation (MR) in which the v
 - Related to [[entities/Atrial-Fibrillation]] — the driver of atrial SMR and a target for concomitant ablation
 - Related to [[concepts/Surgical-and-Hybrid-AF-Ablation]] — concomitant Class I/A ablation, Cox-Maze IV, and LAA obliteration during mitral surgery
 - Related to [[entities/LAAO]] — appendage occlusion during mitral surgery
-- Related to [[concepts/Atrial-Failure]] — the atrial cardiomyopathy substrate behind atrial SMR
+- Related to [[concepts/Atrial-Cardiomyopathy|atrial failure]] — the atrial cardiomyopathy substrate behind atrial SMR
 
 ## Sources
 

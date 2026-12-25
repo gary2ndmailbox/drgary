@@ -106,8 +106,8 @@ The prespecified 30-day MAE composite comprised cardiac tamponade (hemodynamic c
 ## Key Concepts Mentioned
 - [[concepts/Catheter-Ablation-AF]] (primary comparator and endocardial completion stage)
 - [[concepts/Catheter-Ablation]] (broader ablation principles and contact-force sensing)
-- [[concepts/AF-Burden]] (>=90% AF burden reduction key secondary endpoint at 12 and 18 months)
-- [[concepts/AF-Staging]] (persistent and long-standing persistent AF substrate progression)
+- [[concepts/Subclinical-AF|AF burden]] (>=90% AF burden reduction key secondary endpoint at 12 and 18 months)
+- [[entities/Atrial-Fibrillation|AF staging]] (persistent and long-standing persistent AF substrate progression)
 - [[concepts/Antiarrhythmic-Drugs]] (class I/III AAD failure requirement and off-AAD endpoints)
 - [[concepts/Atrial-Cardiomyopathy]] (structural and electrical remodeling limiting PVI-only durability)
 - [[concepts/Cardiac-Tamponade]] (prespecified MAE component; 0 cardiac perforations)

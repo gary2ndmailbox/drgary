@@ -59,7 +59,7 @@ It is the second of the three molecular routes to atrial standstill and the most
 - **The neighbouring gene in the same axis:** [[entities/CORIN]] — also abolishes ANP, with an LA-predominant phenotype
 - **The other two pathways:** [[entities/SCN5A]] · [[entities/EMD]] · [[entities/LMNA]]
 - **How it is imaged:** [[concepts/Late-Gadolinium-Enhancement]] — biatrial fibrosis with a clean ventricle
-- **What it causes:** [[concepts/Atrial-Failure]] — atrial standstill as the end-stage
+- **What it causes:** [[concepts/Atrial-Cardiomyopathy|atrial failure]] — atrial standstill as the end-stage
 - **Family management:** [[concepts/Cascade-Family-Screening]] — 25% sibling risk, autosomal recessive
 
 ## Sources

@@ -102,7 +102,7 @@ atrial fibrillation, heart failure with reduced ejection fraction, catheter abla
 - [[concepts/Catheter-Ablation]]
 - [[concepts/AF-CARE]]
 - [[concepts/AF-Special-Populations]]
-- [[concepts/AF-Burden]]
+- [[concepts/Subclinical-AF|AF burden]]
 - [[concepts/Antiarrhythmic-Drugs]]
 
 ## Key Entities Mentioned

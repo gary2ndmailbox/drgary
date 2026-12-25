@@ -59,7 +59,7 @@ Prophylactic recommendations reflect consistency and safety: oral amiodarone lea
 | 8 | High-dose antioxidants and metabolic supplements | **III-NB / B-R** | Heterogeneous RCTs of vitamin C, N-acetylcysteine, PUFAs, and carnitine fail to show consistent, reproducible POAF prevention | Rationale also discusses statins and naproxen/NSAIDs (see Other Subtopics below for NSAID boxed warning) |
 | 9 | Left posterior pericardiotomy | **IIa / B-R** | • 4- to 5-cm vertical incision posterior to phrenic nerve draining into left pleural space<br>• 2023 meta-analysis (25 trials, n = 4,300): 11.7% vs 23.7% (OR 0.49; 0.38–0.61)<br>• PALACS RCT (n = 420): OR 0.44 (0.27–0.70; P = .0005); posterolateral effusion ≥10 mm 37% vs 67% (P < .001)<br>• PAPPA (2025): 18% vs 32% ITT (P = .004) | • Low cost, rapid, no excess reexploration or pulmonary morbidity<br>• Limited evidence in isolated mitral valve surgery; recommended in patients without prior cardiac surgery<br>• See [[concepts/Pericardial-Effusion]] and [[concepts/Cardiac-Tamponade]] |
 | 10 | Biatrial pacing | **IIb / B-R** | • 2019 meta-analysis (14 RCTs, n = 1,727): any atrial pacing OR 0.49 (0.35–0.69)<br>• Biatrial subgroup (n = 554) OR 0.36 (0.20–0.64; I² = 63%) | • Mostly small pre-2010 trials with heterogeneous protocols<br>• Theoretical bleeding or tamponade risk on epicardial wire removal |
-| 11 | Botulinum toxin epicardial fat-pad injection | **III-NB / C** | • Three-RCT meta-analysis (n = 509): no reduction in POAF<br>• Two anterior fat-pad excision RCTs during CABG were likewise null | • Targets efferent parasympathetic fibers without clinical efficacy (LOE printed as "C" without LD/EO sublabel in STS 2026)<br>• See [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]] |
+| 11 | Botulinum toxin epicardial fat-pad injection | **III-NB / C** | • Three-RCT meta-analysis (n = 509): no reduction in POAF<br>• Two anterior fat-pad excision RCTs during CABG were likewise null | • Targets efferent parasympathetic fibers without clinical efficacy (LOE printed as "C" without LD/EO sublabel in STS 2026)<br>• See [[entities/Atrial-Fibrillation\|epicardial adipose tissue arrhythmogenesis]] |
 | N/A | Prophylactic concomitant LAAO (no prior AF) | **Unscored** | • Meta-analysis (n = 4,130): lower 5-year stroke (HR 0.65; 95% CI 0.45–0.94; raw source prints percentages inverted); POAF RR 1.05<br>• Medicare mitral cohort (1,875 matched pairs): higher POAF (44.6% vs 38.4%) but lower 5-year stroke/TE (6.4% vs 8.3%; HR 0.74; NNT = 53) | • Separate from known-AF LAAO (Class I/A)<br>• Pending LeAPPS and LAACS-2 RCTs preclude formal grading |
 | N/A | Prophylactic surgical ablation / PVI (no prior AF) | **Unscored** | • Seven-RCT meta-analysis (n = 687; >98.5% isolated CABG): 30-day POAF 21% vs 37% (RR 0.50; I² = 64%); longest follow-up AF 3% vs 10% (RR 0.3; 0.2–0.7)<br>• Small PVI + LAAO feasibility RCT (age ≥70): 7% vs 55% | • Low certainty, open-label bias, sparse stroke/QoL endpoints<br>• Not routine outside experienced centers |
 
@@ -85,7 +85,7 @@ Traditional stroke scores alone inadequately stratify cardiac-surgery POAF: alth
 
 When OAC is initiated, **DOACs may be preferred over VKAs** (IIb/B-NR) given lower bleeding (RR 0.74, 95% CI 0.62–0.89; n=16,902 meta-analysis) and NEW-AF convenience, deferring initiation until hemostasis stabilizes because DOACs peak within ~4 hours (warfarin remains mandatory for mechanical valves; see [[concepts/NOAC-AF-Management]] and [[concepts/NOAC-Perioperative]]).
 
-Ongoing **PACES** (NCT04045665) tests OAC plus antiplatelet versus antiplatelet monotherapy in CABG POAF, while ILR studies underscore low transient burden (Herrmann et al., *JAMA* 2025; n=198: median episode 4 min, cumulative 50 min, postdischarge 6 h) versus 36% annualized recurrence in a high-risk cohort (n=22, CHA₂DS₂-VASc ≥2; see [[concepts/AF-Burden]] and [[concepts/Subclinical-AF]]).
+Ongoing **PACES** (NCT04045665) tests OAC plus antiplatelet versus antiplatelet monotherapy in CABG POAF, while ILR studies underscore low transient burden (Herrmann et al., *JAMA* 2025; n=198: median episode 4 min, cumulative 50 min, postdischarge 6 h) versus 36% annualized recurrence in a high-risk cohort (n=22, CHA₂DS₂-VASc ≥2; see [[concepts/Subclinical-AF|AF burden]] and [[concepts/Subclinical-AF]]).
 
 ## Other Subtopics & Evidences
 
@@ -117,7 +117,7 @@ Ongoing **PACES** (NCT04045665) tests OAC plus antiplatelet versus antiplatelet 
 - [[concepts/NOAC-Perioperative]]: timing of resumption once surgical hemostasis stabilizes
 - [[entities/LAAO]]: concomitant known-AF closure (LAAOS III) vs prophylactic closure trials
 - [[concepts/Perioperative-Cardiovascular-Assessment]]: broader perioperative beta-blocker and noncardiac risk framework
-- [[concepts/AF-Burden]] and [[concepts/Subclinical-AF]]: continuous monitoring and cumulative burden interpretation
+- [[concepts/Subclinical-AF|AF burden]] and [[concepts/Subclinical-AF]]: continuous monitoring and cumulative burden interpretation
 - [[concepts/Beta-Blockers]], [[entities/Amiodarone]], [[concepts/Colchicine-in-Cardiovascular-Disease]], [[concepts/Pericardial-Effusion]], [[concepts/Cardiac-Tamponade]]
 
 ### Sources

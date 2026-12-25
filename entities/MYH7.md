@@ -37,7 +37,7 @@ MYH7 encodes the β-myosin heavy chain, the predominant myosin isoform in adult 
 - Related to [[entities/MYBPC3]]
 - Related to [[concepts/HCM-Mechanism]]
 - Related to [[concepts/HCM-Risk-SCD]]
-- Related to [[concepts/HCM-Atrial-Myopathy]]
+- Related to [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]]
 - Related to [[concepts/Catheter-Ablation-AF]]
 - Related to [[concepts/LV-Hypertrabeculation]] — highest gene-level prevalence (71%)
 

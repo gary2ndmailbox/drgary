@@ -109,7 +109,7 @@ Arrhythmias, cardiac electrophysiology, cardiovascular diseases, epicardial adip
 - No RCT or interventional data on EAT reduction and arrhythmia outcomes.
 
 ## Key Concepts Mentioned
-- [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]] — central topic; all three arrhythmogenic pathways
+- [[entities/Atrial-Fibrillation|epicardial adipose tissue arrhythmogenesis]] — central topic; all three arrhythmogenic pathways
 - [[concepts/Visceral-Adiposity]] — EAT as the cardiac ectopic fat depot
 - [[concepts/Electrical-Remodeling]] — adipokine-mediated ion channel and gap junction remodeling
 - [[concepts/Cardiac-Action-Potential]] — APD prolongation, altered RMP, Na⁺ channel inactivation

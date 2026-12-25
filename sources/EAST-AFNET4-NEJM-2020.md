@@ -89,7 +89,7 @@ Early atrial fibrillation; rhythm control; rate control; antiarrhythmic drugs; c
 
 ## Key Concepts Mentioned
 - [[concepts/Catheter-Ablation-AF]] — used as part of early rhythm control strategy
-- [[concepts/AF-Staging]] — early AF (diagnosed ≤1 year) is the target population
+- [[entities/Atrial-Fibrillation|AF staging]] — early AF (diagnosed ≤1 year) is the target population
 - [[concepts/CHA2DS2-VA]] — mean score 3.4; all patients on OAC regardless of arm
 
 ## Key Entities Mentioned

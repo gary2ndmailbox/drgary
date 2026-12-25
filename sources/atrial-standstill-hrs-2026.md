@@ -228,7 +228,7 @@ No randomised controlled trial exists for **any** intervention. Strength categor
 
 ## Key Concepts Mentioned
 
-[[concepts/Atrial-Standstill]] · [[concepts/Atrial-Cardiomyopathy]] · [[concepts/Atrial-Failure]] · [[concepts/Sinus-Node-Dysfunction]] · [[concepts/Atrioventricular-Block]] · [[concepts/Permanent-Pacing-Indications]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Sudden-Cardiac-Death]]
+[[concepts/Atrial-Standstill]] · [[concepts/Atrial-Cardiomyopathy]] · [[concepts/Atrial-Cardiomyopathy|atrial failure]] · [[concepts/Sinus-Node-Dysfunction]] · [[concepts/Atrioventricular-Block]] · [[concepts/Permanent-Pacing-Indications]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Sudden-Cardiac-Death]]
 
 ## Key Entities Mentioned
 
@@ -244,7 +244,7 @@ Named but unlinked: GJA5 (connexin 40) · CAV3 · RYR2 · HCN4 · FHL1 · EHRAS 
 - [[entities/SCN5A]] — expanded with exit-block mechanism, digenic model, biallelic disease burden
 - [[entities/LMNA]] — corrected: AS is rare in LMNA and characteristic of EMD
 - [[concepts/Atrial-Cardiomyopathy]] — linked AS as the extreme end of the fibrotic spectrum
-- [[concepts/Atrial-Failure]] — linked
+- [[concepts/Atrial-Cardiomyopathy|atrial failure]] — linked
 - [[concepts/Sinus-Node-Dysfunction]] — added the excitability-based distinction
 - [[concepts/Permanent-Pacing-Indications]] — added AS pacing strategy
 - [[concepts/Cascade-Family-Screening]] — added AS inheritance patterns

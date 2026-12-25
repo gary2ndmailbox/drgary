@@ -108,7 +108,7 @@ Limiting beta-blockers and withholding unproven agents protects chronotropic res
 | [[entities/Heart-Failure]] | Parent hub: Stages A–D, universal diagnostics, CKD eGFR ceilings, Stage D advanced HF |
 | [[entities/HFrEF]] | Reduced-EF counterpart (shared SGLT2i/MRA pillars; inverse beta-blocker rule) |
 | [[concepts/Decompensated-HF-Management]] | Acute decongestion (65.3% of CLOROTIC were elderly HFpEF), EMPULSE, STRONG-HF |
-| [[concepts/LV-Diastolic-Function]] · [[concepts/Left-Atrial-Strain]] · [[concepts/Atrial-Cardiomyopathy]] | ASE 2025 diastolic algorithm, LARS ≤18%, and atrial failure markers |
+| [[concepts/LV-Diastolic-Function]] · [[concepts/Atrial-Cardiomyopathy\|left atrial strain]] · [[concepts/Atrial-Cardiomyopathy]] | ASE 2025 diastolic algorithm, LARS ≤18%, and atrial failure markers |
 | [[concepts/Right-Heart-Catheterization]] · [[concepts/Pulmonary-Hypertension]] · [[concepts/Pulmonary-Artery-Denervation]] | Exercise/fluid provocation for latent HFpEF and Group 2 PH management |
 | [[entities/Finerenone]] · [[entities/Sacubitril-Valsartan]] · [[entities/Semaglutide]] · [[entities/Tirzepatide]] · [[concepts/NuSH-Therapies]] | HFpEF drug pharmacology, dosing, and outcome trial details |
 | [[entities/ATTR-Amyloidosis]] · [[concepts/Fabry-Cardiomyopathy]] · [[concepts/Constrictive-Pericarditis]] · [[concepts/Immune-Mediated-Myocardial-Inflammation]] | HFpEF mimics and infiltrative/inflammatory etiologies |

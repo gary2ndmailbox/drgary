@@ -109,8 +109,8 @@ Diastole; Doppler; Echocardiography; Filling pressure; Left atrium
 - [[entities/HFpEF]] — the phenotype in which diastolic assessment matters most
 - [[entities/Heart-Failure]] — prognosis and therapy guidance
 - [[entities/HCM]] — special-population filling-pressure assessment
-- [[concepts/Left-Atrial-Strain]] — LA reservoir, conduit and pump function
-- [[concepts/Left-Atrial-Strain]] — LA reservoir, conduit and pump strain
+- [[concepts/Atrial-Cardiomyopathy|left atrial strain]] — LA reservoir, conduit and pump function
+- [[concepts/Atrial-Cardiomyopathy|left atrial strain]] — LA reservoir, conduit and pump strain
 - [[entities/ATTR-Amyloidosis]] — restrictive physiology
 
 ## Key Entities Mentioned

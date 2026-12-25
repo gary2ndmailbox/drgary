@@ -80,7 +80,7 @@ End-stage heart failure, atrial fibrillation, catheter ablation, pulmonary vein 
 
 ## Key Concepts Mentioned
 - [[concepts/Catheter-Ablation-AF]] — PVI strategy and role in end-stage HFrEF
-- [[concepts/Atrial-Failure]] — ablation evidence in AF + advanced HF
+- [[concepts/Atrial-Cardiomyopathy|atrial failure]] — ablation evidence in AF + advanced HF
 - [[concepts/Electrical-Remodeling]] — AF burden reduction and LV reverse remodeling post-ablation
 - [[concepts/PVC-Induced-Cardiomyopathy]] — analogous tachycardia-mediated LV dysfunction reversibility
 - [[concepts/Antiarrhythmic-Drugs]] — amiodarone reduced to 29% post-ablation vs 57% in control arm

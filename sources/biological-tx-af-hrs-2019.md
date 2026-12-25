@@ -110,7 +110,7 @@ Atrial fibrillation, animal models, cell therapy, gene therapy, biological thera
 - **Systematic review only up to 2018:** Significant preclinical progress (AAV-based strategies, CRISPR-based editing) has likely occurred since this review
 
 ## Key Concepts Mentioned
-- [[concepts/AF-Biological-Therapy]] — the full framework of preclinical biological strategies
+- [[entities/Atrial-Fibrillation|AF biological therapy]] — the full framework of preclinical biological strategies
 - [[concepts/AAV-Gene-Delivery]] — AAV9/AAV-based durable delivery as translational path forward
 - [[concepts/Gene-Silencing-Therapy]] — miRNA suppression/overexpression strategies (anti-miR-21, miR-26a, miR-328)
 - [[concepts/Electrical-Remodeling]] — ionic targets of AF biological therapies (ICaL, IKr, IK1, IKACh)

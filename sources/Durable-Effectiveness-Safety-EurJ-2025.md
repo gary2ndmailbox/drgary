@@ -98,7 +98,7 @@ Reinterventions included crossover to epicardial ablation, electrical or pharmac
 ## Key Concepts Mentioned
 - [[concepts/Catheter-Ablation-AF]] (durability beyond 12 months and repeat ablation burden)
 - [[concepts/Catheter-Ablation]] (comparison across energy modalities and lesion sets)
-- [[concepts/AF-Staging]] (persistent AF and long-standing persistent AF durability)
+- [[entities/Atrial-Fibrillation|AF staging]] (persistent AF and long-standing persistent AF durability)
 - [[concepts/Antiarrhythmic-Drugs]] (class I/III AAD-free survival at 24 months)
 - [[concepts/Atrial-Cardiomyopathy]] (progressive cardiomyopathy framing and epicardial-endocardial dissociation)
 - [[concepts/Cardiac-Tamponade]] (0 HA vs 1 CA over 730 days)

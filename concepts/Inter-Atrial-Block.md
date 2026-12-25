@@ -50,8 +50,8 @@ The 2025 ESC/HFA AtCM P-wave scoring system builds directly on the AHA 2009 ECG 
 ## Connections
 - Part of [[concepts/ECG-Conduction-Disturbances]] — the parent overview
 - Related to [[concepts/Atrial-Cardiomyopathy]]
-- Related to [[concepts/Atrial-Failure]]
-- Related to [[concepts/Left-Atrial-Strain]]
+- Related to [[concepts/Atrial-Cardiomyopathy|atrial failure]]
+- Related to [[concepts/Atrial-Cardiomyopathy|left atrial strain]]
 - Related to [[entities/Atrial-Fibrillation]]
 - Related to [[concepts/ECG-Ventricular-Hypertrophy]] — AHA 2009 atrial P-wave criteria; right atrial abnormality criteria
 

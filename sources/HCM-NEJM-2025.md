@@ -122,7 +122,7 @@ Hypertrophic cardiomyopathy; Left ventricular outflow tract obstruction; Sarcome
 - [[concepts/Septal-Reduction-Therapy]] — myectomy and alcohol ablation
 - [[concepts/HCM-Risk-SCD]] — primary-prevention risk markers and ICD selection
 - [[concepts/HCM-Exercise]] — activity recommendations
-- [[concepts/HCM-Atrial-Myopathy]] — LA enlargement/fibrosis and AF
+- [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]] — LA enlargement/fibrosis and AF
 - [[entities/Mavacamten]], [[entities/Aficamten]] — cardiac myosin inhibitors
 - [[entities/Atrial-Fibrillation]], [[entities/Heart-Failure]] — major complications
 

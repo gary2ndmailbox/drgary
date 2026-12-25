@@ -115,7 +115,7 @@ Atrial fibrillation, sleep apnea, sleep-disordered breathing, respiratory distur
 - [[concepts/OSA-Arrhythmogenic-Substrate]] — the bidirectional substrate this study gives day-level temporal support to
 - [[entities/Obstructive-Sleep-Apnea]] — the wider taxonomy, diagnosis and treatment evidence
 - [[concepts/Subclinical-AF]] — device-detected AF is the exposure and outcome throughout
-- [[concepts/AF-Burden]] — the 6-minute threshold and device-detected burden measurement
+- [[concepts/Subclinical-AF|AF burden]] — the 6-minute threshold and device-detected burden measurement
 - [[concepts/Catheter-Ablation-AF]] — the clinical inference about untreated sleep apnea and arrhythmia recurrence
 - [[concepts/Remote-Patient-Monitoring]] — the telemonitoring infrastructure that made the study possible
 

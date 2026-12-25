@@ -128,8 +128,8 @@ Long-standing persistent atrial fibrillation, catheter ablation, thoracoscopic s
 - Ganglionated plexi ablation
 - Mitral isthmus line
 - Cavotricuspid isthmus line
-- [[concepts/AF-Burden]]
-- [[concepts/AF-Staging]]
+- [[concepts/Subclinical-AF|AF burden]]
+- [[entities/Atrial-Fibrillation|AF staging]]
 - [[concepts/Antiarrhythmic-Drugs]]
 - [[concepts/Remote-Patient-Monitoring]]
 - Implantable loop recorder

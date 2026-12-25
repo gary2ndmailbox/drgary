@@ -154,7 +154,7 @@ Diagnosis is a two-step process: **suspect on non-invasive testing, prove invasi
 ## Connections
 
 - **The excitability-based differential:** [[concepts/Sinus-Node-Dysfunction]] — SND is the condition AS is most often confused with, and the pacing-capture distinction is what separates them
-- **The spectrum it sits at the end of:** [[concepts/Atrial-Cardiomyopathy]] · [[concepts/Atrial-Failure]] — AS as EHRAS class II–III end-stage
+- **The spectrum it sits at the end of:** [[concepts/Atrial-Cardiomyopathy]] · [[concepts/Atrial-Cardiomyopathy|atrial failure]] — AS as EHRAS class II–III end-stage
 - **Where the diagnosis changes management:** [[concepts/Permanent-Pacing-Indications]] — VVI in complete AS, EAM-guided DDD in partial AS
 - **The genes:** [[entities/SCN5A]] · [[entities/EMD]] · [[entities/NPPA]] · [[entities/LMNA]] — three pathways, three device strategies
 - **The overlap syndrome:** [[entities/Brugada-Syndrome]] — the same *SCN5A* variant can produce BrS, LQT3, conduction disease or AS in one family

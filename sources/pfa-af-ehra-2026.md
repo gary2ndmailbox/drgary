@@ -220,7 +220,7 @@ Pulsed field ablation; atrial fibrillation; electroporation
 - [[concepts/Pulsed-Field-Ablation]] — redirect to the atrial and ventricular pages
 - [[concepts/Ventricular-PFA]] — the statement's ventricular section
 - [[concepts/Catheter-Ablation-AF]] — the broader AF ablation context
-- [[concepts/AF-Burden]] — AF burden as an efficacy endpoint
+- [[concepts/Subclinical-AF|AF burden]] — AF burden as an efficacy endpoint
 - [[entities/Atrial-Fibrillation]] — the target arrhythmia
 
 ## Key Entities Mentioned

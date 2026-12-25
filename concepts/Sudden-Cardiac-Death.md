@@ -59,7 +59,7 @@ Sudden cardiac death (SCD) is an unexpected death due to a cardiovascular event 
 - **Intrinsic cardiac clock and substrate protection:** Isolated heart studies (at constant temperature, after autonomic washout) demonstrate time-of-day differences in APD, ERP, Ca²⁺ transient duration, and adrenergic responsiveness — with a peak in arrhythmia resistance at the start of the dark (active) cycle. Cardiomyocyte-specific Bmal1 knockout abolishes this time-of-day protection. ([[sources/circadian-scd-jmcc-2025]], rating: high)
 - **Aging reduces circadian substrate protection:** Aged mice (18–20 months) lose the time-of-day arrhythmia resistance peak seen in young mice, suggesting that aging diminishes circadian modulation of myocardial substrate protection. ([[sources/circadian-scd-jmcc-2025]], rating: high)
 - **LQT2 and time-of-day arrhythmia risk:** KCNH2 mutations shortening Kv11.1 protein t½ to <6 h amplify circadian APD swings — providing a mechanistic link between inherited channelopathy, circadian rhythm, and time-of-day arrhythmia clustering. See [[entities/Long-QT-Syndrome]] and [[concepts/Circadian-Rhythm-Cardiac-Electrophysiology]]. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Obesity as the most common non-ischaemic SCA cause:** Every 5-unit BMI increment confers 16% higher SCD risk; mechanisms include LVH, QT prolongation, premature ventricular complexes, autonomic imbalance, and epicardial fat infiltration. See [[entities/Obesity]] and [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]]. ([[sources/obesity-cv-aha-2021]], rating: very high)
+- **Obesity as the most common non-ischaemic SCA cause:** Every 5-unit BMI increment confers 16% higher SCD risk; mechanisms include LVH, QT prolongation, premature ventricular complexes, autonomic imbalance, and epicardial fat infiltration. See [[entities/Obesity]] and [[entities/Atrial-Fibrillation|epicardial adipose tissue arrhythmogenesis]]. ([[sources/obesity-cv-aha-2021]], rating: very high)
 
 - **AHA 2017 VA mechanisms:** SCA/SCD from VA is mediated by three mechanisms: (1) enhanced automaticity (idiopathic VT, accelerated idioventricular rhythm in AMI); (2) triggered activity — early afterdepolarizations (EADs) → TdP in LQTS; delayed afterdepolarizations (DADs) → CPVT, digoxin toxicity, idiopathic outflow tract VA, HF-related VA; (3) reentry — the dominant mechanism for sustained VT in structural heart disease, circulating around scar (post-MI) or functional block. ([[sources/va-scd-aha-2017]], rating: very high)
 - **AHA 2017 SCD age-stratified risk:** Annual SCD risk ~1/100,000 in children/adolescents; steep increase from mid-20s to 35–40 years as ischemic HD emerges; ~1/1,000/year from age 35. SCD is uniformly more common in men at all ages. SCD incidence may decrease after age 75. ([[sources/va-scd-aha-2017]], rating: very high)
@@ -90,7 +90,7 @@ Sudden cardiac death (SCD) is an unexpected death due to a cardiovascular event 
 - Related to [[entities/FLNC]]
 - Related to [[concepts/Circadian-Rhythm-Cardiac-Electrophysiology]] — circadian modulation of trigger-substrate SCA risk; loss of morning peak; aging effects
 - Related to [[entities/Obesity]] — most common non-ischaemic SCA cause; epicardial fat mechanisms
-- Related to [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis]] — EAT → fibro-fatty infiltration → VT/SCD substrate
+- Related to [[entities/Atrial-Fibrillation|epicardial adipose tissue arrhythmogenesis]] — EAT → fibro-fatty infiltration → VT/SCD substrate
 - Related to [[sources/circadian-scd-jmcc-2025]]
 
 ## Sources

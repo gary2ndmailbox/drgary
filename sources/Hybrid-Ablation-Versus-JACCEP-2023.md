@@ -107,7 +107,7 @@ Note: One HA patient had a staged procedure due to endocardial equipment malfunc
 ## Key Concepts Mentioned
 - [[concepts/Catheter-Ablation-AF]] (active PVI plus posterior wall box comparator)
 - [[concepts/Catheter-Ablation]] (bipolar vs unipolar RF lesion transmurality)
-- [[concepts/AF-Staging]] (ablation-naive persistent and long-standing persistent AF)
+- [[entities/Atrial-Fibrillation|AF staging]] (ablation-naive persistent and long-standing persistent AF)
 - [[concepts/Antiarrhythmic-Drugs]] (off-AAD rhythm outcomes and blanking-period use)
 - [[concepts/Atrial-Cardiomyopathy]] (non-PV triggers and LA remodeling)
 - [[concepts/Pericarditis]] (1 HA case requiring pericardiocentesis)

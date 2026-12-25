@@ -108,8 +108,8 @@ Note: Main text reports overall mean left atrial diameter as 44.7 (+/- 6) mm ver
 - Ligament of Marshall dissection
 - Lateral mitral isthmus line
 - Cavotricuspid isthmus line
-- [[concepts/AF-Burden]]
-- [[concepts/AF-Staging]]
+- [[concepts/Subclinical-AF|AF burden]]
+- [[entities/Atrial-Fibrillation|AF staging]]
 - [[concepts/Antiarrhythmic-Drugs]]
 - [[concepts/Remote-Patient-Monitoring]]
 - Implantable loop recorder

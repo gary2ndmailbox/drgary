@@ -71,7 +71,7 @@ The phenotype, not the label, sets the target. The same drug is correct in one r
 - **AF affects about one quarter of symptomatic patients,** and CHA₂DS₂-VASc does not identify those at high risk of death. ([[sources/HCM-NEJM-2025]], rating: very high)
 - **Rhythm control is preferred over rate control** because AF is poorly tolerated in a stiff, preload-dependent ventricle. Antiarrhythmics are sotalol, dofetilide or amiodarone, followed by catheter ablation. ([[sources/HCM-AHA-2024]]; [[sources/HCM-NEJM-2025]])
 - **Extended ambulatory monitoring** for AF screening is Class I, upgraded from IIa, performed annually in high-risk patients identified by the HCM-AF score or by risk factors. ([[sources/HCM-AHA-2024]])
-- **Ablation outcome depends on genotype.** In a single-centre retrospective comparison of 27 patients, MYBPC3- or MYH7-positive patients had more left atrial fibrosis on electroanatomical mapping (12.3% abnormal voltage versus 5.7%) despite similar atrial pressures. Freedom from AF at 12 months was similar — about 75% versus 73% — but gene-positive patients required more procedures (1.67 versus 1.20; P=0.03), all remained on antiarrhythmic drugs, and fibrosis progressed at redo procedures. See [[concepts/HCM-Atrial-Myopathy]] and [[concepts/Catheter-Ablation-AF]]. ([[sources/MYBPC3-MYH7-JACCEP-2024]], rating: medium)
+- **Ablation outcome depends on genotype.** In a single-centre retrospective comparison of 27 patients, MYBPC3- or MYH7-positive patients had more left atrial fibrosis on electroanatomical mapping (12.3% abnormal voltage versus 5.7%) despite similar atrial pressures. Freedom from AF at 12 months was similar — about 75% versus 73% — but gene-positive patients required more procedures (1.67 versus 1.20; P=0.03), all remained on antiarrhythmic drugs, and fibrosis progressed at redo procedures. See [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]] and [[concepts/Catheter-Ablation-AF]]. ([[sources/MYBPC3-MYH7-JACCEP-2024]], rating: medium)
 
 ### Pregnancy and Preconception Planning
 
@@ -137,7 +137,7 @@ The phenotype, not the label, sets the target. The same drug is correct in one r
 - Myosin inhibitors — [[entities/Mavacamten]] and [[entities/Aficamten]]
 - Ventricular tachycardia and electrical storm — [[concepts/VT-in-HCM]] and [[concepts/Electrical-Storm]]
 - Risk calculator — [[concepts/HCM-Risk-SCD]]
-- AF and atrial substrate — [[concepts/NOAC-AF-Management]], [[concepts/HCM-Atrial-Myopathy]] and [[concepts/Catheter-Ablation-AF]]
+- AF and atrial substrate — [[concepts/NOAC-AF-Management]], [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]] and [[concepts/Catheter-Ablation-AF]]
 - Pregnancy and exercise — [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]], [[concepts/mWHO-Classification]], [[concepts/HCM-Exercise]] and [[concepts/Sports-Cardiology-SDM]]
 - Perioperative management — [[concepts/Perioperative-Cardiovascular-Assessment]]
 - Phenocopies that must be excluded before treating as HCM — [[entities/Anderson-Fabry-Disease]] and [[entities/ATTR-Amyloidosis]]

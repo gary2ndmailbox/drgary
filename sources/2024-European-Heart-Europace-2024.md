@@ -271,7 +271,7 @@ Surgical ablation falls into three categories: **(i) full biatrial Cox maze IV**
 - **Asymptomatic AF rises postablation:** Ratio of asymptomatic-to-symptomatic episodes rose from **1.1 to 3.7** in DISCERN-AF (12% asymptomatic-only). In CIRCA-DOSE, only **45%** of symptom activations were AF/AFl; 1-yr freedom was **52.6%** (any >30 s) vs. **85.3%** (symptomatic only).
 - **Routine clinical follow-up:** Visit within **2–3 months** (12-lead ECG minimum), then **annually** with 12-lead ECG (symptom-driven intermittent monitoring if symptomatic; structured ABC pathway care).
 - **Clinical trial monitoring:** ICM is gold standard (false-positive AHRE rates: 17.3% >6 min vs. 3.3% >6 h). Short 24 h / 48 h Holters achieve only **15.8% / 24.5% sensitivity**; **>=28 cumulative days/year** of serial 7- to 14-day monitors yields **~60% sensitivity** and **~80% AF burden agreement**. Minimum fallback for trials without ICM: **24 h Holter every 3 months** during year 1 plus symptom monitoring (7- or 14-day preferred).
-- **Endpoints:** Continue reporting the legacy **>30 s** threshold (single/multiple procedure, on/off AAD, 1-yr) for comparability, **but strongly advise reporting [[AF-Burden]]**. In CIRCA-DOSE, recurrences **>1 h** or burden **>0.1%** drove healthcare utilization; **>24 h** or burden **>0.1%** impaired AF-specific QoL. In CASTLE-AF, **50% burden drop at 6 mo** (not 30 s dichotomy) predicted mortality/HF hospitalization.
+- **Endpoints:** Continue reporting the legacy **>30 s** threshold (single/multiple procedure, on/off AAD, 1-yr) for comparability, **but strongly advise reporting [[concepts/Subclinical-AF|AF burden]]**. In CIRCA-DOSE, recurrences **>1 h** or burden **>0.1%** drove healthcare utilization; **>24 h** or burden **>0.1%** impaired AF-specific QoL. In CASTLE-AF, **50% burden drop at 6 mo** (not 30 s dichotomy) predicted mortality/HF hospitalization.
 
 ---
 
@@ -336,9 +336,9 @@ Major complications are defined as events resulting in permanent injury or death
 - [[NOAC-AF-Management]]
 - [[NOAC-Perioperative]]
 - [[Antiarrhythmic-Drugs]]
-- [[AF-Burden]]
+- [[concepts/Subclinical-AF|AF burden]]
 - [[AF-CARE]]
-- [[AF-Staging]]
+- [[entities/Atrial-Fibrillation|AF staging]]
 - [[AF-Special-Populations]]
 - [[Atrial-Cardiomyopathy]]
 - [[Electrical-Remodeling]]
@@ -348,7 +348,7 @@ Major complications are defined as events resulting in permanent injury or death
 - [[Cardiac-Tamponade]]
 - [[Late-Gadolinium-Enhancement]]
 - [[OSA-Arrhythmogenic-Substrate]]
-- [[Epicardial-Adipose-Tissue-Arrhythmogenesis]]
+- [[entities/Atrial-Fibrillation|epicardial adipose tissue arrhythmogenesis]]
 - [[Colchicine-in-Cardiovascular-Disease]]
 - [[Renal-Denervation]]
 - [[Sinus-Node-Dysfunction]]

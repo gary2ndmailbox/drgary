@@ -76,7 +76,7 @@ atrial fibrillation, catheter ablation, pulmonary vein isolation, sham procedure
 - [[concepts/Catheter-Ablation-AF]]
 - [[concepts/Catheter-Ablation]]
 - [[concepts/Pulsed-Field-Ablation]]
-- [[concepts/AF-Burden]]
+- [[concepts/Subclinical-AF|AF burden]]
 - [[concepts/AF-CARE]]
 
 ## Key Entities Mentioned

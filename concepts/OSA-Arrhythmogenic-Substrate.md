@@ -125,7 +125,7 @@ The only dataset to test both directions at day resolution comes from continuous
 - Related to [[entities/Atrial-Fibrillation]]
 - Related to [[concepts/Catheter-Ablation-AF]]
 - Related to [[concepts/AF-CARE]]
-- Related to [[concepts/AF-Staging]]
+- Related to [[entities/Atrial-Fibrillation|AF staging]]
 - Related to [[concepts/Sudden-Cardiac-Death]]
 - Related to [[entities/Heart-Failure]]
 - Related to [[concepts/Subclinical-AF]] — device-detected AF is the exposure and the outcome in the ACaSA analysis

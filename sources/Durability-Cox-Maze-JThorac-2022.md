@@ -123,7 +123,7 @@ Cox-Maze IV, surgical ablation, atrial fibrillation, biatrial lesion set, poster
 - Bipolar radiofrequency ablation
 - Cryoablation
 - [[concepts/Catheter-Ablation-AF]]
-- [[concepts/AF-Staging]]
+- [[entities/Atrial-Fibrillation|AF staging]]
 - [[concepts/Antiarrhythmic-Drugs]]
 - [[concepts/Permanent-Pacing-Indications]]
 - [[concepts/Sinus-Node-Dysfunction]]

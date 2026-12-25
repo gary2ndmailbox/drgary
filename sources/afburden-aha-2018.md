@@ -94,7 +94,7 @@ AHA Scientific Statements; atrial fibrillation; lifestyle; risk factors; stroke
 - **Disclosures are substantial and tabulated.** The writing group discloses relationships across multiple device and pharmaceutical manufacturers (including Boston Scientific, Amgen, Janssen, Novartis, Elsevier, UpToDate and others), with research grants from NIH, AHA and PCORI
 
 ## Key Concepts Mentioned
-- [[concepts/AF-Burden]] — the concept this statement defines and argues for
+- [[concepts/Subclinical-AF|AF burden]] — the concept this statement defines and argues for
 - [[concepts/Subclinical-AF]] — device-detected AF/AHRE, the setting where burden is measured continuously; the statement's TRENDS/ASSERT/SOS AF material belongs to both pages
 - [[entities/Atrial-Fibrillation]] — AF pattern (paroxysmal/persistent/permanent) as the proxy for burden
 - [[concepts/CHA2DS2-VA]] — the risk score that guidelines use *instead of* burden when deciding on anticoagulation

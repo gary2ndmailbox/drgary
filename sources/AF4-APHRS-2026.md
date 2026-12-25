@@ -139,7 +139,7 @@ atrial fibrillation; Asia-Pacific; risk factor management; comorbidities; hypert
 
 ## Key Concepts Mentioned
 - [[concepts/AF-CARE]]
-- [[concepts/AF-Burden]]
+- [[concepts/Subclinical-AF|AF burden]]
 - [[concepts/AF-Special-Populations]]
 - [[concepts/AF-Stable-CAD-Antithrombotic]]
 - [[concepts/Amiodarone-Induced-Thyroid-Disorders]]

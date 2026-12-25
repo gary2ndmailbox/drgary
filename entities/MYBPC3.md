@@ -88,7 +88,7 @@ All identified founder MYBPC3 mutations are truncating, lacking the M-motif phos
 - Related to [[entities/RYR2]]
 - Related to [[concepts/HCM-Mechanism]]
 - Related to [[concepts/HCM-Risk-SCD]]
-- Related to [[concepts/HCM-Atrial-Myopathy]]
+- Related to [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]]
 - Related to [[concepts/Catheter-Ablation-AF]]
 - Related to [[concepts/AAV-Gene-Delivery]]
 - Related to [[concepts/Sarcomere-Biology]]

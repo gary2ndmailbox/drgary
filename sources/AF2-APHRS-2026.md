@@ -377,7 +377,7 @@ Despite strong theoretical appeal in Asia due to higher ICH risk, factor XI/XIa 
 - [[concepts/AF-CARE|AF-CARE Framework]]
 - [[concepts/AF-Special-Populations|AF in Special Populations]]
 - [[concepts/AF-Stable-CAD-Antithrombotic|AF and Stable CAD Antithrombotic Therapy]]
-- [[concepts/AF-Burden|AF Burden]]
+- [[concepts/Subclinical-AF|AF Burden]]
 - [[concepts/Subclinical-AF|Subclinical AF]]
 - [[concepts/Poststroke-AF-Monitoring|Post-Stroke AF Monitoring]]
 - [[concepts/Catheter-Ablation-AF|Catheter Ablation for AF]]

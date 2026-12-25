@@ -181,7 +181,7 @@ Atrial fibrillation, catheter ablation, pulsed-field ablation, quality of life, 
 - [[concepts/PFA-Atrial-Arrhythmias]] — major emerging ablation technology
 - [[concepts/AF-CARE]] — broader AF management framework
 - [[concepts/CHA2DS2-VA]] — stroke risk scoring referenced in anticoagulation context
-- [[concepts/AF-Staging]] — classification used to guide ablation decisions
+- [[entities/Atrial-Fibrillation|AF staging]] — classification used to guide ablation decisions
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — primary disease entity

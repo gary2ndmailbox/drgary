@@ -50,7 +50,7 @@ The matrix below synthesizes obesity and weight-management recommendations acros
 - **Coronary artery disease (CAD):** Excess adiposity and cumulative exposure (BMI-years, WC-years) drive CAD via insulin resistance, dyslipidemia, endothelial dysfunction, systemic inflammation, LDL oxidation, and epicardial/pericardial fat paracrine signaling ([[sources/obesity-cv-aha-2021|AHA 2021]]).
 - **Heart failure (HF) and HFpEF:** HF incidence rises 5% in men and 7% in women per 1-unit BMI gain; overweight raises [[entities/HFpEF|HFpEF]] risk by 38% and class 1 obesity by 56%, producing concentric LV remodeling, RV dilation, and pericardial restraint. Natriuretic peptides run systematically lower in obesity, so normal BNP does not exclude HFpEF ([[sources/obesity-cv-aha-2021|AHA 2021]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]], Rec 10.40, Grade B).
 - **Sudden cardiac death (SCD):** Each 5-unit BMI gain raises SCD risk 16% through LVH, QT prolongation, PVCs, autonomic imbalance, fibrosis, and epicardial adipose tissue (EAT) infiltration (TNF-alpha/IL-1beta reducing Ito and prolonging APD/Tpeak-Tend); thoracic impedance impairs defibrillation and habitus hampers CPR ([[sources/obesity-cv-aha-2021|AHA 2021]]; [[sources/epi-adipose-arrhythmia-jacc-2021|JACC 2021 EAT]]).
-- **Atrial fibrillation (AF):** Obesity explains roughly one-fifth of AF cases (+29% per 5-unit BMI; progression to permanent AF +54% class 1, +87% class 2). [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis|EAT arrhythmogenesis]] operates via structural infiltration, electrotonic Cx43 coupling (hypothetical), and profibrotic paracrine signaling. Sustained >=10% weight loss yields ~6-fold higher 5-year freedom from AF ([[sources/obesity-cv-aha-2021|AHA 2021]]; [[sources/epi-adipose-arrhythmia-jacc-2021|JACC 2021 EAT]]).
+- **Atrial fibrillation (AF):** Obesity explains roughly one-fifth of AF cases (+29% per 5-unit BMI; progression to permanent AF +54% class 1, +87% class 2). [[entities/Atrial-Fibrillation|EAT arrhythmogenesis]] operates via structural infiltration, electrotonic Cx43 coupling (hypothetical), and profibrotic paracrine signaling. Sustained >=10% weight loss yields ~6-fold higher 5-year freedom from AF ([[sources/obesity-cv-aha-2021|AHA 2021]]; [[sources/epi-adipose-arrhythmia-jacc-2021|JACC 2021 EAT]]).
 
 ### Asian BMI Thresholds and PREVENT Calibration
 
@@ -144,7 +144,7 @@ At 2025 US prices, GLP-1-based therapy is **Cost-Effective** in Stage 4 obesity 
 - [[concepts/Obesity-Paradox|Obesity Paradox]]
 - [[concepts/ASCVD-Risk-Assessment|ASCVD Risk Assessment]]
 - [[concepts/Chronic-Kidney-Disease|Chronic Kidney Disease]]
-- [[concepts/Epicardial-Adipose-Tissue-Arrhythmogenesis|Epicardial Adipose Tissue Arrhythmogenesis]]
+- [[entities/Atrial-Fibrillation|Epicardial Adipose Tissue Arrhythmogenesis]]
 - [[concepts/Sudden-Cardiac-Death|Sudden Cardiac Death]]
 - [[concepts/Dyslipidemia|Dyslipidemia]]
 - [[entities/HFpEF|HFpEF]]

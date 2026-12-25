@@ -96,7 +96,7 @@ AHA Scientific Statements, ambulatory monitoring, atrial fibrillation, cardiac a
 ## Key Concepts Mentioned
 - [[concepts/Subclinical-AF]] — the primary subject of this source
 - [[concepts/CHA2DS2-VA]] — stroke risk stratification tool applied to SCAF management
-- [[concepts/AF-Staging]] — SCAF as pre-clinical AF stage
+- [[entities/Atrial-Fibrillation|AF staging]] — SCAF as pre-clinical AF stage
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — clinical AF as the comparator and downstream outcome

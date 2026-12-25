@@ -2,24 +2,46 @@
 dg-publish: true
 title: "AF-CARE Framework"
 tags: [atrial-fibrillation, guidelines, management-framework]
-last_updated: 2026-12-20
+last_updated: 2026-12-25
 aliases: ["ESC AF-CARE", "AF Management Pillars"]
-summary: "AF-CARE is the structured management framework introduced in the 2024 ESC Guidelines for atrial fibrillation, replacing the 2020 ABC (Anticoagulation, Better symptom management, Cardiovascular risk factor..."
+summary: "AF-CARE is the four-pillar atrial fibrillation management framework in the 2024 ESC guidelines, emphasizing comorbidity and risk-factor modification alongside stroke prevention, symptom control, and dynamic reassessment."
 ---
 
 # AF-CARE Framework
 
-## Definition
-AF-CARE is the structured management framework introduced in the 2024 ESC Guidelines for atrial fibrillation, replacing the 2020 ABC (Anticoagulation, Better symptom management, Cardiovascular risk factor management) pathway. It consists of four sequential but interconnected pillars applied to all patients with AF: **[C]** Comorbidity and risk factor management, **[A]** Avoid stroke and thromboembolism, **[R]** Reduce symptoms by rate and rhythm control, and **[E]** Evaluation and dynamic reassessment. By contrast, [[sources/AF1-APHRS-2026|APHRS 2026 Part I]] (rating: very high) retains the three-pillar **ABC** pathway (Class I/A, backed by the Asian cluster RCTs mAFA-II and MIRACLE-AF; pooled aHR 0.72, 95% CI 0.56–0.93) while [[sources/AF4-APHRS-2026|APHRS 2026 Part IV]] (rating: very high) explicitly cross-maps ABC's "C" domain to AF-CARE and ACC/AHA's HEAD-2-TOES / SOS framework.
+## Introduction
 
-## Key Concepts
+AF-CARE is the four-pillar atrial fibrillation (AF) management framework introduced in the 2024 ESC guidelines, replacing the 2020 ABC pathway. It places comorbidity and risk-factor management (**[C]**) first before stroke prevention (**[A]**), symptom control (**[R]**), and dynamic evaluation (**[E]**). By contrast, [[sources/AF1-APHRS-2026|APHRS 2026 Part I]] retains the three-pillar **ABC** pathway, while [[sources/AF4-APHRS-2026|APHRS 2026 Part IV]] cross-maps its "C" domain to AF-CARE and ACC/AHA's HEAD2-TOES framework.
 
-### [C] Comorbidity and Risk Factor Management
-- Placed as the **first and most critical pillar**, applicable to all AF patients before considering anticoagulation or rate/rhythm control ([[sources/AF-ESC-2024]], rating: very high)
-- Key targets: hypertension (BP-lowering Class I/B), heart failure (SGLT2 inhibitors Class I/A regardless of EF), diabetes (effective glycaemic control Class I/C), obesity (≥10% weight loss Class I/B), obstructive sleep apnoea (IIb/B), physical inactivity (tailored exercise Class I/B), alcohol excess (≤3 drinks/week Class I/B) ([[sources/AF-ESC-2024]])
-- The rationale is that untreated comorbidities drive AF recurrence, reduce efficacy of rate/rhythm control, and worsen outcomes ([[sources/AF-ESC-2024]])
-- SGLT2 inhibitors are the first Class I/A recommendation for AF patients with HF of any ejection fraction; reduce HF hospitalisation and CV death ([[sources/AF-ESC-2024]])
-- **Quantitative RCT validation of the [C] pillar (2026 EHRA meta-analysis):** Structured across the bedside **HEAD2-TOES** framework (heart failure, exercise, arterial hypertension, type 2 diabetes, tobacco, obesity, ethanol, sleep apnea), a 2026 EHRA Scientific Initiatives Committee random-effects meta-analysis of 61 RCTs (153,210 unique participants; 53 trials and 54 comparisons pooled) established that lifestyle and risk-factor management (LRFM) reduces both new-onset AF and recurrent AF, with the largest and most consistent incremental gain when paired with catheter ablation ([[sources/AF-Lifestyle-EHRA-Europace-2026]], rating: high):
+## Guideline Recommendations Summary
+
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Integrated Care Framework | Organize AF care around structured, multidisciplinary pillars addressing comorbidities, stroke, and symptoms | • [[sources/AF-ESC-2024\|ESC 2024]]: four-pillar AF-CARE pathway; multidisciplinary care (IIa/B)<br>• [[sources/AF1-APHRS-2026\|APHRS 2026 Part I]]: retains three-pillar ABC pathway (I/A); telemedicine hub-and-spoke (IIa/B)<br>• [[sources/AF4-APHRS-2026\|APHRS 2026 Part IV]]: cross-maps ABC "C" to AF-CARE and HEAD2-TOES; risk-factor clinic (IIa/B) | I/A to IIa/B |
+| Hypertension | Lower blood pressure to prevent incident AF, reduce recurrence, and improve cardiovascular outcomes | • [[sources/AF-ESC-2024\|ESC 2024]]: BP-lowering therapy (I/B), target 120–129/70–79 mmHg<br>• [[sources/AF4-APHRS-2026\|APHRS 2026 Part IV]]: I/A (incidence) and I/B (established AF); relax to <140 mmHg if frail or age ≥85 y | I/A to I/B |
+| Heart Failure & SGLT2i | Optimize guideline-directed medical therapy and prescribe SGLT2 inhibitors regardless of ejection fraction | • [[sources/AF-ESC-2024\|ESC 2024]]: SGLT2i Class I/A for AF with HF of any LVEF<br>• [[sources/AF4-APHRS-2026\|APHRS 2026 Part IV]]: I/A for HFrEF 4-pillar GDMT and HFmrEF/HFpEF SGLT2i; IIa/B for SGLT2i in T2D AF or ablation | I/A |
+| Weight Loss & Obesity | Target ≥10% body weight loss in overweight or obese AF patients within a comprehensive program | • [[sources/AF-ESC-2024\|ESC 2024]]: ≥10% weight loss (I/B); bariatric surgery (IIb/C) if BMI ≥40 (or ≥35 with complications)<br>• [[sources/AF4-APHRS-2026\|APHRS 2026 Part IV]]: >10% weight loss (I/A); bariatric surgery and GLP-1 RAs (IIb/B), noting lower Asian BMI thresholds | I/A to I/B |
+| Exercise, Alcohol & Tobacco | Prescribe regular aerobic exercise, restrict or eliminate alcohol, and deliver active smoking cessation | • [[sources/AF-ESC-2024\|ESC 2024]]: tailored exercise (I/B); alcohol ≤3 drinks/wk or ≤30 g/wk (I/B)<br>• [[sources/AF4-APHRS-2026\|APHRS 2026 Part IV]]: aerobic exercise up to 210 min/wk (I/A); alcohol abstinence or ≤30 g/wk (I/B); tobacco cessation with pharmacotherapy (I/B) | I/A to I/B |
+| Diabetes & Nutrition | Achieve effective glycemic control as part of comprehensive AF risk-factor modification | • [[sources/AF-ESC-2024\|ESC 2024]]: glycemic control (I/C); metformin or SGLT2i for prevention (IIa/B)<br>• [[sources/AF4-APHRS-2026\|APHRS 2026 Part IV]]: glycemic control (I/C); SGLT2i (IIa/B); semaglutide (IIb/B); Mediterranean diet in Chinese cohort (IIa/B) | I/C to IIa/B |
+| Sleep-Disordered Breathing | Consider screening and management of obstructive sleep apnea, particularly around rhythm control | • [[sources/AF-ESC-2024\|ESC 2024]]: OSA management (IIb/B); symptom-only questionnaires not recommended (III/B)<br>• [[sources/AF4-APHRS-2026\|APHRS 2026 Part IV]]: screen for SDB (IIb/B); notes neutral CPAP trial outcomes | IIb/B |
+| Dynamic Evaluation & PROMs | Reassess comorbidities, stroke risk, labs, imaging, and patient-reported outcomes longitudinally | • [[sources/AF-ESC-2024\|ESC 2024]]: reassess at 6 mo then ≥annually; TTE (I/C); AFEQT/AFSS PROMs endorsed; OAC persists regardless of rhythm (I)<br>• [[sources/AF4-APHRS-2026\|APHRS 2026 Part IV]]: regular medication review (IIa/C); PHQ-2/GAD-2 screening and CBT or yoga (IIa/B) | I/B to IIa/B |
+| Equity & Shared Decision-Making | Guarantee equitable access to AF diagnosis, OAC, and integrated care with patient education | • [[sources/AF-ESC-2024\|ESC 2024]]: equality of care, patient/caregiver/clinician education (I/C)<br>• [[sources/AF1-APHRS-2026\|APHRS 2026 Part I]]: rural/urban equity (I/C), equal OAC (I/A), rural ABC (I/B)<br>• [[sources/AF4-APHRS-2026\|APHRS 2026 Part IV]]: uninterrupted OAC access (I/C) | I/A to I/C |
+
+## Detailed Discussion
+
+### Integrated Care Frameworks: AF-CARE, ABC, and HEAD2-TOES
+
+Major societies endorse structured integrated care pathways because fragmented AF management drives under-anticoagulation, preventable hospitalizations, and recurrent arrhythmia. [[sources/AF-ESC-2024|ESC 2024]] reorganized its 2020 ABC pathway into four sequential, interconnected pillars (**[C]** Comorbidity and risk-factor management, **[A]** Avoid stroke, **[R]** Reduce symptoms, **[E]** Evaluation and dynamic reassessment) to signal that untreated comorbidities undermine every downstream intervention.
+
+- **mAFA-II and MIRACLE-AF (ABC validation):** In Asian cluster RCTs, mobile-app and village-doctor telehealth ABC delivery improved OAC uptake and lowered composite cardiovascular outcomes, with pooled individual patient data showing aHR 0.72 (95% CI 0.56–0.93) ([[sources/AF1-APHRS-2026|APHRS 2026 Part I]], rating: very high).
+- **AFFIRMO and RACE 4 (mature-system caveats):** Nurse-led care in RACE 4 and geriatric ABC care in AFFIRMO were neutral overall against usual care with high baseline guideline adherence, highlighting that incremental gains depend on baseline care gaps and center experience ([[sources/AF-ESC-2024|ESC 2024]]; [[sources/AF1-APHRS-2026|APHRS 2026 Part I]]).
+- **Cross-pillar workflow:** Four patient-specific pathways operationalize AF-CARE across first-diagnosed, paroxysmal, persistent, and permanent AF, anchored by shared decision-making ([[sources/AF-ESC-2024|ESC 2024]]).
+
+### [C] Comorbidity and Risk Factor Modification
+
+Guideline panels place comorbidity modification as a foundational Class I pillar because untreated hypertension, heart failure, obesity, diabetes, alcohol excess, and inactivity drive AF progression, blunt rhythm-control efficacy, and worsen cardiovascular mortality ([[sources/AF-ESC-2024|ESC 2024]], rating: very high). SGLT2 inhibitors represent the first Class I/A recommendation for AF patients with heart failure regardless of ejection fraction, lowering HF hospitalization and cardiovascular death.
+
+Structured across the bedside **HEAD2-TOES** domains (heart failure, exercise, arterial hypertension, type 2 diabetes, tobacco, obesity, ethanol, sleep apnea), a 2026 EHRA Scientific Initiatives Committee random-effects meta-analysis of 61 RCTs (153,210 unique participants; 53 trials and 54 comparisons pooled) confirmed that lifestyle and risk-factor management (LRFM) reduces both new-onset and recurrent AF, with the largest consistent incremental benefit paired with catheter ablation ([[sources/AF-Lifestyle-EHRA-Europace-2026|EHRA 2026 LRFM]], rating: high):
 
 | Prevention Stratum | Pooled RCTs (k) | Pooled HR (95% CI) | P Value / I² | Key Drivers and Modality Comparison |
 |---|---|---|---|---|
@@ -27,8 +49,13 @@ AF-CARE is the structured management framework introduced in the 2024 ESC Guidel
 | Secondary prevention without ablation | 15 of 19 | **0.84 (0.73–0.96)** | P = 0.013; I² = 59.7% | • Lifestyle/comprehensive programs (HR 0.61, 0.41–0.91; k = 5) outperformed pharmacotherapy/devices (HR 0.92, 0.85–1.00; k = 10; P = 0.006)<br>• Significant benefit in diabetes pharmacotherapy (HR 0.80; 4 RCTs), exercise (ACTIVE-AF HR 0.50), and alcohol abstinence (Alcohol-AF HR 0.55)<br>• Upstream RAAS alone null (HR 0.99; 3 RCTs) |
 | Secondary prevention with catheter ablation | 17 of 18 (18 comparisons) | **0.66 (0.59–0.75)** | P < 0.001; I² = 0.0% | • 34% additional reduction beyond ablation alone across RF, cryoballoon, and PFA<br>• Driven by comprehensive LRFM (HR 0.65, 0.51–0.84; 6 comparisons) and hypertension management (HR 0.66, 0.52–0.83; 7 RCTs)<br>• Lifestyle/comprehensive (HR 0.66) and pharmacological/device/procedural (HR 0.66) equally effective (P = 0.91)<br>• Persisted after excluding renal denervation and moxonidine (HR 0.69, 0.59–0.80) |
 
-- **Peri-procedural integration and real-world delivery gap:** Adding LRFM to catheter ablation reduced recurrence in 17 of 18 trial comparisons, supporting systematic incorporation of the [C] pillar into peri-ablation pathways rather than treating it as an optional adjunct ([[sources/AF-Lifestyle-EHRA-Europace-2026]]). Weight-targeting interventions reduced BMI homogeneously (EMD −0.76 kg/m², 95% CI −1.30 to −0.22; I² = 0%) and body weight by 4.26 kg across 9 RCTs (95% CI −8.14 to −0.39; I² = 92%). In real-world EHRA surveys, however, only 42% of physicians report access to a comorbidity and lifestyle program, 39.9% judge their healthcare system poorly structured to deliver LRFM, and only 4% of patients in the PULSE survey reported shared decision-making involvement ([[sources/AF-Lifestyle-EHRA-Europace-2026]]).
-- **APHRS 2026 Part IV lifestyle/comorbidity alignment and Asia-Pacific differences:** [[sources/AF4-APHRS-2026|APHRS 2026 Part IV]] mirrors the [C] pillar with Class I/A recommendations for hypertension optimization, >10% weight loss in overweight/obese patients, and aerobic exercise up to 210 min/week, alongside Class I/B for alcohol abstinence (fallback ≤30 g/week) and tobacco cessation with pharmacotherapy, while highlighting regional considerations distinct from European guidance:
+- **Peri-procedural integration:** Adding LRFM to catheter ablation reduced recurrence across 17 of 18 trial comparisons, supporting systematic incorporation into peri-ablation care pathways rather than optional counseling ([[sources/AF-Lifestyle-EHRA-Europace-2026|EHRA 2026 LRFM]]).
+- **Anthropometric reductions:** Weight-targeting interventions homogeneously lowered BMI (EMD −0.76 kg/m², 95% CI −1.30 to −0.22; I² = 0%) and reduced body weight by 4.26 kg across 9 RCTs (95% CI −8.14 to −0.39; I² = 92%).
+- **Implementation gap:** In EHRA clinician surveys, only 42% report access to a comorbidity and lifestyle program, 39.9% rate their system poorly structured for LRFM, and only 4% of patients in the PULSE survey reported shared decision-making involvement ([[sources/AF-Lifestyle-EHRA-Europace-2026|EHRA 2026 LRFM]]).
+
+### APHRS 2026 Part IV Regional Alignment
+
+APHRS adapts the [C] pillar to Asia-Pacific epidemiology, where cardiometabolic risk accrues at lower BMI thresholds, polypharmacy is prevalent, and healthcare infrastructure varies sharply across urban and rural regions ([[sources/AF4-APHRS-2026|APHRS 2026 Part IV]], rating: very high).
 
 | Domain | [[sources/AF4-APHRS-2026\|APHRS 2026 Part IV]] (Class/LOE) | Key Asia-Pacific / Guideline Distinction |
 |---|---|---|
@@ -39,45 +66,50 @@ AF-CARE is the structured management framework introduced in the 2024 ESC Guidel
 | Sleep-disordered breathing | Screen for SDB (IIb/B) | Notes CPAP trials have not clearly reduced AF recurrence, symptoms, or prognosis |
 | Polypharmacy & equity | • Regular medication review (IIa/C)<br>• Uninterrupted OAC access (I/C)<br>• Telemedicine hub-and-spoke (IIa/B, [[sources/AF1-APHRS-2026\|APHRS 2026 Part I]]) | • 30%–50% of older Asian AF patients take ≥5 drugs<br>• Rural China ABC adherence is 5%–10%<br>• KERALA-AF mortality is 16.5% vs. 2.7% in APHRS-AF |
 
-### [A] Avoid Stroke and Thromboembolism
-- Uses the **CHA2DS2-VA score** (sex category removed from CHA2DS2-VASc): OAC recommended if score ≥2; should be considered if score = 1 ([[sources/AF-ESC-2024]])
-- DOACs preferred over VKAs (Class I/A) except in mechanical heart valves or moderate-to-severe mitral stenosis ([[sources/AF-ESC-2024]])
-- Temporal AF pattern (paroxysmal vs. persistent vs. permanent) is **irrelevant** to OAC decision-making ([[sources/AF-ESC-2024]])
-- Antiplatelet therapy alone is not an alternative to OAC and should not be combined with OAC to prevent stroke (Class III/B) ([[sources/AF-ESC-2024]])
-- Modifiable bleeding risk factors should be addressed; bleeding risk scores should not be used to withhold OAC (Class III/B) ([[sources/AF-ESC-2024]])
-- Surgical LAA closure during cardiac surgery recommended as adjunct to OAC (Class I/B — LAAOS III trial) ([[sources/AF-ESC-2024]])
+### [E] Evaluation, Dynamic Reassessment, and PROMs
 
-### [R] Reduce Symptoms by Rate and Rhythm Control
-- **Rate control:** Lenient target HR <110 bpm; beta-blockers, digoxin, diltiazem/verapamil (LVEF >40%); beta-blockers or digoxin only if LVEF ≤40% ([[sources/AF-ESC-2024]])
-- **Rhythm control:** Should be explicitly discussed with all suitable AF patients; primary indication is symptom reduction; selected patients (HFrEF, early AF, elevated thromboembolic risk) may also benefit prognostically ([[sources/AF-ESC-2024]])
-- **Catheter ablation:** Class I/A as first-line for paroxysmal AF (major upgrade from 2020); Class I/B for persistent AF with failed AAD ([[sources/AF-ESC-2024]])
-- Early rhythm control (within 12 months of diagnosis) should be considered in patients at thromboembolic risk (Class IIa/B — EAST-AFNET 4 trial) ([[sources/AF-ESC-2024]])
-- Four patient-specific [R] pathways exist for: first-diagnosed, paroxysmal, persistent, and permanent AF ([[sources/AF-ESC-2024]])
+Guidelines mandate scheduled reassessment because stroke risk, bleeding risk, renal function, comorbidities, and symptoms evolve continuously over time ([[sources/AF-ESC-2024|ESC 2024]], rating: very high).
 
-### [E] Evaluation and Dynamic Reassessment
-- Re-evaluate 6 months after initial presentation, then at least annually or per clinical need ([[sources/AF-ESC-2024]])
-- Assessment includes: ECG, blood tests (renal/liver/thyroid/HbA1c), symptom evaluation, thromboembolism risk, cardiac imaging as needed ([[sources/AF-ESC-2024]])
-- OAC continuation is decided by stroke risk irrespective of whether patient is in AF or sinus rhythm — even after successful ablation (Class I) ([[sources/AF-ESC-2024]])
-- TTE valuable across all AF-CARE domains; evaluate LV function, valvular disease, LA size, for management decisions ([[sources/AF-ESC-2024]])
-- Patient-reported outcome measures (PROMs: AFEQT, AFSS) should be used to guide treatment decisions ([[sources/AF-ESC-2024]])
+- **Timing and core work-up:** Re-evaluate 6 months after initial presentation, then at least annually or as clinically indicated, including ECG, blood tests (renal, liver, thyroid, HbA1c), symptom status, and updated thromboembolic and bleeding risk.
+- **Imaging across pillars:** Transthoracic echocardiography (Class I/C) informs all AF-CARE domains by defining LV function, valvular disease, and left atrial size.
+- **Rhythm-independent OAC rule:** Continuation of oral anticoagulation is governed by thromboembolic risk regardless of whether the patient is in AF or sinus rhythm, including after successful catheter ablation (Class I).
+- **Patient-reported outcome measures (PROMs):** Validated instruments such as AFEQT and AFSS are endorsed to quantify symptom burden and guide shared treatment decisions, though they remain clinically underutilized ([[sources/AF-ESC-2024|ESC 2024]]).
 
-## Contradictions / Open Questions
-- Optimal timing and components of dynamic reassessment are not standardized; RACE 4 trial failed to show superiority of nurse-led over usual care for integrated AF management ([[sources/AF-ESC-2024]])
-- Whether anticoagulation can be safely stopped after successful catheter ablation is unresolved; current evidence does not support discontinuation based on rhythm outcome alone ([[sources/AF-ESC-2024]])
-- The definition of 30 seconds for clinical AF on ambulatory monitoring lacks validation against clinical outcomes ([[sources/AF-ESC-2024]])
-- **Arrhythmic efficacy versus unproven hard cardiovascular outcomes and single-domain gaps in [C]:** In the 2026 EHRA RCT meta-analysis, pooled secondary-prevention data showed no statistically significant reduction in stroke/TIA (HR 0.92, 95% CI 0.70–1.22; 4 RCTs) or AF-related hospitalization (RR 0.79, 95% CI 0.52–1.20; 5 comparisons), CPAP RCTs remained neutral across all strata (HR 1.00–1.46) despite Class IIb guideline endorsement, zero smoking-cessation RCTs met inclusion criteria, and non-ablation secondary trials showed funnel-plot asymmetry (Egger's P = 0.025) ([[sources/AF-Lifestyle-EHRA-Europace-2026]], rating: high)
-- **Framework naming, risk scores, and AHRE cutoffs (APHRS 2026 vs. ESC 2024):** APHRS retains the ABC acronym ([[sources/AF1-APHRS-2026|APHRS 2026 Part I]]) rather than AF-CARE, applies **CHA2DS2-VA** for targeted screening (≥65 y with risk factors/OSA, Class I/A) but retains **CHA2DS2-VASc** in several Part IV recommendations (e.g., device-detected AF ≥4 or vascular disease, Class IIa/B), and explicitly recommends against OAC for AHRE <5 min (Class III/B-NR), whereas [[sources/AF-ESC-2024|ESC 2024 AF]] omits duration cutoffs ([[sources/AF4-APHRS-2026|APHRS 2026 Part IV]]).
-- **VKA-to-DOAC switching in frail older adults:** FRAIL-AF and an Asian nationwide cohort found increased bleeding (and thromboembolism/mortality in the Asian cohort) when switching frail patients stably maintained on VKA to DOACs, contrasting with reduced major bleeding and thromboembolism in COMBINE-AF ([[sources/AF4-APHRS-2026|APHRS 2026 Part IV]]).
+### Cross-Pillar Pointers: [A] Avoid Stroke and [R] Rate/Rhythm Control
 
-## Connections
-- Related to [[entities/Atrial-Fibrillation]]
-- Related to [[concepts/CHA2DS2-VA]]
-- Related to [[concepts/Catheter-Ablation-AF]]
-- Related to [[entities/Atrial-Flutter]]
-- Related to [[concepts/NOAC-AF-Management]] — practical NOAC use within the [A] Avoid Stroke pillar
-- Related to [[concepts/NOAC-Perioperative]] — procedural management of anticoagulated AF patients
+To avoid duplicating dedicated spoke pages, detailed anticoagulation and rhythm-control protocols are maintained separately while remaining integral to AF-CARE delivery.
 
-## Sources
+- **[A] Avoid Stroke and Thromboembolism:** Risk stratification using [[concepts/CHA2DS2-VA]] (versus CHA2DS2-VASc), DOAC selection and dosing, bleeding-risk modification, antiplatelet avoidance, and surgical LAA closure (LAAOS III) are detailed in [[entities/Atrial-Fibrillation]] and [[concepts/NOAC-AF-Management]].
+- **[R] Reduce Symptoms by Rate and Rhythm Control:** Rate targets (<110 bpm lenient), drug selection by LVEF, early rhythm control (EAST-AFNET 4), and first-line paroxysmal/persistent ablation recommendations are detailed in [[entities/Atrial-Fibrillation]] and [[concepts/Catheter-Ablation-AF]].
+
+## Other Subtopics & Evidences
+
+- **Structured outpatient clinics:** Dedicated multidisciplinary AF risk-factor clinics are supported by nurse-led clinic trials (ALL-IN mortality reduction, POP-AF fewer post-ablation hospitalizations), whereas RACE 4 succeeded mainly in experienced centers ([[sources/AF4-APHRS-2026|APHRS 2026 Part IV]]).
+- **Structured NOAC follow-up:** Practical adherence, renal monitoring, drug-interaction checks, and peri-procedural planning align with the [E] pillar; see [[concepts/NOAC-Perioperative]] and [[sources/noac-ehra-2018|EHRA 2018 NOAC Guide]] for operational guidance.
+- **Regional equity disparities:** In Asia-Pacific registries, rural ABC adherence drops to 5%–10% and India's KERALA-AF mortality reaches 16.5% versus 2.7% in APHRS-AF, underscoring the need for telemedicine-enabled hub-and-spoke care ([[sources/AF1-APHRS-2026|APHRS 2026 Part I]]).
+- **Analogous atrial flutter care:** [[entities/Atrial-Flutter]] shares the same comorbidity and anticoagulation principles within AF-CARE alongside monitoring for incident AF.
+
+## Knowledge Gaps
+
+- **Unstandardized reassessment cadence:** Optimal timing, visit intervals, and mandatory components of dynamic reassessment lack prospective standardization, and nurse-led care failed to beat usual care overall in RACE 4 ([[sources/AF-ESC-2024|ESC 2024]]).
+- **Post-ablation OAC discontinuation:** Whether oral anticoagulation can be safely withdrawn solely on rhythm-control success remains unresolved across major guidelines ([[sources/AF-ESC-2024|ESC 2024]]).
+- **Unvalidated 30-second AF cutoff:** The 30-second ambulatory ECG definition for clinical AF lacks direct validation against hard clinical outcomes ([[sources/AF-ESC-2024|ESC 2024]]).
+- **Hard-outcome and single-domain [C] gaps:** In the 2026 EHRA meta-analysis, secondary-prevention LRFM did not significantly reduce stroke/TIA (HR 0.92, 95% CI 0.70–1.22; 4 RCTs) or AF hospitalization (RR 0.79, 95% CI 0.52–1.20; 5 comparisons); CPAP RCTs were neutral across all strata (HR 1.00–1.46) despite Class IIb endorsement; zero smoking-cessation RCTs met inclusion; and non-ablation secondary trials showed funnel-plot asymmetry (Egger's P = 0.025) ([[sources/AF-Lifestyle-EHRA-Europace-2026|EHRA 2026 LRFM]]).
+- **Framework, score, and AHRE discordance:** [[sources/AF1-APHRS-2026|APHRS 2026 Part I]] retains the ABC acronym and applies CHA2DS2-VA to screening (≥65 y with risk factors/OSA, Class I/A), whereas [[sources/AF4-APHRS-2026|APHRS 2026 Part IV]] retains CHA2DS2-VASc in several recommendations (e.g., device-detected AF ≥4 or vascular disease, Class IIa/B) and prohibits OAC for AHRE <5 min (Class III/B-NR), unlike [[sources/AF-ESC-2024|ESC 2024]]'s cutoff-free wording.
+- **VKA-to-DOAC switching in frail older adults:** FRAIL-AF and an Asian nationwide cohort observed increased bleeding (and thromboembolism/mortality in the Asian cohort) after switching frail patients stable on VKA to DOACs, contrasting with lower major bleeding and thromboembolism in COMBINE-AF ([[sources/AF4-APHRS-2026|APHRS 2026 Part IV]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[entities/Atrial-Fibrillation]]
+- [[concepts/CHA2DS2-VA]]
+- [[concepts/Catheter-Ablation-AF]]
+- [[entities/Atrial-Flutter]]
+- [[concepts/NOAC-AF-Management]]
+- [[concepts/NOAC-Perioperative]]
+- [[concepts/Subclinical-AF]]
+
+### Sources
 - [[sources/AF1-APHRS-2026]]
 - [[sources/AF4-APHRS-2026]]
 - [[sources/AF-ESC-2024]]

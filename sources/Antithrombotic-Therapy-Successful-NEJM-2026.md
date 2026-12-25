@@ -88,7 +88,7 @@ atrial fibrillation, catheter ablation, oral anticoagulation, rivaroxaban, aspir
 - [[concepts/NOAC-AF-Management]]
 - [[concepts/CHA2DS2-VA]]
 - [[concepts/Subclinical-AF]]
-- [[concepts/AF-Burden]]
+- [[concepts/Subclinical-AF|AF burden]]
 - [[concepts/AF-CARE]]
 
 ## Key Entities Mentioned

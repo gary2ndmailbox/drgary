@@ -75,7 +75,7 @@ atrial cardiopathy, cryptogenic stroke, ESUS, apixaban, aspirin, NT-proBNP, P-wa
 - [[concepts/Subclinical-AF]]
 - [[concepts/NOAC-AF-Management]]
 - [[concepts/CHA2DS2-VA]]
-- [[concepts/AF-Burden]]
+- [[concepts/Subclinical-AF|AF burden]]
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]]

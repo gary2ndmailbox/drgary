@@ -117,7 +117,7 @@ Atrial fibrillation; AF staging; CHA₂DS₂-VASc; catheter ablation; pulmonary 
 - No dedicated consideration of SGLT2 inhibitors for HF in AF (addressed more strongly in ESC 2024)
 
 ## Key Concepts Mentioned
-- [[concepts/AF-Staging]] — new 4-stage classification framework
+- [[entities/Atrial-Fibrillation|AF staging]] — new 4-stage classification framework
 - [[concepts/CHA2DS2-VA]] — ESC version; AHA retains CHA₂DS₂-VASc with sex
 - [[concepts/Catheter-Ablation-AF]] — updated Class I recommendations
 - [[concepts/AF-CARE]] — ESC framework; AHA uses LRFM + separate pillars

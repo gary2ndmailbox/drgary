@@ -164,8 +164,8 @@ APHRS 2026 reaffirms the **ABC (Atrial fibrillation Better Care)** pathway (orig
 
 ## Key Concepts Mentioned
 - [[concepts/AF-CARE]]
-- [[concepts/AF-Burden]]
-- [[concepts/AF-Staging]]
+- [[concepts/Subclinical-AF|AF burden]]
+- [[entities/Atrial-Fibrillation|AF staging]]
 - [[concepts/AF-Special-Populations]]
 - [[concepts/CHA2DS2-VA]]
 - [[concepts/NOAC-AF-Management]]

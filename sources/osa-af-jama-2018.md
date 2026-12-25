@@ -103,7 +103,7 @@ Obstructive sleep apnea, atrial fibrillation, CPAP, arrhythmogenic substrate, at
 - [[concepts/OSA-Arrhythmogenic-Substrate]] — central concept of the paper; dual mechanism (acute + chronic) creating dynamic AF substrate
 - [[concepts/Catheter-Ablation-AF]] — OSA reduces PVI success; CPAP partially restores it
 - [[concepts/AF-CARE]] — sleep apnoea treatment is a component of comorbidity management
-- [[concepts/AF-Staging]] — OSA modulates AF progression
+- [[entities/Atrial-Fibrillation|AF staging]] — OSA modulates AF progression
 
 ## Key Entities Mentioned
 - [[entities/Obstructive-Sleep-Apnea]] — primary entity; OSA pathophysiology, diagnosis, and treatment

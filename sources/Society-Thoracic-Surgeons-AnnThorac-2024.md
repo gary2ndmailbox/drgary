@@ -135,7 +135,7 @@ Atrial fibrillation; surgical ablation; Cox-Maze III; Cox-Maze IV; pulmonary vei
 - [[concepts/Antiarrhythmic-Drugs|Antiarrhythmic Drugs]]
 - [[concepts/NOAC-AF-Management|NOAC Management in Atrial Fibrillation]]
 - [[concepts/CHA2DS2-VA|CHA2DS2-VA / CHA2DS2-VASc Risk Stratification]]
-- [[concepts/AF-Burden|AF Burden]]
+- [[concepts/Subclinical-AF|AF Burden]]
 - [[concepts/Valvular-Heart-Disease|Valvular Heart Disease]]
 - [[concepts/Mitral-Regurgitation|Mitral Regurgitation]]
 - [[concepts/Primary-Mitral-Regurgitation|Primary Mitral Regurgitation]]
@@ -147,7 +147,7 @@ Atrial fibrillation; surgical ablation; Cox-Maze III; Cox-Maze IV; pulmonary vei
 - [[concepts/Sinus-Node-Dysfunction|Sinus Node Dysfunction]]
 - [[concepts/Atrial-Cardiomyopathy|Atrial Cardiomyopathy]]
 - [[concepts/Electrical-Remodeling|Electrical Remodeling]]
-- [[concepts/AF-Staging|AF Staging]]
+- [[entities/Atrial-Fibrillation|AF Staging]]
 - [[concepts/AF-CARE|AF-CARE]]
 
 ## Key Entities Mentioned

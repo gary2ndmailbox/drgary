@@ -68,7 +68,7 @@ atrial fibrillation, pulmonary vein isolation, cryoablation, sham procedure, dou
 ## Key Concepts Mentioned
 - [[concepts/Catheter-Ablation-AF]]
 - [[concepts/Catheter-Ablation]]
-- [[concepts/AF-Burden]]
+- [[concepts/Subclinical-AF|AF burden]]
 - [[concepts/AF-CARE]]
 - [[concepts/NOAC-AF-Management]]
 

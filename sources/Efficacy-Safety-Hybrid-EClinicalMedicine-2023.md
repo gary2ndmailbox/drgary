@@ -116,7 +116,7 @@ Notes: One HA patient had 2 events (MI and non-disabling stroke); one CA patient
 ## Key Concepts Mentioned
 - [[concepts/Catheter-Ablation-AF]] (comparator endocardial CA and stage 2 touch-up ablation)
 - [[concepts/Catheter-Ablation]] (broader ablation context and repeat CA strategy)
-- [[concepts/AF-Staging]] (persistent AF with dilated LA and long-standing persistent AF)
+- [[entities/Atrial-Fibrillation|AF staging]] (persistent AF with dilated LA and long-standing persistent AF)
 - [[concepts/Antiarrhythmic-Drugs]] (class I/III AAD failure and off-AAD endpoints)
 - [[concepts/Atrial-Cardiomyopathy]] (epicardial-endocardial dissociation and advanced LA dilation)
 - [[concepts/Cardiac-Tamponade]] (0 HA vs 1 CA event)

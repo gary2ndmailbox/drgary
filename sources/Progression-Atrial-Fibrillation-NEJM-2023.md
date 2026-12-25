@@ -84,8 +84,8 @@ paroxysmal atrial fibrillation, persistent atrial fibrillation, disease progress
 ## Key Concepts Mentioned
 - [[concepts/Catheter-Ablation-AF]]
 - [[concepts/Catheter-Ablation]]
-- [[concepts/AF-Burden]]
-- [[concepts/AF-Staging]]
+- [[concepts/Subclinical-AF|AF burden]]
+- [[entities/Atrial-Fibrillation|AF staging]]
 - [[concepts/AF-CARE]]
 - [[concepts/Antiarrhythmic-Drugs]]
 
