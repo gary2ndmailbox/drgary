@@ -196,7 +196,7 @@ Asia accounts for 61.3% of global cardiovascular deaths (11.8 million) and up to
 - [[concepts/GLP-1-Receptor-Agonists|GLP-1 Receptor Agonists]]
 - [[concepts/NuSH-Therapies|NuSH Therapies]]
 - [[concepts/Lifes-Essential-8|Life's Essential 8]]
-- [[concepts/Subclinical-Atherosclerosis|Subclinical Atherosclerosis]]
+- [[concepts/Atherosclerosis-Pathophysiology|Subclinical Atherosclerosis]]
 - [[concepts/Blood-Pressure-Target-T2DM|Blood Pressure Target in T2DM]]
 - [[concepts/Hypertension-Management|Hypertension Management]]
 - [[concepts/Dyslipidemia-Management|Dyslipidemia Management]]

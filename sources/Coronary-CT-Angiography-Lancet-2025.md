@@ -81,7 +81,7 @@ Coronary CT angiography, stable chest pain, chronic coronary disease, coronary a
 
 - [[concepts/Imaging-Guided-PCI]]
 - [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]]
-- [[concepts/Subclinical-Atherosclerosis]]
+- [[concepts/Atherosclerosis-Pathophysiology|Subclinical Atherosclerosis]]
 - [[concepts/ASCVD-Risk-Assessment]]
 - [[concepts/Complete-Revascularization]]
 - [[entities/Chronic-Coronary-Disease]]

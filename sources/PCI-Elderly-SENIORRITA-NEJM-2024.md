@@ -81,7 +81,7 @@ NSTEMI, older adults, invasive strategy, conservative strategy, revascularisatio
 - Competing non-cardiovascular mortality in a multimorbid elderly population may obscure any CV benefit
 
 ## Key Concepts Mentioned
-- [[concepts/NSTEMI-Elderly-Invasive-Strategy]] — primary concept for elderly NSTEMI invasive vs conservative management
+- [[concepts/NSTE-ACS-Management|NSTEMI Invasive Strategy in Elderly]] — primary concept for elderly NSTEMI invasive vs conservative management
 - [[entities/Frailty-in-Cardiovascular-Disease|Frailty Assessment Tools]] — Fried Frailty Index and Rockwood Scale used in SENIOR-RITA
 
 ## Key Entities Mentioned

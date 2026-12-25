@@ -126,7 +126,7 @@ Acute coronary syndromes, non-ST-segment elevation myocardial infarction, unstab
 
 ## Key Concepts Mentioned
 - [[entities/Acute-Coronary-Syndrome|Early vs Delayed Invasive Strategy in NSTE-ACS]]: core clinical question comparing angiography ≤24 h (median 14 h) vs ≥36 h (median 50 h)
-- [[concepts/NSTEMI-Elderly-Invasive-Strategy]]: related NSTE-ACS invasive management evidence base (age ≥65 yr subgroup showed no heterogeneity)
+- [[concepts/NSTE-ACS-Management|NSTEMI Invasive Strategy in Elderly]]: related NSTE-ACS invasive management evidence base (age ≥65 yr subgroup showed no heterogeneity)
 - [[concepts/DAPT-Strategies]]: background periprocedural antiplatelet therapy (aspirin and clopidogrel loading)
 - [[concepts/ST-T-Changes]]: eligibility criterion (ST-segment depression ≥1 mm, transient ST elevation, or T-wave inversion >3 mm)
 - [[concepts/Beta-Blockers]]: in-hospital secondary prevention pharmacotherapy (86.8% vs 86.9%)

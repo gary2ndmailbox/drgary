@@ -104,7 +104,7 @@ Subclinical atherosclerosis, silent atherosclerosis, carotid ultrasound, femoral
 
 ## Key Concepts Mentioned
 
-- [[concepts/Subclinical-Atherosclerosis]] — the prevalence atlas, vascular distribution and screening implications
+- [[concepts/Atherosclerosis-Pathophysiology|Subclinical Atherosclerosis]] — the prevalence atlas, vascular distribution and screening implications
 - [[concepts/Atherosclerosis-Pathophysiology]] — the underlying plaque biology
 - [[concepts/ASCVD-Risk-Assessment]] — SCORE2, CAC scoring and risk reclassification
 - [[concepts/Dyslipidemia]] — LDL-C and non-HDL-C as targets for primary prevention

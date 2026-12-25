@@ -93,7 +93,7 @@ The question of whether to perform percutaneous coronary intervention (PCI) for 
 - Related to [[concepts/Aortic-Stenosis]] — the primary indication driving TAVI
 - Related to [[concepts/Coronary-Physiology-Guidance]] — physiological lesion assessment tool used in NOTION-3
 - Related to [[entities/Chronic-Coronary-Disease]] — the stable CAD phenotype in TAVI candidates
-- Related to [[concepts/NSTEMI-Elderly-Invasive-Strategy]] — shared population (elderly, often frail patients with coronary disease)
+- Related to [[concepts/NSTE-ACS-Management|NSTEMI Invasive Strategy in Elderly]] — shared population (elderly, often frail patients with coronary disease)
 
 ## Sources
 - [[sources/PCI-TAVI-NOTION3-NEJM-2024]]

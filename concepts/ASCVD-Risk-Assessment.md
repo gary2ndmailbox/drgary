@@ -104,7 +104,7 @@ PREVENT estimates run **40% to 50% lower** than PCE for identical profiles due t
 | **>=1,000 AU** | Severe atherosclerosis (near-ASCVD equivalent) | • LDL-C <55 mg/dL<br>• non-HDL-C <85 mg/dL |
 
 - **Pre-HF cardiac biomarkers:** At **PREVENT-HF >=5%**, measure BNP (>=35 pg/mL), NT-proBNP (>=125 pg/mL), hs-cTnT (>=14 ng/L women / >=22 ng/L men), or hs-cTnI (>=10 ng/L women / >=12 ng/L men) (**COR 2a, B-NR** CKM 2026; **Grade B** ADA 2027 10.40) to identify stage 3 CKM / stage B HF; abnormal natriuretic peptides prompt echocardiography (ADA 10.41, Grade A; STOP-HF/PONTIAC) ([[sources/Use-Predicted-Risk-Circ-2026|AHA/ACC 2026]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]). In NHANES, 43.7% with PREVENT-HF >=5% had >=1 elevated biomarker; pairing hs-cTn with NT-proBNP offsets reduced natriuretic peptide sensitivity in obesity.
-- **Imaging vs risk-score discordance (REACT Atlas):** Among 16,808 adults aged 18-70 y without known ASCVD, 57.1% had silent atherosclerosis yet high SCORE2 risk showed 99.8% specificity and only 1.9% sensitivity, with CAC = 0 in 41.8% of men and 48.4% of women aged 30-39 y with plaque ([[sources/Silent-Atherosclerosis-NEJM-2026|REACT Atlas 2026]]; see [[concepts/Subclinical-Atherosclerosis]]).
+- **Imaging vs risk-score discordance (REACT Atlas):** Among 16,808 adults aged 18-70 y without known ASCVD, 57.1% had silent atherosclerosis yet high SCORE2 risk showed 99.8% specificity and only 1.9% sensitivity, with CAC = 0 in 41.8% of men and 48.4% of women aged 30-39 y with plaque ([[sources/Silent-Atherosclerosis-NEJM-2026|REACT Atlas 2026]]; see [[concepts/Atherosclerosis-Pathophysiology|Subclinical Atherosclerosis]]).
 - **Acute chest pain intermediate troponin (TARGET-CTCA):** In MI-ruled-out chest pain patients with peak hs-cTn >5 ng/L to the 99th percentile, CTCA detected obstructive CAD in 22.6% without reducing MI or cardiac death (7.1% vs 7.3%; adj HR 0.95) ([[sources/TARGET-CTCA-NEJM-2026|TARGET-CTCA 2026]]; see [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]]).
 
 ### Expected Benefit Framework and Life-Stage Evidence
@@ -167,7 +167,7 @@ In the China Hypertension Survey (n = 33,685), 42.1% had CKM stage 2 and 23.6% h
 - [[concepts/Dyslipidemia-Management|Dyslipidemia Management]]
 - [[concepts/Lipoprotein-a|Lipoprotein(a)]]
 - [[concepts/Familial-Hypercholesterolemia|Familial Hypercholesterolemia]]
-- [[concepts/Subclinical-Atherosclerosis|Subclinical Atherosclerosis]]
+- [[concepts/Atherosclerosis-Pathophysiology|Subclinical Atherosclerosis]]
 - [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain|CT Coronary Angiography in Acute Chest Pain]]
 - [[concepts/Polygenic-Risk-Score|Polygenic Risk Score]]
 - [[concepts/DTC-Genetic-Testing|DTC Genetic Testing]]

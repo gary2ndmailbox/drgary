@@ -61,7 +61,7 @@ Frailty is a multidimensional syndrome of reduced physiological reserve and incr
 - Subgroup analyses in SENIOR-RITA showed findings consistent across frail and non-frail patients — the neutral primary result was not driven by frailty as an effect modifier ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
 - The Fried Frailty Index and modified Rockwood Clinical Frailty Scale were both used in SENIOR-RITA; Rockwood ≥5 defined frailty for stratification ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
 - Frailty assessment at the time of NSTEMI presentation should inform shared decision-making about invasive strategy: frailty increases competing non-cardiovascular mortality, which limits long-term benefit from coronary revascularisation ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
-- See [[concepts/NSTEMI-Elderly-Invasive-Strategy]] for the full trial synthesis and clinical interpretation
+- See [[concepts/NSTE-ACS-Management|NSTEMI Invasive Strategy in Elderly]] for the full trial synthesis and clinical interpretation
 
 ### Frailty in Other Cardiovascular Contexts
 - Frail/prefrail patients are systematically under-enrolled in traditional hospital-based cardiac rehabilitation ([[sources/cardiac-rehab-aha-2024]], rating: very high)
@@ -85,7 +85,7 @@ Frailty is a multidimensional syndrome of reduced physiological reserve and incr
 - Related to [[entities/Heart-Failure]] — HF hospitalization heavily reduced in frail post-MI patients; parallel with REHAB-HF trial
 - Related to [[entities/Peripheral-Artery-Disease]] — PAD subgroup did not benefit from multidomain rehabilitation (PIpELINe HR 1.06)
 - Related to [[entities/Peripheral-Artery-Disease]] — exercise therapy context for PAD patients
-- Related to [[concepts/NSTEMI-Elderly-Invasive-Strategy]] — SENIOR-RITA; frailty and safety of invasive management in elderly NSTEMI
+- Related to [[concepts/NSTE-ACS-Management|NSTEMI Invasive Strategy in Elderly]] — SENIOR-RITA; frailty and safety of invasive management in elderly NSTEMI
 
 ## Sources
 - [[sources/pipeline-mi-nejm-2025]]

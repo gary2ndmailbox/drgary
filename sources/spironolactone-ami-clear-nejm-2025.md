@@ -104,7 +104,7 @@ Spironolactone, mineralocorticoid receptor antagonist, aldosterone antagonism, a
 - **Factorial design cross-interference:** Colchicine-related GI side effects may have increased discontinuation of the blinded spironolactone tablets, introducing non-random attrition
 
 ## Key Concepts Mentioned
-- [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] — spironolactone 25 mg daily in unselected AMI; ITT negative; on-treatment trends
+- [[entities/Acute-Coronary-Syndrome|MRA Therapy Post-MI]] — spironolactone 25 mg daily in unselected AMI; ITT negative; on-treatment trends
 - [[concepts/Beta-Blocker-Post-MI]] — parallel post-MI pharmacotherapy question; same era of challenging older assumptions
 - [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — EMPACT-MI as parallel null result for empagliflozin post-MI
 - [[concepts/Colchicine-in-Cardiovascular-Disease]] — CLEAR colchicine arm (published separately); anti-inflammatory approach also neutral

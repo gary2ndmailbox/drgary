@@ -171,7 +171,7 @@ Acute coronary syndrome, ST-elevation myocardial infarction, non-ST-elevation ac
 - [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]]: Class III against routine early CCTA; Class IIa in uncertain/non-elevated hs-cTn
 - [[concepts/Imaging-Guided-PCI]]: IVUS/OCT guidance (Class IIa/A) and ambiguous culprits (Class IIb/C)
 - [[concepts/Cardiac-Rehabilitation]]: comprehensive exercise-based CR (Class I/A) and telerehabilitation
-- [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]]: MRA Class I/A for LVEF ≤40% with HF or diabetes
+- [[entities/Acute-Coronary-Syndrome|MRA Therapy Post-MI]]: MRA Class I/A for LVEF ≤40% with HF or diabetes
 - [[concepts/Cardiopulmonary-Resuscitation]]: OHCA angiography timing (COACT/TOMAHAWK) and temperature control
 - [[concepts/Cardio-Oncology]]: ACS management and platelet thresholds in patients with active cancer
 - [[concepts/Chronic-Kidney-Disease]]: contrast minimization, hydration, and antithrombotic dosing in CKD

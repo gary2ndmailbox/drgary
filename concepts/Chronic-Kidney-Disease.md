@@ -124,7 +124,7 @@ Screen uremic symptoms every visit and malnutrition twice yearly (G4-G5, age >65
 - [[concepts/Cardiorenal-Syndrome|Cardiorenal Syndrome]] - Bidirectional acute and chronic heart-kidney syndromes
 - [[concepts/GLP-1-Receptor-Agonists|GLP-1 Receptor Agonists]] - FLOW kidney protection and metabolic-cardiorenal synergy
 - [[concepts/Aldosterone-Synthase-Inhibitors|Aldosterone Synthase Inhibitors]] - Investigational aldosterone-pathway therapy
-- [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI|Mineralocorticoid Receptor Antagonists Post-MI]] - Broader MRA evidence context
+- [[entities/Acute-Coronary-Syndrome|Mineralocorticoid Receptor Antagonists Post-MI]] - Broader MRA evidence context
 - [[concepts/Diuretic-Resistance|Diuretic Resistance]] - Natriuresis, SGLT2i, and acetazolamide in decompensated HF + CKD
 - [[concepts/NOAC-AF-Management|NOAC AF Management]] - GFR-adjusted anticoagulation in CKD G1-G5
 - [[concepts/Potassium-and-Ventricular-Arrhythmias|Potassium and Ventricular Arrhythmias]] - Hyperkalemia/hypokalemia risk and management

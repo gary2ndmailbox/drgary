@@ -98,7 +98,7 @@ Myocardial infarction; Complete revascularization; Culprit-only PCI; Older patie
 - [[concepts/Complete-Revascularization]] — the strategy under test; the trial extends it to patients ≥75 years
 - [[concepts/Coronary-Physiology-Guidance]] — wire-based physiological reference standard used for nonculprit assessment
 - [[concepts/Coronary-Physiology-Guidance]] — QFR was one of the permitted physiology tools
-- [[concepts/NSTEMI-Elderly-Invasive-Strategy]] — the broader question of invasive management in older patients
+- [[concepts/NSTE-ACS-Management|NSTEMI Invasive Strategy in Elderly]] — the broader question of invasive management in older patients
 - [[concepts/Complete-Revascularization]] — complete revascularization and its timing in STEMI
 - [[entities/Acute-Coronary-Syndrome]] — clinical context
 

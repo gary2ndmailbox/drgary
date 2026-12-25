@@ -116,7 +116,7 @@ ACC scientific statement, acute myocardial infarction, acute coronary syndromes,
 - [[concepts/DAPT-Strategies]]: individualized P2Y12 selection, abbreviated DAPT, de-escalation, and OAC combinations
 - [[concepts/Beta-Blocker-Post-MI]]: 2026 LVEF-stratified shift (beneficial in LVEF ≤50%, no routine benefit in LVEF ≥50%)
 - [[concepts/Dyslipidemia-Management]]: upfront combination LLT and 2026 LDL-C ≤55 mg/dL target
-- [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]]: early MRA in LVEF ≤40% + HF/DM vs CLEAR SYNERGY null in unselected AMI
+- [[entities/Acute-Coronary-Syndrome|MRA Therapy Post-MI]]: early MRA in LVEF ≤40% + HF/DM vs CLEAR SYNERGY null in unselected AMI
 - [[concepts/Colchicine-in-Cardiovascular-Disease]]: CLEAR SYNERGY null result reversing early post-MI recommendation
 - [[concepts/GLP-1-Receptor-Agonists]]: CV risk reduction in T2DM (SOUL) and obesity + CVD (SELECT)
 - [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]]: cardiometabolic and HF hospitalization effects post-MI (EMPACT-MI, DAPA-MI)

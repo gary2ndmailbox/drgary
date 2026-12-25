@@ -90,7 +90,7 @@ These data favor **index-integrated physiologic planning** over isolated binary 
 - [[concepts/PCI-vs-CABG]]: multivessel strategy context including FAME 3
 - [[concepts/PCI-Before-TAVI]]: FFR ≤0.80 entry threshold in NOTION-3
 - [[concepts/Myocardial-Viability]]: anatomic and physiologic assessment of ischemic myocardium
-- [[concepts/NSTEMI-Elderly-Invasive-Strategy]]: invasive physiology guidance in older ACS patients
+- [[concepts/NSTE-ACS-Management|NSTEMI Invasive Strategy in Elderly]]: invasive physiology guidance in older ACS patients
 - [[entities/Chronic-Coronary-Disease]]: primary population for stable FFR/iFR validation
 
 ### Sources

@@ -270,7 +270,7 @@ This guideline evaluates **only two biomarkers under RQ2** (Lp(a) and ApoB). All
 - [[concepts/Familial-Hypercholesterolemia]]
 - [[concepts/Chronic-Kidney-Disease]]
 - [[concepts/Atherosclerosis-Pathophysiology]]
-- [[concepts/Subclinical-Atherosclerosis]]
+- [[concepts/Atherosclerosis-Pathophysiology|Subclinical Atherosclerosis]]
 - [[concepts/Polygenic-Risk-Score]]
 
 ## Key Entities Mentioned

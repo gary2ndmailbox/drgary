@@ -69,7 +69,7 @@ Finerenone blocks mineralocorticoid receptor (MR) overactivation, attenuating al
 - [[entities/Cardiovascular-Kidney-Metabolic-Syndrome]]
 - [[concepts/Chronic-Kidney-Disease]]
 - [[concepts/Cardiorenal-Syndrome]]
-- [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]]
+- [[entities/Acute-Coronary-Syndrome|MRA Therapy Post-MI]]
 
 ### Sources
 - [[sources/finerenone-hfpef-fineartshf-nejm-2024]]

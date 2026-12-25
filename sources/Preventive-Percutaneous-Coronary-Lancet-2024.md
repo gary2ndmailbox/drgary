@@ -83,7 +83,7 @@ Vulnerable plaque, preventive PCI, optimal medical therapy, fractional flow rese
 
 ## Key Concepts Mentioned
 
-- [[concepts/Subclinical-Atherosclerosis]]
+- [[concepts/Atherosclerosis-Pathophysiology|Subclinical Atherosclerosis]]
 - [[concepts/Atherosclerosis-Pathophysiology]]
 - [[concepts/Imaging-Guided-PCI]]
 - [[concepts/Coronary-Physiology-Guidance]]

@@ -86,7 +86,7 @@ Guidelines assign Class III: Harm to routine immediate multivessel PCI in cardio
 - [[concepts/Imaging-Guided-PCI]]: intracoronary imaging optimization and preprocedural CT planning
 - [[concepts/Complex-PCI-Lesions]]: left main, bifurcation, calcified, CTO, and ISR strategies
 - [[concepts/DAPT-Strategies]]: antithrombotic therapy after multivessel PCI
-- [[concepts/NSTEMI-Elderly-Invasive-Strategy]]: invasive strategy in older NSTEMI patients
+- [[concepts/NSTE-ACS-Management|NSTEMI Invasive Strategy in Elderly]]: invasive strategy in older NSTEMI patients
 - [[concepts/Cardiogenic-Shock]]: culprit-only exception (CULPRIT-SHOCK)
 
 ### Sources

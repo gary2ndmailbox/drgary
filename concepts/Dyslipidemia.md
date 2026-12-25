@@ -69,7 +69,7 @@ ESC states its targets in mmol/L and ACC/AHA in mg/dL; both are shown throughout
 Sources for the table: ACC/AHA primary prevention, secondary prevention, CAC and diabetes goals ([[sources/lipid-aha-2026]], rating: very high); ESC targets ([[sources/lipid-esc-2025]]). **CAC of 0 with no higher-risk conditions** supports deferring therapy and reassessing in 3–7 years (COR 2a), and incidental CAC on a non-cardiac CT should inform the decision (COR 1) ([[sources/lipid-aha-2026]]).
 
 - **A CAC score of 0 does not exclude early coronary atherosclerosis.** In REACT, among participants aged 30–39 with coronary plaque, 41.8% of men and 48.4% of women had a calcium score of 0; noncalcified plaque is common before midlife, and calcium scoring alone should not be used to rule out disease in a young symptomatic or high-risk patient. ([[sources/Silent-Atherosclerosis-NEJM-2026]], rating: high)
-- **Most people with silent plaque are not high risk by SCORE2.** High SCORE2 risk identified only 1.9% of participants with silent atherosclerosis in REACT; the discordance between risk scores and imaging is greatest in younger adults. See [[concepts/Subclinical-Atherosclerosis]].
+- **Most people with silent plaque are not high risk by SCORE2.** High SCORE2 risk identified only 1.9% of participants with silent atherosclerosis in REACT; the discordance between risk scores and imaging is greatest in younger adults. See [[concepts/Atherosclerosis-Pathophysiology|Subclinical Atherosclerosis]].
 
 **Very high risk ASCVD** means ≥2 major ASCVD events, or 1 major event plus ≥2 high-risk conditions — recurrent ACS within 12 months, prior MI, ischaemic stroke, symptomatic PAD, age ≥65, FH, prior CABG/PCI, diabetes, hypertension, CKD (eGFR 15–59), current smoking, LDL ≥100 on maximum statin plus ezetimibe, or heart failure ([[sources/CCS-AHA-2023]], rating: very high).
 
@@ -139,7 +139,7 @@ Reduction figures are the ACC/AHA class summary ([[sources/lipid-aha-2026]], rat
 
 - Related to [[concepts/Dyslipidemia-Management]] — the detailed page: escalation order, statin intensity, nonstatin agents, secondary prevention, special populations, STAREE.
 - Related to [[concepts/ASCVD-Risk-Assessment]] — PREVENT equations and SCORE2/SCORE2-OP determine who is eligible for primary prevention and at what intensity.
-- Related to [[concepts/Subclinical-Atherosclerosis]] — imaging-detected plaque and the limits of risk-score-based eligibility.
+- Related to [[concepts/Atherosclerosis-Pathophysiology|Subclinical Atherosclerosis]] — imaging-detected plaque and the limits of risk-score-based eligibility.
 - Related to [[concepts/Lipoprotein-a]] — measurement, risk quantification and the Lp(a) therapeutic pipeline.
 - Related to [[concepts/Familial-Hypercholesterolemia]] — the most severe LDL-C disorder, with its own targets and cascade screening.
 - Related to [[concepts/Hypertriglyceridemia-Management]] — the full triglyceride framework and APOC3 inhibition.

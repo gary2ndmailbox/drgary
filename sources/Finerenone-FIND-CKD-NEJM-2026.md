@@ -114,7 +114,7 @@ Finerenone, nonsteroidal mineralocorticoid receptor antagonist, chronic kidney d
 
 ## Key Concepts Mentioned
 - [[entities/Finerenone]] — nonsteroidal MRA; FIND-CKD extends kidney protection evidence to non-diabetic CKD
-- [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] — broader MRA evidence framework; FIND-CKD adds non-diabetic CKD nephroprotection
+- [[entities/Acute-Coronary-Syndrome|MRA Therapy Post-MI]] — broader MRA evidence framework; FIND-CKD adds non-diabetic CKD nephroprotection
 - [[concepts/Chronic-Kidney-Disease]] — non-diabetic CKD epidemiology, pathophysiology, and now three-pillar pharmacotherapy (RASi + SGLT2i + MRA)
 - [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — complementary mechanism; 17% of FIND-CKD participants on SGLT2i at baseline
 - [[concepts/Aldosterone-Synthase-Inhibitors]] — related aldosterone pathway inhibition strategy (upstream enzyme inhibition)

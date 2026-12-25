@@ -73,7 +73,7 @@ Transmural necrosis creates structural, thromboembolic, and electrical hazards r
 - Sister pathway: [[concepts/NSTE-ACS-Management]]: NSTEMI and unstable angina management
 - **Revascularization & shock:** [[concepts/Complete-Revascularization]] · [[concepts/Cardiogenic-Shock]] · [[concepts/Cardiogenic-Shock|Cardiogenic Shock Trials]] · [[concepts/Imaging-Guided-PCI]]
 - **ECG & diagnosis:** [[concepts/ST-T-Changes]] · [[concepts/Hyperacute-T-waves]] · [[concepts/Sgarbossa-Criteria]] · [[entities/PMCardio-Queen-of-Hearts]]
-- **Pharmacotherapy & rehab:** [[concepts/DAPT-Strategies]] · [[concepts/Beta-Blocker-Post-MI]] · [[concepts/Mineralocorticoid-Receptor-Antagonists-Post-MI]] · [[concepts/Dyslipidemia-Management]] · [[concepts/Cardiac-Rehabilitation]]
+- **Pharmacotherapy & rehab:** [[concepts/DAPT-Strategies]] · [[concepts/Beta-Blocker-Post-MI]] · [[entities/Acute-Coronary-Syndrome|MRA Therapy Post-MI]] · [[concepts/Dyslipidemia-Management]] · [[concepts/Cardiac-Rehabilitation]]
 
 ### Sources
 - [[sources/ACS-AHA-2025]]

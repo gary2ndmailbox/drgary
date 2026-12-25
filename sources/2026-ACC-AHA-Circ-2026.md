@@ -144,7 +144,7 @@ The **Calculate-Personalize-Reclassify (CPR)** workflow starts with PREVENT 10-y
 - [[concepts/Dyslipidemia-Management]]
 - [[concepts/Hypertension-Management]]
 - [[concepts/Heart-Healthy-Dietary-Patterns]]
-- [[concepts/Subclinical-Atherosclerosis]]
+- [[concepts/Atherosclerosis-Pathophysiology|Subclinical Atherosclerosis]]
 - [[concepts/Lipoprotein-a]]
 - [[concepts/Familial-Hypercholesterolemia]]
 - [[concepts/Adverse-Pregnancy-Outcomes]]
