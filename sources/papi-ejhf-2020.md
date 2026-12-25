@@ -106,7 +106,7 @@ Heart failure • Pulmonary artery pulsatility index
 - SHOCK trial/registry finding (no PAPi–mortality association) limits PAPi's role in acute MI-related cardiogenic shock
 
 ## Key Concepts Mentioned
-- [[concepts/Pulmonary-Artery-Pulsatility-Index]] — primary subject of the review
+- [[concepts/Right-Ventricular-Failure]] — primary subject of the review
 - [[concepts/Right-Ventricular-Failure]] — pathophysiology and clinical context
 - [[concepts/Cardiogenic-Shock]] — clinical application of PAPi
 - [[concepts/Pulmonary-Hypertension]] — PAC-PVR relationship and PAH data

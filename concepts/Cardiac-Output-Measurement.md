@@ -114,7 +114,7 @@ Calibrated pulse-contour systems (**Modelflow calibrated** ±17% limits, **LiDCO
 - Related to [[concepts/RHC-Haemodynamic-Interpretation]] — pressure and saturation interpretation
 - Related to [[concepts/Right-Heart-Catheterization]] — PAC access and mixed venous blood
 - Related to [[concepts/Cardiogenic-Shock]] — cardiac power output `CPO = (MAP × CO)/451`
-- Related to [[concepts/Pulmonary-Artery-Pulsatility-Index]] — PAPi derived from PAC hemodynamics
+- Related to [[concepts/Right-Ventricular-Failure]] — PAPi derived from PAC hemodynamics
 - Related to [[concepts/Intracardiac-Shunts]] — COstatus Qp/Qs recirculation and thermodilution error
 - Related to [[entities/Heart-Failure]] — EVLW and ICU hemodynamic monitoring
 - Related to [[concepts/Cardiogenic-Shock|ECPELLA]] — pulse contour unreliable on VA-ECMO circuits

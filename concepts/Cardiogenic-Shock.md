@@ -193,7 +193,7 @@ The critical care sequence follows **Recognize/Rescue → Optimize → Stabilize
 
 ## Related Topics & Sources
 
-**Related Topics:** [[concepts/Decompensated-HF-Management]] · [[concepts/IABP]] · [[concepts/Pulmonary-Artery-Pulsatility-Index]] · [[entities/Levosimendan]] · [[concepts/RHC-Clinical-Applications]] · [[concepts/Cardiac-Output-Measurement]] · [[concepts/Complete-Revascularization]] · [[concepts/Right-Ventricular-Failure]] · [[concepts/Cardiorenal-Syndrome]] · [[entities/Heart-Failure]] · [[entities/Acute-Coronary-Syndrome]]
+**Related Topics:** [[concepts/Decompensated-HF-Management]] · [[concepts/IABP]] · [[concepts/Right-Ventricular-Failure]] · [[entities/Levosimendan]] · [[concepts/RHC-Clinical-Applications]] · [[concepts/Cardiac-Output-Measurement]] · [[concepts/Complete-Revascularization]] · [[concepts/Right-Ventricular-Failure]] · [[concepts/Cardiorenal-Syndrome]] · [[entities/Heart-Failure]] · [[entities/Acute-Coronary-Syndrome]]
 
 **Sources:**
 - [[sources/Microaxial-Flow-Pump-NEJM-2024]]

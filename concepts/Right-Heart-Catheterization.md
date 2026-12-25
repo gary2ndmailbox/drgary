@@ -2,121 +2,96 @@
 dg-publish: true
 title: "Right Heart Catheterization"
 tags: [right-heart-catheterization, pulmonary-hypertension, heart-failure, cardiogenic-shock, advanced-heart-failure, invasive-hemodynamics]
-last_updated: 2026-10-30
-aliases: ["RHC"]
-summary: "Right heart catheterisation is the reference method for measuring pulmonary pressures and cardiac output, and the procedure on which the diagnosis of pulmonary hypertension, the phenotyping of heart failure..."
+last_updated: 2026-12-26
+aliases: ["RHC", "Pulmonary Artery Catheterization", "PAC"]
+summary: "Right heart catheterization is the invasive reference standard for measuring intracardiac pressures, pulmonary artery wedge pressure, and cardiac output to diagnose pulmonary hypertension, phenotype heart failure, and guide advanced therapy decisions."
 ---
 
 # Right Heart Catheterization
 
-**Contents.** [[#Introduction]] · [[#Definition]] · [[#Key Concepts]] · [[#Measurement and Pitfalls]] · [[#Haemodynamic Interpretation]] · [[#Clinical Applications]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
-
-**Detailed pages.**
-
-| Detailed page | Covers |
-|---|---|
-| [[concepts/RHC-Technique-and-Measurement]] | Access, zeroing, measurement and output methods |
-| [[concepts/RHC-Haemodynamic-Interpretation]] | Pressures, output and resistance interpretation |
-| [[concepts/RHC-Clinical-Applications]] | When catheterisation changes management |
-
 ## Introduction
 
-Right heart catheterisation is the reference method for measuring pulmonary pressures and cardiac output, and the procedure on which the diagnosis of pulmonary hypertension, the phenotyping of heart failure and the assessment of transplant and LVAD candidacy all rest.
+Right heart catheterization (RHC) is the invasive reference standard for measuring pulmonary pressures, pulmonary artery wedge pressure (PAWP), and cardiac output (CO) using a balloon-tipped, flow-directed pulmonary artery catheter. It anchors pulmonary hypertension (PH) diagnosis, heart failure (HF) phenotyping, cardiogenic shock staging, and evaluation for left ventricular assist device (LVAD) implantation or heart transplantation.
 
-- **It answers four questions:** what the filling pressures are, what the output is, whether the pulmonary circulation is diseased, and whether the right ventricle can keep up.
-- **Two numbers carry most of the decisions** — the wedge pressure and the cardiac output. Every classification in the wiki's haemodynamic pages is a grid of those two against a threshold.
-- **A number is only as good as its acquisition.** Zero reference, respiratory phase, waveform timing and the method chosen for output each move the result, and the wedge pressure absorbs more of that error than anything else measured.
-- **It is safe in experienced hands** — about 1.1% serious adverse events and 0.055% procedure-related mortality — but pulmonary artery perforation is the complication that defines the risk.
-- **It earns its place where examination fails.** In heart-failure cardiogenic shock the derangement can be extreme while lactate and organ function remain normal; in HFpEF the resting value is often normal and only provocation reveals the diagnosis.
-- **It is contested at the margins.** Whether routine catheterisation helps in chronic heart failure, and whether doing it early in shock changes outcome, are both open — and the guidelines answer the first question differently.
+- **Core RHC spokes:** [[concepts/RHC-Technique-and-Measurement|Technique and Measurement]] · [[concepts/RHC-Haemodynamic-Interpretation|Hemodynamic Interpretation]] · [[concepts/RHC-Clinical-Applications|Clinical Applications]]
+- **Related hemodynamic syndromes:** [[concepts/Pulmonary-Hypertension|Pulmonary Hypertension]] · [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]] · [[concepts/RV-PA-Coupling|RV-PA Coupling]]
 
-## Definition
+## Guideline Recommendations Summary
 
-Right heart catheterisation is an invasive haemodynamic procedure using a balloon-tipped, flow-directed pulmonary artery catheter — introduced by Swan and Ganz in 1970 — to measure intracardiac and pulmonary pressures and cardiac output directly. It is the gold standard for diagnosing and classifying pulmonary hypertension and is used across the heart failure spectrum, from ambulatory chronic heart failure through cardiogenic shock to LVAD candidacy and transplantation assessment.
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Pulmonary hypertension confirmation | • Required to confirm PH before initiating pulmonary arterial hypertension (PAH) therapy<br>• Echocardiography estimates probability but cannot establish diagnosis | ESC/ERS defines PH at mPAP >20 mmHg and PVR >2 WU, whereas approved PAH trials enrolled patients at ≥25 mmHg and ≥3 WU | Required / mandatory ([[sources/PHT-ESC-2022\|ESC/ERS 2022 PH]]) |
+| Chronic heart failure | • Selected use when etiology is unclear or invasive data will alter management<br>• Indicated for suspected constrictive, restrictive, congenital, or high-output HF | • ESC permits selected use (including HFpEF confirmation)<br>• AHA recommends against routine RHC in chronic HF | • ESC Class 2a (specific etiologies) / Class 2b (selected HFpEF)<br>• AHA Class 3 (routine use) ([[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]]) |
+| Acute heart failure and cardiogenic shock | • Supports shock staging, ventricular phenotyping, and mechanical circulatory support triage<br>• Particularly valuable in heart-failure shock where lactate can remain normal | Early (<2 days) catheterization is supported by observational cohort data rather than completed randomized trials | Observational consensus; RCT ongoing ([[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]]; [[sources/rhc-hf-jacchf-2024\|JACC HF 2024]]) |
+| Heart transplantation candidacy | • Pre-listing RHC with serial reassessment every 3 to 6 months until transplant<br>• Vasodilator challenge when prohibitive PH is present | No universal absolute PVR cutoff is endorsed to define survival benefit after reversal | ISHLT Class 1 ([[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]]) |
+| Remote PA pressure monitoring | Implantable sensors detect rising filling pressures days to weeks before clinical congestion in NYHA Class II–III HF | Four trials demonstrate fewer HF hospitalizations, yet guideline class remains moderate | ESC Class 2b ([[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]]; [[sources/hemodynamic-hf-pht-aha-2026\|AHA 2026 Scientific Statement]]) |
 
-The measurements it produces are interdependent: the pressures classify the pulmonary circulation, the output normalises them into resistance, and the right atrial pressure describes the ventricle that has to tolerate whatever is done next. Interpretation therefore always reads the set, never a single value.
+## Detailed Discussion
 
-## Key Concepts
+### Hemodynamic Framework and Clinical Rationale
 
-- **Every haemodynamic diagnosis is a two-axis plot.** Pulmonary hypertension is wedge against resistance; shock is index against wedge; transplant candidacy is gradient and resistance against a provoked response. Learning the axes is what makes the numbers portable between contexts.
-- **The right ventricle is the limiting organ in advanced therapy.** Before transplantation and LVAD implantation the questions are whether the right ventricle can accept a normal pulmonary vascular resistance and whether it can drive a mechanical pump — which is why right atrial pressure and its ratio to wedge recur throughout the applications.
-- **A resting measurement at the boundary is the least useful one.** The wedge pressure between 12 and 18 mmHg is the zone where HFpEF hides, and the answer is provocation rather than repeated rest studies.
-- **Trend beats a single value.** Diuresis, volume state, sedation and posture all shift the numbers; a study performed in decompensation describes decompensation, not the patient.
-- **The measurement itself is the first source of error.** Most of the contradictions in this cluster are about technique and thresholds rather than about physiology.
+Introduced by Swan and Ganz in 1970, RHC directly measures interdependent pressures and flow across the right heart and pulmonary circulation. Every major classification maps two core measurements against clinical thresholds: PH plots PAWP against pulmonary vascular resistance (PVR), shock plots cardiac index (CI) against PAWP, and transplant candidacy weighs transpulmonary gradient (TPG) and PVR against vasodilator response ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-### Measurement and Pitfalls
+Because right ventricular (RV) tolerance limits outcomes in advanced HF, right atrial pressure (RAP) and the RAP:PAWP ratio recur across shock, LVAD, and transplant pathways. Diuresis, volume state, sedation, and posture shift resting values substantially, so serial trends measured near euvolemia outperform isolated decompensated studies ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-Full detail: [[concepts/RHC-Technique-and-Measurement]].
+### Acquisition Accuracy and Safety
 
-This spoke covers access, patient position, zero reference, the respiratory cycle, cardiac output methods, wedge-pressure technique, shunt detection and the safety profile — and carries the reference table of normal values with the discrepancies between sources left visible.
+A pressure reading is only as reliable as its zero reference, respiratory phase, waveform timing, and CO method. PAWP absorbs the greatest share of technical error, and any CO error propagates inversely into PVR ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]; [[sources/co-indicator-anesthanalg-2010|Reuter 2010]]). In experienced PH centers, serious adverse events occur in approximately 1.1% of procedures and procedure-related mortality in 0.055%, with pulmonary artery perforation representing the defining risk ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-- Wedge pressure is read at end-diastole, with separate rules for atrial fibrillation and for large V-waves, and confirmed by oximetry within 3–5% of systemic saturation.
-- Direct Fick is the reference output method and the least available; indirect Fick is confirmed inaccurate; thermodilution is the working default and is invalid in shunts and on ECMO.
-- Serious adverse events occur in about 1.1%, with pulmonary artery perforation the feared complication.
+Full procedural protocol, CO method comparisons, oximetry runs, and reference ranges are detailed in [[concepts/RHC-Technique-and-Measurement|RHC Technique and Measurement]].
 
-### Haemodynamic Interpretation
+### Thresholds, Provocation, and Advanced Metrics
 
-Full detail: [[concepts/RHC-Haemodynamic-Interpretation]].
+Resting PAWP values inside the 12–18 mmHg uncertainty band frequently fail to exclude latent heart failure with preserved ejection fraction (HFpEF). Standardized fluid challenge, passive leg raise, and exercise testing resolve borderline studies by evaluating pressure-flow slopes alongside absolute peak pressures ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
 
-This spoke covers the thresholds — the 13 mmHg upper limit of normal against the 15 mmHg diagnostic boundary, and the 12–18 mmHg zone of uncertainty — together with fluid challenge, passive leg raise, exercise testing and the four invasive criteria for HFpEF.
+Detailed pre-capillary versus post-capillary definitions, exercise criteria, advanced indices (including cardiac power output, pulmonary artery pulsatility index [PAPi], and RV stroke work index), and the distinction between pre-transplant vasodilator challenge and PAH acute vasoreactivity testing are consolidated in [[concepts/RHC-Haemodynamic-Interpretation|RHC Hemodynamic Interpretation]].
 
-- A wedge pressure of 19 mmHg or more after a fluid bolus or leg raise identifies occult post-capillary physiology; 11 mmHg or less rules it out.
-- Exercise phenotypes — chronotropic incompetence, preload insufficiency, wedge indexed to workload — describe why a patient is limited, and have not yet yielded therapies that work.
-- Vasodilator challenge before transplantation and acute vasoreactivity testing in pulmonary arterial hypertension use the same drugs for opposite purposes and are routinely conflated.
+### Disease-Specific Clinical Applications
 
-### Clinical Applications
+RHC earns its greatest incremental value where bedside examination and biomarkers underestimate severity. In chronic heart-failure cardiogenic shock, filling pressures and CI can be severely deranged while lactate and organ function remain preserved ([[sources/rhc-hf-jacchf-2024|JACC HF 2024]]). Before LVAD implantation, RAP >15 mmHg with RAP:PAWP >0.63 predicts post-implant RV failure (1-year survival 59% vs 78%), and before transplantation, sPAP ≥50 mmHg with TPG ≥15 mmHg or PVR ≥3 WU triggers vasodilator testing ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-Full detail: [[concepts/RHC-Clinical-Applications]].
+Complete disease-specific tables for PH, chronic and acute HF, shock, valvular heart disease, transplantation, and LVAD ramp studies appear in [[concepts/RHC-Clinical-Applications|RHC Clinical Applications]].
 
-This spoke covers chronic and acute heart failure, cardiogenic shock, valvular disease, transplantation, LVAD candidacy and ramp studies, portal hypertension, high-output failure and remote pressure monitoring.
+## Other Subtopics & Evidences
 
-- In chronic heart failure the haemodynamic phenotype is a combination of pulmonary pressure, wedge, right atrial pressure and resistance, not a single value.
-- Cardiogenic shock is staged by wedge and index; heart-failure shock can be haemodynamically more extreme than infarct shock while lactate remains normal.
-- Before transplantation, a systolic pulmonary artery pressure of 50 mmHg or more with a gradient of 15 mmHg or a resistance of 3 WU triggers a vasodilator challenge.
-- After LVAD implantation, a right atrial pressure above 15 mmHg with a ratio to wedge above 0.63 predicts right ventricular failure, with one-year survival of 59% against 78%.
+- **Early pulmonary artery catheterization in cardiogenic shock:** In an observational cohort of 46,963 patients, catheterization within 2 days was associated with less acute kidney injury (OR 0.69), greater mechanical circulatory support use (OR 1.67), and shorter length of stay compared with delayed placement ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]). The randomized PACCS trial (NCT05485376) is ongoing to test causality ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
+- **Remote pulmonary artery pressure monitoring:** CHAMPION, GUIDE-HF, MONITOR-HF, and PROACTIVE-HF each demonstrated reductions in HF hospitalizations or urgent visits by enabling preemptive diuretic and guideline-directed therapy adjustments before clinical congestion develops ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
+- **Non-invasive PAWP estimation:** Emerging modalities—4D-flow cardiac magnetic resonance, lung ultrasound B-lines, left atrial strain, and combined Doppler formulas—show promising correlation with invasive PAWP but remain unvalidated replacements ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-## Contradictions / Open Questions
+## Knowledge Gaps
 
-- **No single wedge-pressure threshold is agreed.** Physiology sets the upper limit of normal at 13 mmHg, pulmonary hypertension guidelines set post-capillary physiology at above 15, the volume-challenge literature moved from 18 to 19, and Diamond–Forrester still splits wet from dry at 18. Each spoke quotes its own source faithfully; a reader crossing between them meets a different number for the same measurement. This is the cluster's largest structural problem, and no consensus statement resolves it.
-- **Absolute pressures and flow-normalised slopes disagree.** A peak exercise wedge of 25 mmHg and a wedge-to-output slope above 2 mmHg·L·min identify different patients in about a fifth of cases, with different output profiles. The slope discriminates better across postures but has no standardised threshold.
-- **Cardiac output is measured, not known.** Direct Fick needs equipment most laboratories lack, indirect Fick is inaccurate, and thermodilution's accuracy in significant tricuspid regurgitation is disputed. Because resistance is output divided into a gradient, every such error becomes a diagnostic error downstream.
-- **ESC and AHA disagree on routine catheterisation in chronic heart failure.** ESC permits it as Class 2b in selected patients; AHA calls routine use Class 3. The same patient is a reasonable candidate in one system and an unjustified procedure in the other.
-- **Early catheterisation in cardiogenic shock is supported by cohort data only.** Less kidney injury and more mechanical support in 46,963 patients, with the randomised trial still running.
-- **Vasodilator testing before transplantation predicts a number, not a survival benefit.** Resistance falling below 2.5 WU has been associated with improved survival in one study and with no advantage in another, and no absolute cut-off is endorsed.
-- **Advanced metrics are prognostic but not adopted.** The pulsatility index, cardiac power output and stroke work index all predict outcome and none is integrated into European shock staging.
-- **The acute heart failure classification overlaps with itself.** A wedge of 16 mmHg with a raised right atrial pressure and a low index satisfies both the isolated right ventricular and the biventricular phenotypes.
-- **Remote pressure monitoring has stronger trial evidence than its guideline class.** Four trials show hospitalisation reduction while the strategy sits at ESC Class 2b.
+- **No unified PAWP threshold exists across contexts:** Normal physiology places the upper limit at 13 mmHg, PH guidelines define post-capillary disease at >15 mmHg, volume-challenge data shifted from 18 to 19 mmHg (and 20 mmHg in AHA 2026 HFpEF criteria), and Diamond–Forrester splits wet from dry at 18 mmHg. No consensus document reconciles these boundaries across syndromes.
+- **Peak exercise pressure and pressure-flow slope disagree:** Peak supine PAWP ≥25 mmHg and PAWP/CO slope >2 mmHg/L/min identify discordant patients in roughly 20% of studies; slopes discriminate better across postures, but threshold standardization remains incomplete ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
+- **Cardiac output measurement remains error-prone:** Direct Fick requires metabolic-cart equipment absent from most laboratories, indirect Fick is inaccurate, and thermodilution accuracy in significant tricuspid regurgitation remains disputed ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]; [[sources/co-indicator-anesthanalg-2010|Reuter 2010]]).
+- **ESC and AHA diverge on routine chronic HF catheterization:** ESC allows selected use as Class 2b whereas AHA assigns routine use Class 3, reflecting differing interpretations of non-randomized evidence ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
+- **Shock timing and transplant reversal lack definitive outcome trials:** Early shock RHC rests on cohort data pending NCT05485376, and pre-transplant PVR reversibility below 2.5 WU has shown inconsistent survival associations across studies ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
+- **Unadopted metrics and overlapping acute HF labels:** PAPi, cardiac power output, and RV stroke work index predict outcomes but are not embedded in European shock staging; additionally, a PAWP of 16 mmHg with elevated RAP and low CI satisfies both isolated RV and biventricular acute HF phenotypes ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
+- **Guideline lag for remote monitoring:** Four randomized trials support implantable PA pressure monitoring while ESC retains a Class 2b recommendation ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]; [[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-## Connections
+## Related Topics & Sources
 
-- [[concepts/RHC-Technique-and-Measurement]] — access, zeroing, output methods and the reference table
-- [[concepts/RHC-Haemodynamic-Interpretation]] — thresholds, provocation and exercise testing
-- [[concepts/RHC-Clinical-Applications]] — disease-specific application and decision rules
-- [[concepts/Cardiac-Output-Measurement]] — method comparison and sources of output error
-- [[concepts/Pulmonary-Hypertension]] — the diagnostic framework the pressures feed
-- [[concepts/PAH-Treatment]] — what vasoreactivity means therapeutically
-- [[entities/Heart-Failure]] and [[entities/HFpEF]] — the syndromes being phenotyped
-- [[concepts/Cardiogenic-Shock]] — SCAI staging, support and weaning
-- [[concepts/Right-Ventricular-Failure]] — the chamber that limits advanced therapy
-- [[concepts/Pulmonary-Artery-Pulsatility-Index]] and [[concepts/RV-PA-Coupling]] — the indices built from these measurements
-- [[concepts/Constrictive-Pericarditis|Constrictive vs Restrictive]] — the haemodynamic differentiation the ratio begins
-- [[concepts/Intracardiac-Shunts]] — oximetry runs and shunt calculation
-- [[concepts/Aortic-Stenosis]] — the valve lesion where the catheter arbitrates
-- [[concepts/Cardiorenal-Syndrome]] — congestion and renal function
+### Related Topics
 
-## Sources
+- [[concepts/RHC-Technique-and-Measurement|RHC Technique and Measurement]]: access, zeroing, output methods, and normal reference table
+- [[concepts/RHC-Haemodynamic-Interpretation|RHC Hemodynamic Interpretation]]: thresholds, provocation, exercise criteria, and vasodilator testing
+- [[concepts/RHC-Clinical-Applications|RHC Clinical Applications]]: disease-specific tables and decision rules
+- [[concepts/Cardiac-Output-Measurement|Cardiac Output Measurement]]: method comparison and sources of output error
+- [[concepts/Pulmonary-Hypertension|Pulmonary Hypertension]]: diagnostic framework and clinical classification
+- [[concepts/PAH-Treatment|PAH Treatment]]: therapeutic implications of vasoreactivity
+- [[entities/Heart-Failure|Heart Failure]] and [[entities/HFpEF|HFpEF]]: syndromes phenotyped by invasive hemodynamics
+- [[concepts/Cardiogenic-Shock|Cardiogenic Shock]]: SCAI staging, mechanical support, and weaning
+- [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]]: RV dysfunction, PAPi, and advanced therapy limits
+- [[concepts/RV-PA-Coupling|RV-PA Coupling]]: ventriculoarterial coupling indices
+- [[concepts/Constrictive-Pericarditis|Constrictive vs Restrictive]]: hemodynamic differentiation
+- [[concepts/Intracardiac-Shunts|Intracardiac Shunts]]: oximetry runs and shunt calculations
+- [[concepts/Aortic-Stenosis|Aortic Stenosis]]: catheter arbitration in discordant valvular disease
+- [[concepts/Cardiorenal-Syndrome|Cardiorenal Syndrome]]: venous congestion and renal function
 
-**Heart failure, shock and transplantation**
+### Sources
 
-- [[sources/rhc-hf-ehj-2025]]
-- [[sources/rhc-hf-jacchf-2024]]
-- [[sources/hemodynamic-hf-pht-aha-2026]]
-
-**Haemodynamic technique and measurement**
-
-- [[sources/hemodynamics-circ-2012]]
-- [[sources/co-indicator-anesthanalg-2010]]
-
-**Pulmonary hypertension**
-
-- [[sources/PHT-ESC-2022]]
+- [[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]
+- [[sources/rhc-hf-jacchf-2024|JACC HF 2024]]
+- [[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]
+- [[sources/hemodynamics-circ-2012|Nishimura & Carabello 2012]]
+- [[sources/co-indicator-anesthanalg-2010|Reuter 2010]]
+- [[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]

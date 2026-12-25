@@ -2,106 +2,109 @@
 dg-publish: true
 title: "Right Heart Catheterization — Technique and Measurement"
 tags: [right-heart-catheterization, invasive-hemodynamics, cardiac-output, pulmonary-hypertension]
-last_updated: 2026-10-30
+last_updated: 2026-12-26
+aliases: ["RHC Technique", "PAWP Measurement", "Hemodynamic Zeroing"]
+summary: "Standardized acquisition protocol for right heart catheterization covering venous access, transducer zeroing, respiratory-cycle pressure reading, PAWP verification, cardiac output methods, oximetry runs, procedural safety, and normal reference ranges."
 ---
 
 # Right Heart Catheterization — Technique and Measurement
 
-## Definition
+## Introduction
 
-The measurement half of right heart catheterisation is a sequence of decisions — where the catheter sits, where zero is, which phase of the breath and of the cardiac cycle the pressure is read in, and which method measures output — and each one moves the number. A pressure recorded with the wrong zero, read against the wrong part of the waveform, or paired with an output from an inappropriate method is still a number, and it will still be acted on.
+Accurate right heart catheterization (RHC) depends on a disciplined sequence of technical decisions: venous access, patient posture, transducer zeroing, respiratory and cardiac-cycle timing, and cardiac output (CO) methodology. Errors introduced at acquisition—especially in pulmonary artery wedge pressure (PAWP) and CO—propagate directly into pulmonary vascular resistance (PVR) and downstream diagnoses.
 
-## Key Concepts
+## Guideline Recommendations Summary
 
-### Access, Position and Zero Reference
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Access and posture | • Supine position required for baseline acquisition<br>• Ultrasound-guided right internal jugular vein preferred to minimize bleeding | Femoral access remains an alternative but increases infection risk, fluoroscopy need, and post-procedural bedrest | Best-practice consensus ([[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]]) |
+| Zero reference | • Zero supine at the mid-thoracic level (approximating the left atrium)<br>• Every 1 cm vertical error shifts pressure by ~0.8 mmHg | For upright exercise, position transducer at the phlebostatic axis (4th intercostal space, mid-chest) and mark right atrial level fluoroscopically before standing | Consensus standard ([[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]]; [[sources/hemodynamic-hf-pht-aha-2026\|AHA 2026 Scientific Statement]]) |
+| Cardiac output method | • Direct Fick is the reference standard when measured VO2 is available<br>• Thermodilution is the working clinical default where valid | • Indirect Fick is confirmed inaccurate and invalid during exercise<br>• Thermodilution is unreliable in intracardiac shunts and ECMO | Scientific statement standard ([[sources/hemodynamic-hf-pht-aha-2026\|AHA 2026 Scientific Statement]]; [[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]]) |
+| PAWP reading and confirmation | • Read end-diastolic PAWP at end-expiration before the c-wave (mean of a-wave)<br>• Confirm wedging by saturation within 3–5% of systemic pulse oximetry | • Atrial fibrillation uses 130–160 ms after QRS onset<br>• Large V-waves require including V-waves for PVR and excluding them for LVEDP | Scientific statement standard ([[sources/hemodynamic-hf-pht-aha-2026\|AHA 2026 Scientific Statement]]; [[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]]) |
+| Respiratory cycle and sedation | • Avoid breath-holding, Valsalva maneuvers, and automated monitor averages<br>• Defer IV sedation; continue prescribed medications without fasting | Average across 3–4 respiratory cycles (or report both end-expiratory and averaged values) when swings are large in COPD, obesity, or mechanical ventilation | Consensus standard ([[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]]; [[sources/hemodynamic-hf-pht-aha-2026\|AHA 2026 Scientific Statement]]) |
+| Shunt screening and safety | • Sample PA saturation; SvO2 >75% prompts stepwise oximetry run<br>• Perform near euvolemia when feasible | Serious adverse events occur in ~1.1% and death in ~0.055% at experienced PH centers | Observational benchmark ([[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]]) |
 
-- The patient must be supine. Semi-supine posture, raised legs or a moved arm alters pressure and output enough to change an interpretation. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- The right internal jugular vein under ultrasound guidance is the preferred access: it reduces bleeding complications. The femoral route remains an alternative, at the cost of higher infection risk, a need for fluoroscopy and post-procedural bedrest. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- **Zero at the mid-thoracic level,** which corresponds to the left atrium in most patients. Every 1 cm of error changes the measured pressure by about 0.8 mmHg — which matters little for a pulmonary artery pressure and a great deal for a wedge pressure. ([[sources/rhc-hf-ehj-2025]])
-- **For upright exercise** the transducer sits at the phlebostatic axis, the intersection of the fourth intercostal space and the mid-chest; the right atrial level is marked on the chest wall fluoroscopically before the patient stands. ([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
+## Detailed Discussion
+
+### Access, Position, and Zero Reference
+
+Baseline acquisition requires a strictly supine posture; semi-supine elevation, raised legs, or arm repositioning shifts filling pressures and output sufficiently to alter classification ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]). Ultrasound-guided right internal jugular access reduces bleeding complications compared with femoral access, which carries higher infection risk, requires fluoroscopy, and mandates post-procedural bedrest.
+
+Zero the transducer at the mid-thoracic level, which corresponds to the left atrium in most patients. Because each 1 cm of vertical mis-zeroing introduces approximately 0.8 mmHg of error, small height errors substantially alter PAWP categorization even when mean pulmonary artery pressure (mPAP) appears unaffected ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]). Before upright exercise, mark the right atrial level on the chest wall fluoroscopically and position the transducer at the phlebostatic axis—the intersection of the fourth intercostal space and mid-chest ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
 
 ### Cardiac Output Measurement
 
-- **Direct Fick is the reference method** and requires measured oxygen consumption — a Douglas bag or metabolic cart, which most laboratories do not have. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- **Indirect Fick is confirmed inaccurate.** Its formulae were derived in infants, children or highly selected healthy adults and do not describe contemporary cardiac patients; thermodilution is preferred wherever it is valid. It cannot be estimated during exercise at all, because pulmonary artery saturation falls in a way that fixed formulae do not capture. ([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
-- **Thermodilution:** inject 10 mL of saline at a known temperature, average three values within 10% of each other, and inject at the same phase of the respiratory cycle to improve precision. It remains accurate in significant tricuspid regurgitation — contrary to common belief — but is unreliable in intracardiac shunts and on ECMO. ([[sources/rhc-hf-ehj-2025]]; [[sources/hemodynamic-hf-pht-aha-2026]])
-- Sources of thermodilution error — injectate warming, catheter conductive losses, respiratory cycling, recirculation — and the comparison with pulse contour and lithium dilution methods are set out on [[concepts/Cardiac-Output-Measurement]]. ([[sources/co-indicator-anesthanalg-2010]], rating: high)
-- **Cardiac magnetic resonance with quantitative flow** is the reliable alternative when a shunt or severe regurgitation makes thermodilution invalid. ([[sources/rhc-hf-ehj-2025]])
-- Cardiac index (output divided by body surface area) is preferred to absolute output in clinical use. ([[sources/rhc-hf-ehj-2025]])
-- **An output error propagates straight into pulmonary vascular resistance.** Overestimate the output and the resistance falls, potentially excluding pulmonary arterial hypertension; underestimate it and the resistance rises, potentially labelling a patient as having it. ([[sources/rhc-hf-ehj-2025]])
+Direct Fick requires measured oxygen consumption via Douglas bag or metabolic cart and remains the reference standard, though unavailable in most laboratories ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]). Indirect Fick relies on assumed oxygen consumption equations derived from infants, children, or selected healthy adults and is confirmed inaccurate in contemporary cardiac patients; it cannot be used during exercise because pulmonary artery saturation drops unpredictably ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
 
-### PAWP Technique
+Thermodilution injects 10 mL of known-temperature saline at a consistent respiratory phase, averaging three values within 10% agreement ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]). It is unreliable in intracardiac shunts and on venoarterial extracorporeal membrane oxygenation (ECMO); cardiac magnetic resonance quantitative flow offers a reliable non-invasive alternative when shunts or severe regurgitation invalidate thermodilution. Cardiac index (CI = CO / body surface area) is preferred over absolute CO in clinical reporting. Any CO error propagates inversely into PVR: overestimating CO lowers PVR and can miss pulmonary arterial hypertension (PAH), whereas underestimating CO falsely elevates PVR ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-- **Read the wedge pressure at end-diastole,** just before the C-wave, taking the mean of the a-wave; avoid measurement during or immediately after ectopic beats. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- **In atrial fibrillation,** measure 130–160 ms after QRS onset, before the V-wave. The value may still overestimate left ventricular end-diastolic pressure, and direct measurement of LVEDP is the fallback when it looks implausible. ([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
-- **Large V-waves** — severe mitral regurgitation, poor left atrial compliance, ventricular septal defect — force a choice: use the mean wedge pressure *including* V-waves for resistance calculations, and the mean *excluding* them to estimate ventricular end-diastolic pressure. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Two rules of thumb check the tracing:** the wedge pressure must be at or below diastolic pulmonary artery pressure, and clear a- and v-waves must be visible. If the c-wave is indeterminate, gate the measurement to the QRS — valid only in the absence of large V-waves. ([[sources/rhc-hf-ehj-2025]])
-- **Confirm the wedge.** Discard the first 5–10 mL, then show that the wedged saturation is within 3–5% of systemic pulse oximetry. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Over-wedging** — an over-inflated balloon — abolishes the a- and v-waves and falsely raises the wedge pressure. Deflate, retract into the right ventricle and re-advance. ([[sources/rhc-hf-ehj-2025]])
+### PAWP Technique and Waveform Pitfalls
+
+Measure PAWP at end-diastole just before the c-wave, taking the mean of the a-wave, and exclude ectopic beats and post-ectopic beats ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]). In atrial fibrillation, measure 130–160 ms after QRS onset before the V-wave; because this value may still overestimate left ventricular end-diastolic pressure (LVEDP), obtain direct LVEDP when the tracing appears discordant ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]). Large V-waves (severe mitral regurgitation, stiff left atrium, or ventricular septal defect) require dual convention: include V-waves in the mean PAWP for PVR calculation, and exclude them when estimating LVEDP.
+
+Verify every wedge tracing with three checks: PAWP must be at or below diastolic pulmonary artery pressure (dPAP), clear a- and v-waves should be visible (if the c-wave is indeterminate without large V-waves, gate to the QRS), and after discarding the first 5–10 mL of blood, wedged oxygen saturation must be within 3–5% of systemic pulse oximetry ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]; [[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]). Over-wedging from an over-inflated balloon flattens a- and v-waves and produces a falsely elevated pressure; deflate immediately, retract to the right ventricle, and re-advance.
 
 ### Respiratory Cycle and Procedural Conduct
 
-- All pressures are read at end-expiration, without breath-holding or a Valsalva manoeuvre. Where respiratory swings are large — COPD, obesity, mechanical ventilation, hyperventilation — average across three or four cycles, or report both the end-expiratory and the averaged value. ([[sources/rhc-hf-ehj-2025]], rating: high; [[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
-- Fasting is not required and prescribed medications continue. Defer intravenous sedation, which alters breathing pattern and vascular tone; topical or local anaesthesia is preferred, with oral premedication if anxiolysis is needed. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- Do not read from automated monitor averages: the algorithms account for neither respiration nor ectopy. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Measure in euvolemia where possible.** After aggressive diuresis the wedge pressure is falsely low, which overestimates pulmonary vascular resistance and can manufacture a pre-capillary diagnosis. In decompensated states, ventricular interdependence raises the wedge pressure and mimics isolated post-capillary physiology. Diurese first. ([[sources/rhc-hf-ehj-2025]])
+Read all pressures at end-expiration without breath-holding or Valsalva maneuvers. When intrathoracic swings are pronounced—chronic obstructive pulmonary disease, obesity, mechanical ventilation, or hyperventilation—average across three to four respiratory cycles or report both end-expiratory and averaged values ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]; [[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]). Do not rely on automated monitor averages because algorithms ignore respiration and ectopy.
 
-### Mixed Venous Saturation and Shunt Detection
+Fasting is unnecessary, and prescribed baseline medications should continue. Defer intravenous sedation whenever possible because it alters ventilatory drive and vascular tone; topical or local anesthesia is preferred, with oral premedication if anxiolysis is required ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]). Perform baseline studies near euvolemia: aggressive diuresis can falsely depress PAWP and inflate calculated PVR into a pre-capillary misdiagnosis, whereas overt decompensation raises PAWP via ventricular interdependence and mimics isolated post-capillary disease ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-- Sample from the pulmonary artery. A saturation above 75% should prompt a stepwise oximetry run to exclude a left-to-right shunt. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- It falls in progressive cardiogenic shock (Stages C–E) and rises in late septic shock. ([[sources/rhc-hf-ehj-2025]])
+### Mixed Venous Saturation, Shunt Detection, and Safety
 
-### Safety and Contraindications
+Obtain mixed venous saturation (SvO2) from the pulmonary artery; a value above 75% should prompt a stepwise oximetry run to evaluate for a left-to-right shunt ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]). SvO2 declines in progressive cardiogenic shock (Stages C–E) and rises in late distributive/septic shock.
 
-- Serious adverse events occur in about 1.1% and procedure-related death in about 0.055% in experienced pulmonary hypertension centres. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- **Pulmonary artery perforation is the feared complication.** Relative contraindications are right atrial or ventricular thrombus or tumour, a pacemaker implanted within the past month, a mechanical right heart valve and a tricuspid clip. ([[sources/rhc-hf-ehj-2025]])
+In experienced PH centers, serious adverse events occur in ~1.1% and procedure-related death in ~0.055%. Pulmonary artery perforation is the most feared complication. Relative contraindications include right atrial or ventricular thrombus or tumor, pacemaker implantation within the prior month, a mechanical right-heart valve, and a tricuspid edge-to-edge clip ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-### Reference Values
+### Normal Hemodynamic Reference Values
 
-| Variable | Formula | Normal | Clinical application |
+| Variable | Formula | Normal Range | Primary Clinical Application |
 |---|---|---|---|
-| RAP | Direct | 2–6 mmHg *(0–6 in [[sources/rhc-hf-jacchf-2024]])* | RV failure, shock staging |
-| RV pressure | Direct | Systolic 20–34; diastolic 0–6 mmHg | RV failure; RVOT obstruction |
-| PA pressure | Direct | Systolic 20–34; diastolic 8–12 mmHg | Pulmonary hypertension; RV afterload |
+| RAP | Direct | • 2–6 mmHg ([[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]])<br>• 0–6 mmHg ([[sources/rhc-hf-jacchf-2024\|JACC HF 2024]]) | RV failure, shock staging |
+| RV pressure | Direct | Systolic 20–34 mmHg; diastolic 0–6 mmHg | RV failure, RVOT obstruction |
+| PA pressure | Direct | Systolic 20–34 mmHg; diastolic 8–12 mmHg | Pulmonary hypertension, RV afterload |
 | mPAP | Direct | 8–20 mmHg | PH diagnosis (>20 mmHg) |
-| PAWP | Direct | ≤13 mmHg | LV filling pressure; PH classification |
-| CO | Direct | 4–8 L/min | Pump function |
-| CI | CO/BSA | 2.5–4.0 L/min/m² | Standardised pump function |
-| PVR | (mPAP − PAWP)/CO | 0.3–2.0 WU | Pulmonary vascular disease |
-| TPG | mPAP − PAWP | ≤12 mmHg | Pulmonary vascular disease; transplant candidacy |
-| DPG | dPAP − PAWP | <7 mmHg | Pulmonary artery remodelling marker |
-| RAP:PAWP | Direct | <0.5 | Biventricular failure, constrictive physiology |
-| SVRI | (MAP − RAP)/CI | ~10–15 WU | Shock differentiation |
-| CPO | (CO × MAP)/451 | ~0.8–1.1 W | Cardiogenic shock severity |
-| RVSWI | (CI/HR) × (mPAP − RAP) × 0.0136 | ~5–10 g·m/m²/beat | RV workload; LVAD risk |
-| PAPI | (sPAP − dPAP)/RAP | >~0.9–1.0 | RV pulsatility; cardiogenic shock |
+| PAWP | Direct | • ≤13 mmHg ([[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]])<br>• 4–14 mmHg ([[sources/rhc-hf-jacchf-2024\|JACC HF 2024]]) | LV filling pressure, PH classification |
+| CO | Direct | 4–8 L/min | Global pump output |
+| CI | CO / BSA | 2.5–4.0 L/min/m² | Standardized pump output |
+| PVR | (mPAP − PAWP) / CO | 0.3–2.0 WU | Pulmonary vascular disease |
+| TPG | mPAP − PAWP | ≤12 mmHg | Pulmonary vascular disease, transplant candidacy |
+| DPG | dPAP − PAWP | <7 mmHg | Pulmonary arterial remodeling marker |
+| RAP:PAWP | Direct ratio | <0.5 | Biventricular failure, constrictive physiology |
+| SVRI | (MAP − RAP) / CI | ~10–15 WU | Shock differentiation |
+| CPO | (CO × MAP) / 451 | ~0.8–1.1 W | Cardiogenic shock severity |
+| RVSWI | (CI / HR) × (mPAP − RAP) × 0.0136 | ~5–10 g·m/m²/beat | RV workload, LVAD risk |
+| PAPi | (sPAP − dPAP) / RAP | >~0.9–1.0 | RV pulsatility, cardiogenic shock |
 
-([[sources/rhc-hf-ehj-2025]], rating: high)
+## Other Subtopics & Evidences
 
-**The normal ranges are not uniform across sources.** The practical-guidance review gives RA 0–6, RV systolic 20–34 and diastolic 0–6, PA systolic 20–34 and diastolic 8–12, and PCWP 4–14 mmHg ([[sources/rhc-hf-jacchf-2024]], rating: high). Two entries above differ from that set and are left visible rather than reconciled: RAP is given as 2–6 mmHg here against 0–6 there, and PAWP as ≤13 mmHg against a 4–14 mmHg range. The gaps reflect different reference populations rather than a dispute about physiology, but a right atrial pressure of 1 mmHg or a wedge pressure of 14 mmHg sits inside one range and outside the other — so a quoted "normal" should name its source.
+- **Indicator-dilution error mechanisms:** Thermodilution error arises from injectate warming, conductive catheter losses, respiratory cycling, and indicator recirculation; pulse-contour and lithium-dilution alternatives carry distinct calibration and vascular-tone limits detailed in [[concepts/Cardiac-Output-Measurement|Cardiac Output Measurement]] ([[sources/co-indicator-anesthanalg-2010|Reuter 2010]]).
+- **Reference-population discrepancy:** Because RAP (2–6 vs 0–6 mmHg) and PAWP (≤13 vs 4–14 mmHg) differ slightly between major syntheses, borderline measurements such as RAP 1 mmHg or PAWP 14 mmHg should cite the reference source explicitly ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]; [[sources/rhc-hf-jacchf-2024|JACC HF 2024]]).
 
-## Contradictions / Open Questions
+## Knowledge Gaps
 
-- **The two principal sources disagree on normal ranges.** Right atrial pressure is 2–6 mmHg in one and 0–6 in the other; the wedge pressure is ≤13 mmHg in one and 4–14 in the other. The table retains both values rather than choosing, because neither source explains its reference population. ([[sources/rhc-hf-ehj-2025]], rating: high; [[sources/rhc-hf-jacchf-2024]], rating: high)
-- **Thermodilution in significant tricuspid regurgitation is contested.** One synthesis states it remains accurate, contrary to common belief; the methodological comparison reports error that changes direction with flow state — overestimation in low flow, underestimation in high flow — and does not settle the severity dependence. The likely explanation is that the two bodies of work studied different grades of regurgitation decades apart, which no study has reconciled. ([[sources/rhc-hf-ehj-2025]]; [[sources/co-indicator-anesthanalg-2010]])
-- **The reference method is the least available one.** Direct Fick is the standard and requires measured oxygen consumption; indirect Fick is confirmed inaccurate. Most laboratories therefore report thermodilution by default, which means the default output carries an error nobody measures. ([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
-- **The mid-thoracic zero corresponds to the left atrium only "in most patients".** No alternative reference is defined for the patients in whom it does not, and the 0.8 mmHg per centimetre sensitivity means the wedge pressure absorbs that uncertainty more than any other measurement. ([[sources/rhc-hf-ehj-2025]])
-- **Wedge pressure in atrial fibrillation remains approximate.** The 130–160 ms rule is a convention, not a validation, and the escape route — direct LVEDP measurement — is not standardised across laboratories. ([[sources/hemodynamic-hf-pht-aha-2026]])
+- **Non-uniform normal ranges across major reviews:** Neither the 2025 EHJ review nor the 2024 JACC HF practical guidance specifies the exact underlying reference cohort explaining why RAP starts at 2 vs 0 mmHg and PAWP ends at 13 vs 14 mmHg ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]; [[sources/rhc-hf-jacchf-2024|JACC HF 2024]]).
+- **Thermodilution in severe tricuspid regurgitation:** Contemporary HF synthesis states thermodilution remains accurate contrary to older belief, whereas the indicator-dilution review reports flow-dependent bias (overestimation at low flow, underestimation at high flow); no modern head-to-head study stratifies bias cleanly across TR grades ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]; [[sources/co-indicator-anesthanalg-2010|Reuter 2010]]).
+- **Availability gap for reference CO measurement:** Direct Fick is the reference standard but rarely available, while indirect Fick is inaccurate; default thermodilution therefore leaves unmeasured residual bias in routine practice ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
+- **Mid-thoracic zeroing exceptions:** The mid-thoracic plane approximates the left atrium only in most patients, with no validated anatomical alternative defined for exceptions despite 0.8 mmHg/cm sensitivity ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
+- **Unvalidated atrial fibrillation PAWP gating:** The 130–160 ms post-QRS convention lacks prospective validation, and fallback direct LVEDP measurement is not standardized across laboratories ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
 
-## Connections
+## Related Topics & Sources
 
-- Part of [[concepts/Right-Heart-Catheterization]] — the parent overview
-- [[concepts/RHC-Haemodynamic-Interpretation]] — what the measured numbers mean
-- [[concepts/RHC-Clinical-Applications]] — the disease contexts these measurements serve
-- [[concepts/Cardiac-Output-Measurement]] — method comparison and sources of output error
-- [[concepts/Pulmonary-Hypertension]] — the diagnostic framework the pressures feed
-- [[concepts/Right-Ventricular-Failure]] — the chamber the pressures describe
-- [[concepts/Intracardiac-Shunts]] — the oximetry run and shunt calculation
-- [[concepts/Primary-Mitral-Regurgitation]] — the lesion that produces large V-waves
+### Related Topics
 
-## Sources
+- [[concepts/Right-Heart-Catheterization|Right Heart Catheterization]]: parent hub
+- [[concepts/RHC-Haemodynamic-Interpretation|RHC Hemodynamic Interpretation]]: thresholds, provocation, and vasodilator testing
+- [[concepts/RHC-Clinical-Applications|RHC Clinical Applications]]: disease-specific decision rules
+- [[concepts/Cardiac-Output-Measurement|Cardiac Output Measurement]]: indicator-dilution and alternative CO methods
+- [[concepts/Pulmonary-Hypertension|Pulmonary Hypertension]]: diagnostic framework
+- [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]]: RV dysfunction and PAPi
+- [[concepts/Intracardiac-Shunts|Intracardiac Shunts]]: oximetry runs and shunt calculations
+- [[concepts/Primary-Mitral-Regurgitation|Primary Mitral Regurgitation]]: large V-wave physiology
 
-- [[sources/rhc-hf-ehj-2025]]
-- [[sources/hemodynamic-hf-pht-aha-2026]]
-- [[sources/rhc-hf-jacchf-2024]]
-- [[sources/co-indicator-anesthanalg-2010]]
+### Sources
+
+- [[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]
+- [[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]
+- [[sources/rhc-hf-jacchf-2024|JACC HF 2024]]
+- [[sources/co-indicator-anesthanalg-2010|Reuter 2010]]

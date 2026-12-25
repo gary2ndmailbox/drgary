@@ -7,183 +7,125 @@ tags:
   - hemodynamics
   - right-heart-catheterization
   - right-ventricular-remodeling
-last_updated: 2026-10-15
-aliases: ["RV Failure", "RVF", "Right Heart Failure"]
-summary: "Right ventricular (RV) failure is a clinical syndrome of inadequate right ventricular output relative to venous return, arising from abnormalities of preload, afterload, contractility, or lusitropy — or any..."
+  - cardiogenic-shock
+  - mechanical-circulatory-support
+  - pulmonary-artery-catheter
+  - pulmonary-arterial-capacitance
+last_updated: 2026-12-26
+aliases: ["RV Failure", "RVF", "Right Heart Failure", "Pulmonary Artery Pulsatility Index", "PAPi"]
+summary: "Clinical syndrome of inadequate right ventricular output relative to venous return from preload, afterload, contractility, or lusitropy dysfunction, integrating hemodynamic assessment including PAPi, diagnostic imaging, mechanistic phenotyping, and acute-to-chronic management."
 ---
 
 # Right Ventricular Failure
 
-## Definition
-Right ventricular (RV) failure is a clinical syndrome of inadequate right ventricular output relative to venous return, arising from abnormalities of preload, afterload, contractility, or lusitropy — or any combination thereof. It manifests as systemic venous congestion (elevated JVP, oedema, ascites, hepatic congestion) and/or reduced cardiac output. The right ventricle plays a critical prognostic role in left heart failure, pulmonary arterial hypertension, acute PE, and COVID-19 — a fact historically underestimated.
+## Introduction
+Right ventricular (RV) failure is a clinical syndrome of inadequate RV output relative to venous return caused by abnormalities of preload, afterload, contractility, lusitropy, or a combination thereof, manifesting as systemic venous congestion and/or reduced cardiac output ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). Because RV function drives prognosis across left heart failure, pulmonary hypertension (PH), acute pulmonary embolism (PE), and cardiogenic shock, accurate hemodynamic characterization, including the pulmonary artery pulsatility index (PAPi), guides mechanism-specific therapy.
 
-## Key Concepts
+## Guideline Recommendations Summary
 
-### Anatomy and Physiology
-- RV is a thin-walled crescent-shaped structure derived from the secondary heart field; sits anterior, just beneath the sternum
-- Mechanically integrated with the LV via the interventricular septum; the LV contributes ~25–30% of RV contractile function via systolic ventricular interdependence
-- Contractile pattern: helical septal myofibrils → longitudinal shortening (dominant); RV free wall circumferential fibres → transverse shortening (minor contribution normally)
-- Removal of effective RV function (Fontan procedure) → 40% reduction in exercise capacity, confirming the RV is essential even in disease ([[sources/rvfailure-nejm-2023]], rating: very high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Echocardiographic RV threshold in acute PE vs general assessment | • General RV assessment defines TAPSE ≥17 mm as normal<br>• 2026 AHA/ACC acute PE guideline Table 4 defines TAPSE <1.6 cm as abnormal and lists eight RV parameters to report together | • 16 to 17 mm falls into a gray zone between general and PE criteria<br>• Acute PE cutoffs are adapted from ASE general norms rather than PE-validated cohorts | • [[sources/rvfailure-nejm-2023\|NEJM 2023]] (very high)<br>• [[sources/acute-pe-aha-2026\|AHA/ACC PE 2026]] (very high; Table 4, no COR/LOE stated on threshold) |
+| PAPi interpretation and thresholds | • Composite RHC index: (sPAP − dPAP) / RAP, not a direct measure of RV contractility<br>• Apply population-specific cutoffs only within matching disease states | • Acute inferior MI (≤0.9), post-LVAD (<1.85), advanced HF (<3.65), PAH (<3.7), and ECPELLA weaning (≥1.0) are non-interchangeable<br>• Not predictive of 30-day mortality in SHOCK trial/registry | • [[sources/papi-ejhf-2020\|EJHF 2020]] (high)<br>• [[sources/mcs-jic-2023\|JIC 2023]] (high)<br>• No formal COR/LOE |
+| Preload and volume management | • Cautious volume loading only in relative hypovolemia (acute RV MI, submassive PE)<br>• Target negative fluid balance with IV loop diuretics or hemofiltration in PH/PAH with RV failure | • Aggressive fluid loading worsens septal shift, TR, and LV filling when RV is already dilated<br>• Single-dose furosemide outperformed placebo in intermediate-risk PE | • [[sources/PHT-RVsupport-WSPH-2019\|WSPH 2019]] (high)<br>• [[sources/rvfailure-nejm-2023\|NEJM 2023]] (very high)<br>• Expert consensus, no formal COR/LOE |
+| Afterload reduction by PH group | • Group 1 PAH: upfront ERA plus PDE5i, prostacyclin pathway agents, and sotatercept<br>• ICU acute severe PH/RV failure: IV prostacyclin (epoprostenol) preferred; consider upfront triple therapy | • Group 2 LHD-PH: pulmonary vasodilators (PDE5i) contraindicated after SIOVAC harm; lower LA pressure with GDMT<br>• Group 3: inhaled treprostinil; Group 4: PEA first-line or BPA | • [[sources/PHT-RVsupport-WSPH-2019\|WSPH 2019]] (high)<br>• [[sources/rv-failure-aha-2026\|AHA 2026]] (very high)<br>• [[sources/rvfailure-nejm-2023\|NEJM 2023]] (very high) |
+| Severe TR in advanced heart failure | Transcatheter tricuspid-valve repair plus medical therapy reduces hard clinical events compared with medical therapy alone in selected severe TR with advanced HF | • 3-year death or HF hospitalization HR 0.40 (95% CI 0.29 to 0.55); post hoc NNT 4 at 1 year<br>• 1-year survival alone was not statistically significant | • [[sources/TRIC-I-HF-NEJM-2026\|TRIC-I-HF 2026]] (very high; RCT)<br>• No formal guideline COR/LOE yet |
+| Inotropes, vasopressors, and mechanical support | • Dobutamine or milrinone for contractility; norepinephrine or vasopressin to maintain perfusion<br>• Manage severe PH/RV failure at expert centers; awake VA-ECMO or PA-LA only as bridge to transplant in evaluated candidates | • Isolated RVAD is contraindicated in severe PAH due to pulmonary hemorrhage and LV diastolic overload<br>• Avoid intubation and general anesthesia whenever possible in severe PH/RV failure | • [[sources/PHT-RVsupport-WSPH-2019\|WSPH 2019]] (high)<br>• [[sources/rvfailure-nejm-2023\|NEJM 2023]] (very high)<br>• Expert consensus, no formal COR/LOE |
 
-### Pathophysiology — Adaptive to Maladaptive Transition
+## Detailed Discussion
 
-#### Adaptive Phase (Homeometric Adaptation)
-- Chronic afterload increase → concentric RV hypertrophy with maintained stroke volume
-- Neurohormonal activation (adrenergic tone) is initially compensatory
-- Maintained coupling: Ees rises proportionally to Ea; see [[concepts/RV-PA-Coupling]]
+### Anatomy, Physiology, and Pathophysiology of RV Failure
+The RV is a thin-walled, crescent-shaped chamber derived from the secondary heart field positioned anteriorly beneath the sternum ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). Helical septal myofibrils drive dominant longitudinal shortening, whereas circumferential free-wall fibers contribute less transverse shortening under normal conditions. Through systolic ventricular interdependence, the left ventricle (LV) supplies approximately 25% to 30% of RV contractile function; eliminating effective RV output via the Fontan procedure cuts exercise capacity by 40%, underscoring the RV's essential role even in compensated states.
 
-#### Maladaptive Phase (Heterometric Adaptation)
-- Neurohormonal activation becomes harmful: reduced β₁-adrenergic receptor density, depleted adrenergic effectors, failure of adenylate cyclase stimulation in response to β-agonists
-- RV dilates to maintain stroke volume → RV ischaemia from O₂ supply-demand mismatch
-- Eventually: O₂ demand exceeds supply → further contractility decline → ventriculoarterial uncoupling → RV failure ([[sources/rvfailure-nejm-2023]], rating: very high)
+Chronic pressure overload triggers an initial adaptive (homeometric) phase of concentric hypertrophy, compensatory adrenergic activation, and preserved stroke volume with maintained [[concepts/RV-PA-Coupling|RV–PA coupling]] (Ees rising proportionally to Ea). Transition to a maladaptive (heterometric) phase occurs when sustained neurohormonal drive downregulates β1-adrenergic receptor density, depletes effectors, and blunts adenylate cyclase signaling. Progressive dilation elevates wall stress and precipitates RV ischemia via capillary rarefaction and impaired right coronary artery flow proportional to RV mass and end-diastolic pressure, causing oxygen demand to outstrip supply and producing ventriculoarterial uncoupling ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high).
 
-#### Fibrosis
-- Cardiac fibroblast activation by mechanical stress, ischaemia, neurohormonal stimulation
-- Early fibrosis protects against RV dilatation; progressive fibrosis impairs diastolic function and excitation–contraction coupling
-- Most prominent at septal insertion points (peak mechanical stress) but also affects RV free wall
-- Highest collagen content: systemic sclerosis–associated PAH; lowest: CHD-related PH — partly explains better long-term RV adaptation in CHD ([[sources/rvfailure-nejm-2023]], rating: very high)
+Parallel tissue and metabolic remodeling reinforce decompensation:
+- **Fibrosis:** Mechanical stress, ischemia, and neurohormonal activation drive fibroblast collagen deposition. Early fibrosis restrains dilation, whereas progressive scarring (most prominent at septal insertion points and RV free wall) impairs diastole and excitation-contraction coupling. Collagen content is highest in systemic sclerosis-associated PAH and lowest in congenital heart disease (CHD)-related PH, partly explaining superior long-term adaptation in CHD ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high).
+- **Metabolic shift:** The healthy RV generates 60% to 90% of ATP through fatty acid oxidation (FAO). Hypertrophy-induced relative hypoxia activates hypoxia-inducible factor-1, upregulating glycolysis and suppressing FAO; FDG-PET glucose uptake inversely tracks RV function and partially reverses with pulmonary vasodilators. Newer PET tracers (⁶⁸Ga-Dotatate for inflammation and ¹¹C-CGP-12177 for β-adrenergic receptor density) expand mechanistic phenotyping ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high).
+- **Modifiable metabolic risk factors:** Diabetes impairs RV systolic and diastolic performance via fibrosis, inflammation, microvascular ischemia, and lipotoxicity; obesity compounds burden through higher preload, pulmonary afterload, pericardial constraint, impaired sarcomere function, sleep-disordered breathing, and proinflammatory adipokines ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high).
 
-#### RV Ischaemia
-- Increased wall stress with hypertrophy increases O₂ demand
-- Capillary rarefaction and reduced right coronary arterial flow (proportional to RV mass and RVEDP) reduce supply
-- Right coronary artery flow impairment reported in PH patients; RV ischaemia = key mechanism of decompensation ([[sources/rvfailure-nejm-2023]], rating: very high)
+### Diagnostic Evaluation and Multimodality Imaging
+Clinical assessment captures systemic venous congestion and low output: dyspnea, lower-extremity edema, early satiety, abdominal fullness, fatigue, exertional intolerance, and right-upper-quadrant tenderness, alongside elevated jugular venous pressure (JVP), RV heave, loud P2, tricuspid regurgitation (TR) murmur, pulsatile liver, hepatojugular reflux, ascites, and edema ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). History should screen for coronary disease, left heart failure, valvular disease, lung disease, venous thromboembolism, connective tissue disease, HIV, anorexigen exposure, and family history of PAH (20% of apparently idiopathic PAH carries a heritable mutation). Electrocardiography shows right atrial dilation, right axis deviation, RV hypertrophy, or inferior ST-segment changes (with right-sided leads for RV myocardial infarction). BNP and NT-proBNP are sensitive but nonspecific, performing best when left heart failure is absent.
 
-#### Metabolic Dysfunction
-- Normal RV derives 60–90% of ATP from fatty acid oxidation (FAO)
-- Progressive hypertrophy → relative hypoxia → HIF-1 activation → glycolytic enzyme upregulation + FAO suppression
-- Glucose uptake (FDG-PET) correlates inversely with RV function; partially reversed by pulmonary vasodilator therapy
-- Whether the glycolytic shift is adaptive or maladaptive remains unresolved ([[sources/rvfailure-nejm-2023]], rating: very high)
-- Advanced cardiac PET (⁶⁸Ga-Dotatate for inflammation, ¹¹C-CGP-12177 for β-adrenergic density) adds mechanistic information ([[sources/rv-failure-aha-2026]], rating: very high)
+- **Echocardiography:** Core systolic indices include tricuspid annular plane systolic excursion (TAPSE; general normal ≥17 mm), lateral tricuspid annular tissue Doppler velocity, fractional area change, RV free-wall longitudinal strain, and the TAPSE/PASP coupling surrogate. An eccentricity index (anteroposterior/septolateral ratio) >1 indicates RV overload (diastolic septal flattening for volume overload; systolic for pressure overload), and a dilated IVC without inspiratory collapse indicates elevated right atrial pressure (RAP). Four-dimensional echocardiography supplies RV ejection fraction (RVEF) and volumetric SV/ESV coupling ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high).
+- **Acute PE criteria discrepancy:** Table 4 of the 2026 AHA/ACC acute PE guideline sets TAPSE <1.6 cm as abnormal, creating a 16 to 17 mm gray zone against general norms (≥17 mm). It also defines RV end-diastolic diameter >30 mm, RV basal diameter >42 mm, RV/LV ratio >0.9, tricuspid systolic velocity >2.6 m/sec, pulmonary acceleration time <90 ms, and RV/atrial gradient >30 mm Hg, recommending that all eight parameters be reported together because accuracy improves when more than one is abnormal ([[sources/acute-pe-aha-2026|AHA/ACC PE 2026]], rating: very high). See [[entities/Pulmonary-Embolism]] and [[concepts/Acute-PE-Clinical-Categories]].
+- **Cardiac MRI (CMR):** Reference standard for RV volume, RVEF, and mass. Stroke volume index, RV end-systolic volume index, and SV/ESV ratio offer sensitive risk stratification across a wider physiologic range than RVEF alone when RVEF is mildly to moderately reduced ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). Late gadolinium enhancement (LGE) and extracellular volume mapping distinguish replacement scar (septal insertion points) from dynamic interstitial fibrosis, while CMR identifies fibrofatty free-wall changes in arrhythmogenic RV cardiomyopathy (ARVC). Four-dimensional flow CMR quantifies RV/RA morphology, TR impact, and PH probability compared with right heart catheterization (RHC) ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high).
+- **Right heart catheterization and pressure-volume loops:** Invasive [[concepts/Right-Heart-Catheterization|RHC]] measures mPAP, PAWP, cardiac output (CO), RAP, RVEDP, PVR, pulmonary arterial compliance, and arterial elastance, generating derived surrogates including stroke volume index, RAP/PAWP ratio, RV stroke work index (RVSWI), and PAPi; pressure-only preload estimates carry key limitations (see [[concepts/RHC-Haemodynamic-Interpretation|RHC Hemodynamic Interpretation]]). Conductance-catheter pressure-volume loops with preload reduction remain the gold standard for [[concepts/RV-PA-Coupling|RV–PA coupling]] (optimal Ees/Ea 1.5 to 2.0; uncoupling <0.6 to 0.8), while single-beat and hybrid RHC plus CMR/3D echo methods remain under validation ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high).
 
-#### Obesity and Diabetes as Modifiable Risk Factors
-- Diabetes associated with worse RV systolic and diastolic function via fibrosis, inflammation, microvascular ischaemia, lipotoxicity
-- Obesity contributes via: increased preload, afterload (pulmonary pressure), pericardial constraint, impaired sarcomere function, sleep-disordered breathing, circulating proinflammatory adipokines ([[sources/rvfailure-nejm-2023]], rating: very high)
+### Pulmonary Artery Pulsatility Index (PAPi): Derivation, Cutoffs, and Caveats
+PAPi is an RHC-derived ratio originally introduced for RV infarction and shock to evaluate right heart performance without thermodilution CO or echocardiographic windows: **PAPi = (sPAP − dPAP) / RAP**, equivalently pulmonary artery pulse pressure (PAPP) divided by RAP ([[sources/papi-ejhf-2020|EJHF 2020]], rating: high). Although PAPi correlates more strongly with maximal RV myocyte force generation (Aslam 2021) than other conventional RHC indices ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high), it is **not a direct measure of RV contractility**.
 
-### Diagnosis and Evaluation
+Rearranging pulmonary arterial capacitance (PAC = RV stroke volume / PAPP) yields **PAPP = RV stroke volume / PAC**, establishing four coupled determinants of PAPi:
+- **RV stroke volume (SV):** Higher SV increases PAPP and raises PAPi.
+- **Pulmonary arterial capacitance (PAC):** Lower PAC steepens the SV-to-PAPP slope, raising PAPP and PAPi at constant SV. Normal PAC is roughly ≥4 mL/mmHg, falling to ~2.5 mL/mmHg in advanced HF and ~1.3 mL/mmHg in severe left heart disease (LHD)-associated PH. Because PAC and PVR follow a hyperbolic inverse relationship (nearly constant RC time constant), reducing PVR at very high baseline PVR produces minimal PAC gain (right-side plateau), blunting PAPi response to pulmonary vasodilators ([[sources/papi-ejhf-2020|EJHF 2020]], rating: high).
+- **Pulmonary artery wedge pressure (PAWP):** Elevated PAWP disproportionately reduces PAC relative to PVR (shifting the PVR-PAC hyperbola downward and leftward), raising PAPi even with unchanged PVR, SV, and RAP.
+- **Right atrial pressure (RAP):** Governed by the intersection of cardiac function and venous return curves. Volume loading in a failing RV elevates RAP without boosting SV, lowering PAPi; venoconstriction reduces the venous return slope, lowering both RAP and CO ([[sources/papi-ejhf-2020|EJHF 2020]], rating: high).
 
-#### Clinical Assessment
-- Symptoms: dyspnoea, lower-extremity oedema, early satiety, abdominal fullness, fatigue, exertional intolerance, RUQ tenderness
-- Signs: elevated JVP, RV heave, loud P₂, TR murmur, pulsatile liver, hepatojugular reflux, ascites, lower-extremity oedema
-- Historical clues: CAD, left heart failure, valvular disease, lung disease, VTE, connective tissue disease, HIV, anorexigen use; family history PAH (20% of "idiopathic" PAH carry heritable mutation)
-- ECG: right atrial dilatation, right axis deviation, RVH signs; inferior ST changes ± right-sided leads for RV MI
-- BNP/NT-proBNP: sensitive but non-specific; most useful in absence of left heart failure ([[sources/rvfailure-nejm-2023]], rating: very high)
+Because multiple combinations produce identical ratios, **PAPi values are non-unique**: Patient A (PAC 5 mL/mmHg, SV 50 mL, RAP 5 mmHg) and Patient B (PAC 1.5 mL/mmHg, SV 40 mL, RAP 14 mmHg) both yield PAPi ≈ 2.0 despite divergent hemodynamic states ([[sources/papi-ejhf-2020|EJHF 2020]], rating: high). Within homogeneous cohorts sharing similar PAC and PAWP, the SV/RAP ratio dominates and approximates the Frank-Starling relationship.
 
-#### Echocardiography
-- TAPSE (≥17 mm normal), tissue Doppler tricuspid annular velocity, fractional area change: quantitative RV systolic function measures
-- **TAPSE/PASP ratio:** Noninvasive surrogate for RV–PA coupling; moderately correlated with gold-standard Ees/Ea ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **RV free-wall longitudinal strain:** Sensitive RV dysfunction marker; prognostic across cardiovascular disease spectrum ([[sources/rvfailure-nejm-2023]], rating: very high)
-- Eccentricity index (AP/SL ratio >1) = RV overload; septal flattening in diastole = volume overload; in systole = pressure overload
-- Dilated IVC without inspiratory collapse = elevated RAP
-- 4D echo: RVEF and volumetric RV–PA coupling surrogate (SV/ESV ratio)
-- **Acute PE uses a different, lower TAPSE threshold.** General assessment takes **≥17 mm as normal**, whereas the 2026 AHA/ACC acute PE guideline (its Table 4) sets **TAPSE <1.6 cm as abnormal** for RV dysfunction in acute PE — leaving **16–17 mm in a gray zone where the two thresholds read as disagreeing**. That guideline specifies cut-offs for RV EDD (**>30 mm**), RV basal EDD (**>42 mm**), RV/LV ratio (**>0.9**), tricuspid systolic velocity (**>2.6 m/sec**) and tissue-Doppler evidence of PH (**pulmonary acceleration time <90 ms** or **RV/atrial gradient >30 mm Hg**), and requires that all eight RV parameters be reported together because **accuracy improves when more than one is abnormal**. Its cut-offs are adapted from ASE right-heart guidance and are therefore general norms rather than PE-validated. Full table on [[entities/Pulmonary-Embolism]]. ([[sources/acute-pe-aha-2026]], rating: very high)
+| Clinical Context | Study (n) | Reported Cutoff / Value | Key Diagnostic or Prognostic Performance |
+|---|---|---|---|
+| Acute RV / inferior MI | Korabathina 2012 (n=84) | ≤0.9 (often cited <0.9) | • 100% sensitivity, 98% specificity for in-hospital mortality or RV support<br>• Outperformed RA:PAWP and RVSW ([[sources/papi-ejhf-2020\|EJHF 2020]]) |
+| Post-LVAD RV failure | • Morine 2016 (n=132)<br>• Kang 2016 (n=85)<br>• Gudejko 2019 (n=110)<br>• Sayer 2017 (n=55)<br>• Raymer 2019 (n=216) | • <1.85 (Morine)<br>• 1.7 vs 3.6 (Kang)<br>• 1.5 vs 0.9 post-closure (Gudejko) | • Morine: 94% sensitivity, 81% specificity; exceeded RA:PAWP, RVSWI, RAP<br>• Kang: P<0.005; no patient >3.1 needed RVAD<br>• Sayer: lower with aortic incompetence (2.3 vs 3.6, P=0.01)<br>• Raymer: TAPSE plus HeartMate risk score superior to PAPi alone ([[sources/papi-ejhf-2020\|EJHF 2020]]) |
+| Advanced HF | Kochav 2018, ESCAPE (n=190) | <3.65 (median 2.35) | • 83% sensitivity, 31% specificity, 71% PPV for 6-month death or hospitalization<br>• Incomplete RHC data (190 of 433) ([[sources/papi-ejhf-2020\|EJHF 2020]]) |
+| Pulmonary arterial hypertension | Mazimba 2019 (n=272) | <3.7 lowest quartile (median 5.8) | 1-year survival 51% (<3.7) vs 75% (higher quartiles) ([[sources/papi-ejhf-2020\|EJHF 2020]]) |
+| Heart transplant AKI | Guven 2018 (n=595) | Lower PAPi + RAP ≥6 mmHg | Synergistically associated with increasing acute kidney injury severity ([[sources/papi-ejhf-2020\|EJHF 2020]]) |
+| Acute MI cardiogenic shock | Lala 2018, SHOCK trial/registry (n=139 + 258) | Mean PAPi 1.5 to 1.6 | Not significantly associated with 30-day mortality ([[sources/papi-ejhf-2020\|EJHF 2020]]) |
+| ECPELLA / VA-ECMO weaning | Three-step weaning protocol | ≥1.0 with RAP <15 mmHg | • Step 2 criterion at minimum VA-ECMO flow 1 to 1.5 L/min (range 1 to 2 L/min)<br>• If <1.0, halt weaning and evaluate RV failure ([[sources/mcs-jic-2023\|JIC 2023]]) |
 
-#### Cardiac MRI
-- Reference standard for RV size, RVEF, and mass
-- RVEF, stroke volume index, RVESVI: prognostic markers and risk stratification tools
-- **SV/ESV ratio:** Simplified RV–PA coupling surrogate; larger physiologic range than RVEF; more sensitive to change when RVEF mildly–moderately reduced ([[sources/rvfailure-nejm-2023]], rating: very high)
-- LGE and ECV quantification: replacement fibrosis (permanent scar, septal insertion points) vs interstitial fibrosis (dynamic)
-- 4D flow CMR: RV/RA morphology, TR impact, predicts PH vs RHC ([[sources/rv-failure-aha-2026]], rating: very high)
-- Aids ARVC diagnosis (fibrofatty RV free wall)
+**Setting-specific behavior and practical caveats:**
+- **Disease-state modifiers:** In advanced HF with PH, low PAC amplifies PAPP sensitivity to SV loss, making PAPi a sensitive tracker of progressive right heart failure even with stable RAP. After LVAD implantation, LV unloading rapidly lowers PAWP and raises PAC, flattening the SV-to-PAPP slope so PAPi loses sensitivity unless RAP rises concurrently. In restrictive versus dilated cardiomyopathy at matched PAWP and SV, higher stiffness raises RAP and lowers PAPi. Sodium nitroprusside in severe LHD-PH reduced PAPi modestly in responders (2.43 to 2.01) as both PA and RA pressures fell, with no change in non-responders (2.41 to 2.40) ([[sources/papi-ejhf-2020|EJHF 2020]], rating: high).
+- **RAP = 0 mmHg (mathematical instability):** As RAP approaches zero, the denominator causes division-by-zero distortion, inflating PAPi toward infinity or extreme artifactual values that do not reflect superior RV contractility.
+- **Severe tricuspid regurgitation (TR):** Large regurgitant v-waves elevate mean RAP in the denominator, depressing PAPi and potentially overstating intrinsic RV systolic failure relative to forward stroke volume.
+- **Low pulmonary pulse pressure:** When PAPP is narrow (such as severe low-output shock or high-compliance states), small transducer zeroing errors, damping, or respiratory swing produce disproportionately large relative errors in PAPi.
+- **VA-ECMO preload confound:** Retrograde aortic flow increases venous return and can elevate RAP artificially, depressing PAPi even when intrinsic RV function is adequate for weaning ([[sources/mcs-jic-2023|JIC 2023]], rating: high). See [[concepts/Cardiogenic-Shock|ECPELLA]] for the full three-step weaning framework.
 
-#### Right Heart Catheterisation
-- See [[concepts/Right-Heart-Catheterization]]
-- Measures: mPAP, PAWP, CO, RAP, RVEDP, PVR, PA compliance, PA elastance
-- RV function surrogates: stroke volume index, RAP/PAWP ratio, RV stroke work index, PAPi
-- **PAPi** most strongly correlated with maximal RV myocyte force generation (Aslam 2021) ([[sources/rvfailure-nejm-2023]], rating: very high)
-- PAPi is NOT a direct RV function measure — it reflects the composite of RV stroke volume, pulmonary arterial capacitance (PAC), and RAP; the same PAPi can arise from entirely different hemodynamic states across populations ([[sources/papi-ejhf-2020]], rating: high)
-- Pressure-only preload estimates have important limitations
+### Mechanistic Classification of RV Failure
+- **Excessive preload:** Acute severe TR is tolerated initially when afterload is normal, whereas chronic TR drives volume overload, dilation, and systolic failure ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). In TRIC-I-HF (n=360; severe TR, advanced HF, 81.7% cardiorenal, 46.2% cardiohepatic), transcatheter tricuspid-valve repair plus medical therapy beat medical therapy alone on the 1-year hierarchical win ratio (2.42, 95% CI 1.76 to 3.33; P<0.001) and lowered 3-year death or HF hospitalization (33.3% vs 61.8%; Kaplan-Meier freedom 52.4% vs 21.0%; HR 0.40, 95% CI 0.29 to 0.55; P<0.001; post hoc NNT 4 at 1 year) ([[sources/TRIC-I-HF-NEJM-2026|TRIC-I-HF 2026]], rating: very high). Secondary 1-year survival alone was nonsignificant (86.5% vs 82.5%; HR 0.74, 95% CI 0.42 to 1.29), and 3-year follow-up completeness was 20.5%. Intracardiac left-to-right shunts (bubble contrast echo or RHC oximetric run) and high-flow hemodialysis arteriovenous fistulas also impose chronic RV volume overload.
+- **Excessive afterload:** Acute PE is the archetype of sudden, poorly tolerated afterload surge, often showing McConnell's sign (midwall free-wall akinesis with apical hypercontractility) and diagnosed primarily by CT pulmonary angiography ([[entities/Pulmonary-Embolism]]). Acute lung injury compounded by positive-pressure ventilation acutely magnifies RV afterload. Chronic PH Groups 1 to 5 represent sustained pressure overload ([[concepts/Pulmonary-Hypertension]]).
+- **Impaired contractility:** RV myocardial infarction from proximal right coronary artery occlusion presents with hypotension, elevated JVP, and clear lungs, demanding urgent reperfusion ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). Other causes include myocarditis (usually biventricular), post-cardiac surgery and post-LVAD dysfunction (altered septal geometry, loss of LV contribution, pericardial/free-wall anchoring), left heart failure (the most common overall cause via chronic preload elevation and shared myopathy), ARVC ([[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]], with sarcoidosis as a mimic), systemic sclerosis-PAH (intrinsically depressed sarcomere function), and atrial fibrillation (impaired RA emptying and reservoir function).
 
-#### Pressure–Volume Loops and RV–PA Coupling
-- See [[concepts/RV-PA-Coupling]]
-- Gold standard: invasive conductance catheters with preload reduction
-- Ees/Ea = 1.5–2.0: optimal; <0.6–0.8: uncoupling = worse outcomes
-- Single-beat methods and combined RHC + CMR/3D echo approaches being validated
+### Preload, Afterload, Contractility, and ICU Management
+- **Preload optimization:** Cautious volume loading may augment stroke volume only in relative hypovolemia (acute RV MI, selected submassive PE). In PH/PAH with elevated filling pressures, additional fluid worsens septal shift, TR, and LV filling; target negative fluid balance using IV loop diuretics or hemofiltration ([[sources/PHT-RVsupport-WSPH-2019|WSPH 2019]], rating: high). In intermediate-risk PE, single-dose furosemide improved clinical stabilization versus placebo (Lim 2022) ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). Chronic RV failure responds to diuretics or ultrafiltration to reduce annular dilation, wall stress, and septal bowing; splanchnic nerve ablation remains investigational.
+- **Afterload reduction:** Group 1 PAH warrants upfront ERA plus PDE5i combination therapy, prostacyclin pathway agents, and FDA-approved sotatercept (activin ligand trap improving RV–PA coupling in STELLAR) ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high). In acute severe PAH/RV failure in the ICU, IV prostacyclin (epoprostenol) is preferred for rapid potency, with favorable short- and mid-term outcomes reported for upfront triple therapy (IV epoprostenol, PDE5i, and ERA) in newly diagnosed PAH ([[sources/PHT-RVsupport-WSPH-2019|WSPH 2019]], rating: high). Group 3 lung-disease PH benefits from inhaled treprostinil; Group 4 chronic thromboembolic PH requires surgical pulmonary endarterectomy first-line or [[concepts/Balloon-Pulmonary-Angioplasty|balloon pulmonary angioplasty]] for inoperable disease. In Group 2 LHD-PH, pulmonary vasodilators (PDE5i) are contraindicated after SIOVAC showed harm with sildenafil following left-sided valve correction; lower left atrial pressure with GDMT instead ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). Treat sleep-disordered breathing to reduce hypoxia-driven vasoconstriction.
+- **Contractility, pressors, and temporary MCS:** Treat reversible drivers first (urgent reperfusion in RV MI, immunosuppression in myocarditis or sarcoidosis). Dobutamine boosts CO and SV most commonly in acute RV failure; milrinone is effective but must avoid systemic hypotension (worsening RV ischemia and LV perfusion). Levosimendan outperformed dobutamine in animal models but lacks robust PH-specific clinical data; digoxin evidence is mixed ([[sources/PHT-RVsupport-WSPH-2019|WSPH 2019]], rating: high). Norepinephrine and vasopressin are preferred vasopressors (low-dose vasopressin may offer modest pulmonary vasodilation of uncertain clinical significance). **Isolated RVAD is contraindicated in severe PAH** because excess pulmonary flow risks pulmonary hemorrhage and LV diastolic overload with edema; VA-ECMO is preferred in refractory shock ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). Engage palliative care early alongside disease-directed therapy for intractable RV failure.
+- **ICU bundle for PH/PAH with acute RV failure:** Manage at expert centers offering medical therapy, extracorporeal life support (ECLS), and transplantation (see [[concepts/PAH-Treatment]]) ([[sources/PHT-RVsupport-WSPH-2019|WSPH 2019]], rating: high). Immediately address precipitants: rapid cardioversion for atrial fibrillation/flutter, broad-spectrum antibiotics (evaluating gut bacterial translocation from bowel congestion), anemia, thyroid dysfunction, and medication nonadherence. Avoid intubation whenever possible because general anesthesia plus heightened RV afterload carries extreme mortality; use noninvasive ventilation cautiously for hypercapnia and maintain SpO2 >90%. Falling ScvO2, rising lactate, and declining urine output signal imminent death. ECLS (VA-ECMO or PA-LA) is established only as a bridge to transplantation in fully evaluated candidates, favoring awake non-intubated ECMO.
 
-### Classification by Mechanism
+## Other Subtopics & Evidences
+- **Long-term shock and weaning integration:** In combined VA-ECMO plus Impella support, PAPi ≥1.0 and RAP <15 mmHg form Step 2 of a structured three-step weaning protocol after end-organ stabilization (Step 1: normalized lactate, off vasopressors, improved filling pressures) and before Impella weaning (Step 3: PAWP <20 mmHg and cardiac power output ≥0.6 W) ([[sources/mcs-jic-2023|JIC 2023]], rating: high).
+- **Non-PAH etiologies and prognosis:** RV involvement worsens outcomes in left heart failure (both HFrEF and HFpEF), COVID-19, and acute PE, independent of LV ejection fraction ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high).
+- **Unresolved trial nuances in TRIC-I-HF:** Protocol enrichment for advanced risk occurred midway through enrollment (July 2023), selection remained at local heart-team discretion without central screening, and secondary endpoints lacked multiplicity adjustment ([[sources/TRIC-I-HF-NEJM-2026|TRIC-I-HF 2026]], rating: very high).
 
-#### Disorders of Excessive Preload
-- **Tricuspid regurgitation:** Acute severe TR is initially well-tolerated if afterload is normal; chronic TR causes volume overload, RV dilatation, progressive systolic dysfunction ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **Interrupting the TR–RV failure cycle is now a proven strategy:** TRIC-I-HF randomized 360 patients with severe TR and advanced heart failure (81.7% cardiorenal, 46.2% cardiohepatic) to transcatheter tricuspid-valve repair plus medical therapy or medical therapy alone. Repair reduced death or heart-failure hospitalization through 3 years by 60% (HR 0.40; 95% CI 0.29–0.55), with a post hoc NNT of 4 at 1 year — the first randomized evidence that relieving RV volume overload in established RV failure changes hard outcomes, not just symptoms ([[sources/TRIC-I-HF-NEJM-2026]] — very high)
-- **Intracardiac left-to-right shunts:** Detected by bubble contrast echo or oximetric run during RHC; quantified as shunt fraction
-- **Arteriovenous fistulas (HD access):** AV fistula flow correlates with RV dilatation and reduced RV systolic function ([[sources/rvfailure-nejm-2023]], rating: very high)
+## Knowledge Gaps
+- **Routine volume loading vs physiology:** Aggressive fluid resuscitation remains widespread in acute RV failure despite evidence that it lowers CO in euvolemic or congested patients; optimal invasive triggers for preload administration remain unstandardized ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high).
+- **PAPi validation and serial utility:** Published PAPi thresholds derive from retrospective or post hoc analyses with incomplete datasets (for example, ESCAPE and SHOCK) and lack prospective cross-population validation; no studies establish serial PAPi trajectories or therapeutic target deltas ([[sources/papi-ejhf-2020|EJHF 2020]], rating: high).
+- **VA-ECMO-adjusted PAPi:** No validated correction accounts for retrograde aortic flow elevating RAP during VA-ECMO weaning ([[sources/mcs-jic-2023|JIC 2023]], rating: high).
+- **Off-label PAH therapy in Group 2 PH:** Despite harm in SIOVAC and ENABLE, 77% of centers continue prescribing PAH-approved agents in non-Group 1 PH ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high).
+- **Absence of direct RV inotropes/lusitropes:** Existing therapies remain predominantly load-based, with no approved agent directly enhancing RV contractility or lusitropy ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high).
+- **Metabolic shift polarity and trajectory prediction:** Whether the FAO-to-glycolysis shift is protective or maladaptive remains unresolved, and individual transitions from adaptive to maladaptive remodeling remain poorly predictable without better contractile-reserve markers ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high).
 
-#### Disorders of Excessive Afterload
-- **Acute PE:** Prototype of acute, poorly-tolerated afterload surge; McConnell's sign (midwall RV free wall akinesis + apical hypercontractility); CT-PA preferred; see [[entities/Pulmonary-Embolism]]
-- **Acute lung injury + PPV:** Positive pressure ventilation magnifies RV afterload in ALI
-- **Chronic PH Groups 1–5:** See [[concepts/Pulmonary-Hypertension]] and [[concepts/Pulmonary-Hypertension]]
+## Related Topics & Sources
 
-#### Disorders of Contractility
-- **RV MI:** Proximal RCA occlusion; triad: hypotension, elevated JVP, clear lungs; inferior ST changes + right-sided ECG leads; urgent reperfusion ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **Myocarditis:** Usually bilateral; isolated RV myocarditis rare
-- **Post-surgical RV dysfunction:** Common after cardiac surgery and LVAD implantation (altered septal geometry, loss of LV contribution to RV, free wall anchoring effect)
-- **Left heart failure:** Most common cause of RV failure; LHF → chronic preload increase + same myopathic process affects RV; RV involvement worsens prognosis significantly ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **ARVC:** Fibrofatty dysplasia of RV → impaired contractility and RV failure; 2010 Task Force Criteria [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]; sarcoidosis can mimic ARVC
-- **Systemic sclerosis–PAH:** Unique depressed sarcomere function → worse outcomes than idiopathic PAH
-- **Atrial fibrillation:** Reduces RA emptying fraction and reservoir function → exacerbates RV failure physiology; commonly co-exists ([[sources/rvfailure-nejm-2023]], rating: very high)
+### Related Topics
+- [[concepts/RV-PA-Coupling]]
+- [[concepts/Right-Heart-Catheterization]]
+- [[concepts/RHC-Haemodynamic-Interpretation|RHC Hemodynamic Interpretation]]
+- [[concepts/Pulmonary-Hypertension]]
+- [[concepts/PAH-Risk-Stratification]]
+- [[concepts/PAH-Treatment]] (ECLS, VA-ECMO/PA-LA bridge, and lung transplantation in PH/PAH)
+- [[concepts/Balloon-Pulmonary-Angioplasty]]
+- [[concepts/Cardiogenic-Shock]] (including ECPELLA weaning protocol)
+- [[entities/Pulmonary-Embolism]]
+- [[concepts/Acute-PE-Clinical-Categories]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
+- [[entities/Heart-Failure]]
+- [[entities/HFpEF]]
 
-### Treatment
-
-#### Preload Management
-- Acute RV failure with relative volume depletion (RV MI, submassive PE): cautious volume loading may augment stroke volume
-- Aggressive volume loading is NOT universally indicated; RV dilation with normal intravascular volume worsens LV filling and cardiac output via pericardial constraint
-- **PH/PAH with RV failure:** Most patients have markedly elevated filling pressures — fluid administration worsens septal shift and TR; target negative fluid balance with IV loop diuretics or haemofiltration ([[sources/PHT-RVsupport-WSPH-2019]], rating: high)
-- Intermediate-risk PE: furosemide single dose superior to placebo for clinical stabilisation (Lim 2022) ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **Chronic RV failure:** Volume removal (IV diuretics, ultrafiltration); reduces TR annular dilatation, wall stress, septal deformation; new splanchnic nerve ablation approaches in development ([[sources/rvfailure-nejm-2023]], rating: very high)
-
-#### Afterload Reduction
-- **PAH (Group 1):** ERA + PDE5i upfront combination Class I; prostacyclin pathway agents; **sotatercept** (activin trap) — new pathway, FDA-approved; improving RV–PA coupling in STELLAR trial ([[sources/rv-failure-aha-2026]], rating: very high; [[sources/rvfailure-nejm-2023]], rating: very high)
-- **ICU setting — IV prostacyclin preferred:** In acute severe PH/RV failure, IV prostacyclin analogues (epoprostenol) are preferred for afterload reduction due to efficacy and rapid onset; upfront triple combination (IV epoprostenol + PDE5i + ERA) reported with excellent short/mid-term results in newly diagnosed PAH with RV failure ([[sources/PHT-RVsupport-WSPH-2019]], rating: high)
-- **PH from lung disease (Group 3):** Inhaled treprostinil (RCT demonstrated improved exercise capacity)
-- **Chronic thromboembolic PH (Group 4):** Surgical PEA first-line; BPA for inoperable; anticoagulation + adjunctive pharmacotherapy; see [[concepts/Balloon-Pulmonary-Angioplasty]]
-- **LHD-associated PH (Group 2):** Pulmonary vasodilators (PDE5i) are contraindicated — SIOVAC trial: sildenafil worsened outcomes after correction of left-sided valvular disease; reduction of LA pressure via GDMT is the correct strategy ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **Sleep-disordered breathing:** Treat to reduce hypoxaemia, afterload, and RV ischaemia
-
-#### Contractility Augmentation
-- Urgent reperfusion for RV MI
-- Immunosuppression for myocarditis/sarcoidosis-related RV failure
-- **Dobutamine:** Increases CO and stroke volume in RV MI and PH patients; most widely used inotrope in acute RV failure
-- **Milrinone:** Useful; avoid systemic hypotension (→ RV ischaemia and reduced LV contractility)
-- **Levosimendan:** More effective than dobutamine in animal models of RV failure; reliable clinical data in PH-specific setting lacking ([[sources/PHT-RVsupport-WSPH-2019]], rating: high)
-- **Vasopressors:** Norepinephrine and vasopressin preferred; vasopressin may have pulmonary vasodilator properties at low doses (clinical relevance uncertain) ([[sources/PHT-RVsupport-WSPH-2019]], rating: high)
-- **Digoxin:** Mixed evidence
-- **Temporary MCS:** Growing proliferation of devices; studied mainly with concomitant left heart failure; **isolated RVAD contraindicated in severe PAH** (risk of pulmonary haemorrhage, LV diastolic dysfunction → pulmonary oedema); VA-ECMO for severe cases ([[sources/rvfailure-nejm-2023]], rating: very high; [[sources/PHT-RVsupport-WSPH-2019]], rating: high)
-- **Palliative care:** Early initiation in parallel with pharmacotherapy for intractable RV failure
-
-#### ICU Management of PH/PAH with Acute RV Failure
-- Treat at expert centres capable of providing all options (medical, ECLS, transplantation) ([[sources/PHT-RVsupport-WSPH-2019]], rating: high)
-- **Treat precipitants first:** Arrhythmia (rapid cardioversion for AF/atrial flutter), infection (broad-spectrum antibiotics; consider bowel translocation source), anaemia, thyroid dysfunction, non-adherence
-- **Avoid intubation when possible:** General anaesthesia + increased RV afterload = very high risk of death in severe RV failure; if unavoidable, maintain stable blood pressure
-- **Non-invasive ventilation:** May benefit hypercapnic patients but can worsen RV function — use with caution
-- **Supplemental oxygen:** Maintain SpO₂ >90%; hypoxia increases PVR
-- **Key warning signs of imminent death:** ↓ ScvO₂ + ↑ lactate + ↓ urine output ([[sources/PHT-RVsupport-WSPH-2019]], rating: high)
-- **ECLS (VA-ECMO or PA-LA):** Established only as bridge to transplant in fully evaluated candidates; awake ECMO preferred — see [[concepts/ECLS-in-PH]] ([[sources/PHT-RVsupport-WSPH-2019]], rating: high)
-
-## Contradictions / Open Questions
-- **Aggressive volume loading in acute RV failure:** Widely practised but evidence suggests it can reduce cardiac output in patients without true volume depletion — invasive monitoring should guide decisions ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **Metabolic substrate shifts (FAO → glycolysis):** Whether glycolytic switch is adaptive (O₂-efficient) or maladaptive (reduced ATP) in RV failure remains unresolved in clinical and experimental studies ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **PDE5i in LHD-associated PH:** 77% of centres continue to use PAH-approved therapies in non-Group 1 PH despite evidence of harm (SIOVAC, ENABLE trials) — a major practice gap ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **Most current therapies are load-based:** No approved therapies directly target RV contractility or lusitropy — a major unmet need ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **Adaptive-to-maladaptive transition is poorly predictable:** Individual trajectories vary widely; mechanisms governing who transitions (and when) are not understood; better surrogates for RV contractile reserve needed ([[sources/rv-failure-aha-2026]], rating: very high)
-
-## Connections
-- Related to [[concepts/RV-PA-Coupling]]
-- Related to [[concepts/Pulmonary-Hypertension]]
-- Related to [[concepts/PAH-Risk-Stratification]]
-- Related to [[concepts/Right-Heart-Catheterization]]
-- Related to [[concepts/Balloon-Pulmonary-Angioplasty]]
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
-- Related to [[concepts/ECLS-in-PH]] — VA-ECMO/PA-LA as bridge to transplant; awake ECMO; RVAD contraindicated in PAH
-- Related to [[concepts/Lung-Transplantation-PAH]] — RV recovery post-transplant; perioperative ECMO strategy
-- Related to [[entities/Pulmonary-Embolism]]
-- Related to [[concepts/Acute-PE-Clinical-Categories]] — PE's A–E categories rest on RV dysfunction assessment; Table 4 cut-offs differ from the general thresholds above
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
-- Related to [[entities/Heart-Failure]]
-- Related to [[entities/HFpEF]]
-
-## Sources
+### Sources
 - [[sources/rvfailure-nejm-2023]]
 - [[sources/rv-failure-aha-2026]]
 - [[sources/papi-ejhf-2020]]
 - [[sources/PHT-RVsupport-WSPH-2019]]
 - [[sources/TRIC-I-HF-NEJM-2026]]
 - [[sources/acute-pe-aha-2026]]
+- [[sources/mcs-jic-2023]]

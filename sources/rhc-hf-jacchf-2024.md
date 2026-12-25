@@ -231,7 +231,7 @@ The paper's summary figure, carrying four distinct threshold sets:
 - [[concepts/Right-Heart-Catheterization]] — primary topic; pitfalls, normal values, clinical applications
 - [[concepts/Cardiogenic-Shock]] — CS staging, hemodynamic targets, CPO use
 - [[concepts/Pulmonary-Hypertension]] — PH phenotyping (IpcPH vs CpcPH), PA vasodilators in HF-PH
-- [[concepts/Pulmonary-Artery-Pulsatility-Index]] — LVAD and CS thresholds
+- [[concepts/Right-Ventricular-Failure]] — LVAD and CS thresholds
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — invasive exercise hemodynamics in HFpEF
 
 ## Key Entities Mentioned

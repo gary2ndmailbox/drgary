@@ -1,76 +1,86 @@
 ---
 dg-publish: true
 title: "PAH Risk Stratification"
-tags:
-  - pulmonary-hypertension
-  - pulmonary-arterial-hypertension
-  - risk-stratification
-last_updated: 2026-10-25
-summary: "PAH risk stratification is the systematic, multiparameter assessment of prognosis and treatment-response in pulmonary arterial hypertension, used to guide initial therapy selection and escalation decisions."
+tags: [pulmonary-hypertension, pulmonary-arterial-hypertension, risk-stratification]
+last_updated: 2026-12-26
+aliases: ["PAH Risk Assessment", "ESC/ERS Risk Stratification", "REVEAL Lite 2"]
+summary: "Multiparameter risk stratification guides initial therapy, reassessment, and escalation in Group 1 pulmonary arterial hypertension using ESC/ERS 3- and 4-strata models alongside REVEAL Lite 2 and COMPERA 2.0."
 ---
 
 # PAH Risk Stratification
 
-## Definition
-PAH risk stratification is the systematic, multiparameter assessment of prognosis and treatment-response in pulmonary arterial hypertension, used to guide initial therapy selection and escalation decisions. The 2022 ESC/ERS guidelines use a 3-strata model at diagnosis (low/intermediate/high risk) and a 4-strata model at follow-up (low/intermediate-low/intermediate-high/high risk), with achieving and maintaining low-risk status as the primary treatment target.
+## Introduction
 
-## Key Concepts
+PAH risk stratification is the systematic, multiparameter assessment of prognosis and treatment response in Group 1 pulmonary arterial hypertension. The 2022 ESC/ERS guidelines pair a 3-strata model at diagnosis with a 4-strata model at follow-up, targeting low-risk status. Recent trials have operationalized REVEAL Lite 2 and COMPERA 2.0 cutoffs to guide add-on sotatercept escalation.
 
-### Risk Strata and Parameters
-- **3-strata model at diagnosis** and initial treatment planning: Low / Intermediate / High. ([[sources/PHT-ESC-2022]], rating: very high)
-- **4-strata model at follow-up:** Low / Intermediate-Low / Intermediate-High / High. Sub-stratification within the intermediate range was added in 2022 to better guide escalation decisions. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Core risk parameters (at each assessment):**
-  - WHO functional class (WHO-FC I/II = low; III = intermediate; IV = high)
-  - 6-minute walking distance (6MWD: >440 m = low; 165–440 m = intermediate; <165 m = high)
-  - NT-proBNP/BNP (NT-proBNP <300 ng/L = low; 300–1100 = intermediate; >1100 = high)
-  - Echocardiographic findings (RAP, RV/RA size and function, pericardial effusion)
-  - RHC haemodynamics (RAP, CI, SVI, mixed venous O₂ saturation)
-  - ([[sources/PHT-ESC-2022]], rating: very high)
+## Guideline Recommendations Summary
 
-### Low-Risk Target Haemodynamics
-- **RAP** <8 mmHg
-- **Cardiac Index (CI)** ≥2.5 L/min/m²
-- **Stroke Volume Index (SVI)** ≥38 mL/m²
-- **Mixed venous O₂ saturation** >65%
-- ([[sources/PHT-ESC-2022]], rating: very high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Risk stratification framework | • Use 3-strata model (low, intermediate, high) at diagnosis<br>• Use 4-strata model (low, intermediate-low, intermediate-high, high) at follow-up<br>• Primary goal is achieving and maintaining low-risk status | • Intermediate-low vs intermediate-high split added in 2022 to refine escalation decisions<br>• Follow-up 4-strata split is expert consensus rather than prospectively validated | ESC/ERS 2022 (rating: very high) |
+| Initial therapy by risk | • Low-to-intermediate risk: initial dual ERA + PDE5i combination<br>• Intermediate risk with severe hemodynamics: consider initial triple therapy with IV/SC prostacyclin<br>• High risk: initial triple therapy with parenteral prostacyclin plus early transplant evaluation | • Severe hemodynamics defined as RAP ≥20 mmHg, CI <2.0 L/min/m², SVI <31 mL/m², and/or PVR ≥12 WU<br>• Dual combination recommendation centers on IPAH, HPAH, and DPAH | Class I/B (initial ERA + PDE5i in low-to-intermediate risk); triple therapy grade not assigned in source |
+| Follow-up & escalation | • Reassess every 3 to 6 months with WHO-FC, 6MWD, NT-proBNP, and echo (RHC as indicated)<br>• Intermediate-high or high risk at reassessment triggers parenteral prostacyclin or transplant evaluation | • ZENITH and HYPERION postdate 2022 ESC/ERS guidelines<br>• Mapping between ESC strata and REVEAL Lite 2 ≥9 or COMPERA 2.0 ≥2 is unvalidated | ESC/ERS 2022 (rating: very high) |
+| Vasoreactivity testing | • Perform acute vasoreactivity testing in IPAH, HPAH, and DPAH<br>• Positive response: mPAP fall ≥10 mmHg to ≤40 mmHg with unchanged or increased CO<br>• Treat responders with high-dose CCBs and repeat RHC at 3 to 6 months | • Fewer than 10% of IPAH, HPAH, and DPAH patients qualify<br>• Non-responders must not receive CCBs | Class I (acute testing); CCB contraindicated in non-responders |
 
-### Treatment Algorithm Based on Risk
-- **Low-to-intermediate risk at diagnosis:** Initial combination ERA + PDE5i — Class I/B (ambrisentan + tadalafil or macitentan + tadalafil). ([[sources/PHT-ESC-2022]], rating: very high)
-- **Intermediate risk with severe haemodynamic impairment** (RAP ≥20 mmHg, CI <2.0 L/min/m², SVI <31 mL/m², and/or PVR ≥12 WU): Initial triple therapy including i.v./s.c. prostacyclin may be considered. ([[sources/PHT-ESC-2022]], rating: very high)
-- **High risk at diagnosis:** Initial triple therapy including parenteral prostacyclin; early lung transplantation evaluation. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Escalation trigger:** If intermediate-high or high risk at reassessment (3–6 months) → add parenteral prostacyclin or escalate to lung transplantation. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Follow-up reassessment:** Every 3–6 months — repeat WHO-FC, 6MWD, NT-proBNP, echocardiography; RHC as clinically indicated. ([[sources/PHT-ESC-2022]], rating: very high)
+## Detailed Discussion
 
-### REVEAL Lite 2 and the High-Risk Tier — ZENITH Evidence
-- **REVEAL Lite 2 risk score:** 6-variable noninvasive composite tool (WHO-FC, systolic BP, heart rate, 6MWD, NT-proBNP, renal function); scores 1–14; higher = greater 1-year mortality risk; validated in GRIPHON post-hoc; changes in REVEAL Lite 2 score predict long-term outcomes
-- **Score ≥9 = high risk:** Operationalized as the enrollment threshold in ZENITH; represents WHO FC III/IV patients with high 1-year mortality risk despite stable maximum tolerated double/triple therapy
-- **ZENITH trial (NEJM 2025):** Sotatercept add-on in REVEAL Lite 2 ≥9 patients (n=172) — primary composite HR 0.24 (P<0.001); stopped early for efficacy; PAH hospitalization reduced from 50% to 9.3%; REVEAL Lite 2 score improved significantly at week 24 with sotatercept ([[sources/sotatercept-zenith-nejm-2025]], rating: very high)
-- **Clinical implication (ZENITH):** REVEAL Lite 2 ≥9 serves as both a risk marker and an evidence-based indication threshold for sotatercept escalation; achieving REVEAL Lite 2 ≤7 at reassessment represents a meaningful treatment response endpoint
-- REVEAL Lite 2 is distinct from (but complementary to) the ESC 3/4-strata model; REVEAL Lite 2 ≥9 approximately corresponds to ESC high-risk or advanced intermediate-high risk
-- **HYPERION trial (NEJM 2025):** Used REVEAL Lite 2 ≥6 OR COMPERA 2.0 ≥2 (intermediate or higher risk) as enrollment threshold — extending sotatercept evidence to intermediate-risk patients with early-disease PAH; majority had COMPERA 2.0 intermediate-low (64%) and REVEAL Lite 2 intermediate (51%), confirming benefit across the intermediate-risk tier ([[sources/sotatercept-hyperion-nejm-2025]], rating: very high)
-- **COMPERA 2.0 as a complementary risk tool:** 4-strata tool (1=low; 2=intermediate-low; 3=intermediate-high; 4=high); based on WHO-FC, 6MWD, and NT-proBNP; score ≥2 = actionable risk threshold for sotatercept add-on in early PAH; distinct from REVEAL Lite 2 (6-variable tool including systolic BP, HR, renal function)
+### ESC/ERS 3-Strata and 4-Strata Models
 
-### Vasoreactivity Testing
-- **Acute vasoreactivity testing:** Recommended in IPAH, HPAH, DPAH (Class I). Positive response: mPAP reduction ≥10 mmHg to reach absolute mPAP ≤40 mmHg with unchanged or increased CO. ([[sources/PHT-ESC-2022]], rating: very high)
-- <10% of IPAH/HPAH/DPAH patients are vasoreactive; non-responders should NOT receive CCBs. ([[sources/PHT-ESC-2022]], rating: very high)
-- Positive responders treated with high-dose CCBs (nifedipine, diltiazem, amlodipine, felodipine); complete reassessment including RHC at 3–6 months. ([[sources/PHT-ESC-2022]], rating: very high)
+Multiparameter assessment combines functional, biomarker, imaging, and hemodynamic variables rather than relying on any single metric ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]], rating: very high). The 3-strata model anchors initial therapy selection at diagnosis, while the 2022 4-strata follow-up model splits the large intermediate tier into intermediate-low and intermediate-high to sharpen escalation timing.
 
-## Contradictions / Open Questions
-- **4-strata follow-up model not prospectively validated:** The intermediate-low/intermediate-high sub-stratification is clinically pragmatic but based on expert consensus rather than prospective validation of hard outcome differences between these two sub-groups. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Low-risk threshold achievability varies by PAH subtype:** SSc-PAH and PAH associated with liver disease consistently have worse haemodynamic profiles and lower rates of reaching low-risk status than IPAH; the same treat-to-target approach may not be equally effective or realistic across all PAH subtypes. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Sotatercept escalation threshold — ESC strata vs REVEAL Lite 2 ≥9 not directly mapped:** The 2022 ESC guidelines recommend parenteral prostacyclin escalation or lung transplantation evaluation for intermediate-high/high risk; ZENITH used REVEAL Lite 2 ≥9 as the high-risk threshold for sotatercept eligibility. These risk frameworks are not identical, and the precise mapping between ESC strata and REVEAL Lite 2 thresholds for sotatercept initiation has not been prospectively validated. Updated ESC/ERS guidelines (post-ZENITH and post-HYPERION) will need to integrate REVEAL Lite 2 ≥9 (high-risk escalation) and REVEAL Lite 2 ≥6/COMPERA 2.0 ≥2 (intermediate-risk early treatment) into escalation and initiation recommendations. ([[sources/sotatercept-zenith-nejm-2025]], rating: very high; [[sources/sotatercept-hyperion-nejm-2025]], rating: very high)
-- **Simplified French risk score underperforms in older/comorbid PAH populations:** HYPERION showed significant multicomponent improvement (P=0.003) and REVEAL Lite 2 ≤5 (P=0.04) but the simplified French risk score failed to reach significance — likely because the 6MWD >440m criterion is unachievable for older patients with more comorbidities regardless of drug response; fixed 6MWD thresholds in risk tools may systematically disadvantage older real-world PAH populations ([[sources/sotatercept-hyperion-nejm-2025]], rating: very high)
+| Parameter | Low Risk | Intermediate Risk | High Risk |
+|---|---|---|---|
+| WHO functional class | I or II | III | IV |
+| 6-minute walk distance (6MWD) | >440 m | 165 to 440 m | <165 m |
+| NT-proBNP | <300 ng/L | 300 to 1100 ng/L | >1100 ng/L |
+| Echocardiography | Evaluate RAP, RV/RA size and function, pericardial effusion | Progressive RA/RV enlargement or dysfunction | Severe RV dysfunction or pericardial effusion |
+| RHC hemodynamics | • RAP <8 mmHg<br>• CI ≥2.5 L/min/m²<br>• SVI ≥38 mL/m²<br>• Mixed venous O₂ saturation >65% | Intermediate hemodynamic profile | High-risk parameters (e.g., RAP ≥20 mmHg, CI <2.0 L/min/m², SVI <31 mL/m², PVR ≥12 WU warrant triple therapy consideration) |
 
-## Connections
-- Related to [[concepts/Pulmonary-Hypertension]] — PAH treatment algorithm by risk tier
-- Related to [[concepts/PAH-Treatment]] — drug selection, combination therapy and escalation detail that sits behind these risk tiers
-- Related to [[entities/CTEPH]] — CTEPH-specific risk stratification
-- Related to [[entities/Sotatercept]] — ZENITH (REVEAL Lite 2 ≥9) and HYPERION (REVEAL Lite 2 ≥6/COMPERA 2.0 ≥2) as evidence-based treatment thresholds
-- Related to [[sources/PHT-ESC-2022]]
-- Related to [[sources/sotatercept-zenith-nejm-2025]]
-- Related to [[sources/sotatercept-hyperion-nejm-2025]]
+The 4-strata follow-up model subdivides the intermediate group into intermediate-low and intermediate-high risk using noninvasive parameters (WHO-FC, 6MWD, NT-proBNP) to detect incomplete treatment response early ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]).
 
-## Sources
+### Risk-Guided Treatment and Vasoreactivity
+
+At diagnosis, low-to-intermediate-risk patients begin ERA + PDE5i combination therapy (ambrisentan + tadalafil or macitentan + tadalafil), while high-risk patients start initial triple therapy including parenteral prostacyclin and undergo early lung transplantation evaluation ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]). Acute vasoreactivity testing identifies the <10% of IPAH, HPAH, and DPAH patients eligible for high-dose calcium channel blockers (nifedipine, diltiazem, amlodipine, or felodipine), with mandatory RHC reassessment at 3–6 months. Non-responders should never receive CCBs due to hypotension and RV failure risk. See [[concepts/PAH-Treatment|PAH Treatment]] for drug selection and advanced escalation options.
+
+### REVEAL Lite 2, COMPERA 2.0, and Sotatercept Thresholds
+
+REVEAL Lite 2 is a 6-variable noninvasive composite score (WHO-FC, systolic BP, heart rate, 6MWD, NT-proBNP, and renal function; range 1–14, higher scores indicate higher 1-year mortality) validated in GRIPHON post-hoc analysis, where serial score changes predicted long-term outcomes ([[sources/sotatercept-zenith-nejm-2025|ZENITH 2025]], rating: very high). COMPERA 2.0 is a complementary 4-strata tool (1=low, 2=intermediate-low, 3=intermediate-high, 4=high) derived from WHO-FC, 6MWD, and NT-proBNP ([[sources/sotatercept-hyperion-nejm-2025|HYPERION 2025]], rating: very high).
+
+| Risk Tool | Variables & Scale | Trial Threshold | Key Evidence & Role |
+|---|---|---|---|
+| REVEAL Lite 2 | • 6 noninvasive variables: WHO-FC, SBP, HR, 6MWD, NT-proBNP, renal function<br>• Scale 1 to 14 | ≥9 (high risk) | • ZENITH (n=172): composite HR 0.24 (P<0.001); PAH hospitalization 9.3% vs 50.0%<br>• Roughly corresponds to ESC high or advanced intermediate-high risk<br>• Achieving ≤7 at reassessment marks meaningful response |
+| REVEAL Lite 2 / COMPERA 2.0 | • REVEAL Lite 2 ≥6 or COMPERA 2.0 ≥2<br>• COMPERA 2.0 uses WHO-FC, 6MWD, NT-proBNP (1 to 4) | ≥6 (REVEAL Lite 2) or ≥2 (COMPERA 2.0) | • HYPERION (early PAH, <1 year): mostly COMPERA 2.0 intermediate-low (64%) and REVEAL Lite 2 intermediate (51%)<br>• Extends sotatercept eligibility to intermediate-risk early disease |
+
+In ZENITH, add-on sotatercept in REVEAL Lite 2 ≥9 patients stopped early for efficacy (primary composite HR 0.24, P<0.001; hospitalization 9.3% vs 50.0%) and significantly improved week-24 REVEAL Lite 2 score ([[sources/sotatercept-zenith-nejm-2025|ZENITH 2025]]). In HYPERION, benefit held across intermediate-risk patients with early-disease PAH, establishing REVEAL Lite 2 ≥6 or COMPERA 2.0 ≥2 as an actionable add-on threshold ([[sources/sotatercept-hyperion-nejm-2025|HYPERION 2025]]). See [[entities/Sotatercept|Sotatercept]] for full trial details and safety monitoring.
+
+## Other Subtopics & Evidences
+
+### Subtype Variation and REVEAL Score in Transplant Planning
+
+Connective-tissue-disease PAH (notably SSc-PAH) and portopulmonary hypertension consistently present with worse hemodynamics and achieve low-risk status less frequently than IPAH ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]). Standard REVEAL thresholds (REVEAL >7 for transplant referral and ≥10 for listing) alongside ESC/ERS strata are detailed on [[concepts/PAH-Treatment|PAH Treatment]].
+
+### Performance of the Simplified French Risk Score
+
+In HYPERION, sotatercept achieved significant multicomponent improvement (P=0.003) and REVEAL Lite 2 ≤5 (P=0.04), yet the simplified French risk score did not reach statistical significance ([[sources/sotatercept-hyperion-nejm-2025|HYPERION 2025]]). Fixed 6MWD >440 m thresholds may create a ceiling effect in older, more comorbid real-world PAH cohorts regardless of drug response.
+
+## Knowledge Gaps
+
+- **Unvalidated 4-strata follow-up split:** The ESC/ERS 2022 intermediate-low vs intermediate-high subdivision reflects expert consensus rather than prospective hard-outcome validation ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]).
+- **Unequal low-risk achievability across subtypes:** Applying identical treat-to-target thresholds to SSc-PAH and liver-disease PAH may be less realistic than in IPAH ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]).
+- **Cross-framework mapping for sotatercept:** ESC/ERS intermediate-high and high-risk strata have not been prospectively mapped to REVEAL Lite 2 ≥9 (ZENITH) or REVEAL Lite 2 ≥6 / COMPERA 2.0 ≥2 (HYPERION) for guideline updates ([[sources/sotatercept-zenith-nejm-2025|ZENITH 2025]]; [[sources/sotatercept-hyperion-nejm-2025|HYPERION 2025]]).
+- **Fixed 6MWD cutoffs in older patients:** The nonsignificant simplified French risk score result in HYPERION underscores the need for age- and comorbidity-adjusted walking distance targets ([[sources/sotatercept-hyperion-nejm-2025|HYPERION 2025]]).
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[concepts/Pulmonary-Hypertension|Pulmonary Hypertension]]
+- [[concepts/PAH-Treatment|PAH Treatment]]
+- [[entities/Sotatercept|Sotatercept]]
+- [[entities/CTEPH|CTEPH]]
+
+### Sources
+
 - [[sources/PHT-ESC-2022]]
-- [[sources/sotatercept-zenith-nejm-2025]]
 - [[sources/sotatercept-hyperion-nejm-2025]]
+- [[sources/sotatercept-zenith-nejm-2025]]

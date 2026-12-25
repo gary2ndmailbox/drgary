@@ -131,8 +131,8 @@ Pulmonary hypertension, right heart failure, intensive care, extracorporeal memb
 
 ## Key Concepts Mentioned
 - [[concepts/Right-Ventricular-Failure]] — ICU management framework, precipitant treatment, fluid management
-- [[concepts/ECLS-in-PH]] — VA-ECMO, PA-LA, RVAD, indications/contraindications/timing
-- [[concepts/Lung-Transplantation-PAH]] — referral/listing criteria, perioperative ECMO strategy, outcomes
+- [[concepts/PAH-Treatment]] — VA-ECMO, PA-LA, RVAD, indications/contraindications/timing
+- [[concepts/PAH-Treatment]] — referral/listing criteria, perioperative ECMO strategy, outcomes
 - [[concepts/Pulmonary-Hypertension]] — PAH natural history, treatment context, transplant role
 
 ## Key Entities Mentioned

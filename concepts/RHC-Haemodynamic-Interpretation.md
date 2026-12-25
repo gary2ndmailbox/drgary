@@ -1,111 +1,142 @@
 ---
 dg-publish: true
-title: "Right Heart Catheterization — Haemodynamic Interpretation"
+title: "Right Heart Catheterization — Hemodynamic Interpretation"
 tags: [right-heart-catheterization, pulmonary-hypertension, heart-failure, invasive-hemodynamics, HFpEF]
-last_updated: 2026-10-30
+last_updated: 2026-12-26
+aliases: ["RHC Hemodynamic Interpretation", "Hemodynamic Interpretation", "Exercise Hemodynamics", "PAWP Interpretation"]
+summary: "Diagnostic interpretation of right heart catheterization measurements including PAWP thresholds and gray zones, pre-capillary versus post-capillary PH definitions, volume challenge and AHA 2026 exercise HFpEF and exercise PH criteria, shock profiles, advanced indices, and vasodilator testing."
 ---
 
-# Right Heart Catheterization — Haemodynamic Interpretation
+# Right Heart Catheterization — Hemodynamic Interpretation
 
-## Definition
+## Introduction
 
-Interpretation is the assignment of measured pressures and flows to a diagnostic category, and it turns on two boundaries: the wedge pressure that separates pre- from post-capillary physiology, and the output that separates compensation from shock. Both boundaries move with posture, volume state and exertion, which is why a resting measurement at the margin is often the least informative number the laboratory produces.
+Hemodynamic interpretation assigns measured pressures and flow to diagnostic phenotypes across two core axes: pulmonary artery wedge pressure (PAWP) separating pre-capillary from post-capillary physiology, and cardiac output (CO) distinguishing compensated circulation from shock. Because resting values drift with posture, volume status, and exertion, borderline pressures between 12 and 18 mmHg require provocative testing rather than repeated rest studies.
 
-## Key Concepts
+## Guideline Recommendations Summary
 
-### PAWP Thresholds and the Grey Zone
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| PH hemodynamic classification | • PH defined as resting mPAP >20 mmHg<br>• Pre-capillary: PAWP ≤15 mmHg and PVR >2 WU<br>• IpcPH: PAWP >15 mmHg and PVR ≤2 WU<br>• CpcPH: PAWP >15 mmHg and PVR >2 WU | Fourth unclassified pattern (mPAP >20, PAWP ≤15, PVR ≤2 WU) typically reflects elevated pulmonary blood flow | ESC/ERS 2022 standard ([[sources/PHT-ESC-2022\|ESC/ERS 2022 PH]]) |
+| Volume challenge and PLR | • Administer 7–10 mL/kg (~500 mL) 0.9% saline at ≥100 mL/min or perform ~45° PLR<br>• Measure 20 s to 3 min post-maneuver | • Single-center update sets occult post-capillary PH at PAWP ≥19 mmHg (prior ≥18 mmHg); PLR ≤11 mmHg rules it out<br>• AHA 2026 HFpEF table cites ≥20 mmHg | Scientific statement protocol ([[sources/hemodynamic-hf-pht-aha-2026\|AHA 2026 Scientific Statement]]) |
+| Exercise HFpEF and exercise PH | • HFpEF requires ≥1 of 4 invasive criteria: rest PAWP ≥15, fluid/PLR ≥20, peak exercise ≥25 (supine) or ≥20 (upright), or PAWP/CO slope >2 mmHg/L/min<br>• Exercise PH defined by mPAP/CO slope >3 mmHg/L/min | Peak supine PAWP ≥25 mmHg and PAWP/CO slope >2 mmHg/L/min disagree in ~20% of patients | Scientific statement criteria ([[sources/hemodynamic-hf-pht-aha-2026\|AHA 2026 Scientific Statement]]) |
+| Acute vasoreactivity testing (PAH) | • Indicated in idiopathic, heritable, or drug-induced PAH (mPAP >20, PAWP <15 mmHg)<br>• Positive: mPAP drop ≥10 to ≤40 mmHg with preserved or increased CO | • Inhaled NO, inhaled iloprost, and IV epoprostenol are preferred<br>• Adenosine is no longer recommended because of adverse effects | Class I (NO, iloprost, epoprostenol); not recommended (adenosine, ESC 2022) ([[sources/hemodynamic-hf-pht-aha-2026\|AHA 2026 Scientific Statement]]) |
+| Pre-transplant vasodilator challenge | • Triggered by sPAP ≥50 mmHg with TPG ≥15 mmHg or PVR ≥3 WU<br>• Acceptable: TPG ≤12–15 mmHg, PVR ≤2.5–3 WU, SBP >85 mmHg | Distinct goal from PAH vasoreactivity testing; reversible PVR with SBP <85 mmHg still carries high RV failure risk | Heart-failure consensus standard ([[sources/rhc-hf-ehj-2025\|EHJ 2025 RHC Review]]) |
 
-- **The physiological upper limit of normal is 13 mmHg.** A meta-analysis of 940 healthy subjects put it there, with no dependence on body mass index or age and a slightly higher value in women. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- The threshold has drifted historically: 10–11 mmHg in the 1973 WHO definition, raised to 15 mmHg with the pulmonary arterial hypertension trials of the 1990s, and 15 mmHg is the current threshold for post-capillary physiology. ([[sources/rhc-hf-ehj-2025]])
-- **That leaves a 13–15 mmHg grey zone** in which a raised but not yet diagnostic wedge pressure is the commonest way early left heart disease is missed. ([[sources/rhc-hf-ehj-2025]])
-- **The classification follows from this grid, once the entry criterion is met.** Pulmonary hypertension itself is a mean pulmonary artery pressure above 20 mmHg at rest; only then do the wedge and resistance values separate the categories. Pre-capillary is wedge ≤15 mmHg with resistance >2 WU; isolated post-capillary is wedge >15 with resistance ≤2 WU; combined pre- and post-capillary is wedge >15 with resistance >2 WU. A fourth pattern — raised pressure with a wedge of 15 or less and a resistance of 2 WU or less — is **unclassified**, and usually reflects high pulmonary blood flow, as in congenital heart disease, liver disease or hyperthyroidism. The clinical groups built on this grid are on [[concepts/Pulmonary-Hypertension]]. ([[sources/rhc-hf-ehj-2025]]; [[sources/PHT-ESC-2022]], rating: very high)
+## Detailed Discussion
 
-### The 12–18 mmHg Zone of Uncertainty
+### PAWP Thresholds, PH Definitions, and the Gray Zone
 
-- A wedge pressure between roughly 12 and 18 mmHg should be contextualised against the individual probability of left heart disease rather than treated as decisive. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- Provocative testing is the answer in this zone, because latent heart failure with preserved ejection fraction is exactly the diagnosis that hides there. ([[sources/rhc-hf-ehj-2025]])
+A meta-analysis of 940 healthy subjects placed the physiological upper limit of normal PAWP at 13 mmHg, independent of age or body mass index and slightly higher in women ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]). Historically, the threshold drifted from 10–11 mmHg in the 1973 WHO definition to 15 mmHg during the 1990s PAH trials. That shift creates a 13–15 mmHg gray zone where early left-heart disease is frequently missed, and a broader 12–18 mmHg uncertainty zone requiring contextualization against pre-test probability and provocation.
+
+Once resting mPAP exceeds 20 mmHg, PAWP and pulmonary vascular resistance (PVR) define four hemodynamic patterns (clinical groups detailed in [[concepts/Pulmonary-Hypertension|Pulmonary Hypertension]]):
+
+| Hemodynamic Category | mPAP | PAWP | PVR | Typical Clinical Context |
+|---|---|---|---|---|
+| Pre-capillary PH | >20 mmHg | ≤15 mmHg | >2 WU | PAH (Group 1), lung disease (Group 3), CTEPH (Group 4) |
+| Isolated post-capillary PH (IpcPH) | >20 mmHg | >15 mmHg | ≤2 WU | Passive left-sided filling-pressure elevation (Group 2) |
+| Combined pre- and post-capillary PH (CpcPH) | >20 mmHg | >15 mmHg | >2 WU | Left-heart disease with pulmonary vascular remodeling |
+| Unclassified PH | >20 mmHg | ≤15 mmHg | ≤2 WU | High pulmonary blood flow (congenital shunt, liver disease, hyperthyroidism) |
+
+([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]; [[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]])
 
 ### Volume Challenge and Passive Leg Raise
 
-- **Protocol:** 7–10 mL/kg of 0.9% saline — about 500 mL — at ≥100 mL/min, or a passive leg raise to about 45° or feet on pedals. Measure 20 seconds to 3 minutes after completing the manoeuvre. ([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
-- **Expected normal response:** right atrial pressure rises by 5 mmHg, wedge pressure by 6, mean pulmonary artery pressure by 7–8, and output by 1.5–2 L/min through stroke volume rather than heart rate. Elderly patients, particularly older women, respond more steeply. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **A wedge pressure ≥19 mmHg after fluid bolus or leg raise identifies occult post-capillary physiology** with a high positive predictive value — single-centre data awaiting multicentre validation, and updated from the earlier ≥18 mmHg threshold. A leg-raise wedge of ≤11 mmHg rules post-capillary physiology out. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Intermediate results dominate.** A large proportion of patients land back in the 12–18 mmHg range, which limits the test's usefulness in exactly the population it was designed for; the result has to be read against phenotype and imaging. ([[sources/hemodynamic-hf-pht-aha-2026]])
+Standard provocation delivers 7–10 mL/kg of 0.9% saline (~500 mL) at ≥100 mL/min, or performs a passive leg raise (PLR) to ~45° (or feet on pedals in the catheterization laboratory), with repeat measurements collected 20 seconds to 3 minutes afterward ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]). A normal compliant response increases right atrial pressure (RAP) by ~5 mmHg, PAWP by ~6 mmHg, mPAP by ~7–8 mmHg, and CO by 1.5–2 L/min primarily through stroke volume; older adults—especially older women—exhibit steeper pressure rises.
 
-### Exercise Testing and the HFpEF Criteria
+After saline bolus or PLR, PAWP ≥19 mmHg identifies occult post-capillary physiology with high positive predictive value (single-center data awaiting multicenter validation; updated from prior ≥18 mmHg), whereas a PLR PAWP ≤11 mmHg rules post-capillary physiology out ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]). Many patients fall back into the 12–18 mmHg intermediate band, so results must always be integrated with phenotype and imaging.
 
-Exercise catheterisation provides four criteria, **at least one of which must be met**: a resting wedge pressure ≥15 mmHg; a wedge ≥20 mmHg after fluid bolus or passive leg raise; a peak exercise wedge ≥25 mmHg supine or ≥20 mmHg upright; or a wedge-to-output slope above 2 mmHg·L·min regardless of position. ([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
+### Exercise Hemodynamics and HFpEF Criteria
 
-- **Exercise-induced pulmonary hypertension** is a mean pulmonary artery pressure to output slope above 3 mmHg·L·min. It predicts outcome independently of resting haemodynamics, and can unmask a post-capillary component in a patient presumed to have pre-capillary disease. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Supine and upright testing answer different questions.** Supine gives higher venous return and stable, reproducible measurements and is the posture used in the dapagliflozin work; upright reproduces daily activity, reaches higher workloads and allows more repeated measurements. The wedge-to-output slope, rather than the absolute wedge pressure, discriminates in both. ([[sources/hemodynamic-hf-pht-aha-2026]])
+Invasive exercise catheterization establishes heart failure with preserved ejection fraction (HFpEF) when **at least one** of four criteria is met ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]):
 
-### Exercise Phenotypes
+- Resting PAWP ≥15 mmHg
+- Fluid-bolus or PLR PAWP ≥20 mmHg
+- Peak exercise PAWP ≥25 mmHg (supine) or ≥20 mmHg (upright)
+- PAWP/CO slope >2 mmHg/L/min (regardless of body position)
 
-- **Chronotropic incompetence:** heart rate reserve below 0.80, or below 0.62 on beta-blockers, where reserve is the achieved rise in heart rate divided by the predicted rise, and predicted peak rate is 220 minus age. ([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
-- **Preload insufficiency:** peak oxygen consumption below 80% of predicted, peak output below 80% of predicted, and a rise in wedge pressure below 7 mmHg during exercise — the patient cannot deliver volume, rather than failing to handle it. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Wedge pressure indexed to workload** above roughly 25–35 mmHg·W·kg marks higher mortality in both reduced and preserved ejection fraction. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Right ventricular–pulmonary artery coupling** can be measured directly with a conductance catheter at rest, where a raised pressure-to-output slope identifies early pre-capillary disease, and estimated non-invasively from the tricuspid annular plane excursion to systolic pressure ratio. See [[concepts/RV-PA-Coupling]]. ([[sources/rhc-hf-ehj-2025]], rating: high)
+**Exercise-induced PH** is defined by an mPAP/CO slope >3 mmHg/L/min, predicts outcomes independently of resting values, and can unmask post-capillary PH in presumed pre-capillary disease ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]). Supine ergometry yields higher venous return, more stable tracings, and compatibility with prior dapagliflozin HFpEF data, whereas upright exercise mimics daily activity, achieves higher workloads, and permits more repeated stages. The PAWP/CO slope discriminates HFpEF across both postures more consistently than absolute peak PAWP.
 
-### Advanced Metrics
+### Exercise Phenotypes and Shock Profiles
 
-- **Cardiac power output** reflects ventricular function, and reincorporating right atrial pressure into the calculation improves its prognostic value in decompensated heart failure and cardiogenic shock relative to the older formula. ([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
-- **The aortic pulsatility index** captures left ventricular ejection efficiency and ventriculoarterial coupling, and predicts myocardial recovery and the ability to wean mechanical support; its principal components are pulse pressure and wedge pressure. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **The pulmonary artery pulsatility index** identifies severe right ventricular dysfunction in acute infarction and predicts right ventricular failure after LVAD implantation. Its values are population-specific and not interchangeable — see [[concepts/Pulmonary-Artery-Pulsatility-Index]]. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Right ventricular stroke work index** measures beat-to-beat right ventricular workload and is prognostic in heart-failure cardiogenic shock and after LVAD implantation. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **The myocardial performance score** combines the aortic pulsatility index and cardiac power output to reflect ventricular power efficiency, and correlates with ventriculoarterial coupling and energetic state. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Pulmonary arterial capacitance** — stroke volume divided by pulmonary pulse pressure — carries prognostic value in idiopathic pulmonary arterial hypertension and should be measured at the index catheterisation. It falls early in pulmonary vascular disease and may identify risk before resistance rises; values at or above 3.0 mL/mmHg are associated with better survival. ([[sources/hemodynamics-circ-2012]], rating: high; [[sources/rhc-hf-ehj-2025]])
+Additional exercise phenotypes refine why dyspnea limits a patient ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]):
 
-### Vasodilator Challenge and Vasoreactivity Testing
+- **Chronotropic incompetence:** Heart-rate reserve <0.80 (<0.62 on beta-blockers), calculated using predicted peak heart rate = 220 − age.
+- **Preload insufficiency:** Peak VO2 <80% predicted, peak CO <80% predicted, and exercise ΔPAWP <7 mmHg, reflecting inadequate venous return rather than stiff LV filling.
+- **Workload-indexed PAWP (PCWL):** Values above ~25–35 mmHg·W·kg carry higher mortality across both HFrEF and HFpEF.
+- **RV-PA coupling:** Assessed invasively with conductance catheters or estimated non-invasively via TAPSE/sPAP; see [[concepts/RV-PA-Coupling|RV-PA Coupling]] ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-Two tests use the same drugs for opposite purposes, and they are routinely conflated.
+In acute instability, hemodynamic profiles separate shock states using CI, PAWP, and systemic vascular resistance index (SVRI) ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]):
 
-| | Vasodilator challenge before transplantation | Acute vasoreactivity testing in PAH |
+| Shock Profile | CI | PAWP | SVRI | Key Additional Features |
+|---|---|---|---|---|
+| Cardiogenic (cold and wet) | Low (<2.2 L/min/m²) | High (>15 mmHg; >20 in Stage E) | High | • SvO2 falls from SCAI Stage C<br>• RAP >10 mmHg from Stage C onward |
+| Isolated RV shock | Low (<2.2 L/min/m²) | Normal or high-normal (<18 mmHg) | Variable | • RAP >14 mmHg; RAP:PAWP >0.5–0.8 (≥0.8 in RV infarction)<br>• Reduced PAPi |
+| Vasodilatory (warm and dry) | High | Normal | Low | Rising SvO2 in late septic shock |
+| Mixed shock | Variable | High | Normal or low | Combined low pump reserve and vasoplegia |
+
+### Advanced Hemodynamic Metrics
+
+- **Cardiac power output (CPO):** Reincorporating RAP into CPO improves prognostic discrimination in decompensated HF and cardiogenic shock relative to the older formula ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
+- **Aortic pulsatility index (API) and myocardial performance score:** API integrates pulse pressure and PAWP to capture LV ejection efficiency and predict mechanical-support weaning; combining API with CPO yields the myocardial performance score ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
+- **Pulmonary artery pulsatility index (PAPi):** Detects severe RV dysfunction in acute infarction and predicts RV failure after LVAD implantation; thresholds are population-specific (see [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]]) ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
+- **RV stroke work index (RVSWI) and PA capacitance:** RVSWI quantifies beat-to-beat RV work and predicts shock and LVAD outcomes. PA capacitance (stroke volume / pulmonary pulse pressure) falls early in pulmonary vascular disease before PVR rises; values ≥3.0 mL/mmHg correlate with improved idiopathic PAH survival ([[sources/hemodynamics-circ-2012|Nishimura & Carabello 2012]]; [[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
+
+### Pre-Transplant Vasodilator Challenge vs PAH Vasoreactivity Testing
+
+Two distinct protocols use overlapping vasoactive drugs for opposite clinical objectives and should never be conflated:
+
+| Feature | Pre-Transplant Vasodilator Challenge | Acute Vasoreactivity Testing (PAH) |
 |---|---|---|
-| Indication | sPAP ≥50 mmHg with TPG ≥15 mmHg or PVR ≥3 WU; also when TPG or PVR is elevated with a low output even if sPAP is <50 | Idiopathic, heritable or drug-induced PAH with mPAP >20 and wedge <15 mmHg |
-| Positive response | TPG ≤12–15 mmHg, PVR ≤2.5–3 WU and systolic pressure >85 mmHg | mPAP fall ≥10 mmHg to an absolute value ≤40 mmHg with maintained or increased output |
-| Consequence | Listing permitted; failure leads to diuresis, temporary support and LVAD assessment | About 10% respond; responders enter the calcium channel blocker pathway |
+| Indication | sPAP ≥50 mmHg with TPG ≥15 mmHg or PVR ≥3 WU (or elevated TPG/PVR with low CO even if sPAP <50 mmHg) | Idiopathic, heritable, or drug-induced PAH with mPAP >20 mmHg and PAWP <15 mmHg |
+| Positive response | • TPG ≤12–15 mmHg and PVR ≤2.5–3 WU<br>• Systolic BP >85 mmHg | • mPAP decrease ≥10 mmHg to absolute ≤40 mmHg<br>• Preserved or increased CO |
+| Clinical consequence | • Listing permitted<br>• Failure triggers diuresis, temporary MCS, and LVAD evaluation | • ~10% respond<br>• Responders enter calcium channel blocker pathway |
 
-(Vasodilator challenge: [[sources/rhc-hf-ehj-2025]], rating: high; vasoreactivity: [[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
+([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]; [[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]])
 
-- **Sodium nitroprusside** starts at 0.25–0.5 μg/kg/min, titrated by 0.5 μg/kg/min every 3–5 minutes to a maximum of 10 μg/kg/min, by pump through a light-protected bag. It lowers systemic resistance, which lowers left ventricular afterload and raises output — the pulmonary pressure then falls secondarily. Stop below a wedge of 12 mmHg; avoid if systolic pressure is under 85 mmHg. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Milrinone** is given as a 25–50 μg/kg bolus over 5–10 minutes with reassessment at 5 minutes and no uptitration. It is preferred to nitroprusside when there is hypotension, low systemic resistance or a raised resistance driven by low output. It is the riskier drug in unstable tachyarrhythmia and in renal impairment below an eGFR of 30 mL/min. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Failure of the challenge is not the end of the pathway.** If resistance is reversible but systolic pressure stays under 85 mmHg the risk of right ventricular failure after transplantation remains high; a failed challenge leads to hospitalisation, diuresis, temporary mechanical support and then durable LVAD. An LVAD can reverse pulmonary hypertension, and resistance that persists after 3–6 months of effective unloading is treated as irreversible and precludes transplantation. ([[sources/rhc-hf-ehj-2025]])
-- **The vasoreactivity agents** differ in route, dose and safety. Inhaled nitric oxide and inhaled iloprost and intravenous epoprostenol are Class I; **adenosine is no longer recommended** because of frequent side effects. ([[sources/hemodynamic-hf-pht-aha-2026]])
+For **pre-transplant challenge**, sodium nitroprusside starts at 0.25–0.5 μg/kg/min (light-protected pump infusion), uptitrating by 0.5 μg/kg/min every 3–5 minutes to a maximum of 10 μg/kg/min; halt if PAWP drops below 12 mmHg and avoid if SBP <85 mmHg. Milrinone is given as a single 25–50 μg/kg bolus over 5–10 minutes without uptitration and is preferred in hypotension, low SVR, or low-output-driven PVR elevation, though riskier in tachyarrhythmia or eGFR <30 mL/min ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]). If unloading with an LVAD fails to reverse PVR after 3–6 months, PH is considered irreversible and precludes transplantation ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-| Agent | Starting dose | Maximum | Notes |
+For **PAH acute vasoreactivity testing**, never administer pulmonary vasodilators when PAWP is elevated: nitric oxide dilates the post-capillary bed, increases left atrial filling, and can trigger pulmonary edema ([[sources/hemodynamics-circ-2012|Nishimura & Carabello 2012]]).
+
+| Agent | Starting Dose | Maximum Dose | Key Safety and Guideline Notes |
 |---|---|---|---|
-| Inhaled nitric oxide | 10–20 ppm | 40–80 ppm | Taper before stopping; avoid if the wedge pressure is elevated; Class I |
-| Inhaled iloprost | 5–17 μg nebulised over 15 min | — | No contraindication to short-term testing; Class I |
-| Intravenous epoprostenol | 2 ng/kg/min | 12 ng/kg/min | Contraindicated in pulmonary oedema; Class I |
-| Adenosine | 50 μg/kg/min | ~350–500 μg/kg/min | No longer recommended (ESC 2022); contraindicated in AV block, asthma and pre-excited atrial fibrillation |
+| Inhaled nitric oxide | 10–20 ppm | 40–80 ppm | • Taper before discontinuation<br>• Avoid if PAWP elevated; Class I |
+| Inhaled iloprost | 5–17 μg nebulized over 15 min | Single test dose | • No contraindication for short-term testing<br>• Class I |
+| Intravenous epoprostenol | 2 ng/kg/min | 12 ng/kg/min | • Contraindicated in pulmonary edema<br>• Class I |
+| Adenosine | 50 μg/kg/min | ~350–500 μg/kg/min | • No longer recommended (ESC 2022)<br>• Avoid in AV block, asthma, pre-excited AF |
 
-([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
+([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]])
 
-- **Never give a vasodilator for testing when the wedge pressure is elevated.** Nitric oxide dilates the post-capillary bed, raises left atrial filling pressure and can precipitate pulmonary oedema. ([[sources/hemodynamics-circ-2012]], rating: high)
+## Other Subtopics & Evidences
 
-## Contradictions / Open Questions
+- **Impaired peripheral oxygen extraction and ventilatory efficiency:** In AHA 2026 exercise protocols, peak VO2 <80% predicted with preserved CO ≥80% predicted (or C(a-v)O2 <14 mg/dL) identifies peripheral extraction limitation, while submaximal VE/VCO2 provides prognostic insight in HFpEF ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
+- **Supine versus upright PAWP discordance:** Roughly 20% of evaluated patients meet peak supine PAWP ≥25 mmHg without a slope >2 mmHg/L/min (typically higher BMI, atrial fibrillation, and higher exercise CO) or show slope >2 mmHg/L/min with peak PAWP <25 mmHg (lower peak CO) ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
 
-- **The normal wedge pressure and the diagnostic threshold are different numbers.** Physiology sets the upper limit of normal at 13 mmHg; guidelines set post-capillary physiology at above 15. Everything between them is a deliberate grey zone, and patients in it are under-recognised rather than misclassified. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- **The volume challenge threshold moved from 18 to 19 mmHg on one study.** The earlier figure lacked long-term validation; the newer one has an excellent positive predictive value from a single centre and still awaits multicentre confirmation. Neither is established. ([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high; [[sources/rhc-hf-ehj-2025]])
-- **Absolute wedge pressure and the wedge-to-output slope disagree in about a fifth of patients.** Peak wedge ≥25 mmHg supine and a slope above 2 mmHg·L·min select different subgroups with different output profiles. The slope discriminates more consistently across studies and postures, but its threshold is not standardised. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Exercise phenotypes have not translated into effective therapy.** Beta-blocker withdrawal improved peak oxygen consumption in chronotropic-incompetent HFpEF, atrial pacing did not, and ivabradine results are mixed — precise haemodynamic phenotyping has not yet produced treatments that work. ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Advanced metrics are prognostic but not adopted.** The pulmonary artery pulsatility index, cardiac power output and right ventricular stroke work index all predict outcome, yet none is integrated into European guidelines for cardiogenic shock staging. ([[sources/rhc-hf-ehj-2025]], rating: high)
+## Knowledge Gaps
 
-## Connections
+- **Divergence between normal PAWP and diagnostic threshold:** Normal physiology ends at 13 mmHg while post-capillary PH begins above 15 mmHg, leaving patients inside 13–15 mmHg routinely under-recognized ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
+- **Shifting fluid-challenge cutoffs:** The threshold progressed from 18 mmHg to 19 mmHg on single-center data awaiting multicenter validation, while the AHA 2026 HFpEF table specifies ≥20 mmHg ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]; [[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
+- **Absolute peak PAWP vs slope disagreement:** Discordance affects roughly one-fifth of patients, and although PAWP/CO slope discriminates consistently across postures, standardization remains incomplete ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
+- **Unresolved therapeutic translation for exercise phenotypes:** Beta-blocker withdrawal improved peak VO2 in chronotropic-incompetent HFpEF, atrial pacing did not, and ivabradine yielded mixed results ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]).
+- **Prognostic metrics awaiting formal staging adoption:** PAPi, CPO, and RVSWI reliably stratify risk but are not yet incorporated into European cardiogenic shock staging guidelines ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]).
 
-- Part of [[concepts/Right-Heart-Catheterization]] — the parent overview
-- [[concepts/RHC-Technique-and-Measurement]] — how the numbers are obtained
-- [[concepts/RHC-Clinical-Applications]] — the disease contexts
-- [[concepts/Pulmonary-Hypertension]] — haemodynamic definitions and the PH classification
-- [[entities/HFpEF]] — the diagnosis the exercise criteria were written for
-- [[concepts/Pulmonary-Artery-Pulsatility-Index]] — the index in full
-- [[concepts/RV-PA-Coupling]] — coupling measured and estimated
-- [[concepts/PAH-Treatment]] — what a positive vasoreactivity test leads to
-- [[concepts/Cardiac-Output-Measurement]] — the output that normalises every slope
+## Related Topics & Sources
 
-## Sources
+### Related Topics
 
-- [[sources/hemodynamic-hf-pht-aha-2026]]
-- [[sources/rhc-hf-ehj-2025]]
-- [[sources/PHT-ESC-2022]]
-- [[sources/hemodynamics-circ-2012]]
+- [[concepts/Right-Heart-Catheterization|Right Heart Catheterization]]: parent hub
+- [[concepts/RHC-Technique-and-Measurement|RHC Technique and Measurement]]: acquisition protocol and zeroing
+- [[concepts/RHC-Clinical-Applications|RHC Clinical Applications]]: disease-specific decision rules
+- [[concepts/Pulmonary-Hypertension|Pulmonary Hypertension]]: clinical PH groups and pathways
+- [[entities/HFpEF|HFpEF]]: exercise criteria and diagnosis
+- [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]]: RV dysfunction and PAPi
+- [[concepts/RV-PA-Coupling|RV-PA Coupling]]: ventriculoarterial coupling
+- [[concepts/PAH-Treatment|PAH Treatment]]: calcium channel blocker and targeted therapy
+- [[concepts/Cardiac-Output-Measurement|Cardiac Output Measurement]]: CO accuracy behind pressure-flow slopes
+
+### Sources
+
+- [[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Scientific Statement]]
+- [[sources/rhc-hf-ehj-2025|EHJ 2025 RHC Review]]
+- [[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]
+- [[sources/hemodynamics-circ-2012|Nishimura & Carabello 2012]]

@@ -2,161 +2,139 @@
 dg-publish: true
 title: "Pulmonary Hypertension"
 tags: [pulmonary-hypertension, PAH, CTEPH, right-heart-failure, classification]
-last_updated: 2026-10-25
+last_updated: 2026-12-26
 aliases: ["PH", "PHT", "PAH"]
-summary: "Pulmonary hypertension is a haemodynamic state defined by a mean pulmonary arterial pressure (mPAP) >20 mmHg at rest on right heart catheterisation — the 2022 ESC/ERS threshold, lowered from ≥25 mmHg."
+summary: "Pulmonary hypertension is a hemodynamic state defined by resting mean pulmonary arterial pressure (mPAP) >20 mmHg on right heart catheterization, classified into five clinical groups that direct therapy."
 ---
 
 # Pulmonary Hypertension
 
-## Definition
+## Introduction
 
-Pulmonary hypertension is a haemodynamic state defined by a mean pulmonary arterial pressure (mPAP) >20 mmHg at rest on right heart catheterisation — the 2022 ESC/ERS threshold, lowered from ≥25 mmHg. It affects approximately 1% of the global population, with left heart disease the leading cause worldwide. PH is not a single disease but the haemodynamic consequence of diverse aetiologies grouped into five clinical categories by pathophysiology and aetiology: Group 1 (PAH), Group 2 (PH-LHD), Group 3 (PH-lung disease/hypoxia), Group 4 (PH-pulmonary artery obstructions/CTEPH) and Group 5 (unclear/multifactorial). The classification is the foundation of management because PAH-specific therapy is appropriate only for Group 1 pre-capillary disease and is ineffective or contraindicated elsewhere. Irrespective of aetiology, PH is associated with worsening symptoms, right ventricular dysfunction and substantially increased mortality. ([[sources/PHT-ESC-2022]], rating: very high)
+Pulmonary hypertension (PH) is a hemodynamic state defined by a resting mean pulmonary arterial pressure (mPAP) >20 mmHg on right heart catheterization, affecting roughly 1% of the global population. Five clinical groups separate distinct causes so PAH-targeted therapy is restricted to Group 1 pre-capillary disease. Without targeted management, PH drives progressive right ventricular failure and excess mortality.
 
-## Key Concepts
+- **Risk & Treatment:** [[concepts/PAH-Risk-Stratification|PAH Risk Stratification]] · [[concepts/PAH-Treatment|PAH Treatment]] · [[entities/Sotatercept|Sotatercept]]
+- **CTEPH & Procedures:** [[entities/CTEPH|CTEPH]] · [[concepts/Balloon-Pulmonary-Angioplasty|Balloon Pulmonary Angioplasty]] · [[concepts/Pulmonary-Artery-Denervation|Pulmonary Artery Denervation]]
+- **Hemodynamics & RV:** [[concepts/Right-Heart-Catheterization|Right Heart Catheterization]] · [[concepts/RHC-Haemodynamic-Interpretation|RHC Hemodynamic Interpretation]] · [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]] · [[concepts/RV-PA-Coupling|RV-PA Coupling]]
 
-### Haemodynamic Definitions
+## Guideline Recommendations Summary
 
-| Category | Criteria |
-|---|---|
-| PH | mPAP >20 mmHg at rest on RHC |
-| Pre-capillary PH | mPAP >20 + PAWP ≤15 mmHg + PVR >2 WU (Groups 1, 3, 4, 5) |
-| Isolated post-capillary PH (IpcPH) | mPAP >20 + PAWP >15 + PVR ≤2 WU — passive venous congestion |
-| Combined post- and pre-capillary PH (CpcPH) | mPAP >20 + PAWP >15 + PVR >2 WU — reactive vasoconstriction superimposed on elevated venous pressure |
-| Exercise PH | mPAP/CO slope >3 mmHg/L/min between rest and exercise; associated with impaired prognosis and not physiological in subjects <60 years |
-| Unclassified PH | mPAP >20 + PVR ≤2 WU + PAWP ≤15 mmHg — often high pulmonary blood flow (CHD, liver disease, hyperthyroidism) |
-
-- **Drug threshold caveat:** every approved PAH drug was studied only in patients with mPAP ≥25 mmHg and PVR >3 WU. No efficacy data exist for the lower-threshold zone (mPAP 21–24 mmHg, PVR 2–3 WU). ([[sources/PHT-ESC-2022]], rating: very high)
-- **PAWP uncertainty:** the true physiological upper limit of normal is **13 mmHg** (meta-analysis, n=940 healthy subjects; independent of BMI and age, slightly higher in women), but ESC uses PAWP >15 mmHg to define post-capillary PH. The resulting 13–15 mmHg grey zone may hide early left heart disease. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- **Zone of uncertainty (12–18 mmHg):** interpret PAWP against the individual clinical probability of left heart disease; exercise RHC, fluid challenge or passive leg raise may be required. See [[concepts/RHC-Haemodynamic-Interpretation]]. ([[sources/rhc-hf-ehj-2025]])
-
-### Classification and Epidemiology
-
-| Group | Constituents | Key point |
-|---|---|---|
-| 1 — PAH | IPAH, HPAH, drug/toxin-associated, PAH with CTD/HIV/portal hypertension/CHD/schistosomiasis, PVOD/PCH (moved into Group 1 in 2022), PPHN | The only group in which PAH-specific therapy is indicated |
-| 2 — PH-LHD | HFrEF, HFmrEF, HFpEF (≥50% of symptomatic HFpEF) and valvular disease | Most common cause of PH globally |
-| 3 — PH-lung disease/hypoxia | COPD, ILD, hypoventilation syndromes; isolated OSA removed as a recognised cause | 1–5% of advanced COPD have mPAP >35–40 mmHg |
-| 4 — PH-PA obstructions | CTEPH; CTEPD (chronic thromboembolic pulmonary disease without haemodynamic PH) newly formalised | Lifelong anticoagulation for all |
-| 5 — Unclear/multifactorial | Haematological disorders, sarcoidosis, neurofibromatosis, fibrosing mediastinitis, complex CHD, compressive lesions | No specific proven therapy; treat the underlying disease |
-
-- **Cancer therapy-associated PAH** (Group 1 drug/toxin): bleomycin causes PAH through endothelial apoptosis and reduced endothelial proliferation; cyclophosphamide is also associated; dasatinib causes PAH in 5% versus 0.4% with imatinib. See [[concepts/Cancer-Therapy-Related-CV-Toxicity]]. ([[sources/cardio-oncology-vascular-metabolic-aha-2019]], rating: very high; [[sources/Cardio-Oncology-ESC-2022]], rating: very high)
-- **Global prevalence:** ~1%, higher over age 65; UK observed prevalence 125 cases/million, doubled over 10 years. ([[sources/PHT-ESC-2022]], rating: very high)
-- **PAH:** incidence ~6/million adults, prevalence 48–55/million. IPAH accounts for 50–60%; historically female-predominant, now increasingly older patients with equal sex distribution. ([[sources/PHT-ESC-2022]])
-- **CTEPH:** incidence 2–6/million, prevalence 26–38/million. Cumulative incidence after acute PE is 0.6% overall and 2.3% at 2 years in prospective data. ([[sources/PHT-ESC-2022]])
-
-### Pathophysiology
-
-- **Pulmonary vascular resistance** is the key haemodynamic driver in pre-capillary PH. Elevated PVR reflects remodelling — smooth muscle proliferation, endothelial dysfunction, in-situ thrombosis and adventitial fibrosis — which vasodilators alone cannot reverse in established disease. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Right ventricular adaptation:** the RV initially maintains contractility through concentric hypertrophy. Failure occurs when it can no longer couple to the pulmonary circulation — RV–PA uncoupling leads to dilatation, tricuspid regurgitation and systemic venous congestion, and is the proximate cause of death in advanced PH. See [[concepts/RV-PA-Coupling]]. ([[sources/rv-failure-aha-2026]], rating: very high)
-- **Vasoconstriction versus remodelling:** early PAH has a partially reversible vasoconstrictor component (acute vasoreactivity testing identifies the ~10% eligible for calcium channel blockers); established PAH is dominated by fixed structural remodelling, with absent vasoreactivity in >90%. ([[sources/PHT-ESC-2022]])
-- **Post-capillary mechanisms:** elevated PAWP raises pulmonary venous pressure passively (IpcPH); compensatory pulmonary vasoconstriction in some patients produces CpcPH with elevated PVR. The primary strategy is to lower left atrial pressure with guideline-directed medical therapy, not pulmonary vasodilators. ([[sources/PHT-ESC-2022]]; [[sources/rvfailure-nejm-2023]], rating: very high)
-- **Drivers of maladaptive RV remodelling:** inflammation (TNF-α/IL-6/IL-1β/NLRP3 inflammasome), metabolic reprogramming (Warburg effect, fatty-acid oxidation to glycolysis shift) and extracellular matrix fibrosis (TGF-β/MMP/integrin pathways). ([[sources/rv-failure-aha-2026]])
-
-### Diagnosis and Screening
-
-- **Right heart catheterisation** is required to confirm PH and must precede PAH therapy. The three-step pathway is GP suspicion (ECG, BNP/NT-proBNP, oxygen saturation) → detection (echocardiography, pulmonary function tests, arterial blood gas) → confirmation (referral to a PH centre, RHC). ([[sources/PHT-ESC-2022]], rating: very high)
-- **Echocardiography** is the first-line non-invasive investigation (Class I/B) and assigns an echocardiographic probability of PH; the TRV threshold >2.8 m/s is retained. It cannot confirm PH — RHC is mandatory before starting PAH therapy. ([[sources/PHT-ESC-2022]])
-- **V/Q scintigraphy** is Class I in unexplained PH to screen for CTEPH; CT pulmonary angiography is Class I when CTEPH is suspected. ([[sources/PHT-ESC-2022]])
-- **Warning signs requiring immediate hospitalisation:** rapid progression to WHO-FC III/IV, signs of RV failure, syncope, low cardiac output or haemodynamic compromise. ([[sources/PHT-ESC-2022]])
-- **Systemic sclerosis:** annual PAH risk evaluation (Class I/B); the DETECT algorithm when disease duration >3 years, FVC ≥40% and DLCO <60% (Class I/B). PAH prevalence in SSc is 5–19%. ([[sources/PHT-ESC-2022]])
-- **BMPR2 carriers:** annual multimodal screening with ECG, NT-proBNP, DLCO, echocardiography and cardiopulmonary exercise testing; echocardiography alone is insufficient. Lifetime PAH risk is ~20% (42% in women, 14% in men). ([[sources/PHT-ESC-2022]])
-- **After pulmonary embolism:** evaluate for CTEPH/CTEPD when dyspnoea is persistent or new (Class I/C), and refer to a PH/CTEPH centre for mismatched perfusion defects persisting beyond 3 months (Class I/C). ([[sources/PHT-ESC-2022]])
-
-### Genetics
-
-| Gene | Inheritance | ClinGen evidence | Note |
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 |---|---|---|---|
-| BMPR2 | AD | Definitive (2020-12-07) | Major HPAH gene: ~75–80% of familial and ~20% of apparently idiopathic PAH; lifetime penetrance ~20% (42% female, 14% male) |
+| Hemodynamic definition | • PH defined as resting mPAP >20 mmHg on RHC<br>• Pre-capillary PH requires PAWP ≤15 mmHg and PVR >2 WU<br>• Exercise PH defined as mPAP/CO slope >3 mmHg/L/min | • 2022 ESC/ERS lowered cutoffs from mPAP ≥25 mmHg and PVR >3 WU<br>• Approved PAH drugs were only studied at the older thresholds | ESC/ERS 2022 definition (rating: very high) |
+| Diagnosis & screening | • Echocardiography is first-line noninvasive test (TRV >2.8 m/s retained)<br>• V/Q scintigraphy for unexplained PH; CTPA if CTEPH suspected<br>• RHC mandatory before starting PAH therapy<br>• Annual SSc screening (DETECT if duration >3 years, FVC ≥40%, DLCO <60%) | • Echocardiography estimates probability but cannot confirm PH<br>• BMPR2 carriers require annual multimodal screening beyond echo alone<br>• Post-PE patients with persistent dyspnea warrant CTEPH evaluation after 3 months | Class I/B (echo, SSc screening); Class I/C (post-PE, genetic testing); Class I (V/Q, CTPA) |
+| Group 1 PAH general care | • Supervised exercise training recommended<br>• IV iron for anemia; repletion without anemia optional<br>• Anticoagulation individualized only<br>• Pregnancy strongly discouraged (ERAs and riociguat contraindicated)<br>• Avoid ACEi, ARBs, ARNIs, SGLT2i, and beta-blockers unless comorbid indication | • Exercise upgraded from Class IIa to I/A<br>• Anticoagulation downgraded to Class IIb (potential harm in SSc-PAH)<br>• CCBs, PDE5i, and prostacyclins considered safe in pregnancy | Class I/A (exercise); Class I/C (IV iron); Class IIb (anticoagulation, non-anemic iron); Class III (ACEi/ARB/ARNI/SGLT2i/BB, ERA/riociguat in pregnancy) |
+| Group 1 PAH drug therapy | • Acute vasoreactivity testing in IPAH, HPAH, DPAH with inhaled NO, inhaled iloprost, or IV epoprostenol<br>• High-dose CCBs only in vasoreactive responders<br>• Initial ERA + PDE5i combination for low-to-intermediate-risk IPAH, HPAH, DPAH<br>• Escalate intermediate-high or high risk to parenteral prostacyclin or transplant evaluation | • Adenosine no longer recommended for vasoreactivity testing<br>• Ambrisentan + tadalafil and macitentan + tadalafil are preferred pairs; bosentan + sildenafil is contraindicated<br>• ESC/ERS 2022 predates sotatercept trial data | Class I (vasoreactivity agents); Class I/C (CCBs in responders); Class I/B (initial ERA + PDE5i); Class IIa (other ERA + PDE5i pairs); Class III (CCBs in non-responders, bosentan + sildenafil) |
+| Group 2 PH-LHD | • Perform RHC when results guide management or before severe TR intervention<br>• Refer CpcPH with PVR >5 WU to a PH center for individualized care<br>• Avoid PDE5 inhibitors in HFpEF with IpcPH | • Borderline PAWP (13 to 15 mmHg) with HFpEF features may warrant exercise or fluid challenge<br>• No drug therapy is approved for the pulmonary vascular component of Group 2 PH | Class I (RHC, PVR >5 WU referral); Class IIb (provocative challenge); Class III (PDE5i in HFpEF-IpcPH) |
+| Group 3 PH-lung disease | • Optimize therapy for underlying lung disease<br>• Consider inhaled treprostinil in PH-ILD<br>• Avoid ambrisentan in PH-IPF and riociguat in PH-IIP | • Isolated obstructive sleep apnea was removed as a recognized cause in 2022<br>• Only one targeted vasodilator option (inhaled treprostinil) carries a conditional recommendation | Class I (underlying disease); Class IIb (inhaled treprostinil in PH-ILD); Class III (ambrisentan in PH-IPF, riociguat in PH-IIP) |
+| Perioperative management | • Continue all PAH-targeted therapy without interruption<br>• Manage severe PH undergoing elevated-risk noncardiac surgery at a specialist center with multidisciplinary care<br>• Use invasive hemodynamic monitoring, avoid fluid overload, and keep inhaled NO or epoprostenol ready | • Abrupt withdrawal of PAH therapy causes acute decompensation and death<br>• Norepinephrine or vasopressin preferred to preserve RV perfusion pressure | COR 1 (continue therapy); COR 2a (specialist center, monitoring, pulmonary crisis prep) |
+
+## Detailed Discussion
+
+### Hemodynamic Definitions and PAWP Interpretation
+
+Pre-capillary, post-capillary, and combined PH phenotypes are separated strictly by invasive right heart catheterization (RHC) because clinical presentation overlaps widely ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]], rating: very high). Every approved PAH drug was studied at mPAP ≥25 mmHg and PVR >3 WU, leaving no efficacy evidence for patients newly captured in the mPAP 21–24 mmHg or PVR 2–3 WU range.
+
+| Category | Hemodynamic Criteria | Clinical Interpretation |
+|---|---|---|
+| PH | mPAP >20 mmHg at rest on RHC | General hemodynamic threshold defining pulmonary hypertension |
+| Pre-capillary PH | • mPAP >20 mmHg<br>• PAWP ≤15 mmHg<br>• PVR >2 WU | Characteristic of Groups 1, 3, 4, and 5 |
+| Isolated post-capillary PH (IpcPH) | • mPAP >20 mmHg<br>• PAWP >15 mmHg<br>• PVR ≤2 WU | Passive pulmonary venous congestion from left heart disease |
+| Combined post- and pre-capillary PH (CpcPH) | • mPAP >20 mmHg<br>• PAWP >15 mmHg<br>• PVR >2 WU | Reactive vasoconstriction superimposed on elevated left-sided filling pressure |
+| Exercise PH | mPAP/CO slope >3 mmHg/L/min | Associated with impaired prognosis; non-physiologic under age 60 |
+| Unclassified PH | • mPAP >20 mmHg<br>• PAWP ≤15 mmHg<br>• PVR ≤2 WU | Often reflects high pulmonary blood flow (CHD, liver disease, hyperthyroidism) |
+
+A meta-analysis of 940 healthy subjects places the true physiologic upper limit of normal PAWP at 13 mmHg, independent of BMI and age and slightly higher in women, rather than the guideline threshold of 15 mmHg ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC]], rating: high). Consequently, a zone of uncertainty exists at PAWP 12–18 mmHg (especially the 13–15 mmHg gray zone), where exercise RHC, fluid challenge, or passive leg raise may be required to unmask early left heart disease; see [[concepts/RHC-Haemodynamic-Interpretation|RHC Hemodynamic Interpretation]].
+
+### Clinical Classification and Epidemiology
+
+Global PH prevalence is roughly 1%, rising with age above 65 years; observed UK prevalence is 125 cases per million and doubled over 10 years ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]). Grouping PH by mechanism ensures vasoactive drugs are withheld from patients where raising pulmonary venous flow can cause harm.
+
+| Group | Constituents | Epidemiology & Key Point |
+|---|---|---|
+| 1: PAH | • IPAH, HPAH, drug or toxin-associated<br>• CTD, HIV, portal hypertension, CHD, schistosomiasis<br>• PVOD/PCH (moved into Group 1 in 2022) and PPHN | • Incidence ~6/million; prevalence 48 to 55/million<br>• IPAH accounts for 50 to 60%; increasingly older patients with equal sex split<br>• Only group with indicated PAH-specific therapy |
+| 2: PH-LHD | • HFrEF, HFmrEF, HFpEF<br>• Left-sided valvular heart disease | • Most common cause of PH globally<br>• Present in ≥50% of symptomatic HFpEF |
+| 3: PH-lung disease or hypoxia | • COPD, ILD, hypoventilation syndromes<br>• Isolated OSA removed in 2022 | 1 to 5% of advanced COPD patients have mPAP >35 to 40 mmHg |
+| 4: PH-PA obstructions | • CTEPH<br>• CTEPD without hemodynamic PH (newly formalized) | • Incidence 2 to 6/million; prevalence 26 to 38/million<br>• Cumulative incidence after acute PE: 0.6% overall, 2.3% at 2 years<br>• Lifelong anticoagulation for all |
+| 5: Unclear or multifactorial | • Hematologic disorders, sarcoidosis, neurofibromatosis<br>• Fibrosing mediastinitis, complex CHD, compressive lesions | • No specific proven therapy<br>• Manage the underlying disorder |
+
+Drug-associated Group 1 PAH includes bleomycin (via endothelial apoptosis and reduced proliferation), cyclophosphamide, and dasatinib (5% incidence vs 0.4% with imatinib) ([[sources/cardio-oncology-vascular-metabolic-aha-2019|AHA 2019 Cardio-Oncology]], rating: very high; [[sources/Cardio-Oncology-ESC-2022|ESC 2022 Cardio-Oncology]], rating: very high). See [[concepts/Cancer-Therapy-Related-CV-Toxicity|Cancer Therapy-Related CV Toxicity]].
+
+### Pathophysiology and Right Ventricular Adaptation
+
+Elevated PVR in pre-capillary PH reflects fixed structural remodeling—smooth muscle proliferation, endothelial dysfunction, in-situ thrombosis, and adventitial fibrosis—so vasodilators alone cannot normalize vascular structure in established disease ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]). Acute vasoreactivity identifies the ~10% of patients with reversible vasoconstriction eligible for calcium channel blockers, whereas >90% have fixed remodeling. In post-capillary PH, elevated PAWP drives passive congestion (IpcPH) and sometimes reactive vasoconstriction (CpcPH); lowering left atrial pressure with guideline-directed medical therapy, not pulmonary vasodilators, is the foundational goal ([[sources/rvfailure-nejm-2023|NEJM 2023 RV Failure]], rating: very high).
+
+The right ventricle (RV) adapts initially with concentric hypertrophy before inflammation (TNF-α, IL-6, IL-1β, NLRP3 inflammasome), metabolic reprogramming (Warburg shift from fatty-acid oxidation to glycolysis), and extracellular matrix fibrosis (TGF-β, MMP, integrin pathways) drive maladaptive dilation, tricuspid regurgitation, and systemic venous congestion ([[sources/rv-failure-aha-2026|AHA 2026 RV Failure]], rating: very high). Because RV afterload includes PVR, pulmonary artery compliance, and pulsatile load, PVR alone underestimates total load. End-systolic to arterial elastance (Ees/Ea) <≈0.7 defines RV-PA uncoupling (optimal 1.5–2.0); TAPSE/sPAP is a practical prognostic surrogate, while RV free wall strain/sPAP outperforms it for PAH outcomes. Cardiac MRI remains the gold standard for RV volumes, LGE/T1/T2 fibrosis mapping, and 4D flow PH prediction. See [[concepts/RV-PA-Coupling|RV-PA Coupling]] and [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]].
+
+### Diagnostic Pathway and High-Risk Screening
+
+The 2022 ESC/ERS diagnostic pathway proceeds in three steps: primary care suspicion (ECG, BNP/NT-proBNP, oxygen saturation), detection (echocardiography, pulmonary function tests, arterial blood gas), and confirmation at a PH center with RHC ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]). Warning signs requiring immediate hospitalization include rapid progression to WHO-FC III/IV, RV failure, syncope, low cardiac output, or hemodynamic compromise. Systemic sclerosis carries a 5–19% PAH prevalence, justifying annual evaluation using the DETECT algorithm when disease duration exceeds 3 years with FVC ≥40% and DLCO <60%. BMPR2 mutation carriers face a ~20% lifetime PAH risk (42% women, 14% men) and need annual multimodal screening with ECG, NT-proBNP, DLCO, echocardiography, and cardiopulmonary exercise testing.
+
+### Genetics and ClinGen Validity
+
+Genetic counseling and testing are recommended for all PAH patients (Class I/C), though clinical variant reporting must align with curated gene-disease validity ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]; [[sources/clingen-summary-2026-05-09|ClinGen 2026]], rating: high). See [[concepts/ClinGen-Gene-Disease-Validity|ClinGen Gene-Disease Validity]].
+
+| Gene | Inheritance | ClinGen Validity | Clinical Note |
+|---|---|---|---|
+| BMPR2 | AD | Definitive (2020-12-07) | • ~75 to 80% of familial PAH and ~20% of apparently idiopathic PAH<br>• Penetrance ~20% overall (42% female, 14% male)<br>• Worse RV dysfunction and higher death or transplant risk independent of afterload |
 | CAV1 | AD | Definitive (2025-07-30) | Caveolin-1 |
 | ATP13A3 | AD | Definitive (2021-11-09) | ATPase 13A3 |
-| EIF2AK4 | AR | Definitive (2022-12-02) | PVOD/PCH; biallelic loss-of-function variants are diagnostic |
-| BMPR1A, BMPR1B | AD | Disputing | Should not be classified P/LP for HPAH without functional evidence |
+| EIF2AK4 | AR | Definitive (2022-12-02) | Biallelic loss-of-function variants diagnostic of PVOD/PCH |
+| BMPR1A, BMPR1B | AD | Disputing | Do not classify variants as P/LP for HPAH without functional evidence |
 
-- **Additional reported genes with limited or disputed evidence:** AQP1, ABCC8, KCNK3, SMAD9, SOX17, TBX4, ENG, ACVRL1 (HHT-associated) and GDF2. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Testing:** the 2022 ESC guidelines recommend genetic counselling and testing in all PAH patients (Class I/C); BMPR2, CAV1, ATP13A3 and EIF2AK4 are the four genes with definitive ClinGen evidence. See [[concepts/ClinGen-Gene-Disease-Validity]]. ([[sources/PHT-ESC-2022]]; [[sources/clingen-summary-2026-05-09]], rating: high)
+Additional reported genes with limited or disputed evidence include AQP1, ABCC8, KCNK3, SMAD9, SOX17, TBX4, ENG, ACVRL1 (HHT-associated), and GDF2.
 
-### PAH — General Measures and Drug Therapy
+### Group 1 PAH Pharmacotherapy and Escalation
 
-- **Supervised exercise training: Class I/A** (upgraded from IIa) — a large multicentre RCT showed a +34.1 m improvement in 6-minute walk distance in PAH/CTEPH patients on PAH drugs. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Iron deficiency: Class I/C** — intravenous iron for anaemia; repletion without anaemia is Class IIb. ([[sources/PHT-ESC-2022]])
-- **Anticoagulation: Class IIb**, individualised only — not generally recommended, potentially harmful in SSc-PAH, with conflicting evidence in IPAH. ([[sources/PHT-ESC-2022]])
-- **ACE inhibitors, ARBs, ARNIs, SGLT2 inhibitors and beta-blockers: Class III** unless required by a comorbidity. ([[sources/PHT-ESC-2022]])
-- **Pregnancy is strongly discouraged** — maternal mortality 11–25%; ERAs and riociguat are contraindicated (Class III/B), whereas calcium channel blockers, PDE5 inhibitors and prostacyclins are considered safe. ([[sources/PHT-ESC-2022]])
-- **Treatment target:** the 3-strata low-risk profile — WHO-FC I/II, 6MWD >440 m, normal NT-proBNP, RAP <8 mmHg, CI ≥2.5 L/min/m², SVI ≥38 mL/m² and mixed venous oxygen saturation >65%. See [[concepts/PAH-Risk-Stratification]]. ([[sources/PHT-ESC-2022]])
-- **Acute vasoreactivity testing:** a positive response is now a fall in mPAP ≥10 mmHg to an absolute value ≤40 mmHg with maintained or increased cardiac output; ~10% of patients respond, and predictive value is confined to idiopathic, heritable and drug-induced PAH. ([[sources/hemodynamic-hf-pht-aha-2026]], rating: very high)
-- **Vasoreactivity agents:** inhaled nitric oxide and inhaled iloprost, and intravenous epoprostenol, are Class I. **Adenosine is no longer recommended** (AV block, bronchospasm, hypotension). ([[sources/hemodynamic-hf-pht-aha-2026]])
-- **Calcium channel blockers: Class I/C** only in vasoreactive IPAH/HPAH/DPAH (<10% qualify); an adequate response is WHO-FC I/II, mPAP <30 mmHg and PVR <4 WU at 3–6 months. Class III in non-responders. ([[sources/PHT-ESC-2022]]; [[sources/hemodynamic-hf-pht-aha-2026]])
-- **Initial combination ERA + PDE5 inhibitor: Class I/B** for low-to-intermediate-risk IPAH/HPAH/DPAH. Ambrisentan + tadalafil (AMBITION) and macitentan + tadalafil are Class I (the latter new in 2022); other ERA + PDE5i combinations are Class IIa. **Bosentan + sildenafil is Class III** (downgraded from IIb). ([[sources/PHT-ESC-2022]])
-- **Escalation for intermediate-high or high risk:** add parenteral prostacyclin or evaluate for lung transplantation. ([[sources/PHT-ESC-2022]])
-- **Sotatercept** is a first-in-class ACTRIIA-Fc activin-signalling inhibitor, FDA-approved as add-on therapy; it rebalances activin/BMP signalling to target remodelling rather than producing vasodilation. STELLAR increased 6MWD by 34.4 m with an 84% reduction in clinical worsening; ZENITH (WHO-FC III/IV, high risk) stopped early with a primary composite HR of 0.24 (17.4% vs 54.7%); HYPERION (early disease, WHO-FC II/III) showed HR 0.24 (10.6% vs 36.9%), NNT 5 at 12 months. Every trial required stable background therapy. See [[entities/Sotatercept]]. ([[sources/rv-failure-aha-2026]], rating: very high; [[sources/sotatercept-zenith-nejm-2025]], rating: very high; [[sources/sotatercept-hyperion-nejm-2025]], rating: very high)
-- **CTEPH-specific therapy** (PEA, BPA, riociguat) is covered in [[entities/CTEPH]].
-- Full detail: [[concepts/PAH-Treatment]] — initial and sequential drug therapy, drug classes, escalation and special populations.
+A positive acute vasoreactivity test is a fall in mPAP ≥10 mmHg to ≤40 mmHg with maintained or increased cardiac output; predictive utility is restricted to IPAH, HPAH, and DPAH, and adenosine is no longer recommended due to AV block, bronchospasm, and hypotension ([[sources/hemodynamic-hf-pht-aha-2026|AHA 2026 Hemodynamics]], rating: very high). Adequate calcium channel blocker response requires WHO-FC I/II, mPAP <30 mmHg, and PVR <4 WU at 3–6 months. For non-vasoreactive patients, treat-to-target therapy pursues the ESC/ERS low-risk profile: WHO-FC I/II, 6MWD >440 m, normal NT-proBNP, RAP <8 mmHg, CI ≥2.5 L/min/m², SVI ≥38 mL/m², and SvO₂ >65%. Supervised exercise training improved 6MWD by +34.1 m in a multicenter PAH/CTEPH RCT ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]).
 
-### Group 2 — PH-LHD
+Sotatercept, an FDA-approved ACTRIIA-Fc fusion protein, rebalances activin/BMP signaling to target remodeling rather than vasodilation on top of stable background therapy. STELLAR improved 6MWD by 34.4 m with an 84% reduction in clinical worsening ([[sources/rv-failure-aha-2026|AHA 2026 RV Failure]]). ZENITH (WHO-FC III/IV, high risk) stopped early with primary composite HR 0.24 (17.4% vs 54.7%) ([[sources/sotatercept-zenith-nejm-2025|ZENITH 2025]], rating: very high). HYPERION (early disease, WHO-FC II/III) showed clinical worsening HR 0.24 (10.6% vs 36.9%, NNT 5 at 12 months) ([[sources/sotatercept-hyperion-nejm-2025|HYPERION 2025]], rating: very high).
 
-- **RHC: Class I** when the result will aid management of suspected PH-LHD, and before valve intervention for severe tricuspid regurgitation. ([[sources/PHT-ESC-2022]], rating: very high)
-- **PDE5 inhibitors in HFpEF with IpcPH: Class III.** SIOVAC showed worse outcomes with sildenafil after correction of left-sided valvular disease, yet 77% of US centres continue to use PAH-approved therapies in non-Group 1 PH. See [[entities/HFpEF]]. ([[sources/PHT-ESC-2022]]; [[sources/rvfailure-nejm-2023]], rating: very high)
-- **Borderline PAWP (13–15 mmHg) with HFpEF features:** exercise or fluid challenge may unmask post-capillary PH (Class IIb). ([[sources/PHT-ESC-2022]])
-- **CpcPH with PVR >5 WU:** individualised management with referral to a PH centre (Class I). ([[sources/PHT-ESC-2022]])
-- **No approved therapy targets the pulmonary vascular component of Group 2 PH.** PDE5 inhibitors are Class III in HFpEF with IpcPH and riociguat failed in HFpEF-associated PH.
-- **Pulmonary-artery denervation (PADN)** is the first adequately powered RCT in Group 2 PH: 264 patients (44.7% IpcPH, 55.3% CpcPH) already on guideline-directed therapy, with 2-year clinical worsening reduced from 51.5% to 25.7% (HR 0.49, 95% CI 0.30–0.82, P=0.006), fewer recurrent events (HR 0.59) and no complications beyond access-site haematomas. It was open-label with no sham control, the individual hard endpoints were null, and the strongest signal was in IpcPH (HR 0.31) rather than the CpcPH phenotype the mechanism targets. A confirmatory sham-controlled trial (NCT07214376) is running. See [[concepts/Pulmonary-Artery-Denervation]]. ([[sources/padn-hf-ph-nejm-2026]], rating: high)
+For acute RV failure in the ICU, avoid intubation and fluid loading, reduce afterload with IV prostacyclin, consider dobutamine or milrinone, and support perfusion with vasopressin or norepinephrine ([[sources/PHT-RVsupport-WSPH-2019|WSPH 2019 RV Support]], rating: high). Transplant referral is triggered by intermediate/high risk or REVEAL >7 on therapy, progressive disease, need for parenteral prostacyclin, high-risk variants, secondary organ dysfunction, or recurrent hemoptysis; listing requires high risk or REVEAL ≥10 when expected 1-year medical mortality (>20%) exceeds post-transplant mortality (~10%). Bilateral lung transplantation achieves >90% 1-year survival regardless of preoperative RV severity. Full details are covered in [[concepts/PAH-Risk-Stratification|PAH Risk Stratification]], [[concepts/PAH-Treatment|PAH Treatment]], and [[entities/Sotatercept|Sotatercept]].
 
-### Group 3 — PH-Lung Disease
+### Group 2 PH-LHD and Procedural Evidence
 
-- **Optimise treatment of the underlying lung disease: Class I.** ([[sources/PHT-ESC-2022]], rating: very high)
-- **Inhaled treprostinil: Class IIb** — may be considered in PH-ILD. ([[sources/PHT-ESC-2022]])
-- **Ambrisentan: Class III** — not recommended in PH-IPF. ([[sources/PHT-ESC-2022]])
-- **Riociguat: Class III** — not recommended in PH-IIP. ([[sources/PHT-ESC-2022]])
+In SIOVAC, sildenafil worsened outcomes after left-sided valvular correction, underscoring why PDE5 inhibitors are Class III in HFpEF with IpcPH—even though 77% of US centers continue off-label PAH therapy in non-Group 1 PH ([[sources/rvfailure-nejm-2023|NEJM 2023 RV Failure]]). Pulmonary artery denervation (PADN-HF-PH, n=264; 44.7% IpcPH, 55.3% CpcPH) reduced 2-year clinical worsening from 51.5% to 25.7% (HR 0.49, 95% CI 0.30–0.82, P=0.006) and recurrent events (HR 0.59) with only access-site hematomas ([[sources/padn-hf-ph-nejm-2026|PADN-HF-PH 2026]], rating: high). However, the trial was open-label without sham control, individual hard endpoints were null, and benefit was stronger in IpcPH (HR 0.31) than CpcPH (HR 0.71); see [[concepts/Pulmonary-Artery-Denervation|Pulmonary Artery Denervation]].
 
-### CHD-PAH (ASD)
+## Other Subtopics & Evidences
 
-ASD-associated PAH is Group 1 pre-capillary disease. Because the shunt is still present, closure decisions depend on PVR: ([[sources/asd-ehj-2022]], rating: high)
+### Atrial Septal Defect-Associated PAH
 
-| PVR | Management |
+ASD-associated PAH is Group 1 pre-capillary disease whose shunt-closure strategy depends strictly on PVR ([[sources/asd-ehj-2022|EHJ 2022 ASD]], rating: high). Inhaled nitric oxide vasoreactivity testing is not recommended for closure decisions. When LV impairment coexists, invasive hemodynamics and balloon test occlusion help choose complete, fenestrated, or no closure based on post-occlusion PCWP. In Eisenmenger syndrome (reversed or bidirectional shunt), closure is absolutely contraindicated, and subcutaneous or inhaled prostacyclins are preferred over parenteral routes. Contemporary series report PH in <3% of closed ASD patients; see [[concepts/Atrial-Septal-Defect|Atrial Septal Defect]].
+
+| PVR Status | Recommended ASD Management |
 |---|---|
-| <5 WU | Closure is safe and reduces PAP and symptoms; the benefit is inversely related to PVR |
-| ≥5 WU | Closure is likely harmful; start PAH pharmacotherapy (oral ERA ± PDE5i), then re-evaluate |
-| ≥5 WU + Qp/Qs >1.5 on PAH therapy | Fenestrated closure may be considered (long-term evidence lacking) |
-| ≥5 WU despite PAH treatment | Closure is contraindicated |
+| PVR <5 WU | Closure safe; reduces PAP and symptoms inversely with PVR |
+| PVR ≥5 WU | Closure likely harmful; start oral ERA ± PDE5i and re-evaluate |
+| PVR ≥5 WU with Qp/Qs >1.5 on PAH therapy | Fenestrated closure may be considered (long-term data lacking) |
+| PVR ≥5 WU despite PAH therapy | Closure contraindicated |
 
-- **Inhaled nitric oxide vasoreactivity testing is not recommended** when deciding whether to close an ASD in PAH. ([[sources/asd-ehj-2022]])
-- **LV impairment with ASD:** invasive haemodynamic assessment is mandatory; balloon test occlusion helps choose complete versus fenestrated versus no closure (elevated PCWP after occlusion predicts worse HF risk). ([[sources/asd-ehj-2022]])
-- **Eisenmenger syndrome** (reversed or bidirectional shunt): closure is absolutely contraindicated; use proactive advanced PAH therapy with prostacyclins, preferring subcutaneous or inhaled over parenteral routes. ([[sources/asd-ehj-2022]])
-- Contemporary series report PH in <3% of closed ASD patients, reflecting earlier diagnosis and proactive closure. See [[concepts/Atrial-Septal-Defect]]. ([[sources/asd-ehj-2022]])
+### Perioperative Risk Quantification
 
-### Right Ventricular Failure, Transplantation and Perioperative Care
+PH raises postoperative odds of death, MI, or stroke by 43%, while Group 1 PAH carries a 2.5× MACE risk and 5× cardiogenic shock risk during noncardiac surgery ([[sources/periop-aha-2024|AHA 2024 Perioperative]], rating: very high). Multidisciplinary planning, continuous PAH therapy, and avoidance of afterload-elevating insults reduce crisis risk; see [[concepts/Perioperative-Cardiovascular-Assessment|Perioperative Cardiovascular Assessment]].
 
-- **RV–PA uncoupling** is the haemodynamic hallmark of right heart failure in PH: Ees/Ea <≈0.7 indicates uncoupling, with optimal coupling at 1.5–2.0. Chronic pressure overload progresses from adaptive hypertrophy to dilatation, fibrosis and diastolic stiffness, then uncoupling and failure. ([[sources/rv-failure-aha-2026]], rating: very high)
-- **RV afterload is multifactorial** — PVR plus pulmonary artery compliance plus pulsatile load — so PVR alone does not characterise the haemodynamic burden. ([[sources/rv-failure-aha-2026]])
-- **Non-invasive coupling surrogates:** TAPSE/sPAP is widely used and prognostic; RV free wall strain/sPAP is superior for predicting PAH outcomes; change in RVEF tracks therapy. CMR is the gold standard for RV volumes and function, with LGE and T1/T2 mapping detecting fibrosis and 4D flow predicting PH versus RHC. ([[sources/rv-failure-aha-2026]])
-- **BMPR2 carriers** have more severe RV dysfunction independent of afterload and higher mortality or transplantation risk than non-carriers. See [[concepts/RV-PA-Coupling]] and [[concepts/Right-Ventricular-Failure]]. ([[sources/rv-failure-aha-2026]])
-- **Transplant referral** (any of): ESC/ERS intermediate or high risk or REVEAL >7 on appropriate therapy; progressive disease or recent hospitalisation; need for IV/SC prostacyclin; high-risk variants (PVOD, PCH, scleroderma-PAH); secondary liver or kidney dysfunction; recurrent haemoptysis. **Listing** requires high risk or REVEAL ≥10 on optimised therapy, usually including IV/SC prostacyclin, when expected 1-year medical mortality (>20%) exceeds post-transplant mortality (~10%). ([[sources/PHT-RVsupport-WSPH-2019]], rating: high)
-- **No degree of RV dysfunction precludes bilateral lung transplantation** — the RV recovers within weeks regardless of preoperative severity. Bilateral transplantation is the procedure of choice, with perioperative and prolonged postoperative ECMO as standard and 1-year survival >90%. See [[concepts/Lung-Transplantation-PAH]]. ([[sources/PHT-RVsupport-WSPH-2019]])
-- **Acute RV failure in ICU:** avoid intubation and fluid loading, use IV prostacyclin for afterload reduction, consider dobutamine or milrinone, and use vasopressin or norepinephrine for vasopressor support. See [[concepts/ECLS-in-PH]]. ([[sources/PHT-RVsupport-WSPH-2019]])
-- **Perioperative care:** continue all PAH-targeted therapy without interruption (COR 1), because abrupt withdrawal causes acute decompensation and death; manage severe PH undergoing elevated-risk noncardiac surgery at a specialist centre with a multidisciplinary team (COR 2a); use invasive haemodynamic monitoring and avoid fluid overload and agents that raise RV afterload (COR 2a); have inhaled nitric oxide or epoprostenol available for pulmonary hypertensive crises, with norepinephrine or vasopressin preferred to maintain RV perfusion pressure (COR 2a). PH confers 43% increased odds of postoperative death, MI or stroke, and Group 1 PAH carries 2.5× MACE and 5× cardiogenic shock risk. See [[concepts/Perioperative-Cardiovascular-Assessment]]. ([[sources/periop-aha-2024]], rating: very high)
+## Knowledge Gaps
 
-## Contradictions / Open Questions
+- **Unstudied lower diagnostic threshold:** Patients with mPAP 21–24 mmHg and PVR 2–3 WU meet the 2022 PH definition, yet every approved PAH drug trial required mPAP ≥25 mmHg and PVR >3 WU ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]).
+- **Exercise PH standardization:** Age-dependence, multicenter reproducibility, and prognostic validation of the mPAP/CO slope >3 mmHg/L/min require prospective confirmation ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]).
+- **Anticoagulation in IPAH:** Class IIb rests on expert opinion without RCTs, with conflicting observational survival signals and possible harm in SSc-PAH ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]).
+- **PAWP physiological vs guideline cutoff:** The 13–15 mmHg gray zone between true normal (13 mmHg) and post-capillary PH (>15 mmHg) may mask early left heart disease ([[sources/rhc-hf-ehj-2025|EHJ 2025 RHC]]).
+- **CTEPD without PH:** Prevalence is unknown, and Class IIa recommendations for BPA or PEA rely on very limited data ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]).
+- **Predicting RV maladaptation:** No validated serial multiparametric model prospectively predicts adaptive-to-maladaptive transition or integrates advanced RV imaging into routine follow-up ([[sources/rv-failure-aha-2026|AHA 2026 RV Failure]]).
+- **Sotatercept survival and first-line role:** ZENITH's all-cause death HR 0.42 (8.1% vs 15.1%) missed prespecified alpha after early stopping, HYPERION deaths were balanced (4.4% vs 3.8%), and no trial tested sotatercept before ERA/PDE5i background therapy ([[sources/sotatercept-zenith-nejm-2025|ZENITH 2025]]; [[sources/sotatercept-hyperion-nejm-2025|HYPERION 2025]]).
+- **Disputed HPAH genes:** BMPR1A and BMPR1B carry ClinGen "Disputing" status and should not be reported as P/LP without functional validation ([[sources/clingen-summary-2026-05-09|ClinGen 2026]]).
+- **Sham confirmation for PADN:** Open-label design, null individual hard endpoints, and stronger IpcPH (HR 0.31) than CpcPH (HR 0.71) signal in PADN-HF-PH mirror renal denervation before SYMPLICITY HTN-3; confirmatory sham-controlled NCT07214376 is ongoing ([[sources/padn-hf-ph-nejm-2026|PADN-HF-PH 2026]]).
 
-- **The lower haemodynamic threshold is not backed by drug trial evidence:** the 2022 definition labels mPAP 21–24 mmHg with PVR 2–3 WU as PH, but every approved PAH drug was studied only at mPAP ≥25 mmHg and PVR >3 WU. Clinicians can therefore make a diagnosis with no actionable treatment. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Exercise PH thresholds need prospective validation:** the mPAP/CO slope >3 mmHg/L/min criterion is age-dependent, and its reproducibility across centres and prognostic value require confirmation before routine use. ([[sources/PHT-ESC-2022]])
-- **Anticoagulation in IPAH remains unresolved:** it was downgraded to Class IIb despite meta-analyses suggesting a survival benefit, there are no RCTs, it may be harmful in SSc-PAH, and the recommendation rests on expert opinion. ([[sources/PHT-ESC-2022]])
-- **Physiological PAWP versus the classification threshold:** the true upper limit of normal is 13 mmHg, but guidelines use 15 mmHg to define post-capillary PH; the 13–15 mmHg grey zone may under-recognise early left heart disease. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- **CTEPD without haemodynamic PH is a newly formalised entity with almost no evidence:** prevalence is unknown, and BPA or PEA for symptomatic CTEPD without PH is Class IIa on very limited data. ([[sources/PHT-ESC-2022]])
-- **The adaptive-to-maladaptive RV transition cannot be identified prospectively,** and no validated serial multiparametric model integrates Ees/Ea surrogates or advanced RV imaging into follow-up; guidelines use imaging for diagnosis only. ([[sources/rv-failure-aha-2026]], rating: very high)
-- **Sotatercept's benefit differs by disease stage and survival remains unproven:** ZENITH showed HR 0.42 for all-cause death (8.1% vs 15.1%) that did not reach the prespecified alpha after early stopping, whereas HYPERION's benefit in early disease was functional with balanced deaths (4.4% vs 3.8%). ([[sources/sotatercept-zenith-nejm-2025]], rating: very high; [[sources/sotatercept-hyperion-nejm-2025]], rating: very high)
-- **Whether sotatercept can be used first-line is unanswered:** STELLAR, ZENITH and HYPERION all required stable background therapy, so its role before ERA/PDE5i combination therapy is unknown. ([[sources/sotatercept-hyperion-nejm-2025]])
-- **ClinGen disputes BMPR1A and BMPR1B in HPAH:** the classification is "Disputing", so variants should not be reported as P/LP for HPAH without strong functional validation. ([[sources/clingen-summary-2026-05-09]], rating: high)
-- **The positive Group 2 procedural trial has the field's classic failure mode:** PADN-HF-PH was open-label without sham control and its individual hard endpoints were null, mirroring renal denervation before SYMPLICITY HTN-3. The effect was also larger in IpcPH (HR 0.31) — where PVR is ≤2 WU and a pulmonary-vascular mechanism is least plausible — than in CpcPH (HR 0.71), the target phenotype. The sham-controlled NCT07214376 will settle it. ([[sources/padn-hf-ph-nejm-2026]], rating: high)
+## Related Topics & Sources
 
-## Connections
+### Related Topics
 
-- **Classification and phenotypes:** [[entities/CTEPH]] · [[concepts/Atrial-Septal-Defect]] · [[entities/HFpEF]] · [[entities/Heart-Failure]] · [[concepts/Right-Ventricular-Failure]]
-- **Haemodynamics and diagnosis:** [[concepts/RHC-Haemodynamic-Interpretation]] · [[concepts/RV-PA-Coupling]] · [[concepts/Pulmonary-Artery-Pulsatility-Index]]
-- **Therapy:** [[concepts/PAH-Treatment]] · [[concepts/PAH-Risk-Stratification]] · [[entities/Sotatercept]] · [[concepts/Pulmonary-Artery-Denervation]] · [[concepts/Lung-Transplantation-PAH]] · [[concepts/ECLS-in-PH]] · [[concepts/Balloon-Pulmonary-Angioplasty]]
-- **Context and evidence:** [[concepts/Perioperative-Cardiovascular-Assessment]] · [[concepts/Cancer-Therapy-Related-CV-Toxicity]] · [[concepts/ClinGen-Gene-Disease-Validity]] · [[concepts/Renal-Denervation]]
+- **Classification & phenotypes:** [[entities/CTEPH|CTEPH]] · [[concepts/Atrial-Septal-Defect|Atrial Septal Defect]] · [[entities/HFpEF|HFpEF]] · [[entities/Heart-Failure|Heart Failure]] · [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]]
+- **Hemodynamics & diagnostics:** [[concepts/Right-Heart-Catheterization|Right Heart Catheterization]] · [[concepts/RHC-Haemodynamic-Interpretation|RHC Hemodynamic Interpretation]] · [[concepts/RV-PA-Coupling|RV-PA Coupling]]
+- **Risk & therapy:** [[concepts/PAH-Risk-Stratification|PAH Risk Stratification]] · [[concepts/PAH-Treatment|PAH Treatment]] · [[entities/Sotatercept|Sotatercept]] · [[concepts/Pulmonary-Artery-Denervation|Pulmonary Artery Denervation]] · [[concepts/Balloon-Pulmonary-Angioplasty|Balloon Pulmonary Angioplasty]]
+- **Context & evidence:** [[concepts/Perioperative-Cardiovascular-Assessment|Perioperative Cardiovascular Assessment]] · [[concepts/Cancer-Therapy-Related-CV-Toxicity|Cancer Therapy-Related CV Toxicity]] · [[concepts/ClinGen-Gene-Disease-Validity|ClinGen Gene-Disease Validity]] · [[concepts/Renal-Denervation|Renal Denervation]]
 
-## Sources
+### Sources
 
 - [[sources/asd-ehj-2022]]
 - [[sources/Cardio-Oncology-ESC-2022]]

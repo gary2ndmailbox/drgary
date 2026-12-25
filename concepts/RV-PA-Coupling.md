@@ -6,75 +6,79 @@ tags:
   - pulmonary-hypertension
   - RV-PA-coupling
   - hemodynamics
-last_updated: 2026-10-15
-summary: "RV–PA coupling describes the mechanical match between right ventricular contractility and pulmonary arterial afterload."
+last_updated: 2026-12-26
+aliases: ["RV-PA Coupling", "Ventriculoarterial Coupling", "Ees/Ea", "Right Ventricular-Pulmonary Arterial Coupling"]
+summary: "Right ventricular to pulmonary arterial (RV–PA) coupling quantifies the mechanical match between RV contractility (Ees) and multifactorial pulmonary arterial afterload (Ea), using conductance-catheter loops as the reference standard alongside echocardiographic, CMR, PET, and hemodynamic surrogates."
 ---
 
 # RV–PA Coupling
 
-## Definition
-RV–PA coupling describes the mechanical match between right ventricular contractility and pulmonary arterial afterload. It reflects the ability of the right ventricle to generate sufficient contractile force to meet the resistive and pulsatile demands of the pulmonary circulation. Coupling is quantified by the ratio of end-systolic elastance (Ees) to arterial elastance (Ea); when this ratio falls below a critical threshold, the right ventricle can no longer sustain stroke volume against elevated afterload — a state termed RV–PA uncoupling, which is the hemodynamic hallmark of right heart failure in pulmonary hypertension (PH).
+## Introduction
+Right ventricular to pulmonary arterial (RV–PA) coupling measures the mechanical match between RV contractility and pulmonary arterial afterload, expressed as the ratio of end-systolic elastance (Ees) to arterial elastance (Ea) ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). When Ea rises beyond RV contractile reserve, uncoupling drives stroke volume loss, elevated filling pressures, and clinical [[concepts/Right-Ventricular-Failure|right ventricular failure]], making coupling assessment central to phenotyping and therapy monitoring in pulmonary hypertension (PH).
 
-## Key Concepts
+## Guideline Recommendations Summary
 
-### Ees/Ea Ratio — Gold Standard
-- **Optimal coupling:** Ees/Ea between 1.5 and 2.0 — right ventricle efficiently generates force relative to afterload; maximal energy transfer from ventricle to circulation
-- **Uncoupling threshold:** Ees/Ea <0.6–0.8 — RV–PA uncoupling; associated with worse clinical outcomes ([[sources/rvfailure-nejm-2023]], rating: very high)
-- Measured invasively via RV conductance catheters during preload reduction (family of PV loops); end-systolic elastance = slope of end-systolic pressure-volume points; Ea = end-systolic pressure ÷ stroke volume
-- In PH: Ees initially increases to offset rising Ea (maintained coupling); eventually contractile reserve exhausted → Ea rises disproportionately → uncoupling ([[sources/rvfailure-nejm-2023]], rating: very high)
-- Clinically, uncoupling is associated with: reduced stroke volume, elevated right atrial pressure, impaired perfusion, increased susceptibility to ischaemia–reperfusion injury, and systemic venous congestion ([[sources/rv-failure-aha-2026]], rating: very high)
-- Single-beat methods (no preload manipulation) and combined RHC + CMR/3D echo approaches are being validated for clinical use ([[sources/rvfailure-nejm-2023]], rating: very high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Invasive gold standard (Ees/Ea) | • Optimal coupling: Ees/Ea 1.5 to 2.0 via conductance catheter with preload reduction<br>• Uncoupling threshold: Ees/Ea <0.6 to 0.8 (approximately <0.7) predicts adverse outcomes | • Requires invasive preload manipulation, limiting routine clinical use<br>• Single-beat and hybrid RHC plus CMR/3D echo methods remain under validation | • [[sources/rvfailure-nejm-2023\|NEJM 2023]] (very high)<br>• [[sources/rv-failure-aha-2026\|AHA 2026]] (very high)<br>• No formal COR/LOE |
+| Noninvasive surrogates | • TAPSE/sPAP is the most widely adopted bedside surrogate across PH and HF<br>• RV free-wall strain/sPAP and CMR SV/ESV add sensitivity across disease stages | • TAPSE plateaus in advanced disease and reflects longitudinal motion only<br>• ESC/ERS risk models do not yet incorporate serial advanced RV imaging | • [[sources/rvfailure-nejm-2023\|NEJM 2023]] (very high)<br>• [[sources/rv-failure-aha-2026\|AHA 2026]] (very high)<br>• Scientific statement, no formal COR/LOE |
+| Afterload characterization | Quantify total RV afterload including PVR, PA compliance, characteristic impedance, and pulsatile load | PVR alone underestimates hemodynamic burden and misses pulsatile uncoupling | • [[sources/rv-failure-aha-2026\|AHA 2026]] (very high)<br>• No formal COR/LOE |
+| Targeted coupling restoration | • Group 1 PAH: afterload reduction and sotatercept improve PA compliance and RV–PA coupling<br>• Group 2 PH: pulmonary-artery denervation (PADN) reduced clinical worsening but lacks invasive coupling proof | • Sotatercept is FDA-approved for PAH; direct myocardial effects remain under study<br>• PADN-HF-PH lacked sham control and follow-up RHC to re-measure Ees/Ea or PVR | • [[sources/rv-failure-aha-2026\|AHA 2026]] (very high)<br>• [[sources/padn-hf-ph-nejm-2026\|PADN-HF-PH 2026]] (high; open-label RCT) |
 
-### RV Afterload — Multifactorial
-- RV afterload includes: pulmonary vascular resistance (PVR), pulmonary arterial compliance, characteristic impedance, and pulsatile load
-- PVR alone does not fully capture the haemodynamic burden on the right ventricle — compliance and pulsatile components are independent determinants of RV–PA coupling ([[sources/rv-failure-aha-2026]], rating: very high)
+## Detailed Discussion
 
-### Noninvasive Surrogates of RV–PA Coupling
-- **TAPSE/sPAP (tricuspid annular plane systolic excursion / systolic PA pressure):** Most widely used noninvasive coupling index; at least moderately correlated with gold-standard Ees/Ea; prognostic across precapillary and postcapillary PH and HF; limitations: reflects longitudinal shortening only, influenced by angulation and preload, TAPSE may decrease early then plateau in advanced disease ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **RV free wall strain / sPAP:** Emerging; superior to TAPSE/sPAP for predicting clinical outcomes in PAH — overcomes TAPSE limitations; prognostic across broad cardiovascular disease spectrum ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **CMR SV/ESV ratio:** Simplified RV–PA coupling surrogate; mathematically related to RVEF but non-linear → larger physiologic range and greater sensitivity to change when RVEF mildly–moderately reduced ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **3D echocardiography and CMR volumetry:** RVEF (particularly change in RVEF with therapy) is a robust marker of disease progression and treatment efficacy
-- **CMR tissue characterisation (LGE, T1/T2 mapping):** Detects myocardial fibrosis and inflammation in maladaptive RV remodeling; associated with worse clinical outcomes ([[sources/rv-failure-aha-2026]], rating: very high)
-- **4D flow CMR:** Quantifies RV/RA morphology over time; predicts PH vs gold-standard RHC; assesses tricuspid regurgitation impact on RA function ([[sources/rv-failure-aha-2026]], rating: very high)
-- **Cardiac PET:** Detects metabolic shifts (FAO → glycolysis via FDG-PET) as early marker of maladaptive RV phenotype; ⁶⁸Ga-Dotatate (inflammation), ¹¹C-CGP-12177 (β-adrenergic density) for mechanistic validation ([[sources/rv-failure-aha-2026]], rating: very high)
+### Ees/Ea Gold Standard and Multifactorial Afterload
+RV–PA coupling quantifies energy transfer efficiency from the RV into the pulmonary circulation. Ees represents the slope of the end-systolic pressure-volume relationship (contractility), and Ea represents end-systolic pressure divided by stroke volume (lumped afterload), measured invasively using conductance catheters during preload reduction ([[sources/rvfailure-nejm-2023|NEJM 2023]], rating: very high). Values between **1.5 and 2.0** denote optimal coupling, whereas values **<0.6 to 0.8** (approximately **<0.7** in AHA 2026) indicate uncoupling.
 
-### Adaptive vs Maladaptive RV Remodeling
-- **Adaptive phase:** Concentric RV hypertrophy (parallel sarcomere addition) maintains cardiac output; limited chamber dilation and fibrosis; normal filling pressures; diastolic dysfunction may appear due to increased stiffness even before systolic compromise
-- **Maladaptive phase:** RV dilation, progressive fibrosis, insufficient contractility for afterload; elevated filling pressures; symptomatic HF, arrhythmias, and mortality; RV–PA uncoupling (Ees/Ea <0.7) is the haemodynamic marker of this transition
-- Transition is influenced by aetiology (CHD, left heart disease, lung disease), afterload severity, age, sex, comorbidities, and genetic predisposition (BMPR2, BMPR1A variants)
-- Transition point is clinically difficult to identify due to delayed diagnosis and limited longitudinal data; recent CMR work shows transition is more closely linked to RV contractile reserve than to degree of afterload alone ([[sources/rv-failure-aha-2026]], rating: very high)
+In early PH, Ees rises to match increasing Ea and preserves stroke volume. Once contractile reserve is exhausted, Ea outpaces Ees, producing reduced stroke volume, elevated right atrial pressure (RAP), impaired organ perfusion, vulnerability to ischemia-reperfusion injury, and systemic venous congestion ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high). Total RV afterload extends beyond pulmonary vascular resistance (PVR) to encompass pulmonary arterial compliance, characteristic impedance, and pulsatile load; PVR alone cannot capture the full burden driving uncoupling. Single-beat analytical techniques (avoiding preload reduction) and combined right heart catheterization (RHC) with CMR or 3D echocardiography are under active validation to broaden clinical accessibility.
 
-### Role of BMPR2 in RV–PA Coupling
-- BMPR2 mutations (most common hereditary PAH variant) are associated with more severe RV dysfunction independent of RV afterload, and increased mortality/transplantation risk
-- BMPR1A locus is a female-specific genetic determinant of improved RVEF (UK Biobank n>30,000; combined CMR + genomics approach)
-- Estradiol/ERα protect RV function via BMPR2/apelin pathway — sex hormones modulate RV–PA coupling ([[sources/rv-failure-aha-2026]], rating: very high)
+### Noninvasive and Hemodynamic Surrogates
+
+| Modality / Metric | Physiological Basis | Strengths | Limitations |
+|---|---|---|---|
+| TAPSE/sPAP (echo) | Ratio of longitudinal tricuspid annular excursion to systolic PA pressure | • Most widely used noninvasive index<br>• Moderately correlates with Ees/Ea<br>• Prognostic in precapillary PH, postcapillary PH, and HF | • Longitudinal shortening only<br>• Preload- and angle-dependent<br>• TAPSE may plateau early in advanced disease ([[sources/rv-failure-aha-2026\|AHA 2026]]) |
+| RV free-wall strain / sPAP (echo) | Global RV free-wall myocardial deformation indexed to sPAP | • Overcomes TAPSE geometric/angle limits<br>• Superior to TAPSE/sPAP for outcomes in PAH | Requires adequate acoustic windows and vendor standardization ([[sources/rvfailure-nejm-2023\|NEJM 2023]]) |
+| CMR SV/ESV ratio | Non-linearly linked volumetric ratio reflecting stroke output relative to end-systolic reserve | • Larger physiologic range than RVEF<br>• More sensitive when RVEF is mildly to moderately reduced | Requires CMR access and offline contouring ([[sources/rvfailure-nejm-2023\|NEJM 2023]]) |
+| 3D echo / CMR volumetry (RVEF) | Direct volumetric ejection fraction and serial ΔRVEF | Robust marker of progression and treatment efficacy with therapy | Less sensitive than SV/ESV in mild-to-moderate dysfunction ([[sources/rv-failure-aha-2026\|AHA 2026]]) |
+| CMR LGE, T1/T2 mapping, and 4D flow | Fibrosis/inflammation tissue mapping and time-resolved flow modeling | • Detects maladaptive remodeling linked to worse outcomes<br>• 4D flow predicts PH vs RHC and captures TR impact on RA | Limited serial standardization across guideline risk models ([[sources/rv-failure-aha-2026\|AHA 2026]]) |
+| Cardiac PET | • FDG-PET (FAO to glycolysis shift)<br>• ⁶⁸Ga-Dotatate (inflammation)<br>• ¹¹C-CGP-12177 (β-adrenergic density) | Early mechanistic detection of maladaptive phenotype | Research-focused; limited routine clinical availability ([[sources/rv-failure-aha-2026\|AHA 2026]]) |
+| Hemodynamic surrogates (RHC) | Pressure-to-output slope, PA compliance, and composite indices (e.g., PAPi) | Direct invasive pressure and flow acquisition during index or serial RHC | Pressure-only and composite surrogates are load-sensitive and non-unique (see [[concepts/RHC-Haemodynamic-Interpretation\|RHC Hemodynamic Interpretation]]) |
+
+### Adaptive vs Maladaptive Remodeling and Genetic Modifiers
+- **Adaptive remodeling:** Concentric RV hypertrophy via parallel sarcomere addition preserves cardiac output with minimal dilation, limited fibrosis, and normal filling pressures, though diastolic stiffness may emerge before systolic decline ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high).
+- **Maladaptive remodeling:** Chamber dilation, progressive fibrosis, insufficient contractility relative to afterload, elevated filling pressures, arrhythmias, and mortality define failure, with Ees/Ea <0.7 serving as its hemodynamic signature. Transition depends on etiology (congenital heart disease, left heart disease, lung disease), afterload severity, age, sex, comorbidities, and genetics. Recent CMR evidence indicates the transition tracks RV contractile reserve more closely than afterload magnitude alone.
+- **Genetic and hormonal determinants:** BMPR2 mutations (most common hereditary PAH variant) confer worse RV dysfunction independent of afterload and higher mortality or transplant risk. In UK Biobank CMR-genomics analyses (n>30,000), the BMPR1A locus acted as a female-specific determinant of higher RVEF, and 17β-estradiol/ERα signaling protects RV function via BMPR2 and apelin pathways ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high).
 
 ### Therapeutic Strategies to Restore RV–PA Coupling
-- **Sotatercept (activin ligand trap):** FDA-approved for PAH; STELLAR trial demonstrated improvements in PA pressures, PA compliance, and PA–RV coupling; SPECTRA trial showed decreased RV mass and increased peak VO₂; potential direct cardioprotective effect on cardiomyocytes via TGF-β/activin pathway inhibition ([[sources/rv-failure-aha-2026]], rating: very high)
-- **FK506 (tacrolimus):** Reduces RV fibrosis via BMP signalling activation + immune modulation in preclinical models
-- **Wnt/β-catenin–FOSL inhibition:** Ameliorates RV remodeling through antifibrotic and metabolic programs
-- **Afterload reduction:** Right ventricle has notable recovery capacity when afterload is reduced (lung transplantation, PAH drug escalation)
-- **Pulmonary-artery denervation (PADN) — proposed mechanism, not yet demonstrated:** transcatheter ablation of the pulmonary arterial sympathetic supply is hypothesised to reverse sympathetic-driven pulmonary vasoconstriction and remodelling, reducing RV afterload and thereby RV–PA uncoupling. In PADN-HF-PH (Group 2 PH, n=264), serial echocardiography at 6 months showed improved biventricular function, lower RV pressures and reduced tricuspid regurgitation — but **no follow-up right heart catheterisation was performed**, so neither Ees/Ea nor PVR was re-measured. The coupling benefit is inferred from imaging and natriuretic peptides rather than demonstrated haemodynamically. See [[concepts/Pulmonary-Artery-Denervation]]. ([[sources/padn-hf-ph-nejm-2026]], rating: high)
+- **Afterload reduction and PAH therapy:** The RV retains notable recovery capacity when afterload falls via lung transplantation or PAH drug escalation. Sotatercept, an FDA-approved activin ligand trap for PAH, improved PA pressures, PA compliance, and RV–PA coupling in STELLAR and lowered RV mass while raising peak VO2 in SPECTRA; potential direct cardiomyocyte benefit via TGF-β/activin inhibition is under study ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high).
+- **Investigational molecular targets:** Preclinical models show tacrolimus (FK506) attenuates RV fibrosis via BMP pathway activation and immune modulation, while Wnt/β-catenin–FOSL inhibition ameliorates fibrotic and metabolic remodeling.
+- **Pulmonary-artery denervation (PADN) in Group 2 PH:** Transcatheter sympathetic denervation aims to blunt pulmonary vasoconstriction and vascular remodeling to restore coupling ([[concepts/Pulmonary-Artery-Denervation]]). In PADN-HF-PH (n=264, open-label, no sham, China), PADN plus GDMT halved 2-year Kaplan-Meier clinical worsening versus GDMT alone (25.7% vs 51.5%; HR 0.49, 95% CI 0.30 to 0.82; P=0.006), holding without 6-minute walk distance (20.8% vs 40.3%; HR 0.48, 95% CI 0.27 to 0.86) ([[sources/padn-hf-ph-nejm-2026|PADN-HF-PH 2026]], rating: high). Six-month echocardiography showed improved biventricular function, lower RV pressures, and reduced TR, but **no follow-up RHC was performed**, leaving Ees/Ea and PVR unmeasured. Individual hard endpoints were null (death HR 0.83, 95% CI 0.19 to 1.74; HF hospitalization HR 0.56, 95% CI 0.30 to 1.04), and unblinded ascertainment or placebo bias cannot be excluded.
 
-## Contradictions / Open Questions
-- **Linear adaptive-to-maladaptive model does not apply universally:** Some patients show maladaptation early in PH without improving despite therapy; others maintain RV adaptation for years with atypical trajectories. Mechanisms governing individual trajectories are poorly understood. ([[sources/rv-failure-aha-2026]], rating: very high)
-- **TAPSE limitations in advanced disease:** TAPSE often decreases during early remodeling but may remain unchanged in advanced stages, complicating RV function assessment and making it less reliable as a coupling surrogate across all disease stages ([[sources/rv-failure-aha-2026]], rating: very high)
-- **ESC/ERS guidelines lack ongoing risk assessment model incorporating advanced RV imaging:** Current guidelines use imaging metrics for initial diagnosis but do not provide a comprehensive multiparametric model for serial risk stratification in PH — a recognised gap that requires large-scale prospective studies ([[sources/rv-failure-aha-2026]], rating: very high)
-- **Sotatercept's long-term RV effects are unclear:** Sotatercept decreases RV mass and improves RVEF, but the long-term consequences of its direct myocardial effects (beyond pulmonary vascular remodeling) require further study ([[sources/rv-failure-aha-2026]], rating: very high)
-- **PADN's coupling benefit is inferred, not measured.** The stated rationale for pulmonary-artery denervation is interruption of sympathetic drive to the pulmonary vasculature with reduced afterload and restored RV–PA coupling — the coupling construct this page is built on. But PADN-HF-PH performed **no follow-up right heart catheterisation**, so Ees/Ea and PVR were never re-measured; the evidence is echocardiographic plus natriuretic peptides. A trial that reduced clinical worsening without demonstrating a change in the mechanism it proposes leaves that mechanism open, and there is a competing explanation — unblinded endpoint assessment — that the design cannot exclude. ([[sources/padn-hf-ph-nejm-2026]], rating: high)
+## Other Subtopics & Evidences
+- **Unexpected PADN-HF-PH subgroup signals:** Exploratory subgroup effects favored isolated postcapillary PH (IpcPH, PVR ≤2 Wood units: 13.9% vs 50.3%; HR 0.31, 95% CI 0.12 to 0.79) over combined precapillary and postcapillary PH (CpcPH: 36.6% vs 51.1%; HR 0.71, 95% CI 0.39 to 1.28), and LVEF >40% (HR 0.37, 95% CI 0.18 to 0.77) over ≤40% (HR 0.76, 95% CI 0.37 to 1.55), creating mechanistic tension because CpcPH carries greater pulmonary vascular remodeling ([[sources/padn-hf-ph-nejm-2026|PADN-HF-PH 2026]], rating: high).
+- **Cross-links to complementary RV hemodynamics:** For practical pressure-flow coupling caveats, pulse-pressure indexing, and RV failure staging, see [[concepts/Right-Ventricular-Failure]] and [[concepts/PAH-Risk-Stratification]].
 
-## Connections
-- Related to [[concepts/Right-Ventricular-Failure]]
-- Related to [[concepts/Pulmonary-Hypertension]]
-- Related to [[entities/CTEPH]]
-- Related to [[entities/Heart-Failure]]
-- Related to [[concepts/PAH-Risk-Stratification]]
-- Related to [[concepts/RHC-Haemodynamic-Interpretation]] — conductance-catheter measurement and the pressure–output slope
-- Related to [[concepts/Late-Gadolinium-Enhancement]]
-- Related to [[entities/HFpEF]]
-- Related to [[concepts/Pulmonary-Artery-Denervation]] — the therapy whose proposed mechanism runs through sympathetic-driven uncoupling
+## Knowledge Gaps
+- **Heterogeneous remodeling trajectories:** The linear adaptive-to-maladaptive model does not fit every patient; some deteriorate early despite therapy while others stay compensated for years, and drivers of individual divergence remain unclear ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high).
+- **TAPSE ceiling/floor effects:** Early decline followed by plateauing in advanced disease limits TAPSE/sPAP as a universal serial coupling metric across PH severity ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high).
+- **Missing serial imaging risk model:** ESC/ERS guidelines incorporate RV imaging at initial diagnosis but lack a validated multiparametric serial model for ongoing risk stratification ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high).
+- **Long-term direct myocardial effects of sotatercept:** Whether reductions in RV mass and gains in RVEF represent durable direct myocardial protection beyond vascular unloading requires longer follow-up ([[sources/rv-failure-aha-2026|AHA 2026]], rating: very high).
+- **Unproven hemodynamic mechanism for PADN:** Without sham control or serial RHC to re-measure Ees/Ea and PVR, PADN-HF-PH leaves coupling restoration inferred rather than demonstrated; an international sham-controlled CpcPH trial (NCT07214376) is underway ([[sources/padn-hf-ph-nejm-2026|PADN-HF-PH 2026]], rating: high).
 
-## Sources
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Right-Ventricular-Failure]]
+- [[concepts/Pulmonary-Hypertension]]
+- [[entities/CTEPH]]
+- [[entities/Heart-Failure]]
+- [[entities/HFpEF]]
+- [[concepts/PAH-Risk-Stratification]]
+- [[concepts/RHC-Haemodynamic-Interpretation|RHC Hemodynamic Interpretation]]
+- [[concepts/Late-Gadolinium-Enhancement]]
+- [[concepts/Pulmonary-Artery-Denervation]]
+
+### Sources
 - [[sources/rvfailure-nejm-2023]]
 - [[sources/rv-failure-aha-2026]]
 - [[sources/padn-hf-ph-nejm-2026]]

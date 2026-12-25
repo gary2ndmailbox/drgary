@@ -168,7 +168,7 @@ Daily echo (POCUS minimum), chest X-ray as needed, daily shock team assessment.
 - [[concepts/Cardiogenic-Shock]] — device selection principles; DanGer Shock; IABP-SHOCK II; ECLS-SHOCK; weaning
 - [[concepts/Cardiogenic-Shock]] — PAC; congestion profiles; PAPi; PACCS trial
 - [[concepts/Cardiogenic-Shock]] — norepinephrine; dobutamine vs milrinone (DOREMI); pharmacology table
-- [[concepts/Pulmonary-Artery-Pulsatility-Index]] — PAPi definition; RV failure marker; thresholds for AMI-CS and pre-LVAD
+- [[concepts/Right-Ventricular-Failure]] — PAPi definition; RV failure marker; thresholds for AMI-CS and pre-LVAD
 
 ## Key Entities Mentioned
 - [[concepts/Cardiogenic-Shock|Cardiogenic Shock Trials]] — consolidated randomised evidence: DanGer Shock, IABP-SHOCK II, ECLS-SHOCK, DOREMI and PACCS

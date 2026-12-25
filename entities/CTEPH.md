@@ -6,113 +6,118 @@ tags:
   - CTEPH
   - right-heart-failure
   - pulmonary-embolism
-last_updated: 2026-10-15
-aliases: ["Chronic Thromboembolic Pulmonary Hypertension"]
-summary: "CTEPH is Group 4 pulmonary hypertension, defined by persistent organised thromboembolic obstructions within the pulmonary arteries causing pre-capillary PH (mPAP >20 mmHg, PAWP ≤15 mmHg, PVR >2 WU) for >3..."
+last_updated: 2026-12-26
+aliases:
+  - Chronic Thromboembolic Pulmonary Hypertension
+  - CTEPD
+  - CTED
+summary: "Group 4 pulmonary hypertension defined by persistent organized pulmonary arterial thromboembolic obstruction causing precapillary PH (mPAP >20 mmHg, PAWP <=15 mmHg, PVR >2 WU) beyond 3 months of effective anticoagulation, covering post-PE surveillance, CTEPD without PH, surgical PEA, balloon pulmonary angioplasty, medical therapy, and lifelong anticoagulation."
 ---
 
 # Chronic Thromboembolic Pulmonary Hypertension (CTEPH)
 
-## Details
-CTEPH is Group 4 pulmonary hypertension, defined by persistent organised thromboembolic obstructions within the pulmonary arteries causing pre-capillary PH (mPAP >20 mmHg, PAWP ≤15 mmHg, PVR >2 WU) for >3 months despite adequate anticoagulation, most commonly following acute pulmonary embolism (PE). CTEPH is under-diagnosed; registry data indicate a prevalence of 26–38 cases/million adults. The 2022 ESC/ERS guidelines introduced the term CTEPD (chronic thromboembolic pulmonary disease) for patients with persistent thromboembolic disease without meeting the haemodynamic PH threshold. Treatment is multimodal: surgical pulmonary endarterectomy (PEA) is the treatment of choice for accessible disease; balloon pulmonary angioplasty (BPA) was upgraded to Class I for inoperable cases in 2022; riociguat remains the only approved medical therapy.
+## Introduction
 
-## Key Facts
+Chronic thromboembolic pulmonary hypertension (CTEPH) is Group 4 pulmonary hypertension caused by persistent organized thromboembolic obstructions in the pulmonary arteries causing precapillary PH (mPAP >20 mmHg, PAWP <=15 mmHg, PVR >2 WU) beyond 3 months of adequate anticoagulation. It develops most commonly after acute pulmonary embolism (PE), with a registry prevalence of 26 to 38 cases per million adults. Multimodal therapy pairs surgical pulmonary endarterectomy (PEA) for operable disease with [[concepts/Balloon-Pulmonary-Angioplasty|balloon pulmonary angioplasty (BPA)]], riociguat, and lifelong anticoagulation.
 
-### Epidemiology
-- **Prevalence:** 26–38 cases/million adults; incidence 2–6 cases/million adults. Increasing due to greater disease awareness and more active post-PE screening. ([[sources/PHT-ESC-2022]], rating: very high)
-- **CTEPH after acute PE:** Cumulative incidence 0.6% in all PE patients; 3.2% in survivors; 2.3% at 2 years in prospective data (FOCUS study). Up to 50% of patients have persistent perfusion defects after acute PE, but clinical relevance is unclear. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Misdiagnosis risk:** Due to insufficient awareness, some CTEPH patients are initially misclassified as acute PE — delays diagnosis and treatment. ([[sources/PHT-ESC-2022]], rating: very high)
+## Guideline Recommendations Summary
 
-### CTEPD — New Entity (2022/2026)
-- **CTEPD (without PH):** All patients with persistent perfusion defects attributable to post-thrombotic deposits, whether or not haemodynamic PH criteria are met. Newly formalised in ESC 2022. Prevalence unknown; requires further study. ([[sources/PHT-ESC-2022]], rating: very high)
-- **CTEPD management:** Long-term anticoagulation on individual basis (Class IIa); PEA or BPA in selected symptomatic patients (Class IIa). ([[sources/PHT-ESC-2022]], rating: very high)
-- **AHA/ACC 2026 CTEPD definition:** Encompasses patients with prior PE who have persistent symptoms, residual pulmonary vascular obstruction (RPVO), and pulmonary vascular disease-related exercise limitation — both with and without resting PH. Up to 50% of acute PE patients have persistent perfusion defects on imaging (RPVO), many asymptomatic. CTEPD with PH (CTEPH) occurs in ~3% of acute PE; CTEPD without PH is felt to be at least as prevalent. ([[sources/acute-pe-aha-2026]], rating: very high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Post-PE surveillance and follow-up | • Screen for dyspnea and functional limitation at every visit for >=1 year after acute PE (COR 1/C-LD, [[sources/acute-pe-aha-2026\|AHA/ACC 2026 PE]])<br>• Routine clinical review at 3 to 6 months using an integrated post-PE care model (Class I/B, [[sources/acute-pe-esc-2019\|ESC/ERS 2019 PE]]) | • Asymptomatic survivors with resolved symptoms: routine imaging not beneficial (COR 3:NB/B-NR, AHA/ACC 2026)<br>• Asymptomatic survivors with CTEPH risk factors: further evaluation may be considered (Class IIb/C, ESC/ERS 2019, upgraded from III in 2014) | Strong |
+| Diagnostic imaging workup | • Persistent symptoms >=3 months post-PE warrant TTE plus perfusion imaging (COR 1/B-NR, AHA/ACC 2026)<br>• V/Q scintigraphy (Class I/C) and CTPA (Class I/C) recommended for unexplained PH; DSA should be considered (Class IIa, [[sources/PHT-ESC-2022\|ESC/ERS 2022 PH]])<br>• RHC required to confirm precapillary hemodynamics | • Planar V/Q preferred first-line for CTEPH diagnosis on 96% to 97% sensitivity (ESC/ERS 2019)<br>• V/Q SPECT or SPECT/CT preferred for post-PE CTEPD surveillance (AHA/ACC 2026)<br>• CTPA alone must not be used to exclude CTEPH | Strong |
+| Hemodynamic threshold and CTEPD terminology | • Precapillary PH threshold is mPAP >20 mmHg, PAWP <=15 mmHg, and PVR >2 WU (ESC/ERS 2022)<br>• CTEPD encompasses persistent post-thrombotic obstructions with or without resting PH | • ESC/ERS 2019 required mPAP >=25 mmHg and termed non-PH disease CTED<br>• ESC/ERS 2022 replaced CTED with CTEPD and lowered the PH threshold to >20 mmHg; AHA/ACC 2026 retains CTEPD | Moderate |
+| Expert referral and multidisciplinary team | • All CTEPH patients require multidisciplinary team review for operability and multimodality therapy (Class I, ESC/ERS 2022)<br>• Refer symptomatic mismatched V/Q defects >3 months (Class I/C, ESC/ERS 2019) and CTEPD with PH (COR 1/C-LD, AHA/ACC 2026) | • CTEPD without PH: consider expert center referral (COR 2a/C-LD, AHA/ACC 2026)<br>• Expert center targets: >=30 BPA patients/year or >100 BPA procedures and >50 PEA surgeries/year ([[sources/BPA-AHA-2024\|AHA 2024 BPA]]) | Strong |
+| Anticoagulation and APS testing | • Lifelong anticoagulation for all CTEPH patients regardless of VTE history (Class I/C, ESC/ERS 2022)<br>• Continue anticoagulation during CTEPD evaluation (COR 1/B-NR, AHA/ACC 2026)<br>• Test all CTEPH patients for antiphospholipid syndrome (APS) and use VKA if confirmed (Class I, ESC/ERS 2022) | • ESC/ERS 2019 recommended lifelong VKA for all CTEPH patients including after successful PEA or BPA<br>• ESC/ERS 2022 specifies VKA preference in APS | Strong |
+| Interventional and surgical therapy | • PEA is treatment of choice for accessible fibrous obstructions (Class I, ESC/ERS 2022)<br>• BPA recommended for technically inoperable CTEPH or residual PH after PEA (Class I, upgraded from IIb in 2015) | • Disease-level guide favors PEA for levels 1 to 3 and BPA for level 4 subsegmental disease (AHA 2024 BPA)<br>• Mid-distal level 3 disease remains a zone of expert disagreement without RCTs | Strong (PEA) / Moderate (BPA evidence quality) |
+| Medical therapy and CTEPD without PH | • Riociguat (sGC stimulator) recommended for symptomatic inoperable CTEPH or persistent/recurrent PH after PEA (Class I, ESC/ERS 2022)<br>• Pre-BPA medical therapy should be considered (Class IIa, ESC/ERS 2022) | • Combination therapy (riociguat/PDE5i + ERA + prostacyclin) and s.c. treprostinil for WHO-FC III to IV are Class IIb (ESC/ERS 2022)<br>• CTEPD without PH: ESC/ERS 2019 advises against medical therapy; ESC/ERS 2022 gives anticoagulation and PEA/BPA Class IIa in selected symptomatic patients | Mixed |
+| Follow-up and pulmonary rehabilitation | • Long-term follow-up required after PEA, BPA, and medical therapy (Class I, ESC/ERS 2022)<br>• Pulmonary rehabilitation for persistent impairment after CTEPD exclusion (COR 1/B-R, AHA/ACC 2026) | • CPET is reasonable to evaluate persistent post-PE dyspnea and exclude CTEPD (COR 2a/B-NR, AHA/ACC 2026)<br>• Repeat echo at 3 to 6 months may be omitted if acute PE echo was normal (AHA/ACC 2026) | Strong |
 
-### CTED — the 2019 Predecessor Term
-- **ESC 2019 introduced this entity as CTED** (*chronic thromboembolic disease*), not CTEPD: "some patients may present with normal pulmonary haemodynamics at rest despite symptomatic disease. If other causes of exercise limitation are excluded, these patients are considered as having chronic thromboembolic disease." The acronym was changed to **CTEPD** by the 2022 ESC/ERS PH guideline and carried into AHA/ACC 2026 — the entity is the same, and the wiki uses both terms across sources ([[sources/acute-pe-esc-2019]], rating: very high)
-- **ESC 2019 explicitly states medical therapy is not indicated in CTED** — patients with documented post-thrombotic obstructions but no PH at right heart catheterisation at rest ([[sources/acute-pe-esc-2019]], rating: very high)
-- **ESC 2019 follow-up recommendations** (the origin of the current pathway): routine clinical evaluation **3–6 months** after acute PE (Class I/B); an integrated model of post-PE care involving hospital specialists, qualified nurses and primary care physicians (Class I); referral to a PH/CTEPH expert centre for symptomatic patients with **mismatched perfusion defects on V/Q persisting beyond 3 months** (Class I/C); further diagnostic evaluation should be considered for persistent or new-onset dyspnoea/exercise limitation (IIa/C); and **may be considered in asymptomatic patients with CTEPH risk factors** (Class IIb — **upgraded from III in 2014**). Dyspnoea severity standardised by the Medical Research Council scale or WHO functional class ([[sources/acute-pe-esc-2019]], rating: very high)
-- **ESC 2019 also flags deconditioning as the usual explanation**: in survivors with functional limitation, muscle deconditioning — particularly with excess body weight and cardiopulmonary comorbidity — is largely responsible, rather than residual thrombi or persistent PH. Consequently, when V/Q is normal and symptoms persist unexplained, alternative causes including deconditioning are pursued rather than escalating the CTEPH workup ([[sources/acute-pe-esc-2019]], rating: very high)
+## Detailed Discussion
 
-### CTEPD Surveillance After Acute PE (AHA/ACC 2026)
-- **Symptom screening every visit for ≥1 year** post-PE (COR 1/C-LD): ask about dyspnea and functional limitations at every follow-up visit to screen for CTEPD. ([[sources/acute-pe-aha-2026]], rating: very high)
-- **Evaluation for persistent symptoms ≥3 months**: recommended diagnostic evaluation with TTE + lung perfusion scan (V/Q or SPECT/CT) (COR 1/B-NR); CPET reasonable to exclude CTEPD (COR 2a/B-NR). ([[sources/acute-pe-aha-2026]], rating: very high)
-- **TTE alone is insufficient**: one-third of confirmed CTEPD with PH patients had normal TTEs in retrospective series; 40% of CTEPD patients had no echocardiographic PH signs but had CPET evidence of impaired pulmonary perfusion. ([[sources/acute-pe-aha-2026]], rating: very high)
-- **V/Q negative predictive value**: approaches 100% for excluding CTEPD. ([[sources/acute-pe-aha-2026]], rating: very high)
-- **Timing**: vascular obstruction does not change after 3 months post-PE; waiting longer only delays diagnosis. Median time to CTEPD with PH diagnosis: 129 days (FOCUS study). ([[sources/acute-pe-aha-2026]], rating: very high)
-- **Continue anticoagulation** during CTEPD evaluation to prevent recurrent VTE/CTEPD progression (COR 1/B-NR). ([[sources/acute-pe-aha-2026]], rating: very high)
-- **Routine imaging** in asymptomatic patients with resolved symptoms: NOT beneficial (COR 3:NB/B-NR). ([[sources/acute-pe-aha-2026]], rating: very high)
-- **Pulmonary rehabilitation**: reasonable for persistent impairment when CTEPD is excluded (COR 1/B-R). ([[sources/acute-pe-aha-2026]], rating: very high)
-- **Referral**: CTEPD with PH → expert centre (COR 1/C-LD); CTEPD without PH → consider expert centre (COR 2a/C-LD). ([[sources/acute-pe-aha-2026]], rating: very high)
+### Epidemiology and Risk Factors
 
-### Diagnosis
-- **V/Q scintigraphy:** Recommended for screening for CTEPH in unexplained PH (Class I/C); mismatched perfusion defects distinguish CTEPH from PAH. ([[sources/PHT-ESC-2022]], rating: very high)
-- **CT pulmonary angiography:** Recommended in suspected CTEPH (Class I/C); intravascular filling defects, mosaic perfusion, enlarged bronchial arteries on imaging. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Digital subtraction angiography:** Should be considered in the CTEPH work-up (Class IIa). ([[sources/PHT-ESC-2022]], rating: very high)
-- **Echocardiography:** Preferred first-line non-invasive test in suspected CTEPH (pre-capillary PH pattern: RV/RA enlargement). ([[sources/PHT-ESC-2022]], rating: very high)
-- **RHC:** Required to confirm pre-capillary haemodynamic profile and exclude PAH. ([[sources/PHT-ESC-2022]], rating: very high)
-- **ESC 2019 imaging performance** ([[sources/acute-pe-esc-2019]], rating: very high):
-  - **Planar V/Q lung scan is the suitable first-line modality** — **96–97% sensitivity and 90–95% specificity** for CTEPH. **SPECT appears less sensitive than planar V/Q** when assessed at a level, which is why the 2019 guideline kept planar as first-line while the 2026 acute-PE guideline prefers V/Q SPECT
-  - **CTPA should not be used as a stand-alone test to exclude CTEPH**, though it is gaining ground as a diagnostic modality. Newer options include dual-energy CT, which allows simultaneous assessment of morphology and perfusion
-- **Antiphospholipid syndrome testing: Class I** — recommended in all CTEPH patients. VKA anticoagulation recommended if antiphospholipid syndrome confirmed (Class I). ([[sources/PHT-ESC-2022]], rating: very high)
+Registry data place CTEPH prevalence at 26 to 38 cases per million adults and incidence at 2 to 6 cases per million adults, rising with improved awareness and post-PE surveillance ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]). Cumulative incidence after acute PE is 0.6% across all PE patients, 3.2% among survivors, and 2.3% at 2 years in the prospective FOCUS study, with median diagnosis at 129 days ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]; [[sources/acute-pe-aha-2026|AHA/ACC 2026 PE]]). Up to 50% of patients retain persistent perfusion defects or residual pulmonary vascular obstruction (RPVO) after acute PE, though many are asymptomatic, and misclassifying undiagnosed CTEPH as acute PE delays definitive care.
 
-### Risk Factors for CTEPH
-- History of PE (prior symptomatic PE in ~75%; may occur without recognized PE history)
-- Antiphospholipid syndrome
-- Permanent intravascular devices (pacemaker leads, central venous catheters)
-- Inflammatory bowel disease
-- Essential thrombocythaemia, splenectomy
-- High-dose thyroid hormone replacement
-- Malignancy
-- **ESC 2019 (Table 13) organises these by timing and adds several** ([[sources/acute-pe-esc-2019]], rating: very high):
-  - *Findings related to the acute PE event, obtained at diagnosis*: previous episodes of PE or DVT; **large pulmonary arterial thrombi on CTPA**; echocardiographic signs of PH/RV dysfunction; CTPA findings suggesting **pre-existing chronic thromboembolic disease**
-  - *Concomitant chronic diseases/conditions, documented at PE diagnosis or at 3–6-month follow-up*: ventriculo-atrial shunts; infected chronic i.v. lines or pacemakers; history of splenectomy; thrombophilic disorders, particularly APS and **high coagulation factor VIII**; **non-O blood group**; hypothyroidism treated with thyroid hormones; history of cancer; myeloproliferative disorders; inflammatory bowel disease; **chronic osteomyelitis**
-- **A history of acute PE was reported by 75% of patients** in an international CTEPH registry ([[sources/acute-pe-esc-2019]], rating: very high)
+In an international CTEPH registry, 75% of patients reported a history of acute PE ([[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]]). Table 13 of [[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]] separates predisposing factors into two groups:
+- **Acute PE index findings:** Prior PE or DVT, large pulmonary arterial thrombi on CTPA, echocardiographic PH or right ventricular (RV) dysfunction, and CTPA signs suggesting pre-existing chronic thromboembolic disease.
+- **Concomitant chronic conditions:** Ventriculoatrial shunts, permanent intravascular devices or infected chronic intravenous lines and pacemakers, splenectomy, thrombophilic disorders (especially antiphospholipid syndrome and elevated coagulation factor VIII), non-O blood group, hypothyroidism on thyroid hormone replacement, history of malignancy, myeloproliferative disorders (including essential thrombocythemia), inflammatory bowel disease, and chronic osteomyelitis.
 
-### Management
-- **Lifelong anticoagulation: Class I/C** — for all CTEPH patients regardless of VTE history. VKA preferred in antiphospholipid syndrome. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Multidisciplinary CTEPH team review: Class I** — all CTEPH patients must be reviewed for multimodality management (surgery, BPA, medical therapy). ([[sources/PHT-ESC-2022]], rating: very high)
-- **PEA (pulmonary endarterectomy): Class I** — treatment of choice for patients with accessible fibrous obstructions in the main, lobar, or segmental pulmonary arteries; performed under deep hypothermia circulatory arrest. ([[sources/PHT-ESC-2022]], rating: very high)
-- **PEA operative detail (ESC 2019)** — unlike surgical embolectomy for acute PE, PEA requires a **true bilateral endarterectomy through the medial layer** of the pulmonary arteries, under deep hypothermia and intermittent circulatory arrest **without cerebral perfusion**. **Post-operative ECMO is standard of care in PEA centres**: early reperfusion oedema may require veno-arterial ECMO, and severe persistent PH may need bridging to emergency lung transplantation. Combining ECMO with surgical embolectomy is supported in high-risk PE with or without CPR ([[sources/acute-pe-esc-2019]], rating: very high)
-- **Natural history without surgery**: in two historical trials before surgical treatment was available, **mean PAP >30 mmHg was related to poor survival**, similar to idiopathic pulmonary arterial hypertension. This is the reference point against which the benefit of PEA and BPA is judged ([[sources/acute-pe-esc-2019]], rating: very high)
-- **BPA registry data (ESC 2019)**: the largest published registry at the time — **249 patients, mean age 61.5 years, treated 2004–2013 across seven Japanese centres** — showed **mean PAP falling from 43 to 24 mmHg** after completion of treatment. BPA requires particular expertise because the complexity and individual variability of the pulmonary arterial tree greatly exceeds that of other vascular beds; complications include wire- and balloon-induced injury. It has also been used sequentially for PH persisting after PEA, and rarely as "rescue" in unstable patients ([[sources/acute-pe-esc-2019]], rating: very high)
-- **Anticoagulation in CTEPH (ESC 2019)**: **lifelong oral anticoagulation with VKAs is recommended**, including after successful PEA or BPA. Optimal medical treatment otherwise consists of anticoagulants plus diuretics and oxygen for heart failure or hypoxaemia ([[sources/acute-pe-esc-2019]], rating: very high)
-- **BPA (balloon pulmonary angioplasty): Class I** (upgraded from IIb in 2015) — recommended for technically inoperable patients or those with residual PH after PEA with distal obstructions amenable to BPA. Medical therapy should be considered prior to BPA (Class IIa). ([[sources/PHT-ESC-2022]], rating: very high)
-- **BPA procedural standard:** Disease-level classification guides PEA vs BPA selection: levels 1–3 (main/lobar/segmental) → PEA preferred; level 4 (subsegmental) → BPA Class I. Lesion types (ring/web = standard risk; subtotal/total occlusion = higher risk; tortuous vessels = highest risk, >40% vascular complications, avoid BPA). Pd:Pa >0.80 is empirical adequacy threshold. 4–8 sessions typically required for complete revascularisation. ([[sources/BPA-AHA-2024]], rating: very high)
-- **BPA safety trends (2013–2022):** Meta-analysis (1675 patients, 7603 procedures): hemoptysis/vascular injury halved (14.1% → 7.7%); lung injury fell sharply (11.3% → 1.4%); invasive MV (0.7% → 0.1%); mortality (2.0% → 0.8%). Improvement attributed to technical refinement, better patient/lesion selection, and adjunctive vasodilator therapy. ([[sources/BPA-AHA-2024]], rating: very high)
-- **RACE trial:** BPA vs riociguat in non-operable CTEPH (PVR >4 WU) — BPA achieved significantly greater PVR reduction; riociguat pretreatment before BPA supported. ([[sources/BPA-AHA-2024]], rating: very high)
-- **MR BPA trial:** Japanese multicentre RCT confirming BPA superiority over riociguat in inoperable CTEPH. ([[sources/BPA-AHA-2024]], rating: very high)
-- **Expert centre requirements (AHA/ESC):** ≥30 BPA patients/year or >100 BPA procedures and >50 PEA surgeries/year; must offer both PEA and BPA; multidisciplinary team including PEA surgeon, BPA interventionalist, imaging expertise, PH physician, ECMO on-site. ([[sources/BPA-AHA-2024]], rating: very high)
-- See [[concepts/Balloon-Pulmonary-Angioplasty]] for comprehensive BPA procedural framework.
-- **Riociguat (sGC stimulator): Class I** — for symptomatic inoperable CTEPH or persistent/recurrent PH after PEA. Only guideline-approved medical therapy for CTEPH. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Multimodality approach (sGC/PDE5i + ERA + prostacyclin): Class IIa** — for persistent PH after PEA or inoperable CTEPH; combination strategies under evaluation. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Off-label PAH drugs in inoperable CTEPH: Class IIb.** ([[sources/PHT-ESC-2022]], rating: very high)
-- **Treprostinil s.c.: Class IIb** — for WHO-FC III–IV inoperable or residual/recurrent CTEPH. ([[sources/PHT-ESC-2022]], rating: very high)
-- **Long-term follow-up: Class I** — after PEA and BPA, and for CTEPH patients on medical therapy. ([[sources/PHT-ESC-2022]], rating: very high)
+### CTEPD Without PH and Evolving Nomenclature
 
-## Contradictions / Open Questions
-- **BPA upgraded to Class I with low-quality evidence:** GRADE assessment rates BPA evidence as Very Low quality (primarily Japanese single-centre registry data); external validity in non-specialised centres and non-Japanese populations remains uncertain. ([[sources/PHT-ESC-2022]], rating: very high)
-- **BPA vs. riociguat vs. combined approaches:** RACE and MR BPA RCTs show BPA superior to riociguat for PVR reduction in inoperable CTEPH with PVR >4 WU; RACE supports riociguat pretreatment before BPA. No data for BPA vs medical therapy in surgically inaccessible disease with mild or no haemodynamic impairment. ([[sources/PHT-ESC-2022]], rating: very high; [[sources/BPA-AHA-2024]], rating: very high)
-- **Post-PEA BPA:** Class I recommendation is based only on observational case series data; hemoptysis and vessel injury rates appear higher post-PEA than in de novo distal CTEPH. Shared decision-making recommended. ([[sources/BPA-AHA-2024]], rating: very high)
-- **BPA vs PEA in level 3 (mid-distal segmental) disease:** No randomised data; expert disagreement on optimal treatment; local BPA availability may influence recommendations toward BPA even in patients who might benefit from PEA. ([[sources/BPA-AHA-2024]], rating: very high)
-- **Pd:Pa >0.80 adequacy threshold:** Empirical, not validated — adequate revascularisation endpoint remains unstandardised across centres. ([[sources/BPA-AHA-2024]], rating: very high)
-- **CTEPD prevalence and natural history unknown:** The newly formalised CTEPD entity has no validated prevalence data, and which CTEPD patients will progress to CTEPH or benefit from invasive intervention remains undefined. ([[sources/PHT-ESC-2022]], rating: very high; [[sources/acute-pe-aha-2026]], rating: very high)
-- **CTEPD without PH: optimal intervention strategy undefined:** AHA/ACC 2026 notes CTEPD without PH is likely at least as prevalent as CTEPD with PH, but optimal diagnostic pathway (CPET vs perfusion scan vs RHC) and indications for PEA/BPA in these patients remain undefined. ([[sources/acute-pe-aha-2026]], rating: very high)
-- **Advanced therapies for acute PE and long-term CTEPD prevention:** It is unknown whether CDL or MT for intermediate-to-high risk acute PE reduces the subsequent incidence of CTEPD compared to anticoagulation alone — long-term outcome data beyond 30–90 days are lacking for all advanced therapies. ([[sources/acute-pe-aha-2026]], rating: very high)
+The 2019 PE guideline originally introduced chronic thromboembolic disease (CTED) for patients with persistent post-thrombotic obstructions and exercise limitation despite normal resting hemodynamics ([[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]]). In 2022, [[sources/PHT-ESC-2022|ESC/ERS 2022 PH]] replaced CTED with chronic thromboembolic pulmonary disease (CTEPD), covering persistent perfusion defects with or without resting PH, and [[sources/acute-pe-aha-2026|AHA/ACC 2026 PE]] carried CTEPD forward for patients with prior PE, persistent symptoms, RPVO, and pulmonary vascular exercise limitation. CTEPD without PH is estimated to be at least as prevalent as CTEPD with PH (~3% after acute PE) ([[sources/acute-pe-aha-2026|AHA/ACC 2026 PE]]).
 
-- **The CTEPH haemodynamic threshold is inconsistent within the ESC's own output.** The 2019 PE guideline requires **mean PAP ≥25 mmHg** for CTEPH; the 2022 ESC/ERS pulmonary hypertension guideline lowered it to **>20 mmHg** — the threshold this page uses elsewhere. A patient with mPAP 21–24 mmHg after PE is therefore CTEPH by the 2022 definition and not by the 2019 one, so the two documents would classify the same patient differently. ([[sources/acute-pe-esc-2019]], rating: very high; [[sources/PHT-ESC-2022]], rating: very high)
-- **Screening asymptomatic survivors looks contradictory across guidelines but is not.** ESC 2019 recommends further diagnostic evaluation **may be considered in asymptomatic patients with CTEPH risk factors** (Class IIb, upgraded from III in 2014); AHA/ACC 2026 states routine imaging in asymptomatic patients with resolved symptoms is **not beneficial** (COR 3:NB). These are compatible once the qualifier is preserved: the 2026 recommendation applies to patients with *resolution of symptoms and low suspicion*, while the 2019 IIb is confined to asymptomatic patients who carry a *risk factor from Table 13*. The practical rule is that risk factors, not symptoms alone, drive the decision to investigate — but the two statements read as opposing if the qualifiers are dropped, which is a live risk when citing either in isolation. ([[sources/acute-pe-esc-2019]], rating: very high; [[sources/acute-pe-aha-2026]], rating: very high)
-- **Which imaging modality is first-line depends on the question being asked.** ESC 2019 keeps **planar V/Q** as first-line for CTEPH diagnosis on 96–97% sensitivity (and notes SPECT appears *less* sensitive at a level), whereas AHA/ACC 2026 prefers **V/Q SPECT** for post-PE CTEPD surveillance. The recommendations point in opposite directions on the same test, arising from different endpoints — diagnostic sensitivity for established CTEPH versus practical surveillance after acute PE. ([[sources/acute-pe-esc-2019]], rating: very high; [[sources/acute-pe-aha-2026]], rating: very high)
+Management depends on symptom burden and hemodynamics. [[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]] explicitly states that pulmonary vasodilator therapy is not indicated in CTED without resting PH, whereas [[sources/PHT-ESC-2022|ESC/ERS 2022 PH]] recommends individualized long-term anticoagulation (Class IIa) and PEA or BPA in selected symptomatic patients (Class IIa).
 
-## Connections
-- Related to [[entities/Pulmonary-Embolism]]
-- Related to [[concepts/Pulmonary-Hypertension]]
-- Related to [[concepts/Acute-PE-Clinical-Categories]]
-- Related to [[concepts/PAH-Risk-Stratification]]
-- Related to [[concepts/Balloon-Pulmonary-Angioplasty]]
+### Post-PE Surveillance and Diagnostic Workup
 
-## Sources
-- [[sources/BPA-AHA-2024]]
-- [[sources/PHT-ESC-2022]]
-- [[sources/acute-pe-aha-2026]]
-- [[sources/acute-pe-esc-2019]]
+Because pulmonary vascular obstruction stabilizes by 3 months post-PE, delaying evaluation beyond 3 months only postpones diagnosis ([[sources/acute-pe-aha-2026|AHA/ACC 2026 PE]]). Dyspnea severity should be standardized using the Medical Research Council scale or WHO functional class, and an integrated post-PE pathway should link hospital specialists, qualified nurses, and primary care physicians ([[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]]). Muscle deconditioning, especially with excess body weight and cardiopulmonary comorbidity, accounts for much post-PE functional limitation; when V/Q imaging is normal and symptoms persist unexplained, clinicians should pursue alternative etiologies rather than escalating invasive CTEPH testing.
+
+| Modality | Role and Performance | Key Caveats |
+| --- | --- | --- |
+| Transthoracic echocardiography (TTE) | • Preferred first-line noninvasive test in suspected PH<br>• Shows RV and right atrial enlargement or precapillary PH signs | • Insufficient alone to exclude CTEPD (1/3 of CTEPD with PH had normal TTE; 40% of CTEPD lacked echo PH signs despite impaired perfusion on CPET)<br>• May be omitted at 3 to 6 months if acute PE echo was normal |
+| V/Q scintigraphy | • Recommended screening test for unexplained PH (Class I/C, ESC/ERS 2022)<br>• Negative predictive value approaches 100% for excluding CTEPD | • Planar V/Q: 96% to 97% sensitivity and 90% to 95% specificity (ESC/ERS 2019)<br>• AHA/ACC 2026 favors V/Q SPECT for surveillance, whereas ESC/ERS 2019 noted SPECT may be less sensitive than planar at the segment level |
+| CTPA | • Recommended in suspected CTEPH (Class I/C, ESC/ERS 2022)<br>• Shows intravascular filling defects, mosaic perfusion, and enlarged bronchial arteries | • Must not be used as a stand-alone test to exclude CTEPH<br>• Dual-energy CT provides simultaneous morphology and perfusion assessment |
+| Digital subtraction angiography (DSA) | • Should be considered in CTEPH workup (Class IIa, ESC/ERS 2022)<br>• Defines anatomical disease levels for PEA vs BPA selection | Subject to interobserver variability without standardized orthogonal projections (AHA 2024 BPA) |
+| Right heart catheterization (RHC) | • Mandatory to confirm precapillary PH (mPAP >20 mmHg, PAWP <=15 mmHg, PVR >2 WU)<br>• Excludes PAH and postcapillary PH | ESC/ERS 2019 used mPAP >=25 mmHg before the 2022 guideline lowered the cutoff |
+| Cardiopulmonary exercise testing (CPET) | • Reasonable to exclude CTEPD in persistent dyspnea (COR 2a/B-NR, AHA/ACC 2026)<br>• Distinguishes pulmonary vascular limitation from deconditioning | Supports phenotyping in CTEPD without resting PH when combined with exercise RHC |
+
+(Sources: [[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]; [[sources/acute-pe-aha-2026|AHA/ACC 2026 PE]]; [[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]])
+
+### Surgical Pulmonary Endarterectomy and Expert Centers
+
+Before surgery became available, untreated patients with mPAP >30 mmHg experienced poor survival comparable to idiopathic pulmonary arterial hypertension ([[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]]). Surgical PEA is the treatment of choice (Class I) for technically operable disease involving the main, lobar, or segmental pulmonary arteries (levels 1 to 3) ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]; [[sources/BPA-AHA-2024|AHA 2024 BPA]]). Unlike acute PE embolectomy, PEA is a true bilateral endarterectomy through the medial layer performed under deep hypothermia with intermittent circulatory arrest and without cerebral perfusion ([[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]]). Postoperative ECMO is standard in PEA centers: early reperfusion edema may require venoarterial ECMO, and severe persistent PH may necessitate bridging to emergency lung transplantation. Combining ECMO with surgical embolectomy is also supported in high-risk acute PE with or without cardiopulmonary resuscitation.
+
+Expert CTEPH centers must offer both PEA and BPA with a multidisciplinary team including a PEA surgeon, BPA interventionalist, imaging and nuclear medicine specialists, PH physician, on-site ECMO, and lung transplant access ([[sources/BPA-AHA-2024|AHA 2024 BPA]]). Recommended annual volumes are >=30 BPA patients or >100 BPA procedures and >50 PEA surgeries.
+
+### Balloon Pulmonary Angioplasty (BPA)
+
+ESC/ERS 2022 upgraded BPA from Class IIb (2015) to Class I for technically inoperable CTEPH and persistent or recurrent PH after PEA with accessible distal lesions, while giving pre-BPA medical therapy Class IIa ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]). Anatomical level guides selection: levels 1 to 3 favor PEA, whereas level 4 (subsegmental) disease is a Class I BPA target ([[sources/BPA-AHA-2024|AHA 2024 BPA]]). Lesion morphology strongly predicts procedural risk, ranging from standard-risk ring and web lesions to higher-risk subtotal/total occlusions and diffusely tortuous vessels (>40% vascular complications; BPA should be avoided). Complete revascularization typically requires 4 to 8 staged unilateral sessions, using an empirical Pd:Pa >0.80 adequacy threshold.
+
+Two randomized trials drove the guideline upgrade ([[sources/BPA-AHA-2024|AHA 2024 BPA]]):
+- **RACE:** Compared BPA against riociguat in inoperable CTEPH (PVR >4 WU), demonstrating significantly greater PVR reduction with BPA and supporting riociguat pretreatment before BPA.
+- **MR BPA:** A Japanese multicenter RCT confirming superior hemodynamic efficacy of BPA over riociguat in inoperable distal CTEPH.
+
+Historically, a 7-center Japanese registry (249 patients, mean age 61.5 years, 2004 to 2013) showed mPAP falling from 43 to 24 mmHg after BPA ([[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]]). In a 26-study meta-analysis (1,675 patients, 7,603 procedures) comparing 2013 to 2017 versus 2018 to 2022, hemoptysis/vascular injury fell from 14.1% to 7.7%, lung injury from 11.3% to 1.4%, invasive mechanical ventilation from 0.7% to 0.1%, and mortality from 2.0% to 0.8% ([[sources/BPA-AHA-2024|AHA 2024 BPA]]). See [[concepts/Balloon-Pulmonary-Angioplasty|Balloon Pulmonary Angioplasty]] for full technical and procedural details.
+
+### Medical Therapy and Anticoagulation
+
+Riociguat, a soluble guanylate cyclase (sGC) stimulator, is the only guideline-approved medical therapy for CTEPH and holds a Class I recommendation for symptomatic inoperable CTEPH or persistent/recurrent PH after PEA ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]). Multimodality combination therapy (riociguat/PDE5i + ERA + prostacyclin) and subcutaneous treprostinil for WHO-FC III to IV inoperable or residual CTEPH carry Class IIb recommendations. Supportive therapy includes diuretics and supplemental oxygen for heart failure or hypoxemia ([[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]]).
+
+Lifelong oral anticoagulation is mandatory for all CTEPH patients (Class I/C), including after successful PEA or BPA ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]; [[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]]). All patients require testing for antiphospholipid syndrome (APS), and vitamin K antagonists (VKAs) are recommended if APS is confirmed (Class I); ESC/ERS 2019 more broadly recommended lifelong VKAs across all CTEPH patients.
+
+## Other Subtopics & Evidences
+
+### Reconciling Apparent Guideline Discrepancies
+
+- **mPAP threshold (2019 vs 2022):** Patients with mPAP 21 to 24 mmHg after PE qualify as CTEPH under [[sources/PHT-ESC-2022|ESC/ERS 2022 PH]] (>20 mmHg) but not under [[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]] (>=25 mmHg).
+- **Asymptomatic post-PE screening:** [[sources/acute-pe-aha-2026|AHA/ACC 2026 PE]] advises against routine imaging in asymptomatic patients with resolved symptoms (COR 3:NB/B-NR), whereas [[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]] gives Class IIb/C only to asymptomatic patients carrying Table 13 CTEPH risk factors. The two stances align when risk-factor status is preserved.
+- **Planar V/Q vs V/Q SPECT:** [[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]] retains planar V/Q as first-line for diagnosing established CTEPH (96% to 97% sensitivity), while [[sources/acute-pe-aha-2026|AHA/ACC 2026 PE]] prefers V/Q SPECT for practical post-PE surveillance.
+
+### Natural History and Salvage BPA
+
+Sequentially performed BPA has been applied for residual PH after PEA and rarely as rescue therapy in unstable patients ([[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]]). Off-label PAH drugs remain Class IIb in inoperable CTEPH ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]).
+
+## Knowledge Gaps
+
+- **Low GRADE evidence for BPA Class I:** Despite its upgrade to Class I, BPA evidence is rated Low/Very Low quality (largely Japanese single-center registries), leaving external validity in non-specialized and non-Japanese populations uncertain ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]).
+- **Post-PEA BPA and level 3 disease:** Post-PEA BPA rests solely on observational series with apparently higher hemoptysis and vessel injury rates than de novo distal CTEPH, and no RCTs compare PEA versus BPA in mid-distal segmental (level 3) disease ([[sources/BPA-AHA-2024|AHA 2024 BPA]]).
+- **Unvalidated Pd:Pa target and mild disease:** The empirical Pd:Pa >0.80 endpoint lacks prospective validation, and no RCTs compare BPA against medical therapy in surgically inaccessible disease with mild or no resting PH ([[sources/BPA-AHA-2024|AHA 2024 BPA]]).
+- **CTEPD natural history and management:** True prevalence, progression risk from CTEPD without PH to CTEPH, optimal diagnostic sequence (CPET vs perfusion imaging vs RHC), and indications for PEA or BPA remain undefined ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]; [[sources/acute-pe-aha-2026|AHA/ACC 2026 PE]]).
+- **Acute PE reperfusion and CTEPD prevention:** Whether catheter-directed lysis or mechanical thrombectomy for intermediate- to high-risk acute PE lowers long-term CTEPD incidence versus anticoagulation alone remains unknown, with outcome data generally limited to 30 to 90 days ([[sources/acute-pe-aha-2026|AHA/ACC 2026 PE]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[entities/Pulmonary-Embolism|Pulmonary Embolism]]
+- [[concepts/Pulmonary-Hypertension|Pulmonary Hypertension]]
+- [[concepts/Acute-PE-Clinical-Categories|Acute PE Clinical Categories]]
+- [[concepts/PAH-Risk-Stratification|PAH Risk Stratification]]
+- [[concepts/Balloon-Pulmonary-Angioplasty|Balloon Pulmonary Angioplasty]]
+- [[concepts/Right-Heart-Catheterization|Right Heart Catheterization]]
+
+### Sources
+- [[sources/BPA-AHA-2024|AHA 2024 BPA]]
+- [[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]
+- [[sources/acute-pe-aha-2026|AHA/ACC 2026 PE]]
+- [[sources/acute-pe-esc-2019|ESC/ERS 2019 PE]]

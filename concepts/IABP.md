@@ -93,7 +93,7 @@ Optimal waveform targets: peak diastolic augmentation exceeds unassisted systoli
 
 ## Related Topics & Sources
 
-**Related Topics:** [[concepts/Cardiogenic-Shock]] · [[concepts/Cardiogenic-Shock|ECPELLA]] · [[concepts/Pulmonary-Artery-Pulsatility-Index]] · [[entities/Acute-Coronary-Syndrome]] · [[entities/Heart-Failure]]
+**Related Topics:** [[concepts/Cardiogenic-Shock]] · [[concepts/Cardiogenic-Shock|ECPELLA]] · [[concepts/Right-Ventricular-Failure]] · [[entities/Acute-Coronary-Syndrome]] · [[entities/Heart-Failure]]
 
 **Sources:**
 - [[sources/iabp-ajc-2006]]

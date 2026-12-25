@@ -217,7 +217,7 @@ V = k(Eh / ρD)^(1/2)
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Output-Measurement]] — the technique-by-technique page this review supplies the equations for
 - [[concepts/Right-Heart-Catheterization]] — the pulmonary artery catheter as both clinical and de facto experimental reference standard
-- [[concepts/Pulmonary-Artery-Pulsatility-Index]] — another PAC-derived haemodynamic index
+- [[concepts/Right-Ventricular-Failure]] — another PAC-derived haemodynamic index
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — also estimates cardiac output, by the Fick principle, during exercise
 - [[concepts/Intracardiac-Shunts]] — shunt is the specific error the Fick and thermodilution methods cannot see, and the reason Nunn iso-shunt plots are needed for Csaco₂ estimation
 - **Fick principle** — the oximetric reference standard, and the basis for CO₂ rebreathing
