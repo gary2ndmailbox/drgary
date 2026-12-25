@@ -2,86 +2,128 @@
 dg-publish: true
 title: "Cardiac Repolarization"
 tags: [cardiac-electrophysiology, long-qt-syndrome, short-qt-syndrome, channelopathies, arrhythmia]
-last_updated: 2026-05-01
-summary: "Cardiac repolarization is the restoration of the resting membrane potential in cardiomyocytes following depolarization, mediated by coordinated outward K⁺ currents (IKs, IKr, IK1) that overcome residual..."
+last_updated: 2026-12-26
+aliases: ["Ventricular Repolarization", "Repolarization", "QT Interval", "T-Wave Physiology"]
+summary: "Cardiac repolarization restores the cardiomyocyte resting membrane potential via outward K⁺ currents (IKs, IKr, IK1) overcoming residual inward currents (ICa,L, INaLate); regional gradients generate the ECG T-wave, while depleted repolarization reserve and dispersion drive EADs, R-from-T, and torsades de pointes."
 ---
 
 # Cardiac Repolarization
 
-## Definition
-Cardiac repolarization is the restoration of the resting membrane potential in cardiomyocytes following depolarization, mediated by coordinated outward K⁺ currents (IKs, IKr, IK1) that overcome residual inward Ca²⁺ and Na⁺ currents during action potential phases 2 and 3. On the surface ECG, ventricular repolarization is captured as the T-wave; its duration is approximated by the QT interval.
+## Introduction
 
-## Key Concepts
+Cardiac repolarization is the restoration of the cardiomyocyte resting membrane potential following depolarization, driven by outward K⁺ currents (*I*Ks, *I*Kr, *I*K1) overcoming residual inward Ca²⁺ and Na⁺ currents during action potential phases 2 and 3. On the surface ECG, ventricular repolarization manifests as the T-wave and its duration is approximated by the QT interval. Perturbations of repolarizing currents or activation sequence generate primary or secondary ST-T abnormalities and substrates for torsades de pointes (TdP).
 
-### Ion Currents and Regional Heterogeneity
-- Ventricular repolarization is governed by the net balance of outward K⁺ currents (IKs/KCNQ1, IKr/KCNH2, IK1/KCNJ2) against inward currents (ICaL/CACNA1C, INaLate/SCN5A). ([[sources/repolarisation-jaccep-2023]], rating: high)
-- **Regional heterogeneity in ion channel expression** creates spatial gradients in action potential duration (APD) across the heart: subepicardium vs. subendocardium, right vs. left ventricle, base vs. apex. These APD gradients generate the potential differences that manifest as the T-wave on the ECG. ([[sources/repolarisation-jaccep-2023]])
-- The **T-wave shape** (not just QT duration) reflects these regional repolarization gradients and differs systematically between LQTS genetic subtypes as a consequence of where each gene's channel is most abundantly expressed. ([[sources/repolarisation-jaccep-2023]])
-- **KCNQ1/IKs:** Higher expression in subepicardium and right ventricle; relatively inactive at low heart rates; becomes dominant at higher rates. At rest, IKs contributes minimally to repolarization — mutations in KCNQ1 cause little QT prolongation at rest but unmask dramatically with exercise (LQT1 pattern). ([[sources/repolarisation-jaccep-2023]])
-- **KCNH2/IKr:** Relatively large at low heart rates; IKr reduction causes greater APD prolongation in LV than RV (where IKs compensates) → **bifid T-wave** seen in LQT2. ([[sources/repolarisation-jaccep-2023]])
-- **SCN5A/INaLate:** Gain-of-function mutation produces persistent late Na⁺ influx throughout phase 2, prolonging the plateau → **delayed T-wave onset and long ST-segment** (LQT3 pattern). ([[sources/repolarisation-jaccep-2023]])
-- **Heart-rate dependence:** QTc correction formulas (Bazett: QT/√RR; Fridericia: QT/∛RR) adjust for the inverse QT-heart rate relationship. IKs increases at higher rates, shortening APD — this is the basis of exercise testing in LQTS. ([[sources/repolarisation-jaccep-2023]])
+## Guideline Recommendations Summary
+
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| QT measurement and normal limits (AHA/ACCF/HRS 2009) | • Measure QT in the lead showing the longest interval (usually V2 or V3); discard if >40 ms longer than adjacent leads<br>• Use aVR/aVL or the tangent method on the T downslope when T and U waves merge<br>• Normal limits: prolonged QT women ≥460 ms, men >450 ms; short QT ≤390 ms both sexes ([[sources/ecg-sttu-aha-2009\|AHA/ACCF/HRS 2009 ECG Part IV]], rating: high) | • AHA thresholds use linear-regression correction and are not interchangeable with Bazett-derived Schwartz Score cutoffs (QTc ≥480 ms)<br>• SQTS syndrome diagnosis requires stricter cutoffs (QTc ≤340 ms, or ≤360 ms with clinical/family criteria) ([[sources/repolarisation-jaccep-2023\|JACC EP Repolarization Review 2023]], rating: high) | Scientific statement / consensus standardization; no formal COR/LOE |
+| Heart-rate and QRS correction | • Prefer linear regression functions over Bazett's formula for QT rate correction<br>• Avoid QT correction when RR variability is high (such as AF) or T-wave end is unreliable<br>• Adjust for prolonged QRS using covariates or the JT interval (QT minus QRS) with JT-specific norms ([[sources/ecg-sttu-aha-2009\|AHA/ACCF/HRS 2009 ECG Part IV]], rating: high) | • Bazett (QT/√RR) retains residual positive correlation (r = 0.32) and over-corrects at fast rates<br>• Fridericia (QT/∛RR) leaves negative residual (r = −0.26 to −0.32), yet Bazett remains widely embedded in LQTS guidelines | Scientific statement recommendation; no formal COR/LOE |
+| QT dispersion and T-wave parameters | • Do not report QT dispersion routinely on clinical ECGs<br>• Classify ST-T abnormalities explicitly as primary (repolarization) vs secondary (depolarization) in automated reports ([[sources/ecg-sttu-aha-2009\|AHA/ACCF/HRS 2009 ECG Part IV]], rating: high) | • Lead-to-lead QT differences reflect T-loop morphology and measurement artifact rather than localized heterogeneity<br>• Tpeak-to-Tend (TpTe) distinguishes LQTS carriers and subtypes but lacks sensitivity to separate symptomatic from asymptomatic patients ([[sources/repolarisation-jaccep-2023\|JACC EP Repolarization Review 2023]], rating: high) | Scientific statement recommendation; no formal COR/LOE |
+| Arrhythmia risk and genetic framework | • Frame drug-induced and congenital TdP risk around repolarization reserve (multiple redundant currents plus modifiers)<br>• Recognize only *KCNQ1*, *KCNH2*, and *SCN5A* as ClinGen definitive for isolated AD LQTS, and *KCNH2* as definitive for SQTS ([[sources/repolarisation-jaccep-2023\|JACC EP Repolarization Review 2023]], rating: high) | • Unlike LQTS, QTc shortening severity does not correlate with arrhythmia risk in SQTS<br>• AI-based ECG models detect concealed LQTS (AUC 0.741) but remain investigational | Expert review and ClinGen curation; no formal COR/LOE |
+
+## Detailed Discussion
+
+### Ionic Balance, Regional Heterogeneity, and T-Wave Morphology
+
+Ventricular repolarization reflects the net competition between outward K⁺ currents (*I*Ks/*KCNQ1*, *I*Kr/*KCNH2*, *I*K1/*KCNJ2*) and inward depolarizing currents (*I*Ca,L/*CACNA1C*, *I*NaLate/*SCN5A*) ([[sources/repolarisation-jaccep-2023|JACC EP Repolarization Review 2023]], rating: high). Spatial variation in ion channel density across subepicardium versus subendocardium, RV versus LV, and base versus apex generates action potential duration (APD) gradients that produce the surface T-wave. Consequently, T-wave morphology (not only QT duration) encodes the underlying channelopathy genotype:
+
+| Gene / Current | Regional Expression and Rate Kinetics | Trigger and T-Wave Signature |
+| --- | --- | --- |
+| *KCNQ1* / *I*Ks (LQT1) | • Higher in subepicardium and RV<br>• Minimal at resting heart rates; dominant at fast rates via β-adrenergic PKA/Yotiao activation | • Exercise and swimming unmask QT prolongation<br>• Loss of subepicardial-to-subendocardial gradient; mild QT prolongation at rest |
+| *KCNH2* / *I*Kr (LQT2) | • Relatively large at low heart rates<br>• RV compensates with higher *I*Ks, leaving LV disproportionately prolonged | • Auditory triggers; female predominance post-puberty<br>• Bifid T-wave from exaggerated LV-to-RV gradient; most drug-susceptible LQTS gene |
+| *SCN5A* / *I*NaLate (LQT3) | • Persistent late Na⁺ influx across phase 2 plateau<br>• Prominent at slow heart rates | • Sleep and bradycardia triggers<br>• Prolonged ST segment with delayed T-wave onset |
+| Short QT (*KCNH2*, *KCNQ1*, *KCNJ2*, *SLC4A3*) | • Gain of *I*Kr/*I*Ks/*I*K1 abbreviates plateau and accelerates phase 3<br>• ClinGen: *KCNH2* definitive; *KCNQ1*/*KCNJ2*/*SLC4A3* strong to moderate | • Short or absent ST segment; tall asymmetrical T-waves; prolonged TpTe<br>• Symptomatic patients show shorter J-point-to-Tpeak and higher TpTe/QTc ratio |
+
+Transmural dispersion of repolarization (TDR) arises largely because midmyocardial M-cells carry the lowest *I*Ks density and prolong disproportionately at slow rates ([[sources/membrane-potential-physrev-2021|Physiol Rev Ion Channels 2021]], rating: very high). Note that electrotonic coupling attenuates baseline dispersion in intact hearts compared with wedge preparations, but disease or drug blockade uncouples tissue and amplifies TDR.
 
 ### ECG Parameters of Repolarization
-- **QTc interval** is the primary clinical parameter; Bazett formula used most commonly but Fridericia preferred at higher heart rates. ([[sources/repolarisation-jaccep-2023]])
-- **AHA/ACCF/HRS 2009 QT measurement guidance**: use the lead showing the longest QT (usually V2 or V3); if that value differs >40 ms from adjacent leads, it may be in error — use adjacent leads instead; when T and U waves are inseparable, measure in leads without U waves (aVR or aVL) or use tangent method on T downslope ([[sources/ecg-sttu-aha-2009]], rating: high)
-- **AHA/ACCF/HRS 2009 QT normal thresholds**: **Prolonged QT** — women ≥460 ms; men >450 ms; **Short QT** — ≤390 ms (both sexes) ([[sources/ecg-sttu-aha-2009]], rating: high)
-- **QT correction formula recommendation**: AHA/ACCF/HRS 2009 recommends **linear regression functions** over Bazett's formula; Bazett leaves a residual positive correlation with heart rate (r = 0.32) and may substantially over-correct at high rates; Fridericia leaves negative residual (r = −0.26 to −0.32); QT correction should not be attempted when RR variability is large (e.g., AF) or when T-wave end identification is unreliable ([[sources/ecg-sttu-aha-2009]], rating: high)
-- **QT correction for QRS duration**: when ventricular conduction is prolonged, adjust for QRS duration using covariates in the formula or use the **JT interval** (QT − QRS duration) with JT-specific normal standards ([[sources/ecg-sttu-aha-2009]], rating: high)
-- **QT dispersion NOT recommended** for routine ECG reports (AHA/ACCF/HRS 2009): fundamental methodological problems — lead-to-lead QT differences largely reflect T-loop morphology and measurement artifact, not regional repolarization heterogeneity; concept has not been validated as a measure of localized repolarization dispersion ([[sources/ecg-sttu-aha-2009]], rating: high)
-- **Tpeak-to-T-end (TpTe):** Reflects transmural dispersion of repolarization; distinguishes LQTS mutation carriers from controls and differentiates LQTS subtypes — but is not sensitive enough to separate symptomatic from asymptomatic LQTS patients. ([[sources/repolarisation-jaccep-2023]])
-- **T-wave morphology:** Small variations in T-wave shape independently predict life-threatening arrhythmias in both low- and moderate-risk populations. AI-based morphology analysis achieves AUC 0.741 for identifying concealed LQTS (normal QTc). ([[sources/repolarisation-jaccep-2023]])
-- In **SQTS:** Short/absent ST segments; tall asymmetrical T-waves; prolonged TpTe; shorter J-point-to-Tpeak interval in symptomatic patients. QTc shortening severity does NOT correlate with arrhythmia risk. ([[sources/repolarisation-jaccep-2023]])
 
-### Arrhythmogenesis from Repolarization Abnormalities
-- **Trigger — EADs (prolonged repolarization):** Prolonged APD → reactivation of ICaL and/or spontaneous SR Ca²⁺ release → depolarising INCX current → early afterdepolarizations. ~700,000 synchronised cardiomyocytes required to propagate an EAD to tissue-level triggered action potential. ([[sources/repolarisation-jaccep-2023]])
-- **Trigger — R-from-T phenomenon:** Spontaneous wavefront arising at the border between long and short repolarization regions, independent of EADs per se. ([[sources/repolarisation-jaccep-2023]])
-- **Trigger — SQTS (shortened repolarization):** APD shortening relative to calcium transient duration → elevated intracellular Ca²⁺ remains when the cell repolarizes → reverse-mode NCX provides inward INCX → afterdepolarization → triggered activity. Tracked clinically by the **electromechanical window** (negative EM window = increased arrhythmia risk). ([[sources/repolarisation-jaccep-2023]])
-- **Substrate:** Spatial heterogeneity in refractoriness → unidirectional conduction block → functional re-entry. Shortened QTc (SQTS) facilitates re-entry because refractory periods are abbreviated. ([[sources/repolarisation-jaccep-2023]])
-- **TdP mechanism (LQTS):** Initiated by focal beats in the long-repolarization zone. Multiple premature focal beats in this zone shorten APD locally more than in surrounding myocardium → reversal of the repolarization gradient → substrate for unidirectional block → transition from focal to re-entrant mechanism. ([[sources/repolarisation-jaccep-2023]])
-- **Post-repolarization refractoriness (ischaemia):** During ischaemia, the refractory period extends beyond the end of the action potential → APD is no longer a reliable estimate of refractoriness → T-wave duration does not reflect heterogeneity in refractoriness during acute ischaemia. ([[sources/repolarisation-jaccep-2023]])
+Clinical evaluation integrates interval measurement, rate/QRS adjustment, and waveform morphology ([[sources/ecg-sttu-aha-2009|AHA/ACCF/HRS 2009 ECG Part IV]], rating: high; [[sources/repolarisation-jaccep-2023|JACC EP Repolarization Review 2023]], rating: high):
 
-### Repolarization Reserve
-- The concept of **repolarization reserve** (Roden 1998) holds that multiple redundant mechanisms (IKr, IKs, IK1, INa-L, etc.) maintain normal repolarization. When one mechanism is already perturbed (e.g., by a latent LQTS mutation or low-frequency variant), the addition of an IKr-blocking drug depletes reserve and unmasks QT prolongation and TdP risk. ([[sources/repolarisation-jaccep-2023]])
-- The KCNE1 p.Asp85Asn variant (MAF ~1%, European) exerts a 7.42 ms/allele QTc effect and has been shown to predispose to both congenital LQTS and drug-induced TdP — exemplifying the role of low-frequency modulatory variants in depleting repolarization reserve. ([[sources/repolarisation-jaccep-2023]])
-- Concomitant factors that further deplete reserve: hypokalemia, hypomagnesemia, bradycardia, female sex (estrogen inhibits IKr), disease-related ion channel remodeling. ([[sources/repolarisation-jaccep-2023]])
+- **QT and QTc interval:** Use the lead with the longest QT (usually V2 or V3); reject values >40 ms longer than adjacent leads. When T and U waves overlap, measure in leads lacking U waves (aVR or aVL) or apply the tangent method. Linear regression correction is recommended over Bazett (QT/√RR; r = 0.32 residual) and Fridericia (QT/∛RR; r = −0.26 to −0.32 residual); Bazett remains ubiquitous in practice and underpins LQTS scoring systems.
+- **JT interval:** In wide QRS conduction delay (such as bundle branch block), adjust QT using QRS covariates or calculate the JT interval (QT minus QRS) interpreted against JT-specific standards.
+- **QT dispersion:** Explicitly not recommended for routine ECG reporting because lead-to-lead variation primarily reflects T-loop morphology and measurement error.
+- **Tpeak-to-Tend (TpTe):** Approximates transmural dispersion of repolarization; differentiates LQTS mutation carriers from controls and distinguishes subtypes, but cannot reliably separate symptomatic from asymptomatic LQTS patients.
+- **T-wave morphology and AI:** Subtle shape abnormalities independently predict arrhythmic events in low- and moderate-risk cohorts. Because up to 40% of LQTS patients have QTc <450 ms, deep neural networks (Aufiero et al. 2022) identify concealed LQTS at AUC 0.741, with input occlusion localizing to predicted *I*Kr-inhibition T-wave footprints.
+- **Microvolt T-wave alternans and U waves:** Beat-to-beat T-wave alternation (provoked by exercise, stress, or pacing) marks latent repolarization instability. Normal U waves follow the T wave by >150 ms in V2 to V3 (amplitude ~0.33 mV, or ~11% of T amplitude; present in 90% when HR <65 bpm); apparent U-wave enlargement in hypokalemia (K⁺ <2.7 mmol/L) reflects T-U fusion rather than true U-wave growth, while inverted U waves in V2 to V5 are abnormal.
 
-### Common Genetic Variants and Heritability
-- QT interval heritability in the general population: **25–50%.** ([[sources/repolarisation-jaccep-2023]])
-- 2022 multiancestry GWAS meta-analysis (n=252,977) identified **176 independent QT-SNPs;** common variants have small individual effects (<1–2 ms/allele). ([[sources/repolarisation-jaccep-2023]])
-- Many QT-SNPs cluster near known LQTS/SQTS ion channel genes; many are at novel loci representing unexplored biology relevant to repolarization. ([[sources/repolarisation-jaccep-2023]])
-- Genome-wide genetic correlation exists between QT interval in the general population and congenital LQTS susceptibility — confirming a shared biology. ([[sources/repolarisation-jaccep-2023]])
-- See [[concepts/Polygenic-Risk-Score]] for details on PRS application in LQTS.
+### Arrhythmogenesis: Triggers, Substrate, and Torsades de Pointes
 
-### Primary vs Secondary ST-T Classification
-- **Primary ST-T changes** are repolarization abnormalities: myocardial ischemia, electrolyte disturbances (hyperkalemia, hypokalemia), tachycardia, sympathetic activation, and drug effects. In primary changes, the **QRS complex is normal** — the abnormal force originates in the repolarization process itself.
-- **Secondary ST-T changes** are activation (depolarization) abnormalities: LBBB, LVH, pre-excitation, PVCs, pacemaker. In all secondary cases, the mechanism is the same — slow, abnormal endocardium-to-epicardium depolarization → subendocardium repolarizes before subepicardium → reversed repolarization direction → discordant ST-T relative to QRS. ([[sources/STT-mechanism-ACA-2026]], rating: medium)
-- **Cardiac memory is the exception to resolution:** secondary change that persists for hours to days after normal activation resumes, explained experimentally by a pacing-induced fall in the epicardial phase 1 notch that keeps the transmural repolarization gradient reversed. See [[concepts/Cardiac-Memory]]. ([[sources/Cardiac-Memory-JACC-1993]], rating: medium)
-- **Ischemia injury current mechanism:** Partial depolarization of ischemic myocardium creates a voltage gradient at rest; during the TP/PQ period (when normal myocardium is fully repolarized), current flows between ischemic and normal zones. In subendocardial ischemia, this elevates the TP/PQ baseline, making the ST segment (which remains at its true position during AP phase II) appear **depressed**. In transmural ischemia, the baseline is depressed, making ST appear **elevated**. ([[sources/STT-mechanism-ACA-2026]])
+Repolarization disorders produce arrhythmias through distinct cellular triggers acting on spatially heterogeneous substrates ([[sources/repolarisation-jaccep-2023|JACC EP Repolarization Review 2023]], rating: high; [[sources/membrane-potential-physrev-2021|Physiol Rev Ion Channels 2021]], rating: very high).
 
-## Contradictions / Open Questions
-- **Injury current theory completeness:** The diastolic/systolic injury current model of ST displacement (TP/PQ baseline shift) is the dominant teaching model, but quantitative accuracy in human ischemia has been questioned. Alternative models exist (systolic injury current — ST shift during depolarisation rather than baseline during rest). ([[sources/STT-mechanism-ACA-2026]])
-- **T-wave as refractoriness surrogate fails in ischaemia:** The T-wave is used clinically as an estimate of repolarization heterogeneity and refractoriness, but post-repolarization refractoriness during acute ischaemia makes the T-wave an unreliable guide. This limits the use of ECG repolarization parameters for arrhythmia risk prediction during acute coronary events. ([[sources/repolarisation-jaccep-2023]])
-- **EADs vs. R-from-T — relative contribution unresolved:** Both EADs and the R-from-T phenomenon have been proposed as the primary trigger for LQTS arrhythmias. Their relative contributions in human disease (vs. ex vivo/in silico models) remain unresolved. ([[sources/repolarisation-jaccep-2023]])
-- **Electromechanical window direction paradox:** Logic predicts that a longer mechanical systole relative to electrical systole (positive EM window) should be protective. However, clinical data show that a **decreased or negative** EM window is the risk factor for arrhythmias. The exact mechanism — implicating stretch-activated ion channels — is not yet fully understood. ([[sources/repolarisation-jaccep-2023]])
-- **SQTS: QTc severity does not predict arrhythmia risk** — unlike LQTS. This distinction is clinically important but lacks mechanistic explanation at the individual-patient level and has no clinical risk stratification tool equivalent to the Schwartz Score or LQTS 1-2-3 calculator. ([[sources/repolarisation-jaccep-2023]])
-- **Bazett formula persists despite AHA recommendation against it**: AHA/ACCF/HRS 2009 explicitly recommends linear regression over Bazett for QT correction (Bazett residual r = 0.32); yet Bazett remains the dominant formula in clinical practice and most guideline-defined thresholds (including LQTS diagnosis) are derived from Bazett-corrected values. This means the AHA-recommended QT thresholds (women ≥460 ms; men >450 ms using linear regression) are NOT interchangeable with Bazett-derived thresholds used in LQTS scoring systems (e.g., Schwartz Score: QTc ≥480 ms). ([[sources/ecg-sttu-aha-2009]], rating: high)
+| Mechanism | Electrophysiologic Trigger / Substrate | Key Quantitative / Clinical Context |
+| --- | --- | --- |
+| Early afterdepolarizations (EADs) | • Prolonged APD permits *I*Ca,L reactivation (slow rates) or SR Ca²⁺ release driving forward NCX (fast rates)<br>• Phase 2 or 3 depolarizing deflection | • ~70 synchronized cardiomyocytes trigger propagation in a 1D fiber<br>• ~700,000 synchronized cells required in 3D tissue to propagate to an ectopic beat |
+| Delayed afterdepolarizations (DADs) | • Intracellular Ca²⁺ overload triggers diastolic SR Ca²⁺ sparks/waves and forward NCX current<br>• Occurs once depolarizing current overcomes *I*K1 | Driven by HF, chronic AF, ischemia, catecholamines, digitalis, and CPVT (*RYR2*/*CASQ2*) |
+| R-from-T phenomenon | • Spontaneous wavefront arising at steep borders between long- and short-repolarization regions<br>• Distinct from classic EADs | Proposed alternative LQTS trigger; relative human contribution remains unresolved |
+| SQTS Ca²⁺-APD mismatch | • Shortened APD outpaces Ca²⁺ transient decay<br>• Elevated late-AP intracellular Ca²⁺ drives reverse-mode NCX afterdepolarizations | • Tracked clinically by a negative electromechanical (EM) window (electrical QT exceeding mechanical systole)<br>• Abbreviated ERP also facilitates functional reentry |
+| TdP focal-to-reentrant transition | • Initiated by focal beats in long-repolarization regions<br>• Multiple focal beats shorten APD locally more than surrounding tissue, reversing the gradient | Establishes unidirectional block and transitions from focal initiation to functional reentry |
+| Post-repolarization refractoriness | Acute ischemia extends ERP beyond full phase 3 repolarization | Dissociates T-wave duration from true refractoriness heterogeneity |
 
-- Related to [[concepts/ST-T-Changes]]
-- Related to [[sources/STT-mechanism-ACA-2026]]
+### Repolarization Reserve, Sex, Autonomics, Temperature, and Electrolytes
 
-## Connections
-- Related to [[concepts/Cardiac-Action-Potential]]
-- Related to [[concepts/Torsades-de-Pointes]]
-- Related to [[concepts/Channelopathies]]
-- Related to [[concepts/Polygenic-Risk-Score]]
-- Related to [[concepts/Drug-Induced-Arrhythmia]]
-- Related to [[entities/Long-QT-Syndrome]] — LQTS diagnostic criteria and Schwartz Score
-- Related to [[entities/Long-QT-Syndrome]]
-- Related to [[entities/Short-QT-Syndrome]]
-- Related to [[entities/Brugada-Syndrome]]
+**Repolarization reserve (Roden 1998).** Redundant currents (*I*Kr, *I*Ks, *I*K1, *I*NaLate) buffer repolarization stability ([[sources/repolarisation-jaccep-2023|JACC EP Repolarization Review 2023]], rating: high). When one mechanism is silently weakened by a latent LQTS variant or low-frequency modifier, an *I*Kr-blocking drug depletes remaining reserve and unmasks QT prolongation and TdP. Approximately 10 to 20% of drug-induced TdP cases carry LQTS variants; *KCNE1* p.Asp85Asn (MAF ~1%, European) adds 7.42 ms/allele and modulates severity in Finnish LQT1 families as well as drug-induced TdP cohorts.
 
-## Sources
-- [[sources/STT-mechanism-ACA-2026]]
-- [[sources/repolarisation-jaccep-2023]]
-- [[sources/ecg-sttu-aha-2009]]
+| Modifying Factor | Ionic Mechanism | Net Repolarization Effect |
+| --- | --- | --- |
+| Female sex / estradiol | • Lower *I*to, *I*K1, *I*Kr, *I*Ks expression<br>• Estradiol suppresses *I*Kr and increases *I*Ca,L | • Longer baseline QTc and reduced reserve<br>• Higher drug-induced TdP risk |
+| Male sex / testosterone / progesterone | • Testosterone increases *I*Kr, *I*Ks, and SERCA<br>• Progesterone increases *I*Ks | • Shorter QTc in males<br>• Pregnancy-associated protection in LQT1 ([[sources/membrane-potential-physrev-2021\|Physiol Rev Ion Channels 2021]], rating: very high) |
+| Autonomic tone | • β-adrenergic stimulation enhances *I*Ks (PKA/Yotiao) and *I*Ca,L<br>• Abrupt heart-rate shifts alter *I*Kr/*I*Ks balance | • Protects healthy myocardium by rate-adapting APD<br>• Triggers LQT1 (exercise) and LQT2 (startle) when *I*Ks or *I*Kr fails |
+| Hypokalemia / hypomagnesemia | • Low K⁺ accelerates *I*Kr inactivation and lowers *I*K1 (plus Na⁺/K⁺-ATPase inhibition)<br>• Low Mg²⁺ reduces Ca²⁺ antagonism, enhancing *I*Ca,L | Prolongs APD/QT, produces T-U fusion, and markedly elevates EAD and TdP risk |
+| Hyperkalemia / hypercalcemia / acidosis | Accelerated phase 2/3 slope or shortened plateau | Causes acquired QTc shortening (alongside severe hyperkalemic phase 0 slowing) ([[sources/repolarisation-jaccep-2023\|JACC EP Repolarization Review 2023]], rating: high) |
+| Temperature shifts / hypothermia | Alters ion-channel gating kinetics; primary ST-T modulator (AHA 2009) | Hypothermia listed among acquired SQTS precipitants alongside acidosis, hypercalcemia, hyperkalemia, and cardioversion |
+| Drug effects and diabetes | • *I*Kr blockade (antiarrhythmics, antimicrobials, SSRIs, antipsychotics); rufinamide shortens QTc<br>• Reduced insulin-mediated PI3K signaling in diabetes | Depletes reserve to provoke drug-induced LQTS; rare acquired SQTS with rufinamide or carnitine deficiency |
+
+### Primary Versus Secondary ST-T Changes and Cardiac Memory
+
+Distinguishing primary from secondary repolarization changes anchors bedside ECG interpretation ([[sources/STT-mechanism-ACA-2026|Ann Card Anaesth ST-T Review 2026]], rating: medium; [[sources/ecg-sttu-aha-2009|AHA/ACCF/HRS 2009 ECG Part IV]], rating: high):
+
+- **Primary ST-T changes (normal QRS):** Arise from direct AP repolarization alterations without changed depolarization order. Causes include myocardial ischemia, myocarditis, electrolyte abnormalities (K⁺, Ca²⁺), tachycardia, catecholamines, sympathetic activation, hyperventilation, temperature changes, body position, and drugs.
+- **Secondary ST-T changes (abnormal QRS):** Arise from altered depolarization sequence (LBBB, RBBB, LVH, ventricular pre-excitation, PVCs, paced rhythms). Slow abnormal endocardium-to-epicardium activation causes the subendocardium to repolarize first, reversing the repolarization gradient and yielding ST-T vectors discordant to the QRS. Primary and secondary changes can coexist (for example, LVH).
+- **Cardiac memory exception:** Unlike brief secondary changes after isolated ectopy, prolonged pacing or intermittent abnormal activation induces persistent T-wave changes lasting hours to days after normal activation resumes (see [[concepts/Cardiac-Memory]]). In canine subepicardial and subendocardial slabs, Geller and Rosen reproduced memory differentially and showed a pacing-induced reduction in the epicardial phase 1 notch (abolished by 4-aminopyridine, unaffected by lidocaine) keeping the transmural gradient reversed ([[sources/Cardiac-Memory-JACC-1993|Geller & Rosen Circulation 1993]], rating: medium).
+- **Ischemic injury current mechanism:** Partial depolarization creates resting voltage gradients between ischemic and normal myocardium during the TP/PQ interval. In subendocardial ischemia, baseline elevation makes the phase 2 ST segment appear depressed; in transmural ischemia, baseline depression makes ST appear elevated ([[sources/STT-mechanism-ACA-2026|Ann Card Anaesth ST-T Review 2026]], rating: medium).
+
+## Other Subtopics & Evidences
+
+### Common Genetic Variants, Heritability, and Polygenic Risk
+
+Population QT interval heritability ranges from 25 to 50% ([[sources/repolarisation-jaccep-2023|JACC EP Repolarization Review 2023]], rating: high). A 2022 multiancestry GWAS meta-analysis (n = 252,977) identified 176 independent QT-SNPs (114 novel; 62 of 68 prior loci replicated), each conferring small effects (<1 to 2 ms/allele) near both known LQTS/SQTS genes and novel loci, plus a male-specific X-chromosome locus linked to testis expression. Genome-wide genetic correlation links common QT biology directly with congenital LQTS. In Lahrouchi et al. 2020 (1,656 LQTS cases vs 9,890 controls), common SNPs explained ~15% of LQTS susceptibility variance, with higher polygenic risk scores (PRS) in genotype-negative than genotype-positive LQTS. Additional cohorts show a 60-SNP PRS predicts drug-induced TdP and QTc responses to dofetilide, quinidine, and ranolazine, while UK Biobank data (n = 130,000) found >75% of deleterious *KCNQ1* or *KCNH2* carriers had QTc <480 ms, emphasizing incomplete penetrance. See [[concepts/Polygenic-Risk-Score]] for clinical details.
+
+## Knowledge Gaps
+
+- **Injury current model completeness:** Although diastolic TP/PQ baseline shift dominates teaching, quantitative accuracy in human ischemia is debated, with competing systolic injury current models proposing ST shift during depolarization rather than rest ([[sources/STT-mechanism-ACA-2026|Ann Card Anaesth ST-T Review 2026]], rating: medium).
+- **T-wave fails as refractoriness surrogate in ischemia:** Acute ischemic post-repolarization refractoriness decouples ERP from APD, undermining surface ECG repolarization metrics during acute coronary syndromes ([[sources/repolarisation-jaccep-2023|JACC EP Repolarization Review 2023]], rating: high).
+- **EADs versus R-from-T contribution:** The relative dominance of classic EADs versus R-from-T wavefronts in intact human LQTS (beyond ex vivo and in silico models) remains unresolved.
+- **Electromechanical window direction paradox:** Intuitively, longer mechanical relative to electrical systole (positive EM window) should protect; empirically, a decreased or negative EM window predicts arrhythmias, implicating incompletely understood stretch-activated channels.
+- **SQTS risk stratification gap:** Unlike LQTS, QTc shortening severity fails to predict SQTS arrhythmia risk, and no validated equivalent of the Schwartz Score or LQTS 1-2-3 calculator exists; common-variant GWAS data in SQTS are absent.
+- **Bazett persistence versus AHA/ACCF/HRS 2009 guidance:** AHA/ACCF/HRS 2009 recommends linear regression over Bazett (residual r = 0.32), yet Bazett-derived QTc thresholds (such as Schwartz Score ≥480 ms) still anchor clinical LQTS diagnosis, creating non-interchangeable reference limits (women ≥460 ms, men >450 ms by linear regression) ([[sources/ecg-sttu-aha-2009|AHA/ACCF/HRS 2009 ECG Part IV]], rating: high).
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[concepts/Cardiac-Action-Potential]]: five-phase ionic architecture driving repolarization currents
+- [[concepts/Cardiac-Refractoriness]]: post-repolarization refractoriness and dispersion enabling reentry
+- [[concepts/Torsades-de-Pointes]]: EAD-triggered focal-to-reentrant polymorphic ventricular tachycardia
+- [[concepts/Channelopathies]]: ClinGen gene curation across LQTS, SQTS, and Brugada syndrome
+- [[concepts/Polygenic-Risk-Score]]: common QT-SNP modulation of congenital and drug-induced LQTS
+- [[concepts/Drug-Induced-Arrhythmia]]: *I*Kr blockade, repolarization reserve depletion, and TdP prevention
+- [[concepts/ST-T-Changes]]: primary versus secondary ECG waveforms and ischemic injury currents
+- [[concepts/Cardiac-Memory]]: persistent secondary T-wave changes mediated by epicardial phase 1 notch remodeling
+- [[concepts/Sex-Differences-in-Channelopathies]]: hormonal modulation of *I*Kr, *I*Ks, *I*to, and arrhythmia risk
+- [[entities/Long-QT-Syndrome]]: diagnostic criteria, Schwartz Score, and genotype-specific management
+- [[entities/Short-QT-Syndrome]]: abbreviated repolarization, ECG signatures, and risk stratification
+- [[entities/Brugada-Syndrome]]: *CACNA1C*/*CACNB2* overlap phenotype with short QTc
+- [[entities/SCN5A]]: *I*NaLate gain-of-function driving LQT3 delayed T-wave onset
+- [[entities/KCNQ1]]: *I*Ks loss-of-function driving exercise-triggered LQT1
+- [[entities/KCNH2]]: *I*Kr loss-of-function driving LQT2 bifid T-waves and drug-induced TdP
+- [[entities/KCNJ2]]: *I*K1 subunit linked to Andersen-Tawil syndrome (LQT7) and SQT3
+
+### Sources
+
+- [[sources/repolarisation-jaccep-2023|2023 JACC EP Cardiac Repolarization Review]]
+- [[sources/ecg-sttu-aha-2009|2009 AHA/ACCF/HRS ECG Standardization Part IV]]
+- [[sources/STT-mechanism-ACA-2026|2026 Ann Card Anaesth ST-T Mechanisms Review]]
+- [[sources/Cardiac-Memory-JACC-1993|1993 Circulation Geller & Rosen Cardiac Memory Study]]
+- [[sources/membrane-potential-physrev-2021|2021 Physiological Reviews Ion Channels Review]]

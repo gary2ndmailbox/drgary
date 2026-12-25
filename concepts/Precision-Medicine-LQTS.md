@@ -48,7 +48,7 @@ Precision medicine in congenital long QT syndrome (LQTS) means matching therapy 
 - Related to [[entities/KCNH2]]
 - Related to [[concepts/Left-Cardiac-Sympathetic-Denervation]]
 - Related to [[concepts/LQTS-Pregnancy-Management]]
-- Related to [[concepts/MEPPC]]
+- Related to [[entities/SCN5A]]
 - Related to [[concepts/Antiarrhythmic-Drugs]]
 
 ## Sources

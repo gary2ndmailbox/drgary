@@ -1,132 +1,126 @@
 ---
 dg-publish: true
 title: "Epicardial VT Ablation"
-tags:
-  - epicardial-ablation
-  - ventricular-tachycardia
-  - catheter-ablation
-  - pericardial-access
-  - complications
-last_updated: 2026-10-24
-aliases: ["Epicardial Ablation"]
-summary: "Epicardial VT ablation is catheter mapping and energy delivery on the epicardial surface of the ventricles after percutaneous or surgical access to the pericardial space."
+tags: [epicardial-ablation, ventricular-tachycardia, catheter-ablation, pericardial-access, complications]
+last_updated: 2026-12-26
+aliases: ["Epicardial Ablation", "Pericardial VT Ablation"]
+summary: "Epicardial VT ablation targets epicardial and subepicardial substrates via subxiphoid, CO2-assisted, or surgical pericardial access, detailing disease indications (NICM, ARVC, Chagas, Brugada), ECG/imaging clues, coronary and phrenic protection, complications, and PFA limits."
 ---
 
 # Epicardial VT Ablation
 
-## Definition
-Epicardial VT ablation is catheter mapping and energy delivery on the epicardial surface of the ventricles after percutaneous or surgical access to the pericardial space. It is used when the arrhythmogenic substrate is epicardial or midmyocardial and therefore inaccessible or insufficiently reachable from the endocardium, or when endocardial ablation has failed. It is not a routine first approach: most patients undergo endocardial mapping and ablation first, and epicardial access is reserved for substrates with a high pre-test probability of epicardial involvement.
+## Introduction
 
-## Key Concepts
+Epicardial VT ablation maps and ablates the outer ventricular surface via percutaneous or surgical pericardial access when substrates lie epicardially or midmyocardially beyond endocardial reach. Because access carries distinct bleeding, coronary, and abdominal hazards, most centers perform endocardial mapping first and reserve epicardial access for high-probability cardiomyopathies or failed endocardial procedures. This page synthesizes patient selection, access techniques, safety protocols, and emerging transmural energy alternatives.
 
-### Patient selection by cardiomyopathy
-| Condition | Likelihood and pattern of epicardial substrate |
+## Guideline Recommendations Summary
+
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Patient selection and timing | • Not a routine first approach; reserve for high pre-test probability of epicardial substrate (NICM, ARVC, Chagas, Brugada) or failed endocardial ablation<br>• Endocardial mapping generally precedes access | • [[sources/epicardial-vt-ablation-jaccep-2024\|JACC EP 2024]] and [[sources/vt-dcm-hrs-2018\|HRS 2018 DCM]] review staged vs upfront access<br>• No randomized trial proves upfront access improves outcomes | Consensus review guidance |
+| Institutional readiness | • Perform under general anesthesia after stopping and reversing anticoagulation<br>• Ensure surgical backup, blood products, and rapid reversal availability | • Pre-procedural coronary angiography recommended before energy delivery<br>• Mandatory hemodynamic surveillance for tamponade or intra-abdominal injury | Consensus safety standard |
+| Ablation energy choice | • Irrigated RF is preferred because pericardial space lacks convective cooling<br>• Cryoablation is an alternative adjacent to coronary arteries or phrenic nerve | • Intermittent sheath aspiration prevents tamponade; continuous suction avoided<br>• Epicardial PFA spares phrenic nerve but is shallow (20% transmural) and spasm-prone | Expert consensus |
+| Complications and prophylaxis | • Early hemopericardium (5% to 14%) and pericarditis (up to 30%) are the most frequent events<br>• Mitigate pericarditis with NSAIDs, colchicine, and intrapericardial triamcinolone (2 to 3 mg/kg) | • CO2 insufflation via coronary sinus lowers access complications compared with dry Tuohy puncture<br>• Reactive nitrates treat epicardial PFA coronary spasm; prophylaxis unstandardized | Observational / review consensus |
+| Endocardial transmural alternatives | • Endocardial high-voltage focal PFA or bipolar RF/PFA may abolish select epicardial potentials<br>• Does not yet replace pericardial access in routine care | • [[sources/pfa-vt-circ-2025\|VCAS 2025]] abolished epicardial potentials in 9/9 patients<br>• [[sources/pfa-vt-case-series-jacep-2023\|JACC EP 2023]] failed in ARVC epicardial circuit | Investigational |
+
+## Detailed Discussion
+
+### Patient Selection by Cardiomyopathy
+
+Pre-test probability of epicardial substrate dictates whether to plan pericardial access upfront or as backup ([[sources/epicardial-vt-ablation-jaccep-2024|JACC EP 2024 Epicardial VT]], rating: high; [[sources/vt-dcm-hrs-2018|HRS 2018 DCM]], rating: high).
+
+| Condition | Likelihood and Pattern of Epicardial Substrate |
 |---|---|
-| Ischaemic cardiomyopathy | 19–39% of patients referred for epicardial ablation; epicardial substrate required in 13–29%; scar is usually subendocardial but may extend transmurally |
-| Non-ischaemic cardiomyopathy | Epicardial ablation required in 32–63%; basal perivalvular, midmyocardial and epicardial fibrosis |
-| ARVC | Fibrofatty replacement progresses from epicardium inward; epicardial substrate exceeds endocardial; peritricuspid and RVOT/infundibular regions, RV anterior and inferior free walls; apex less often involved |
-| Chagas cardiomyopathy | Epicardial scar area about twice the endocardial area; combined endo-epicardial ablation improves freedom from VT |
-| Brugada syndrome | Epicardial RVOT substrate; ablation eliminates the type 1 ECG pattern and reduces arrhythmia more than endocardial-only ablation |
-| Long QT syndrome | Epicardial RV fragmented, low-voltage, prolonged electrograms reported in high-risk patients; ablation suppressed arrhythmia and reduced QTc over 12 months |
-| Cardiac sarcoidosis | Epicardial mapping/ablation beneficial in 18–25% |
-| Viral myocarditis | Drug-refractory VT may require epicardial ablation in about 30% |
+| Ischemic cardiomyopathy | • 19% to 39% of referrals; epicardial substrate required in 13% to 29%<br>• Usually subendocardial scar with occasional transmural extension |
+| Nonischemic cardiomyopathy | • Epicardial ablation required in 32% to 63%<br>• Basal perivalvular, midmyocardial, and epicardial fibrosis |
+| ARVC / [[concepts/Arrhythmogenic-Cardiomyopathy]] | • Fibrofatty replacement progresses epicardium inward; epicardial scar exceeds endocardial<br>• Peritricuspid, RVOT/infundibular, and anterior/inferior RV free walls (apex spared) |
+| Chagas cardiomyopathy | • Epicardial scar area ~2x endocardial area<br>• Combined endo-epicardial ablation improves freedom from VT |
+| [[entities/Brugada-Syndrome]] | • Epicardial RVOT substrate<br>• Eliminates type 1 ECG pattern and reduces arrhythmia more than endocardial-only ablation |
+| Long QT syndrome | • Epicardial RV fragmented, low-voltage, prolonged electrograms in high-risk cases<br>• Suppressed arrhythmia and shortened QTc over 12 months |
+| Cardiac sarcoidosis | Epicardial mapping or ablation beneficial in 18% to 25% |
+| Viral myocarditis | Drug-refractory VT requires epicardial ablation in ~30% |
 
-([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
+### ECG Criteria and Pre-Procedural Imaging
 
-### ECG criteria for epicardial origin
-- **Morphology.** An endocardial exit produces an initial R wave in the lead overlying the region; an epicardial exit produces a Q wave because activation travels away from that lead.
-  - Q wave in lead I → superior left lateral LV or anterior RV epicardium.
-  - Q waves in II, III and aVF → inferior LV or inferior RV epicardium.
-  - QS in V2 → anterior epicardial exit near the anterior interventricular sulcus.
-  - Absence of inferior Q waves has a high negative predictive value for inferior epicardial origin.
-- **Intervals.** Slow initial conduction through myocardium before the conduction system is engaged widens the initial QRS.
+Epicardial exits travel away from overlying leads, producing initial Q waves (lead I for superior lateral LV or anterior RV; II/III/aVF for inferior LV/RV; QS in V2 for anterior interventricular sulcus; absent inferior Q waves carry high negative predictive value for inferior epicardial origin). Slow initial intramyocardial conduction widens early QRS intervals ([[sources/epicardial-vt-ablation-jaccep-2024|JACC EP 2024 Epicardial VT]], rating: high).
 
-| Criterion | Threshold | Reported sensitivity / specificity |
+| Criterion | Threshold | Reported Sensitivity / Specificity |
 |---|---|---|
-| Precordial pseudo-delta wave (PdW) | ≥34 ms | 83% / 95% (Berruezo); 73% / 63% (Valles) |
-| V2 intrinsicoid deflection time | ≥85 ms | 87% / 90% (Berruezo); 83% / 70% (Valles) |
-| Shortest precordial RS interval | ≥121 ms | 76% / 85% (Berruezo); 74% / 57% (Valles) |
-| Myocardial deflection index (MDI) | ≥0.55 | 100% / 99% (Daniels); 30% / 95% (Valles) |
+| Precordial pseudo-delta wave (PdW) | >=34 ms | • 83% / 95% (Berruezo)<br>• 73% / 63% (Valles) |
+| V2 intrinsicoid deflection time | >=85 ms | • 87% / 90% (Berruezo)<br>• 83% / 70% (Valles) |
+| Shortest precordial RS interval | >=121 ms | • 76% / 85% (Berruezo)<br>• 74% / 57% (Valles) |
+| Myocardial deflection index (MDI) | >=0.55 | • 100% / 99% (Daniels)<br>• 30% / 95% (Valles) |
 | Q wave in lead I | Present | 91% / 96% for basal superior/lateral LV (Valles) |
 
-- Valles' four-step algorithm for basal superior/lateral LV epicardial origin — absence of inferior Q waves, PdW ≥75 ms, MDI ≥0.59, Q wave in lead I — achieved sensitivity 96% and specificity 93%.
-- The criteria are site-specific and were derived in small cohorts (N=12–67); they perform poorly in transmural infarction, where infarct Q waves obscure the origin, and QRS duration does not reliably distinguish epicardial from endocardial RV VT. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
+Valles' four-step algorithm (no inferior Q waves, PdW >=75 ms, MDI >=0.59, Q wave in lead I) reached 96% sensitivity and 93% specificity for basal superior/lateral LV origin. All criteria derive from small cohorts (n=12 to 67), degrade in transmural infarction (where infarct Q waves mask exits), and do not distinguish RV epicardial from endocardial VT by QRS width alone. Cardiac MRI showing subepicardial delayed enhancement guides planning (especially in NICM and myocarditis), ICE detects early basal lateral subepicardial hyperechogenicity, and CT/MRI registration maps epicardial fat to separate it from scar.
 
-### Imaging
-- CMR showing prominent epicardial or subepicardial delayed enhancement supports an epicardial approach, particularly in NICM and post-viral myocarditis. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- Transthoracic echocardiography is rarely sensitive enough; intracardiac echocardiography can show subepicardial hyperechogenicity, especially in the basal lateral wall, early in the procedure. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- CT/MRI registration can map epicardial fat distribution and help distinguish fat from scar. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
+### Pericardial Access Techniques
 
-### Pericardial access
-- **Subxiphoid Tuohy technique (Sosa).** General anaesthesia is preferred; anticoagulation should be discontinued and reversed; blood products and surgical backup should be available. Access is obtained one finger-width below and left of the xiphoid, through the foramen of Morgagni (space of Larrey). A 6-inch 17-gauge Tuohy needle with a curved blunt tip is used, with a 0.035-inch J wire kept extended past the tip except during advancement. Entry is confirmed by loss of resistance, "dye hanging" with contrast, and free wire passage into the pericardial space. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **Anterior versus posterior approach.** The anterior approach reduces intra-abdominal organ injury and is preferred by the authors; the posterior approach may be preferable when anterior adhesions are severe. Access at the mid-apical RV avoids the RV marginal and posterior descending arteries. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **Needle-in-needle technique.** An 18-gauge Cook needle creates the track, a 21-gauge micropuncture or Chiba needle punctures the pericardium, and an 0.018-inch wire confirms access. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **CO2 insufflation via the coronary sinus.** A deflectable sheath cannulates the coronary sinus, a distal posterolateral branch is punctured with a 0.014-inch high-tip-force wire, and 150–250 mL of CO2 separates the layers. Reported success is higher and complications lower than with traditional subxiphoid access; CO2 is rapidly resorbed, but pneumopericardium can raise the defibrillation threshold. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **Surgical window.** Indicated for severe adhesions, prior cardiac surgery or epicardial leads, or when direct visualisation of coronaries is needed. Options are a subxiphoid window or limited anterior thoracotomy; a perfusionist and bypass standby should be available. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
+Standard **subxiphoid Tuohy (Sosa) access** enters one finger-width below and left of the xiphoid through the foramen of Morgagni (space of Larrey) using a 6-inch 17-gauge blunt-curved Tuohy needle and a 0.035-inch J wire kept extended except during advancement; confirmation relies on loss of resistance, contrast "dye hanging," and free wire passage ([[sources/epicardial-vt-ablation-jaccep-2024|JACC EP 2024 Epicardial VT]], rating: high).
 
-### Epicardial mapping
-- Clues that the circuit is epicardial or intramural: no sharp early pre-QRS signal, failure to entrain the critical isthmus, or failed ablation despite an apparent exit-site entrainment. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **Unipolar voltage** <8.3 mV in the RV and <5.5 mV in the LV suggests epicardial scar even when endocardial bipolar voltage is normal. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- Normal epicardial bipolar voltage is >0.94 mV. Fat over the coronary sulcus and interventricular grooves can mimic scar; late, fractionated or split potentials are more reliable markers, and CT/MRI fat registration helps. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- Thin epicardial scar over healthy myocardium can produce normal voltage; look for fractionation, late potentials and long stimulus-to-QRS. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- High-density multipolar catheters with small bipoles are preferred because the epicardial surface is smooth and untrabeculated; linear/uniplanar catheters oppose the surface better than basket or PentaRay-type catheters. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- Contact force: signal amplitude increases up to about 10 g; 4 g is the threshold for normal signal in the epicardium and 9 g for adequate LV epicardial contact. Median adequate CF is lower epicardially (8 g) than endocardially (13–15 g). ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
+- **Anterior vs posterior puncture:** Anterior access lowers intra-abdominal organ injury and is preferred; posterior access helps with severe anterior adhesions. Mid-apical RV entry avoids RV marginal and posterior descending arteries.
+- **Needle-in-needle:** An 18-gauge Cook needle establishes the track; a 21-gauge micropuncture/Chiba needle punctures the pericardium with a 0.018-inch wire.
+- **CO2 insufflation via coronary sinus:** Cannulate a distal posterolateral CS branch, exit with a 0.014-inch high-tip-force wire, and insufflate 150 to 250 mL CO2 to separate pericardial layers; yields higher success and fewer complications than dry puncture, though pneumopericardium can raise defibrillation thresholds.
+- **Surgical window / hybrid access:** Required for severe adhesions, prior cardiac surgery, or epicardial leads, or for direct coronary visualization (subxiphoid window or limited anterior thoracotomy with perfusionist/bypass standby).
 
-### Ablation technique
-- **Irrigated RF** is preferred because the pericardial space lacks convective cooling; irrigation prevents tip overheating and creates larger lesions through fat. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- Fluid accumulates in the pericardial space and can impair filling or cause tamponade, so intermittent aspiration through the sheath side port is used; continuous suction is avoided because it limits catheter movement. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- Excess contact force is associated with steam pops, coronary injury and phrenic nerve injury. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **Cryoablation** is an alternative when the target is near a coronary artery or the phrenic nerve; animal data show epicardial lesions similar in size to endocardial lesions, but cryo can cause neointimal proliferation in adjacent epicardial vessels. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- Midmyocardial substrate is approached from the endocardium with low starting power (~25 W), gradual titration to a 10–15-unit impedance drop, and 2–3-minute applications. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
+### Mapping, Ablation Technique, and Complication Management
 
-### Complications
-| Complication | Frequency | Main causes | Management |
+Clues to epicardial or intramural circuits include absence of sharp early pre-QRS potentials, failure to entrain the critical isthmus, or failed ablation despite apparent exit entrainment ([[sources/epicardial-vt-ablation-jaccep-2024|JACC EP 2024 Epicardial VT]], rating: high). Unipolar voltage <8.3 mV (RV) or <5.5 mV (LV) signals epicardial scar despite normal endocardial bipolar voltage; normal epicardial bipolar voltage is >0.94 mV, though epicardial fat over grooves mimics scar and thin epicardial scar over healthy myocardium preserves voltage, making late, fractionated, or split potentials and long stimulus-to-QRS intervals more reliable. Smooth untrabeculated epicardium favors linear/uniplanar multipolar catheters; adequate contact force begins near 4 g (LV median ~8 g vs 13 to 15 g endocardial; 9 g LV threshold).
+
+- **Energy delivery:** Irrigated RF prevents tip overheating without convective blood cooling and penetrates fat; intermittent sheath aspiration prevents tamponade (avoid continuous suction). Excess contact force increases steam pops, coronary injury, and phrenic palsy. Cryoablation offers an option near vessels or phrenic nerve, though neointimal proliferation can occur in adjacent arteries. Midmyocardial targets are approached endocardially starting around 25 W, titrating over 2 to 3 minutes to a 10 to 15 ohm impedance drop.
+- **Hypotension differential:** Promptly exclude tamponade, coronary injury, anesthesia complication, and intra-abdominal hemorrhage.
+
+| Complication | Frequency | Main Causes | Management |
 |---|---|---|---|
-| Early haemopericardium (within 10 min) | 5–14% | RV puncture, epicardial vessel injury, adhesion disruption | Coronary angiography before access, mid-ventricular access, echocardiography, RV contrast; drain, window or thoracotomy |
-| Haemopericardium during the procedure | 0–1% | Slow bleeding from multiple punctures, steam pops | Usually self-limiting; drain if needed |
-| Late haemopericardium (end of procedure) | ~1% | Access-tract vessel injury, double RV puncture | Advance a long wire before sheath removal; re-advance sheath to tamponade; surgical repair |
-| Delayed haemopericardium (post-procedure) | ~1% | Anticoagulation resumption, pericarditis/Dressler | Pericarditis treatment; drainage; brief anticoagulation hold |
-| Phrenic nerve injury | 0–1% | Ablation over the nerve | Identify by pacing; displace nerve with CO2/air/saline or a balloon; cryoablation; diaphragmatic plication for severe cases |
-| Pericarditis | Up to 30% | Parietal layer irritation; extent of ablation | NSAIDs and colchicine; intrapericardial triamcinolone 2–3 mg/kg; early drain removal |
-| Haemoperitoneum/intra-abdominal injury | 0–1% | Diaphragm, liver or bowel puncture | Anterior approach, inspiration during puncture, imaging; supportive care, reverse anticoagulation, surgery for severe cases |
+| Early hemopericardium (<10 min) | 5% to 14% | • RV puncture or vessel laceration<br>• Adhesion disruption | • Pre-access angiography and mid-ventricular entry<br>• Drain, surgical window, or thoracotomy |
+| Intraprocedural hemopericardium | 0% to 1% | Slow puncture bleeding or steam pops | Usually self-limiting; drain if hemodynamic compromise |
+| Late hemopericardium (end of case) | ~1% | • Access-tract vessel injury<br>• Double RV puncture | • Long wire before sheath pull<br>• Re-advance sheath to tamponade; surgical repair |
+| Delayed hemopericardium (post-op) | ~1% | • Anticoagulation resumption<br>• Pericarditis / Dressler syndrome | • Pericarditis therapy and drainage<br>• Brief anticoagulation hold |
+| Phrenic nerve injury | 0% to 1% | Direct ablation over nerve | • Map by pacing; displace with CO2, saline, air, or balloon<br>• Cryoablation option; diaphragmatic plication if severe |
+| Pericarditis | Up to 30% | Parietal irritation and lesion extent | • NSAIDs and colchicine<br>• Intrapericardial triamcinolone 2 to 3 mg/kg; early drain removal |
+| Hemoperitoneum / abdominal injury | 0% to 1% | Diaphragm, liver, or bowel puncture | • Anterior entry during inspiration with imaging<br>• Reverse anticoagulation; surgery if severe |
 
-- Hypotension during epicardial ablation should prompt evaluation for tamponade, coronary injury, anaesthetic complication and intra-abdominal bleeding. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- Procedures should be performed where surgical backup, rapid anticoagulation reversal and blood transfusion are available. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
+Source: [[sources/epicardial-vt-ablation-jaccep-2024|JACC EP 2024 Epicardial VT]] (rating: high).
 
-### Relation to transmural energy delivery
-- **The claim that transmural endocardial lesions could make epicardial access unnecessary predates PFA.** A 9-mm expandable lattice tip created 10.3 ± 2.9 mm ovine ventricular lesions versus 5.5 ± 2.4 mm with a conventional irrigated tip, and the authors argued that such depth would allow transmural ablation "in virtually any area of the LV" with preserved wall thickness, rendering epicardial ablation "anecdotal" and even permitting ablation of epicardial substrate beneath coronary arteries. ([[sources/lattice-tip-rf-lesion-jce-2019]], rating: medium)
-- That hypothesis has never been tested against epicardial ablation, and the same platform's epicardial pulsed-field lesions were only **20% transmural** — so the depth argument supports an endocardial-first strategy, not the abandonment of pericardial access. See [[entities/Sphere-9]]. ([[sources/lattice-tip-preclinical-circep-2024]], rating: medium)
-- Epicardial access is one solution to intramural/epicardial substrate, but it adds access risk. High-voltage focal PFA delivered endocardially abolished adjacent epicardial abnormal potentials in 9/9 patients in a first-in-human study, suggesting that a transmural endocardial lesion could sometimes replace epicardial mapping and ablation. ([[sources/pfa-vt-circ-2025]], rating: high)
-- This is proof-of-concept only: the cohort was small, the follow-up short, and epicardial PFA lesions were avoided in most patients. ([[sources/pfa-vt-circ-2025]], rating: high)
-- **Conventional pulsed field ablation does not solve the epicardial circuit.** In a 3-case series, twelve endocardial applications with a pentaspline catheter created dense scar (<0.1 mV) but VT was re-induced and only epicardial RF (40 W) terminated it; the lesion-depth ceiling was 6.0 ± 1.2 mm. ([[sources/pfa-vt-case-series-jacep-2023]], rating: low)
-- **Epicardial PFA is feasible but shallow and spasm-prone.** In swine, epicardial monopolar lattice-tip lesions measured 30.4 × 23.5 × **9.1** mm with only **20% transmurality**, sparing epicardial coronary branches with a patent lumen; in patients, epicardial PF was not transmural by endocardial signal assessment and **coronary spasm occurred in 3 of 4 patients** (tip-to-artery distance 7 ± 3 mm, none at 21 mm), all resolving with intracoronary nitrates. ([[sources/lattice-tip-preclinical-circep-2024]], rating: medium) ([[sources/lattice-tip-vt-europace-2024]], rating: medium)
-- **No phrenic nerve palsy** occurred in the three patients with epicardial PF delivered on or within 1–2 cm of the phrenic nerve, consistent with the 0.06% rate in the 17,000-patient AF registry — a genuine advantage over RF and cryoablation in the pericardium. ([[sources/lattice-tip-vt-europace-2024]], rating: medium)
-- **Bipolar PFA across the wall** (endocardial tip to epicardial tip) achieved 87% transmurality at 14.3 mm in swine, which is the only PFA strategy that has reproduced transmural left ventricular ablation; it requires two catheters and carries a heart-block risk at basal septal sites. ([[sources/lattice-tip-preclinical-circep-2024]], rating: medium)
-- **Transatrial CO₂/saline-assisted access** (right atrial appendage puncture with a 1.9 Fr microcatheter, insufflation to separate the layers, then standard subxiphoid puncture) succeeded in 7/7 swine on full heparin with only minor pericardial staining — a technique that could reduce bleeding risk at access. ([[sources/lattice-tip-preclinical-circep-2024]], rating: medium)
-- **Epicardial access complications in the largest ventricular PFA registry (AVAAR, n=126, epicardial in 17%):** coronary artery laceration during access causing tamponade and infarction with subsequent death in one patient; intrapericardial saline (40–50 mL) used to ease manipulation; tissue found on the lattice tip after epicardial ablation in one patient before returning endocardially. ([[sources/avaar-registry-europace-2025]], rating: high)
+### Transmural Energy Delivery and Epicardial PFA
 
-## Contradictions / Open Questions
-- **ECG criteria are modest and site-specific.** Sensitivity and specificity vary widely between derivation and validation cohorts, cut-offs differ, and the criteria fail in transmural infarction and ischaemic cardiomyopathy; no prospectively validated algorithm exists. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **Epicardial fat versus scar.** Fat dampens bipolar voltage and can be misclassified as scar; late/fractionated potentials and CT/MRI fat registration are more reliable, but the optimal mapping strategy is not standardised. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **Staged versus upfront epicardial access.** Most centres perform endocardial ablation first and proceed to epicardium selectively; whether a pre-specified upfront epicardial strategy improves outcomes in high-probability substrates has not been tested. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **Complication rates are imprecise.** Frequencies come from heterogeneous registries with different access techniques and definitions; rare but catastrophic events such as double RV puncture are likely underreported. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **No pooled efficacy data.** The review does not meta-analyse freedom from VT or mortality, and comparative effectiveness versus endocardial-only ablation is not established. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **Transmurality may be undesirable.** More extensive epicardial ablation can damage viable myocardium and coronary vessels; the balance between substrate elimination and preservation of contractility is unresolved. ([[sources/pfa-vt-circ-2025]], rating: high)
-- **Whether PFA replaces epicardial access or merely changes it is unresolved.** High-voltage focal PFA abolished epicardial potentials endocardially in 9/9 patients, but pentaspline PFA failed to reach an epicardial circuit in arrhythmogenic cardiomyopathy, and epicardial PFA itself is only 20% transmural; the answer appears to be device- and depth-dependent rather than a property of the energy. ([[sources/pfa-vt-circ-2025]], rating: high) ([[sources/pfa-vt-case-series-jacep-2023]], rating: low) ([[sources/lattice-tip-preclinical-circep-2024]], rating: medium)
-- **Coronary spasm after epicardial PFA has no agreed prophylaxis.** Spasm occurred at a tip-to-artery distance of 7 ± 3 mm and not at 21 mm, but nitrates were given only reactively; whether prophylactic intracoronary or intravenous nitroglycerine should be routine, and what the long-term vascular consequence is, remain open. ([[sources/lattice-tip-vt-europace-2024]], rating: medium)
+Endocardial 9-mm lattice-tip RF achieved 10.3 ± 2.9 mm ovine lesions versus 5.5 ± 2.4 mm conventional, prompting the hypothesis that epicardial access might become "anecdotal" ([[sources/lattice-tip-rf-lesion-jce-2019|JCE 2019 Lattice RF]], rating: medium). That claim remains untested head-to-head. More detail lives on [[concepts/Ventricular-PFA]] and [[concepts/Pulsed-Field-Ablation]].
 
-## Connections
-- Part of [[concepts/VT-Ablation]] — the general ablation overview
-- Related to [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy]] — the main epicardial substrate
-- Related to [[concepts/VT-Ablation-Ischemic-Cardiomyopathy]] — transmural post-MI substrate
-- Related to [[concepts/Ventricular-PFA]] — endocardial transmural ablation as an alternative to epicardial access
-- Related to [[concepts/Late-Gadolinium-Enhancement]] — imaging epicardial scar
-- Related to [[concepts/Electrical-Storm]] — a common indication for rescue epicardial ablation
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — the classic epicardial cardiomyopathy
-- Related to [[entities/Brugada-Syndrome]] — epicardial RVOT substrate
-- Related to [[concepts/VT-Management]] — overall care pathway
+- **Conventional endocardial PFA falls short:** Pentaspline endocardial PFA (6.0 ± 1.2 mm ceiling) failed to abolish an epicardial ARVC circuit even after 12 applications creating dense <0.1 mV scar; only 40 W epicardial RF terminated VT ([[sources/pfa-vt-case-series-jacep-2023|JACC EP 2023 PFA VT]], rating: low).
+- **High-voltage focal PFA proof of concept:** Endocardial-only delivery (>10 kV monophasic QRS-gated) abolished adjacent epicardial potentials in 9/9 patients in [[sources/pfa-vt-circ-2025|VCAS 2025]] (rating: high), though cohort size and follow-up remain limited.
+- **Epicardial PFA is shallow and spasm-prone but phrenic-sparing:** Swine monopolar lattice-tip epicardial lesions measured 30.4 x 23.5 x 9.1 mm with only **20% transmurality** and spared coronary lumens ([[sources/lattice-tip-preclinical-circep-2024|Circ EP 2024 Lattice Preclinical]], rating: medium). In humans, epicardial PF was not transmural on endocardial signals and caused **coronary spasm in 3/4 patients** (tip-to-artery 7 ± 3 mm; none at 21 mm), all reversed by intracoronary nitrates, with **zero phrenic palsy** across three cases on or within 1 to 2 cm of the nerve ([[sources/lattice-tip-vt-europace-2024|Peichl 2024]], rating: medium).
+- **Bipolar endo-epicardial PFA:** Two-tip delivery across the wall achieved 87% transmurality (14.3 mm) in swine, carrying basal septal heart-block risk ([[sources/lattice-tip-preclinical-circep-2024|Circ EP 2024 Lattice Preclinical]]).
+- **Anticoagulated access and registry hazards:** Transatrial CO2/saline-assisted access (1.9 Fr RAA microcatheter) succeeded in 7/7 fully heparinized swine ([[sources/lattice-tip-preclinical-circep-2024|Circ EP 2024 Lattice Preclinical]]). In [[sources/avaar-registry-europace-2025|AVAAR 2025]] (n=126, 17% epicardial; rating: high), one patient died after coronary laceration causing tamponade and infarction at access; 40 to 50 mL intrapericardial saline eased catheter movement, and tissue adhered to the lattice tip once before endocardial return.
 
-## Sources
+## Other Subtopics & Evidences
+
+- **Historical VT ablation context:** Endocardial-first workflows and substrate mapping frameworks anchor the broader ventricular discipline reviewed in [[sources/vt-ablation-jaccep-2019|JACC EP 2019 VT]] (rating: high) and [[concepts/VT-Ablation]].
+- **Rescue epicardial ablation in electrical storm:** When endocardial ablation fails during incessant VT, urgent pericardial access may be life-saving; see [[concepts/Electrical-Storm]].
+
+## Knowledge Gaps
+
+- **Modest, site-specific ECG criteria:** Derivation and validation metrics diverge sharply, algorithms fail in transmural MI, and no prospectively validated tool exists ([[sources/epicardial-vt-ablation-jaccep-2024|JACC EP 2024 Epicardial VT]]).
+- **Unstandardized fat-versus-scar mapping:** Optimal integration of late potentials, CT/MRI fat registration, and voltage cutoffs remains unstandardized.
+- **Staged versus upfront access:** No trial tests upfront epicardial access against selective rescue access in high-probability cardiomyopathies.
+- **Imprecise complication and efficacy denominators:** Heterogeneous registries likely underreport catastrophic events (e.g., double RV puncture), and pooled VT-free survival or mortality benefits versus endocardial-only ablation remain unestablished.
+- **Transmurality trade-off:** Aggressive transmural lesions risk damaging viable myocardium and coronary vessels while chasing substrate elimination ([[sources/pfa-vt-circ-2025|VCAS 2025]]).
+- **Whether PFA replaces or reshapes epicardial access:** Endocardial high-voltage focal PFA abolished epicardial potentials (9/9), yet pentaspline PFA failed and epicardial lattice-tip PFA was only 20% transmural, making outcomes device-dependent.
+- **No agreed spasm prophylaxis after epicardial PFA:** Nitrates were reactive rather than prophylactic in [[sources/lattice-tip-vt-europace-2024|Peichl 2024]], leaving routine pre-treatment and long-term arterial safety unresolved.
+
+## Related Topics & Sources
+
+### Related Topics
+
+| Related Page | Relationship |
+|---|---|
+| [[concepts/VT-Ablation]] · [[concepts/VT-Management]] | Parent ventricular ablation hub and overall clinical pathway |
+| [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy]] · [[concepts/VT-Ablation-Ischemic-Cardiomyopathy]] | Primary epicardial and occasional transmural post-MI substrates |
+| [[concepts/Ventricular-PFA]] · [[concepts/Pulsed-Field-Ablation]] | Electroporation alternatives, depth ceiling, and Sphere-9 dual-energy system |
+| [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[entities/Brugada-Syndrome]] | Classic epicardial cardiomyopathies and channelopathy RVOT substrate |
+| [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Electrical-Storm]] | Subepicardial scar/fat imaging and urgent rescue ablation context |
+
+### Sources
+
 - [[sources/epicardial-vt-ablation-jaccep-2024]]
 - [[sources/vt-ablation-jaccep-2019]]
 - [[sources/pfa-vt-circ-2025]]

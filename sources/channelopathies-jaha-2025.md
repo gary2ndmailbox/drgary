@@ -88,7 +88,7 @@ cardiac electrophysiology, channelopathies, heart rhythm disorders, inherited ar
 - [[concepts/Channelopathies]] — gain- and loss-of-function mutations underlying all six channelopathies
 - [[concepts/Sudden-Cardiac-Death]] — primary outcome these channelopathies cause
 - [[concepts/Torsades-de-Pointes]] — polymorphic VT pattern characteristic of LQTS
-- [[concepts/Bidirectional-Ventricular-Tachycardia]] — hallmark arrhythmia of CPVT
+- [[concepts/VT-Management]] — hallmark arrhythmia of CPVT
 - [[entities/Long-QT-Syndrome]] — LQTS diagnostic criteria and Schwartz Score
 - [[concepts/Shanghai-Score-System]] — diagnostic scoring for BrS and ERS
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — surgical intervention for LQTS and CPVT; thoracoscopic lower 2/3 left stellate ganglion resection

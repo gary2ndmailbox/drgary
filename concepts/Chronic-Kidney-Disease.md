@@ -127,7 +127,7 @@ Screen uremic symptoms every visit and malnutrition twice yearly (G4-G5, age >65
 - [[entities/Acute-Coronary-Syndrome|Mineralocorticoid Receptor Antagonists Post-MI]] - Broader MRA evidence context
 - [[concepts/Diuretic-Resistance|Diuretic Resistance]] - Natriuresis, SGLT2i, and acetazolamide in decompensated HF + CKD
 - [[concepts/NOAC-AF-Management|NOAC AF Management]] - GFR-adjusted anticoagulation in CKD G1-G5
-- [[concepts/Potassium-and-Ventricular-Arrhythmias|Potassium and Ventricular Arrhythmias]] - Hyperkalemia/hypokalemia risk and management
+- [[concepts/VT-Management|Potassium and Ventricular Arrhythmias]] - Hyperkalemia/hypokalemia risk and management
 - [[entities/Heart-Failure|Heart Failure]], [[entities/HFrEF|HFrEF]], and [[entities/HFpEF|HFpEF]] - CKD overlap across LVEF phenotypes
 - [[entities/Hypertension|Hypertension]] - Leading modifiable driver of CKD progression
 - [[entities/Acute-Coronary-Syndrome|Acute Coronary Syndrome]] - Troponin interpretation and EMPACT-MI post-MI boundary

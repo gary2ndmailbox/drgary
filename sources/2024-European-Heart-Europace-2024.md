@@ -154,11 +154,11 @@ No separate advice set was issued for long-standing persistent AF; recommendatio
 ### 4. Mapping Tools, Energy Sources, Procedural Management, and Ablation Strategies
 
 #### Energy Sources: RF, Cryoballoon, Ultra-Low Temp Cryo, and Pulsed-Field Ablation
-- **Radiofrequency (RF):** Irrigated contact-force (CF)-sensing point-by-point ablation is standard. High-power short-duration (HPSD: 40–50 W, or 70 W for 5–7 s) and very HPSD temperature-controlled ablation (QDOT Micro **90 W/4 s**, DiamondTemp) reduce procedure time to <=1 h with comparable 6-to-12-mo safety/efficacy (POWER PLUS, DIAMOND-AF), though **HPSD may raise asymptomatic cerebral emboli** (RCT 70 W/9–10 s). Larger-footprint 9 mm lattice sphere ([[Sphere-9]]) delivers dual RF/PFA.
+- **Radiofrequency (RF):** Irrigated contact-force (CF)-sensing point-by-point ablation is standard. High-power short-duration (HPSD: 40–50 W, or 70 W for 5–7 s) and very HPSD temperature-controlled ablation (QDOT Micro **90 W/4 s**, DiamondTemp) reduce procedure time to <=1 h with comparable 6-to-12-mo safety/efficacy (POWER PLUS, DIAMOND-AF), though **HPSD may raise asymptomatic cerebral emboli** (RCT 70 W/9–10 s). Larger-footprint 9 mm lattice sphere ([[concepts/Pulsed-Field-Ablation]]) delivers dual RF/PFA.
 - **Cryoablation:** Second-generation Arctic Front Advance (N2O down to −89°C) showed non-inferiority to RF in **FIRE AND ICE** (n=762; PN injury 2.7% at discharge, **0.3% permanent**) and **CIRCA-DOSE** (ICM; **>99% median AF burden reduction** in both arms). POLARx matched 12-mo efficacy in COMPARE-CRYO (n=201) but had higher PN palsies lasting >24 h. Single-freeze / TTI-guided dosing (stopping at 60 s if no isolation; 180–240 s) matches bonus freeze strategies with fewer AEs. Ultra-low temperature cryoablation (liquid nitrogen −189°C, iCLAS) is under investigation.
 - **[[Pulsed-Field-Ablation]] (PFA):** Non-thermal irreversible electroporation (biphasic/monophasic, bipolar/monopolar, typical 500–2,000 V peak-to-peak, microsecond pulse widths; replacement fibrosis over 4–8 weeks) sparing extracellular matrix, esophagus, PVs, and nerves.
   - **Efficiency:** Average procedure times **<=60 min** in registries (MANIFEST-PV, EU-PORIA).
-  - **Key clinical efficacy/safety:** Pooled pentaspline 1-yr freedom **78.5%** (paroxysmal); MANIFEST-PV **78.1%** and EU-PORIA **74%** (mixed). **PULSED AF:** 100% acute PVI, **0.7%** primary safety events (no PV/esophageal/PN injury), 12-mo success **66.2%** (paroxysmal) and **55.1%** (persistent). Variable-loop circular PFA: **71%** 1-yr freedom. Dual RF/PFA lattice-tip ([[Sphere-9]]): **78%** 12-mo freedom, **0.6%** safety events, remapped durability **97% PVs** and **91% linear lesions**. **ADVENT RCT** (n=607, paroxysmal AF): PFA was **non-inferior** to thermal ablation (CF-RF or cryoballoon) for both 12-mo efficacy and safety.
+  - **Key clinical efficacy/safety:** Pooled pentaspline 1-yr freedom **78.5%** (paroxysmal); MANIFEST-PV **78.1%** and EU-PORIA **74%** (mixed). **PULSED AF:** 100% acute PVI, **0.7%** primary safety events (no PV/esophageal/PN injury), 12-mo success **66.2%** (paroxysmal) and **55.1%** (persistent). Variable-loop circular PFA: **71%** 1-yr freedom. Dual RF/PFA lattice-tip ([[concepts/Pulsed-Field-Ablation]]): **78%** 12-mo freedom, **0.6%** safety events, remapped durability **97% PVs** and **91% linear lesions**. **ADVENT RCT** (n=607, paroxysmal AF): PFA was **non-inferior** to thermal ablation (CF-RF or cryoballoon) for both 12-mo efficacy and safety.
   - **Unique PFA safety notes:** Transient cough; microbubbles (<40 μm; early silent cerebral lesions **3%**); **coronary arterial spasm** (especially near CTI or mitral isthmus; mitigated by nitroglycerin); rare transient PN palsy (recovers in hours); no AEF or PV stenosis reported in early registries.
 - **Other tools:** Laser balloon (compliant 25–32 mm, 5.5–12 W) matches RF/cryo efficacy; robotic/magnetic navigation has niche utility in a rapid-procedure/low-fluoro era.
 
@@ -375,7 +375,7 @@ Major complications are defined as events resulting in permanent injury or death
 - [[Obstructive-Sleep-Apnea]]
 - [[Type-2-Diabetes]]
 - [[Ischemic-Stroke]]
-- [[Sphere-9]]
+- [[concepts/Pulsed-Field-Ablation]]
 - [[SCN5A]]
 - [[KCNQ1]]
 - [[TTN]]

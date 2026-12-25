@@ -1,147 +1,143 @@
 ---
 dg-publish: true
 title: "Atrioventricular Block"
-tags: [atrioventricular-block, bradycardia, permanent-pacing, cardiac-conduction-delay, infranodal-block]
-last_updated: 2026-10-27
-aliases: ["AV Block", "AVB", "Heart Block", "CHB"]
-summary: "Atrioventricular (AV) block is a disorder of conduction between the atria and ventricles, classified by site (AV nodal, intra-Hisian, infra-Hisian) and by ECG severity (first-degree through third-degree)."
+tags: [atrioventricular-block, paroxysmal-AV-block, bradycardia, permanent-pacing, cardiac-conduction-delay, infranodal-block, his-purkinje-system, cardioneuroablation]
+last_updated: 2026-12-26
+aliases: ["AV Block", "AVB", "Heart Block", "CHB", "Paroxysmal AV Block", "PAVB"]
+summary: "Atrioventricular (AV) block encompasses conduction delay or interruption between the atria and ventricles, classified by anatomical site, ECG severity, and intrinsic, extrinsic vagal, or idiopathic paroxysmal mechanisms, integrating ACC/AHA/HRS 2018, ESC 2021 pacing, and 2024 cardioneuroablation guidance."
 ---
 
 # Atrioventricular Block
 
-## Definition
-Atrioventricular (AV) block is a disorder of conduction between the atria and ventricles, classified by **site** (AV nodal, intra-Hisian, infra-Hisian) and by **ECG severity** (first-degree through third-degree). The two axes are not interchangeable: severity describes what the ECG shows today, site describes what happens next. Together they determine symptom burden, the risk of progression to complete block, and the indication for pacing. Unlike sinus node dysfunction, where the symptom–bradycardia correlation is the whole indication, **infranodal AV block warrants pacing regardless of symptoms** — progression can be abrupt and the available escape rhythm is slow or absent. ([[sources/bradycardia-acc-aha-hrs-2018]], rating: very high)
+## Introduction
+Atrioventricular (AV) block is impaired or absent electrical conduction between the atria and ventricles, classified by anatomical site (AV nodal, intra-Hisian, infra-Hisian) and ECG severity (first- through third-degree). Unlike [[concepts/Sinus-Node-Dysfunction]], where symptom-bradycardia correlation governs therapy, acquired infranodal AV block requires permanent pacing regardless of symptoms because progression can be abrupt and escape rhythms unreliable. This master page also integrates paroxysmal AV block (PAVB), including intrinsic tachycardia- and pause-dependent, extrinsic vagal, and idiopathic adenosine-sensitive subtypes.
 
-## Key Concepts
-### Etiology
+## Guideline Recommendations Summary
 
-| Cause | Typical clue | Notes |
-|---|---|---|
-| **Degenerative** | Age, hypertension, diabetes | Most common in practice; fibrosis of the AV node and His-Purkinje system |
-| **Ischaemic** | Inferior MI → nodal; anterior MI → infranodal | Inferior: usually transient. Anterior: extensive damage, worse prognosis |
-| **Infectious** | Lyme carditis | Advanced AVB in **80–90%** of cardiac Lyme, usually transient; also perivalvular abscess, Chagas (RBBB + LAFB in >50%), rheumatic fever |
-| **Infiltrative / inflammatory** | Unexplained AVB under 60 | **~30%** of under-60s with unexplained AVB have undiagnosed cardiac sarcoidosis; also amyloidosis and myocarditis |
-| **Autoimmune** | Rheumatoid arthritis, SLE | RA → nodal infiltration, RBBB in ~35%; SLE → sinus or AV nodal dysfunction in up to 70% |
-| **Iatrogenic** | Cardiac surgery, ablation | PPM in 1–3% after CABG, 5% after mitral replacement, **up to 12% after aortic valve replacement**; TAVR, myectomy, catheter ablation |
-| **Neuromuscular** | Family history, myopathy | Myotonic dystrophy type 1, Kearns-Sayre, Emery-Dreifuss, limb-girdle dystrophies |
-| **Genetic** | Young, familial, progressive | *SCN5A* (76% of familial conduction disease), *LMNA*, *KCNJ2*, *PRKAG2*, *GLA* (Fabry) |
-| **Congenital** | Maternal anti-SSA/Ro; L-TGA | See below |
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Diagnostic evaluation and reversible causes | • Identify and treat reversible causes (ischemia, Lyme carditis, drugs, electrolytes, sleep apnea)<br>• Obtain 12-lead ECG, ambulatory monitoring matched to symptom frequency, and cardiac imaging<br>• Consider multimodality imaging (CMR/CT/PET) in adults <60 yr and genetic testing in progressive CCD <50 yr | • ESC 2021 assigns formal grades for targeted labs, sleep apnea screening, ILR, CSM, and genetic testing (<50 yr)<br>• ACC/AHA/HRS 2018 centers acute evaluation on history/exam, 12-lead ECG, and reversible-cause exclusion | • ACC/AHA/HRS 2018: I/C-EO (reversible causes, history/exam, ECG) ([[sources/bradycardia-acc-aha-hrs-2018\|ACC/AHA/HRS 2018]])<br>• ESC 2021: I/C (ambulatory ECG, imaging, targeted labs, SAS), I/A (ILR), IIa/C (CMR/CT/PET <60 yr, genetics <50 yr) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021\|ESC 2021 Pacing]]) |
+| Acute medical and temporary pacing therapy | • Atropine for symptomatic AV nodal block (ineffective in infranodal block and post-transplant)<br>• Beta-agonists (dopamine, epinephrine, isoproterenol) for refractory nodal or atropine-unresponsive infranodal block<br>• Temporary pacing for medically refractory hemodynamically significant AV block | ESC 2021 explicitly endorses active-fixation externalized leads for prolonged temporary pacing and transcutaneous pacing when transvenous access is unavailable | • ACC/AHA/HRS 2018: IIa/C-LD (atropine), IIa/B-NR (beta-agonists), I (temporary pacing)<br>• ESC 2021: I/C (temporary transvenous pacing), IIa/C (bridge, reversible, transcutaneous, externalized lead) |
+| Permanent pacing for intrinsic AV block | • Permanent pacing for acquired Mobitz II, high-grade, or third-degree AV block regardless of symptoms<br>• Pace symptomatic nodal AV block (Mobitz I or marked first-degree with pacemaker-syndrome-like symptoms) or essential GDMT-induced AV block<br>• Do not pace transient, reversible, or preventable AV block | • ACC/AHA/HRS 2018 grades acquired Mobitz II/high-grade/third-degree AVB I/B-NR<br>• ESC 2021 grades sinus rhythm third-/Mobitz II/infranodal 2:1/high-grade AVB and AF with permanent/paroxysmal third-/high-grade AVB I/C, and adds intra-/infra-Hisian Mobitz I as IIa/C | • ACC/AHA/HRS 2018: I/B-NR (irreversible Mobitz II/high-grade/3rd-degree), I/C-LD (AF, essential GDMT), IIa/C-LD (symptomatic 1st-degree/Mobitz I)<br>• ESC 2021: I/C (SR and AF high-grade/3rd-degree; rate-response in AF), IIa/C (symptomatic or intra-/infra-His Mobitz I; PR >0.3 s), III/C (reversible causes) |
+| Pacing mode and physiologic pacing | • Dual-chamber (DDD) pacing preferred over VVI to prevent pacemaker syndrome and improve quality of life<br>• Prefer physiologic pacing (CRT or conduction system pacing) over RV pacing when high ventricular pacing burden coexists with reduced LVEF<br>• Do not place an atrial lead in permanent AF without a rhythm-control strategy | • ACC/AHA/HRS 2018 favors CRT/His bundle pacing at LVEF 36 to 50% with >40% anticipated ventricular pacing (IIa/B-R [SR])<br>• ESC 2021 upgrades CRT over RV pacing in HFrEF (<40%) with high-degree AVB to I/A and assigns HBP IIb/C for AVB with LVEF >40% and >20% VP; LBBAP carries no 2021 COR/LOE | • ACC/AHA/HRS 2018: I/A (DDD vs VVI), IIa/B-R (LVEF 36 to 50%, >40% VP), IIb/B-R (HBP nodal AVB), III Harm/C-LD (atrial lead in permanent AF)<br>• ESC 2021: IIa/A (DDD vs VVI), I/A (CRT vs RVP in HFrEF <40%), IIb/C (HBP if LVEF >40%, >20% VP) |
+| Bifascicular and alternating bundle branch block | • Pace alternating bundle branch block regardless of symptoms<br>• Pace unexplained syncope with bifascicular block and HV ≥70 ms, intra-/infra-Hisian block, or positive drug provocation on EPS<br>• Do not pace asymptomatic isolated BBB or bifascicular block | • ESC 2021 adds IIb/B for empirical pacing in selected frail/elderly/high-risk patients with unexplained syncope and bifascicular block without EPS<br>• Both guidelines contraindicate pacing for asymptomatic 1:1 conduction disease | • ACC/AHA/HRS 2018: I/C-LD (syncope + HV ≥70 ms; alternating BBB), III Harm/B-NR (asymptomatic 1:1)<br>• ESC 2021: I/B (syncope + positive EPS), I/C (alternating BBB), IIb/B (selected without EPS), III/B (asymptomatic) |
+| Reflex (extrinsic) and idiopathic adenosine-sensitive PAVB | • Age >40 yr with severe recurrent unpredictable syncope and documented asystolic pause (>3 s symptomatic or >6 s asymptomatic), cardioinhibitory CSS, or tilt asystole warrants dual-chamber pacing<br>• Do not pace without documented cardioinhibitory reflex<br>• Cardioneuroablation (CNA) remains investigational for extrinsic AVB pending sham-controlled RCTs | • ESC 2021 upgrades tilt-induced asystolic pacing to I/A after BioSync CLS and assigns IIb/B to adenosine-sensitive syncope (ATP-induced 3rd-degree AVB ≥10 s)<br>• EHRA/HRS/APHRS/LAHRS 2024 issues no formal COR/LOE for CNA and restricts extrinsic AVB CNA to trials | • ESC 2021: I/A (>40 yr documented cardioinhibition), IIb/B (adenosine-sensitive), III/B (no cardioinhibition)<br>• EHRA/HRS/APHRS/LAHRS 2024: no formal COR/LOE assigned ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024\|EHRA/HRS/APHRS/LAHRS 2024 CNA]]) |
+| Special populations (AMI, surgery, TAVI, sarcoidosis, genetic) | • Observe before permanent pacing in acute MI and post-cardiac surgery (≥5 days)<br>• Pace persistent post-TAVI complete/high-grade AVB; avoid prophylactic pacing for isolated pre-TAVI RBBB<br>• Device therapy (PM or ICD/CRT-D) for neuromuscular, LMNA, and sarcoidosis-related AVB | • ESC 2021 specifies ≥5 days post-MI/post-surgery waiting (I/C), 24 to 48 h post-TAVI (I/B), endocarditis immediate epicardial PM predictors (IIa/C), and sarcoidosis CRT-D when LVEF <50% (IIa/C)<br>• ACC/AHA/HRS 2018 grades post-TAVR persistent AVB I/B-NR and new LBBB pacing IIb/B-NR | • ESC 2021: I/C (AMI/surgery ≥5 days), III/B (resolved AMI), I/B (post-TAVI 24 to 48 h), III/C (prophylactic RBBB), IIa/C (LMNA ICD, sarcoidosis)<br>• ACC/AHA/HRS 2018: I/B-NR (AMI persistent; TAVR AVB), III Harm/B-NR (transient AMI), IIa/B-NR (sarcoidosis, LMNA) |
 
-([[sources/conduction-disorders-jaha-2025]], rating: high; [[sources/bradycardia-acc-aha-hrs-2018]], rating: very high)
+## Detailed Discussion
 
-- **The differential is age-dependent, which is the reason to take an age.** Under 50, conduction disorders are ~13% of all conduction disease and the ranking inverts: post-cardiac surgery 15.3%, congenital AV block 9.0%, cardioinhibitory reflex 5.0%, congenital heart disease 4.2%, post-ablation 3.4%, cardiomyopathy 3.0% — and ischaemic heart disease only **1.4%**. **The cause is unknown in about half.** ([[sources/conduction-disorders-jaha-2025]])
-- **Congenital complete AV block is an antibody disease.** Maternal anti-SSA/Ro antibodies cross the placenta by neonatal Fc receptor and inflame the fetal AV node, with peak onset at **18–24 weeks' gestation**. Mortality is **17.5%**; **93%** of affected newborns have complete block; **two-thirds require a pacemaker before adulthood** and 10% develop cardiomyopathy-related heart failure. Transplacental corticosteroid plus IV immunoglobulin reverses second-degree block in ~25% — the only reversible window in the disease. ([[sources/conduction-disorders-jaha-2025]])
+### Etiology and Age-Dependent Differential
+The differential diagnosis of AV block shifts sharply with age, making patient age central to the initial workup ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]], rating: high; [[sources/bradycardia-acc-aha-hrs-2018|ACC/AHA/HRS 2018]], rating: very high).
 
-### Classification by Site
+| Etiology | Typical Clinical Clue | Key Notes and Rates |
+| --- | --- | --- |
+| Degenerative | • Older age, hypertension, diabetes<br>• Progressive nodal or His-Purkinje fibrosis | • Most common cause overall<br>• Over 80% of pacemakers are implanted in patients >65 yr |
+| Ischemic | • Inferior MI: typically AV nodal and transient<br>• Anterior MI: typically infranodal | • Anterior MI reflects extensive myocardial injury with worse prognosis<br>• Accounts for only 1.4% of AVB in adults <50 yr |
+| Infectious | • Lyme carditis with tick exposure<br>• Perivalvular abscess, Chagas disease, rheumatic fever | • Advanced AVB in 80 to 90% of cardiac Lyme (usually transient)<br>• Chagas causes RBBB plus LAFB in >50% of cases |
+| Infiltrative or inflammatory | • Unexplained AVB under age 60 yr<br>• Concurrent LV dysfunction or ventricular arrhythmia | • ~30% of adults <60 yr with unexplained AVB have undiagnosed cardiac sarcoidosis<br>• Also includes amyloidosis and acute myocarditis |
+| Autoimmune | • Rheumatoid arthritis (RA) or SLE<br>• Systemic inflammatory history | • RA causes nodal infiltration and RBBB in ~35%<br>• SLE causes sinus or AV nodal dysfunction in up to 70% |
+| Iatrogenic | • Prior cardiac surgery, valve intervention, or ablation<br>• Drugs (beta-blockers, non-DHP CCBs, digoxin, antiarrhythmics, ticagrelor, lithium, donepezil) | • PPM in 1 to 3% after CABG, 5% after MVR, up to 12% after AVR<br>• Post-TAVI incidence ranges from 3.4 to 25.9% |
+| Neuromuscular | • Family history and skeletal myopathy<br>• Systemic conduction progression | Myotonic dystrophy type 1, Kearns-Sayre, Emery-Dreifuss, limb-girdle dystrophies |
+| Genetic | • Young onset, familial clustering, progressive course<br>• Early AF or cardiomyopathy | • SCN5A (76% of familial CCD), LMNA, KCNJ2, PRKAG2, GLA (Fabry)<br>• LMNA shifts device choice from pacemaker to ICD |
+| Congenital | • Maternal anti-SSA/Ro antibodies<br>• Congenitally corrected TGA (L-TGA) | • Peak anti-SSA/Ro onset at 18 to 24 wk gestation; 93% complete block, 17.5% mortality<br>• Two-thirds paced before adulthood; 10% develop CMP-related HF |
 
-| Site | Characteristics |
-|---|---|
-| AV nodal | Slower progression; faster and more reliable junctional escape (40–60 bpm); responds to atropine and catecholamines |
-| Intra-Hisian | Within the His bundle itself; often narrow-QRS escape; response to atropine variable |
-| Infra-Hisian | Rapid and unpredictable progression; slow or unreliable ventricular escape (<40 bpm); does **not** respond to atropine; may respond to catecholamines |
+- **Adults under 50 years:** Conduction disorders represent ~13% of all conduction disease, and the ranking inverts: post-cardiac surgery (15.3%), congenital AV block (9.0%), cardioinhibitory reflex (5.0%), congenital heart disease (4.2%), post-ablation (3.4%), cardiomyopathy (3.0%), and ischemic heart disease (only 1.4%); roughly half have no identifiable cause ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]). See [[concepts/Conduction-Disorders-in-Young-Adults]] for dedicated genetics and gene-specific device selection.
+- **Congenital complete AV block:** Maternal anti-SSA/Ro antibodies cross the placenta via the neonatal Fc receptor and inflame the fetal AV node (peak 18–24 weeks' gestation). Transplacental corticosteroid plus intravenous immunoglobulin reverses second-degree block in ~25% of cases, representing the only reversible window ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]).
 
-([[sources/bradycardia-acc-aha-hrs-2018]])
+### Classification by Site and ECG Severity
+Severity describes what the surface ECG shows today; anatomical site predicts progression and sudden asystole risk ([[sources/bradycardia-acc-aha-hrs-2018|ACC/AHA/HRS 2018]]; [[sources/ecg-bbb-aha-2009|AHA/ACCF/HRS 2009 ECG]], rating: high).
 
-- **Site is a physiological inference from the surface ECG, not a finding on it.** Mobitz II and a wide-QRS third-degree block point infranodal; Mobitz I with a narrow QRS points nodal. The surrogates mislead often enough that 2:1 block is explicitly unclassifiable without an electrophysiology study.
+| Anatomical Site | Progression and Escape Rhythm | Drug Response |
+| --- | --- | --- |
+| AV nodal | • Slower progression<br>• Faster, reliable junctional escape (40 to 60 bpm) | Responds to atropine and catecholamines |
+| Intra-Hisian | • Within the His bundle itself<br>• Often narrow-QRS escape | Variable response to atropine |
+| Infra-Hisian | • Rapid and unpredictable progression<br>• Slow, unreliable ventricular escape (<40 bpm) | • Does not respond to atropine<br>• May respond to catecholamines |
 
-### ECG Classification and Definitions
+| ECG Type | Definition | Site Correlation and Caveats |
+| --- | --- | --- |
+| First-degree (AV delay) | PR interval >200 ms with 1:1 conduction | Not true block; marked delay (PR >300 ms) can cause pacemaker-syndrome-like symptoms |
+| Second-degree Mobitz I (Wenckebach) | Gradual PR prolongation before a single non-conducted P wave | Usually AV nodal; rarely intra- or infra-Hisian |
+| Second-degree Mobitz II | Constant PR interval before a single non-conducted P wave | Usually infranodal; high risk of sudden complete block |
+| 2:1 AV block | Every second P wave is non-conducted | • Severity, not mechanism<br>• Cannot be classified as Mobitz I or II without further testing or EPS |
+| High-grade or advanced AV block | ≥2 consecutive non-conducted P waves at a physiological rate with some preserved AV conduction | Warrants urgent evaluation and usually permanent pacing |
+| Third-degree (complete) AV block | Absent AV conduction (paroxysmal or persistent) with junctional or ventricular escape | In atrial fibrillation, suspect when ventricular response is slow (<50 bpm) and regular |
+| Vagally mediated AV block | Any degree of block driven by heightened parasympathetic tone | Identified by concomitant sinus slowing (P-P prolongation); often nocturnal and benign |
 
-| Type | Definition |
-|---|---|
-| First-degree (AV delay) | PR interval >200 ms with 1:1 conduction; not true block |
-| Second-degree Mobitz I (Wenckebach) | Gradual PR prolongation → periodic single non-conducted P wave; usually AV nodal |
-| Second-degree Mobitz II | Constant PR before a periodic single non-conducted P wave; usually infranodal |
-| 2:1 AV block | Every other P wave not conducted; **cannot be classified** as Mobitz I or II |
-| High-grade/advanced AV block | ≥2 consecutive non-conducted P waves at a physiological rate, with some AV conduction preserved |
-| Third-degree (complete) AV block | No AV conduction whatsoever; paroxysmal or persistent; junctional or ventricular escape |
-| Vagally mediated AV block | Any type driven by heightened parasympathetic tone; identified by concomitant sinus slowing (P-P prolongation) |
+- **Surface surrogates mislead:** Mobitz II and wide-QRS escape favor infranodal disease, whereas narrow-QRS Mobitz I favors AV nodal disease, yet 2:1 AV block explicitly requires physiological inference or an electrophysiology study (EPS) to establish level ([[sources/bradycardia-acc-aha-hrs-2018|ACC/AHA/HRS 2018]]).
+- **ECG mimics:** Isorhythmic AV dissociation and blocked atrial bigeminy mimic AV block, and ventricular tachycardia produces AV dissociation without AV block; slow irregular AF is not complete AV block.
 
-([[sources/ecg-bbb-aha-2009]], rating: high; [[sources/bradycardia-acc-aha-hrs-2018]])
+### Clinical Presentation and Diagnostic Workup
+- **Symptoms:** Manifestations depend on fixed versus intermittent timing, ventricular rate, and etiology, including [[concepts/Syncope]], presyncope, dyspnea, heart failure, or confusion from cerebral hypoperfusion ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017 Syncope]], rating: very high). Vagally mediated nocturnal block is typically asymptomatic because sinus rate slows concurrently, whereas LBBB may present with dyssynchrony-mediated heart failure or underlying cardiomyopathy.
+- **Unexplained AV block under 60 years:** About 30% have cardiac sarcoidosis and ~50% remain idiopathic ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]). Perform Lyme serology when exposure exists, *Trypanosoma cruzi* serology in endemic or migrant populations, and CMR or FDG-PET for suspected sarcoidosis (ESC 2021 Class IIa, C). Offer genetic testing in progressive conduction disease under 50 years (ESC 2021 Class IIa, C), prioritizing [[entities/LMNA]] (changes pacemaker decision to ICD), alongside [[concepts/Cascade-Family-Screening]] for young probands.
+- **Monitoring and EPS:** [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]] (rating: very high) matches ambulatory monitoring to symptom frequency (24-h Holter daily, 24–72 h every 48–72 h, 7-day Holter/ELR/patch weekly, ELR/patch/handheld monthly, ILR if <1/month; ILR Class I, A) and mandates sleep apnea screening when severe nocturnal bradycardia occurs (CPAP reduces sleep-related bradycardia by 72–89%). In syncope with bifascicular block (EPS Class IIa, B), 4-year AVB progression rises with baseline HV interval (4% for HV <70 ms, 12% for 70–100 ms, 24% for >100 ms; PPV up to 80%, though ~50% with negative EPS still develop AVB on ILR).
 
-- **2:1 block is a severity, not a mechanism** — an EP study may be needed to establish the level, and therefore the indication.
-- **Complete AV block in AF** is suspected when the ventricular response is slow (<50 bpm) **and regular**; AF with a slow irregular response is not block.
-- **Isorhythmic dissociation and atrial bigeminy mimic AV block**; VT produces AV dissociation without block. Both errors change management, so the strip deserves scrutiny before the diagnosis is made.
+### Acute Management, Natural History, and Permanent Pacing
+- **Acute stabilization:** Correct reversible triggers first (I/C-EO). Use atropine for symptomatic AV nodal block (IIa/C-LD), beta-agonists for refractory nodal or atropine-unresponsive infranodal block (IIa/B-NR), and temporary pacing for medically refractory hemodynamically significant block (ACC/AHA/HRS 2018 I; ESC 2021 I/C) ([[sources/bradycardia-acc-aha-hrs-2018|ACC/AHA/HRS 2018]]; [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]). Atropine fails in infranodal block and after cardiac transplantation (no vagal innervation).
+- **Natural history:** Untreated Mobitz II and third-degree AV block progress to recurrent syncope, heart failure, and excess mortality (1970s–1980s cohort data); pacing improves survival. Inferior MI block is typically transient, whereas anterior MI block reflects large infarct size that dictates long-term outcome. A first pacemaker before age 50 confers a 3- to 4-fold higher risk of adverse outcomes within 5 years ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]).
+- **Permanent pacing and mode selection:** Pace irreversible Mobitz II, high-grade, or third-degree AV block regardless of symptoms; observe asymptomatic first-degree or Mobitz I AV block (full detail: [[concepts/Permanent-Pacing-Indications]]). Dual-chamber pacing reduces pacemaker syndrome and improves quality of life versus VVI. Because RV pacing >20% causes [[concepts/Pacing-Induced-Cardiomyopathy]] (12.3% incidence; HR 6.76, P=0.002), [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]] upgrades [[concepts/Cardiac-Resynchronization-Therapy]] over RV pacing in HFrEF (<40%) with high-degree AVB to Class I, A, while HBP lowers HF hospitalizations versus RVP when pacing >20% (HR 0.54, P=0.01) at the cost of higher mid-term lead revision (~7%, up to 11%, vs 2–3%) and 5-year generator replacement (9% vs 1%; infranodal success 76% vs 93% nodal). See [[concepts/Conduction-System-Pacing]] and [[concepts/His-Bundle-Pacing]] for device specifics.
 
-### Clinical Presentation
-- Determined by whether block is fixed or intermittent, the ventricular rate, and the aetiology. ([[sources/bradycardia-acc-aha-hrs-2018]], rating: very high)
-- **Vagally mediated nocturnal block may be asymptomatic**, because the sinus node slows simultaneously — which is also why it is benign.
-- **Symptomatic block** produces syncope, presyncope, dyspnoea and heart failure symptoms, or confusional states from cerebral hypoperfusion ([[sources/syncope-aha-acc-hrs-2017]], rating: very high).
-- **LBBB may present with heart failure** from dyssynchrony or from the underlying cardiomyopathy rather than from the block itself.
+### Paroxysmal AV Block (Absorbed Subtopic)
+Paroxysmal AV block (PAVB) is the sudden, unexpected onset of complete AV block with prolonged ventricular asystole in a patient who previously had 1:1 conduction or partial block, causing syncope or near-syncope despite an unremarkable resting ECG ([[sources/PAVB-HR-2009|El-Sherif & Jalife 2009]], rating: high). In an implantable loop recorder series of 22 patients evaluated for syncope, 17 had documented PAVB. Most patients require permanent pacing; rare early escape rhythms prevent symptoms, and sudden cardiac death is suspected though hard to quantify.
 
-### Diagnostic Workup for Unexplained AV Block
-- **Under 60, unexplained AV block is a diagnostic problem rather than a diagnosis.** About 30% have cardiac sarcoidosis, and roughly half have no identifiable cause at all. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Serology** for Lyme disease when there is an exposure history, and for *Trypanosoma cruzi* in endemic regions or migrant populations.
-- **CMR and FDG-PET for sarcoidosis** — particularly with AV block plus LV dysfunction, ventricular arrhythmia, or conduction disease that does not fit the patient's age.
-- **Genetic testing in progressive conduction disease under 50** is recommended by European guidelines and remains underused. The gene that changes management is ***LMNA***, because it moves the device decision from pacemaker to ICD.
-- **Family history and cascade ECG screening** belong in every young proband — conduction disease is frequently the first manifestation of a cardiomyopathy that has not yet remodelled.
-- **Electrophysiology study** when the level of block determines the device, chiefly in 2:1 block.
+| PAVB Subtype | Mechanism and Trigger | ECG and Clinical Clues | Primary Management |
+| --- | --- | --- | --- |
+| Intrinsic TD-PAVB (tachycardia-dependent) | • Diseased His-Purkinje system<br>• Postrepolarization refractoriness plus rate-dependent concealed conduction<br>• Trigger: atrial rate rise (spontaneous, isoproterenol, pacing) or rapid ventricular pacing ("fatigue") | • Linked to Mobitz II and Stokes-Adams attacks<br>• Minimal (≤6 ms) PR/conduction increment before block<br>• Often coexisting BBB; intra-Hisian site most common | • Permanent pacemaker (Class I)<br>• Consider conduction system pacing |
+| Intrinsic PD-PAVB (pause-dependent) | • Diseased His-Purkinje system<br>• Trigger: compensatory pause (APB/VPB), sinus slowing, or overdrive suppression<br>• Phase 4 depolarization and/or source-sink mismatch | • Abrupt complete block ushered by a long diastolic interval<br>• May coexist with TD-PAVB (biphasic excitability window) | • Permanent pacemaker (Class I)<br>• Avoid pause-provoking drugs |
+| Extrinsic (vagally mediated / functional) | • Heightened parasympathetic efferent tone on structurally normal SAN/AVN<br>• Trigger: rest, sleep, pain, emotion, or reflex provocation | • Concomitant sinus slowing (P-P prolongation) before or during block<br>• Resolves with exercise; atropine-responsive (≥25% HR rise) | • Conservative care and trigger avoidance<br>• DDD pacing (ESC 2021 I/A if >40 yr + documented cardioinhibition)<br>• CNA investigational (trials only) |
+| Idiopathic (adenosine-sensitive) | • Low baseline adenosine with heightened AVN adenosine sensitivity<br>• Structurally normal heart and baseline ECG | • Sudden complete block without P-P prolongation or BBB<br>• ATP/adenosine challenge induces 3rd-degree AVB ≥10 s | • Dual-chamber pacing (ESC 2021 IIb/B)<br>• Avoid assuming intrinsic His-Purkinje disease |
 
-### Acute Management
+- **Predominant site of intrinsic PAVB:** In a 42-case series, 10 patients underwent EPS: **7 had intra-Hisian block** and only **3 had infra-Hisian block**, even when surface BBB was present ([[sources/PAVB-HR-2009|El-Sherif & Jalife 2009]]). Overlooking the h1 deflection of a split His potential (H1–H2) mislabels intra-Hisian disease as AV nodal or infra-Hisian block.
+- **TD-PAVB two-step electrophysiology:** Normal His-Purkinje cells (resting potential −90 mV) show voltage-dependent phase 3 refractoriness ending with repolarization. Diseased cells exhibit **postrepolarization refractoriness**: depolarized resting potentials shrink inward currents (I_Na, I_Ca) so outward repolarizing currents (I_K1, I_Kr, I_Ks) dominate early diastole, yielding subthreshold responses even after full repolarization. Next, **rate-dependent concealed conduction** creates a self-perpetuating cascade of repetitive block (analogous to AF at 550/min producing slower ventricular rates than flutter at 300/min with 2:1 conduction). Ischemic canine models (anteroseptal artery ligation) confirm this mechanism, with ≤6 ms increment before block. Patients with chronic His-Purkinje lesions who show 2:1 block without PAVB lack repetitive concealed conduction or are shielded by AV nodal refractoriness.
+- **PD-PAVB mechanism and the phase 4 debate:** The classical Singer-Lazzara-Hoffman (1967) and Rosenbaum model attributed pause-triggered block to phase 4 depolarization shifting membrane potential less negative and inactivating Na⁺ channels; Lee, Wellens, and Josephson (2009) emphasized prompt recognition to prevent asystole and SCD. However, Jalife et al. (Circulation 1983) challenged this in isolated depressed Purkinje fibers (20 mM KCl) lacking phase 4 depolarization, demonstrating biphasic excitability (early recovery at intermediate diastolic intervals, then re-loss at long intervals). Distal phase 4 depolarization may actually *facilitate* conduction by moving potential toward threshold, whereas **source-sink mismatch** (frequency-dependent decline in proximal I_Ca reducing electrotonic input) can cause bradycardia-dependent block without phase 4 depolarization. Combined TD+PD PAVB reflects this biphasic window (block fast, 1:1 intermediate, block slow; 8 cases reported by Rosenbaum et al.).
+- **Terminology:** "Phase 3 block" and "phase 4 block" are mechanistic misnomers tying rate-dependent block to action potential phase; **TD-PAVB** and **PD-PAVB** are preferred ([[sources/PAVB-HR-2009|El-Sherif & Jalife 2009]]).
+- **Extrinsic vs idiopathic differentiation:** Extrinsic vagal PAVB accompanies P-P prolongation, arises during rest/sleep/reflex provocation, resolves on exercise, and accounts for ~5% of AVB pacemakers under age 50 ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]]). Idiopathic adenosine-sensitive PAVB features abrupt complete block without sinus slowing, normal ECG/structure, and ATP-induced third-degree AVB ≥10 s; in a multicenter RCT (n=80 older adults), dual-chamber pacing lowered 2-year syncope recurrence from 69% to 23% (ESC 2021 Class IIb, B) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]).
 
-| COR | LOE | Recommendation |
-|---|---|---|
-| I | C-EO | Evaluate and treat reversible causes (Lyme carditis, medications, AMI, electrolytes) |
-| IIa | C-LD | Atropine for symptomatic or haemodynamically significant AV **nodal** block |
-| IIa | B-NR | Beta-agonists (dopamine, epinephrine, isoproterenol) for refractory AV nodal block, or infranodal block unresponsive to atropine |
-| I | — | Temporary pacing for medically refractory, haemodynamically significant AV block |
+### Special Populations and Cardioneuroablation
+- **Post-TAVI/TAVR:** New LBBB occurs in 19–55% and new high-grade AVB in ~10% (overall pacing incidence 3.4–25.9%); up to half resolve pre-discharge, yet **29% of new LBBB patients experience their first high-grade episode after discharge** ([[sources/bradycardia-acc-aha-hrs-2018|ACC/AHA/HRS 2018]]; [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]). ESC 2021 recommends pacing for complete/high-grade AVB persisting 24–48 h (I/B) or new alternating BBB (I/C), early pacing for pre-existing RBBB with further conduction disturbance (IIa/B), ambulatory monitoring or EPS for new LBBB with QRS >150 ms or PR >240 ms (IIa/C), and no prophylactic pacing for isolated RBBB (III/C). See [[concepts/TAVI]].
+- **Acute MI, cardiac surgery, and infiltrative disease:** Observe ≥5 days post-MI (I/C) and post-surgery (I/C) for high-grade/complete AVB (shorten if absent/low escape); immediate epicardial pacing is reasonable in infective endocarditis surgery with persistence predictors (*S. aureus*, abscess, TV involvement, pre-op conduction disease, prior valve surgery; IIa/C). In cardiac sarcoidosis, 44% (143/325) in a Finnish registry presented with Mobitz II/third-degree AVB; ESC 2021 recommends a pacing-capable device even for transient block (IIa/C) and CRT-D if LVEF <50% (IIa/C).
+- **Cardioneuroablation (CNA) for extrinsic AVB:** CNA ablates epicardial ganglionated plexi—primarily the posteromedial left atrial GP (PMLGP, inferior paraseptal GP supplying the AVN) and right superior GP (RSGP, superior paraseptal GP supplying the SAN)—after two-step selection (CAFT with tilt asystole >3 s and 24-h ABPM; ILR if inconclusive) plus intravenous atropine challenge (0.04 mg/kg, max 2 mg; <25% HR rise or non-reversible PR prolongation excludes intrinsic-disease patients) ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]]). Across 14 observational studies (n=465, mean age 39.8 ± 4.0 yr), pooled syncope freedom was 91.9%; in the sole published open-label RCT (Piotrowski 2023, n=48, 13% AVB, index pause 17 ± 15 s), 2-year syncope freedom was 92% vs 46% with conservative care, and Aksu 2021 reported recurrent 2nd-/3rd-degree AVB in only 2 of 31 selected AVB patients over 19 ± 15 months (93.3% AVB-free). Bi-atrial/LA ablation outperformed RA-only (pooled 94.0%/92.7% vs ~82%; ROMAN 2 ECVS complete denervation 82% vs 37%, P=0.008; bi-atrial PMLGP restored 1:1 AV conduction in 12/15 persistent AVB). Despite promising signals, CNA remains **strictly investigational** for extrinsic AVB (especially without syncope), restricted to trials such as TELE-SPACER (NCT05774262), CardNMH3 (NCT04755101), and SAN.OK (NCT04149886).
 
-([[sources/bradycardia-acc-aha-hrs-2018]], rating: very high)
+## Other Subtopics & Evidences
 
-- **Atropine does not work on infranodal block** — a vagolytic cannot restore conduction below the node — and it does not work after cardiac transplantation, where there is no vagal innervation to withdraw.
+### Procedural Safety, Leadless Pacing, and Follow-Up
+- **Complications and MRI:** Overall CIED complication rate is 5–15% (30-day mortality 0.8–1.4%, lead reintervention 1.0–5.9%, hematoma 2.1–5.3%, pneumothorax 0.5–2.2%, infection <12 mo 0.7–1.7%, perforation 0.3–0.7%, tricuspid regurgitation 5–15%, pacemaker syndrome 1–20%); prohibit heparin bridging (ESC 2021 III/A) and delay implantation until afebrile ≥24 h (III/B) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]). MRI-conditional systems carry Class I, A approval for scanning, and non-MRI-conditional systems without abandoned/epicardial/damaged leads carry Class IIa, B. Remote monitoring reduces in-office checks (I/A) and supports 24-month intervals for stable single-/dual-chamber pacemakers (IIa/A).
+- **Leadless pacing:** Preferred when no upper-extremity venous access exists or pocket infection risk is high (ESC 2021 IIa/B). Real-world registry data (n=1,817) show 2.7% serious adverse events versus 6.5% early experience; accelerometer-based VDD leadless systems maintain AV synchrony 70–90% of the time ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]).
+- **CNA safety caveats:** Although RF time is shorter than AF ablation (median 11.5 vs 47.5 min, P<0.001), symptomatic sinus tachycardia affects 2–23% of early cohorts (up to 27% in Kulakowski 2023; 7% needing long-term beta-blocker/ivabradine), SAN artery occlusion has been reported with superior septal bi-atrial ablation, and 1–3 months of oral anticoagulation is advised after left- or bi-atrial CNA with 3–5 years of structured follow-up ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]]). Older patients (>60 yr) show blunted HR response, higher recurrence, and no QoL gain.
 
-### Natural History
-- **Untreated Mobitz II and third-degree AV block progress to recurrent syncope, heart failure and excess mortality**, and pacing improves survival — the evidence being 1970s–80s cohort studies that would not be repeated today. ([[sources/bradycardia-acc-aha-hrs-2018]], rating: very high)
-- **AV block in inferior MI is usually transient** (vagal and AV nodal ischaemia); **in anterior MI it marks extensive myocardial damage**, and long-term outcome is set by infarct size rather than by the block.
-- **A first pacemaker before age 50 carries a 3–4-fold increased risk of adverse outcomes within five years** — an argument for getting the aetiology right and for choosing the pacing strategy deliberately in the young. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+## Knowledge Gaps
+- **AV block in atrial fibrillation:** Whether pauses >3 s in AF represent symptomatic block or incidental variation rests on conflicting retrospective data, complicating pacing indications ([[sources/bradycardia-acc-aha-hrs-2018|ACC/AHA/HRS 2018]]).
+- **Post-TAVI monitoring and timing:** No randomized trials define optimal post-TAVI monitoring duration or pacing timing, and early pacing for new LBBB does not prevent the excess mortality tied to that LBBB ([[sources/bradycardia-acc-aha-hrs-2018|ACC/AHA/HRS 2018]]; [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]).
+- **LBBAP and preserved-EF pacing evidence:** ACC/AHA/HRS 2018 predates modern conduction system pacing trials, and ESC 2021 deferred formal COR/LOE grading for LBBAP pending randomized long-term outcome and lead-extraction data.
+- **2:1 block diagnostic blind spot:** Resolving block level requires invasive, operator-dependent EPS, leaving many patients managed by surface inference alone.
+- **Sarcoidosis, Lyme, and congenital thresholds:** Corticosteroid reversibility in sarcoidosis is unpredictable (mandating device backup), no baseline marker separates transient from permanent Lyme AVB, and congenital complete AVB pacing thresholds rely on consensus rather than RCTs ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]).
+- **Idiopathic young CCD:** Roughly half of adults <50 yr have no identifiable etiology, leaving universal genetic testing yield versus cost unresolved.
+- **PAVB mechanisms and SCD risk:** The relative contributions of phase 4 depolarization versus source-sink mismatch in clinical PD-PAVB remain debated, EPS localized the site in only 10 of 42 cases, and any causal link between PAVB and sudden cardiac death remains unproven ([[sources/PAVB-HR-2009|El-Sherif & Jalife 2009]]).
+- **CNA sham trials and long-term autonomic safety:** No sham-controlled CNA trial has reported (CardNMH3, SAN.OK, TELE-SPACER ongoing), mapping/ECVS endpoints are unstandardized, atropine testing lacks definitive predictive validation, and persistent HRV reduction (≥2 yr) theoretically mimics cardiovascular autonomic neuropathy ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]]).
 
-### Permanent Pacing — the Short Version
+## Related Topics & Sources
 
-| Situation | Action |
-|---|---|
-| Mobitz II, high-grade or third-degree AV block not from a reversible cause | **Pace, regardless of symptoms** |
-| Symptomatic block at nodal level, or essential GDMT with no alternative | Pace |
-| Asymptomatic first-degree or Mobitz I | Observe |
+### Related Topics
+- [[concepts/Sinus-Node-Dysfunction]]: shared degenerative fibrotic substrate; frequently coexists with AV block
+- [[concepts/Permanent-Pacing-Indications]]: full graded indications including TAVI, AMI, and neuromuscular disease
+- [[concepts/Conduction-Disorders-in-Young-Adults]]: genetics, sarcoidosis, congenital block, and pacing under age 50
+- [[concepts/Conduction-System-Pacing]]: His bundle and left bundle branch area pacing strategies
+- [[concepts/His-Bundle-Pacing]]: most common site of PAVB and key physiologic pacing target
+- [[concepts/Cardiac-Resynchronization-Therapy]]: CRT over RV pacing in HFrEF and high pacing burden
+- [[concepts/Pacing-Induced-Cardiomyopathy]]: risk from chronic RV pacing >20 to 40%
+- [[concepts/ECG-Conduction-Disturbances]]: surface definitions and bundle branch block criteria
+- [[concepts/Fascicular-Blocks]]: frequently coexist with intrinsic PAVB and diseased His-Purkinje substrate
+- [[concepts/Syncope]]: diagnostic pathway, reflex syncope, and unexplained falls
+- [[concepts/Vasovagal-Syncope]]: cardioinhibitory reflex overlap and CNA evidence
+- [[concepts/TAVI]]: post-procedural LBBB and high-grade AV block surveillance
+- [[concepts/Cascade-Family-Screening]]: family ECG and genetic screening in young probands
+- [[entities/ATTR-Amyloidosis]]: infiltrative cardiomyopathy causing progressive AV block
+- [[entities/LMNA]]: laminopathy conduction disease favoring ICD over pacemaker
+- [[entities/Atrial-Fibrillation]]: diagnosing complete AV block in AF and pace-and-ablate strategies
 
-Full detail: [[concepts/Permanent-Pacing-Indications]].
-
-- **Where pacing is required, the mode matters as much as the decision.** Dual-chamber pacing is preferred to VVI; where ventricular pacing will exceed 40% in a patient with LVEF 36–50%, conduction system pacing or CRT is preferred to right ventricular pacing, because RV pacing at that burden produces pacing-induced cardiomyopathy. ([[sources/bradycardia-acc-aha-hrs-2018]])
-
-### Special Populations
-- **TAVR:** new LBBB in 19–55%, new high-grade AV block in ~10%, and up to half of these resolve before discharge — but **29% of patients with new LBBB have their first high-grade episode after discharge**, which is the surveillance problem. ([[sources/bradycardia-acc-aha-hrs-2018]])
-- **Acute MI:** a waiting period precedes any permanent device decision, because inferior-territory block usually resolves; pacing is reserved for block that persists or is infranodal.
-- Both have their own graded recommendations in [[concepts/Permanent-Pacing-Indications]].
-
-### Paroxysmal AV Block
-- **PAVB is the sudden onset of complete AV block with prolonged ventricular asystole**, distinct from gradual block, and a specific high-risk subset — the mechanism of syncope in a patient whose resting ECG looks unremarkable. ([[sources/PAVB-HR-2009]], rating: high)
-- Two forms: **TD-PAVB** (tachycardia-dependent, from repetitive concealed conduction in diseased His-Purkinje tissue at faster atrial rates) and **PD-PAVB** (pause-dependent, from source-sink mismatch or phase 4 depolarisation after a long diastolic interval).
-- **The His bundle is the commonest site** (7 of 10 cases at EPS in one series), even when bundle branch block dominates the surface ECG, and intra-Hisian disease is frequently mislabelled as nodal or infra-Hisian unless split His potentials are carefully dissected.
-- The terms "phase 3" and "phase 4 block" are mechanistic misnomers; TD-PAVB and PD-PAVB are preferred. Full mechanism: [[concepts/Paroxysmal-AV-Block]].
-
-## Contradictions / Open Questions
-- **AV block in AF cannot be diagnosed with confidence.** Whether pauses >3 s in AF are symptomatic or incidental rests on conflicting retrospective data, and the decision to pace may turn on a correlation that no monitor established. ([[sources/bradycardia-acc-aha-hrs-2018]], rating: very high)
-- **TAVR has no evidence-based timing.** The optimal duration and method of monitoring after TAVR are unstandardised, there are no randomised trials of PPM timing, and early pacing for new LBBB is not protective against the mortality associated with that LBBB.
-- **The guideline predates the pacing trials that answer its own question.** Physiologic pacing versus RV pacing in LVEF >50% was not addressed by the 2018 document, and the conduction system pacing literature has since moved further than it.
-- **2:1 block is the classification's blind spot**, and the test that resolves it is invasive, operator-dependent and not always available. A substantial group is managed on inference.
-- **Sarcoid-related block may reverse on corticosteroids, yet pacing is still recommended because reversibility is unpredictable** — which leaves no way to identify the patients who could safely avoid a device.
-- **Lyme AV block is usually transient but occasionally needs pacing**, and no clinical or ECG feature reliably separates the two at presentation.
-- **Two-thirds of congenital complete AV block are paced before adulthood with no randomised evidence behind it**, and the thresholds (rate, symptoms, LV dysfunction) are consensus rather than trial-derived.
-- **Half of young adults with conduction disease have no identifiable cause**, which is simultaneously an argument for universal genetic testing and a reason it will usually be negative — and the yield-versus-cost question has not been settled.
-- **PD-PAVB mechanism remains unresolved:** the relative contributions of phase 4 depolarisation and source-sink mismatch are disputed, and isolated Purkinje fibre data may not translate to the intact conduction system. ([[sources/PAVB-HR-2009]], rating: high)
-
-## Connections
-- Related to [[concepts/Sinus-Node-Dysfunction]] — the same fibrotic substrate; the two frequently coexist
-- Related to [[concepts/Paroxysmal-AV-Block]] — the high-risk paroxysmal subtype and its mechanism
-- Related to [[concepts/Permanent-Pacing-Indications]] — the full graded indications, including TAVR and AMI
-- Related to [[concepts/Conduction-System-Pacing]] — His bundle and left bundle branch pacing for AV block
-- Related to [[concepts/Cardiac-Resynchronization-Therapy]] — the CRT option when pacing burden is high
-- Related to [[concepts/ECG-Conduction-Disturbances]] — ECG definitions and bundle branch block criteria
-- Related to [[concepts/Cascade-Family-Screening]] — family ECG screening in young probands
-- Related to [[entities/ATTR-Amyloidosis]] — AV block as a manifestation of infiltrative cardiomyopathy
-- Related to [[entities/LMNA]] — laminopathy conduction disease, where the device is an ICD
-- Related to [[entities/Atrial-Fibrillation]] — diagnosing block in AF, and pacing for AF with symptomatic bradycardia
-
-## Sources
+### Sources
 - [[sources/bradycardia-acc-aha-hrs-2018]]
+- [[sources/Cardiac-Pacing-Cardiac-EHJ-2021]]
+- [[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024]]
 - [[sources/conduction-disorders-jaha-2025]]
 - [[sources/PAVB-HR-2009]]
 - [[sources/syncope-aha-acc-hrs-2017]]

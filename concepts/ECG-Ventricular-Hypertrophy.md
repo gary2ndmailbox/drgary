@@ -2,157 +2,109 @@
 dg-publish: true
 title: "ECG Ventricular Hypertrophy"
 tags: [electrocardiography, left-ventricular-hypertrophy, cardiac-chamber-hypertrophy, ECG-standardization, atrial-abnormality]
-last_updated: 2026-05-16
+last_updated: 2026-12-26
+aliases: ["ECG LVH", "ECG RVH", "Sokolow-Lyon", "Cornell Criteria", "Romhilt-Estes", "Left Atrial Abnormality"]
+summary: "AHA/ACCF/HRS 2009 voltage, point-score, and morphology criteria for left ventricular, right ventricular, biventricular, and atrial ECG abnormalities, including confounders and performance trade-offs."
 ---
 
 # ECG Ventricular Hypertrophy
 
-## Definition
-ECG ventricular hypertrophy criteria are voltage- and morphology-based rules for identifying increased ventricular muscle mass from the surface 12-lead ECG. LVH criteria have consistently low sensitivity (<50%) but high specificity (85–90%); no single criterion is superior to the others, and different criteria identify different patient subgroups. RVH criteria perform similarly, with the best accuracy in congenital heart disease and the worst in COPD. Atrial P-wave abnormalities are a complementary ECG domain reflecting atrial enlargement, conduction delay, and elevated atrial pressure.
+## Introduction
 
-## Key Concepts
+ECG ventricular hypertrophy criteria apply QRS voltage, duration, and repolarization rules to infer increased ventricular muscle mass from the 12-lead ECG ([[sources/ecg-chambers-aha-2009|AHA/ACCF/HRS 2009 Chambers]]). Across populations, LVH voltage criteria yield low sensitivity (<50%) but high specificity (85–90%), while RVH accuracy depends heavily on underlying cardiopulmonary disease. Atrial P-wave abnormalities provide complementary diagnostic context for elevated atrial pressure, enlargement, and conduction delay.
 
-### Left Ventricular Hypertrophy — General Performance
-- Sensitivity of all QRS voltage criteria: generally **<50%** (often 25–35%); specificity: **85–90%**
-- No single criterion is superior; criteria identify partially overlapping subgroups — in mild-moderate hypertension, only 11.2% of patients met both Sokolow-Lyon AND Cornell criteria
-- Multiple validated criteria should be applied; automated ECG reports must specify which criteria were examined and which were abnormal
-- Criteria apply reliably to adults **>35 years**; accuracy low in 16–35 year-olds and athletes
-- ([[sources/ecg-chambers-aha-2009]], rating: high)
+## Guideline Recommendations Summary
 
-### LVH — Major Voltage Criteria
-**Limb lead criteria:**
-- Lewis: (R I − S I) + (S III − R III) ≥16 mm
-- Gubner: R I + S III ≥25 mm; R I ≥15 mm
-- R aVL ≥11 mm (Sokolow); R aVF ≥20 mm
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| **LVH criterion selection** | • Apply multiple validated LVH criteria rather than a single threshold ([[sources/ecg-chambers-aha-2009\|AHA/ACCF/HRS 2009 Chambers]])<br>• Automated ECG reports must name which criteria were tested and which were abnormal | • No single criterion outperforms others; criteria capture different subgroups<br>• In mild-moderate hypertension, only 11.2% met both Sokolow-Lyon and Cornell criteria | AHA/ACCF/HRS standardization (no formal COR/LOE) |
+| **LVH secondary ST-T terminology** | • Use "secondary ST-T abnormality" as the preferred descriptor<br>• Use ST-T changes as major supporting evidence, not sole LVH criteria ([[sources/ecg-chambers-aha-2009\|AHA/ACCF/HRS 2009 Chambers]]) | • Deprecates "strain," "systolic overload," and "diastolic overload"<br>• Clinical practice and older literature still widely use "strain" | AHA/ACCF/HRS standardization (no formal COR/LOE) |
+| **LVH with conduction blocks** | • Approach LVH diagnosis in pure LBBB with great caution ([[sources/ecg-chambers-aha-2009\|AHA/ACCF/HRS 2009 Chambers]])<br>• Use S-wave-based precordial criteria in LAFB and dedicated criteria in RBBB | • Standard limb-lead R-wave criteria fail in LAFB<br>• Autopsy LVH prevalence (>90%) in LBBB distorts specificity estimates | AHA/ACCF/HRS standardization (no formal COR/LOE) |
+| **RVH diagnosis** | • Require right axis deviation plus prominent right precordial anterior forces in nearly all cases<br>• Suggest RVH in COPD only if R V1 is relatively increased ([[sources/ecg-chambers-aha-2009\|AHA/ACCF/HRS 2009 Chambers]]) | • Accuracy highest in congenital heart disease<br>• Intermediate in acquired disease / primary PAH; lowest in COPD | AHA/ACCF/HRS standardization (no formal COR/LOE) |
+| **Atrial terminology** | • Use "left atrial abnormality" and "right atrial abnormality" rather than enlargement, overload, strain, or hypertrophy<br>• Prefer "intraatrial conduction delay" over "interatrial" ([[sources/ecg-chambers-aha-2009\|AHA/ACCF/HRS 2009 Chambers]]) | • Contemporary ESC/HFA 2025 AtCM framework operationalizes these P-wave metrics as partial/advanced interatrial block scores<br>• Combined atrial criterion accuracy remains poorly established | AHA/ACCF/HRS standardization (no formal COR/LOE) |
+| **Electrode placement fidelity** | Standardize precordial placement tightly when tracking voltage criteria ([[sources/ecg-technology-aha-2007\|AHA/ACCF/HRS 2007 Tech]]) | • V1/V2 placement too high (2nd–3rd ICS) drops amplitude ~0.1 mV per interspace<br>• V5/V6 placed low (6th ICS) and shifts of ≥2 cm alter automated LVH statements in up to 6% of ECGs | AHA/ACCF/HRS standardization (no formal COR/LOE) |
 
-**Precordial criteria:**
-- **Sokolow-Lyon (1949, most widely used):** S V1 + R V5 (or R V6) ≥35 mm
-- S V2 + R V5,6 ≥45 mm (Romhilt); S V1,2 + R V5,6 ≥35 mm (Murphy)
+## Detailed Discussion
 
-**Combined criteria:**
-- **Cornell voltage (1985, gender-adjusted):** S V3 + R aVL ≥28 mm (men) / ≥20 mm (women)
-- **Cornell voltage-duration product:** (S V3 + R aVL) × QRS duration ≥2,436 mm·ms (Molloy)
-- Total 12-lead voltage × QRS duration ≥1,742 mm·ms
+### Left Ventricular Hypertrophy Voltage & Point-Score Criteria
 
-**Point score system:**
-- **Romhilt-Estes score (1968):** Combines QRS voltage, axis, duration, R-peak time, P-wave morphology, and ST-T changes; threshold for LVH = 5 points
+All LVH QRS voltage criteria generally exhibit **<50% sensitivity** (often 25–35%) and **85–90% specificity**, applying reliably to adults **>35 years** with reduced accuracy in ages 16–35 and athletes ([[sources/ecg-chambers-aha-2009|AHA/ACCF/HRS 2009 Chambers]]). Because individual rules detect partially distinct cohorts, applying multiple criteria is recommended:
 
-**Criteria in the presence of conduction disorders:**
-- Left anterior fascicular block: S V1,2 + R V6 + S V6 ≥25 mm; S V1 + R V5 + S V5 ≥25 mm; S III + max R/S any lead ≥30 mm (men) / ≥28 mm (women)
-- RBBB: S V1 >2 mm; R V5,6 >15 mm; R I ≥11 mm; S III + max R/S precordial >40 mm (with LAD); sensitivity 46–68%, specificity 57–71%
+| Category | Criterion | Formula / Threshold | Performance & Notes |
+|---|---|---|---|
+| **Limb lead** | Lewis | (R I − S I) + (S III − R III) ≥16 mm | Unreliable in LAFB |
+| **Limb lead** | Gubner | R I + S III ≥25 mm; R I ≥15 mm | Unreliable in LAFB |
+| **Limb lead** | Sokolow / aVF | R aVL ≥11 mm; R aVF ≥20 mm | Unreliable in LAFB |
+| **Precordial** | **Sokolow-Lyon (1949)** | S V1 + R V5 (or R V6) ≥35 mm | • Most widely used<br>• Lower positivity in obesity; higher sensitivity in Black adults |
+| **Precordial** | Romhilt / Murphy | S V2 + R V5,6 ≥45 mm (Romhilt); S V1,2 + R V5,6 ≥35 mm (Murphy) | Sensitive to V1/V2 and V5/V6 placement |
+| **Combined** | **Cornell voltage (1985)** | S V3 + R aVL ≥28 mm (men) / ≥20 mm (women) | Gender-adjusted; lower sensitivity and higher specificity in Black adults |
+| **Combined** | **Cornell voltage-duration product** | (S V3 + R aVL) × QRS duration ≥2,436 mm·ms (Molloy) | More often positive in obese patients than Sokolow-Lyon |
+| **Combined** | 12-lead voltage-duration | Total 12-lead voltage × QRS duration ≥1,742 mm·ms | Integrates global voltage and conduction time |
+| **Point score** | **Romhilt-Estes (1968)** | Composite: QRS voltage, axis, duration, R-peak time, P-wave morphology, ST-T changes; ≥5 points = LVH | Incorporates non-voltage supporting findings |
+| **LAFB-adapted** | S-wave-based criteria | • S V1,2 + R V6 + S V6 ≥25 mm; S V1 + R V5 + S V5 ≥25 mm<br>• S III + max R/S any lead ≥30 mm (men) / ≥28 mm (women) | Preferred over limb-lead R-wave criteria in LAFB |
+| **RBBB-adapted** | RBBB LVH criteria | • S V1 >2 mm; R V5,6 >15 mm; R I ≥11 mm<br>• S III + max R/S precordial >40 mm (with LAD) | Sensitivity 46–68%, specificity 57–71% |
 
-([[sources/ecg-chambers-aha-2009]], rating: high)
+### Confounding Factors, Conduction & Secondary ST-T Abnormalities
 
-### LVH — Confounding Factors
-- **Age:** QRS voltages decline with age; criteria for 16–35-year-olds are poorly established; standard thresholds unreliable in young adults
-- **Sex:** Women have slightly lower upper QRS voltage limits; S V3 shows the largest sex difference; gender adjustment required for Cornell voltage
-- **Race:** African-Americans have higher upper normal QRS voltages → Sokolow-Lyon has higher sensitivity/lower specificity; Cornell shows lower sensitivity/higher specificity vs Euro-Americans; Hispanic-Americans have lower limits
-- **Obesity:** Adipose tissue and increased heart-to-electrode distance reduce QRS voltage; **Sokolow-Lyon less often positive** in obese patients; **Cornell voltage-duration product more often positive** in obese patients; divergent behavior means obesity adjustments are criterion-specific
-- ([[sources/ecg-chambers-aha-2009]], rating: high)
+Published LVH thresholds are modulated by biological and technical variables ([[sources/ecg-chambers-aha-2009|AHA/ACCF/HRS 2009 Chambers]]):
 
-### LVH — QRS Duration and Conduction
-- QRS duration increases with LVH due to increased LV wall thickness and intramural fibrosis
-- In widened QRS LVH pattern: loss of septal Q wave; slurred R-wave upstroke; may be classified as **incomplete LBBB** (most commonly seen only in LVH)
-- Progression from pure LVH voltage pattern → incomplete LBBB may be observed over time
+- **Age:** QRS voltages decline with aging; standards for 16–35-year-olds are poorly established and unreliable.
+- **Sex:** Women exhibit lower upper normal QRS limits (largest gap in S V3), necessitating sex-adjusted Cornell thresholds.
+- **Race:** Black adults have higher upper normal voltages (Sokolow-Lyon: higher sensitivity, lower specificity; Cornell: lower sensitivity, higher specificity vs White adults); Hispanic adults show lower limits.
+- **Obesity:** Increased adipose tissue and heart-to-electrode distance attenuate surface voltage unevenly: Sokolow-Lyon is **less often positive**, whereas Cornell voltage-duration product is **more often positive**.
 
-### LVH — Secondary ST-T Abnormality
-- **Preferred AHA terminology:** "secondary ST-T abnormality" — the term "strain" is **discouraged** (as is "systolic overload" and "diastolic overload")
-- Pattern: J-point depression; upwardly convex downsloping ST segment depression; asymmetric T-wave inversion in lateral leads (I, aVL, V5–V6)
-- Mechanism: reversed APD gradient in hypertrophied LV (endocardial/epicardial reversal; intramural fibrosis); repolarization spreads from epicardium to endocardium rather than the normal direction
-- Clinical significance: ST-T abnormalities in LVH are associated with **larger LV mass** and **higher CV morbidity and mortality** than voltage criteria alone (Framingham, LIFE data)
-- ST-T abnormalities should be used as major supporting evidence for LVH, not as sole criteria
-- Whether ST-T abnormalities should modify QRS voltage thresholds or permit LVH diagnosis in the absence of voltage criteria is an unresolved question
-- ([[sources/ecg-chambers-aha-2009]], rating: high)
+Increased LV wall thickness and intramural fibrosis prolong **QRS duration**, causing septal Q-wave loss and slurred R-wave upstroke that can progress to **incomplete LBBB**. **Secondary ST-T abnormalities** (preferred over "strain") feature J-point depression, upwardly convex downsloping ST depression, and asymmetric T-wave inversion in I, aVL, and V5–V6 due to reversed epicardial-to-endocardial repolarization. In Framingham and LIFE cohorts, LVH with ST-T abnormalities carried **larger LV mass** and **higher CV morbidity and mortality** than voltage alone. Supporting (non-diagnostic alone) findings include **left atrial P-wave abnormality** (often the earliest sign of hypertensive heart disease), **left axis deviation**, and **mild QT prolongation**.
 
-### LVH — Supporting Criteria (Not Diagnostic Alone)
-- **Left atrial P-wave abnormality:** frequently present in hypertension; may be the earliest ECG sign of hypertensive heart disease; supporting criterion only
-- **Left axis deviation:** may reflect hypertrophy, fascicular block, or age-related leftward axis shift; supporting criterion only
-- **QT prolongation:** slight QT prolongation in LVH (secondary to QRS prolongation and altered ion channels); consistent with but not diagnostic of LVH
+**Conduction disorder nuances:**
+- **LBBB:** Consider LVH only cautiously when QRS duration >~155 ms plus left atrial P-wave abnormality and precordial voltage criteria are present; otherwise avoid calling LVH in pure LBBB.
+- **LAFB:** Avoid limb-lead R-wave criteria (R I, R aVL); rely on left precordial S-wave-based rules.
+- **RBBB:** Diminished right precordial S waves lower standard sensitivity; left atrial abnormality, LAD, and RBBB-specific rules (table above) add value.
 
-### LVH in Conduction Disorders
-**LBBB:**
-- Studies conflicting; LVH diagnosis in pure LBBB should be approached with great caution
-- High prevalence of anatomic LVH in LBBB patients (may be 90%+ at autopsy) distorts specificity estimates
-- If criteria met: QRS duration >~155 ms + left atrial P-wave abnormality + precordial voltage criteria → reasonable to diagnose LVH despite low sensitivity
-- Otherwise, avoid LVH diagnosis in LBBB
+### Right Ventricular & Biventricular Hypertrophy
 
-**Left anterior fascicular block:**
-- Standard limb lead R-wave criteria (R I, R aVL) are unreliable; S-wave–based criteria in left precordial leads are preferred
+ECG RVH diagnostic accuracy is **highest in congenital heart disease**, **intermediate in acquired disease / primary PAH**, and **lowest in COPD / chronic lung disease** ([[sources/ecg-chambers-aha-2009|AHA/ACCF/HRS 2009 Chambers]]). Nearly all cases require **right axis deviation plus prominent right precordial anterior forces**.
 
-**RBBB:**
-- Reduces S-wave amplitude in right precordial leads → reduces standard criteria sensitivity
-- Left atrial abnormality and left axis deviation have enhanced value; RBBB-specific criteria exist (see above table)
+| RVH Criterion / Pattern | Diagnostic Elements | Clinical Context |
+|---|---|---|
+| **Primary Table 2 criteria** | • R V1 ≥6 mm; R:S ratio V1 >1.0; R aVR ≥4 mm<br>• Deep S V5 ≥10 mm; deep S V6 ≥3 mm; R V1 + S V5,6 ≥10.5 mm<br>• R-wave peak time V1 >0.035 s (QRS <120 ms); QR complex in V1 | Supporting: RSR' in V1 (<120 ms); S > R in I, II, III; S I + Q III; negative T waves in V1–V3 |
+| **Volume overload pattern** | Incomplete RBBB-like morphology, right axis deviation, secondary ST-T changes | Seen with RV volume loading (e.g., ASD) |
+| **Pressure overload pattern** | Tall R waves (Rs, R, or Qr) in right precordial leads, right axis deviation, secondary ST-T changes | Seen with PAH or RV outflow obstruction |
+| **COPD mimic (not true RVH)** | Low limb-lead voltage, rightward/superior/indeterminate QRS axis, P-wave axis >60°, persistent precordial S waves, low R V6 | Suggest RVH only if R V1 is relatively increased |
+| **Biventricular hypertrophy** | • LVH criteria plus prominent S V5/V6, right axis deviation, tall biphasic R/S complexes in multiple leads, and RAA<br>• In CHD with RVH: combined tall R + deep S in V2–V4 >60 mm (6.0 mV) | Very low sensitivity due to opposing LV and RV vector cancellation |
 
-### Right Ventricular Hypertrophy
+## Other Subtopics & Evidences
 
-#### ECG Performance by Disease
-- **Congenital heart disease:** Highest accuracy
-- **Acquired disease / primary PAH:** Intermediate accuracy
-- **COPD / chronic lung disease:** Lowest accuracy
-- Diagnosis requires **right axis deviation + prominent anterior forces in right precordial leads** in nearly all cases
+### Atrial P-Wave Abnormalities (AHA 2009 Terminology)
 
-#### Key Criteria (Table 2)
-- R V1 ≥6 mm; R:S ratio V1 >1.0
-- Deep S V5 ≥10 mm; deep S V6 ≥3 mm
-- R aVR ≥4 mm; R V1 + S V5,6 ≥10.5 mm
-- R-wave peak time V1 >0.035 s (QRS <120 ms); QR complex in V1
-- Supporting: RSR' V1 (<120 ms); S>R in I, II, III; S I + Q III; negative T-wave V1–V3
+AHA/ACCF/HRS 2009 recommends **"left atrial abnormality" (LAA)** and **"right atrial abnormality" (RAA)** rather than enlargement, overload, strain, or hypertrophy, and **"intraatrial conduction delay"** rather than "interatrial" because Bachmann's bundle delay versus left atrial myocardial delay often cannot be distinguished ([[sources/ecg-chambers-aha-2009|AHA/ACCF/HRS 2009 Chambers]]).
 
-**RVH ECG patterns:**
-- Volume overload: incomplete RBBB-like; with right axis deviation + secondary ST-T changes
-- Pressure overload: tall R waves (Rs, R, or Qr) in right precordial leads; right axis deviation + secondary ST-T changes
+| Abnormality | Key P-Wave Criteria | Clinical & Guideline Context |
+|---|---|---|
+| **Left atrial abnormality (LAA)** | • **PTF-V1** (terminal negative amplitude × duration in V1) >40 mm·ms<br>• **P-wave duration ≥120 ms** with notching ≥40 ms (equivalent to PTF-V1)<br>• Terminal P-wave axis −30° to −90° | • Purely negative P in V1 is suggestive but insufficient alone<br>• P ≥120 ms reflects Bachmann's bundle delay<br>• Maps to ESC/HFA 2025 AtCM scores: PTF-V1 >40 = 1 pt; partial IAB = 1 pt; advanced IAB (+ biphasic inferior) = 2 pts |
+| **Right atrial abnormality (RAA)** | • **Tall, peaked P wave >2.5 mm in lead II**<br>• Prominent initial V1/V2 positivity ≥1.5 mm (0.15 mV)<br>• Supporting: rightward P axis + peaked form without high amplitude | • Total P duration usually **normal** (contrasts with LAA)<br>• Exception: surgically repaired single-ventricle CHD, where P prolongation predicts atrial tachyarrhythmias |
 
-**COPD ECG pattern (not true RVH):** low voltage limb leads; rightward/superior/indeterminate QRS axis; P-wave axis >60°; persistent S waves in all precordial leads; low R V6 — RVH should only be suggested in this context if R V1 is relatively increased
+See [[concepts/Inter-Atrial-Block|Inter-Atrial Block]] and [[concepts/Atrial-Cardiomyopathy|Atrial Cardiomyopathy]] for the contemporary AtCM framework built upon these criteria.
 
-([[sources/ecg-chambers-aha-2009]], rating: high)
+## Knowledge Gaps
 
-### Biventricular Hypertrophy
-- Very low ECG sensitivity due to QRS vector cancellation between LV and RV
-- Suspected when LVH criteria are met AND: prominent S V5/V6 + right axis deviation + tall biphasic R/S complexes in multiple leads + signs of right atrial abnormality
-- In CHD with RVH: combined tall R + deep S in V2–V4 with combined amplitude >60 mm (6.0 mV) suggests LVH coexisting with RVH
-- ([[sources/ecg-chambers-aha-2009]], rating: high)
+- **Sensitivity-specificity ceiling:** No ingested LVH criterion simultaneously exceeds 50% sensitivity and 90% specificity, leaving diagnostic performance strongly dependent on pretest probability ([[sources/ecg-chambers-aha-2009|AHA/ACCF/HRS 2009 Chambers]]).
+- **Post-2009 deep-S-wave criteria not yet ingested:** Newer voltage algorithms (such as Peguero-Lo Presti) are not covered in the wiki's current source set.
+- **Unresolved voltage-threshold integration for ST-T shifts:** Whether secondary ST-T abnormalities should modify QRS voltage cutoffs or permit LVH diagnosis without voltage positivity remains unresolved ([[sources/ecg-chambers-aha-2009|AHA/ACCF/HRS 2009 Chambers]]).
+- **LVH in LBBB & imaging primacy:** Conflicting evidence and high autopsy LVH prevalence confound specificity in LBBB; echocardiography remains the preferred diagnostic standard, confining ECG criteria largely to screening and epidemiology.
+- **Electrode reproducibility gap:** Real-world lead misplacement (2 cm shifts altering automated LVH outputs in up to 6% of ECGs) is not reflected in published diagnostic accuracy cohorts ([[sources/ecg-technology-aha-2007|AHA/ACCF/HRS 2007 Tech]]).
+- **Persistent "strain" wording & atrial localization:** "Strain" persists clinically despite AHA 2009 deprecation, and surface P waves cannot reliably separate Bachmann's bundle delay from primary posterior/lateral left atrial conduction disease.
 
-### Atrial P-Wave Abnormalities — AHA 2009 Terminology
-- Preferred terms: **"left atrial abnormality" and "right atrial abnormality"** — NOT enlargement, overload, strain, or hypertrophy
-- "Intraatrial conduction delay" preferred over "interatrial" — delay typically involves Bachmann's bundle (a specialized pathway) and possibly left atrial myocardium; the anatomic distinction is often not determinable
-- Multiple criteria should be applied; accuracy of combined atrial abnormality criteria is poorly established
+## Related Topics & Sources
 
-#### Left Atrial Abnormality Criteria
-- **PTF-V1 (P terminal force in V1):** product of amplitude × duration of terminal negative (left atrial) component in V1 — most frequently used criterion; PTF-V1 >40 mm·ms indicates abnormality
-- **P-wave duration ≥120 ms** with notching ≥40 ms — equivalent value to PTF-V1
-- Terminal P-wave axis −30 to −90°
-- Purely negative P wave in V1: suggestive but insufficient alone
-- P-wave widening ≥120 ms present in large majority of electrocardiographic LAA; reflects Bachmann's bundle delay
-- ([[sources/ecg-chambers-aha-2009]], rating: high)
+### Related Topics
+- [[concepts/ST-T-Changes]]
+- [[concepts/Inter-Atrial-Block]]
+- [[concepts/Atrial-Cardiomyopathy]]
+- [[concepts/ECG-Lead-Standards]]
+- [[concepts/Cardiac-Repolarization]]
+- [[concepts/Pulmonary-Hypertension]]
+- [[entities/HCM]]
 
-#### Right Atrial Abnormality Criteria
-- **Tall P wave >2.5 mm in lead II:** peaked/pointed (summation of enhanced right + simultaneous left atrial components)
-- **Prominent initial positivity in V1 or V2 ≥1.5 mm (0.15 mV):** increased rightward/anterior initial P-wave forces
-- Rightward P-wave axis + peaked form without increased amplitude: supporting signs
-- Total P-wave duration usually **normal** (contrast with LAA)
-- Exception: surgically repaired CHD with single-ventricle physiology → P-wave prolongation is a risk factor for atrial tachyarrhythmias
-
-#### Left Atrial Abnormality vs Inter-Atrial Block (IAB)
-- AHA 2009 "left atrial abnormality" encompasses what the ESC/HFA 2025 AtCM framework operationalizes as P-wave score contributions (PTF-V1 >40 mm·ms = score 1; partial IAB P ≥120 ms = score 1; advanced IAB P ≥120 ms + biphasic inferior leads = score 2)
-- See [[concepts/Inter-Atrial-Block]] and [[concepts/Atrial-Cardiomyopathy]] for the contemporary disease framework built on these foundational criteria
-
-## Contradictions / Open Questions
-- **Sensitivity-specificity trade-off:** No LVH criterion achieves both sensitivity >50% AND specificity >90% simultaneously; clinical utility depends heavily on pretest probability of the population tested
-- **Electrode misplacement effects on voltage criteria:** AHA 2007 Part I documents that V1/V2 superior misplacement (2nd–3rd ICS) reduces amplitude ~0.1 mV per interspace and that V5/V6 inferior misplacement (6th ICS) alters LVH voltage criteria. Placement variation of as little as 2 cm can produce important diagnostic errors; computer-based LVH statements altered in up to 6% of recordings by misplacement. This means that Sokolow-Lyon and Cornell measurements are highly sensitive to electrode technique — a reproducibility limitation not reflected in their published performance data ([[sources/ecg-technology-aha-2007]], rating: high)
-- **"Strain" terminology persistence:** Despite AHA 2009 recommendation to discontinue "strain," the term remains in widespread clinical use and many published guidelines; the 2025 ESC AtCM framework uses "secondary ST-T changes" consistently with AHA 2009
-- **LVH in LBBB unresolved:** AHA 2009 acknowledges conflicting evidence and recommends caution; no definitive resolution exists; high background LVH prevalence in LBBB continues to confound specificity calculations
-- **ECG vs imaging:** Even by 2009 standards, 2D echocardiography had become the preferred reference standard; the clinical role of ECG LVH criteria is primarily screening and epidemiology, not diagnostic confirmation
-- **Posterior/lateral atrial abnormality classification:** AHA 2009 favors "intraatrial" terminology, but whether Bachmann's bundle delay vs primary left atrial myocardial conduction disease can be distinguished by P-wave criteria remains unresolved
-
-## Connections
-- Related to [[concepts/ST-T-Changes]] — secondary ST-T abnormality pattern in LVH; LVH mechanism section
-- Related to [[concepts/Inter-Atrial-Block]] — IAB classification and P-wave scoring; AHA 2009 foundational criteria
-- Related to [[concepts/ECG-Lead-Standards]] — electrode misplacement effects on voltage criteria; V5/V6 inferior and V1/V2 superior misplacement directly alter Sokolow-Lyon and Cornell measurements
-- Related to [[concepts/Atrial-Cardiomyopathy]] — ESC 2025 P-wave scoring system built on these criteria
-- Related to [[concepts/Cardiac-Repolarization]] — APD changes underlying LVH secondary ST-T changes
-- Related to [[entities/HCM]] — concentric LVH patterns; overlap with HCM diagnosis
-- Related to [[concepts/Pulmonary-Hypertension]] — RVH ECG patterns in PAH/CTEPH
-
-## Sources
+### Sources
 - [[sources/ecg-chambers-aha-2009]]
 - [[sources/ecg-technology-aha-2007]]

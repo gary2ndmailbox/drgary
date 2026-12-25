@@ -105,7 +105,7 @@ CaM binds RyR2 with nanomolar affinity in both the apo and holo (Ca²⁺-loaded)
 - Related to [[entities/CPVT]]
 - Related to [[entities/CASQ2]]
 - Related to [[concepts/Channelopathies]]
-- Related to [[concepts/Bidirectional-Ventricular-Tachycardia]]
+- Related to [[concepts/VT-Management]]
 - Related to [[concepts/CRISPR-Cas9-in-Channelopathies]]
 - Related to [[concepts/HCM-Mechanism]]
 - Related to [[concepts/Early-Onset-Atrial-Fibrillation]]

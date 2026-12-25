@@ -1,180 +1,131 @@
 ---
 dg-publish: true
 title: "Syncope"
-tags: [syncope, risk-stratification, cardiac-syncope, transient-loss-of-consciousness, guidelines]
-last_updated: 2026-10-15
-aliases: ["Fainting", "Loss of Consciousness"]
+tags: [syncope, carotid-sinus-syndrome, risk-stratification, cardiac-syncope, reflex-syncope, transient-loss-of-consciousness, guidelines]
+last_updated: 2026-12-26
+aliases: ["Fainting", "Loss of Consciousness", "Carotid Sinus Syndrome", "CSS", "TLOC"]
+summary: "Master hub for syncope and transient loss of consciousness, integrating carotid sinus syndrome, ED risk stratification, ambulatory/ILR monitoring (including ASPIRED), ESC 2018/2021 and ACC/AHA/HRS 2017 guidelines, pacing, and emerging cardioneuroablation evidence."
 ---
 
 # Syncope
 
-## Definition
-**Syncope** is a symptom defined as an abrupt, transient, complete loss of consciousness associated with inability to maintain postural tone, with rapid and spontaneous recovery. The presumed mechanism is **cerebral hypoperfusion**. There should be no clinical features of other nonsyncope causes of loss of consciousness (seizure, antecedent head trauma, pseudosyncope). [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
+## Introduction
+Syncope is abrupt, transient, complete loss of consciousness (TLOC) caused by global cerebral hypoperfusion, with inability to maintain postural tone and rapid, spontaneous recovery. It accounts for substantial emergency department (ED) utilization, overlaps closely with unexplained falls in older adults, and ranges from benign reflex mechanisms to lethal arrhythmic or structural cardiac disease. This hub also absorbs carotid sinus syndrome (CSS), a key reflex etiology in adults over 40 years.
 
-**Transient loss of consciousness (TLOC)** is the broader category: it encompasses syncope (due to cerebral hypoperfusion) and nonsyncope conditions (seizures, hypoglycemia, metabolic, drug/alcohol intoxication, concussion).
+- **Reflex syncope:** [[concepts/Vasovagal-Syncope]] (most common overall) and CSS (detailed below)
+- **Orthostatic causes:** [[concepts/Orthostatic-Hypotension]] and related [[concepts/POTS]] (typically non-syncopal orthostatic intolerance)
+- **Cardiac conduction disease:** [[concepts/Atrioventricular-Block]] and [[concepts/Sinus-Node-Dysfunction]]
 
-**Presyncope**: symptoms before syncope (extreme lightheadedness, tunnel vision/graying out, altered consciousness without complete LOC) — may abort or progress to full syncope.
+## Guideline Recommendations Summary
 
-## Key Concepts
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Initial evaluation and 12-lead ECG | • History, physical examination with orthostatic BP/HR (lying, sitting, immediate standing, 3 min), and 12-lead ECG required in all patients<br>• Presyncope carries the same ED prognosis as syncope and warrants equivalent rigor | • ESC 2018 specifies formal initial diagnostic criteria for VVS, situational, OH, ischemic, arrhythmic, and structural syncope (all Class I, C)<br>• ACC/AHA/HRS 2017 frames core evaluation as history/exam and ECG (Class I, B-NR) | • ACC/AHA/HRS 2017: I/B-NR ([[sources/syncope-aha-acc-hrs-2017\|ACC/AHA/HRS 2017]])<br>• ESC 2018: I/C ([[sources/2018-ESC-Guidelines-EHJ-2018\|ESC 2018 Syncope]]) |
+| ED risk stratification and disposition | • High-risk patients require inpatient admission or intensive evaluation<br>• Low-risk reflex/situational/OH syncope may be discharged from the ED<br>• Risk scores do not outperform clinical judgment | • ESC 2018 formally endorses outpatient syncope management units for intermediate- and high-risk observation<br>• ACC/AHA/HRS 2017 endorses structured 6 to 12 h ED observation protocols (IIa, B-R) without formally endorsing syncope units | • ACC/AHA/HRS 2017: I/B-NR (serious condition), IIa/B-R (ED observation), IIb/B-NR (risk scores)<br>• ESC 2018: I/B (disposition tiers), IIb/B (risk scores) |
+| Carotid sinus massage (CSM) and CSS diagnosis | • Perform sequential supine and upright CSM (5 s each side) with beat-to-beat HR/BP monitoring<br>• CSH is pause ≥3 s and/or SBP drop ≥50 mmHg; CSS requires syncope reproducing symptoms<br>• Avoid if carotid bruit or TIA/stroke/MI within 3 mo unless Doppler excludes significant stenosis | • ESC 2018 and ESC 2021 mandate CSM in patients >40 yr with unexplained syncope compatible with reflex mechanism (I, B)<br>• ESC 2018 cautions after prior TIA, stroke, or carotid stenosis >70% | • ESC 2018: I/B<br>• ESC 2021: I/B ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021\|ESC 2021 Pacing]]) |
+| Implantable loop recorder (ILR) | • Superior diagnostic yield over conventional testing for infrequent unexplained syncope<br>• Does not replace clinical pre-test selection; diagnostic yield is a surrogate outcome | • ESC 2018 and 2021 recommend early ILR for recurrent unexplained syncope without high-risk features (I, A) and consider ILR in unexplained falls (IIb, B)<br>• ACC/AHA/HRS 2017 takes a more conservative stance (IIa, B-R) | • ESC 2018 / 2021: I/A (early ILR), IIb/B (falls)<br>• ACC/AHA/HRS 2017: IIa/B-R |
+| Other diagnostic tests | • Targeted labs, echo for suspected structural disease, exercise testing for exertional syncope, and EPS for scar/conduction disease<br>• Routine broad labs, head CT/MRI, carotid ultrasound, and EEG are not indicated | • ACC/AHA/HRS 2017 rates routine head MRI/CT, carotid ultrasound, and EEG III No Benefit<br>• ESC 2018 rates routine neurological testing (EEG, neck ultrasound, brain CT/MRI) III/B | • ACC/AHA/HRS 2017: IIa/B-NR (echo, EPS with substrate), III No Benefit (routine neuro/carotid/labs)<br>• ESC 2018: I/B (echo, EPS post-MI/BBB), I/C (exercise test), III/B (routine neuro/carotid) |
+| Pacing for reflex syncope and CSS | • Dual-chamber pacing indicated in older patients (>40 yr) with severe recurrent unpredictable syncope and documented cardioinhibition<br>• No pacing indicated without documented cardioinhibitory reflex or in pure vasodepressor CSS | • ESC 2021 upgraded tilt-induced asystolic pacing (alongside spontaneous asystole and cardioinhibitory CSS) to I/A after BioSync CLS<br>• ESC 2018 rated spontaneous asystole and CSS IIa/B and tilt-induced asystole IIb/B<br>• ACC/AHA/HRS 2017 rates CSS pacing IIa/B-R (dual-chamber IIb/B-R) and VVS pacing IIb/B-R (SR) | • ESC 2021: I/A (age >40 yr, spontaneous/CSS/tilt asystole), III/B (no cardioinhibition)<br>• ESC 2018: IIa/B (spontaneous/CSS), IIb/B (tilt asystole), III/B<br>• ACC/AHA/HRS 2017: IIa/B-R (CSS), IIb/B-R (dual-chamber CSS; VVS ≥40 yr) |
+| Cardiac arrhythmias and high-risk SCD syndromes | • Treat intrinsic bradycardia with permanent pacing and sustained VA/high-risk cardiomyopathy/channelopathy syncope per device guidelines<br>• Do not pace reversible bradycardia or implant ICD for reflex syncope in Brugada syndrome | • ESC 2018 anchors HCM ICD decisions on ESC HCM Risk-SCD score (I, B) and includes ILR (IIa, C) for low-risk recurrent unexplained syncope in HCM, ARVC, LQTS, and Brugada<br>• ACC/AHA/HRS 2017 uses clinical risk markers and rates ICD IIa for suspected arrhythmic syncope in ARVC, sarcoidosis, and Brugada | • ESC 2018: I/B (intrinsic bradycardia pacing; SVT/VT ablation; HCM), I/A (LVEF ≤35% ICD), IIa/C (Brugada ICD), III/C (reversible bradycardia)<br>• ACC/AHA/HRS 2017: I/C-EO (core cardiac GDMT), IIa/B-NR (ARVC/sarcoidosis ICD) |
+| Cardioneuroablation (CNA) | • Emerging catheter-based option for selected younger patients with severe cardioinhibitory reflex syncope refractory to conservative care<br>• Inappropriate for dominant vasodepressor VVS | • No formal COR/LOE recommendations exist in 2017, 2018, or 2021 guidelines<br>• 2024 EHRA/HRS/APHRS/LAHRS statement restricts routine adoption pending large sham-controlled RCTs | No formal COR/LOE assigned ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024\|EHRA/HRS/APHRS/LAHRS 2024 CNA]]) |
 
-### Classification of Syncope
-- **Reflex (neurally mediated) syncope**: Reflex causing vasodilation, bradycardia, or both
-  - Vasovagal syncope (VVS) — most common overall; see [[concepts/Vasovagal-Syncope]]
-  - Carotid sinus syndrome — see [[concepts/Carotid-Sinus-Syndrome]]
-  - Situational syncope — micturition, defecation, cough, laugh, swallow
-- **Cardiac (cardiovascular) syncope**: Due to bradycardia, tachycardia, or hypotension from low cardiac output, obstruction, vasodilatation, or acute vascular dissection
-- **Orthostatic hypotension syncope**: Neurogenic OH, dehydration, drug-induced; see [[concepts/Orthostatic-Hypotension]]
-- **Unexplained syncope**: No cause determined after thorough initial evaluation; ~37% of ED presentations
+## Detailed Discussion
 
-### Epidemiology
-- Affects one-third to one-half of the general population during their lifetime; women 22% vs men 15% prevalence. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- Cumulative incidence increases markedly with age: ~5% among women 20–29yr → ~50% among women ≥80yr; lifetime cumulative incidence in women nearly twice that in men. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- Recurrent syncope in up to 20% of affected persons; associated with greater risks of death (HR 1.87) and MACE (HR 2.69) over 24 months vs nonrecurrent syncope. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- **Syncope–falls overlap:** Syncope and falls frequently overlap, particularly in older adults. Unexplained falls increase with age (~4%/year at 50–60yr → ~8%/year at ≥70yr); 20–30% of ED falls in older adults may be unexplained, potentially reflecting underlying syncope. Falls account for ~15% of ED visits among older adults. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- Trimodal age distribution in both sexes: ~20yr, ~60yr, ~80yr; third peak 5–7yr earlier in males. [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
+### Classification and Epidemiology
+- **TLOC framework:** Non-traumatic TLOC encompasses syncope (cerebral hypoperfusion), epileptic seizures, psychogenic TLOC (psychogenic pseudosyncope and non-epileptic seizures), and rare mimics; traumatic TLOC reflects head injury ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]], rating: very high). Sudden cessation of cerebral blood flow for 6–8 seconds or systolic BP of 50–60 mmHg at heart level (30–45 mmHg at brain level upright) precipitates loss of consciousness.
+- **Syncope subtypes:** Reflex (neurally mediated) syncope includes vasovagal syncope (VVS), CSS, situational syncope (micturition, defecation, cough, sneeze, laugh, swallow, post-exercise, brass instrument playing), and non-classical forms; cardiac syncope comprises primary arrhythmias (bradycardia, tachycardia) and structural cardiopulmonary or great-vessel disease; orthostatic hypotension (OH) syncope includes drug-induced, volume-depletion, and neurogenic autonomic failure ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]; [[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]], rating: very high). Unexplained syncope persists in ~37% of ED presentations after initial evaluation.
+- **Burden and recurrence:** Syncope affects one-third to one-half of the general population over a lifetime (prevalence 22% women vs 15% men), rising from ~5% in women aged 20–29 years to ~50% at ≥80 years with trimodal peaks (~20, ~60, and ~80 years; third peak 5–7 years earlier in men) ([[sources/Syncope-Kenny-NEJM-2026|Kenny NEJM 2026]], rating: high; [[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]). Up to 20% experience recurrent syncope, which carries higher 24-month mortality (HR 1.87) and MACE (HR 2.69) than nonrecurrent syncope.
+- **Syncope–falls overlap:** Unexplained falls increase from ~4%/year at 50–60 years to ~8%/year at ≥70 years, and 15–30% of ED falls in older adults may represent unrecognized syncope (often obscured by retrograde amnesia) ([[sources/Syncope-Kenny-NEJM-2026|Kenny NEJM 2026]]; [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]], rating: very high).
 
-### Initial Evaluation
+### Initial Evaluation, Risk Stratification, and Disposition
+- **High-risk vs benign clinical features:** Cardiac syncope is favored by age >60 years, male sex, structural heart disease, heart failure, brief or absent prodrome, exertional or supine onset, preceding palpitations, abnormal cardiac exam, or family history of premature sudden cardiac death (SCD); noncardiac reflex or OH syncope is favored by younger age, absence of heart disease, upright posture, warmth/nausea/diaphoresis prodrome, and situational or environmental triggers ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]).
+- **Short-term (≤30 d) vs long-term (>30 d) risk factors:** Short-term risk rises with male sex, age >60 years, no prodrome, palpitations, exertion, structural heart disease, heart failure, cerebrovascular disease, trauma, bleeding, persistent abnormal vital signs, abnormal ECG, or positive troponin; long-term risk additionally incorporates ventricular arrhythmia, cancer, diabetes, high CHADS-2 score, and lower GFR ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]). Roughly 10% of ED syncope patients suffer a serious outcome within 7–30 days ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]).
+- **Diagnostic ECG patterns:** Mandatory 12-lead ECG identifies arrhythmogenic substrates (WPW, Brugada type 1, LQTS, short QT, HCM, ARVC), conduction disease (Mobitz II, third-degree or alternating BBB, bifascicular block, IVCD ≥120 ms), or ischemia; abnormal ECG findings predict higher 1-year all-cause mortality ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]; [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]).
+- **Disposition and risk scores:** Validated ED risk scores (OESIL, SFSR, STePS, ROSE, Boston Syncope Rule) have not outperformed unstructured clinical judgment (IIb, B-NR / IIb, B). Structured 6–12 h ED observation (RCT n=124, age >50) yields 30-day and 6-month outcomes comparable to unstructured admission at lower index cost ([[sources/Syncope-Kenny-NEJM-2026|Kenny NEJM 2026]]). Outpatient syncope units endorsed by [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]] target <20% low-/intermediate-risk admissions, 20% fewer undiagnosed TLOC cases, 20% cost reduction, <5% readmissions, and <20% 1-year paced recurrence.
 
-**History and Physical Examination (Class I, B-NR)** [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- Aim: identify prognosis, diagnosis, reversible factors, comorbidities, medications
-- **Features favoring cardiac syncope**: age >60yr, male sex, known cardiac disease, brief/no prodrome, exertional syncope, syncope supine, abnormal cardiac exam, family history of premature SCD, congenital heart disease
-- **Features favoring noncardiac (reflex/OH) syncope**: younger age, no cardiac disease, syncope only standing, positional change trigger, nausea/vomiting/warmth prodrome, specific environmental triggers, situational triggers, frequent recurrence
-- Physical examination: orthostatic BP/HR in lying, sitting, immediate standing, and after 3 minutes; cardiac auscultation; basic neurological exam
+### Diagnostic Testing Strategy and Monitoring Trials
 
-**12-Lead ECG (Class I, B-NR)** [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- Mandatory in all patients with syncope
-- May reveal: arrhythmogenic substrate (WPW, BrS, LQTS, HCM pattern, ARVC), conduction disease (heart block, bifascicular block), active ischemia
-- Abnormal ECG (AF, IVCD, LVH, ventricular pacing) = increased 1-year all-cause mortality
+| Test | ACC/AHA/HRS 2017 | ESC 2018 / 2021 | Key Clinical Utility and Yield |
+| --- | --- | --- | --- |
+| Targeted blood tests / routine labs | • Targeted: IIa, B-NR<br>• Routine: III No Benefit | Targeted reversible-cause labs: I, C (ESC 2021) | • Directed by history (thyroid, Lyme, electrolytes, digoxin)<br>• Broad routine panels add cost with low yield |
+| BNP / hs-troponin | IIb, C-LD | Not separately graded | Uncertain utility when cardiac syncope suspected |
+| Echocardiography / cardiac CT or MRI | • Echo: IIa, B-NR<br>• CT/MRI: IIb, B-NR<br>• Routine: III No Benefit | • Echo: I, B<br>• Provocable LVOTO echo (HCM): I, B<br>• CMR/CT/PET (<60 yr): IIa, C (ESC 2021) | • Confirm structural disease, aortic stenosis, myxoma, tamponade, dissection, or tissue scar<br>• Not routine in low-risk syncope |
+| Exercise stress testing | IIa, C-LD | I, C | • Exertional syncope suggests cardiac cause; post-exercise favors reflex<br>• Exercise-induced Mobitz II/III AV block confirms AVB syncope |
+| In-hospital telemetry | I, B-NR | I, C | High-risk hospitalized patients with suspected cardiac etiology |
+| Ambulatory ECG / patch / ELR | IIa, B-NR | • Holter (≥1/wk): IIa, B<br>• ELR (≤4 wk): IIa, B | • Select device by symptom frequency<br>• Diagnosis only; ASPIRED showed no 1-yr syncope reduction |
+| Implantable loop recorder (ILR) | IIa, B-R | • Early unexplained syncope: I, A<br>• Severe reflex: IIa, B<br>• Unexplained falls: IIb, B | • 55% vs 19% diagnostic yield vs conventional workup (P=0.0014)<br>• Battery life up to 4 yr; lower cost per diagnosis |
+| Electrophysiological study (EPS) | • Structural/conduction substrate: IIa, B-NR<br>• Normal ECG/structure: III No Benefit | • Post-MI/scar: I, B<br>• Bifascicular BBB: IIa, B (ESC 2021) | • Low yield (2.6%) with normal ECG and structure<br>• HV ≥70 ms, intra-/infra-Hisian block, or sustained monomorphic VT guides pacing/ICD; polymorphic VT/VF induction is non-diagnostic |
+| Tilt-table testing | • VVS/delayed OH/convulsive syncope/pseudosyncope: IIa, B-R or B-NR<br>• Treatment titration: III No Benefit | • Reflex/OH/POTS/PPS: IIa, B<br>• Patient education: IIb, B | • Identifies hypotensive susceptibility and asystolic response<br>• Do not use to monitor drug efficacy |
+| Simultaneous EEG + tilt | IIa, C-LD | IIb, C (video + EEG) | Distinguishes syncope, psychogenic pseudosyncope, and epilepsy |
+| Routine head CT/MRI, carotid US, EEG | III No Benefit | III, B | Very low yield: MRI 0.24%, CT 1%, carotid US 0.5%, EEG 0.7% |
 
-### Risk Stratification
+- **ASPIRED trial (NEJM 2026):** In 2,234 UK ED patients with unexplained syncope, 14-day ambulatory patch monitoring tripled clinically significant arrhythmia detection (22.0% vs 9.0%; OR 2.95, 95% CI 2.28–3.81; NNT ~7) and shortened time to detection (22 vs 54.5 days; HR 0.35, 95% CI 0.28–0.44), increasing antiarrhythmic initiation (10.8% vs 7.3%) and pacing (6.8% vs 4.6%), yet did not reduce 1-year syncope episodes (1.37 vs 1.58; IRR 0.89, 95% CI 0.68–1.18; P=0.42), recurrence (27.9% vs 28.6%), or subsequent ILR implantation (7.5% vs 7.6%) ([[sources/Syncope-ASPIRED-NEJM-2026|ASPIRED NEJM 2026]], rating: very high). All-cause mortality was lower (1.5% [16/1095] vs 2.9% [31/1085]; OR 0.50, 95% CI 0.27–0.93) but was an unadjusted secondary endpoint (hypothesis-generating only), while adverse events were higher (49 vs 8, mostly minor skin irritation).
+- **ESC 2018 vs ACC/AHA/HRS 2017 on ILR:** Modern ILRs offer up to 4-year longevity and remote monitoring ([[sources/Syncope-Kenny-NEJM-2026|Kenny NEJM 2026]]). Earlier ILR deployment in Europe reflects high diagnostic yield (55% vs 19%, P=0.0014) and cost per diagnosis, though ASPIRED cautions that diagnostic yield alone does not prove symptom reduction ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]; [[sources/Syncope-ASPIRED-NEJM-2026|ASPIRED NEJM 2026]]).
 
-**Short-term risk factors (≤30 days)** [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- Male sex, age >60yr, no prodrome, palpitations preceding LOC, exertional syncope
-- Structural heart disease, HF, cerebrovascular disease, family history of SCD, trauma
-- Evidence of bleeding, persistent abnormal vital signs, abnormal ECG, positive troponin
+### Carotid Sinus Syndrome (Absorbed Subtopic)
+- **Definition and subtypes:** CSS is reflex syncope associated with carotid sinus hypersensitivity (CSH), defined by a pause ≥3 seconds and/or a systolic BP drop ≥50 mmHg provoked by CSM ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]). CSH alone without symptoms is not CSS and occurs in up to 40% of older populations ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]). Response subtypes are **cardioinhibitory** (asystole >3 s or AV block with syncope), **vasodepressor** (SBP drop ≥50 mmHg without cardioinhibition), and **mixed** (both components).
+- **Epidemiology and mechanism:** CSS affects predominantly men >40 years, stems from abnormal baroreceptor and possibly medullary reflex dysfunction, and accounts for 9–17% of syncope and up to 30% of otherwise-unexplained falls in older adults ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]; [[sources/Syncope-Kenny-NEJM-2026|Kenny NEJM 2026]]).
+- **CSM technique and contraindications:** Massage sequentially over the right and left carotid sinus for 5 seconds each in both supine and upright positions during continuous beat-to-beat HR and BP monitoring. Contraindications include carotid bruit on auscultation and TIA, stroke, or MI within the prior 3 months, unless carotid Doppler excludes significant stenosis; exercise caution after prior TIA, stroke, or carotid stenosis >70% ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]; [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]).
+- **Management and pacing evidence:** Permanent cardiac pacing is recommended for cardioinhibitory or mixed CSS with severe recurrent unpredictable syncope: Class I, A in [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]] (age >40 years), Class IIa, B in [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]], and Class IIa, B-R in [[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]] (76% RRR across 3 open-label controlled trials; benefit sustained up to 5 years in observational cohorts). Dual-chamber pacing carries Class IIb, B-R in ACC/AHA/HRS 2017 to prevent hemodynamic compromise in older adults with coexisting SND or conduction disease. In SUP 2, paced CSS 1-, 2-, and 3-year recurrence rates were 9%, 18%, and 20% versus 21%, 33%, and 43% in untreated controls (and 16% at 3 years in ESC 2021 pooled validation), while a 12-study overview (601 paced vs 305 unpaced) showed 0–20% recurrence with pacing ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]). **Pure vasodepressor CSS** has no pacing indication and is managed with trigger avoidance (tight collars, sudden head turning), physical counterpressure maneuvers, and cautious withdrawal of hypotensive medications.
 
-**Long-term risk factors (>30 days)** [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- Male sex, older age, structural heart disease, HF, cerebrovascular disease, VA, cancer, diabetes, high CHADS-2, abnormal ECG, lower GFR
+### Reflex Syncope Pacing and Emerging Cardioneuroablation
+- **Pacing evolution (ISSUE-3 to BioSync CLS):** In ISSUE-3 (n=77 randomized; ILR-documented asystole), 2-year syncope recurrence fell from 57% to 25% (57% RRR; P=0.039) ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]). In BioSync CLS (n=127 randomized, age ≥40 yr, tilt-induced asystole >3 s), DDD-CLS ON reduced syncope recurrence versus ODO OFF at median 11.2 months (10/63 [16%] vs 34/64 [53%]; HR 0.23, 95% CI 0.11–0.47; P=0.00005; NNT 2.2), driving the ESC 2021 upgrade of tilt-induced asystolic pacing to Class I, A ([[sources/Cardiac-Pacing-Severe-EHJ-2021|BIOSync CLS]], rating: medium; [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]). Expected 2-year recurrence after pacing depends on hypotensive susceptibility: ≤5% without hypotensive mechanism, 5–25% with established bradycardia plus hypotension, and >25% when bradycardia is only suspected ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]). See [[concepts/Vasovagal-Syncope]] for full pharmacology and pacing details.
+- **Adenosine-sensitive syncope:** A small multicenter RCT (n=80 older patients) showed dual-chamber pacing lowered 2-year recurrence from 69% to 23% (ESC 2018 and 2021 Class IIb, B) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]).
+- **Cardioneuroablation (CNA) overview:** CNA ablates epicardial ganglionated plexi (especially RSGP and PMLGP) to attenuate vagal cardioinhibition. Pooled observational data (14 studies, n=465) report 91.9% freedom from syncope, and the open-label ROMAN RCT (n=48, mean age 38±10 yr) showed 2-year recurrence of 2/24 (8%) vs 13/24 (54%) with conservative care (log-rank P=0.0004; OR 0.05, 95% CI 0.00–0.74; P=0.029) ([[sources/Cardioneuroablation-Reflex-Syncope-JACCEP-2023|ROMAN]], rating: medium; [[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]], rating: high). Because no sham-controlled trials exist, CNA remains restricted to younger, severe cardioinhibitory patients who fail conventional care, ideally within RCTs.
 
-**Risk scores** (OESIL, SFSR, STePS, ROSE, Boston Syncope Rule): validated but **have NOT outperformed unstructured clinical judgment** (Class IIb, B-NR) [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
+### Cause-Specific Cardiac and Channelopathy Management
+- **Conduction disease and bradycardia:** Permanent pacing is Class I for established symptomatic SND or intrinsic AV block (including intermittent/paroxysmal intrinsic second- or third-degree AV block even without symptom-ECG correlation) and for bifascicular block with HV ≥70 ms, intra-/infra-Hisian block, or positive pharmacological challenge on EPS; empirical pacing for unexplained syncope with bifascicular block is Class IIb, B ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]; [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]; [[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]). Reversible bradycardia should not be paced (III, C).
+- **Tachyarrhythmias and structural heart disease:** Catheter ablation is Class I, B for SVT/VT syncope in ESC 2018; VA ≥200 bpm causes syncope in ~65% of episodes. ICD therapy is Class I, A for syncope with LVEF ≤35% (or prior MI with inducible VT), Class I, C-EO for lethal VA, and reasonable for unexplained syncope in nonischemic dilated CMP with significant LV dysfunction ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]; [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]). Exertional aortic stenosis syncope warrants valve replacement after excluding alternative causes.
+- **Inherited cardiomyopathies and sarcoidosis:** In HCM, unexplained syncope independently predicts SCD (ESC HCM Risk-SCD cohort HR 2.05, 95% CI 1.48–2.82; systematic review HR 2.68, 95% CI 0.97–4.38), supporting ICD (I, B in ESC 2018; reasonable in ACC/AHA/HRS 2017) or ILR if low risk (IIa, C). ARVC carries Class I, B-NR ICD for sustained VA and IIa, B-NR (ACC/AHA/HRS 2017) or IIb, C (ESC 2018) for suspected arrhythmic syncope. Cardiac sarcoidosis carries Class I for VA (ICD) and conduction block (pacing), and IIa, B-NR for suspected arrhythmic syncope with LV dysfunction ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]).
+- **Channelopathies:**
+  - **Brugada syndrome:** Annual arrhythmic event rates are 7.7%/yr after cardiac arrest, 1.9%/yr with syncope, and 0.5%/yr asymptomatic; ICD is reasonable for suspected arrhythmic syncope (IIa) but contraindicated for reflex syncope (III) ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]; [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]).
+  - **LQTS:** Syncope multiplies fatal/near-fatal event risk 6–12×; beta-blockers are Class I, with ICD (IIa) or [[concepts/Left-Cardiac-Sympathetic-Denervation]] (IIa) for refractory/intolerant patients.
+  - **CPVT, short QT, and early repolarization:** CPVT requires exercise restriction and beta-blockers (I), flecainide or ICD for breakthrough (IIa), and LCSD for refractory cases (IIb); short QT (QTc ≤340 ms) and early repolarization with family history of cardiac arrest carry IIb ICD options (EPS in early repolarization is Class III Harm) ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]).
 
-### Syncope in Older Adults — KEY PEARL
-- **Syncope frequently presents as unexplained falls** — must consider cardiac/reflex syncope in older patients with recurrent unexplained falls. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- Complex syncope (>1 mechanism) occurs in >25% of older patients → multifactorial evaluation and intervention recommended. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- Orthostatic BP measurements, carotid sinus massage, and tilt-table testing can be performed even in frail patients with cognitive impairment. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- Culprit medications: diuretics, antianginals, psychotropics, anticholinergics, opioids, anticoagulants, antiplatelets; recent introduction of antihypertensives/antiarrhythmics. Antihypertensives with lowest hypotensive risk: ACE inhibitors (OR 0.85) and calcium-channel blockers (OR 0.81). [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- **Carotid sinus syndrome accounts for 9–17% of syncope and up to 30% of otherwise-unexplained falls** in older adults. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+## Other Subtopics & Evidences
 
-### Disposition
-- **Hospital required (Class I, B-NR)**: presence of a serious medical condition — arrhythmic, structural cardiac, vascular, or major noncardiac comorbidity
-- **Outpatient acceptable (Class IIa, C-LD)**: presumptive reflex-mediated syncope without serious conditions; VVS mortality = same as matched controls
-- **Structured ED observation protocol (Class IIa, B-R)**: intermediate-risk patients; 6–12 hours cardiac monitoring; reduces hospitalization without harm vs unstructured admission; RCT (n=124, age >50): similar serious outcomes at 30 days and 6 months, substantially lower index hospital costs. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- **Dedicated syncope management unit**: enables definitive diagnosis, carotid sinus massage (supine + upright), tilt, ambulatory monitoring, personalized treatment plan, and follow-up; endorsed by ESC 2018 but not ACC/AHA/HRS 2017. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- **Outpatient for suspected cardiac syncope (Class IIb, C-LD)**: in absence of serious medical conditions; expedited specialist referral as alternative
+### Syncope in Older Adults and Culprit Medications
+Complex syncope (>1 mechanism) affects >25% of older adults, requiring multifactorial evaluation including cognitive and physical performance assessment (ESC 2018 Class I, B/C) even in frail patients ([[sources/Syncope-Kenny-NEJM-2026|Kenny NEJM 2026]]; [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]). Common culprits include diuretics, antianginals, psychotropics, anticholinergics, opioids, anticoagulants, and antiplatelets; antihypertensives with the lowest hypotensive risk are ACE inhibitors (OR 0.85) and calcium-channel blockers (OR 0.81).
 
-### Additional Diagnostic Testing
+### Psychogenic Pseudosyncope and Epilepsy Differentiation
+Suspect psychogenic pseudosyncope in frequent (even daily) events mimicking VVS. Eyewitness video recording (ESC 2018 IIa, C) and tilt testing showing apparent unconsciousness with normal hemodynamics and normal EEG (AHA IIa, B-NR; ESC IIb, C) confirm the diagnosis; direct clinician communication (IIa, C) and cognitive behavioral therapy (IIb, C) are recommended ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]; [[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]). Unlike epileptic seizures (20–100 synchronous jerks coinciding with LOC, lateral tongue bite, prolonged postictal confusion), syncopal myoclonus is typically <10 irregular, asynchronous jerks starting after LOC.
 
-| Test | Recommendation | Notes |
-|---|---|---|
-| Targeted blood tests | IIa B-NR | Based on clinical assessment; no routine broad panel |
-| Routine labs | III No Benefit | Low diagnostic yield, high cost |
-| BNP/hs-troponin | IIb C-LD | Uncertain when cardiac cause suspected |
-| Transthoracic echo | IIa B-NR | If structural disease suspected; NOT routine |
-| CT/MRI cardiac | IIb B-NR | If structural abnormality suspected |
-| Routine cardiac imaging | III No Benefit | |
-| Exercise stress testing | IIa C-LD | Exertional syncope |
-| External cardiac monitors | IIa B-NR | Holter/loop recorder/patch/MCOT; frequency-based selection. **Diagnosis only — ASPIRED shows 14-day monitoring does not reduce syncope at 1 year (IRR 0.89, NS)** |
-| Implantable cardiac monitor (ICM) | IIa B-R | Recurrent infrequent unexplained syncope; 55% diagnostic yield vs 19% conventional. **Yield advantage is not an outcome advantage — see ASPIRED** |
-| In-hospital telemetry | I B-NR | Hospitalized patients with suspected cardiac etiology |
-| EPS | IIa B-NR | Suspected arrhythmic etiology + structural/conduction disease |
-| EPS (normal ECG, normal structure) | III No Benefit | Low diagnostic yield (2.6%) |
-| Tilt-table (suspected VVS) | IIa B-R | When diagnosis unclear after initial evaluation |
-| Tilt-table (delayed OH) | IIa B-NR | |
-| Tilt-table (convulsive syncope vs epilepsy) | IIa B-NR | |
-| Tilt-table (pseudosyncope diagnosis) | IIa B-NR | |
-| Tilt-table (predict treatment response) | III No Benefit | Not useful for medication titration |
-| EEG + tilt-table simultaneously | IIa C-LD | To distinguish syncope/pseudosyncope/epilepsy |
-| Routine MRI/CT head | III No Benefit | Diagnostic yield 0.24% (MRI), 1% (CT) |
-| Routine carotid ultrasound | III No Benefit | Diagnostic yield 0.5%; global hypoperfusion ≠ unilateral |
-| Routine EEG | III No Benefit | Diagnostic yield 0.7% |
+### Uncommon Structural Causes and CNA Safety Caveats
+Uncommon causes requiring targeted workup include subclavian steal syndrome, pulmonary hypertension, pacemaker syndrome, cardiac tamponade, and aortic dissection ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]). For CNA, symptomatic sinus tachycardia occurs in 2–23% of early cohorts (up to 27% in Kulakowski 2023, 7% needing long-term beta-blocker/ivabradine), SAN artery occlusion has been reported with superior septal bi-atrial ablation, and 1–3 months of oral anticoagulation is recommended after left-atrial or bi-atrial CNA ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]]).
 
-**Implantable cardiac monitor superiority** [[sources/syncope-aha-acc-hrs-2017]] (rating: very high):
-- Diagnosis established in 55% ICM vs 19% conventional testing (external loop recorder → tilt table → EPS); p=0.0014
-- Cost per diagnosis is lower with ICM despite higher device cost
-- Current devices (Abbott, Biotronik, Boston Scientific, Medtronic) offer battery life up to 4 years — enabling detection of less-frequent events. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- Remote monitoring and automatic arrhythmia detection
-- ESC 2018 recommends earlier ILR use for unexplained syncope and unexplained falls (vs ACC/AHA/HRS 2017 more conservative approach). [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+### Local Hospital Authority Operational Protocol
+In Hong Kong Hospital Authority practice, history is structured as the **3Ps** (provokers, posture, prodrome), the event (with witness account), and recovery. Short-term high-risk criteria prompting admission include supine/exertional syncope, palpitations, chest pain/dyspnea/abdominal pain/headache, acute ischemia/VT/AF/sinus bradycardia <50 bpm/BBB or IVCD ≥120 ms/LVH/Q waves/pre-excitation/QT/Brugada/ARVC patterns, acute GI bleeding, severe anemia, electrolyte disturbance, or unexplained SBP <90 mmHg. Vasovagal steps include hydration ± salt, trigger avoidance, isometric counterpressure maneuvers, reducing hypotensive drugs targeting SBP 140 mmHg (Class IIa), fludrocortisone 50–300 µg, midodrine 2.5 mg BID to 15 mg TID, and dual-chamber pacing in selected cases ([[sources/Handbook-HA-2024|HA Handbook 2024]], rating: high).
 
-**Diagnostic yield ≠ patient benefit — ASPIRED (NEJM 2026)** [[sources/Syncope-ASPIRED-NEJM-2026]] (rating: very high):
-- **The first randomized test of whether early ambulatory monitoring improves outcomes, and it is null.** 2,234 patients at 45 UK emergency departments with syncope unexplained after ED assessment were randomized to 14-day ambulatory ECG monitoring (BodyGuardian Mini) or site-standard care. Patient-reported syncope episodes at 1 year: **1.37 vs 1.58; IRR 0.89 (95% CI 0.68–1.18); P=0.42**; syncope recurrence was identical (27.9% vs 28.6%)
-- **Monitoring did exactly what it is designed to do, and it did not help:** clinically significant arrhythmia detected in **22.0% vs 9.0% (OR 2.95; 2.28–3.81)**, with time to detection **22 vs 54.5 days (HR 0.35; 0.28–0.44)**; antiarrhythmic initiation 10.8% vs 7.3% and pacemaker implantation 6.8% vs 4.6%. Roughly **seven patients monitored to detect one significant arrhythmia**
-- **ILR placement was unchanged (7.5% vs 7.6%)** — a non-diagnostic patch did not reduce the eventual need for an implantable monitor, which qualifies the "55% vs 19% diagnostic yield" argument above: that yield advantage did not alter how often an ILR was implanted
-- **Mortality was halved: 1.5% (16/1095) vs 2.9% (31/1085); OR 0.50 (0.27–0.93)** — but this is a **secondary outcome with no multiplicity adjustment**, and the trial states its secondary confidence intervals should not be used to infer treatment effects. Hypothesis-generating only
-- **Adverse events 49 vs 8**, almost all minor skin irritation — monitoring harms the group that receives it, even when events are trivial
-- Monitoring must therefore be justified on **diagnostic** grounds (it finds treatable arrhythmias faster and more often), not on an assumed reduction in syncope. Whether the mortality signal is real is unresolved
+## Knowledge Gaps
+- **Diagnostic yield vs patient outcomes (ASPIRED):** Early 14-day ambulatory monitoring tripled arrhythmia detection without lowering 1-year syncope episodes, possibly because detected arrhythmias (e.g., NSVT 10.0% vs 1.2%) were incidental, reflex/OH mechanisms coexisted, or recurrence (~28%) was lower than the 42.5% assumption ([[sources/Syncope-ASPIRED-NEJM-2026|ASPIRED NEJM 2026]]). Whether the unadjusted mortality halving (1.5% vs 2.9%) reflects a real effect remains unresolved.
+- **ESC 2018/2021 vs ACC/AHA/HRS 2017 divergence:** ESC favors syncope units, earlier ILR deployment (I, A vs IIa, B-R), and Class I, A pacing for tilt-induced asystole (post-BioSync CLS); North American guidelines remain more conservative and lack formal syncope-unit endorsement.
+- **Carotid sinus syndrome evidence limits:** No large double-blind RCT evaluates pacing in CSS (open-label trials carry ascertainment bias), single- vs dual-chamber pacing remains understudied, and CSS contribution to unwitnessed falls lacks standardized pathways ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]).
+- **Hypertension vs syncope BP target tension:** Local protocols advise cutting hypotensive drugs to target SBP 140 mmHg (and ESC 2018 suggests 140–150 mmHg in frail OH patients), conflicting with general hypertension targets <130 mmHg ([[sources/Handbook-HA-2024|HA Handbook 2024]]; [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]).
+- **CNA durability and safety:** Sham-controlled trials (CardNMH3, SAN.OK, TELE-SPACER) are pending; long-term risks of sustained HRV reduction (mimicking cardiovascular autonomic neuropathy) and late parasympathetic reinnervation are unknown ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]]).
+- **Unresolved medical therapies and NICM ICDs:** Fludrocortisone evidence remains non-definitive (POST 2 HR 0.69; P=0.07), risk scores fail to beat clinical judgment, and ICD benefit for unexplained syncope in nonischemic cardiomyopathy creates tension with DANISH ([[sources/Syncope-Kenny-NEJM-2026|Kenny NEJM 2026]]).
 
-### Cause-Specific Management: Cardiac Conditions
-- **Bradycardia** (Class I, C-EO): GDMT per device guidelines; permanent pacemaker reasonable for unexplained syncope + chronic bifascicular block when other causes excluded. Cardiac pacing is the most effective therapy for symptomatic bradycardia, particularly in older patients; meta-analysis of pacing RCTs in recurrent reflex syncope with documented bradycardia shows >50% reduction in syncope recurrence. Continued presyncope/syncope despite pacing = clinically significant hypotension independent of bradycardia. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- **Cardioneural ablation:** Emerging intervention for vagally-mediated syncope — ablation of epicardial ganglionated plexuses reduces vagal activity; promising for bradycardic reflex syncope. Multiple RCTs ongoing. Evidence remains preliminary. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- **SVT/AF** (Class I, C-EO): GDMT per SVT/AF guidelines; syncope from rapid ventricular response uncommon; WPW syncope requires history + possible EPS
-- **Ventricular arrhythmia** (Class I, C-EO): GDMT; ICD for lethal VA; VA ≥200 bpm → 65% syncope rate
-- **Ischemic/nonischemic cardiomyopathy** (Class I, C-EO): GDMT; ICD reasonable for unexplained syncope + significant VA on EPS; ICD reasonable for unexplained syncope + nonischemic dilated CMP with significant LV dysfunction
-- **Valvular heart disease** (Class I, C-EO): exertional AS syncope = hemodynamic mechanism; AVR after excluding other causes
-- **HCM** (Class I, C-EO): ICD reasonable for ≥1 recent arrhythmic syncope episode; unexplained syncope = independent SCD predictor
-- **ARVC**: ICD for documented sustained VA (Class I, B-NR); ICD reasonable for suspected arrhythmic syncope (Class IIa, B-NR)
-- **Cardiac sarcoidosis**: ICD for sustained VA (Class I, B-NR); pacing for conduction abnormalities (Class I, C-EO); ICD reasonable for suspected arrhythmic syncope + LV dysfunction (Class IIa, B-NR)
+## Related Topics & Sources
 
-### Cause-Specific Management: Channelopathies
-- **Brugada**: ICD reasonable for suspected arrhythmic syncope (IIa); NOT for reflex-mediated syncope (III); cardiac event rate 1.9%/yr in syncope, 0.5% asymptomatic
-- **Short-QT (QTc ≤340 ms)**: ICD may be considered for suspected arrhythmic syncope (IIb)
-- **LQTS**: Beta-blockers = Class I; syncope → 6–12× risk of fatal/near-fatal events; ICD on failing/intolerant beta-blocker (IIa); LCSD for recurrent refractory (IIa)
-- **CPVT**: Exercise restriction (Class I); beta-blockers (Class I); flecainide for breakthrough (IIa); ICD for refractory (IIa); LCSD for refractory (IIb)
-- **Early repolarization**: ICD may be considered with FHx cardiac arrest (IIb); EPS = Class III Harm
+### Related Topics
+- [[concepts/Vasovagal-Syncope]]: most common reflex syncope subtype; pharmacotherapy, BioSync CLS, and CNA details
+- [[concepts/Orthostatic-Hypotension]]: second major noncardiac syncope etiology
+- [[concepts/POTS]]: related orthostatic intolerance syndrome without classic OH
+- [[concepts/Atrioventricular-Block]]: bradycardic cardiac syncope and pacing indications
+- [[concepts/Sinus-Node-Dysfunction]]: bradycardic cardiac syncope
+- [[concepts/Permanent-Pacing-Indications]]: pacing criteria across intrinsic conduction disease and reflex syncope
+- [[entities/ICD]]: device therapy for arrhythmic and structural cardiac syncope
+- [[concepts/Sudden-Cardiac-Death]]: overlapping risk stratification in cardiac syncope
+- [[concepts/HCM-Risk-SCD]]: unexplained syncope as an SCD predictor in HCM
+- [[concepts/Arrhythmogenic-Cardiomyopathy]]: syncope as an ICD evaluation trigger
+- [[concepts/Left-Cardiac-Sympathetic-Denervation]]: adjunct for refractory LQTS and CPVT syncope
 
-### Psychogenic Pseudosyncope
-- Apparent but not true LOC; suspect in frequent (even daily) events mimicking VVS
-- Tilt-table testing: apparent unconsciousness with normal hemodynamics + normal EEG = pseudosyncope (Class IIa, B-NR)
-- Psychiatric evaluation and treatment indicated
-
-### Uncommon Conditions Associated with Syncope
-- Subclavian steal syndrome, pulmonary hypertension, pacemaker syndrome, cardiac tamponade, aortic dissection — uncommon but important structural causes requiring targeted investigation
-
-### Hospital Authority protocol — assessment and vasovagal management
-
-- **History structured as the 3Ps before the event** — provokers (activity), posture, prodrome — then the event itself including any witness account, then recovery (autonomic symptoms, confusion, drowsiness).
-- **Short-term high-risk criteria** prompting admission or intensive evaluation: syncope while supine or on exertion; palpitations at the time; chest pain, breathlessness, abdominal pain or headache; ECG showing acute ischaemia, VT, AF, sinus bradycardia <50, BBB or IVCD ≥120 ms, LVH, Q waves, pre-excitation, long or short QT, Brugada pattern or ARVC features; and important comorbidity including acute GI bleeding, severe anaemia, electrolyte disturbance, or unexplained SBP <90 mmHg.
-- **Vasovagal management:** hydration ± salt; trigger avoidance; isometric counter-manoeuvres at the prodrome; reduce hypotensive drugs targeting SBP 140 mmHg (class IIa); fludrocortisone 50–300 µg; midodrine 2.5 mg BD to 15 mg TDS; dual-chamber pacing in selected cases (IIa/IIb). ([[sources/Handbook-HA-2024]], rating: high)
-
-## Contradictions / Open Questions
-
-- **The 140 mmHg systolic target for cutting hypotensive drugs in vasovagal syncope is uncited and sits above every goal on the wiki's hypertension pages.** It is a floor set to prevent recurrence rather than a target to treat towards, but nothing on this page says what to do when the same patient also has hypertension — where the guidance is to treat below 130, and the advice here is to accept 140. ([[sources/Handbook-HA-2024]], rating: high)
-- Risk scores from multiple studies fail to outperform clinical judgment — reason unclear; possibly reflects the heterogeneity of syncope populations and composite endpoint issues [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- **ESC 2018 vs ACC/AHA/HRS 2017 discordance:** ESC strongly recommends syncope units and earlier ILR use for unexplained syncope/falls; ACC/AHA/HRS does not. This may reflect European vs North American practice divergence rather than evidence-based superiority. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- Optimal threshold for ICM implantation vs continued external monitoring is not defined; cost varies substantially by setting
-- **Does better arrhythmia detection actually help the patient?** ASPIRED (NEJM 2026; n=2,234) is the first randomized answer and it is negative: 14-day ambulatory monitoring at the index ED visit **tripled detection** of clinically significant arrhythmia (22.0% vs 9.0%) and **halved the time to detection** (22 vs 54.5 days), increased antiarrhythmic and pacemaker therapy, and yet produced **no reduction in patient-reported syncope** (1.37 vs 1.58; IRR 0.89, NS) and identical recurrence (27.9% vs 28.6%). Every other argument on this page for monitoring — diagnostic yield, cost per diagnosis, earlier ILR use — is a **surrogate**, and this trial is the first test of whether the surrogate delivers. It does not, at 1 year. **Countervailing signal:** all-cause mortality was halved (1.5% vs 2.9%; OR 0.50; 0.27–0.93), a secondary outcome unadjusted for multiplicity. Whether detection helps on a mortality axis but not a symptom axis is now the central open question in syncope monitoring ([[sources/Syncope-ASPIRED-NEJM-2026]] — very high)
-- **Why might detection not reduce syncope?** Three possibilities the trial does not resolve: (1) much detected arrhythmia is **not** the cause of the syncope — non-sustained VT was detected 8× more often (10.0% vs 1.2%) yet is frequently incidental; (2) treating the arrhythmia may not abolish symptoms if a reflex or orthostatic mechanism coexists, which is common in older patients with mixed mechanisms; (3) the trial population had **lower recurrence than assumed** (~28% vs the 42.5% used for powering), so a modest true effect could have been missed ([[sources/Syncope-ASPIRED-NEJM-2026]] — very high)
-- Role of structured syncope management units in North American healthcare systems: promising diagnostic yield reduction in European data but not studied in NA healthcare context
-- ICD vs observation for unexplained syncope in non-ischemic CMP is debated (tension with DANISH trial showing no all-cause mortality benefit for primary prevention in NICM) — see [[concepts/ICD]]
-- Cardiac syncope in Brugada with reflex features: distinguishing arrhythmic vs vasovagal mechanism can be challenging; overlap not fully characterized
-- **Cardioneural ablation:** Promising but evidence remains preliminary; multiple RCTs ongoing; optimal patient selection, technique, and long-term efficacy unknown. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- **Unexplained falls in older adults:** Optimal diagnostic pathway and management for syncope presenting as falls is not established. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- **Fludrocortisone for OH/VVS:** Widely used but evidence not definitive — POST 2 narrowly missed significance (HR 0.69; P=0.07); Cochrane review inconclusive. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-
-## Connections
-- Related to [[concepts/Vasovagal-Syncope]] — most common form of syncope
-- Related to [[concepts/Orthostatic-Hypotension]] — second major noncardiac cause
-- Related to [[concepts/Carotid-Sinus-Syndrome]] — less common reflex cause
-- Related to [[concepts/POTS]] — related autonomic syndrome; not true syncope per se
-- Related to [[entities/ICD]] — key therapy for cardiac syncope in structural/inheritable disease
-- Related to [[concepts/Permanent-Pacing-Indications]] — bradycardic and reflex-mediated syncope
-- Related to [[concepts/Sudden-Cardiac-Death]] — cardiac syncope risk stratification overlap
-- Related to [[concepts/HCM-Risk-SCD]] — syncope as SCD predictor in HCM
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy]] — syncope triggers ICD evaluation
-- Related to [[concepts/Sinus-Node-Dysfunction]] — bradycardic syncope
-- Related to [[concepts/Atrioventricular-Block]] — bradycardic syncope
-
-## Sources
+### Sources
 - [[sources/syncope-aha-acc-hrs-2017]]
+- [[sources/2018-ESC-Guidelines-EHJ-2018]]
+- [[sources/Cardiac-Pacing-Cardiac-EHJ-2021]]
+- [[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024]]
 - [[sources/Syncope-Kenny-NEJM-2026]]
 - [[sources/Syncope-ASPIRED-NEJM-2026]]
 - [[sources/Handbook-HA-2024]]
+- [[sources/Cardiac-Pacing-Severe-EHJ-2021]]
+- [[sources/Cardioneuroablation-Reflex-Syncope-JACCEP-2023]]

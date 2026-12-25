@@ -2,164 +2,102 @@
 dg-publish: true
 title: "Amiodarone Pulmonary Toxicity"
 tags: [amiodarone, drug-induced-lung-disease, pulmonary-toxicity, antiarrhythmic-drugs, drug-toxicity]
-last_updated: 2026-05-16
+last_updated: 2026-12-26
+aliases: ["APT", "Amiodarone-Induced Pneumonitis", "Amiodarone Lung Toxicity"]
+summary: "Drug-induced lung injury affecting 1-15% of amiodarone-treated patients, distinguished from ubiquitous asymptomatic lipoid effect and managed by withdrawal plus prolonged slow corticosteroid taper."
 ---
 
 # Amiodarone Pulmonary Toxicity
 
-## Definition
-Amiodarone pulmonary toxicity (APT) is a spectrum of drug-induced lung injury affecting 1–15% of amiodarone-treated patients (cumulative incidence 4.2%/7.8%/10.6% at 1/3/5 years), arising from extreme pulmonary sequestration of amiodarone and its metabolite desethylamiodarone (100–500× lung-to-serum concentration ratio). A key clinical distinction separates "amiodarone effect" (ubiquitous asymptomatic lipoid pneumonia — present in virtually all treated patients, NOT a reason to stop the drug) from "amiodarone toxicity" (distinct inflammatory patterns requiring intervention). Diagnosis is by exclusion; DLCO is the earliest functional marker. Hospitalisation mortality is 21–33%; ARDS mortality ~50%.
+## Introduction
+Amiodarone pulmonary toxicity (APT) affects 1–15% of treated patients (4.2%/7.8%/10.6% at 1/3/5 years) due to 100–500× lung sequestration of amiodarone and desethylamiodarone. Crucially, the ubiquitous asymptomatic "amiodarone effect" (lipoid pneumonia) is distinct from inflammatory "amiodarone toxicity" requiring intervention. Diagnosis is by exclusion, hospitalization mortality is 21–33%, and ARDS mortality approaches 50%.
 
----
+## Guideline Recommendations Summary
 
-## Key Concepts
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Baseline and serial screening | • Obtain baseline CXR and PFTs with DLCO before starting amiodarone<br>• Repeat PFTs and imaging every 3 to 6 months in high-risk patients | • Routine serial PFTs are unrewarding in standard low-dose therapy<br>• Patient education and watchful waiting suffice for low-risk patients | Expert consensus ([[sources/amiodarone-pulmonary-clin-chest-2004\|APT Review 2004]]) |
+| Interpreting isolated DLCO decline | • Do not stop amiodarone for isolated DLCO drop without clinical or imaging findings<br>• Stable serial DLCO excludes clinically significant APT | • >=15% drop marks sensitivity and >=30% marks specificity<br>• Only one-third with isolated decline develop overt APT | Observational consensus ([[sources/amiodarone-pulmonary-clin-chest-2004\|APT Review 2004]]; [[sources/amiodarone-pulmonary-drugsafety-2010\|APT Drug Safety 2010]]) |
+| Biopsy and diagnostic exclusion | • Diagnose APT clinically after excluding HF (diuresis trial) and infection<br>• Generally avoid surgical lung biopsy | • Surgical biopsy carries high risk of rapid, fatal postoperative ARDS<br>• Transbronchial biopsy reserved for urgent unresolved cases at 1 to 2 months | Expert consensus ([[sources/amiodarone-pulmonary-drugsafety-2010\|APT Drug Safety 2010]]) |
+| Pharmacologic treatment | • Discontinue amiodarone under cardiology supervision<br>• Initiate prednisolone 0.5 to 1 mg/kg/day for substantial infiltrates or hypoxemia | • Duration often 1 yr due to slow lung washout; taper <=5 mg/day steps<br>• Dose reduction plus steroids may suffice when cessation is impossible | Observational consensus; no RCT ([[sources/amiodarone-pulmonary-clin-chest-2004\|APT Review 2004]]; [[sources/amiodarone-pulmonary-drugsafety-2010\|APT Drug Safety 2010]]) |
+| Perioperative and contrast precautions | • Avoid high-FiO2 ventilation during cardiac or pulmonary surgery<br>• Use iodinated contrast media cautiously | • High-FiO2 trigger carries ~50% ARDS fatality<br>• Fatal contrast-associated ARDS reported in isolated cases | Expert consensus ([[sources/amiodarone-pulmonary-clin-chest-2004\|APT Review 2004]]) |
 
-### Amiodarone Effect vs Amiodarone Toxicity — Key Distinction
-- **"Amiodarone effect" (lipoid pneumonia):** Present in virtually ALL patients on chronic amiodarone; foamy macrophages occupy intra-alveolar and interstitial space; causes progressive but asymptomatic DLCO reduction in patients with normal lung reserve; NOT a reason to stop amiodarone; NOT equivalent to toxicity
-- **"Amiodarone toxicity":** Clinically distinct inflammatory lung reaction patterns requiring intervention; encompasses 9 discrete patterns (CEP, COP, AFOP, amiodaronoma, NSIP-like, IPF-like, DIP, ALI/ARDS, DAH)
-- Foamy macrophages in BAL = marker of **exposure** only, NOT toxicity; their **absence** makes APT unlikely but does not exclude it
-- [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+## Detailed Discussion
 
-### Pathophysiologic Basis — Three Mechanisms
-- **1. Direct cytotoxic:** Amiodarone disrupts lysosomal membranes via protein C activation → releases toxic oxygen radicals → caspase pathway → apoptosis of alveolar epithelial cells (AECs); lysosomal phospholipase inhibition → phospholipid accumulation → lamellar inclusions in macrophage lysosomes
-- **2. Immune-mediated:** Th1/Th2 lymphocyte imbalance; alveolar macrophages release TNF-α and TGF-β; genetically predisposed patients are at higher risk
-- **3. Angiotensin enzyme system:** Amiodarone upregulates angiotensinogen mRNA/protein in AECs; angiotensin II (elevated in chronic HF) enhances amiodarone-induced AEC apoptosis → synergistic lung damage; mechanistically explains why ACE inhibitors/ARBs appear protective
-- Lung tissue concentration: **100× (Am) and 500× (DEAm)** above serum — direct cytotoxicity even at therapeutic serum levels; drug persists **up to 1 year** after cessation; DEAm penetrates tissues ~5× more than parent molecule and acts as sustained-release reservoir
-- No dose or duration threshold has been established to avoid toxicity
-- [[sources/amiodarone-pulmonary-clin-chest-2004]], rating: medium; [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+### Amiodarone Effect Versus Amiodarone Toxicity
+Virtually all patients on chronic amiodarone develop an "amiodarone effect"—ubiquitous lipoid pneumonia marked by intra-alveolar and interstitial foamy macrophages and progressive asymptomatic DLCO reduction in those with normal reserve. This represents drug exposure, not toxicity, and does not justify stopping therapy ([[sources/amiodarone-pulmonary-drugsafety-2010|APT Drug Safety 2010]], rating: medium). By contrast, "amiodarone toxicity" encompasses clinically distinct inflammatory lung reactions across nine recognized patterns. Foamy macrophages on bronchoalveolar lavage (BAL) confirm exposure rather than toxicity; their absence makes APT unlikely but does not exclude it.
 
-### Epidemiology and Risk Factors
-- Cumulative prevalence 1–15%; dose-linked but NOT strictly dose-dependent: 0.1–0.5% at ≤200 mg/day; 5–15% at ≥500 mg/day; up to 50% at 1200 mg/day
-- **Quantitative cumulative incidence:** 4.2% at 1 year → 7.8% at 3 years → 10.6% at 5 years
-- **VANISH2 RCT real-world data (2025):** Among 213 patients randomized to antiarrhythmic drug therapy (sotalol or amiodarone) in a high-intensity, monitored RCT context over median 4.3 years: 1 patient (0.5%) died from pulmonary toxicity attributed to AAD treatment; 7 patients (3.3%) had pulmonary infiltrates or fibrosis attributed to AAD treatment; total of 46 patients (21.6%) had any nonfatal adverse event (pulmonary, GI, neurological, thyroid, hepatic) leading to drug discontinuation or dose reduction. ([[sources/vt-ablation-vanish2-nejm-2025]], rating: very high)
-- **Age is the strongest risk factor:** 3-fold increase per 10-year age increment over 60; DLCO decline accelerated in elderly
-- **Cumulative dose:** >10 g is an independent risk factor; risk persists up to 150 g cumulative; high DEAm plasma levels during maintenance = independent risk factor
-- Risk factors: male sex, age >40 years, cumulative exposure, pre-existing poor pulmonary function, emphysema, prior pneumonectomy
-- **Pre-existing lung disease (AFFIRM trial data):** Associated with higher rate of *diagnosed* APT but does **NOT** increase pulmonary death or all-cause mortality; cautious amiodarone use acceptable even in elderly AF patients with pre-existing lung disease; pretreatment DLCO >45% is NOT an independent risk factor for APT
-- **ACE inhibitors / ARBs potentially protective:** Two retrospective studies show lower APT rates in patients on ACE-I/ARBs (supported by angiotensin pathway mechanism); not yet standard of care
-- **Specific high-risk scenarios:** high FiO₂ during cardiac or pulmonary surgery → ARDS (~50% fatality); iodinated contrast media → fatal ARDS (cases reported); ICD implantation → ARDS up to 10%; dose doubling; sudden corticosteroid withdrawal; pulmonary angiography
-- Diagnosis typically made ~2 months after symptom onset — significant diagnostic delay
-- [[sources/amiodarone-pulmonary-clin-chest-2004]], rating: medium; [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+### Pathophysiology, Epidemiology, and RCT Toxicity Data
+Three mechanisms drive APT ([[sources/amiodarone-pulmonary-clin-chest-2004|APT Review 2004]], rating: medium; [[sources/amiodarone-pulmonary-drugsafety-2010|APT Drug Safety 2010]]):
 
-### Clinical Patterns — Full Taxonomy
+1. **Direct cytotoxicity:** Lysosomal membrane disruption via protein C activation generates reactive oxygen species and caspase-mediated apoptosis of alveolar epithelial cells (AECs), while lysosomal phospholipase inhibition creates phospholipid lamellar inclusions.
+2. **Immune-mediated injury:** Th1/Th2 imbalance and alveolar macrophage release of TNF-alpha and TGF-beta promote injury in genetically predisposed patients.
+3. **Angiotensin enzyme system:** Amiodarone upregulates AEC angiotensinogen mRNA and protein; elevated angiotensin II (as in chronic HF) synergistically enhances AEC apoptosis.
 
-#### Acute Presentations
-- **ALI/ARDS:** Abrupt onset, rapid progression; ~50% fatality; diffuse bilateral infiltrates; overlapping COP + DAD histology (AFOP type); triggered by high FiO₂, cardiothoracic surgery, iodinated contrast, sudden corticosteroid withdrawal; can occur as early as day 2 of treatment or with cumulative IV doses as low as 1000–1500 mg
-- **Diffuse alveolar haemorrhage (DAH):** Rare; haemoptysis; may relate to lymphocytic vasculitis of small capillaries; antiglomerular membrane antibodies reported
-- **Bronchospasm / angioedema:** Anaphylactic-type reactions; fully reversible with treatment
-- [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+Lung concentrations reach 100× (amiodarone) and 500× (desethylamiodarone, DEAm) above serum; DEAm penetrates tissue ~5× more efficiently than parent drug, acts as a sustained-release reservoir, and persists up to 1 year after cessation. No safe dose or duration threshold eliminates risk.
 
-#### Subacute / Chronic Presentations
-- **Subacute infiltrative pneumonitis (most common):** Progressive dyspnoea + nonproductive cough + pleuritic chest pain over weeks to months; asymmetric bilateral infiltrates; HRCT shows ground-glass opacities, high attenuation areas, subpleural distribution with right upper lobe predilection; exudative pleural effusion in up to 1/3
-- **Chronic organising pneumonia (COP):** Indistinguishable from idiopathic; bilateral consolidation + ground-glass opacities, often peripheral; migratory infiltrates; SOB, cough, fever, pleuritic pain
-- **Chronic eosinophilic pneumonia (CEP):** Rare; peripheral blood or BAL eosinophilia >25%; may be asymptomatic or with transient infiltrates
-- **Acute fibrinous and organising pneumonia (AFOP):** Variant that does not meet DAD/COP/CEP criteria; fulminant presentation with poor prognosis; intra-alveolar fibrin + organising pneumonia + type II cell hyperplasia
-- **Nodules / masses ("amiodaronoma"):** Single or multiple subpleural masses; right upper lobe predominant; **PET-positive** — frequent initial misdiagnosis as malignancy; may cavitate or show a halo
-- **NSIP-like:** Interstitial reticular opacities, traction bronchiectasis; more reversible than UIP pattern
-- **IPF-like:** Severe interstitial fibrosis, honeycombing at lung bases; difficult to distinguish from true IPF; amiodarone-related fibrosis appears milder and more slowly progressive; adversely impacts life expectancy
-- **DIP (desquamative interstitial pneumonia):** Acute onset; diffuse AIP with respiratory failure may require mechanical ventilation
-- **Subclinical APT:** Normal CXR but HRCT abnormalities (ground-glass, small alveolar opacities, septal lines); increased BAL inflammatory cells; reversible upon drug cessation; uncertain progression risk to overt APT
-- [[sources/amiodarone-pulmonary-clin-chest-2004]], rating: medium; [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+Cumulative prevalence is 1–15% (4.2% at 1 yr, 7.8% at 3 yr, 10.6% at 5 yr): 0.1–0.5% at ≤200 mg/day, 5–15% at ≥500 mg/day, and up to 50% at 1,200 mg/day. Age is the strongest risk factor (3-fold increase per 10-year increment over 60; accelerated DLCO decline). Additional risks include cumulative dose >10 g (persisting up to 150 g), high maintenance DEAm plasma levels, male sex, age >40 years, poor baseline lung function, emphysema, and prior pneumonectomy. In AFFIRM, pre-existing lung disease increased *diagnosed* APT without increasing pulmonary death or all-cause mortality; pretreatment DLCO >45% was not an independent risk factor. Specific acute triggers include high FiO₂ during cardiothoracic surgery (~50% ARDS fatality), iodinated contrast media, ICD implantation (ARDS up to 10%), dose doubling, sudden corticosteroid withdrawal, and pulmonary angiography. Diagnosis averages ~2 months after symptom onset ([[sources/amiodarone-pulmonary-clin-chest-2004|APT Review 2004]]; [[sources/amiodarone-pulmonary-drugsafety-2010|APT Drug Safety 2010]]).
 
-#### Pleural / Pericardial Involvement
-- Pleural effusion: rare; unilateral or bilateral; small-to-moderate exudate; lymphocytic or neutrophilic predominance; isolated effusion without parenchymal disease extremely rare
-- Pleural thickening: common adjacent to peripheral parenchymal lesions
-- Drug-induced lupus: rare; pleuropericarditis + ANA + antihistone antibodies; resolves after drug withdrawal
-- [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+- **VANISH2 RCT data:** Among 213 patients randomized to AAD therapy (sotalol or amiodarone) over median 4.3 years, 1 (0.5%) died from AAD-attributed pulmonary toxicity, 7 (3.3%) developed pulmonary infiltrates or fibrosis, and 46 (21.6%) had any nonfatal adverse event causing discontinuation or dose reduction ([[sources/vt-ablation-vanish2-nejm-2025|VANISH2]], rating: very high).
+- **VANISH RCT context:** Among 127 patients randomized to escalated AAD therapy (amiodarone or mexiletine), 2 drug-attributed deaths resulted from pulmonary toxicity ([[sources/Ventricular-Tachycardia-Ablation-NEJM-2016|VANISH]], rating: high).
 
-### Diagnostic Approach
+### Diagnostic Algorithm and Biomarkers
+Workup follows seven structured steps ([[sources/amiodarone-pulmonary-clin-chest-2004|APT Review 2004]]): (1) drug history with CXR and HRCT; (2) PFTs with DLCO compared against baseline; (3) BAL; (4) diuresis trial (partial clearing indicates LV failure; persistent opacities favor APT evaluation); (5) discontinue amiodarone under cardiology guidance and observe 1–2 months; (6) add corticosteroids for substantial imaging involvement or hypoxemia; and (7) reassess alternative diagnoses or transbronchial biopsy if unimproved at 1–2 months.
 
-#### Clinical Algorithm
-1. Drug history; detailed imaging (CXR + HRCT)
-2. PFTs with DLCO vs pre-treatment baseline
-3. BAL
-4. Diuresis trial — partial clearing = LV failure component; persistent opacities → continue evaluating for APT
-5. Confident diagnosis → discontinue amiodarone (under cardiological guidance); observe 1–2 months
-6. Add corticosteroids if substantial imaging involvement or hypoxaemia
-7. No improvement at 1–2 months → consider alternative diagnoses; consider transbronchial biopsy
-- [[sources/amiodarone-pulmonary-clin-chest-2004]], rating: medium
+| Diagnostic Modality | Key Performance / Findings | Clinical Caveat |
+|---|---|---|
+| DLCO (PFTs) | • Earliest functional marker; least confounded by LV failure<br>• >=15% drop (sensitivity), >=30% drop (specificity) | • Isolated drop does not stop drug (1/3 progress to overt APT)<br>• Persistent drop common despite clearing; steeper in COPD |
+| KL-6 (MUC1 mucin) | • Type II pneumocyte injury marker (>500 U/mL)<br>• Sens 25%, spec 91%, PPV 22%, NPV 92% | • Useful to rule out APT, insufficient alone to stop drug<br>• Elevated in other ILDs/sarcoidosis; single low-dose cohort |
+| CT density | • >70 HU suggests iodine-rich amiodarone lesions<br>• High liver/spleen attenuation marks deposition | • Absent in 27 to 55% of confirmed APT (cannot rule out)<br>• Differential: calcification, talcosis, iodinated oil, silicoproteinosis, amyloid |
+| BAL | • Lymphocytic 21%, neutrophilic 26%, mixed 33%, normal 20%<br>• Eosinophilia ~50%; CD4/CD8 usually <1 (rises post-stop) | • Reflects exposure, not toxicity specificity<br>• No cellular pattern predicts irreversible fibrosis |
+| Lung biopsy | • Transbronchial biopsy reserved for urgent cases<br>• Surgical biopsy generally avoided | Surgical biopsy carries high post-procedure ARDS mortality |
 
-#### KL-6 (MUC1 Mucin)
-- Expressed on type II pneumocytes; marker of alveolar epithelial cell injury
-- Sensitivity 25%, specificity 91%, PPV 22%, **NPV 92%** at cut-off >500 U/mL
-- **High NPV = useful to rule OUT APT;** insufficient alone to stop amiodarone
-- Also elevated in other ILDs and sarcoidosis; data from single low-dose cohort — may not generalise to high-dose regimens
-- [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+### Management and Corticosteroid Taper
+Stop amiodarone under cardiology supervision and substitute an alternative AAD or ICD; cessation alone suffices only for limited disease. For substantial radiographic disease or hypoxemia, start prednisolone 0.5–1 mg/kg/day until definite clinical and radiographic response ([[sources/amiodarone-pulmonary-clin-chest-2004|APT Review 2004]]; [[sources/amiodarone-pulmonary-drugsafety-2010|APT Drug Safety 2010]]). Because drug persists in lung tissue for up to 1 year, treatment often spans 12 months with slow taper reductions (≤5 mg/day steps). Early withdrawal (2–3 months) or aggressive tapering risks severe or fatal relapse, which persists up to 8 months after complete cessation. If amiodarone cannot be stopped, lowest effective dose plus corticosteroids has achieved control in selected patients. Screen simultaneously for thyroid, hepatic, and ocular toxicity, and follow serial PFTs, thyroid panels, and ECGs. Radiographic clearing exceeds 85% at 1–3 months, though residual opacities or fibrosis persist in the remainder; patient education accelerates early diagnosis.
 
-#### CT Density
-- >70 HU is suggestive of amiodarone-related lesions (iodine content)
-- **Absent in 27–55% of patients** with confirmed APT — cannot be used to rule out APT
-- High liver/spleen attenuation = drug deposition (not necessarily toxicity)
-- Differential for high-density lesions: metastatic pulmonary calcification, talcosis, iodinated oil embolism, silicoproteinosis, amyloidosis — interpret in clinical context
-- [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+## Other Subtopics & Evidences
 
-#### BAL
-- BAL indicates **exposure** but has no specificity for **toxicity**
-- Cellular pattern (variable): lymphocytic 21%, neutrophilic 26%, mixed 33%, normal 20%; eosinophilia in ~50% regardless of cellular profile
-- CD4/CD8 ratio usually <1; increases after drug discontinuation
-- No cellular BAL pattern predicts detrimental outcome or irreversible fibrosis
-- [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+### Clinical Pattern Taxonomy (Acute, Subacute/Chronic, and Pleural)
 
-#### Lung Biopsy
-- **Surgical lung biopsy: generally AVOID** — high risk of post-procedure ARDS with rapid progression and high mortality; diagnosis is by clinical exclusion
-- Transbronchial biopsy: when diagnosis urgently required (pre-surgery, amiodarone cannot be stopped, no response by 1–2 months)
-- [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+| Acuity | Pattern | Core Imaging, Histology, and Clinical Features |
+|---|---|---|
+| Acute | ALI / ARDS | • Abrupt rapid progression; ~50% fatality; diffuse bilateral infiltrates<br>• COP + DAD (AFOP) overlap; triggered by high FiO2, surgery, contrast, steroid withdrawal; as early as day 2 or 1,000 to 1,500 mg IV |
+| Acute | Diffuse alveolar hemorrhage (DAH) | • Rare; hemoptysis; small-capillary lymphocytic vasculitis<br>• Antiglomerular basement membrane antibodies reported |
+| Acute | Bronchospasm / angioedema | Anaphylactic-type reaction; fully reversible with treatment |
+| Subacute/Chronic | Subacute infiltrative pneumonitis (most common) | • Progressive dyspnea, nonproductive cough, pleuritic pain over weeks to months<br>• Asymmetric bilateral HRCT ground-glass, high attenuation, subpleural RUL predilection; exudative effusion in up to 1/3 |
+| Subacute/Chronic | Chronic organizing pneumonia (COP) | • Bilateral peripheral consolidation + ground-glass; migratory infiltrates<br>• Indistinguishable from idiopathic COP; fever, cough, dyspnea, pleuritic pain |
+| Subacute/Chronic | Chronic eosinophilic pneumonia (CEP) | • Rare; peripheral blood or BAL eosinophilia >25%<br>• May be asymptomatic with transient infiltrates |
+| Subacute/Chronic | AFOP | • Fulminant variant failing DAD/COP/CEP criteria; poor prognosis<br>• Intra-alveolar fibrin, organizing pneumonia, type II cell hyperplasia |
+| Subacute/Chronic | Nodules / masses ("amiodaronoma") | • Single or multiple subpleural RUL-predominant masses; may cavitate or show halo<br>• PET-positive; frequently misdiagnosed initially as malignancy |
+| Subacute/Chronic | NSIP-like | • Interstitial reticular opacities and traction bronchiectasis<br>• More reversible than UIP pattern |
+| Subacute/Chronic | IPF-like | • Severe basilar fibrosis and honeycombing; adversely impacts survival<br>• Milder and more slowly progressive than true IPF |
+| Subacute/Chronic | Desquamative interstitial pneumonia (DIP) | • Acute onset; diffuse interstitial pneumonia<br>• Respiratory failure may require mechanical ventilation |
+| Subacute/Chronic | Subclinical APT | • Normal CXR with HRCT ground-glass, small alveolar opacities, septal lines<br>• Elevated BAL inflammatory cells; reversible on cessation |
+| Pleural/Pericardial | Effusion, thickening, drug-induced lupus | • Small-to-moderate exudative effusion (lymphocytic or neutrophilic); isolated effusion extremely rare<br>• Pleural thickening near peripheral lesions; rare lupus pleuropericarditis (ANA, antihistone) resolves on withdrawal |
 
-### DLCO as the Key Monitoring Biomarker
-- Earliest functional abnormality in APT; least affected by co-existing left heart failure (unlike other PFT parameters)
-- Sensitivity threshold: ≥15% decrease from baseline; specificity threshold: ≥30% decrease from baseline
-- **Isolated DLCO decrease without clinical/imaging evidence does NOT warrant stopping amiodarone** (overt APT develops in only 1/3 of such patients)
-- **Stable DLCO in serial measurements excludes clinically significant APT**
-- Persistent post-treatment DLCO reduction common despite imaging clearance (APT + emphysema combined)
-- Decline significantly greater in patients with pre-existing COPD
-- [[sources/amiodarone-pulmonary-clin-chest-2004]], rating: medium; [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+### Protective Signal of ACE Inhibitors and ARBs
+Because amiodarone upregulates angiotensinogen and angiotensin II enhances AEC apoptosis, two retrospective studies found lower APT rates in patients receiving ACE inhibitors or ARBs; this remains hypothesis-generating rather than standard of care ([[sources/amiodarone-pulmonary-drugsafety-2010|APT Drug Safety 2010]]).
 
-### Management
-- **Discontinue amiodarone** under cardiological supervision; substitute with another AAD or ICD in collaboration with cardiologist; drug cessation alone sufficient only for limited disease
-- **Corticosteroids** (no RCT evidence; strong observational support):
-  - Prednisolone 0.5–1 mg/kg/day; maintain until definite clinical + radiographic response
-  - Duration often **1 year** (drug persists in lung tissue for up to 1 year after stopping)
-  - Taper slowly: **≤5 mg/day reduction** — aggressive reductions trigger severe relapse; relapse risk persists up to **8 months after complete cessation**
-  - **Early withdrawal (2–3 months) → recurrence**, which may be more severe and potentially fatal
-- **If amiodarone absolutely essential:** lowest possible dose + corticosteroids combination has been used successfully
-- Screen for multi-system toxicity at time of APT diagnosis (thyroid, liver, eye)
-- Regular follow-up: PFTs (disease progression), thyroid hormones (dysfunction after cessation), ECG (rhythm monitoring)
-- Radiographic clearing >85% at 1–3 months; residual opacities or progression to fibrosis in remainder
-- Patient education about APT risk is essential — early diagnosis clearly improves outcome
-- Mortality with hospitalisation: **21–33%**; ARDS: ~50%; all rates higher in elderly
-- [[sources/amiodarone-pulmonary-clin-chest-2004]], rating: medium; [[sources/amiodarone-pulmonary-drugsafety-2010]], rating: medium
+## Knowledge Gaps
+- **No RCT for corticosteroids in APT:** Dosing (0.5–1 mg/kg/day), duration (often 1 year), and timing rest on observational data and consensus ([[sources/amiodarone-pulmonary-clin-chest-2004|APT Review 2004]]; [[sources/amiodarone-pulmonary-drugsafety-2010|APT Drug Safety 2010]]).
+- **Optimal taper step size:** The 2010 review warns against reductions >5 mg/day, whereas the 2004 review specifies a 6-month minimum without a per-step cap; no systematic data define optimal tapering despite relapse up to 8 months post-cessation ([[sources/amiodarone-pulmonary-drugsafety-2010|APT Drug Safety 2010]]).
+- **Continuation during APT:** Combining dose reduction with corticosteroids for life-threatening arrhythmias lacks systematic outcome data ([[sources/amiodarone-pulmonary-clin-chest-2004|APT Review 2004]]).
+- **Isolated DLCO decline threshold:** Watching rather than stopping despite a 15–30% decline feels counterintuitive, yet only one-third progress to overt APT ([[sources/amiodarone-pulmonary-clin-chest-2004|APT Review 2004]]).
+- **ACE inhibitor/ARB protection:** Retrospectively supported but unstudied prospectively ([[sources/amiodarone-pulmonary-drugsafety-2010|APT Drug Safety 2010]]).
+- **KL-6 and CT density limitations:** KL-6 NPV (92%) comes from one low-dose cohort with 25% sensitivity; CT >70 HU is absent in 27–55% of confirmed cases ([[sources/amiodarone-pulmonary-drugsafety-2010|APT Drug Safety 2010]]).
+- **Link to idiopathic pulmonary fibrosis:** Prior amiodarone exposure as an IPF risk factor remains suggested but unproven given NSIP/UIP histologic overlap ([[sources/amiodarone-pulmonary-clin-chest-2004|APT Review 2004]]).
 
-### Prevention and Monitoring
-- Lowest effective amiodarone dose; careful patient selection
-- Baseline CXR + PFTs (including DLCO) mandatory before starting
-- High-risk patients: PFTs + imaging every 3–6 months
-- Standard low-dose patients: routine serial PFTs probably unrewarding; patient education + watchful waiting
-- **Avoid high-FiO₂ ventilation** in amiodarone-treated patients undergoing surgery
-- **Caution with iodinated contrast media** in amiodarone-treated patients
-- [[sources/amiodarone-pulmonary-clin-chest-2004]], rating: medium
+## Related Topics & Sources
 
----
+### Related Topics
+- [[entities/Amiodarone]]: causative drug; full pharmacology, indications, and multisystem toxicity
+- [[concepts/Amiodarone-Induced-Thyroid-Disorders]]: co-occurring toxicity; thyrotoxicosis can amplify dyspnea
+- [[concepts/Drug-Induced-Arrhythmia]]: arrhythmia management context when APT forces discontinuation
+- [[entities/Heart-Failure]]: primary differential (interstitial pulmonary edema); elevated angiotensin II increases APT risk
 
-## Contradictions / Open Questions
-- **No RCT for corticosteroid efficacy in APT:** All evidence is observational or case-series. Dose (0.5–1 mg/kg/day) and duration (often 1 year) recommendations are consensus-based. No head-to-head comparison of early vs delayed initiation. ([[sources/amiodarone-pulmonary-clin-chest-2004]], [[sources/amiodarone-pulmonary-drugsafety-2010]])
-- **Corticosteroid taper rate:** The 2010 review cautions against reductions >5 mg/day; the 2004 review recommends minimum 6 months without specifying a per-step limit. No RCT or systematic data define the optimal taper rate; aggressive tapers documented to trigger fatal relapse up to 8 months after cessation. ([[sources/amiodarone-pulmonary-drugsafety-2010]])
-- **Amiodarone continuation in APT:** Dose reduction + corticosteroids may achieve adequate control in patients with life-threatening arrhythmias who cannot stop the drug. No systematic data exist to guide this decision. ([[sources/amiodarone-pulmonary-clin-chest-2004]], [[sources/amiodarone-pulmonary-drugsafety-2010]])
-- **Isolated DLCO decrease — watch or stop?:** DLCO decrease ≥15–30% without clinical or imaging evidence does NOT warrant discontinuation, since overt APT develops in only 1/3 of such patients. Counter-intuitive given the toxicity profile; requires well-calibrated threshold approach. ([[sources/amiodarone-pulmonary-clin-chest-2004]])
-- **ACE inhibitor/ARB protection:** Two retrospective studies suggest lower APT rates in patients on ACE-I/ARBs (mechanistically supported by angiotensin pathway). Not practice-changing; not yet studied prospectively. ([[sources/amiodarone-pulmonary-drugsafety-2010]])
-- **KL-6 as biomarker:** High NPV (92%) is useful to rule out APT, but 25% sensitivity means a negative result cannot fully exclude it. Data from a single low-dose cohort; may not generalise to high-dose regimens. ([[sources/amiodarone-pulmonary-drugsafety-2010]])
-- **CT density threshold unreliable:** >70 HU is suggestive but absent in 27–55% of confirmed cases — cannot be used as a screening or rule-out criterion. ([[sources/amiodarone-pulmonary-drugsafety-2010]])
-- **Prior amiodarone exposure as a risk factor for idiopathic pulmonary fibrosis:** Suggested but not established. The irreversible nature of Am-induced fibrosis and its histological overlap with NSIP/UIP raises this question without resolution. ([[sources/amiodarone-pulmonary-clin-chest-2004]])
-
----
-
-## Connections
-- Related to [[entities/Amiodarone]] — causative drug; full pharmacokinetics, indications, and multisystem toxicity
-- Related to [[concepts/Amiodarone-Induced-Thyroid-Disorders]] — co-occurring toxicity; thyrotoxicosis can amplify dyspnoea and exacerbate APT symptoms
-- Related to [[concepts/Drug-Induced-Arrhythmia]] — amiodarone arrhythmia management context; pulmonary toxicity may force discontinuation
-- Related to [[entities/Heart-Failure]] — key differential for APT (interstitial pulmonary oedema); diuresis trial pivotal; HF elevates angiotensin II → enhances APT risk
-
-## Sources
+### Sources
 - [[sources/amiodarone-cvdrug-2020]]
 - [[sources/amiodarone-pulmonary-clin-chest-2004]]
 - [[sources/amiodarone-pulmonary-drugsafety-2010]]
 - [[sources/vt-ablation-vanish2-nejm-2025]]
+- [[sources/Ventricular-Tachycardia-Ablation-NEJM-2016]]

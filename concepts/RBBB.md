@@ -2,129 +2,97 @@
 dg-publish: true
 title: "Right Bundle Branch Block"
 tags: [right-bundle-branch-block, ecg-criteria, ventricular-conduction-delay, bifascicular-block, brugada-syndrome]
-last_updated: 2026-05-30
+last_updated: 2026-12-26
+aliases: ["RBBB", "Complete RBBB", "Incomplete RBBB", "Masquerading RBBB"]
+summary: "AHA/ACCF/HRS 2009 RBBB criteria, epidemiology, etiologies, preserved MI co-diagnosis, pseudo-RBBB Brugada and Chiale maneuver differentials, masquerading RBBB, CRT/pacing considerations, and prognosis."
 ---
 
 # Right Bundle Branch Block (RBBB)
 
-## Definition
-RBBB is an intraventricular conduction disturbance in which impulses fail to traverse the right bundle branch, causing the right ventricle to be depolarized via slow trans-myocardial spread from the left ventricle. The initial 30–40 ms of ventricular activation are normal (LV septal activation preserved), distinguishing RBBB from LBBB. RBBB is generally benign in structurally normal hearts but is an independent predictor of all-cause mortality when combined with underlying cardiovascular disease.
+## Introduction
 
-## Key Concepts
+Right bundle branch block (RBBB) occurs when conduction fails along the right bundle branch, forcing right ventricular depolarization via slow trans-myocardial spread from the left ventricle. Because the initial 30–40 ms of left ventricular septal activation remain normal, RBBB preserves standard Q- and R-wave criteria for myocardial infarction. It is usually benign in structurally normal hearts but independently predicts all-cause mortality when paired with cardiovascular disease.
 
-### Anatomy
-- Right bundle branch: thin, long, discrete Purkinje fiber structure
-- Travels down the RV septum (upper 1/3 near endocardium → middle 1/3 deep in muscular septum → lower 1/3 near endocardium again)
-- Ramifies near base of right anterior papillary muscle
-- Blood supply: primarily septal branches of LAD; collateral from RCA or LCx depending on dominance
-- ([[sources/rbbb-ccr-2021]], medium)
+## Guideline Recommendations Summary
 
-### Epidemiology
-- General population prevalence: **2–3%** (vs LBBB which rarely occurs in a normal heart)
-- Strongly age- and sex-dependent: 1% at age 50 → 18% at age 80 in men (Swedish study, Eriksson 1998)
-- Copenhagen City Heart Study: 1.4% men, 0.5% women; range 0.6% (women <40 yr) to 14.3% (men >80 yr)
-- Incomplete RBBB: ~3× more prevalent than complete RBBB; less age-associated
-- ([[sources/rbbb-ccr-2021]], medium)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Complete RBBB criteria | • QRS >=120 ms (adults; >100 ms 4-16 yr; >90 ms <4 yr)<br>• rsr', rsR', or rSR' in V1-V2 (R'/r' usually wider than initial R)<br>• S > R or S >40 ms in I and V6; V1 R-peak time >50 ms | • Incomplete RBBB shares morphology with shorter QRS (110-119 ms per AHA 2009; 100-119 ms cited in 2021 review)<br>• Discordant ST-T expected; concordant T waves suggest ischemia or MI | AHA/ACCF/HRS 2009 Part III ([[sources/ecg-bbb-aha-2009\|AHA 2009 BBB]]) |
+| MI co-diagnosis | • Initial 30-40 ms vectors are normal<br>• Standard Q- and R-wave MI criteria remain valid | • QSR' in V1-V2 signals acute anteroseptal MI with complete RBBB<br>• Contrasts sharply with LBBB, which requires Sgarbossa criteria | [[sources/rbbb-ccr-2021\|RBBB Review 2021]] |
+| Chronic and acute management | • Chronic isolated RBBB requires no treatment<br>• New RBBB requires treating underlying cause (revascularization for ischemic disease; anticoagulation/fibrinolysis for PE) | • Alternating RBBB/LBBB indicates unstable bilateral infranodal disease requiring permanent pacing<br>• RBBB plus syncope and advanced 2nd-degree AV block warrants pacing | Class I for alternating BBB ([[sources/rbbb-ccr-2021\|RBBB Review 2021]]) |
+| CRT in RBBB | Generally no established benefit in heart failure with RBBB | • Small observational studies suggest possible response in RBBB plus LAFB or prolonged PR interval<br>• Not a Class I/IIa guideline indication | Observational evidence only ([[sources/rbbb-ccr-2021\|RBBB Review 2021]]) |
 
-### Causes
-- **Normal variant / idiopathic** — most common
-- **Hypertension** — associated with high systolic BP, but not consistently with other CV risk factors
-- **Structural disease:** ischemic heart disease, cardiomyopathy, myocarditis, valvular disease, CHD
-- **Pulmonary:** PE (acute new RBBB → consider PE), pulmonary hypertension
-- **Brugada syndrome** — causes pseudo-RBBB pattern (see Differential Diagnosis section)
-- **Iatrogenic:** right heart catheterization of basal ventricular septum
-- ([[sources/rbbb-ccr-2021]], medium)
+Sources: [[sources/rbbb-ccr-2021|Right Bundle Branch Block: Current Considerations (2021)]] (medium), [[sources/ecg-bbb-aha-2009|AHA/ACCF/HRS 2009 Part III]] (high), [[sources/hemiblock-circ-2007|Hemiblocks Revisited (2007)]] (high).
 
-### ECG Diagnosis
+## Detailed Discussion
 
-**Complete RBBB (AHA/ACCF/HRS 2009):**
-1. QRS **≥120 ms** (adults); >100 ms (4–16 yr); >90 ms (<4 yr)
-2. **rsr', rsR', or rSR' in V1–V2** — rSR' is most common; rsR' ("bunny ear") is rare; R'/r' usually wider than initial R
-3. **S wave duration > R wave, or S >40 ms, in leads I and V6**
-4. R peak time **>50 ms in V1**; normal in V5–V6
-5. ST-T: **discordant** to terminal QRS — inverted T in V1–V2; upright T in I and V6
-6. **Concordant T wave = abnormal** → suggests ischemia or MI
+### Anatomy, Epidemiology, and Etiologies
 
-**Incomplete RBBB:**
-- QRS **100–119 ms** with same morphological criteria
-- Can be normal variant (especially if V1 lead placed high/right and R' <20 ms)
+The right bundle branch is a thin, long, discrete Purkinje fiber tract descending along the RV septum (upper third subendocardial, middle third intramyocardial, lower third subendocardial) to ramify near the base of the right anterior papillary muscle ([[sources/rbbb-ccr-2021|RBBB Review 2021]], medium). Its blood supply arises primarily from septal branches of the LAD with collateral input from the RCA or LCx depending on dominance.
 
-**Rate-Dependent RBBB:**
-- Intermittent RBBB pattern at fast heart rates
-- Resolves with slowing
-- Can mimic VT or accelerated idioventricular rhythm
+General population prevalence is 2–3% (far more common in normal hearts than LBBB) and rises steeply with age and male sex: 1% at age 50 to 18% at age 80 in Swedish men (Eriksson 1998). In the Copenhagen City Heart Study, prevalence was 1.4% in men and 0.5% in women, spanning 0.6% (women <40 years) to 14.3% (men >80 years). Incomplete RBBB is roughly 3× more prevalent than complete RBBB and less age-dependent ([[sources/rbbb-ccr-2021|RBBB Review 2021]]).
 
-**Combined RBBB Patterns:**
-- RBBB + LAFB = **bifascicular block** (most common combination)
-- RBBB + LPFB or LSFB = also bifascicular
-- Bifascicular block + 1st-degree AV block = **trifascicular block**
-- Alternating RBBB/LBBB = high-risk bilateral infranodal disease → PPM (Class I)
-- ([[sources/ecg-bbb-aha-2009]], high) ([[sources/rbbb-ccr-2021]], medium)
+- **Idiopathic / normal variant:** Most common etiology.
+- **Hypertension:** Associated with elevated systolic blood pressure, though inconsistently with other cardiovascular risk factors.
+- **Structural heart disease:** Ischemic heart disease, cardiomyopathy, myocarditis, valvular disease, and congenital heart disease.
+- **Pulmonary disease:** Acute pulmonary embolism (consider PE in acute new RBBB) and pulmonary hypertension.
+- **Brugada syndrome:** Produces a pseudo-RBBB pattern rather than true RBBB.
+- **Iatrogenic:** Right heart catheterization trauma to the basal ventricular septum.
 
-### RBBB and MI Co-diagnosis
-- RBBB does **NOT** interfere with MI diagnosis based on Q and R wave criteria — the initial 30–40 ms vectors are essentially normal
-- QSR' pattern in V1–V2 in complete RBBB = acute anteroseptal MI coexistent with RBBB
-- Contrast with LBBB, which significantly alters MI diagnosis criteria (Sgarbossa) — see [[concepts/Sgarbossa-Criteria]]
-- ([[sources/rbbb-ccr-2021]], medium)
+### ECG Criteria and Secondary ST-T Changes
 
-### Differential Diagnosis for RBBB-Morphology QRS
+Complete RBBB under AHA/ACCF/HRS 2009 requires: (1) QRS ≥120 ms in adults (>100 ms aged 4–16 years; >90 ms aged <4 years); (2) rsr', rsR', or rSR' in V1–V2 (rSR' most common; rsR' "bunny ear" rare; R'/r' usually wider than initial R); (3) S-wave duration >R wave or >40 ms in leads I and V6; and (4) R-peak time >50 ms in V1 with normal R-peak time in V5–V6 ([[sources/ecg-bbb-aha-2009|AHA 2009 Part III]], high; [[sources/rbbb-ccr-2021|RBBB Review 2021]], medium). Secondary ST-T changes are discordant to the terminal QRS deflection (inverted T waves in V1–V2; upright T waves in I and V6); concordant T waves are abnormal and suggest ischemia or infarction.
 
-**Ventricular Arrhythmias:**
-- VT (>100 bpm) and accelerated idioventricular rhythm (<100 bpm): AV dissociation distinguishes from RBBB (which always has P waves driving QRS)
+- **Incomplete RBBB:** Same morphology with QRS 110–119 ms per AHA 2009 (100–119 ms cited in the 2021 review); can be a normal variant, particularly when V1 is placed high or rightward with R' <20 ms.
+- **Rate-dependent RBBB:** Intermittent RBBB at faster heart rates that resolves with slowing; can mimic VT or accelerated idioventricular rhythm (AIVR).
+- **Combined patterns:** RBBB plus LAFB (most common bifascicular pattern) and RBBB plus LPFB or LSFB; adding first-degree AV block produces what is clinically termed trifascicular block (terminology discouraged by AHA 2009). Alternating RBBB/LBBB reflects high-risk bilateral infranodal disease warranting permanent pacing (Class I).
 
-**Ventricular Pacing:**
-- RV apical pacing → LBBB pattern (not RBBB)
-- Biventricular pacing → can occasionally mimic RBBB; pacemaker spikes visible
+### Myocardial Infarction Co-Diagnosis
 
-**Brugada Syndrome (Pseudo-RBBB):**
-- Brugada ECG = pseudo-RBBB (NOT true RBBB)
-- Pseudo-RBBB features: coved ST elevation + inverted T in V1–V2; wide S in I and V6 **absent** (key distinguishing feature); spontaneous ECG changes are common
-- True RBBB in Brugada patients: Brugada ECG can be **concealed** when a patient has true RBBB
-- **Chiale maneuver:** Right apical ventricular pacing with appropriately timed AV intervals unmasks concealed Brugada ECG pattern in patients with true RBBB
-- ([[sources/rbbb-ccr-2021]], medium); see [[entities/Brugada-Syndrome]]
+Because the initial 30–40 ms of depolarization are preserved in RBBB, standard Q- and R-wave criteria for MI remain valid ([[sources/rbbb-ccr-2021|RBBB Review 2021]]). A QSR' complex in V1–V2 in complete RBBB indicates coexisting acute anteroseptal MI. This contrasts with LBBB, which alters initial activation and requires [[concepts/Sgarbossa-Criteria|Sgarbossa criteria]].
 
-### Treatment
-- **Chronic RBBB:** No treatment required
-- **New RBBB:** Treat underlying cause (revascularization for ischemic HD; anticoagulation for PE)
-- **RBBB + syncope + advanced 2nd-degree AV block:** Pacemaker implantation
-- **CRT:** Generally no benefit in RBBB + heart failure (unlike LBBB)
-  - Exceptions: RBBB + LAFB, or RBBB + prolonged PR interval — may have electromechanical substrate for CRT response (Atwater 2017, Houston 2018) [[sources/rbbb-ccr-2021]] (medium)
-- ([[sources/rbbb-ccr-2021]], medium); see [[concepts/Cardiac-Resynchronization-Therapy]] and [[concepts/Permanent-Pacing-Indications]]
+### Differential Diagnosis of RBBB-Morphology QRS
 
-### Masquerading RBBB (LAH Concealing RBBB)
-- **Definition:** LAFB superimposed on RBBB causes the terminal S waves of RBBB to disappear from leads I and aVL ("standard masquerading") and/or from V5–V6 ("precordial masquerading")
-- The resulting QRS is so atypical that RBBB may resemble LBBB or be entirely missed — including in the right precordial leads
-- Conditions required: high-degree LAFB + RBBB, and/or co-existing LVH or focal LV block from fibrosis/necrosis
-- Clinical importance: unrecognized bifascicular block (RBBB + LAFB) means the risk of AV block progression is overlooked
-- **Detection:** Precordial mapping 1 interspace above standard (V1H, V3RH) can unmask RBBB; intermittent LAFB allows comparison of QRS with and without masquerading
-- ([[sources/hemiblock-circ-2007]], high); see [[concepts/Fascicular-Blocks]]
+- **Ventricular arrhythmias:** VT (>100 bpm) and AIVR (<100 bpm) are distinguished by AV dissociation, whereas sinus-driven RBBB maintains linked P-QRS conduction.
+- **Ventricular pacing:** RV apical pacing yields an LBBB pattern rather than RBBB, whereas biventricular pacing can occasionally mimic RBBB with visible pacing spikes.
+- **Brugada syndrome (pseudo-RBBB):** Coved ST elevation with inverted T waves in V1–V2 mimics RBBB, but the wide S wave in leads I and V6 is absent. Conversely, true RBBB can conceal a Brugada ECG pattern; the Chiale maneuver (RV apical pacing with appropriately timed AV intervals) can unmask concealed Brugada pattern in patients with true RBBB ([[sources/rbbb-ccr-2021|RBBB Review 2021]]). See [[entities/Brugada-Syndrome|Brugada Syndrome]].
 
-### Prognosis
-- **Isolated RBBB, no structural disease:** Generally favorable; no increased risk in healthy individuals
-- **RBBB + cardiovascular disease:** Independent predictor of all-cause mortality (multiple cohort studies and meta-analysis, Xiong 2015)
-- Complete RBBB = independent predictor of mortality in patients with CAD or heart failure (Hesse 2001; Freedman 1987; Barsheshet 2011; Rasmussen 2019)
-- Progression to 3rd-degree AV block: less common with RBBB than LBBB but can cause SCD
-- Prognosis dominated by underlying structural disease and presence of other conduction disturbances (bifascicular block, AV block)
-- ([[sources/rbbb-ccr-2021]], medium)
+### Masquerading RBBB
 
-## Contradictions / Open Questions
-- **CRT in RBBB:** There is no robust RCT evidence that CRT benefits RBBB patients; the "exceptions" (RBBB + LAFB, prolonged PR) are supported only by small observational studies — this remains controversial and is not incorporated into major guideline Class I/IIa recommendations
-- **Isolated RBBB prognosis in general population:** While multiple large studies confirm RBBB is an independent mortality predictor in those with CVD, the absolute risk increase for isolated RBBB in truly healthy individuals (no structural disease) remains debated; some Danish data suggest a modest increase in cardiovascular events even in "healthy" RBBB subjects
-- **Brugada concealment:** The Chiale maneuver for unmasking concealed Brugada in RBBB patients is described but lacks large prospective validation; not routinely used in clinical practice
-- **Rate-dependent RBBB vs VT:** Rate-dependent RBBB (Ashman phenomenon) can be very difficult to distinguish from sustained VT on a surface ECG without careful analysis of P-QRS relationships; clinical context is essential
+Superimposed high-degree LAFB (often with LVH or focal LV fibrosis/necrosis) erases the terminal S waves of RBBB in leads I and aVL (standard masquerading RBBB) and/or in V5–V6 (precordial masquerading RBBB) ([[sources/hemiblock-circ-2007|Hemiblocks 2007]], high). The QRS may resemble LBBB or obscure RBBB even in right precordial leads, risking missed bifascicular disease and overlooked AV block risk. High precordial mapping (V1H, V3RH, one interspace above standard) or comparison during intermittent LAFB unmasks the RBBB pattern. See [[concepts/Fascicular-Blocks|Fascicular Blocks]].
 
-## Connections
-- Part of [[concepts/ECG-Conduction-Disturbances]] — the parent overview
-- Related to [[concepts/ECG-Conduction-Disturbances]] — AHA 2009 RBBB criteria; bifascicular/trifascicular terminology
-- Related to [[entities/Brugada-Syndrome]] — pseudo-RBBB pattern; Chiale maneuver to unmask concealed Brugada
-- Related to [[concepts/Atrioventricular-Block]] — bifascicular block + syncope/HV ≥70 ms → EPS/PPM
-- Related to [[concepts/Permanent-Pacing-Indications]] — RBBB + syncope + advanced AV block → PPM; alternating BBB → PPM Class I
-- Related to [[concepts/Cardiac-Resynchronization-Therapy]] — RBBB generally not a CRT indication; exceptions for RBBB + LAFB or long PR
-- Related to [[concepts/LBBB-Criteria]] — comparison with LBBB: RBBB does not interfere with MI diagnosis unlike LBBB; LBBB rarely occurs in normal heart; different CRT implications
-- Related to [[concepts/Sgarbossa-Criteria]] — Sgarbossa applies to LBBB, not RBBB (different ECG substrate for MI diagnosis)
-- Related to [[concepts/Fascicular-Blocks]] — masquerading RBBB (LAH concealing RBBB); RBBB + LPFB near-trifascicular block and prognosis
+### Treatment and Prognosis
 
-## Sources
-- [[sources/rbbb-ccr-2021]]
-- [[sources/ecg-bbb-aha-2009]]
-- [[sources/hemiblock-circ-2007]]
+Chronic isolated RBBB requires no specific therapy, while acute new RBBB warrants directed management of the underlying trigger (revascularization for ischemia, anticoagulation or fibrinolysis for PE) ([[sources/rbbb-ccr-2021|RBBB Review 2021]]). Permanent pacing is indicated for RBBB with syncope and advanced second-degree AV block, and for alternating RBBB/LBBB. CRT generally shows no benefit in heart failure with RBBB, though small observational studies (Atwater 2017, Houston 2018) suggest potential response in RBBB plus LAFB or prolonged PR interval.
+
+Isolated RBBB without structural heart disease generally carries a favorable prognosis. When paired with cardiovascular disease (CAD or heart failure), complete RBBB independently predicts all-cause mortality across cohort studies and meta-analysis (Xiong 2015, Hesse 2001, Freedman 1987, Barsheshet 2011, Rasmussen 2019). Progression to complete third-degree AV block is less frequent than with LBBB but can cause sudden cardiac death; overall prognosis is driven by underlying structural disease and coexisting conduction abnormalities.
+
+## Other Subtopics & Evidences
+
+- **Bifascicular disease with syncope:** RBBB with fascicular block and syncope prompts electrophysiology study; HV interval ≥70 ms supports permanent pacing (see [[concepts/Atrioventricular-Block|Atrioventricular Block]]).
+
+## Knowledge Gaps
+
+- **CRT in RBBB subgroups:** No randomized trial confirms CRT benefit in RBBB; proposed exceptions (RBBB plus LAFB or prolonged PR) rest only on small observational studies ([[sources/rbbb-ccr-2021|RBBB Review 2021]]).
+- **Isolated RBBB in truly healthy adults:** Absolute cardiovascular risk remains debated, as some Danish cohort data report a modest increase in events even among apparently healthy individuals with RBBB ([[sources/rbbb-ccr-2021|RBBB Review 2021]]).
+- **Chiale maneuver validation:** Unmasking concealed Brugada pattern in true RBBB lacks large prospective validation and is not routine practice ([[sources/rbbb-ccr-2021|RBBB Review 2021]]).
+- **Rate-dependent RBBB versus VT:** Ashman-type rate-dependent RBBB can closely mimic sustained VT on surface ECGs without careful P-QRS scrutiny.
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[concepts/ECG-Conduction-Disturbances|ECG Conduction Disturbances]]: parent overview, AHA 2009 criteria, and deprecated bifascicular/trifascicular terminology.
+- [[entities/Brugada-Syndrome|Brugada Syndrome]]: pseudo-RBBB differential and Chiale maneuver.
+- [[concepts/Fascicular-Blocks|Fascicular Blocks]]: masquerading RBBB and RBBB plus LAFB/LPFB prognosis.
+- [[concepts/Atrioventricular-Block|Atrioventricular Block]]: bifascicular block with syncope and HV ≥70 ms evaluation.
+- [[concepts/Permanent-Pacing-Indications|Permanent Pacing Indications]]: RBBB with advanced AV block and alternating BBB.
+- [[concepts/Cardiac-Resynchronization-Therapy|Cardiac Resynchronization Therapy]]: limited CRT benefit in RBBB versus LBBB.
+- [[concepts/LBBB-Criteria|LBBB Criteria]]: comparison of activation, MI diagnosis, and CRT response.
+- [[concepts/Sgarbossa-Criteria|Sgarbossa Criteria]]: ischemia criteria for LBBB (not required for RBBB).
+
+### Sources
+
+- [[sources/rbbb-ccr-2021|Right Bundle Branch Block: Current Considerations (2021)]] (medium)
+- [[sources/ecg-bbb-aha-2009|AHA/ACCF/HRS Recommendations for Standardization of the ECG: Part III: Intraventricular Conduction Disturbances (2009)]] (high)
+- [[sources/hemiblock-circ-2007|Hemiblocks Revisited (Circulation 2007)]] (high)

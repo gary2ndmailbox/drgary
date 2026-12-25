@@ -72,7 +72,7 @@ Paroxysmal AV block, tachycardia-dependent AV block, pause-dependent AV block, H
 - No randomized data on management outcomes
 
 ## Key Concepts Mentioned
-- [[concepts/Paroxysmal-AV-Block]] — primary topic: TD-PAVB and PD-PAVB mechanisms
+- [[concepts/Atrioventricular-Block]] — primary topic: TD-PAVB and PD-PAVB mechanisms
 - [[concepts/Atrioventricular-Block]] — broader context; Mobitz type II association with PAVB
 - [[concepts/Fascicular-Blocks]] — bundle branch block frequently coexists with PAVB
 

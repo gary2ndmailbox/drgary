@@ -2,91 +2,95 @@
 dg-publish: true
 title: "Atrioventricular Nodal Reentrant Tachycardia (AVNRT)"
 tags: [supraventricular-tachycardia, AVNRT, catheter-ablation, arrhythmia-management, arrhythmia-mechanisms]
-last_updated: 2026-05-21
+last_updated: 2026-12-26
 aliases: ["AV Nodal Reentrant Tachycardia"]
-summary: "AVNRT is the most common SVT."
+summary: "Most common SVT, driven by dual AV nodal pathway reentry and treated definitively with slow-pathway catheter ablation."
 ---
 
 # Atrioventricular Nodal Reentrant Tachycardia (AVNRT)
 
-## Definition
-AVNRT is the most common SVT. It involves a reentrant circuit utilizing two functionally distinct pathways within or near the AV node: a slow pathway (inferoposterior to the compact AV node) and a fast pathway (near the apex of Koch's triangle). Typical AVNRT uses the slow pathway anterograde and the fast pathway retrograde ("slow-fast"). Atypical AVNRT uses the fast pathway anterograde and slow pathway retrograde ("fast-slow"), or two slow pathways ("slow-slow"). [[sources/svt-aha-2015]] (rating: very high)
+## Introduction
 
-## Key Concepts
+Atrioventricular nodal reentrant tachycardia (AVNRT) is the most common SVT, accounting for over 60% of cases in women. It arises from dual AV nodal physiology using functionally distinct slow and fast pathways within or near Koch's triangle. Typical slow-fast AVNRT produces a regular short-RP tachycardia, and slow-pathway catheter ablation provides first-line curative therapy.
 
-### Epidemiology and Clinical Features
-- Most common SVT; >60% of cases in women; most prevalent in middle-aged/older patients [[sources/svt-aha-2015]]
-- Ventricular rate typically 180–200 bpm; range 110 to >250 bpm; occasionally <100 bpm
-- Onset often spontaneous or provoked by exertion, coffee, tea, or alcohol
-- Usually well tolerated; syncope rare
-- **Cannon a-waves and polyuria:** Atrial contraction against closed tricuspid valve generates cannon a-waves → "neck pounding" or "shirt flapping"; elevated RA pressure releases ANP → polyuria (more pronounced than in AVRT)
-- Hemodynamic drop in BP greatest in first 10–30 seconds (partial recovery at 30–60 s); typical AVNRT causes marked initial systemic BP fall and stable hypotension due to simultaneous atrial/ventricular contraction
+## Guideline Recommendations Summary
 
-### ECG Features
-- **Typical AVNRT (slow-fast):** Short RP tachycardia; atrial activation nearly simultaneous with QRS → P wave at end of QRS complex → pseudo-S wave in inferior leads (II, III, aVF) and pseudo-R' in V1; 1:1 AV relationship (2:1 AV block has been described but is rare)
-- **Atypical AVNRT (fast-slow):** Long RP tachycardia; retrograde P wave visible in early part of TP segment, deeply negative in inferior leads; morphologically similar to PJRT and low septal AT
-- Differential: typical AVNRT (short RP) vs orthodromic AVRT (short RP, P visible in ST segment after QRS) [[sources/svt-aha-2015]]
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Acute termination (stable) | • Vagal maneuvers first-line (27.7% combined conventional success)<br>• Adenosine terminates ~95% of AVNRT and unmasks flutter/AT<br>• IV diltiazem, verapamil, or beta-blockers if adenosine fails (exclude VT and pre-excited AF)<br>• Synchronized DC cardioversion if pharmacotherapy fails | • Single-dose oral diltiazem 120 mg plus propranolol 80 mg highlighted in ESC 2019 (up to 94% conversion; caution for hypotension/AV block)<br>• IV amiodarone listed at IIb/C-LD in AHA 2015 for refractory cases | • Class I/B-R (AHA 2015) and I/B (ESC 2019) for vagal maneuvers and adenosine<br>• Class IIa/B-R (AHA 2015) and IIa/B (ESC 2019) for IV CCB<br>• Class I/B-NR (AHA 2015) and I/B (ESC 2019) for cardioversion |
+| Acute unstable presentation | Immediate synchronized DC cardioversion | None | Class I/B-NR (AHA 2015) and I/B (ESC 2019) |
+| Definitive ongoing therapy | • Catheter ablation of slow pathway is preferred first-line therapy (>95% to 97% acute success; <1% AV block)<br>• Target inferior nodal extension; avoid mid-septum and coronary sinus roof | • ESC 2019 cites RCT evidence showing fewer arrhythmia-related hospitalizations vs antiarrhythmic drugs<br>• Cryoablation lowers AV block risk (preferred in children) with higher recurrence | Class I/B-NR (AHA 2015) and I/B (ESC 2019) |
+| Chronic pharmacotherapy | • Oral verapamil, diltiazem, or beta-blockers for patients declining ablation<br>• Flecainide or propafenone if no structural or ischemic heart disease (86% to 93% 12-month freedom)<br>• Sotalol, dofetilide, digoxin, or amiodarone reserved for third-line use | • Oral AV nodal blockers: Class I/B-R (AHA 2015) vs IIa/B (ESC 2019)<br>• AHA 2015 lists Class IC at IIa/B-R and sotalol/dofetilide/digoxin/amiodarone at IIb | • Class I/B-R (AHA 2015) and IIa/B (ESC 2019) for oral CCB/beta-blockers<br>• Class IIa/B-R (AHA 2015) for Class IC |
+| Minimally symptomatic disease | Observation without therapy ("abstinence from therapy") is reasonable | ESC 2019 reports ~50% improve within 1 to 3 years; AHA 2015 cites ~50% improved over 15 years | Class IIa/B-NR (AHA 2015) and IIa/C (ESC 2019) |
 
-### Pathophysiology
-- Substrate: dual AV nodal physiology — anatomically or functionally distinct fast and slow pathways
-- In typical AVNRT: premature atrial impulse blocks in fast pathway (shorter ERP) → conducts anterograde down slow pathway → retrograde up fast pathway when fast pathway recovers → "echo beat" / AVNRT initiation
-- Atrial activation nearly simultaneous with ventricular activation in typical AVNRT → minimal RP interval on surface ECG
+Sources: [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]] (very high), [[sources/svt-esc-2019|ESC 2019 SVT]] (very high).
 
-### Acute Treatment (Class-Based)
-- **Class I/B-R:** Vagal maneuvers (Valsalva; carotid sinus massage) — first-line; 27.7% overall success when switching techniques [[sources/svt-aha-2015]]
-- **Class I/B-R:** Adenosine — terminates AVNRT in ~95% of patients; also diagnostic if flutter/AT present
-- **Class I/B-NR:** Synchronized DC cardioversion if hemodynamically unstable and pharmacotherapy fails/not feasible
-- **Class I/B-NR:** Synchronized DC cardioversion if hemodynamically stable and pharmacotherapy fails
-- **Class IIa/B-R:** IV diltiazem, verapamil, or beta blockers (hemodynamically stable patients only; NOT in VT or pre-excited AF)
-- **Class IIb/C-LD:** Oral beta blockers/diltiazem/verapamil may be reasonable for acute termination (limited data; combination diltiazem + propranolol studied)
-- **Class IIb/C-LD:** IV amiodarone when other therapies ineffective or contraindicated
+## Detailed Discussion
 
-### Ongoing Management (Class-Based)
-- **Class I/B-NR:** Catheter ablation of slow pathway — first-line; success >95%; <1% risk of complete AV block; cryoablation alternative (lower AV block risk but higher recurrence rate) [[sources/svt-aha-2015]]
-- **Class I/B-R:** Oral verapamil or diltiazem — for patients not pursuing ablation
-- **Class I/B-R:** Oral beta blockers — for patients not pursuing ablation; similar efficacy to verapamil/diltiazem in one small RCT
-- **Class IIa/B-R:** Flecainide or propafenone (no structural/ischemic heart disease) — 86–93% 12-month freedom from recurrence; "pill-in-the-pocket" flecainide for infrequent AVNRT studied but evidence limited
-- **Class IIa/B-NR:** Observation without treatment — reasonable for minimally symptomatic patients; ~50% improved or became asymptomatic over 15-year follow-up without therapy
-- **Class IIb/B-R:** Sotalol or dofetilide (can be used in structural heart disease; monitor QT in-hospital)
-- **Class IIb/B-R:** Digoxin or amiodarone — third-line; limited efficacy evidence; significant toxicity concerns
+### Epidemiology, Natural History, and Clinical Features
 
-### ESC 2019 Updates on AVNRT
+AVNRT is the most common SVT and predominates in women (>60% in AHA 2015; 70:30 ratio in ESC 2019) [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]] (very high); [[sources/svt-esc-2019|ESC 2019 SVT]] (very high). Onset shows a bimodal pattern, presenting early in life or in the fourth to fifth decade. Episodes occur spontaneously or follow exertion, coffee, tea, or alcohol.
 
-**Onset pattern:** Bimodal — early in life OR fourth/fifth decade; ~50% with minimal symptoms become asymptomatic within 1–3 years without treatment [[sources/svt-esc-2019]] (rating: very high)
+Ventricular rates typically range from 180 to 200 bpm (overall range 110 to >250 bpm, occasionally <100 bpm). Simultaneous atrial and ventricular contraction generates cannon a-waves against a closed tricuspid valve ("neck pounding" or "shirt flapping") and triggers right atrial ANP release, producing polyuria more prominently than in AVRT. Systemic blood pressure falls most steeply in the first 10 to 30 seconds before partially recovering at 30 to 60 seconds; syncope is rare. Approximately half of minimally symptomatic patients improve or become asymptomatic without therapy (within 1 to 3 years per ESC 2019; over 15 years per AHA 2015).
 
-**AVNRT → AF relationship:** AVNRT may trigger AF; AF usually resolves after catheter ablation of AVNRT [[sources/svt-esc-2019]]
+### Pathophysiology and Subtypes
 
-**ECG additional criteria (ESC 2019):** Pseudo-R in aVR has higher sensitivity and specificity than pseudo-R in V1 for typical AVNRT; QRS notch in lead aVL also reliable criterion; RP difference between V1 and III >20 ms → AVNRT (rather than AVRT with posteroseptal AP) [[sources/svt-esc-2019]]
+The substrate is dual AV nodal physiology consisting of anatomically or functionally distinct pathways: a slow pathway inferoposterior to the compact AV node and a fast pathway near the apex of Koch's triangle [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]].
 
-**Acute treatment — added detail:** Single dose oral diltiazem 120 mg + propranolol 80 mg may convert up to 94% of patients; risk of hypotension, transient AV block, or syncope — use with caution especially in elderly [[sources/svt-esc-2019]]
+- **Typical AVNRT (slow-fast):** A premature atrial impulse blocks in the fast pathway (longer effective refractory period), conducts anterogradely down the slow pathway (shorter effective refractory period), and reenters retrogradely up the recovered fast pathway. Simultaneous atrial and ventricular activation produces a minimal RP interval.
+- **Atypical AVNRT (fast-slow or slow-slow):** Fast-slow uses the fast pathway anterogradely and slow pathway retrogradely; slow-slow uses two slow pathways. Both yield longer RP intervals on the surface ECG.
 
-**Catheter ablation (ESC 2019 RCT evidence):** RCT comparing catheter ablation as first-line vs antiarrhythmic drugs demonstrated significant benefit in arrhythmia-related hospitalizations; ablation success 97%; recurrence 1.3–4%; AV block <1% in modern series targeting inferior nodal extension and avoiding mid-septum and roof of coronary sinus [[sources/svt-esc-2019]]
+### ECG Diagnostic Criteria
 
-**Pre-existing first-degree AV block** is a risk factor for late AV block — avoid extensive slow-pathway ablation in this setting [[sources/svt-esc-2019]]
+Typical slow-fast AVNRT is a regular short-RP tachycardia with 1:1 AV conduction (2:1 AV block is rare). Because retrograde atrial activation coincides with terminal ventricular depolarization, the retrograde P wave appears at the end of the QRS as a pseudo-S wave in inferior leads (II, III, aVF) and a pseudo-R' wave in V1 [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]].
 
-**Cryoablation (ESC 2019):** Lower AV block risk; significantly higher recurrence rate than RF; preferred in children due to favourable safety profile [[sources/svt-esc-2019]]
+Additional criteria highlighted in [[sources/svt-esc-2019|ESC 2019 SVT]] sharpen differentiation from orthodromic AVRT:
 
-### Ablation Outcomes
-| | AHA 2015 | ESC 2019 (Table 11) |
-|---|---|---|
-| Acute success | 96–97% | 97% |
-| Recurrence | ~5% | 2% |
-| Complications | 3% overall | 0.3% (vascular, AV block, pericardial effusion) |
-| Mortality | 0% | 0.01% |
+- Pseudo-R in lead aVR demonstrates higher sensitivity and specificity than pseudo-R in V1 for typical AVNRT.
+- A QRS notch in lead aVL provides a reliable marker of typical AVNRT.
+- An RP difference >20 ms between leads V1 and III favors AVNRT over AVRT utilizing a posteroseptal accessory pathway.
+- Atypical fast-slow AVNRT presents as a long-RP tachycardia with deeply negative retrograde P waves in the early TP segment of inferior leads, mimicking PJRT and low septal AT.
 
-[[sources/svt-aha-2015]] [[sources/svt-esc-2019]]
+### Acute and Chronic Management Rationale
 
-## Contradictions / Open Questions
-- Minimally symptomatic AVNRT: ablation is potentially curative but ~50% improve spontaneously — observation is a reasonable alternative; patient preference and frequency/severity of episodes should drive the decision [[sources/svt-aha-2015]]
-- Cryoablation vs RF: tradeoff between AV block risk and recurrence risk not fully resolved; lesion size and procedural endpoint affect recurrence
-- "Fast-slow" and "slow-slow" AVNRT variants: ECG appearance similar to PJRT and low septal AT; EP study required to distinguish
+Acute termination mirrors the regular SVT algorithm: vagal maneuvers first, followed by rapid IV adenosine, IV diltiazem/verapamil or beta-blockers in stable patients, and synchronized DC cardioversion for instability or drug failure [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]]. Limited data support oral beta-blockers, diltiazem, or verapamil for acute termination (AHA 2015 Class IIb/C-LD), and single-dose oral diltiazem 120 mg plus propranolol 80 mg converts up to 94% of patients in ESC 2019 but risks hypotension, transient AV block, or syncope, requiring caution especially in older adults [[sources/svt-esc-2019|ESC 2019 SVT]].
 
-## Connections
-- Related to [[concepts/SVT-Management]] — AVNRT is the most common SVT addressed in the guideline
-- Related to [[concepts/AVRT-Accessory-Pathway]] — main differential diagnosis for regular narrow-QRS tachycardia
-- Related to [[concepts/Wide-Complex-Tachycardia]] — rarely AVNRT can present with wide QRS if aberrant conduction
-- Related to [[concepts/Antiarrhythmic-Drugs]] — detailed drug dosing for AVNRT management
+Slow-pathway radiofrequency ablation is first-line definitive therapy. An RCT cited in [[sources/svt-esc-2019|ESC 2019 SVT]] comparing first-line catheter ablation versus antiarrhythmic drugs showed significant reduction in arrhythmia-related hospitalizations. Modern targeting of the inferior nodal extension while avoiding the mid-septum and coronary sinus roof keeps complete AV block below 1%. Pre-existing first-degree AV block increases late AV block risk and warrants avoiding extensive slow-pathway ablation.
 
-## Sources
-- [[sources/svt-aha-2015]]
-- [[sources/svt-esc-2019]]
+### Ablation Outcomes Comparison
+
+| Outcome Metric | AHA 2015 | ESC 2019 (Table 11) |
+| --- | --- | --- |
+| Acute success | 96% to 97% | 97% |
+| Recurrence | ~5% (overall registry) | 2% (1.3% to 4% in modern series) |
+| Complications | 3% overall (0.7% PPM) | 0.3% (vascular, AV block, pericardial effusion) |
+| Procedure-related mortality | 0% | 0.01% |
+
+Sources: [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]], [[sources/svt-esc-2019|ESC 2019 SVT]].
+
+## Other Subtopics & Evidences
+
+- **AVNRT-triggered atrial fibrillation:** AVNRT can trigger AF, and the AF typically resolves following successful slow-pathway ablation [[sources/svt-esc-2019|ESC 2019 SVT]].
+- **Cryoablation role:** Cryoablation lowers complete AV block risk compared with radiofrequency energy but carries a significantly higher recurrence rate; it is preferred in children because of its favorable safety profile [[sources/svt-esc-2019|ESC 2019 SVT]].
+- **Pill-in-the-pocket Class IC therapy:** Flecainide for infrequent AVNRT episodes has been studied in small cohorts, though evidence remains limited [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]].
+- **Post-ablation transient IST:** Inappropriate sinus tachycardia occurring after slow-pathway ablation is usually transient [[sources/svt-esc-2019|ESC 2019 SVT]].
+
+## Knowledge Gaps
+
+- **Observation versus ablation in mild disease:** Although slow-pathway ablation is potentially curative, ~50% of minimally symptomatic patients improve spontaneously; patient preference, episode frequency, and symptom severity guide therapy without definitive RCT stratification [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]].
+- **Cryoablation versus radiofrequency tradeoff:** The optimal balance between lower AV block risk and higher recurrence risk remains unresolved, influenced by lesion size and procedural endpoint selection.
+- **Atypical AVNRT ECG overlap:** Fast-slow and slow-slow variants closely resemble PJRT and low septal AT on surface ECG and require invasive electrophysiology study for definitive classification.
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[concepts/SVT-Management|Supraventricular Tachycardia (SVT) Management]]: overarching acute and chronic SVT guideline framework.
+- [[concepts/AVRT-Accessory-Pathway|AVRT and Accessory Pathways]]: primary differential diagnosis for regular narrow-QRS SVT.
+- [[concepts/Wide-Complex-Tachycardia|Wide-Complex Tachycardia]]: differential when AVNRT conducts with aberrancy.
+- [[concepts/Antiarrhythmic-Drugs|Antiarrhythmic Drugs]]: pharmacologic dosing and contraindications for ongoing control.
+
+### Sources
+
+- [[sources/svt-aha-2015|2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia]] (very high)
+- [[sources/svt-esc-2019|2019 ESC Guidelines for the Management of Patients with Supraventricular Tachycardia]] (very high)

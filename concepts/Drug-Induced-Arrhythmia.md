@@ -1,80 +1,85 @@
 ---
 dg-publish: true
 title: "Drug-Induced Arrhythmia"
-tags: [drug-induced-arrhythmias, arrhythmia-management, pharmacology, QT-prolongation]
-last_updated: 2026-04-19
+tags: [drug-induced-arrhythmias, arrhythmia-management, pharmacology, QT-prolongation, proarrhythmia]
+last_updated: 2026-12-26
 aliases: ["Drug-Induced QT Prolongation", "Proarrhythmia"]
-summary: "Drug-induced arrhythmia refers to any cardiac arrhythmia caused or exacerbated by a pharmacological agent."
+summary: "Drug-induced arrhythmia encompasses bradyarrhythmias, supraventricular arrhythmias, monomorphic VT, Brugada unmasking, and torsades de pointes caused or worsened by medications, including CAST class IC harm post-MI and PALLAS dronedarone harm in permanent AF."
 ---
 
 # Drug-Induced Arrhythmia
 
-## Definition
-Drug-induced arrhythmia refers to any cardiac arrhythmia caused or exacerbated by a pharmacological agent. This encompasses a wide spectrum: bradyarrhythmias, supraventricular arrhythmias (AF/AFL, AT, AVNRT), and ventricular arrhythmias (monomorphic VT, Brugada syndrome unmasking, and torsades de pointes). Awareness that a patient's arrhythmia may be drug-induced is a critical clinical skill.
+## Introduction
+Drug-induced arrhythmia refers to any cardiac rhythm disturbance caused or exacerbated by a pharmacological agent, spanning bradyarrhythmias, supraventricular arrhythmias, monomorphic ventricular tachycardia, Brugada syndrome unmasking, and torsades de pointes (TdP). Recognizing iatrogenic proarrhythmia is essential for safe prescribing across structural heart disease, atrial fibrillation, and latent channelopathies ([[sources/drug-arrhythmia-aha-2020|AHA 2020 Drug-Induced Arrhythmias]], rating: very high).
 
-## Key Concepts
+## Guideline Recommendations Summary
 
-### Bradyarrhythmias
-- Drug-induced bradyarrhythmias arise from sinus node dysfunction or AV block; mechanisms include inhibited automaticity, slowed conduction, or prolonged nodal repolarization. ([[sources/drug-arrhythmia-aha-2020]], rating: very high)
-- Key offenders: β-blockers (0.6–25%), non-DHP calcium channel blockers (diltiazem 4.2–16%, verapamil 0–11%), digoxin (0–7%), amiodarone (3–20%), ivabradine (3.7–15.7% via If channel inhibition), fingolimod (0.5–3.7% via S1P1 receptor modulation), acetylcholinesterase inhibitors (donepezil 0.6–48%). ([[sources/drug-arrhythmia-aha-2020]])
-- **Critical interaction — amiodarone + sofosbuvir-containing HCV regimens (Harvoni, Sovaldi):** FDA black box warning for rare but potentially fatal bradycardia when amiodarone is co-administered with sofosbuvir (NS5B polymerase inhibitor). Mechanism not fully characterized but involves additive sinus nodal and AV nodal depression. No prospective management protocol exists; co-prescribing should be avoided. ([[sources/amiodarone-cvdrug-2020]], rating: high)
-- ~50% of patients experience persistent or recurrent bradycardia after drug discontinuation and may still require a permanent pacemaker. ([[sources/drug-arrhythmia-aha-2020]])
-- Overdose management: glucagon (3–10 mg IV bolus then 3–5 mg/h) for β-blocker/CCB overdose; high-dose insulin (1 unit/kg + 0.5 units/kg/h) in refractory AV block. ([[sources/drug-arrhythmia-aha-2020]])
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Class IC agents post-MI / structural heart disease | • Contraindicated in prior MI, structural heart disease, or cardiomyopathy<br>• Co-prescribe AV nodal blockers when using class IC agents for atrial flutter | • CAST overturned PVC suppression as a surrogate endpoint (RR 2.64 arrhythmic death/arrest)<br>• Do not extrapolate post-MI harm to structurally normal hearts | • Contraindication (Harm)<br>• High consensus ([[sources/drug-arrhythmia-aha-2020\|AHA 2020]]; [[sources/Flecainide-CAST-NEJM-1991\|CAST]]) |
+| Dronedarone in permanent AF | • Contraindicated in permanent AF and severe/decompensated heart failure<br>• Use restricted to carefully selected paroxysmal/persistent AF without advanced HF | • PALLAS showed ~2-fold excess major vascular events and 3.26-fold arrhythmic death in high-risk permanent AF<br>• Contrasts with ATHENA benefit in non-permanent AF | • Contraindication (Harm)<br>• High consensus ([[sources/Dronedarone-High-Risk-NEJM-2011\|PALLAS]]) |
+| Amiodarone + sofosbuvir | • Avoid co-administration due to FDA black box warning for severe/fatal bradycardia<br>• Monitor closely if no alternative exists | • Additive sinus and AV nodal depression mechanism remains incompletely characterized<br>• No prospective management protocol exists | FDA black box warning ([[sources/amiodarone-cvdrug-2020\|Amiodarone 2020]]) |
+| Torsades de pointes prevention and acute care | • Maintain K+ >4.0 mEq/L, Mg2+ >2.0 mg/dL; avoid QT-prolonging combinations<br>• Stop offender; IV magnesium 1 to 2 g; overdrive pacing/isoproterenol for bradycardia-dependent TdP<br>• Defibrillation if unstable; oral mexiletine 200 to 450 mg/day for refractory cases | Routine genetic testing before QT-prolonging drugs is not recommended despite latent LQTS prevalence (~10% to 30% across sources) | Strong consensus ([[sources/drug-arrhythmia-aha-2020\|AHA 2020]]) |
+| Drug-induced Brugada pattern | • Discontinue sodium channel blocker and consult brugadadrugs.org<br>• Obtain ambulatory ECG monitoring to exclude spontaneous type 1 BrS<br>• Avoid procainamide for drug-induced Brugada VT | • Lower SCD risk (~0.08%/year) than spontaneous BrS<br>• No consensus on weighting drug-induced type 1 ECG in the Shanghai Diagnostic Score | Consensus guidance ([[sources/drug-arrhythmia-aha-2020\|AHA 2020]]; [[sources/brs-jaccep-2022\|JACC EP 2022 BrS]]) |
 
-### Drug-Induced Atrial Fibrillation / Atrial Flutter
-- Drug-induced AF/AFL results from multiple mechanisms: catecholaminergic augmentation (stimulants, bronchodilators), shortened atrial effective refractory period (alcohol, bisphosphonates, adenosine), inflammatory cytokine release (bisphosphonates, anticancer agents), and thyrotoxicosis (amiodarone, some kinase inhibitors). ([[sources/drug-arrhythmia-aha-2020]])
-- Particularly high-risk drug categories: anticancer agents (trastuzumab 1.2–19.9%, alkylating agents up to 15.5%), antipsychotics (clozapine OR 2.81), alcohol (pooled OR 1.51), dobutamine (0–18%), ibrutinib (BTK inhibitor). ([[sources/drug-arrhythmia-aha-2020]])
-- Class IC agents (flecainide, propafenone) can slow atrial conduction, increase AFL cycle length, and produce 1:1 AV conduction with wide QRS — AV nodal blocking drugs must be co-prescribed in patients with AFL. ([[sources/drug-arrhythmia-aha-2020]])
-- Management: discontinue offending agent; rate control if haemodynamically stable; TOE/anticoagulation before cardioversion if AF ≥48 h or unknown duration. ([[sources/drug-arrhythmia-aha-2020]])
+## Detailed Discussion
 
-### Drug-Induced Atrial Tachycardia
-- Multifocal AT is most commonly triggered by theophylline (serum level >20 μg/mL) and β-agonists; digoxin toxicity causes paroxysmal AT with AV block via intracellular Ca²⁺ overload + vagomimetic activity. ([[sources/drug-arrhythmia-aha-2020]])
-- Risk factors for digoxin-induced AT: digoxin concentration >2 ng/mL, renal impairment, hypomagnesaemia, drug interactions (amiodarone, verapamil, quinidine). ([[sources/drug-arrhythmia-aha-2020]])
-- Multifocal AT management includes magnesium supplementation and treatment of the underlying pulmonary/metabolic trigger; digoxin toxicity may require digoxin-immune Fab. ([[sources/drug-arrhythmia-aha-2020]])
+### Landmark Proarrhythmia Trials: CAST and PALLAS
+- **[[sources/Flecainide-CAST-NEJM-1991|CAST]] (rating: high):** Randomized 1,498 post-MI patients whose ventricular ectopy was suppressed during titration to encainide (n=432) vs placebo (n=425) or flecainide (n=323) vs placebo (n=318); mean follow-up was 10 months after premature termination (April 18, 1989). Active class IC therapy raised death or resuscitated cardiac arrest from 26/743 (3.5%) to 63/755 (8.3%; RR 2.38, 95% CI 1.59 to 3.57; P=0.0001), driven by arrhythmic death/arrest (43 vs 16; RR 2.64, 95% CI 1.60 to 4.36; P=0.0004) and nonarrhythmic cardiac death/arrest (17 vs 5; P=0.0107), establishing the post-MI contraindication to class IC agents.
+- **[[sources/Dronedarone-High-Risk-NEJM-2011|PALLAS]] (rating: high):** Randomized 3,236 patients aged >=65 years with permanent AF (>=6 months) and high vascular risk to dronedarone 400 mg twice daily (n=1,619) vs placebo (n=1,617); stopped early at median 3.5 months for safety. Dronedarone doubled stroke, MI, systemic embolism, or CV death (43 vs 19; 8.2 vs 3.6 per 100 patient-years; HR 2.29, 95% CI 1.34 to 3.94; P=0.002), unplanned CV hospitalization or death (127 vs 67; HR 1.95, 95% CI 1.45 to 2.62; P<0.001), CV death (HR 2.11, P=0.046), arrhythmic death (13 vs 4; 2.5 vs 0.8 per 100 patient-years; HR 3.26, 95% CI 1.06 to 10.0; P=0.03), stroke (HR 2.32, P=0.02), and HF hospitalization (HR 1.81, P=0.02), alongside a 33% rise in serum digoxin levels (1.2 vs 0.9 ng/mL, P<0.001) and lower INR time in therapeutic range (55.6% vs 58.6%, P=0.02).
 
-### Drug-Induced AVNRT
-- AVNRT requires dual AV nodal pathway substrate; drugs trigger it by enhancing conduction or generating premature extrastimuli that dissociate fast/slow pathway refractory periods. ([[sources/drug-arrhythmia-aha-2020]])
-- Common triggers: albuterol (nebulised, 0–21%), dobutamine (0–12%), caffeine, theophylline, methylphenidate. ([[sources/drug-arrhythmia-aha-2020]])
-- Immediate treatment: vagal maneuvers + IV adenosine (first-line); IV diltiazem, verapamil, or β-blocker if adenosine fails; catheter ablation of slow pathway for recurrent cases. ([[sources/drug-arrhythmia-aha-2020]])
+### Arrhythmia Categories, Mechanisms, and Key Offenders
 
-### Drug-Induced Monomorphic Ventricular Tachycardia
-- Mechanisms include sodium channel inhibition (reduced conduction velocity → reentry; Class IC agents), sodium channel activation (increased automaticity; aconite alkaloids), Ca²⁺ overload triggered activity (digoxin toxicity, theophylline), and coronary steal (adenosine, dipyridamole). ([[sources/drug-arrhythmia-aha-2020]])
-- **Critical CAST trial finding:** Class IC antiarrhythmic agents (flecainide, encainide, propafenone) significantly increased mortality in patients with structural heart disease — **they are contraindicated in prior MI or cardiomyopathy.** ([[sources/drug-arrhythmia-aha-2020]])
-- Narrow therapeutic windows: digoxin must be maintained <2 ng/mL; theophylline <20 μg/mL; both require heightened vigilance in renal impairment, hypomagnesaemia, or hypokalaemia. ([[sources/drug-arrhythmia-aha-2020]])
+| Arrhythmia Type | Primary Mechanism | Key Offending Agents & Rates | Core Management / Rule |
+|---|---|---|---|
+| Bradyarrhythmias (SND / AV block) | • Inhibited automaticity or slowed conduction<br>• Prolonged nodal repolarization | • Beta-blockers (0.6% to 25%), diltiazem (4.2% to 16%), verapamil (0% to 11%), digoxin (0% to 7%)<br>• Amiodarone (3% to 20%), ivabradine (3.7% to 15.7%), fingolimod (0.5% to 3.7%), donepezil (0.6% to 48%)<br>• Amiodarone + sofosbuvir HCV regimens (FDA black box) | • ~50% have persistent/recurrent bradycardia after stopping drug and may need PPM<br>• Overdose: glucagon (3 to 10 mg IV bolus, then 3 to 5 mg/h); high-dose insulin (1 unit/kg + 0.5 units/kg/h) for refractory AV block |
+| AF / AFL | • Catecholaminergic surge, shortened atrial ERP<br>• Cytokine release, thyrotoxicosis | • Trastuzumab (1.2% to 19.9%), alkylating agents (up to 15.5%), ibrutinib<br>• Clozapine (OR 2.81), alcohol (pooled OR 1.51), dobutamine (0% to 18%)<br>• Class IC agents can slow AFL to 1:1 AV conduction | • Stop offender; rate control if stable<br>• TEE/anticoagulation before cardioversion if >=48 h or unknown duration<br>• Co-prescribe AV nodal blocker with class IC in AFL |
+| Atrial tachycardia (AT) | • Triggered activity or automaticity<br>• Digoxin: intracellular Ca2+ overload + vagomimetic tone | • Multifocal AT: theophylline (>20 ug/mL), beta-agonists<br>• Paroxysmal AT with AV block: digoxin (>2 ng/mL; risk higher with renal dysfunction, hypomagnesemia, amiodarone/verapamil/quinidine) | • MAT: magnesium plus treat pulmonary/metabolic trigger<br>• Digoxin toxicity: digoxin-immune Fab if indicated |
+| AVNRT | Enhanced conduction or premature beats dissociating dual AV nodal pathways | • Nebulized albuterol (0% to 21%), dobutamine (0% to 12%)<br>• Caffeine, theophylline, methylphenidate | • Vagal maneuvers plus IV adenosine (first-line)<br>• IV diltiazem, verapamil, or beta-blocker if refractory; slow-pathway ablation if recurrent |
+| Monomorphic VT | • Slowed conduction/reentry (class IC), Na+ activation (aconite)<br>• Ca2+ overload (digoxin, theophylline), coronary steal (adenosine, dipyridamole) | • Class IC ([[entities/Flecainide\|flecainide]], encainide, propafenone) post-MI<br>• Digoxin (>2 ng/mL), theophylline (>20 ug/mL) | • Class IC contraindicated in prior MI or cardiomyopathy (CAST)<br>• Maintain narrow therapeutic windows; monitor renal function and electrolytes |
+| Drug-induced Brugada pattern | Peak INa blockade unmasking latent [[entities/SCN5A\|SCN5A]] LOF substrate | • Ajmaline, pilsicainide, flecainide, procainamide, propafenone<br>• TCAs, cocaine, propofol, lithium, oxcarbazepine (brugadadrugs.org) | • Stop drug; ambulatory ECG to rule out spontaneous type 1 BrS<br>• SCD ~0.08%/year; avoid procainamide for BrS VT |
+| Torsades de pointes (TdP) | • IKr blockade prolonging APD and triggering EADs<br>• Late INa augmentation (dofetilide, ibutilide, d-sotalol) | • >200 marketed QT-prolonging drugs<br>• Risk amplified by depleted repolarization reserve (~30% latent LQTS per AHA 2020) | • Stop drug; IV MgSO4 1 to 2 g; overdrive pacing or isoproterenol if bradycardic<br>• Defibrillation if unstable; oral mexiletine 200 to 450 mg/day if refractory |
 
-### Drug-Induced Brugada Syndrome
-- Drug-induced Brugada pattern develops in patients with previously normal ECGs; the underlying genetic substrate (SCN5A loss-of-function or other) is often present but silent. ([[sources/drug-arrhythmia-aha-2020]])
-- Caused predominantly by sodium channel blockers — ajmaline, pilsicainide, flecainide, procainamide, propafenone; also TCAs, cocaine, propofol, lithium, oxcarbazepine; full list at brugadadrugs.org. ([[sources/drug-arrhythmia-aha-2020]])
-- Drug-induced BrS SCD risk: ~0.08%/year — meaningfully lower than spontaneous BrS. Ambulatory ECG monitoring is required after drug discontinuation to exclude latent BrS. ([[sources/drug-arrhythmia-aha-2020]])
-- Procainamide is contraindicated for managing drug-induced Brugada VT (potentiates sodium channel inhibition). ([[sources/drug-arrhythmia-aha-2020]])
-- See [[entities/Brugada-Syndrome]] for full detail.
+### Torsades de Pointes and Repolarization Reserve
+More than 200 marketed medications carry TdP potential, which can degenerate into VF and sudden cardiac death ([[sources/drug-arrhythmia-aha-2020|AHA 2020 Drug-Induced Arrhythmias]]). The repolarization reserve concept explains why identical drug exposures cause marked QT prolongation only in susceptible patients: redundant outward currents normally compensate when IKr is inhibited, but latent [[entities/Long-QT-Syndrome|LQTS]] variants (e.g., [[entities/KCNH2|KCNH2]]) or clinical stressors deplete that reserve. Major risk factors include QTc >500 ms or increase >=60 ms, female sex, age >65 years, bradycardia, hypokalemia, hypomagnesemia, hypocalcemia, HFrEF, >=2 concurrent QT-prolonging drugs, prior drug-induced TdP, and renal or hepatic impairment. Prevention centers on maintaining K+ >4.0 mEq/L and Mg2+ >2.0 mg/dL, avoiding drug combinations, checking baseline ECGs, and dose-adjusting for organ dysfunction. See [[concepts/Torsades-de-Pointes|Torsades de Pointes]] for full detail.
 
-### Torsades de Pointes (Drug-Induced)
-- The most clinically serious drug-induced arrhythmia; >200 drugs with TdP potential remain on the market; TdP can degenerate into VF and SCD. ([[sources/drug-arrhythmia-aha-2020]])
-- Primary mechanism: IKr inhibition → action potential duration prolongation → early afterdepolarizations → TdP. Some drugs also augment late sodium current (INa-L): dofetilide, ibutilide, d-sotalol. ([[sources/drug-arrhythmia-aha-2020]])
-- **Repolarization reserve theory:** Multiple redundant repolarization mechanisms exist; when one is perturbed (e.g., by a latent LQTS mutation), adding an IKr-inhibiting drug depletes repolarization reserve and unmasks QT prolongation/TdP. This explains why ~30% of drug-induced TdP patients carry latent LQTS variants. ([[sources/drug-arrhythmia-aha-2020]])
-- Key risk factors: QTc >500 ms or increase ≥60 ms, female sex, age >65, bradycardia, hypokalaemia, hypomagnesaemia, hypocalcaemia, HFrEF, ≥2 concurrent QT-prolonging drugs, prior drug-induced TdP, renal/hepatic impairment. ([[sources/drug-arrhythmia-aha-2020]])
-- Prevention: K⁺ >4.0 mEq/L, Mg²⁺ >2.0 mg/dL, avoid QT drug combinations, baseline ECG, adjust doses in organ dysfunction. ([[sources/drug-arrhythmia-aha-2020]])
-- Management: discontinue causative drug; IV magnesium 1–2 g; overdrive pacing or isoproterenol for recurrent TdP with bradycardia; defibrillation for haemodynamically unstable TdP; oral mexiletine 200–450 mg/day for refractory cases. ([[sources/drug-arrhythmia-aha-2020]])
-- See [[concepts/Torsades-de-Pointes]] for full detail.
+### Additional Safety Signals from CAST and PALLAS
+In [[sources/Flecainide-CAST-NEJM-1991|CAST]], excess arrhythmic death occurred across both LVEF <0.30 (RR 1.97) and LVEF >=0.30 (RR 3.38); among 38 monitored arrhythmic arrests, 66% began with VT or VF, yet nonfatal VT (0.0117 vs 0.0099/patient-year), syncope (0.0674 vs 0.0738/patient-year), and Holter-detected proarrhythmia (0 vs 1) did not rise, showing why surrogate monitoring failed to warn of fatal events. Flecainide was withheld from LVEF <0.30 patients by protocol. In [[sources/Dronedarone-High-Risk-NEJM-2011|PALLAS]], [[entities/Dronedarone|dronedarone]] raised overall adverse events (49.4% vs 37.3%, P<0.001), serious adverse events (7.0% vs 4.8%, P=0.008), discontinuation for adverse events (13.1% vs 5.0%, P<0.001), bradycardia (4.2% vs 1.2%), QT prolongation (2.0% vs 1.0%), elevated creatinine (3.0% vs 0.7%), ALT >3x ULN (1.5% vs 0.6%), and diarrhea (6.3% vs 2.4%).
 
-## Contradictions / Open Questions
-- **Drug-induced TdP — latent LQTS prevalence discrepancy:** The AHA 2020 statement reports ~30% of drug-induced QT prolongation patients carry pathogenic variants in 1 of 5 major LQTS genes. The arrhythmia genetics review (2025) cites only 10–15% as representing unmasked hidden LQTS. This ~2-fold discrepancy likely reflects different methodologies and gene panels — it has not been reconciled, and neither figure is sufficient to justify universal pre-prescription genetic screening. ([[sources/drug-arrhythmia-aha-2020]], [[sources/arrhythmia-genetics-mgenetik-2025]])
-- **Drug-induced type 1 BrS — diagnostic weight:** A drug-induced type 1 ECG alone is insufficient for a definitive Brugada syndrome diagnosis; however, many patients with drug-induced type 1 also have spontaneous type 1 on ambulatory monitoring. No consensus exists on how to weight drug-induced type 1 ECG within the Shanghai Diagnostic Score. ([[sources/drug-arrhythmia-aha-2020]], [[sources/brs-jaccep-2022]])
-- **General genetic screening for TdP prevention — not recommended:** Despite the high (~30%) prevalence of latent LQTS variants among drug-induced TdP patients, routine genetic testing before prescribing QT-prolonging drugs is not currently recommended. The cost-effectiveness, turnaround time, and clinical feasibility of such screening remain unresolved. ([[sources/drug-arrhythmia-aha-2020]])
+## Other Subtopics & Evidences
 
-## Connections
-- Related to [[concepts/Torsades-de-Pointes]]
-- Related to [[entities/Brugada-Syndrome]]
-- Related to [[entities/Long-QT-Syndrome]]
-- Related to [[entities/Atrial-Fibrillation]]
-- Related to [[concepts/Cardiac-Action-Potential]]
-- Related to [[concepts/Shanghai-Score-System]]
-- Related to [[entities/KCNH2]]
-- Related to [[entities/SCN5A]]
+### Amiodarone and Sofosbuvir Interaction
+Co-administration of amiodarone with sofosbuvir-containing HCV regimens (Harvoni, Sovaldi) carries an FDA black box warning for rare but potentially fatal bradycardia ([[sources/amiodarone-cvdrug-2020|Amiodarone 2020]], rating: high). The interaction involves additive sinus and AV nodal depression and should be avoided.
 
-## Sources
-- [[sources/amiodarone-cvdrug-2020]]
-- [[sources/arrhythmia-genetics-mgenetik-2025]]
-- [[sources/brs-jaccep-2022]]
-- [[sources/drug-arrhythmia-aha-2020]]
+### Digoxin and Drug-Interaction Synergy
+Beyond direct narrow-therapeutic-index toxicity (>2 ng/mL), digoxin illustrates pharmacokinetic proarrhythmia: P-glycoprotein inhibition by dronedarone raised mean day-7 digoxin levels by 33% in [[sources/Dronedarone-High-Risk-NEJM-2011|PALLAS]] (1.2 vs 0.9 ng/mL, P<0.001), potentially amplifying arrhythmic mortality alongside direct drug effects. Similar vigilance applies when combining digoxin with amiodarone, verapamil, or quinidine ([[sources/drug-arrhythmia-aha-2020|AHA 2020]]).
+
+## Knowledge Gaps
+- **Latent LQTS prevalence discrepancy in drug-induced TdP:** The AHA 2020 statement reports ~30% of drug-induced QT prolongation patients carry pathogenic variants in 1 of 5 major LQTS genes, whereas the 2025 arrhythmia genetics review cites 10% to 15% ([[sources/drug-arrhythmia-aha-2020|AHA 2020]]; [[sources/arrhythmia-genetics-mgenetik-2025|mgenetik 2025 Genetics]], rating: high). Methodological and panel differences leave this 2-fold gap unreconciled.
+- **Pre-prescription genetic screening:** Routine genetic testing prior to QT-prolonging drugs is not recommended; cost-effectiveness, turnaround time, and clinical utility remain unresolved ([[sources/drug-arrhythmia-aha-2020|AHA 2020]]).
+- **Drug-induced type 1 Brugada diagnostic weight:** No consensus defines how to weight an isolated drug-induced type 1 ECG in the [[concepts/Shanghai-Score-System|Shanghai Diagnostic Score]], even though ambulatory monitoring frequently uncovers spontaneous type 1 patterns ([[sources/drug-arrhythmia-aha-2020|AHA 2020]]; [[sources/brs-jaccep-2022|JACC EP 2022 BrS]], rating: high).
+- **Mechanisms behind CAST and PALLAS mortality:** In CAST, pre-modern background beta-blocker use (25% to 30%) and lack of routine follow-up testing leave the exact mix of reentry, acute ischemia interaction, negative inotropy, and elevated defibrillation threshold unresolved ([[sources/Flecainide-CAST-NEJM-1991|CAST]]). In PALLAS, early termination (median 3.5 months) widens CIs, the 2.3-fold excess stroke cannot be fully explained by the modest INR TTR gap (55.6% vs 58.6%), and digoxin confounding cannot be separated from direct proarrhythmia or negative inotropy ([[sources/Dronedarone-High-Risk-NEJM-2011|PALLAS]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Torsades-de-Pointes|Torsades de Pointes]]
+- [[entities/Brugada-Syndrome|Brugada Syndrome]]
+- [[entities/Long-QT-Syndrome|Long QT Syndrome]]
+- [[entities/Atrial-Fibrillation|Atrial Fibrillation]]
+- [[entities/Flecainide|Flecainide]]
+- [[entities/Dronedarone|Dronedarone]]
+- [[concepts/Antiarrhythmic-Drugs|Antiarrhythmic Drugs]]
+- [[concepts/VT-Management|VT Management]]
+- [[concepts/Cardiac-Action-Potential|Cardiac Action Potential]]
+- [[concepts/Shanghai-Score-System|Shanghai Score System]]
+- [[entities/KCNH2|KCNH2]]
+- [[entities/SCN5A|SCN5A]]
+
+### Sources
+- [[sources/drug-arrhythmia-aha-2020|AHA 2020 Drug-Induced Arrhythmias]]
+- [[sources/Flecainide-CAST-NEJM-1991|CAST (NEJM 1991)]]
+- [[sources/Dronedarone-High-Risk-NEJM-2011|PALLAS (NEJM 2011)]]
+- [[sources/amiodarone-cvdrug-2020|Amiodarone 2020]]
+- [[sources/arrhythmia-genetics-mgenetik-2025|mgenetik 2025 Genetics]]
+- [[sources/brs-jaccep-2022|JACC EP 2022 BrS]]

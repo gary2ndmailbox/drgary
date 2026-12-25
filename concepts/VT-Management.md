@@ -7,141 +7,196 @@ tags:
   - catheter-ablation
   - antiarrhythmic-drugs
   - implantable-cardioverter-defibrillator
-last_updated: 2026-10-24
-aliases: ["Ventricular Tachycardia", "VT"]
-summary: "Ventricular tachycardia (VT) management is the set of acute and chronic strategies that terminate sustained VT, prevent recurrence and reduce sudden cardiac death."
+  - bidirectional-ventricular-tachycardia
+  - potassium
+last_updated: 2026-12-26
+aliases: ["Ventricular Tachycardia", "VT", "Bidirectional Ventricular Tachycardia", "Potassium and Ventricular Arrhythmias"]
+summary: "Comprehensive acute and chronic management of ventricular tachycardia (VT), including electrical storm, antiarrhythmic drugs, ICD programming, catheter ablation, bidirectional VT, and potassium optimization."
 ---
 
 # VT Management
 
-## Definition
-Ventricular tachycardia (VT) management is the set of acute and chronic strategies that terminate sustained VT, prevent recurrence and reduce sudden cardiac death. It spans acute pharmacologic and electrical termination, chronic antiarrhythmic therapy, device therapy (ICD and its programming), catheter ablation of the arrhythmogenic substrate, and syndrome-specific treatment in inherited arrhythmias. The choice depends on haemodynamic stability, the underlying substrate (ischaemic, non-ischaemic, inherited), ventricular function, and whether the goal is acute termination, symptom control, shock reduction or mortality reduction.
+## Introduction
+Ventricular tachycardia (VT) management integrates acute termination with chronic suppression to prevent recurrence and sudden cardiac death (SCD). Therapy is guided by hemodynamic stability, underlying myocardial substrate, left ventricular function, and whether the primary goal is immediate stabilization, shock reduction, or survival benefit. Wide-complex tachycardia should be treated as VT until proven otherwise, beginning with assessment of perfusion and reversible triggers (see [[concepts/Wide-Complex-Tachycardia]]).
 
-## Key Concepts
+- [[concepts/Electrical-Storm]]: Acute crisis management, sedation, mechanical support, and autonomic modulation
+- [[concepts/VT-Ablation]]: Mapping strategies, energy sources, and substrate-specific ablation workflows
+- [[concepts/VT-in-HCM]]: Hypertrophic cardiomyopathy VT risk, scar substrate, and storm outcomes
+- [[concepts/Fascicular-Ventricular-Tachycardia]]: Verapamil-sensitive Purkinje reentry and focal catheter ablation
+- [[concepts/Torsades-de-Pointes]]: Pause-dependent and QT-prolonging polymorphic VT management
+- [[concepts/Drug-Induced-Arrhythmia]]: Proarrhythmic mechanisms, Class IC hazards, and culprit medications
+- [[concepts/Left-Cardiac-Sympathetic-Denervation]]: Surgical autonomic modulation for refractory VT and channelopathies
 
-### Initial assessment
-- **Treat wide-complex tachycardia as VT by default** until proven otherwise; the first branch point is haemodynamic stability, not the rhythm diagnosis. See [[concepts/Wide-Complex-Tachycardia]].
-- Obtain a 12-lead ECG when possible, assess for structural disease and LV function, and correct reversible triggers: ischaemia, hypo-kalaemia/hypomagnesaemia, QT-prolonging drugs, fever in Brugada syndrome and decompensated heart failure. ([[sources/VA-SCD-ESC-2022]], rating: very high)
-- Two questions run in parallel: **acute termination** and **chronic prevention** of recurrence and SCD.
+## Guideline Recommendations Summary
 
-### Acute termination
-| Scenario | First-line approach | Key detail |
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Acute unstable VT or pulseless VT | • Immediate synchronized cardioversion (100 J monomorphic VT) for unstable WCT<br>• Immediate unsynchronized high-energy shock for pulseless VT/VF or polymorphic VT | • [[sources/Part-Adult-Advanced-Circ-2025\|AHA 2025 ALS]] treats all polymorphic VT as unstable<br>• [[sources/VA-SCD-ESC-2022\|ESC 2022]] grants Class I to low-risk DC cardioversion for tolerated SMVT | • COR 1, LOE B-NR (AHA 2025 ALS)<br>• Class I (ESC 2022) |
+| Persisting VF/pVT after 3+ shocks | • Defibrillation remains foundational; IV access first-line over IO access<br>• IV amiodarone (300 mg, then 150 mg) or lidocaine for shock-refractory VF/pVT | • [[sources/Part-Adult-Advanced-Circ-2025\|AHA 2025 ALS]] concludes vector change and double sequential defibrillation usefulness is not established<br>• Endotracheal drug administration removed | • COR 1, LOE A (IV access, AHA 2025)<br>• COR 2b, LOE B-R (VC/DSD and AADs, AHA 2025) |
+| Stable monomorphic VT in SHD | • IV procainamide or IV amiodarone when hemodynamically tolerated<br>• Avoid verapamil and diltiazem in undifferentiated WCT | • [[sources/VA-SCD-ESC-2022\|ESC 2022]]: procainamide Class IIa, amiodarone Class IIb without established diagnosis<br>• [[sources/Part-Adult-Advanced-Circ-2025\|AHA 2025 ALS]]: amiodarone, procainamide, or sotalol COR 2b | • Class IIa (procainamide, ESC 2022)<br>• COR 3: Harm, LOE B-NR (verapamil/diltiazem, AHA 2025) |
+| Electrical storm | • Correct reversible triggers and initiate deep sedation/analgesia<br>• IV amiodarone plus IV beta-blocker in SHD (avoid beta-blockers in shock)<br>• Emergency ablation for drug-refractory SMVT storm | • [[sources/VA-SCD-ESC-2022\|ESC 2022]] requires >=5 min separation between >=3 episodes in 24 h<br>• [[sources/va-scd-aha-2017\|AHA 2017]] specifies >=3 episodes/shocks in 24 h without a gap requirement | • Class I (triggers, sedation, AADs, ablation for refractory SMVT, ESC 2022)<br>• Class IIa (LCSD, ESC 2022) |
+| Chronic antiarrhythmic therapy | • Beta-blockers foundational in SHD, LQTS, and CPVT<br>• Amiodarone for recurrent ICD shocks; mexiletine for LQT3<br>• Class IC agents contraindicated in prior MI or cardiomyopathy | • [[sources/VA-SCD-ESC-2022\|ESC 2022]] adds SGLT2i as Class I HFrEF therapy<br>• Amiodarone lacks survival benefit and showed excess harm in NYHA III | • Class I, LOE A (HFrEF GDMT, AHA 2017 & ESC 2022)<br>• Contraindicated (Class IC in SHD) |
+| ICD secondary and primary prevention | • Secondary prevention ICD for survived cardiac arrest or nonreversible sustained VT<br>• Primary prevention ICD for IHD LVEF <=35% (NYHA II-III) or <=30% (NYHA I) after waiting periods<br>• Optimal programming uses long detection, high-rate zones, and ATP | • [[sources/va-scd-aha-2017\|AHA 2017]] retained Class I A for NICM LVEF <=35%<br>• [[sources/VA-SCD-ESC-2022\|ESC 2022]] downgraded standard DCM/HNDCM threshold to Class IIa and added multi-risk-factor criteria (LVEF <50% + >=2 factors) | • Class I (secondary prevention & IHD primary, AHA 2017 & ESC 2022)<br>• Class I, LOE A (ICD programming, ESC 2022) |
+| Catheter ablation | • First-line for idiopathic RVOT and left fascicular VT<br>• Recommended for CAD with recurrent SMVT refractory to amiodarone or incessant VT/storm | • [[sources/VA-SCD-ESC-2022\|ESC 2022]] elevated amiodarone-refractory CAD SMVT ablation to Class I<br>• First-line ablation in ischemic cardiomyopathy (VANISH2, PAUSE-SCD, SURVIVE-VT) is not yet a blanket Class I guideline mandate | • Class I (amiodarone-refractory CAD SMVT & idiopathic VT, ESC 2022)<br>• Class IIa (tolerated SMVT with LVEF >=40% alternative to ICD, ESC 2022) |
+| Polymorphic VT and electrolyte balance | • Unsynchronized shock for acute polymorphic VT<br>• IV magnesium and potassium repletion for acquired LQTS/TdP<br>• Routine magnesium not recommended in normal-QT polymorphic VT | • [[sources/Part-Adult-Advanced-Circ-2025\|AHA 2025 ALS]] distinguishes long-QT TdP from ischemic normal-QT polymorphic VT<br>• Routine high-normal potassium targeting (4.5-5.0 mmol/L) is not yet formal guideline standard | • COR 2b, LOE C-LD (Mg in long-QT PVT, AHA 2025)<br>• COR 3: No Benefit, LOE C-LD (routine Mg in normal-QT PVT, AHA 2025) |
+
+## Detailed Discussion
+
+### Initial Assessment and Acute Termination
+Treat any wide-complex tachycardia as VT by default; the immediate branch point is hemodynamic stability rather than rhythm diagnosis (see [[concepts/Wide-Complex-Tachycardia]]). Obtain a 12-lead ECG when tolerated, evaluate structural heart disease and ventricular function, and correct reversible triggers including ischemia, hypokalemia, hypomagnesemia, QT-prolonging drugs, fever in Brugada syndrome, and decompensated heart failure ([[sources/VA-SCD-ESC-2022|ESC 2022]], rating: very high).
+
+In peri-arrest management, [[sources/Part-Adult-Advanced-Circ-2025|AHA 2025 ALS]] (rating: very high) defines persisting VF/pVT as occurring after at least 3 consecutive shocks (noting that ~80% reflects recurrent rather than truly shock-refractory VF) and removes endotracheal drug administration. Three recent RCTs found no survival advantage for initial intraosseous versus intravenous access, and an ILCOR review found lower sustained ROSC odds with IO (OR 0.89, 95% CI 0.80–0.99), keeping IV access first-line. Routine calcium, sodium bicarbonate, and magnesium carry no benefit during undifferentiated adult cardiac arrest (reserved for special circumstances such as hyperkalemia or toxic ingestions).
+
+| Acute Scenario | First-Line Approach | Key Clinical Detail |
 |---|---|---|
-| Unstable or pulseless VT | Synchronised cardioversion; unsynchronised defibrillation if pulseless | Do not delay for drug therapy |
-| Stable monomorphic VT in structural heart disease | IV amiodarone | IV procainamide is Class IIa where haemodynamically tolerated; avoid verapamil/diltiazem |
-| Electrical storm in structural heart disease | Triggers + deep sedation + IV amiodarone + IV beta-blocker | Procainamide IIa; emergency ablation Class I for refractory SMVT; mechanical support if unstable |
-| Torsades de pointes / acquired LQTS | IV magnesium + potassium correction | Stop QT-prolonging drugs; isoproterenol or pacing for bradycardia-dependent episodes |
-| CPVT storm | IV beta-blocker | Isoproterenol is contraindicated |
-| Brugada or idiopathic VF storm | IV isoproterenol | Quinidine for chronic suppression |
-| Fascicular VT | Verapamil | Verapamil-sensitive Purkinje re-entry; ablation is definitive |
+| Unstable or pulseless VT | • Synchronized cardioversion (unstable)<br>• Unsynchronized defibrillation (pulseless) | • Do not delay shock for drug therapy<br>• Biphasic waveform preferred over monophasic |
+| Polymorphic VT | Immediate unsynchronized high-energy shock | • Treat all polymorphic VT as unstable<br>• Distinguish long-QT TdP from normal-QT ischemia |
+| Stable monomorphic VT in SHD | IV amiodarone or IV procainamide (<=50 mg/min) | • Synchronized cardioversion is Class I when sedation risk is low ([[sources/VA-SCD-ESC-2022\|ESC 2022]])<br>• Avoid verapamil and diltiazem |
+| Electrical storm in SHD | • Correct triggers + deep sedation<br>• IV amiodarone + IV beta-blocker | • Emergency ablation Class I for refractory SMVT<br>• Mechanical circulatory support if unstable |
+| Torsades de pointes / acquired LQTS | • IV magnesium (1-2 g) + potassium repletion<br>• Stop QT-prolonging drugs | Isoproterenol or overdrive pacing for bradycardia-dependent episodes |
+| CPVT storm | IV beta-blocker (Class I) | Isoproterenol is strictly contraindicated |
+| Brugada or idiopathic VF storm | IV isoproterenol (Class IIa) | Quinidine for chronic suppression |
+| Fascicular VT | IV verapamil | • Verapamil-sensitive Purkinje reentry ([[sources/lpfvt-svt-circep-2017\|LPFVT Review]])<br>• Catheter ablation is definitive |
 
-Sources for the acute algorithm: ([[sources/VA-SCD-ESC-2022]], rating: very high). Fascicular VT: ([[sources/lpfvt-svt-circep-2017]], rating: high).
+### Electrical Storm Overview
+Electrical storm (ES) is defined as >=3 episodes of sustained VT, VF, or appropriate ICD shocks within 24 hours; the European definition adds a >=5-minute separation between episodes and distinguishes incessant VT as continuous sustained VT recurring promptly despite repeated intervention ([[sources/va-scd-aha-2017|AHA 2017]], rating: very high; [[sources/VA-SCD-ESC-2022|ESC 2022]]). Storm is driven by reentrant scar instability, sympathetic surge, electrolyte disturbance, or ischemia in structural heart disease, and by triggered activity in primary electrical diseases. It independently predicts higher long-term mortality beyond underlying disease severity and shock count.
 
-### Electrical storm
-**Definitions and prognosis**
-- Defined as **≥3 episodes of sustained VT, VF or appropriate ICD shocks within 24 hours**; the ESC definition adds a ≥5-minute separation between episodes, and distinguishes **incessant VT** — continuous sustained VT that recurs promptly despite repeated intervention over hours. ([[sources/va-scd-aha-2017]], rating: very high)
-- Storm is most common in ICD recipients with structural heart disease, driven by an unstable re-entrant substrate, sympathetic activation, electrolyte disturbance or ischaemia; in inherited syndromes it is driven by triggered activity (catecholamine-mediated DADs in CPVT, short-coupled PVCs in IVF, adrenergic facilitation in Brugada). It is associated with increased long-term mortality independent of the underlying disease and the number of shocks. ([[sources/VA-SCD-ESC-2022]], rating: very high)
+Stepwise management progresses from reversible trigger correction and deep sedation/analgesia (Class I) through etiology-directed antiarrhythmic therapy, emergency catheter ablation for drug-refractory SMVT (Class I), mechanical circulatory support (IABP, percutaneous LVAD, or ECMO), and autonomic modulation (LCSD Class IIa, thoracic epidural anesthesia Class IIb, or stellate ganglion blockade). In LQTS storm, LCSD cut annual ICD shocks by 90% ([[sources/lqts-nejm-2025|LQTS Review]], rating: very high), and in CPVT it reduced major cardiac events from 86% to 21% over a median 37 months ([[sources/cpvt-jcm-2024|CPVT Review]], rating: medium). For the complete storm algorithm and HCM-specific cohort data, see [[concepts/Electrical-Storm]].
 
-**Stepwise management (ESC 2022)**
-1. **Correct reversible triggers (Class I):** potassium and magnesium, ischaemia, QT-prolonging drugs, fever in Brugada syndrome, decompensated heart failure. ([[sources/VA-SCD-ESC-2022]], rating: very high)
-2. **Deep sedation and analgesia (Class I):** reduces sympathetic tone; intubation and ventilation for refractory cases.
-3. **Aetiology-directed antiarrhythmic therapy:** in structural heart disease, IV amiodarone plus IV beta-blocker (Class I; avoid beta-blockers in haemodynamic compromise), with IV procainamide Class IIa if monomorphic VT is haemodynamically tolerated. In CPVT, IV beta-blockers (Class I) and **no isoproterenol**; in Brugada or IVF, IV isoproterenol Class IIa; in acquired LQTS with torsades, IV magnesium and potassium (Class I), then isoproterenol or pacing. ([[sources/VA-SCD-ESC-2022]], rating: very high)
-4. **Emergency catheter ablation (Class I for SMVT):** for incessant VT or storm refractory to antiarrhythmic drugs; epicardial access may be needed in non-ischaemic disease. Ablation targets re-entrant substrate and is not effective against triggered activity. VANISH2 did **not** significantly reduce storm events with first-line ablation (HR 0.95), so its benefit is mainly chronic suppression rather than acute storm prevention. ([[sources/VA-SCD-ESC-2022]], rating: very high) ([[sources/vt-ablation-vanish2-nejm-2025]], rating: very high)
-5. **Mechanical circulatory support:** intra-aortic balloon pump, percutaneous LVAD or ECMO to maintain haemodynamics during ablation or as a bridge in refractory storm. ([[sources/VA-SCD-ESC-2022]], rating: very high)
-6. **Autonomic modulation:** left cardiac sympathetic denervation is Class IIa when drugs fail, particularly in CPVT or refractory structural storm; thoracic epidural anaesthesia (Class IIb) and emergency stellate ganglion blockade are alternatives. ([[sources/VA-SCD-ESC-2022]], rating: very high)
-- **ICD shocks terminate episodes but do not prevent them**, and repeated shocks are themselves associated with worse outcomes; storm management therefore combines trigger correction, reprogramming (ATP first, longer detection) and substrate therapy rather than relying on shocks. ([[sources/icd-programming-hrs-2019]], rating: high)
-- **LCSD in storm:** in LQTS patients with electrical storm, LCSD reduced the annual incidence of ICD shocks by **90%**, and in CPVT it reduced major cardiac events from 86% to 21% over a median 37 months. ([[sources/lqts-nejm-2025]], rating: very high) ([[sources/cpvt-jcm-2024]], rating: medium)
+### Chronic Pharmacologic Therapy
+Beta-blockers are foundational antiadrenergic therapy across structural heart disease, LQTS, and CPVT, while HFrEF GDMT (ACEi/ARB/ARNI, beta-blocker, MRA, and SGLT2 inhibitor) reduces SCD and mortality ([[sources/VA-SCD-ESC-2022|ESC 2022]]; [[sources/va-scd-aha-2017|AHA 2017]]). Amiodarone is the most effective oral agent for reducing recurrent ICD shocks (OPTIC showed the lowest shock rate with amiodarone plus beta-blocker), yet provides no survival benefit in HFrEF and showed harm in NYHA III (HR 1.44) ([[sources/amiodarone-cvdrug-2020|Amiodarone Review]], rating: high; [[sources/icd-hfref-scdheft-nejm-2005|SCD-HeFT]], rating: very high). Sotalol is an alternative when LVEF is preserved (>20%) and renal function permits, though it carries greater TdP risk.
 
-### Chronic drug therapy
-- **Beta-blockers** are foundational antiadrenergic therapy — Class I in CPVT and LQTS, and an adjunct in structural-heart-disease VT. ([[sources/VA-SCD-ESC-2022]], rating: very high)
-- **Amiodarone** is first-line for recurrent ICD shocks despite optimal programming; OPTIC showed the lowest shock rate with amiodarone plus a beta-blocker. It reduces shocks but has **no mortality benefit** in HFrEF, and SCD-HeFT suggested harm in NYHA III (HR 1.44). ([[sources/amiodarone-cvdrug-2020]], rating: high) ([[sources/icd-hfref-scdheft-nejm-2005]], rating: very high)
-- **Sotalol** is an alternative when LVEF is preserved and renal function permits; **Class IC agents (flecainide, propafenone) are contraindicated in structural heart disease** because of CAST-era proarrhythmia. ([[sources/flecainide-af-europace-2011]], rating: medium)
-- **Potassium optimisation:** targeting high-normal potassium (4.5–5.0 mmol/L) reduced the composite of VT, ICD therapy, arrhythmia hospitalisation or death (HR 0.76; NNT 12.3) in ICD patients. ([[sources/potcast-nejm-2025]], rating: very high)
+Class IC agents (flecainide, encainide, propafenone) are strictly contraindicated in structural heart disease or prior myocardial infarction. In [[sources/Flecainide-CAST-NEJM-1991|CAST]] (rating: high; N=1,498, mean 10 months), encainide and flecainide increased all-cause death or resuscitated arrest (63/755 vs 26/743; RR 2.38, 95% CI 1.59–3.57; P=0.0001) and arrhythmic death/arrest (43 vs 16; RR 2.64, 95% CI 1.60–4.36; P=0.0004) despite suppressing asymptomatic ectopy. Flecainide remains safe in structurally normal hearts for idiopathic arrhythmias and as add-on therapy in CPVT ([[sources/flecainide-af-europace-2011|Flecainide Review]], rating: medium).
 
-### Device therapy
-- **Secondary prevention:** ICD is Class I after survived cardiac arrest or haemodynamically compromising sustained VT. ([[sources/VA-SCD-ESC-2022]], rating: very high)
-- **Primary prevention:** LVEF ≤35% remains the main criterion, derived from SCD-HeFT (ICD HR 0.77). In non-ischaemic DCM, DANISH showed **no all-cause mortality benefit** (HR 0.87) but halved SCD (HR 0.50), with benefit concentrated in patients younger than 70. ([[sources/icd-hfref-scdheft-nejm-2005]], rating: very high) ([[sources/icd-nicm-danish-nejm-2016]], rating: high)
-- **Programming:** ATP first (8 pulses at ~88% of VT cycle length), with high-rate detection and long detection windows, reduces shocks. ([[sources/icd-programming-hrs-2019]], rating: high) A therapy-reduction bundle also lowered mortality by 30% versus conventional programming in a meta-analysis. ([[sources/vt-dcm-hrs-2018]], rating: high)
-- **S-ICD cannot deliver ATP**, so it is a poorer choice when painless termination of monomorphic VT is a priority. See [[entities/S-ICD]].
+### Device Therapy and Antitachycardia Pacing
+Secondary prevention ICDs carry a Class I indication after survived cardiac arrest or hemodynamically compromising sustained VT without reversible causes when meaningful survival >1 year is expected ([[sources/VA-SCD-ESC-2022|ESC 2022]]; [[sources/va-scd-aha-2017|AHA 2017]]). For primary prevention, LVEF <=35% remains the central ischemic criterion derived from [[sources/icd-hfref-scdheft-nejm-2005|SCD-HeFT]] (ICD HR 0.77). In nonischemic DCM, [[sources/icd-nicm-danish-nejm-2016|DANISH]] (rating: high) showed no all-cause mortality reduction (HR 0.87) despite halving SCD (HR 0.50), with benefit concentrated below age 70.
 
-### Antitachycardia pacing (ATP)
-ATP delivers a burst of paced beats faster than the VT cycle length through the ICD lead, aiming to penetrate the excitable gap and terminate a re-entrant VT without a shock. It is painless, immediate and the default first therapy in the VT zone.
+Programming emphasizes high-rate detection, prolonged detection intervals (30/40 beats or >=6–12 s), and ATP first in VT zones, lowering mortality by 30% versus conventional programming in a meta-analysis ([[sources/icd-programming-hrs-2019|HRS 2019 ICD Programming]], rating: high; [[sources/vt-dcm-hrs-2018|HRS 2018 VT/DCM]], rating: high). Because appropriate shocks carried a five-fold mortality association in SCD-HeFT, painless ATP termination is the primary programmable lever; the [[entities/S-ICD|S-ICD]] cannot deliver ATP and is suboptimal when monomorphic VT pacing termination is anticipated.
 
-| Parameter | Typical prescription | Evidence / note |
+| ATP Parameter | Typical Prescription | Evidence / Clinical Note |
 |---|---|---|
-| Burst length | 8 pulses | 8-pulse burst as effective as 15-pulse (ADVANCE-D) |
-| Pacing cycle length | ~88% of VT cycle length | With a 10 ms scan decrement between bursts |
-| Bursts before shock | Up to 2 | A second burst raises first-burst efficacy from 64% to 83% |
-| Fast VT | 188–250 bpm (CL 240–320 ms) | Burst is superior to ramp for fast VT (PITAGORA ICD) |
-| During capacitor charging | ON where available | Safe and effective |
+| Burst length | 8 pulses | 8-pulse burst matches 15-pulse efficacy (ADVANCE-D) |
+| Pacing cycle length | ~88% of VT cycle length | 10 ms scan decrement between bursts |
+| Bursts before shock | Up to 2 bursts | Second burst raises first-burst efficacy from 64% to 83% |
+| Fast VT zone | 188-250 bpm (CL 240-320 ms) | Burst outperforms ramp for fast VT (PITAGORA ICD) |
+| During capacitor charging | ON where available | Safe and effective; ineffective for true VF |
 
-- **Shock reduction:** ATP first-line reduced shocks by **71% relative** versus shock-first programming in PainFREE Rx II; because appropriate shocks were associated with a five-fold mortality increase in SCD-HeFT, ATP is the main programmable lever for reducing shock burden. ([[sources/icd-programming-hrs-2019]], rating: high)
-- **Failure and harm:** ATP can accelerate VT or degenerate it into VF, particularly with fast or poorly organised VT. In a canine ischaemia-reperfusion model, RV apical ATP accelerated VT in **~9%** and caused VF in **~5% of trains**; the corresponding rates for His-bundle ATP were lower, but that site remains preclinical. ([[sources/his-atp-vt-jce-2023]], rating: medium)
-- **ATP is ineffective against VF**, although ATP during charging in the VF zone is used to try to terminate VT before the shock. The S-ICD has no pacing capability at all. (See [[entities/S-ICD]].)
-- **Alternative delivery sites:** LBBA ATP terminated 70.2% of VT episodes versus 47.3% with RV ATP in the same canine model, whereas His ATP was safer but not more effective; neither is a programmable option in current ICDs. ([[sources/lbbap-atp-jaccep-2026]], rating: medium) ([[sources/his-atp-vt-jce-2023]], rating: medium)
+In PainFREE Rx II, ATP-first reduced shocks by 71% relative to shock-first programming ([[sources/icd-programming-hrs-2019|HRS 2019 ICD Programming]]). However, ATP can accelerate VT (~9%) or induce VF (~5% of trains) in preclinical canine ischemia-reperfusion models; conduction-system ATP remains investigational, with left bundle branch area ATP terminating 70.2% versus 47.3% for RV apical ATP ([[sources/his-atp-vt-jce-2023|His ATP]], rating: medium; [[sources/lbbap-atp-jaccep-2026|LBBA ATP]], rating: medium).
 
-### Catheter ablation
-- **General principle:** activation, entrainment, pace and substrate mapping identify the re-entrant circuit or focal origin; ablation targets the critical isthmus, late potentials/LAVA, scar channels or the entire scar. Non-inducibility is the traditional endpoint but is imperfect, and the consistent randomised benefit is fewer ICD therapies rather than lower mortality. ([[sources/vt-ablation-jaccep-2019]], rating: high)
-- **Ischaemic cardiomyopathy:** VANISH2 supports **first-line ablation** over antiarrhythmic drugs (primary composite 50.7% vs 60.6%; HR 0.75, P=0.03), driven mainly by fewer treated VT episodes below the ICD detection limit (HR 0.26). Mortality (HR 0.84) and VT storm (HR 0.95) were not significantly reduced; drug adverse events led to discontinuation in 21.6%. ([[sources/vt-ablation-vanish2-nejm-2025]], rating: very high)
-- **Non-ischaemic DCM:** substrate is patchy midwall/epicardial fibrosis with anteroseptal and inferolateral patterns. Acute success is **38–73%**, recurrence **46–60% at 1 year**, and complications up to 9%. Endo-epicardial scar homogenisation improved VA-free survival versus limited-substrate ablation (64% vs 39% at 14 months; HR 0.48), but septal and midmyocardial scar often remains inaccessible. ([[sources/vt-dcm-hrs-2018]], rating: high) ([[sources/vt-ablation-nicm-jacc-2016]], rating: medium)
-- **Epicardial ablation:** required in 32–63% of non-ischaemic patients and in ARVC, Chagas disease, Brugada syndrome and cardiac sarcoidosis; it carries access-specific risks including haemopericardium (5–14%), phrenic nerve injury and pericarditis. See [[concepts/Epicardial-VT-Ablation]]. ([[sources/epicardial-vt-ablation-jaccep-2024]], rating: high)
-- **Pulsed field ablation:** high-voltage focal PFA achieved 92% acute success, 81.8% 180-day freedom from VT/VF or ICD shock and a 98% reduction in VT/VF burden in the first-in-human VCAS trial, with transmural lesions demonstrated by paired epicardial mapping; it remains investigational. ([[sources/pfa-vt-circ-2025]], rating: high)
-- **Indications:** recurrent monomorphic VT despite AADs, AAD intolerance, incessant VT or storm, and bundle-branch re-entrant or fascicular VT. Emergency ablation is Class I for SMVT-related storm refractory to drugs. ([[sources/VA-SCD-ESC-2022]], rating: very high)
-- **Referral timing:** patients are often referred late; in one tertiary cohort 63% had ≥2 prior VT episodes, and early referral was associated with lower recurrence (HR 0.37). This is observational, not randomised. ([[sources/vt-ablation-jaccep-2019]], rating: high)
+### Catheter Ablation Evidence and Timing
+Catheter ablation targets critical isthmuses, late potentials/LAVA, deceleration zones, or scar homogenization; noninducibility is the conventional endpoint, though consistent RCT benefit is reduced VT recurrence and ICD therapies rather than lower mortality ([[sources/vt-ablation-jaccep-2019|VT Ablation Review]], rating: high). Patients are frequently referred late (63% had >=2 prior VT episodes in one tertiary cohort), whereas early referral correlated observationally with lower recurrence (HR 0.37).
 
-### Syndrome-specific management
-| Syndrome | Key points |
+| Trial | Population & Strategy | Primary Endpoint Result | Key Safety / Secondary Finding |
+|---|---|---|---|
+| [[sources/Ventricular-Tachycardia-Ablation-NEJM-2016\|VANISH]] (2016, high) | • N=259 ICM, ICD, VT despite AAD<br>• Ablation vs escalated AAD (27.9 mo mean) | • Death/storm/ICD shock (>30 d): 59.1% vs 68.5%<br>• HR 0.72 (95% CI 0.53-0.98; P=0.04) | • Benefit confined to baseline amiodarone (61.2% vs 77.4%; HR 0.55; P=0.001; P=0.03 interaction)<br>• Mortality HR 0.96; AE events 22 vs 51 (3 AAD deaths) |
+| [[sources/Substrate-Ablation-Vs-JACC-2022\|SURVIVE-VT]] (2022, medium) | • N=144 AAD-naive ICM<br>• First-line substrate ablation vs AAD (24 mo) | • CV death/shock/HF hosp/severe AE: 28.2% vs 46.6%<br>• HR 0.52 (95% CI 0.30-0.90; P=0.021; NNT 4.6) | • Severe complications 9.9% vs 28.8% (HR 0.30; P=0.006), driven by slow undetected VT on AAD<br>• Shocks (16.9% vs 17.8%) and CV death (4.2% vs 4.1%) similar |
+| [[sources/First-Line-Catheter-Circ-2022\|PAUSE-SCD]] (2022, high) | • N=121 ICM (34.7%), NICM (30.6%), ARVC (34.7%)<br>• Early ablation with ICD vs control (31.3 mo) | • VT/CV hosp/death (KM): 49.3% vs 65.5%<br>• HR 0.58 (95% CI 0.35-0.96; P=0.04) | • Lower VT recurrence (KM 34.9% vs 58.2%; HR 0.51; P=0.02) and shocks (10.0% vs 24.6%; P=0.03)<br>• 8.3% ablation complications; death HR 1.40 (NS) |
+| [[sources/vt-ablation-vanish2-nejm-2025\|VANISH2]] (2025, very high) | ICM; first-line ablation vs AADs (4.3 yr) | • Primary composite: 50.7% vs 60.6%<br>• HR 0.75 (P=0.03) | • Driven by fewer sub-threshold VT episodes (HR 0.26)<br>• Mortality (HR 0.84) and storm (HR 0.95) NS; 21.6% AAD discontinuation |
+
+In nonischemic DCM, patchy midwall and epicardial fibrosis reduces acute success to 38–73%, with 46–60% 1-year recurrence and up to 9% complications; endo-epicardial scar homogenization improved VA-free survival over limited ablation (64% vs 39% at 14 months; HR 0.48) ([[sources/vt-dcm-hrs-2018|HRS 2018 VT/DCM]]; [[sources/vt-ablation-nicm-jacc-2016|NICM Ablation]], rating: medium). Epicardial access is required in 32–63% of nonischemic cases (plus ARVC, Chagas disease, Brugada, and sarcoidosis), carrying 5–14% hemopericardium risk ([[sources/epicardial-vt-ablation-jaccep-2024|Epicardial VT Ablation]], rating: high; see [[concepts/Epicardial-VT-Ablation]]). Investigational focal pulsed field ablation (VCAS trial, N=26) achieved 92% acute success, 81.8% 180-day VA/shock freedom, and 98% burden reduction ([[sources/pfa-vt-circ-2025|VCAS]], rating: high; see [[concepts/Ventricular-PFA]]).
+
+### Syndrome-Specific Management
+| Syndrome | First-Line & Adjunctive Strategy |
 |---|---|
-| CPVT | Non-selective beta-blocker (nadolol/propranolol) Class I; add flecainide; LCSD for refractory disease; ICD plus beta-blocker plus flecainide after aborted cardiac arrest. See [[entities/CPVT]]. ([[sources/VA-SCD-ESC-2022]], rating: very high) ([[sources/cpvt-jcm-2024]], rating: medium) |
-| LQTS / torsades de pointes | Beta-blockers, avoid QT-prolonging drugs, correct K/Mg, pacing or isoproterenol for bradycardia-dependent TdP; mexiletine for LQT3. See [[entities/Long-QT-Syndrome]] and [[concepts/Torsades-de-Pointes]]. ([[sources/VA-SCD-ESC-2022]], rating: very high) |
-| Brugada syndrome | Isoproterenol for electrical storm; quinidine for suppression; ICD for survivors of cardiac arrest. See [[entities/Brugada-Syndrome]]. ([[sources/VA-SCD-ESC-2022]], rating: very high) |
-| Idiopathic VF | ICD Class I; isoproterenol and quinidine for recurrent short-coupled PVC-triggered VF. See [[entities/Idiopathic-Ventricular-Fibrillation]]. ([[sources/VA-SCD-ESC-2022]], rating: very high) |
-| Short QT syndrome | Quinidine first-line; amiodarone and sotalol are ineffective in SQTS1. See [[entities/Short-QT-Syndrome]]. ([[sources/VA-SCD-ESC-2022]], rating: very high) |
-| ARVC | Beta-blockers for VA reduction, flecainide as add-on; ICD for arrhythmic syncope or high-risk phenotype, with ATP-capable programming. See [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]. ([[sources/VA-SCD-ESC-2022]], rating: very high) |
-| HCM | ICD guided by the HCM risk calculator; beta-blockers or verapamil for symptoms; rhythm control for AF uses sotalol, dofetilide or amiodarone. See [[concepts/HCM-Risk-SCD]]. ([[sources/esc-cmp-2023]], rating: very high) ([[sources/HCM-NEJM-2025]], rating: very high) |
+| CPVT | • Nonselective beta-blocker (nadolol/propranolol, Class I) plus flecainide<br>• LCSD for refractory cases; ICD plus dual therapy after aborted arrest ([[entities/CPVT]]) |
+| LQTS / TdP | • Beta-blockers, avoid QT-prolonging drugs, correct K/Mg; mexiletine for LQT3<br>• Pacing or isoproterenol for bradycardia-dependent TdP ([[entities/Long-QT-Syndrome]], [[concepts/Torsades-de-Pointes]]) |
+| Brugada syndrome | • Isoproterenol for storm; quinidine for chronic suppression<br>• ICD for survived cardiac arrest ([[entities/Brugada-Syndrome]]) |
+| Idiopathic VF | • ICD (Class I)<br>• Isoproterenol and quinidine for recurrent short-coupled PVC-triggered VF ([[entities/Idiopathic-Ventricular-Fibrillation]]) |
+| Short QT syndrome | • Quinidine first-line<br>• Amiodarone and sotalol ineffective in SQTS1 ([[entities/Short-QT-Syndrome]]) |
+| ARVC | • Beta-blockers for VA reduction; flecainide add-on<br>• ATP-capable ICD for arrhythmic syncope or high-risk phenotype ([[concepts/Arrhythmogenic-Cardiomyopathy\|ARVC]]) |
+| HCM | • ICD guided by HCM Risk-SCD; beta-blockers or verapamil for symptoms<br>• AF rhythm control with sotalol, dofetilide, or amiodarone ([[sources/esc-cmp-2023\|ESC CMP 2023]], [[sources/HCM-NEJM-2025\|HCM 2025]]) |
 
-### Special populations
-- **Pregnancy:** electrical cardioversion is safe and uses the same energy as in non-pregnant patients; antiarrhythmic choice is constrained by fetal safety. See [[concepts/Arrhythmia-in-Pregnancy]]. ([[sources/arrhythmia-pregnancy-hrs-2023]], rating: very high)
-- **Periprocedural device care:** EMI, magnet responses and temporary inhibition differ by device type. See [[concepts/Periprocedural-CIED-Management]].
+## Other Subtopics & Evidences
 
-## Contradictions / Open Questions
-- **First-line ablation versus drugs is not settled across substrates.** VANISH2 was positive for its composite endpoint in ischaemic cardiomyopathy, but mortality and VT storm were not significantly reduced and the trial excluded non-ischaemic disease; guidelines still recommend drugs first, with ablation for refractory VT. The benefit is therefore chronic suppression, not proven mortality reduction. ([[sources/vt-ablation-vanish2-nejm-2025]], rating: very high)
-- **Primary-prevention ICDs in non-ischaemic DCM remain contested.** SCD-HeFT and DANISH disagree on all-cause mortality, and DANISH's benefit was age-dependent and potentially diluted by 58% CRT use; which DCM patients still benefit is unresolved. ([[sources/icd-hfref-scdheft-nejm-2005]], rating: very high) ([[sources/icd-nicm-danish-nejm-2016]], rating: high)
-- **DCM ablation evidence is weaker than ischaemic evidence.** Outcomes come from heterogeneous single-centre registries, with no RCT comparable to VANISH2; a negative LGE scan does not exclude diffuse midwall substrate. ([[sources/vt-dcm-hrs-2018]], rating: high)
-- **Amiodarone trades efficacy for toxicity.** It reduces ICD shocks but does not improve survival in HFrEF and may harm NYHA III patients; the optimal duration and the role of early ablation instead are unresolved. ([[sources/amiodarone-cvdrug-2020]], rating: high) ([[sources/icd-hfref-scdheft-nejm-2005]], rating: very high)
-- **Device choice involves a therapeutic trade-off.** The S-ICD avoids intracardiac leads but cannot deliver ATP; the advantage depends on the probability that painless VT termination will be needed. See [[entities/S-ICD]].
-- **The potassium target is not yet standard care.** POTCAST was open-label and used a composite endpoint; whether 4.5–5.0 mmol/L should be routinely targeted, and in whom, is unproven. ([[sources/potcast-nejm-2025]], rating: very high)
-- **Conduction-system ATP is preclinical only.** His-bundle and LBBA ATP have been tested in a canine ischaemia-reperfusion model, with different efficacy results by site; no human outcome data exist. See [[concepts/ICD-Programming]]. ([[sources/his-atp-vt-jce-2023]], rating: medium) ([[sources/lbbap-atp-jaccep-2026]], rating: medium)
-- **ATP is not risk-free.** The same burst that terminates VT can accelerate it or degenerate it into VF, and the predictors of ATP-induced acceleration in humans are poorly defined; the ~9% acceleration and ~5% VF rates come from a canine model and may not translate. The trade-off between more aggressive ATP (fewer shocks) and safer ATP (fewer accelerations) has no randomised answer. ([[sources/his-atp-vt-jce-2023]], rating: medium) ([[sources/icd-programming-hrs-2019]], rating: high)
-- **The electrical-storm sequence is expert-opinion based.** No RCT establishes the optimal order of trigger correction, sedation, antiarrhythmic drugs, ablation and mechanical support, and the timing of emergency ablation in haemodynamically unstable patients is Level C evidence. VANISH2 further shows that first-line ablation does not significantly reduce storm events. ([[sources/VA-SCD-ESC-2022]], rating: very high) ([[sources/vt-ablation-vanish2-nejm-2025]], rating: very high)
-- **Non-ischaemic ablation lacks randomised evidence.** The endo-epicardial homogenisation benefit comes from a non-randomised, operator-selected cohort with 14-month follow-up; there is no VANISH2 equivalent in non-ischaemic cardiomyopathy. ([[sources/vt-ablation-nicm-jacc-2016]], rating: medium) ([[sources/vt-dcm-hrs-2018]], rating: high)
-- **Transmurality is a trade-off, not a pure benefit.** Deeper lesions may eliminate intramural circuits but can ablate viable myocardium and impair contractility; the optimal lesion depth and the patients who benefit from transmural homogenisation are undefined. ([[sources/pfa-vt-circ-2025]], rating: high)
-- **Ventricular PFA is unconfirmed.** VCAS was a single-arm first-in-human study of 26 patients with 6-month follow-up and a confidence interval overlapping conventional outcomes; randomised comparison is required before it can displace RF. ([[sources/pfa-vt-circ-2025]], rating: high)
+### Bidirectional Ventricular Tachycardia
+Bidirectional ventricular tachycardia (BVT) is a polymorphic VT variant characterized by 180-degree beat-to-beat alternation of the QRS axis on ECG. In catecholaminergic polymorphic ventricular tachycardia (CPVT), mutant *RYR2* channels cause excessive diastolic sarcoplasmic reticulum Ca²⁺ release during adrenergic stimulation, producing delayed afterdepolarizations (DADs) and triggered activity ([[sources/channelopathies-jaha-2025|Channelopathies 2025]], rating: high). Ectopy typically originates in the right ventricular outflow tract (LBBB morphology, inferior axis)—the most sensitive and specific ECG feature distinguishing CPVT PVCs from benign ectopy. During exercise stress testing, PVCs characteristically escalate from bigeminy/trigeminy into BVT; roughly one-third of CPVT-associated BVT episodes degenerate into VF and SCD.
 
-## Connections
-- Related to [[concepts/Wide-Complex-Tachycardia]] — rhythm diagnosis before treatment
-- Related to [[concepts/Electrical-Storm]] — the acute crisis form
-- Related to [[concepts/Antiarrhythmic-Drugs]] and [[entities/Amiodarone]] — pharmacologic therapy
-- Related to [[concepts/Beta-Blockers]] — antiadrenergic therapy
-- Related to [[concepts/Potassium-and-Ventricular-Arrhythmias]] — electrolyte optimisation
-- Related to [[entities/ICD]], [[concepts/ICD-Programming]] and [[entities/S-ICD]] — device therapy
-- Related to [[concepts/VT-Ablation]] — general ablation principles, mapping and technology
-- Related to [[concepts/VT-Ablation-Ischemic-Cardiomyopathy]] — ischaemic substrate ablation
-- Related to [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy]] — intramural and epicardial substrate
-- Related to [[concepts/Epicardial-VT-Ablation]] — pericardial access and epicardial mapping
-- Related to [[concepts/Ventricular-PFA]] — emerging ventricular energy source
-- Related to [[concepts/PVC-Mapping-Ablation]] — mapping and ablation technique
-- Related to [[concepts/Left-Cardiac-Sympathetic-Denervation]] — refractory VT and CPVT
-- Related to [[concepts/VA-Risk-Stratification-DCM]] and [[entities/DCM]] — non-ischaemic substrate
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]], [[entities/HCM]] and [[concepts/HCM-Risk-SCD]] — cardiomyopathy-specific risk
-- Related to [[entities/CPVT]], [[entities/Long-QT-Syndrome]], [[concepts/Torsades-de-Pointes]], [[entities/Brugada-Syndrome]], [[entities/Idiopathic-Ventricular-Fibrillation]] and [[entities/Short-QT-Syndrome]] — inherited arrhythmia syndromes
-- Related to [[concepts/Fascicular-Ventricular-Tachycardia]] — verapamil-sensitive VT
-- Related to [[concepts/Arrhythmia-in-Pregnancy]] and [[concepts/Periprocedural-CIED-Management]] — special situations
-- Related to [[concepts/Sudden-Cardiac-Death]] — the outcome being prevented
+| Etiology | Proposed Mechanism | Distinguishing Features & Prognosis |
+|---|---|---|
+| CPVT (*RYR2* GOF) | • Adrenergic SR Ca²⁺ leak and DADs<br>• Alternating Purkinje/RVOT exit | • Structurally normal heart; exercise/emotion-triggered escalation<br>• High VF/SCD risk; treat with nonselective beta-blocker, flecainide, LCSD ([[sources/channelopathies-jaha-2025\|Channelopathies 2025]]) |
+| Andersen-Tawil syndrome (*KCNJ2* LOF, LQT7) | Reduced IK1 and impaired terminal repolarization | • Spontaneous BVT, prolonged QU interval, prominent U waves, periodic paralysis, dysmorphic features<br>• Paradoxically more benign SCD risk despite high arrhythmia burden ([[sources/VA-SCD-ESC-2022\|ESC 2022]]) |
+| Digoxin toxicity | Na⁺/K⁺-ATPase inhibition causing intracellular Ca²⁺ overload and DADs | • Elevated digoxin (>2 ng/mL), renal impairment, hypokalemia/hypomagnesemia, atrial tachycardia with block<br>• Treat with digoxin immune Fab, electrolytes, and stopping digoxin ([[sources/drug-arrhythmia-aha-2020\|AHA 2020 Drug Arrhythmia]], rating: very high) |
+| Aconitine (aconite) poisoning | Persistent Na⁺ channel activation enhancing automaticity and triggered activity | • Herbal ingestion history, GI/neurologic paresthesias, refractory polymorphic/bidirectional VT<br>• Supportive care, antiarrhythmics, and mechanical support if refractory ([[sources/drug-arrhythmia-aha-2020\|AHA 2020 Drug Arrhythmia]]) |
+| Severe hypokalemia | Reduced IK1/IKr currents, APD prolongation, and membrane depolarization instability | • Low serum K⁺, flat T waves, prominent U waves, apparent QT prolongation<br>• Urgent K⁺ and Mg²⁺ repletion plus rhythm monitoring |
+| Acute myocardial ischemia / MI | Intracellular Ca²⁺ overload and Purkinje triggered activity or reentry | • Ischemic chest pain, dynamic ST changes, elevated troponin<br>• Urgent revascularization and anti-ischemic stabilization |
 
-## Sources
+Systematically distinguishing CPVT from Andersen-Tawil syndrome (exercise trigger, QU morphology, extracardiac signs) is essential because the same ECG pattern carries sharply different SCD risk and therapy ([[sources/VA-SCD-ESC-2022|ESC 2022]]; [[sources/channelopathies-jaha-2025|Channelopathies 2025]]).
+
+### Potassium and Ventricular Arrhythmias
+Plasma potassium governs resting membrane potential and repolarization kinetics. Hypokalemia reduces IK1 (inward rectifier) and IKr (rapid delayed rectifier) currents, prolonging action potential duration (APD) and QT interval, increasing dispersion of repolarization, facilitating EADs and triggered activity, and lowering the excitation threshold for reentry ([[sources/potcast-nejm-2025|POTCAST]], rating: very high). Hyperkalemia causes resting membrane depolarization, sodium-channel inactivation, PR prolongation, widened QRS, peaked T waves, sine-wave progression, and asystole/VF. Across cardiovascular populations, mortality shows a U-shaped relationship with potassium, reaching its nadir near 4.5 mmol/L; even low-normal values (3.5–4.0 mmol/L) confer excess arrhythmia risk.
+
+| Potassium Disorder | Classic ECG Changes | Electrophysiology & Acute Management |
+|---|---|---|
+| Hypokalemia (<3.5 mmol/L; low-normal 3.5-4.0) | • Flattened or inverted T waves and ST depression<br>• Prominent U waves and apparent QT/QU prolongation | • Reduced IK1/IKr, APD prolongation, EADs, and lowered reentry threshold<br>• Oral or IV KCl repletion (target >4.0 mmol/L acutely; 4.5-5.0 investigated chronically) plus Mg²⁺ co-repletion |
+| Hyperkalemia (>5.0 mmol/L) | • Peaked narrow T waves, flattened P waves, PR prolongation<br>• QRS widening, sine-wave pattern, PEA/VF/asystole | • Resting depolarization and Na⁺-channel inactivation slowing conduction<br>• IV calcium for membrane stabilization (special circumstance), insulin plus dextrose, beta-agonists, loop diuretics/binders, or dialysis; avoid routine calcium in undifferentiated arrest ([[sources/Part-Adult-Advanced-Circ-2025\|AHA 2025 ALS]]) |
+
+In [[sources/potcast-nejm-2025|POTCAST]] (rating: very high; open-label Danish RCT, N=1,200 ICD patients with baseline K⁺ <=4.3 mmol/L, eGFR >=30, median 39.6 months), targeting K⁺ 4.5–5.0 mmol/L via KCl tablets, MRAs, diet, and diuretic reduction lowered the primary composite (sustained VT, appropriate ICD therapy, unplanned arrhythmia/HF hospitalization, or death) from 29.2% to 22.7% (HR 0.76, 95% CI 0.61–0.95; P=0.01; NNT=12.3). Appropriate ICD therapy/VT fell (HR 0.75, 95% CI 0.57–0.98) and arrhythmia hospitalization fell (HR 0.63, 95% CI 0.42–0.93), whereas all-cause death (HR 0.85, 75 total deaths) and HF hospitalization (HR 0.64) were numerically lower but nonsignificant.
+
+Only 249/600 (41.5%) intervention patients achieved K⁺ 4.5–5.0 mmol/L (mean rise ~0.3 mmol/L, from 4.01 to 4.36 mmol/L), and benefit appeared in patients who did not reach target (HR 0.70, 95% CI 0.53–0.92) rather than those who did (HR 0.84, 95% CI 0.63–1.12), implying prevention of low-normal dips matters more than hitting 4.5–5.0 mmol/L. Adherence reached 75.2%, creatinine rose modestly (+4.11 μmol/L; P=0.002), hyperkalemia hospitalizations were 7 vs 2, and the electrolyte/renal hospitalization composite was nonsignificant (HR 1.75, 95% CI 0.80–3.82). Because benefit matched the potassium rise (0.1–0.3 mmol/L) seen in prior MRA heart failure trials (RALES n=1,663, EPHESUS n=6,632, EMPHASIS-HF n=2,737, FINEARTS-HF n=6,001) and was similar with (HR 0.75) or without MRAs (HR 0.77; n=191), potassium elevation may partly explain cardioprotection from MRAs, beta-blockers, and RAAS inhibitors.
+
+### Special Populations
+In pregnancy, electrical cardioversion is safe using standard energy doses, while antiarrhythmic selection is constrained by fetal safety ([[sources/arrhythmia-pregnancy-hrs-2023|HRS 2023 Pregnancy]], rating: very high; see [[concepts/Arrhythmia-in-Pregnancy]]). Periprocedural CIED precautions depend on device type, EMI exposure, and magnet response (see [[concepts/Periprocedural-CIED-Management]]).
+
+## Knowledge Gaps
+- **First-line ablation across substrates:** VANISH2, PAUSE-SCD, and SURVIVE-VT favored early ablation on composite arrhythmia/safety endpoints, yet none proved mortality or acute storm reduction, and Western NICM populations remain underrepresented in randomized trials ([[sources/vt-ablation-vanish2-nejm-2025|VANISH2]]; [[sources/First-Line-Catheter-Circ-2022|PAUSE-SCD]]; [[sources/Substrate-Ablation-Vs-JACC-2022|SURVIVE-VT]]).
+- **Primary-prevention ICD in NICM:** Reconciling SCD-HeFT with DANISH (58% CRT use, age-dependent benefit) remains unresolved for selecting contemporary DCM candidates ([[sources/icd-hfref-scdheft-nejm-2005|SCD-HeFT]]; [[sources/icd-nicm-danish-nejm-2016|DANISH]]).
+- **Amiodarone duration versus early ablation:** Amiodarone reduces shocks without improving survival and may harm NYHA III patients; optimal duration and replacement thresholds are unsettled ([[sources/amiodarone-cvdrug-2020|Amiodarone Review]]).
+- **Electrical storm sequencing:** No RCT defines the optimal sequence of sedation, drugs, ablation, and mechanical support; emergency ablation timing in unstable patients relies on Level C opinion ([[sources/VA-SCD-ESC-2022|ESC 2022]]).
+- **Preclinical ATP and PFA:** Conduction-system ATP (His/LBBA) lacks human outcome trials, and ventricular PFA (VCAS, N=26, 6 months) requires randomized comparison against radiofrequency with scrutiny of transmural contractility trade-offs ([[sources/pfa-vt-circ-2025|VCAS]]).
+- **Potassium dose-response and generalizability:** POTCAST was open-label, single-country (Denmark), restricted to ICD patients with eGFR >=30, achieved target in only 41.5%, and lacked power for mortality or formal MRA interaction testing; extrapolation to non-ICD channelopathy or cardiomyopathy cohorts is unproven ([[sources/potcast-nejm-2025|POTCAST]]).
+- **Persisting VF/pVT technology:** Real-time intra-CPR separation of recurrent versus incessant VF and optimal inter-shock timing for vector change or double sequential defibrillation remain unresolved ([[sources/Part-Adult-Advanced-Circ-2025|AHA 2025 ALS]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Wide-Complex-Tachycardia]]
+- [[concepts/Electrical-Storm]]
+- [[concepts/VT-Ablation]]
+- [[concepts/VT-Ablation-Ischemic-Cardiomyopathy]]
+- [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy]]
+- [[concepts/Epicardial-VT-Ablation]]
+- [[concepts/Ventricular-PFA]]
+- [[concepts/VT-in-HCM]]
+- [[concepts/PVC-Mapping-Ablation]]
+- [[concepts/Antiarrhythmic-Drugs]]
+- [[entities/Amiodarone]]
+- [[entities/Flecainide]]
+- [[concepts/Beta-Blockers]]
+- [[concepts/Drug-Induced-Arrhythmia]]
+- [[entities/ICD]]
+- [[concepts/ICD-Programming]]
+- [[entities/S-ICD]]
+- [[concepts/Left-Cardiac-Sympathetic-Denervation]]
+- [[concepts/VA-Risk-Stratification-DCM]]
+- [[entities/DCM]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy]]
+- [[entities/HCM]]
+- [[concepts/HCM-Risk-SCD]]
+- [[entities/CPVT]]
+- [[entities/RYR2]]
+- [[entities/Andersen-Tawil-Syndrome]]
+- [[entities/KCNJ2]]
+- [[entities/Long-QT-Syndrome]]
+- [[concepts/Torsades-de-Pointes]]
+- [[entities/Brugada-Syndrome]]
+- [[entities/Idiopathic-Ventricular-Fibrillation]]
+- [[entities/Short-QT-Syndrome]]
+- [[concepts/Fascicular-Ventricular-Tachycardia]]
+- [[concepts/Cardiac-Action-Potential]]
+- [[concepts/Cardiac-Repolarization]]
+- [[concepts/ST-T-Changes]]
+- [[concepts/Arrhythmia-in-Pregnancy]]
+- [[concepts/Periprocedural-CIED-Management]]
+- [[concepts/Cardiopulmonary-Resuscitation]]
+- [[concepts/Sudden-Cardiac-Death]]
+
+### Sources
 - [[sources/VA-SCD-ESC-2022]]
 - [[sources/va-scd-aha-2017]]
+- [[sources/Part-Adult-Advanced-Circ-2025]]
+- [[sources/Ventricular-Tachycardia-Ablation-NEJM-2016]]
+- [[sources/First-Line-Catheter-Circ-2022]]
+- [[sources/Substrate-Ablation-Vs-JACC-2022]]
 - [[sources/vt-ablation-vanish2-nejm-2025]]
 - [[sources/vt-ablation-jaccep-2019]]
 - [[sources/vt-ablation-nicm-jacc-2016]]
@@ -153,7 +208,10 @@ ATP delivers a burst of paced beats faster than the VT cycle length through the 
 - [[sources/icd-nicm-danish-nejm-2016]]
 - [[sources/amiodarone-cvdrug-2020]]
 - [[sources/flecainide-af-europace-2011]]
+- [[sources/Flecainide-CAST-NEJM-1991]]
 - [[sources/potcast-nejm-2025]]
+- [[sources/channelopathies-jaha-2025]]
+- [[sources/drug-arrhythmia-aha-2020]]
 - [[sources/cpvt-jcm-2024]]
 - [[sources/lqts-nejm-2025]]
 - [[sources/esc-cmp-2023]]

@@ -189,7 +189,7 @@ Validated risk scores (OESIL, SFSR, STePS, ROSE, Boston Syncope Rule) — **risk
 - [[concepts/Syncope]] — primary focus; definition, classification, evaluation, risk stratification
 - [[concepts/Vasovagal-Syncope]] — most common etiology; detailed management section
 - [[concepts/Orthostatic-Hypotension]] — neurogenic and non-neurogenic OH; management algorithm
-- [[concepts/Carotid-Sinus-Syndrome]] — diagnosis and pacing recommendations
+- [[concepts/Syncope]] — diagnosis and pacing recommendations
 - [[concepts/POTS]] — definition, diagnostic criteria, differentiated from syncope
 - [[concepts/Permanent-Pacing-Indications]] — bradycardia-related syncope; pacing for carotid sinus syndrome and VVS
 - [[concepts/Atrioventricular-Block]] — bradycardic syncope evaluation

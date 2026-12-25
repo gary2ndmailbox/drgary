@@ -141,7 +141,7 @@ Syncope, transient loss of consciousness, cerebral hypoperfusion, reflex syncope
 - [[concepts/Syncope]] — comprehensive syncope framework updated with 2026 NEJM review
 - [[concepts/Vasovagal-Syncope]] — fludrocortisone POST 2 data, cardioneural ablation
 - [[concepts/Orthostatic-Hypotension]] — classification (initial/classic/delayed/postprandial), treatment evidence
-- [[concepts/Carotid-Sinus-Syndrome]] — up to 30% of unexplained falls; pacing benefit
+- [[concepts/Syncope]] — up to 30% of unexplained falls; pacing benefit
 
 ## Key Entities Mentioned
 - [[entities/ICD]] — cardiac syncope with ventricular arrhythmias

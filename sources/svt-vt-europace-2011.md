@@ -177,7 +177,7 @@ Drug of choice when uncertain: **procainamide** (prolongs myocardial refractory 
 - [[concepts/Wide-Complex-Tachycardia]] — central topic; historical evolution of BCT diagnostic criteria
 - [[concepts/ECG-Conduction-Disturbances]] — bundle branch block patterns; aberrant conduction vs VT
 - [[concepts/Drug-Induced-Arrhythmia]] — class Ic and class III AAD-induced BCT mimicking VT
-- [[concepts/Bidirectional-Ventricular-Tachycardia]] — Andersen–Tawil syndrome mention in fascicular VT context
+- [[concepts/VT-Management]] — Andersen–Tawil syndrome mention in fascicular VT context
 
 ## Key Entities Mentioned
 - [[entities/Brugada-Syndrome]] — note: Brugada P is author of 1991 BCT algorithm; distinct from Brugada syndrome

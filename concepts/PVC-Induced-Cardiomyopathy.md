@@ -62,7 +62,7 @@ Frequent PVCs can spontaneously regress in asymptomatic patients with preserved 
 
 ### Related Topics
 - [[concepts/Arrhythmia-Induced-Cardiomyopathy]] (parent overview)
-- [[concepts/PVC-Mapping-Ablation]], [[concepts/OTVA-ECG-Localization]]
+- [[concepts/PVC-Mapping-Ablation]], [[concepts/PVC-Mapping-Ablation]]
 - [[entities/DCM]], [[entities/Heart-Failure]], [[concepts/Late-Gadolinium-Enhancement]]
 - [[concepts/Pacing-Induced-Cardiomyopathy]] (parallel dyssynchrony-mediated cardiomyopathy)
 

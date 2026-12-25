@@ -2,117 +2,105 @@
 dg-publish: true
 title: "Atrioventricular Reentrant Tachycardia (AVRT) and Accessory Pathways"
 tags: [supraventricular-tachycardia, accessory-pathway, AVRT, wolff-parkinson-white, pre-excitation]
-last_updated: 2026-05-21
+last_updated: 2026-12-26
 aliases: ["AVRT", "WPW", "Wolff-Parkinson-White"]
-summary: "An accessory pathway (AP) is an extranodal AV pathway connecting atrial and ventricular myocardium across the AV groove, bypassing the normal AV node–His Purkinje system."
+summary: "Macroreentrant tachycardia using an extranodal accessory pathway across the AV groove, encompassing WPW syndrome, orthodromic/antidromic AVRT, and high-risk pre-excited atrial fibrillation."
 ---
 
 # Atrioventricular Reentrant Tachycardia (AVRT) and Accessory Pathways
 
-## Definition
-An accessory pathway (AP) is an extranodal AV pathway connecting atrial and ventricular myocardium across the AV groove, bypassing the normal AV node–His Purkinje system. Manifest pathways conduct anterogradely, causing ventricular pre-excitation (delta wave, short PR) on the ECG. Concealed pathways conduct only retrogradely and are not visible on resting ECG. AVRT is a reentrant tachycardia requiring the AP, atrium, AV node (or second AP), and ventricle as obligate circuit components. WPW syndrome = pre-excitation pattern + documented SVT or consistent symptoms. [[sources/svt-aha-2015]] (rating: very high)
+## Introduction
 
-## Key Concepts
+Atrioventricular reentrant tachycardia (AVRT) is a macroreentrant arrhythmia requiring an extranodal accessory pathway connecting atrial and ventricular myocardium across the AV groove. Manifest pathways produce pre-excitation (short PR, delta wave) and define Wolff-Parkinson-White syndrome when paired with SVT, whereas concealed pathways conduct only retrogradely. Catheter ablation is first-line definitive therapy, while AV nodal blocking agents are contraindicated in pre-excited atrial fibrillation.
 
-### Accessory Pathway Types
-- **Manifest AP (WPW pattern):** Anterograde conduction → delta wave on ECG; prevalence 0.1–0.3% in general population
-- **Concealed AP:** Retrograde conduction only; no pre-excitation on resting ECG; AVRT indistinguishable from AVNRT on ECG without EP study
-- **Orthodromic AVRT (oAVRT):** Anterograde via AV node, retrograde via AP → narrow complex (90–95% of AVRT); may be wide if bundle branch block coexists
-- **Antidromic AVRT:** Anterograde via AP, retrograde via AV node (or second AP) → maximally pre-excited wide complex; ~5% of AVRT in manifest AP patients
-- **PJRT (Permanent form of junctional reciprocating tachycardia):** Rare; nearly incessant orthodromic AVRT via slowly conducting (decremental) concealed posteroseptal AP; deeply inverted P waves in inferior leads; long RP; tachycardia-induced cardiomyopathy common
-- **Atriofascicular (Mahaim) pathway:** Decremental anterograde conduction; LBBB morphology tachycardia; retrograde via AV node/His Purkinje; no retrograde conduction
-- **Nodofascicular/nodoventricular pathways:** Rare; AV node–fascicle or AV node–ventricle connections
-- Pre-excitation risk is highest in first 2 decades of life; SCD 10-year risk 0.15–0.24% [[sources/svt-aha-2015]]
+## Guideline Recommendations Summary
+
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Acute orthodromic AVRT | • Vagal maneuvers and IV adenosine (90% to 95% termination) first-line<br>• Synchronized DC cardioversion if unstable or drug-refractory<br>• IV diltiazem, verapamil, or beta-blockers if no pre-excitation on resting ECG | • AHA 2015 permits IV CCB/beta-blocker at IIb/B-R for manifest AP only if other therapies fail (cardioversion ready)<br>• ESC 2019 restricts CCB/beta-blockers to patients without resting pre-excitation | • Class I/B-R (AHA 2015) and I/B (ESC 2019) for vagal maneuvers and adenosine<br>• Class IIa/B-R (AHA 2015) and IIa/B (ESC 2019) for IV CCB (no pre-excitation) |
+| Acute antidromic AVRT | • Drugs acting on the accessory pathway (ibutilide, procainamide, flecainide, propafenone) or DC cardioversion<br>• IV amiodarone reserved for refractory cases | New explicit ESC 2019 recommendation favoring AP-active agents because AV nodal blockers fail if both limbs use bypass tracts | • Class IIa/B (ESC 2019) for AP-active drugs or DC cardioversion<br>• Class IIb/B (ESC 2019) for refractory amiodarone |
+| Pre-excited AF | • Immediate DC cardioversion if hemodynamically unstable<br>• IV ibutilide or IV procainamide if stable<br>• Digoxin, IV amiodarone, beta-blockers, diltiazem, and verapamil are harmful (VF risk) | • IV ibutilide/procainamide: Class I/C-LD (AHA 2015) vs IIa/B (ESC 2019)<br>• ESC 2019 explicitly notes adenosine is contraindicated in pre-excited AF and reinforces IV amiodarone VF hazard | • Class I/B-NR (AHA 2015) and I/B (ESC 2019) for DC cardioversion<br>• Class III/Harm (AHA 2015) and III/B (ESC 2019) against AV nodal blockers and IV amiodarone |
+| Ongoing symptomatic AVRT | • Catheter ablation of accessory pathway is first-line definitive therapy (~92% to 95% success)<br>• Oral beta-blockers or CCB for concealed AP (no resting pre-excitation)<br>• Oral flecainide or propafenone if no structural or ischemic heart disease | • Class IC agents: IIa/B-R (AHA 2015) vs IIb/B (ESC 2019)<br>• Oral digoxin is Class III/Harm in manifest pre-excitation (AHA 2015) and III/B in pre-excited AF (ESC 2019)<br>• AHA 2015 allows oral dofetilide/sotalol (IIb/B-R) and cautious amiodarone (IIb/C-LD) | • Class I/B-NR (AHA 2015) and I/B (ESC 2019) for ablation<br>• Class I/C-LD (AHA 2015) and IIa/B (ESC 2019) for concealed-AP AV nodal blockers |
+| Asymptomatic pre-excitation | • Invasive EPS guides ablation in high-risk pathways (SPERRI <=250 ms, AP ERP <=240 to 250 ms, multiple APs, inducible AVRT)<br>• Observation reasonable for low-risk adults | • EPS in high-risk occupations/athletes: IIa/B-NR (AHA 2015) vs mandatory I/B with isoprenaline (ESC 2019)<br>• High-risk ablation: IIa/B-NR (AHA 2015) vs I/B (ESC 2019)<br>• Intermittent pre-excitation: Class I/C-LD low-risk marker (AHA 2015) vs imperfect marker (ESC 2019) | • Class IIa/B-NR (AHA 2015) and I/B (ESC 2019) for high-risk EPS-guided ablation<br>• Class IIa/C (ESC 2019) for ablation with dyssynchrony-induced LV dysfunction |
+
+Sources: [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]] (very high), [[sources/svt-esc-2019|ESC 2019 SVT]] (very high).
+
+## Detailed Discussion
+
+### Accessory Pathway Types and Epidemiology
+
+Accessory pathway (AP) prevalence (manifest pre-excitation pattern) is 0.1% to 0.3% in the general population (0.15% to 0.25% in ESC 2019; 0.55% among first-degree relatives) [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]] (very high); [[sources/svt-esc-2019|ESC 2019 SVT]] (very high). Distribution is 60% left free wall, 25% septal, and 15% right free wall, with multiple APs present in ≤12% (≤50% in Ebstein anomaly). Ten-year sudden cardiac death (SCD) risk is 0.15% to 0.24% (highest in the first 2 decades of life), and cardiac arrest/VF incidence is 2.4 per 1,000 person-years (95% CI 1.3 to 3.9).
+
+- **Manifest AP (WPW pattern):** Conducts anterogradely, creating ventricular pre-excitation (delta wave and short PR); termed WPW syndrome when paired with documented SVT or compatible symptoms.
+- **Concealed AP:** Conducts retrogradely only with normal resting ECG; AVRT mimics AVNRT on surface ECG without EP study.
+- **Orthodromic AVRT (oAVRT):** Accounts for 90% to 95% of AVRT; conducts anterogradely via AV node and retrogradely via AP, yielding a narrow QRS unless bundle branch block coexists.
+- **Antidromic AVRT:** Accounts for ~5% (3% to 8% of WPW); conducts anterogradely via AP and retrogradely via AV node or a second AP (30% to 60% have multiple APs), creating a maximally pre-excited wide QRS.
+- **PJRT (permanent form of junctional reciprocating tachycardia):** Rare, nearly incessant orthodromic AVRT via a slowly conducting decremental concealed posteroseptal AP; often causes tachycardia-induced cardiomyopathy.
+- **Atriofascicular (Mahaim) pathways:** Decremental anterograde conduction producing LBBB-morphology tachycardia with retrograde conduction via the AV node/His-Purkinje system.
+- **Nodofascicular and nodoventricular pathways:** Rare connections between the AV node and fascicles or ventricular myocardium.
 
 ### ECG Features
-- **Manifest pre-excitation (sinus rhythm):** Short PR (<120 ms), delta wave (slurred QRS upstroke), QRS widening
-- **Orthodromic AVRT:** Regular narrow-complex tachycardia; P wave visible in early ST segment after QRS (short RP); retrograde P wave in tachycardia vs absent or terminal P in AVNRT
-- **Antidromic AVRT:** Regular wide-complex tachycardia; maximally pre-excited QRS (fully delta wave pattern)
-- **Pre-excited AF:** Irregular wide-complex tachycardia with variable QRS morphology (fusion between AV nodal and AP conduction); DANGER — rates can exceed 300 bpm → VF
-- **PJRT:** Long RP tachycardia; deeply negative P waves in II, III, aVF; nearly incessant; may mimic atypical AVNRT or low septal AT
 
-### Risk Stratification of Accessory Pathways
-- **Low-risk markers (noninvasive):**
-  - Abrupt loss of pre-excitation on exercise testing (Class I/B-NR): ~90% PPV for pathway incapable of sustaining rapid conduction
-  - Intermittent loss of pre-excitation on ECG/ambulatory monitor (Class I/C-LD): similarly predicts low-risk pathway
-- **EP study (Class IIa/B-NR):** Reasonable for risk stratification in asymptomatic pre-excitation
-- **High-risk EP findings:** Shortest pre-excited R-R interval ≤250 ms during induced AF; AVRT precipitating pre-excited AF; multiple APs; AP effective refractory period <240 ms; inducible sustained AVRT
-- EP study complication rate 0.09–1% in one series of 2,169 patients [[sources/svt-aha-2015]]
+- **Manifest pre-excitation in sinus rhythm:** Short PR (<120 ms), delta wave (slurred QRS upstroke), and QRS widening [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]].
+- **Orthodromic AVRT:** Regular narrow-complex short-RP tachycardia with retrograde P wave visible in the early ST segment after the QRS.
+- **Antidromic AVRT:** Regular wide-complex tachycardia exhibiting maximal pre-excitation.
+- **Pre-excited AF:** Irregular wide-complex tachycardia with beat-to-beat variable QRS morphology (fusion between AV nodal and AP conduction); rates can exceed 300 bpm and degenerate into VF.
+- **PJRT:** Long-RP tachycardia with deeply negative P waves in leads II, III, and aVF that may mimic atypical AVNRT or low septal AT.
 
-### Acute Treatment — Orthodromic AVRT
-- **Class I/B-R:** Vagal maneuvers — first-line
-- **Class I/B-R:** Adenosine — terminates oAVRT in 90–95%; caution: may precipitate AF which then conducts rapidly over manifest AP → cardioversion must be available
-- **Class I/B-NR:** Synchronized cardioversion if hemodynamically unstable and vagal/adenosine fail
-- **Class I/B-NR:** Synchronized cardioversion if hemodynamically stable and pharmacotherapy fails
-- **Class IIa/B-R:** IV diltiazem, verapamil (B-R) or beta blockers (C-LD) — for hemodynamically stable patients WITHOUT pre-excitation on resting ECG (concealed AP)
-- **Class IIb/B-R:** IV diltiazem/verapamil/beta blockers may be considered for oAVRT WITH pre-excitation on resting ECG if other therapies have failed (AVRT may convert to pre-excited AF; must have cardioversion immediately available) [[sources/svt-aha-2015]]
+### Risk Stratification of Asymptomatic Pre-Excitation
 
-### Acute Treatment — Pre-Excited AF (Critical Safety)
-- **Class I/B-NR:** Synchronized DC cardioversion — hemodynamically unstable pre-excited AF
-- **Class I/C-LD:** IV ibutilide or IV procainamide — hemodynamically stable pre-excited AF; both slow conduction over AP and may terminate AF
-- **CLASS III/HARM:** IV digoxin, IV amiodarone, IV or oral beta-blockers, diltiazem, verapamil
-  - Mechanism of harm: (1) block/slow AV nodal conduction → remove competitive concealed retrograde conduction into AP → enhanced AP conduction; (2) drug-induced hypotension → catecholamine release → enhanced AP conduction; (3) digoxin directly shortens AP refractoriness
-  - Consequence: ventricular rate may accelerate to >300 bpm → VF → SCD [[sources/svt-aha-2015]]
+Noninvasive testing in AHA 2015 assigns Class I/B-NR to abrupt loss of pre-excitation during exercise testing (~90% positive predictive value for a pathway incapable of rapid conduction) and Class I/C-LD to intermittent loss on ECG or ambulatory monitoring [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]]. In contrast, [[sources/svt-esc-2019|ESC 2019 SVT]] downgrades noninvasive testing to IIb/B and notes that >20% of patients with intermittent pre-excitation still exhibit an AP effective refractory period (ERP) <250 ms.
 
-### Ongoing Management
-- **Class I/B-NR:** Catheter ablation of AP — first-line definitive therapy for AVRT and/or pre-excited AF; ~93–95% acute success; 3% major complications; also effective for PJRT (~90% success) and Mahaim fibers (70–100%)
-- **Class I/C-LD:** Oral beta blockers/diltiazem/verapamil for concealed AP (no pre-excitation on resting ECG); effective in ~50% of patients
-- **Class IIa/B-R:** Oral flecainide or propafenone (no structural/ischemic heart disease) — 85–90% symptom reduction; 30% complete absence of tachycardia; directly slows/blocks AP conduction
-- **Class IIb/B-R:** Oral dofetilide or sotalol (can be used in structural heart disease; in-hospital initiation required)
-- **Class IIb/C-LD:** Oral amiodarone — small observational data; reserved for failed other drugs; not for long-term due to toxicity
-- **Class IIb/C-LD:** Oral beta blockers/diltiazem/verapamil may be reasonable for oAVRT with manifest AP (pre-excitation on resting ECG) — WITH CAUTION; patient must understand that AVRT may convert to pre-excited AF while on these agents
-- **Class IIb/C-LD:** Oral digoxin for AVRT in concealed AP (very limited evidence; not suitable for manifest AP)
-- **CLASS III/HARM:** Oral digoxin in patients with AVRT or AF and pre-excitation on resting ECG [[sources/svt-aha-2015]]
+Invasive EP study (complication rate 0.09% to 1% in a 2,169-patient series) defines high-risk features: shortest pre-excited R-R interval (SPERRI) ≤250 ms during induced AF, AP ERP <240 to 250 ms, multiple APs, and inducible sustained AVRT or AVRT precipitating pre-excited AF. One randomized trial cited in [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]] showed 7% arrhythmic events with catheter ablation versus 77% without ablation over 8 years (70% absolute risk reduction).
 
-### Asymptomatic Pre-Excitation Management
-- **Class I/B-NR (or C-LD):** Noninvasive risk stratification (exercise testing/ambulatory monitoring) to identify low-risk pathways
-- **Class IIa/B-NR:** EP study for risk stratification
-- **Class IIa/B-NR:** Catheter ablation if EP study identifies high-risk pathway (RCT: 7% events with ablation vs 77% without over 8 years)
-- **Class IIa/B-NR:** Ablation reasonable if pre-excitation precludes specific employment (pilots, professional athletes)
-- **Class IIa/B-NR:** Observation without treatment — also reasonable; most adults with asymptomatic pre-excitation have benign course; SCD risk low but exists (mainly in first 2 decades)
+### Pre-Excited AF Harm Mechanism
 
-### Ablation Outcomes
-- Acute success: ~93%
-- Recurrence: ~8%
-- Major complications: 2.8% overall; 0.3% permanent pacemaker; 0.1% death; 0.4% tamponade
-- Left-sided pathways: higher success rates; right-sided (especially anteroseptal/para-Hisian): higher risk of AV block → cryoablation preferred
-- In children with Ebstein anomaly: acute success 75–89%; combined catheter + surgical approach 94% vs catheter alone 76% [[sources/svt-aha-2015]]
+AV nodal blocking agents (digoxin, diltiazem, verapamil, beta-blockers) and IV amiodarone are contraindicated in pre-excited AF because of three converging mechanisms [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]]; [[sources/svt-esc-2019|ESC 2019 SVT]]:
 
-### ESC 2019 Key Updates — AVRT/Accessory Pathways
+1. AV nodal blockade eliminates competitive concealed retrograde conduction into the AP, facilitating faster anterograde AP conduction.
+2. Drug-induced hypotension triggers sympathetic catecholamine surges that further accelerate AP conduction.
+3. Digoxin directly shortens accessory pathway refractoriness.
 
-**Acute antidromic AVRT (new ESC 2019 recommendation):** In antidromic AVRT, drugs acting on AP should be preferred because AP is both the anterograde and potentially retrograde limb; AV nodal blocking agents ineffective if both limbs use APs; ibutilide/procainamide/flecainide/propafenone or DC cardioversion: IIa/B; amiodarone refractory cases: IIb/B [[sources/svt-esc-2019]] (rating: very high)
+### Ongoing Management and Ablation Outcomes
 
-**IV amiodarone in pre-excited AF — ESC 2019 strengthened evidence (Class III/B):** ESC 2019 explicitly states "IV amiodarone may not be as safe as previously thought — enhanced pathway conduction and ventricular fibrillation have been reported." Procainamide appears safer in pre-excited AF. This aligns with and strengthens the AHA 2015 Class III/Harm recommendation. [[sources/svt-esc-2019]]
+Catheter ablation cures ~92% to 95% of AVRT/WPW cases, ~90% of PJRT cases, and 70% to 100% of Mahaim fibers [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]]. Left-sided pathways carry higher acute success, whereas right-sided anteroseptal/para-Hisian pathways carry higher AV block risk, favoring cryoablation. In Ebstein anomaly, combined catheter and surgical ablation yields 94% success versus 76% for catheter ablation alone (75% to 89% acute pediatric series).
 
-**Asymptomatic pre-excitation — ESC 2019 upgrades:**
-- EPS with isoprenaline for high-risk occupations (pilots, professional drivers) and competitive athletes: now **Class I/B** (upgraded from IIa/B in AHA 2015)
-- Catheter ablation for high-risk EP features (SPERRI ≤250 ms, AP ERP ≤250 ms, multiple APs, inducible AVRT): **Class I/B** in both guidelines — consistent
-- **Intermittent pre-excitation now recognized as imperfect risk marker** (ESC 2019): >1/5 patients with intermittent pre-excitation have AP ERP <250 ms; ESC no longer endorses it as a reliable low-risk criterion
-- LV dysfunction from electrical dyssynchrony in asymptomatic pre-excitation → ablation IIa/C [[sources/svt-esc-2019]]
+Oral beta-blockers, diltiazem, or verapamil control ~50% of patients with concealed APs. Flecainide or propafenone achieves 85% to 90% symptom reduction (30% complete tachycardia elimination) by directly slowing AP conduction, provided structural or ischemic heart disease is absent.
 
-**Ablation outcomes (ESC 2019 Table 11):**
-| | AHA 2015 | ESC 2019 |
-|---|---|---|
+| Outcome Metric | AHA 2015 | ESC 2019 (Table 11) |
+| --- | --- | --- |
 | Acute success (AVRT) | ~93% | 92% |
 | Recurrence | ~8% | 8% |
-| Complications | 2.8% | 1.5% (vascular, AV block, MI, PE, pericardial effusion) |
+| Major complications | 2.8% overall (0.3% PPM, 0.4% tamponade) | 1.5% (tamponade 0.13% to 1.1%, AV block 0.17% to 2.7% septal) |
 | Mortality | 0.1% | 0.1% |
 
-Cardiac tamponade 0.13–1.1%; AV block 0.17–2.7% (septal APs). Cryoenergy: lower AV block risk but significantly higher recurrence for septal APs. [[sources/svt-esc-2019]]
+Sources: [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]], [[sources/svt-esc-2019|ESC 2019 SVT]].
 
-## Contradictions / Open Questions
-- Asymptomatic pre-excitation: ESC 2019 takes more aggressive stance (I/B EPS for athletes/high-risk occupations; ablation I/B for high-risk EP findings) than AHA 2015 (IIa); however, ESC notes that even EPS does not confer absolute certainty — 25% of young WPW patients with cardiac arrest did not have high-risk EPS features or inducible AVRT [[sources/svt-esc-2019]]
-- **Intermittent pre-excitation:** ESC 2019 explicitly downgraded it as a reliable low-risk marker (>20% have ERP <250 ms); AHA 2015 lists it as a Class I/C-LD low-risk criterion — this is a significant guideline contradiction [[sources/svt-aha-2015]] [[sources/svt-esc-2019]]
-- AV nodal blockers in manifest AP: both guidelines agree these are risky in pre-excited AF (Class III/Harm); AHA 2015 allows IIb use in oAVRT with manifest AP if other therapies fail; ESC 2019 limits CCBs/BBs to "if no signs of pre-excitation on resting ECG" (IIa) — stricter criterion [[sources/svt-aha-2015]] [[sources/svt-esc-2019]]
-- Cryoablation vs RF for septal APs: both guidelines note lower AV block risk with cryo but higher recurrence; practice varies by centre
+## Other Subtopics & Evidences
 
-## Connections
-- Related to [[concepts/SVT-Management]] — AVRT management framework
-- Related to [[concepts/AVNRT]] — main differential for regular narrow-QRS SVT
-- Related to [[concepts/Wide-Complex-Tachycardia]] — antidromic AVRT/pre-excited AF as causes of WCT
-- Related to [[entities/Atrial-Fibrillation]] — pre-excited AF: unique and dangerous scenario
-- Related to [[concepts/Antiarrhythmic-Drugs]] — flecainide/propafenone direct AP blocking; digoxin/CCB dangerous in WPW
+- **Asymptomatic pre-excitation in competitive athletes and high-risk occupations:** ESC 2019 mandates invasive EPS with isoprenaline (Class I/B) for pilots, professional drivers, and competitive athletes; return to competitive sports is permitted 1 month post-ablation if recurrence-free [[sources/svt-esc-2019|ESC 2019 SVT]].
+- **Dyssynchrony-mediated LV dysfunction:** Asymptomatic pre-excitation causing electrical dyssynchrony and LV dysfunction warrants ablation (ESC 2019 Class IIa/C) [[sources/svt-esc-2019|ESC 2019 SVT]].
+- **Cryoablation for septal pathways:** Reduces AV block risk compared with radiofrequency ablation but incurs significantly higher recurrence rates [[sources/svt-esc-2019|ESC 2019 SVT]].
+- **Adenosine safety rule:** Cardioversion must remain immediately available when administering adenosine for orthodromic AVRT because precipitated AF can rapidly conduct across a manifest AP.
 
-## Sources
-- [[sources/svt-aha-2015]]
-- [[sources/svt-esc-2019]]
+## Knowledge Gaps
+
+- **Imperfect predictive value of EPS:** ESC 2019 emphasizes that even invasive EP testing cannot exclude risk completely, as 25% of young WPW patients presenting with cardiac arrest lacked high-risk EPS features or inducible AVRT [[sources/svt-esc-2019|ESC 2019 SVT]].
+- **Intermittent pre-excitation controversy:** AHA 2015 endorses intermittent pre-excitation as a Class I/C-LD low-risk marker, whereas ESC 2019 explicitly rejects it as a reliable standalone criterion because >20% have AP ERP <250 ms [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]]; [[sources/svt-esc-2019|ESC 2019 SVT]].
+- **AV nodal blockers in manifest AP:** Both guidelines forbid AV nodal blockers in pre-excited AF, but AHA 2015 permits cautious Class IIb use in orthodromic AVRT with resting pre-excitation if alternatives fail, whereas ESC 2019 restricts them to patients without resting pre-excitation.
+- **Cryoablation versus RF for septal APs:** Optimal energy choice balancing AV block risk versus recurrence remains center-dependent.
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[concepts/SVT-Management|Supraventricular Tachycardia (SVT) Management]]: overarching acute and chronic SVT guideline framework.
+- [[concepts/AVNRT|Atrioventricular Nodal Reentrant Tachycardia (AVNRT)]]: primary differential diagnosis for regular narrow-QRS SVT.
+- [[concepts/Wide-Complex-Tachycardia|Wide-Complex Tachycardia]]: antidromic AVRT and pre-excited AF as WCT etiologies.
+- [[entities/Atrial-Fibrillation|Atrial Fibrillation]]: high-risk pre-excited AF management.
+- [[concepts/Antiarrhythmic-Drugs|Antiarrhythmic Drugs]]: AP-active agents (flecainide, propafenone, ibutilide, procainamide) and contraindications.
+
+### Sources
+
+- [[sources/svt-aha-2015|2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia]] (very high)
+- [[sources/svt-esc-2019|2019 ESC Guidelines for the Management of Patients with Supraventricular Tachycardia]] (very high)

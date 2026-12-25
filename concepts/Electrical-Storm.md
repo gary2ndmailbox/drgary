@@ -5,88 +5,88 @@ tags:
   - ventricular-arrhythmias
   - ICD-risk-stratification
   - arrhythmia-management
-last_updated: 2026-11-12
+  - cardiac-arrest
+last_updated: 2026-12-26
 aliases: ["VT Storm", "Arrhythmic Storm"]
-summary: "Electrical storm (ES) is defined as ventricular arrhythmia (VA) that occurs 3 or more times within 24 hours (each episode separated by at least 5 minutes), with each episode requiring termination by an..."
+summary: "Electrical storm (ES) is defined as three or more episodes of sustained VT, VF, or appropriate ICD shocks within 24 hours, requiring stepwise trigger correction, sedation, antiarrhythmics, ablation, and autonomic modulation."
 ---
 
 # Electrical Storm
 
-## Definition
-Electrical storm (ES) is defined as ventricular arrhythmia (VA) that occurs **3 or more times within 24 hours** (each episode separated by at least 5 minutes), with each episode requiring termination by an intervention (ICD shock, overdrive pacing, or external cardioversion). It is a life-threatening condition associated with high in-hospital mortality and poor long-term prognosis.
+## Introduction
+Electrical storm (ES) is a life-threatening emergency defined by three or more episodes of sustained ventricular tachycardia (VT), ventricular fibrillation (VF), or appropriate implantable cardioverter-defibrillator (ICD) shocks within 24 hours. It occurs predominantly in ICD recipients with structural heart disease and independently increases long-term mortality beyond underlying cardiomyopathy and shock count. Acute stabilization pairs reversible-trigger correction and sympathetic suppression with etiology-specific antiarrhythmics, ablation, and autonomic modulation (see [[concepts/VT-Management]]).
 
-- **AHA 2017 definition (VA/SCD guideline):** VT/VF storm (electrical storm or arrhythmic storm) = a state of cardiac electrical instability defined by ≥3 episodes of sustained VT, VF, **or appropriate shocks from an ICD** within 24 hours. (No minimum inter-episode separation specified in the AHA definition, in contrast to the ESC ≥5 minutes separation requirement.) ([[sources/va-scd-aha-2017]], rating: very high)
+## Guideline Recommendations Summary
 
-## Key concepts
-- Incessant VT: a related but distinct entity — continuous sustained VT that recurs promptly despite repeated intervention over several hours. ([[sources/VA-SCD-ESC-2022]])
-- ES is most commonly associated with underlying structural heart disease (especially ischaemic cardiomyopathy) and occurs most often in ICD recipients. ([[sources/VA-SCD-ESC-2022]])
-- ES in structural heart disease (SHD) is driven by an unstable arrhythmic substrate (typically post-infarction scar-based re-entry), sympathetic activation, electrolyte disturbances, or ischaemia. ([[sources/VA-SCD-ESC-2022]])
-- In primary electrical diseases, ES is driven by triggered activity: catecholamine-driven DADs in CPVT; short-coupled R-on-T PVCs in IVF/ERS; adrenergic facilitation in BrS. ([[sources/VA-SCD-ESC-2022]])
-- ES in ICD recipients is associated with increased long-term mortality independent of the underlying disease and the number of shocks delivered. ([[sources/VA-SCD-ESC-2022]])
-- **HCM-specific electrical storm:** in a 23-patient multicentre cohort, 78.3% of episodes were monomorphic VT; amiodarone and beta-blockers were often sufficient; radiofrequency ablation was not associated with lower recurrence or better survival; in-hospital mortality was 9% and 26% died over a median 18 months. Five patients (21.7%) had an apical aneurysm. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Definition of electrical storm | • >=3 episodes of sustained VT, VF, or appropriate ICD interventions within 24 h<br>• Distinct from incessant VT (continuous recurrence over hours) | • [[sources/VA-SCD-ESC-2022\|ESC 2022]] requires >=5 min separation between episodes<br>• [[sources/va-scd-aha-2017\|AHA 2017]] omits a minimum inter-episode gap | Guideline definition (ESC 2022, AHA 2017) |
+| Reversible triggers and sedation | • Immediately correct hypokalemia, hypomagnesemia, ischemia, QT-prolonging drugs, and fever (in Brugada)<br>• Deep sedation and analgesia to blunt sympathetic drive; intubate if refractory | Universal foundation across structural and channelopathic etiologies | Class I (ESC 2022) |
+| Acute defibrillation and persisting VF/pVT | • Synchronized cardioversion for unstable monomorphic VT; unsynchronized shock for pulseless VT/VF or polymorphic VT<br>• IV access preferred over IO access; IV amiodarone or lidocaine for shock-refractory VF/pVT | • [[sources/Part-Adult-Advanced-Circ-2025\|AHA 2025 ALS]] introduces persisting VF/pVT (>=3 shocks) and finds VC/DSD usefulness not established<br>• Endotracheal drug delivery removed | • COR 1, LOE B-NR (shock, AHA 2025)<br>• COR 1, LOE A (IV access, AHA 2025)<br>• COR 2b, LOE B-R (VC/DSD & AADs, AHA 2025) |
+| Etiology-directed antiarrhythmics | • SHD: IV amiodarone plus IV beta-blocker (avoid beta-blockers in shock); IV procainamide if tolerated SMVT<br>• CPVT: IV beta-blocker (no isoproterenol)<br>• BrS/IVF/ERS: IV isoproterenol (quinidine chronic)<br>• Acquired LQTS/TdP: IV Mg²⁺, K⁺, then pacing/isoproterenol | • Opposite adrenergic strategies separate CPVT (antiadrenergic) from BrS/IVF/ERS/bradycardia-dependent TdP (isoproterenol)<br>• [[sources/Part-Adult-Advanced-Circ-2025\|AHA 2025 ALS]] advises against routine Mg²⁺ in normal-QT polymorphic VT | • Class I (SHD amiodarone/BB, CPVT BB, LQTS Mg/K/pacing, ESC 2022)<br>• Class IIa (procainamide, BrS/IVF isoproterenol, quinidine, ESC 2022) |
+| Emergency catheter ablation | • Recommended for incessant VT or ES caused by monomorphic VT refractory to antiarrhythmic drugs<br>• Epicardial access may be needed in nonischemic etiologies | • Addresses reentrant substrate rather than triggered activity<br>• VANISH2 did not show significant acute storm reduction with first-line ablation | Class I for refractory SMVT (ESC 2022) |
+| Refractory storm support and denervation | • Mechanical circulatory support (IABP, percutaneous LVAD, ECMO) for hemodynamic instability<br>• Left cardiac sympathetic denervation (LCSD) when medications fail | Thoracic epidural anesthesia and bilateral stellate ganglion block serve as bridge or emergency alternatives | • Class IIa (LCSD, ESC 2022)<br>• Class IIb (thoracic epidural, ESC 2022) |
 
-### Acute Management Algorithm (ESC 2022)
+## Detailed Discussion
 
-**Step 1 — Correct reversible triggers (Class I):**
-- Treat electrolyte disturbances (hypo-K⁺, hypo-Mg²⁺).
-- Exclude acute ischaemia/ACS and treat if present.
-- Identify and stop QT-prolonging drugs.
-- Treat fever (antipyretics in BrS).
+### Definitions, Mechanisms, and Prognosis
+Electrical storm comprises >=3 VA episodes in 24 hours requiring termination by ICD shock, overdrive pacing, or external cardioversion ([[sources/VA-SCD-ESC-2022|ESC 2022]], rating: very high; [[sources/va-scd-aha-2017|AHA 2017]], rating: very high). Incessant VT is a distinct entity describing continuous sustained VT that recurs promptly despite repeated intervention over several hours. Storm occurs most frequently in ICD recipients with ischemic cardiomyopathy, driven by unstable scar-based reentry coupled with sympathetic surges, electrolyte depletion, or ischemia.
 
-**Step 2 — Deep sedation and analgesia (Class I):**
-- Reduces sympathetic tone; key in all ES regardless of aetiology.
-- Intubation + mechanical ventilation for refractory cases.
+In primary electrical diseases, triggered activity predominates: catecholamine-driven delayed afterdepolarizations in [[entities/CPVT]], short-coupled R-on-T PVCs in [[entities/Idiopathic-Ventricular-Fibrillation]] and [[entities/Early-Repolarization-Syndrome]], and adrenergic facilitation in [[entities/Brugada-Syndrome]]. Across cohorts, ES independently portends higher long-term mortality irrespective of underlying cardiomyopathy or shock count ([[sources/VA-SCD-ESC-2022|ESC 2022]]).
 
-**Step 3 — Antiarrhythmic therapy (based on aetiology):**
-- **SHD-associated ES:**
-  - IV amiodarone: Class I (reduce recurrent VT/VF).
-  - IV beta-blockers: Class I (reduce adrenergic drive — BUT avoid in haemodynamic compromise).
-  - IV procainamide: Class IIa if SMVT with haemodynamic tolerance.
-- **IVF/ERS-associated ES:**
-  - IV isoproterenol: Class IIa (increases heart rate, suppresses short-coupled PVCs).
-  - IV verapamil: Class IIa (suppresses triggered Purkinje activity).
-  - Quinidine: Class IIa (chronic therapy to prevent recurrence).
-- **CPVT-associated ES:**
-  - IV beta-blockers (Class I); isoproterenol contraindicated.
-- **BrS-associated ES:**
-  - IV isoproterenol: Class IIa.
-- **Acquired LQTS with TdP:**
-  - IV magnesium + potassium correction: Class I.
-  - IV isoproterenol or transvenous pacing to increase heart rate: Class I.
+### Stepwise Acute Management Algorithm
+1. **Correct reversible triggers (Class I):** Replete potassium and magnesium, exclude and treat acute ischemia/ACS, discontinue QT-prolonging drugs, and administer antipyretics for fever in Brugada syndrome ([[sources/VA-SCD-ESC-2022|ESC 2022]]).
+2. **Deep sedation and analgesia (Class I):** Blunt sympathetic storm in all etiologies; proceed to endotracheal intubation and mechanical ventilation for refractory episodes.
+3. **Etiology-directed antiarrhythmic therapy:** Match pharmacotherapy directly to underlying electrophysiology (table below).
 
-**Step 4 — Emergency catheter ablation (Class I for SMVT):**
-- Catheter ablation is recommended for incessant VT or ES due to SMVT refractory to AADs.
-- Epicardial access may be required in non-ischaemic aetiology.
-- Ablation addresses reentrant substrate; not effective against triggered-activity VA.
-- **VANISH2 (2025):** VT storm was defined as the primary endpoint component in this trial; catheter ablation as first-line therapy showed a non-significant trend toward fewer VT storm events (HR 0.95) vs antiarrhythmic drugs over 4.3 years. This suggests ablation does not markedly reduce acute VT storm risk — its benefit is mainly on chronic arrhythmia suppression. ([[sources/vt-ablation-vanish2-nejm-2025]], rating: very high)
+| Storm Etiology | Acute Drug / Pacing Regimen | Contraindication / Caveat |
+|---|---|---|
+| Structural heart disease (SHD) | • IV amiodarone (Class I)<br>• IV beta-blocker (Class I)<br>• IV procainamide if tolerated SMVT (Class IIa) | Avoid IV beta-blockers in hemodynamic compromise or shock |
+| IVF / Early repolarization (ERS) | • IV isoproterenol to raise heart rate and suppress short-coupled PVCs (Class IIa)<br>• IV verapamil for Purkinje triggers (Class IIa)<br>• Oral quinidine chronically (Class IIa) | Standard sodium-channel blockers may worsen Purkinje-triggered instability |
+| CPVT | IV nonselective beta-blocker (Class I) | Isoproterenol is strictly contraindicated |
+| Brugada syndrome (BrS) | • IV isoproterenol (Class IIa)<br>• Oral quinidine for chronic suppression | Avoid fever and sodium-channel blocking drugs |
+| Acquired LQTS with TdP | • IV magnesium plus potassium repletion (Class I)<br>• IV isoproterenol or transvenous pacing (Class I) | Routine magnesium not recommended if QT is normal ([[sources/Part-Adult-Advanced-Circ-2025\|AHA 2025 ALS]]) |
 
-**Step 5 — Mechanical circulatory support:**
-- Intra-aortic balloon pump or percutaneous LVAD (e.g., Impella) to maintain haemodynamic stability during ablation in high-risk patients.
-- Consider extracorporeal membrane oxygenation (ECMO) for refractory cases.
+4. **Emergency catheter ablation (Class I for SMVT):** Perform for incessant VT or drug-refractory SMVT storm, recognizing that nonischemic substrates often require epicardial access (see [[concepts/VT-Ablation]]). Ablation targets reentrant scar rather than triggered activity. In [[sources/vt-ablation-vanish2-nejm-2025|VANISH2]] (rating: very high), first-line ablation lowered the primary composite over 4.3 years but showed a nonsignificant difference in VT storm (21.7% vs 23.5%; HR 0.95), indicating its major benefit lies in chronic sub-threshold VT and shock suppression rather than acute storm elimination.
+5. **Mechanical circulatory support:** Deploy intra-aortic balloon pump, percutaneous LVAD (e.g., Impella), or venoarterial ECMO to sustain end-organ perfusion during high-risk ablation or refractory hemodynamic collapse ([[sources/VA-SCD-ESC-2022|ESC 2022]]).
+6. **Autonomic modulation:** Reserve [[concepts/Left-Cardiac-Sympathetic-Denervation|left cardiac sympathetic denervation]] (Class IIa) for refractory cases, particularly in CPVT and structural storm; thoracic epidural anesthesia (Class IIb) and emergency bilateral stellate ganglion blockade provide nonoperative sympathetic rescue.
 
-**Step 6 — Autonomic modulation:**
-- **LCSD (Class IIa):** Left cardiac sympathetic denervation if other measures fail, especially in CPVT or refractory SHD ES.
-- Thoracic epidural anaesthesia (Class IIb): Alternative sympathetic blockade.
-- Bilateral stellate ganglion blockade: Emergency option.
+### AHA 2025 ALS Arrest and Peri-Arrest Integration
+For storm escalating to cardiac arrest, [[sources/Part-Adult-Advanced-Circ-2025|AHA 2025 ALS]] (rating: very high) defines **persisting VF/pVT** as occurring after >=3 shocks, highlighting that ~80% represents recurrent VF between rhythm checks rather than true defibrillation failure. That distinction explains why DOSE-VF improved survival with vector change and double sequential defibrillation by intention-to-treat but not by actual treatment received, with DSD benefit confined to the 17% with incessant VF; both techniques remain COR 2b, LOE B-R. Intra-arrest IV access takes precedence over IO access (lower sustained ROSC with IO: OR 0.89, 95% CI 0.80–0.99), endotracheal drug administration is removed, and routine calcium, sodium bicarbonate, and magnesium provide no benefit during undifferentiated arrest (COR 3: No Benefit, LOE B-R). For polymorphic VT, AHA 2025 mandates immediate unsynchronized high-energy shock (COR 1, LOE B-NR), with IV magnesium restricted to recurrences associated with prolonged QT (COR 2b, LOE C-LD) and lidocaine or amiodarone plus ischemia therapy when QT is normal (COR 2b, LOE C-LD).
 
-## Connections
-- Related to [[entities/Idiopathic-Ventricular-Fibrillation]]
-- Related to [[entities/CPVT]]
-- Related to [[entities/Brugada-Syndrome]]
-- Related to [[entities/Long-QT-Syndrome]]
-- Related to [[entities/Early-Repolarization-Syndrome]]
-- Related to [[concepts/Left-Cardiac-Sympathetic-Denervation]]
-- Related to [[concepts/Sudden-Cardiac-Death]]
+## Other Subtopics & Evidences
 
-## Contradictions / Open Questions
-- Optimal pharmacological sequencing in SHD-associated ES not established by RCTs.
-- Role of stellate ganglion blockade vs. LCSD in refractory non-operative setting is unresolved.
-- Timing and selection criteria for emergency catheter ablation in haemodynamically unstable ES remain expert opinion (Level C evidence).
-- **Ablation does not markedly reduce VT storm:** VANISH2 (2025) found catheter ablation as first-line therapy led to a non-significant reduction in VT storm vs antiarrhythmic drugs (HR 0.95; 21.7% vs 23.5%). The primary benefit of ablation was on sub-threshold VT and ICD shocks, not ES episodes. This raises the question of whether ES reduction requires a different approach or endpoint than substrate ablation alone. ([[sources/vt-ablation-vanish2-nejm-2025]])
-- **Ablation in HCM electrical storm is unproven.** The dedicated HCM cohort found no association between ablation and recurrence or survival, whereas HCM-VT ablation cohorts report high acute success in non-storm patients. The difference may reflect storm severity, substrate, epicardial access and single versus multiple procedures. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium; [[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+### Hypertrophic Cardiomyopathy Electrical Storm
+In a 23-patient multicenter HCM electrical storm cohort, 78.3% of episodes were monomorphic VT and 21.7% (5 patients) had an LV apical aneurysm ([[sources/hcm-electrical-storm-jacep-2025|HCM Storm Cohort]], rating: medium). Amiodarone and beta-blockers frequently achieved acute stabilization, whereas radiofrequency ablation was not associated with lower recurrence or improved survival; in-hospital mortality reached 9% and 26% died over a median 18 months.
 
-## Sources
+## Knowledge Gaps
+- **Pharmacologic sequencing:** No randomized trial establishes optimal drug sequencing in structural heart disease storm ([[sources/VA-SCD-ESC-2022|ESC 2022]]).
+- **Stellate ganglion blockade versus LCSD:** The comparative role of percutaneous stellate block versus surgical LCSD in nonoperative refractory storm remains undefined.
+- **Emergency ablation timing:** Selection criteria and timing for emergency catheter ablation in hemodynamically unstable ES rest on expert consensus (Level C evidence).
+- **Ablation impact on storm incidence:** VANISH2 demonstrated no significant reduction in VT storm with first-line ablation (21.7% vs 23.5%; HR 0.95), questioning whether substrate ablation alone addresses storm triggers ([[sources/vt-ablation-vanish2-nejm-2025|VANISH2]]).
+- **HCM storm ablation paradox:** Dedicated HCM storm data showed no recurrence or survival association with ablation, contrasting with high acute success in non-storm HCM VT ablation cohorts; differences may reflect acuity, intramural substrate, epicardial access, or repeat procedures ([[sources/hcm-electrical-storm-jacep-2025|HCM Storm Cohort]]; [[sources/hcm-vt-ablation-jacep-2025|HCM VT Ablation]], rating: high).
+- **Real-time VF classification:** Distinguishing recurrent from incessant VF during CPR to guide targeted DSD remains an unmet technology gap ([[sources/Part-Adult-Advanced-Circ-2025|AHA 2025 ALS]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/VT-Management]]
+- [[concepts/VT-Ablation]]
+- [[concepts/VT-in-HCM]]
+- [[concepts/Left-Cardiac-Sympathetic-Denervation]]
+- [[concepts/Cardiopulmonary-Resuscitation]]
+- [[concepts/Torsades-de-Pointes]]
+- [[entities/Idiopathic-Ventricular-Fibrillation]]
+- [[entities/CPVT]]
+- [[entities/Brugada-Syndrome]]
+- [[entities/Long-QT-Syndrome]]
+- [[entities/Early-Repolarization-Syndrome]]
+- [[concepts/Sudden-Cardiac-Death]]
+
+### Sources
 - [[sources/VA-SCD-ESC-2022]]
 - [[sources/va-scd-aha-2017]]
+- [[sources/Part-Adult-Advanced-Circ-2025]]
 - [[sources/vt-ablation-vanish2-nejm-2025]]
 - [[sources/hcm-electrical-storm-jacep-2025]]
+- [[sources/hcm-vt-ablation-jacep-2025]]

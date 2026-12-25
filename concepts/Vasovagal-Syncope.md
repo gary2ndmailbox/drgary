@@ -1,127 +1,96 @@
 ---
 dg-publish: true
 title: "Vasovagal Syncope (VVS)"
-tags: [vasovagal-syncope, autonomic-dysfunction, orthostatic-intolerance, syncope]
-last_updated: 2026-10-15
+tags: [vasovagal-syncope, reflex-syncope, autonomic-dysfunction, cardioneuroablation, cardiac-pacing, tilt-testing, syncope]
+last_updated: 2026-12-26
 aliases: ["VVS", "Reflex Syncope", "Neurocardiogenic Syncope"]
+summary: "Comprehensive clinical guide to vasovagal syncope integrating HRS 2015, ACC/AHA/HRS 2017, ESC 2018/2021 guidelines, BioSync CLS pacing RCT, ROMAN cardioneuroablation RCT, and the 2024 EHRA/HRS/APHRS/LAHRS CNA scientific statement."
 ---
 
 # Vasovagal Syncope (VVS)
 
-## Definition
-**Syncope:** Transient loss of consciousness with inability to maintain postural tone, rapid and spontaneous recovery, and absence of clinical features specific to another cause (e.g., epileptic seizure).
+## Introduction
+Vasovagal syncope (VVS) is the most common form of reflex (neurally mediated) syncope, typically triggered by upright posture >30 seconds, emotional stress, pain, or medical settings. Characteristic episodes feature a prodrome of diaphoresis, warmth, nausea, and pallor, accompanied by hypotension and relative bradycardia, followed by rapid spontaneous recovery and fatigue. Prognosis is benign without excess mortality, though frequent recurrences markedly impair quality of life and motivate targeted conservative, pacing, or emerging ablation therapies.
 
-**VVS:** Syncope syndrome that usually (1) occurs with upright posture held >30 seconds OR exposure to emotional stress, pain, or medical settings; (2) features diaphoresis, warmth, nausea, and pallor; (3) is associated with hypotension and relative bradycardia; (4) is followed by fatigue.
+## Guideline Recommendations Summary
 
-## Key Concepts
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Education, reassurance, and trigger avoidance | • Explain benign nature, recurrence risk, and trigger avoidance to all patients<br>• Core first-line therapy regardless of episode frequency | Consistent across ACC/AHA/HRS 2017, ESC 2018, and HRS 2015 | • ACC/AHA/HRS 2017: I/C-EO ([[sources/syncope-aha-acc-hrs-2017\|ACC/AHA/HRS 2017]])<br>• ESC 2018: I/B ([[sources/2018-ESC-Guidelines-EHJ-2018\|ESC 2018 Syncope]]) |
+| Physical counterpressure maneuvers (PCM) | • Isometric maneuvers (leg crossing, hand-grip, arm tensing, squatting) during prodrome<br>• Core risk-free therapy in patients with warning symptoms | ESC 2018 specifies age <60 yr for PCM benefit | • ACC/AHA/HRS 2017: IIa/B-R<br>• ESC 2018: IIa/B |
+| Salt, fluid, and hypotensive drug modification | • Increase fluid (2 to 3 L/d) and salt (6 to 9 g/d) if no HTN, HF, or renal disease<br>• Reduce or discontinue offending hypotensive drugs | ESC 2018 places drug modification higher (IIa, B) for vasodepressor syncope than AHA 2017 (IIb, C-LD) | • ESC 2018: IIa/B (drug modification)<br>• ACC/AHA/HRS 2017: IIb/C-LD (salt/fluid; drug reduction) |
+| Pharmacotherapy (midodrine, fludrocortisone, SSRIs, beta-blockers) | • Midodrine for recurrent orthostatic VVS without HTN, HF, or urinary retention<br>• Fludrocortisone optional when salt/fluid fails in low-normal BP patients<br>• Avoid beta-blockers in younger patients | • Midodrine: AHA IIa/B-R vs ESC IIb/B<br>• Beta-blockers: ESC 2018 strictly III/A (not indicated) vs AHA 2017 IIb/B-NR in age ≥42 yr (HRS 2015 >40 yr)<br>• SSRIs: AHA IIb/C-LD (uncertain in HRS 2015) | • Midodrine: IIa/B-R (AHA), IIb/B (ESC)<br>• Fludrocortisone: IIb/B-R (AHA), IIb/B (ESC)<br>• Beta-blockers: III/A (ESC), IIb/B-NR ≥42 yr (AHA)<br>• SSRIs: IIb/C-LD (AHA) |
+| Tilt training | • Home standing protocols not beneficial<br>• Clinic-based training may educate young patients with limited compliance | Both societies assign weak IIb support with uncertain sustained efficacy | • ACC/AHA/HRS 2017: IIb/B-R<br>• ESC 2018: IIb/B |
+| Permanent dual-chamber pacing | • Reserve for older patients (>40 yr) with severe, unpredictable, recurrent reflex syncope and documented asystole (spontaneous symptomatic >3 s or asymptomatic >6 s; or tilt-induced asystole >3 s)<br>• Not indicated without documented cardioinhibitory reflex | • ESC 2021 upgraded tilt-induced asystolic pacing to I/A following BioSync CLS<br>• ESC 2018 rated spontaneous asystole IIa/B and tilt-induced asystole IIb/B<br>• ACC/AHA/HRS 2017 rates pacing IIb/B-R (SR) for spontaneous pauses and notes positive tilt predicts non-response | • ESC 2021: I/A (>40 yr, spontaneous/CSS/tilt asystole), IIb/B (adenosine-sensitive), III/B (no cardioinhibition) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021\|ESC 2021 Pacing]])<br>• ESC 2018: IIa/B (spontaneous), IIb/B (tilt), III/B<br>• ACC/AHA/HRS 2017: IIb/B-R (SR) |
+| Cardioneuroablation (CNA) | • Emerging option only for selected younger patients with severe cardioinhibitory reflex syncope refractory to conservative therapy<br>• Inappropriate for dominant vasodepressor VVS | • Not graded in 2015, 2017, 2018, or 2021 guidelines<br>• 2024 EHRA/HRS/APHRS/LAHRS statement declines strong recommendations pending sham-controlled RCTs | No formal COR/LOE assigned ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024\|EHRA/HRS/APHRS/LAHRS 2024 CNA]]) |
 
-### Epidemiology
-- Cumulative incidence by age 60: 42% women, 32% men (actuarial methodology) [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- Incidence increases markedly around age 11; median first syncope age ~14 years; most first episodes before age 40
-- Manifested as pallid syncope in ~1–3% of toddlers
-- ~30–50% of syncope in emergency department settings is autonomically mediated (most vasovagal); ~35% of ED syncope patients remain undiagnosed
-- Outcome generally benign — no increased mortality; but high recurrence rate (~25–35% at 1 year) [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- 1-year recurrence strongly predicted by prior-year syncope burden: 7% if no syncope in past year vs 40% if ≥1 episode (POST study) [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
+## Detailed Discussion
 
-### Pathophysiology
-- Upright position → gravitational pooling of 500–800 mL blood (venous, pelvic/splanchnic, lower limbs) → reduced venous return → decreased cardiac output and BP → baroreceptor-triggered sympathetic noradrenergic vasoconstriction + heart rate increase
-- During VVS episode: ineffective reflex response → venous pooling → paradoxical vasodilation → hypotension + vagal cardioinhibition (relative or absolute bradycardia; sometimes prolonged asystole in sinus and AV nodes) [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- Initial BP reduction during VVS is primarily driven by a ~50% decline in cardiac output; peripheral vasodilatation occurs in only a subset of patients
-- MSNA persistence during VVS recently reported by 2 independent groups — challenges the classical hypothesis that abrupt sympathetic withdrawal is the final precipitating event [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Two physiologic phenotypes (classified by supine systolic BP):**
-  - Low-pressure phenotype (SBP <100 mmHg): low tyrosine hydroxylase → reduced NE synthesis → reduced NE availability
-  - Normal-pressure phenotype (SBP >100 mmHg): increased norepinephrine transporter → augmented NE reuptake → reduced NE availability
-  - Both phenotypes have reduced NE availability, ultimately impairing the neurocirculatory response to orthostatic stress [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
+### Epidemiology and Pathophysiology
+- **Natural history and recurrence:** By age 60, cumulative VVS incidence reaches 42% in women and 32% in men; incidence climbs sharply around age 11 (median first episode ~14 years), manifests as pallid syncope in 1–3% of toddlers, and accounts for 30–50% of ED syncope ([[sources/POTS-IST-VVS-HRS-2015|HRS 2015]], rating: high). One-year recurrence averages ~25–35% overall but depends heavily on prior burden: 7% with zero episodes versus 40% with ≥1 episode in the preceding year (POST).
+- **Neurocirculatory mechanism:** Upright posture pools 500–800 mL of blood in pelvic/splanchnic and lower-limb veins, reducing venous return and cardiac output. During VVS, an initial ~50% decline in cardiac output drives BP fall alongside paradoxical vasodilation and vagal cardioinhibition (sinus arrest or AV block), which predominates in younger patients while vasodepression predominates in older adults ([[sources/POTS-IST-VVS-HRS-2015|HRS 2015]]; [[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]], rating: high).
+- **Two supine BP phenotypes:** Low-pressure phenotype (SBP <100 mmHg) features low tyrosine hydroxylase and reduced norepinephrine synthesis; normal-pressure phenotype (SBP >100 mmHg) shows increased norepinephrine transporter activity and augmented reuptake. Both lower synaptic norepinephrine availability, impairing orthostatic vasoconstriction ([[sources/POTS-IST-VVS-HRS-2015|HRS 2015]]).
 
-### Diagnosis
-- Based on clinical history: predisposing situation (prolonged standing ≥2–3 minutes; emotional/pain/medical context), prodromal features (diaphoresis, warmth, flushing, nausea, abdominal discomfort, visual blurring), postictal features (fatigue for minutes to hours), unconsciousness usually <1–2 minutes
-- Fine or coarse myoclonic movements in ~10% of episodes — can mimic epilepsy; videometric analysis and home videos helpful
-- Diagnostic scores available (high accuracy); useful clinical reminders but require further validation
-- **Tilt-table testing:**
-  - Sensitivity 78–92% in high-pretest probability populations; specificity ~90% vs asymptomatic controls
-  - Positive response: clinically reminiscent presyncope/syncope with hypotension ± bradycardia
-  - Does NOT establish causation — indicates predisposition/substrate for VVS
-  - Most useful specific indications: differentiating convulsive syncope from true seizure; unclear diagnosis after careful history; establishing pseudosyncope diagnosis
-  - **ISSUE-3 subanalysis: positive tilt test result predicts patients who will NOT benefit from cardiac pacing** [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Implantable loop recorder (ILR):**
-  - Gold standard for documenting cardiac rhythm during spontaneous syncope
-  - Diagnostic yield ~35% over device lifetime (up to 3 years)
-  - RCTs consistently show earlier ILR use improves diagnosis and care in older patients with unexplained syncope (predominantly age 70s–80s in trials)
-  - ILR benefit for directing pacing therapy best established in older patients with documented asystole + negative tilt test [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
+### Diagnostic Evaluation: Tilt Testing and ILR
+- **Clinical history and mimics:** Typical triggers (standing ≥2–3 min, pain, fear, medical instrumentation), autonomic prodrome, unconsciousness <1–2 minutes, and post-event fatigue establish a highly probable diagnosis (ESC 2018 I, C) ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]). Fine or coarse myoclonic jerks occur in ~10% of episodes and can mimic epilepsy; home/eyewitness videos assist differentiation ([[sources/POTS-IST-VVS-HRS-2015|HRS 2015]]).
+- **Tilt-table testing:** Sensitivity is 78–92% in high-pretest populations with ~90% specificity; it establishes predisposition rather than direct causation and should not be used to monitor drug efficacy ([[sources/POTS-IST-VVS-HRS-2015|HRS 2015]]; [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]). In ESC 2018, tilt testing's core value is identifying hypotensive susceptibility and cardioinhibitory pauses (PPV 86% for spontaneous asystole in ISSUE-3 substudy), though video-tilt data show that in one-third of asystolic responses, asystole starts ≤3 s before syncope (too late to be the primary driver).
+- **Implantable loop recorder (ILR):** ILR is the gold standard for capturing spontaneous rhythm during syncope (~35% diagnostic yield over device lifetime; up to 4-year battery in current models) and carries Class I, A in [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]] and [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]] for infrequent unexplained or severe suspected reflex syncope (IIa, B in severe reflex).
 
-### Conservative and Medical Treatment
-- **Patients with occasional syncope:** Reassure; promote salt/fluid intake; teach physical counterpressure maneuvers; do NOT initiate pharmacotherapy if no syncope in the past year [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Patients with recurrent syncope:** Begin conservatively as above; review and reduce hypotension-causing medications if possible
-- **Physical counterpressure maneuvers:** Isometric exercise of large muscles (leg crossing, hand-grip, arm-tensing) during impending syncope prodrome; 39% relative risk reduction vs controls in prospective parallel RCT; risk-free; recommended as core management for all severity levels [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Tilt training:** Home standing protocols NOT beneficial; clinic-based monitored protocols possibly beneficial but poor long-term compliance and unproven biologic mechanism; no formal recommendation possible [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Beta-blockers:** Adequately powered double-blind RCTs (POST I — metoprolol; atenolol trial) show NOT effective overall; signal of benefit in patients >40 years from POST meta-analysis (prespecified prestratified substudy); POST 5 (prospective multicenter RCT in older patients) was ongoing; reasonable to use metoprolol in older patients, avoid in younger patients [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Fludrocortisone:** POST 2 (published): HR 0.69 (95% CI 0.46–1.03; P=0.07) — marginally nonsignificant; pediatric trial showed placebo superior to fludrocortisone; reasonable to try in patients with sufficient symptom severity. Widely used clinically despite non-definitive evidence. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high); [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Midodrine:** ~70% risk reduction across 4 RCTs; all with significant design limitations (pediatric populations, tilt test primary outcomes, open-label design, or extraordinarily symptomatic patients); no conventional placebo-controlled RCT in moderate-to-severe adult VVS (POST 4 was ongoing); caution in older men (urinary retention) and women of childbearing age (teratogenic effects unknown) [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Serotonin transporter inhibitors:** Biologically plausible (serotonin regulates midbrain HR/BP); 3 small RCTs; considerable uncertainty about efficacy [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
+### Conservative Measures and Pharmacotherapy
+- **Conservative care and PCM:** Patients with occasional VVS and no episode in the past year receive reassurance, salt/fluid intake, and PCM without pharmacotherapy ([[sources/POTS-IST-VVS-HRS-2015|HRS 2015]]). In a prospective parallel RCT (PC-Trial), isometric PCM reduced syncope recurrence by 39% versus controls; clinic-based tilt training lacks sustained benefit and suffers poor adherence.
+- **Midodrine and etilefrine:** Midodrine (peripheral α-1 agonist, 2.5–10 mg TID) yielded a 43% reduction in syncope recurrence across 5 RCTs in [[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]] (~70% across 4 smaller/open-label/pediatric/tilt-endpoint RCTs cited in [[sources/POTS-IST-VVS-HRS-2015|HRS 2015]]), limited by supine hypertension, piloerection, urinary retention in older men, and unknown teratogenicity. Etilefrine (25 mg BID) showed no benefit over placebo ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]).
+- **Fludrocortisone, beta-blockers, and SSRIs:** In POST 2 (n=210, median age 30 yr, 0.05–0.2 mg/d), fludrocortisone narrowly missed significance (HR 0.69, 95% CI 0.46–1.03; P=0.069/0.07; 12-mo recurrence 44% vs 60.5%), and a small pediatric trial favored placebo ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]; [[sources/Syncope-Kenny-NEJM-2026|Kenny NEJM 2026]], rating: high). Double-blind beta-blocker RCTs (POST I metoprolol, atenolol) were negative overall (ESC 2018 III, A), though prespecified subgroup data suggested modest benefit in patients >40/≥42 years (ACC/AHA/HRS 2017 IIb, B-NR) ([[sources/POTS-IST-VVS-HRS-2015|HRS 2015]]; [[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]). Three small SSRI RCTs yielded conflicting results.
 
-- **Cardioneural ablation:** Emerging intervention — ablation of epicardial ganglionated plexuses reduces vagal activity; promising for bradycardic reflex syncope. Multiple RCTs ongoing. Evidence remains preliminary; not yet guideline-endorsed. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+### Cardiac Pacing: ISSUE-3 and BioSync CLS
+- **Early trial paradox and ISSUE-3:** Earlier open-label pacing trials were uniformly positive (84% RRR in meta-analysis of 5 multicenter RCTs, n=318), whereas double-blind trials showed a non-significant 17% reduction ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]). ISSUE-3 (n=511 enrolled; 17% had qualifying ILR-documented asystole; n=77 randomized double-blind) demonstrated 2-year recurrence of 25% pacemaker ON versus 57% OFF (57% RRR; log-rank P=0.039); in a critical subanalysis, recurrence was 5% with negative tilt versus 55% with positive tilt ([[sources/POTS-IST-VVS-HRS-2015|HRS 2015]]; [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]).
+- **BioSync CLS RCT (landmark 2021 update):** In 127 randomized patients aged ≥40 years (mean age 62±12 yr; median 5 lifetime episodes, 3 in prior year) with severe recurrent unpredictable reflex syncope and tilt-induced asystole >3 s (median pause 8.6 s: 89% sinus arrest, 11% AV block), active dual-chamber closed loop stimulation (DDD-CLS ON, n=63) stopped early after crossing the efficacy boundary versus ODO OFF (n=64) ([[sources/Cardiac-Pacing-Severe-EHJ-2021|BIOSync CLS]], rating: medium). At median 11.2 months (IQR 2.5–22.1), syncope recurred in 10/63 (16%) versus 34/64 (53%) (HR 0.23, 95% CI 0.11–0.47; P=0.00005; NNT 2.2), with estimated 2-year recurrence of 22% (12–39%) versus 68% (52–84%; ARR 46%, RRR 77%) and syncope/presyncope of 23 (37%) versus 40 (63%) (HR 0.44, 95% CI 0.26–0.73; P=0.002). Device-related complications occurred in 5 patients (4%), index pause length did not predict recurrence (HR 0.99; P=0.37), and no patient died.
+- **Guideline shift and pragmatic validation:** BioSync CLS drove [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]] to upgrade dual-chamber pacing for severe tilt-induced asystolic syncope (>40 yr) from IIb/B to Class I, A. Pragmatic algorithm validation reported 2-year recurrence of 15% paced versus 37% unpaced controls, 3-year recurrence similar across CSS (16%), asystolic tilt (23%), and ILR-documented asystole (24%), and 5-year propensity-matched syncope-free survival of 81% versus 53% (HR 0.25; P=0.005). Adenosine-sensitive syncope (n=80 trial) showed 2-year recurrence of 23% versus 69% with pacing (IIb, B).
 
-### ACC/AHA/HRS 2017 Guideline Treatment Recommendations (Class/LOE)
-[[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
+### Cardioneuroablation (CNA)
+- **Rationale and patient selection:** CNA targets post-ganglionic parasympathetic neuronal cell bodies inside epicardial fat-pad ganglionated plexi (GP), principally the superior paraseptal/RSGP (SAN supply) and inferior paraseptal/PMLGP (AVN supply), aiming to prevent axonal regeneration ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]]). The 2024 consensus proposes a two-step pathway: Step 1 cardiovascular autonomic function tests (CAFT: Valsalva, deep breathing, active stand, CSM if >40 yr, tilt testing for asystole >3 s, and 24-h ABPM to screen for low-BP phenotype); Step 2 ILR if CAFT is negative/inconclusive. Pre-procedure atropine challenge (0.04 mg/kg IV, max 2 mg; <25% sinus rate rise suggests intrinsic disease) helps exclude intrinsic SAN/AVN pathology, though its predictive accuracy lacks definitive validation.
+- **ROMAN RCT (2023):** At a single Polish center (single operator), 48 adults (mean age 38±10 yr; 96% cardioinhibitory, 4% mixed; mean pause 17±15 s) with positive atropine tests were randomized open-label 1:1 to bi-atrial RF GP ablation (n=24) or nonpharmacologic care (n=24) ([[sources/Cardioneuroablation-Reflex-Syncope-JACCEP-2023|ROMAN]], rating: medium). At 2 years, syncope recurred in 2/24 (8%) CNA versus 13/24 (54%) controls (log-rank P=0.0004 [text also prints P<0.0001]; GLMM OR 0.05, 95% CI 0.00–0.74; P=0.029); Calgary QoL score improved from 30±10 to 10±7 (P=0.0001) vs unchanged in controls (31±10 to 30±10; P=0.5501). Zero procedural complications occurred, persistent sinus tachycardia developed in 2/24 (8%; 1 beta-blocker, 1 ivabradine), two preexisting pacemakers were explanted after staying syncope-free at VVI 30/min, and 11/12 control crossovers remained syncope-free over 25±7 months.
+- **Comparative evidence and mapping strategies:** Meta-analysis (Vandenberk 2022; 14 studies, n=465, mean age 39.8±4.0 yr, 53.5% female) reported 91.9% pooled freedom from syncope (right-atrial ~82%, bi-atrial 92.7%, left-atrial 94.0%) ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]]). A case-control study (Aksu 2022; 51 vs 50) showed lower recurrence (HR 0.23, 95% CI 0.03–0.99; P=0.049) over 22 months. High-amplitude fractionated EGMs (≥0.7 mV) yield 72% sensitivity and 91% specificity; in ROMAN 2, left-atrial CNA achieved higher complete extracardiac vagal stimulation (ECVS) denervation than right-atrial alone (82% vs 37%; P=0.008). High-frequency stimulation lacks specificity and induces AF; ECVS (1 V/kg up to 70 V, 50 Hz, 5 s near jugular foramen) verifies acute vagal denervation but requires general anesthesia with muscle relaxation.
 
-| Treatment | COR | LOE | Notes |
-|---|---|---|---|
-| Patient education (diagnosis, triggers, prognosis) | I | C-EO | Explain benign nature; identify/avoid triggers; core therapy for all patients |
-| Physical counter-pressure maneuvers | IIa | B-R | First-line for any patient with a prodrome; leg crossing, limb contraction, squatting |
-| Midodrine (recurrent VVS, no HTN/HF/urinary retention) | IIa | B-R | 43% reduction in syncope recurrence across 5 RCTs; peripheral alpha-agonist |
-| Orthostatic training | IIb | B-R | Uncertain benefit; RCTs do not show sustained reduction in syncope recurrence |
-| Fludrocortisone (inadequate response to salt/fluid) | IIb | B-R | POST II: 31% risk reduction (marginally insignificant); pediatric trial favored placebo |
-| Beta-blockers in patients ≥42 years | IIb | B-NR | Age-dependent benefit confirmed only ≥42yr; avoid in younger patients |
-| Salt and fluid intake (2–3 L/day + 6–9 g salt/day) | IIb | C-LD | In absence of HTN/renal disease/HF |
-| Reduce or withdraw hypotensive medications | IIb | C-LD | Review with prescribing provider |
-| Selective serotonin reuptake inhibitors (recurrent VVS) | IIb | C-LD | Contradictory evidence from 3 small RCTs |
+## Other Subtopics & Evidences
 
-### ACC/AHA/HRS 2017 Pacemaker Recommendation for VVS (Class IIb, B-R [SR])
-[[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- Dual-chamber pacing might be reasonable in patients **≥40 years** with recurrent VVS and **prolonged spontaneous pauses** (documented ≥3s with syncope or ≥6s asymptomatic)
-- Based on systematic review commissioned by ERC; benefit limited to patients with documented spontaneous asystole
-- **Positive tilt test (vasodepressor component) predicts non-response to pacing** — negative tilt selects patients most likely to benefit
-- Earlier open-label and single-blind trials uniformly positive; properly conducted blinded RCTs showed no significant benefit
-- Pacing should be considered last resort in younger patients; no benefit demonstrated in patients <40yr
+### CNA Safety, Older Adults, and Post-Procedural Care
+- **Older patients and vasodepressor VVS:** Patients >60 years are underrepresented in CNA cohorts and exhibit blunted post-CNA HR rise, higher recurrence, and no QoL gain; dominant vasodepressor VVS is inappropriate for CNA ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]]).
+- **Procedural and long-term risks:** Symptomatic sinus tachycardia occurs in 2–23% of early series and 27% in Kulakowski 2023 (7% requiring long-term beta-blocker/ivabradine; usually improves over 2–18 mo). RF time is shorter than AF ablation (median 11.5 vs 47.5 min; P<0.001), though SAN artery occlusion has been reported with superior septal bi-atrial ablation. Persistent HRV reduction ≥2 years mimics cardiovascular autonomic neuropathy (theoretical proarrhythmic/mortality concern, unproven in humans). The consensus recommends 1–3 months of oral anticoagulation after left-atrial/bi-atrial CNA and 3–5 years of structured follow-up.
+- **Alternative and behavioral data:** Two yoga RCTs (LIVE-yoga, Shenthar et al.) reduced syncope/presyncope in VVS ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]]).
 
-### Pacemaker Treatment (HRS 2015 Context)
-- **Very limited role** in typical VVS
-- Earlier open-label and single-blind trials were uniformly positive; 2 subsequent properly conducted double-blind adult trials were NEGATIVE
-- No positive placebo-controlled pacemaker trial in patients <40 years — pacing should be the last treatment choice in younger patients
-- **ISSUE-3 (n=511; age ≥40; recurrent reflex syncope; ILR-based selection; randomised, double-blind):**
-  - Only 17% of ILR-implanted patients had qualifying asystole (≥6 seconds without syncope, or any asystole during syncope)
-  - Dual-chamber pacing with rate-drop response vs sensing-only
-  - 2-year estimated syncope recurrence: 25% pacemaker ON vs 57% pacemaker OFF — 57% relative risk reduction
-  - **Critical subanalysis:** Asystole + negative tilt test → 5% recurrence with pacing; asystole + positive tilt test → 55% recurrence (similar to unpaced controls)
-  - Conclusion: positive tilt test identifies patients who will not benefit from pacing; negative tilt test selects patients most likely to benefit [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Adenosine-mediated unexplained syncope:** Distinct entity — low plasma adenosine levels; sudden onset, no prodrome; normal heart and ECG; paroxysmal AV block without preceding sinus/AV node changes; small multicenter RCT (n=80): dual-chamber pacing reduced 2-year recurrence from 69% to 23% [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Pacing candidate criteria (all required):** Age significantly >40 years + frequent recurrences + repeated injury + limited prodrome + documented asystole on ILR + NEGATIVE tilt test result
+### Ambulatory Monitoring Null Result in Unexplained Syncope
+In [[sources/Syncope-ASPIRED-NEJM-2026|ASPIRED NEJM 2026]] (rating: very high; n=2,234 ED patients with unexplained syncope, where reflex mechanisms predominate), 14-day ambulatory ECG monitoring did not reduce 1-year syncope episodes (1.37 vs 1.58; IRR 0.89, 95% CI 0.68–1.18; P=0.42) or recurrence (27.9% vs 28.6%) despite tripling significant arrhythmia detection (22.0% vs 9.0%). Typical VVS should not be evaluated with prolonged monitoring solely in expectation of fewer syncope episodes.
 
-## Contradictions / Open Questions
-- MSNA persistence during VVS (reported by 2 independent groups) challenges the classical sympathetic withdrawal model — final physiologic mechanism of VVS remains unresolved [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- Whether VVS represents a single syndrome with varied manifestations or a collection of related syndromes is unresolved
-- Midodrine benefit unproven in adequately powered conventional placebo-controlled RCT in adults (POST 4 was ongoing at time of guideline)
-- Fludrocortisone benefit remains borderline — POST 2 trend only, unpublished; pediatric trial favoured placebo
-- Tilt training (clinic-based): possible benefit but insufficient evidence for formal recommendation
-- **Ambulatory cardiac monitoring does not reduce syncope in unexplained syncope, where VVS predominates.** ASPIRED (NEJM 2026; n=2,234 patients with syncope unexplained after ED assessment) randomized 14-day ambulatory ECG monitoring versus standard care and found **no difference in patient-reported syncope episodes at 1 year** (1.37 vs 1.58; IRR 0.89; 95% CI 0.68–1.18) and identical recurrence (27.9% vs 28.6%) — despite tripling detection of clinically significant arrhythmia (22.0% vs 9.0%) and halving time to detection. Reflex syncope is the commonest cause of unexplained syncope and is **not diagnosable by rhythm monitoring**, so the trial's null result is the expected consequence of a population dominated by this mechanism. Practical implication: for a patient with a typical vasovagal history, prolonged monitoring carries a low pre-test probability of a diagnostic arrhythmia and should not be justified by the expectation of fewer syncopal episodes ([[sources/Syncope-ASPIRED-NEJM-2026]] — very high)
-- Positive tilt test as a contraindication to pacing — requires prospective validation
-- Genetic and molecular causes of VVS susceptibility unexplored
-- Two distinct physiologic phenotypes (low-pressure vs normal-pressure) described but not yet used to guide personalised therapy
-- **AHA 2017 vs HRS 2015 pacemaker threshold**: AHA 2017 specifies ≥40yr + documented spontaneous pauses as Class IIb [SR]; HRS 2015 also highlights ISSUE-3 (documented asystole + negative tilt); both agree pacing not appropriate in typical reflex VVS without documented bradycardia [[sources/syncope-aha-acc-hrs-2017]] (rating: very high); [[sources/POTS-IST-VVS-HRS-2015]] (rating: high)
-- **Beta-blocker age cutoff**: AHA 2017 specifies ≥42 years (derived from age-stratified meta-analysis); HRS 2015 used >40 years as a reference; minor discrepancy in threshold [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- **Cardioneural ablation:** Promising but unproven — multiple ongoing RCTs; optimal patient selection, ablation technique, and long-term efficacy unknown. Preliminary meta-analyses suggest benefit but selection bias and lack of sham-controlled trials limit conclusions. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
-- **Syncope–falls overlap:** Up to 30% of unexplained falls in older adults may be attributable to carotid sinus syndrome or other syncope mechanisms — integration of cardiovascular assessment into falls services is inconsistent and evidence for optimal pathways is lacking. [[sources/Syncope-Kenny-NEJM-2026]] (rating: high)
+### BioSync CLS and ROMAN Methodologic Caveats
+- **BioSync CLS limitations:** Stopped early (median 11.2 mo vs planned 24 mo, risking effect-size inflation), lacked a standard DDD/rate-drop comparator (cannot isolate CLS-specific value), recorded no symptom-time electrograms, lacked a screening log (~8–18% of reflex syncope >40 yr estimated eligible), and showed baseline imbalances in antihypertensive withdrawal (13 control vs 4 active) and male sex (71% vs 58%) ([[sources/Cardiac-Pacing-Severe-EHJ-2021|BIOSync CLS]]). Residual 2-year syncope (22%) reflects early or dominant vasodepressor physiology.
+- **ROMAN limitations:** Single-center, single-operator, open-label design without sham control, active comparator (no CLS pacing arm), ILR confirmation, ECVS endpoint, or control Holter data; 2-year follow-up cannot exclude late parasympathetic reinnervation ([[sources/Cardioneuroablation-Reflex-Syncope-JACCEP-2023|ROMAN]]). Minor source discrepancies exist (17 male in abstract vs 28 female of 48 in Table 1; P=0.0004 vs P<0.0001).
 
-## Connections
-- Related to [[concepts/POTS]] — diagnoses not mutually exclusive; shared orthostatic physiology; many POTS patients experience presyncope/syncope
-- Related to [[concepts/Inappropriate-Sinus-Tachycardia]] — both are autonomic syndromes; IST and VVS can coexist
-- Related to [[concepts/Cardiac-Resynchronization-Therapy]] — pacing technology; rate-drop response pacing mode context
-- Related to [[concepts/Syncope]] — VVS is the most common etiology in the broader syncope classification
-- Related to [[concepts/Carotid-Sinus-Syndrome]] — both reflex syncope; different triggers and pacing thresholds
-- Related to [[concepts/Permanent-Pacing-Indications]] — Class IIb pacing indication in selected older patients with documented pauses
+## Knowledge Gaps
+- **Pathophysiologic paradox:** Muscle sympathetic nerve activity (MSNA) persists during VVS in 2 independent groups, challenging the classical model of abrupt sympathetic withdrawal ([[sources/POTS-IST-VVS-HRS-2015|HRS 2015]]). Whether VVS is one syndrome or multiple disorders, and whether low- vs normal-pressure phenotypes should guide therapy, remains unresolved.
+- **Tilt testing as a pacing selector (ISSUE-3 vs BioSync CLS):** ISSUE-3 suggested a positive tilt test predicts non-response to pacing (55% vs 5% recurrence), whereas BioSync CLS selected patients *using* tilt-induced asystole and achieved a 77% 2-year RRR. Optimal integration of tilt response, ILR pauses, and CLS versus standard DDD pacing remains unsettled ([[sources/Cardiac-Pacing-Severe-EHJ-2021|BIOSync CLS]]; [[sources/POTS-IST-VVS-HRS-2015|HRS 2015]]).
+- **Guideline discordance on beta-blockers and pacing:** ESC 2018 assigns beta-blockers III/A while ACC/AHA/HRS 2017 assigns IIb/B-NR for age ≥42 years (HRS 2015 references >40 years). ESC 2021 assigns tilt-induced asystolic pacing I/A while ACC/AHA/HRS 2017 (pre-BioSync CLS) remains IIb/B-R for spontaneous pauses.
+- **Pending sham-controlled CNA trials:** Large blinded sham-controlled and active-comparator trials are required before routine CNA adoption; ongoing RCTs include CardNMH3 (NCT04755101; sham-controlled right-sided RSGP), SAN.OK (NCT04149886; SND), and TELE-SPACER (NCT05774262; AVB) ([[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024|EHRA/HRS/APHRS/LAHRS 2024 CNA]]).
+- **Unproven pharmacotherapy and unexplained falls:** POST 2 narrowly missed significance for fludrocortisone, midodrine lacks a large conventional adult placebo-controlled RCT (POST 4 pending in prior guidance), genetic/molecular determinants are unexplored, and pathways integrating syncope evaluation into falls clinics remain inconsistent ([[sources/Syncope-Kenny-NEJM-2026|Kenny NEJM 2026]]).
 
-## Sources
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Syncope]]: master hub including ED risk stratification, diagnostic testing, and absorbed carotid sinus syndrome
+- [[concepts/Orthostatic-Hypotension]]: shared orthostatic physiology; frequently coexists in older patients
+- [[concepts/POTS]]: overlapping autonomic syndrome without classic orthostatic hypotension
+- [[concepts/Inappropriate-Sinus-Tachycardia]]: differential and potential post-CNA complication
+- [[concepts/Permanent-Pacing-Indications]]: Class I/A (ESC 2021) and IIb/B-R (AHA 2017) pacing thresholds for severe reflex syncope
+- [[concepts/Catheter-Ablation]]: technical context for emerging cardioneuroablation
+- [[concepts/Atrioventricular-Block]]: functional extrinsic AVB vs intrinsic conduction disease
+- [[concepts/Sinus-Node-Dysfunction]]: functional extrinsic SND vs intrinsic sinus node disease
+
+### Sources
 - [[sources/POTS-IST-VVS-HRS-2015]]
 - [[sources/syncope-aha-acc-hrs-2017]]
+- [[sources/2018-ESC-Guidelines-EHJ-2018]]
+- [[sources/Cardiac-Pacing-Cardiac-EHJ-2021]]
+- [[sources/Cardioneuroablation-Reflex-Syncope-Europace-2024]]
 - [[sources/Syncope-Kenny-NEJM-2026]]
 - [[sources/Syncope-ASPIRED-NEJM-2026]]
+- [[sources/Cardiac-Pacing-Severe-EHJ-2021]]
+- [[sources/Cardioneuroablation-Reflex-Syncope-JACCEP-2023]]

@@ -36,7 +36,7 @@ Andersen-Tawil syndrome (ATS) is a rare autosomal dominant multisystem channelop
 
 ## Connections
 - Related to [[entities/Long-QT-Syndrome]]
-- Related to [[concepts/Bidirectional-Ventricular-Tachycardia]]
+- Related to [[concepts/VT-Management]]
 - Related to [[entities/CPVT]]
 - Related to [[concepts/Sudden-Cardiac-Death]]
 - Related to [[entities/KCNJ2]] 

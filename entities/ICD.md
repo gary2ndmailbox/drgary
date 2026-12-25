@@ -112,7 +112,7 @@ Full detail: [[concepts/ICD-Programming]].
 ### Adjunct — Potassium Optimisation
 - **POTCAST** (n=1,200 ICD patients, baseline potassium ≤4.3 mmol/L) targeted high-normal potassium (4.5–5.0 mmol/L) with supplements, an MRA, dietary advice and diuretic reduction: the composite of sustained VT, appropriate therapy, arrhythmia or HF hospitalisation and death fell from 29.2% to **22.7% (HR 0.76, 0.61–0.95; NNT 12.3)**. ([[sources/potcast-nejm-2025]], rating: very high)
 - The mean rise was only about 0.3 mmol/L and fewer than half reached target, yet benefit was present in those who did not — the mechanism appears to be **avoidance of low-normal potassium** rather than attainment of a high-normal level.
-- Full trial and the surrounding potassium literature: [[concepts/Potassium-and-Ventricular-Arrhythmias]].
+- Full trial and the surrounding potassium literature: [[concepts/VT-Management]].
 
 ### Lead Technology and Durability
 - **OmniaSecure design:** a 4.7-F, lumenless, catheter-delivered, integrated bipolar, single-coil (6.1 cm) transvenous defibrillation lead with a DF4 connector and magnetic resonance imaging conditional status. It is built on the SelectSecure 3830 pacing lead; the stylet lumen is replaced by a fatigue-resistant flexible cable conductor, allowing a smaller diameter without downsizing the defibrillation components. ([[sources/leadr-final-circep-2026]], rating: high)
@@ -148,7 +148,7 @@ Full detail: [[concepts/ICD-Programming]].
 **Clinical context**
 - [[entities/Heart-Failure]] — primary prevention in HFrEF; GDMT duration sets eligibility
 - [[concepts/Sudden-Cardiac-Death]] — the outcome the device prevents
-- [[concepts/Potassium-and-Ventricular-Arrhythmias]] — POTCAST and the arrhythmia–potassium relationship
+- [[concepts/VT-Management]] — POTCAST and the arrhythmia–potassium relationship
 
 **Disease-specific indications**
 - [[concepts/HCM-Risk-SCD]] — the risk-factor model behind A(8) in HCM

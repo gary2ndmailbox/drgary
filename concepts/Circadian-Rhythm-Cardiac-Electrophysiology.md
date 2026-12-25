@@ -1,112 +1,141 @@
 ---
 dg-publish: true
 title: "Circadian Rhythm and Cardiac Electrophysiology"
-tags: [circadian-rhythm, sudden-cardiac-death, cardiac-electrophysiology, ion-channels, arrhythmia-mechanisms]
-last_updated: 2026-05-01
+tags:
+  - circadian-rhythm
+  - sudden-cardiac-death
+  - cardiac-electrophysiology
+  - ion-channels
+  - arrhythmia-mechanisms
+last_updated: 2026-12-26
+aliases:
+  - "Circadian Cardiac Electrophysiology"
+  - "Cardiac Circadian Clock"
+  - "Diurnal Variation in Cardiac Electrophysiology"
+summary: "Extrinsic autonomic signaling from the suprachiasmatic nucleus and intrinsic cardiomyocyte BMAL1/CLOCK molecular clocks generate 24-hour rhythms in cardiac ion channel expression, action potential properties, and myocardial substrate protection."
 ---
 
 # Circadian Rhythm and Cardiac Electrophysiology
 
-## Definition
-The 24-hour circadian system regulates cardiac electrophysiology through two parallel mechanisms: (1) extrinsic regulation via the suprachiasmatic nucleus (SCN) and autonomic nervous system, which drives day-night rhythms in heart rate, QT interval, and arrhythmogenic triggers; and (2) intrinsic regulation via the BMAL1/CLOCK molecular clock in cardiomyocytes, which directly controls transcription of key ion channel genes. Together, these create time-of-day variation in the "protective properties of the myocardial substrate" — the structural and electrophysiological properties that resist triggered arrhythmias and re-entry. ([[sources/circadian-scd-jmcc-2025]], rating: high)
+## Introduction
 
----
+The 24-hour circadian system regulates cardiac electrophysiology through two parallel pathways: extrinsic signaling via the suprachiasmatic nucleus (SCN) and autonomic nervous system (ANS), and intrinsic transcriptional control via the cardiomyocyte *BMAL1*/*CLOCK* molecular clock. Together, these pathways produce time-of-day variation in ion channel expression, heart rate, QT interval, and the protective properties of the myocardial substrate against triggered arrhythmias and reentry ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
 
-## Key Concepts
+## Guideline Recommendations Summary
 
-### Circadian vs. Day-Night Rhythms
-- True **circadian** rhythms are those that persist under constant conditions (darkness, D:D); they reflect intrinsic ~24-h oscillators. **Day-night rhythms** measured under normal conditions (L:D, with environmental cues, behavior, and meals) include both circadian and non-circadian (masked) contributions. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- Masking refers to direct physiological responses to environmental cues that can override intrinsic circadian timing — e.g., feeding acutely alters metabolic and cardiovascular parameters independent of clock phase. Genes rhythmic under L:D but not D:D (e.g., Kcna5, Kcnb1, Kcnk2) are likely driven by masking, not the clock. ([[sources/circadian-scd-jmcc-2025]], rating: high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Circadian SCA timing | • Historical morning peak in sudden cardiac arrest (SCA) is no longer consistently confirmed in contemporary cohorts (Oregon SUDS, SCD-HeFT)<br>• Overall daytime SCA incidence persists regardless of age, sex, or CAD status | • Historical studies implicated converging morning triggers and substrate vulnerability<br>• Contemporary attenuation is attributed to beta-blocker use, lifestyle shifts, and improved risk factor management | No formal COR/LOE |
+| Extrinsic vs. intrinsic clock control | • True circadian rhythms persist in constant darkness (D:D), whereas day-night rhythms under light-dark (L:D) cycles reflect both intrinsic clocks and masking<br>• Heart rate and QT rhythms are strongly modulated by ANS tone | • Denervated heart transplant recipients retain only 5 to 10 bpm HR amplitude versus 20 to 25 bpm after reinnervation<br>• Forced desynchrony (20-h day) confirms intrinsic 24-h HR rhythmicity in humans | No formal COR/LOE |
+| Chronotherapy and clinical dosing | • No randomized controlled trial has demonstrated SCD reduction by circadian timing of cardiac medications<br>• Current evidence remains mechanistic and epidemiological | • Beta-blockers empirically blunt morning sympathetic surges<br>• Prospective clinical translation requires human chronotherapy trials | No formal COR/LOE |
+| Molecular clock and ion channel risk | • Core clock genes (*BMAL1*, *CLOCK*, *PER2*, *CRY2*, *NR1D1*) drive rhythmic transcription of *KCNH2*, *SCN5A*, *HCN4*, *GJA1*, and desmosomal genes<br>• Protein half-life governs whether rhythmic mRNA yields rhythmic protein | • Wild-type Kv11.1 (half-life ~12 h) buffers mRNA swings<br>• *KCNH2* LQT2 mutations reducing half-life below 6 h lower baseline IKr and amplify daily APD swings | No formal COR/LOE |
+
+## Detailed Discussion
+
+### Circadian Versus Day-Night Rhythms and Masking
+
+True circadian rhythms persist under constant conditions (darkness, D:D) and reflect intrinsic approximately 24-hour oscillators. Day-night rhythms measured under normal light-dark (L:D) cycles include environmental cues, physical activity, and feeding, combining intrinsic circadian output with non-circadian masking effects ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
+
+Masking describes direct physiological responses to external cues that override intrinsic clock phase. For example, feeding acutely alters metabolic and cardiovascular parameters independent of clock phase; cardiac genes rhythmic under L:D but not D:D (*Kcna5*, *Kcnb1*, *Kcnk2*) are likely driven by masking rather than the core clock ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
 
 ### Trigger-Substrate Model for Circadian SCA Risk
-- Sudden cardiac arrest (SCA) risk depends on the interaction between **arrhythmogenic triggers** (sympathetic surges, catecholamines, elevated heart rate, afterload, platelet aggregation) and the **protective properties of the myocardial substrate** (conduction velocity, refractory periods, coupling efficiency, repolarization homogeneity).
-- The historical morning SCA peak corresponded to morning peaks in both triggers and substrate vulnerability. Contemporary data (Oregon SUDS, SCD-HeFT) no longer confirm a morning SCA peak — likely attributable to widespread beta-blocker use blunting morning sympathetic surges, lifestyle changes (shift work, irregular sleep), and improved CVD risk factor management. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Overall daytime SCA incidence persists** regardless of age, sex, and CAD status — reflecting the persistent daytime elevation of arrhythmogenic triggers even when the morning substrate peak has been attenuated. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- Disease can alter the day-night rhythm in substrate protection: (1) reduced amplitude, (2) reduced average level, or (3) adverse phase shift (substrate vulnerability coincides with peak trigger frequency). ([[sources/circadian-scd-jmcc-2025]], rating: high)
 
-### Extrinsic Regulation (SCN and ANS)
-- The SCN, entrained to light via the retinohypothalamic tract, orchestrates neurohumoral rhythms (autonomic tone, cortisol, catecholamines, melatonin) that drive day-night cardiovascular rhythms. SCN lesion disrupts day-night rhythms in activity, heart rate, and QT intervals in rodents. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **RR interval:** Primarily driven by ANS; heart transplant recipients with denervated hearts show very low amplitude (5–10 bpm) day-night HR rhythm vs. 20–25 bpm in reinnervated transplants. Residual amplitude reflects body temperature, catecholamines, and extracellular K⁺ rhythms, plus possible residual intrinsic clock function. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **QT/QTc interval:** Closely tracks heart rate day-night rhythm; also influenced by body temperature oscillations. A morning QTc spike was historically documented shortly after waking — its persistence in contemporary populations is uncertain and under investigation. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Cardiac clock entrainment depends on sympathetic stimulation:** Sympathetic denervation (e.g., transplanted heart) disrupts both extrinsic ANS regulation and intrinsic clock synchronization, explaining the marked reduction in day-night cardiovascular rhythms after transplant. ([[sources/circadian-scd-jmcc-2025]], rating: high)
+SCA risk arises from the interaction between daytime arrhythmogenic triggers (sympathetic surges, catecholamines, elevated heart rate, increased afterload, and platelet aggregation) and the protective properties of the myocardial substrate (conduction velocity, refractory periods, intercellular coupling efficiency, and repolarization homogeneity). Historically, morning peaks in both triggers and substrate vulnerability produced a morning SCA peak ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
 
-### Intrinsic Cardiac Circadian Clock
-- The molecular clock operates in virtually all cells including cardiomyocytes; it involves the BMAL1/CLOCK heterodimer (positive limb) → transcriptional activation of Per/Cry genes; PER/CRY proteins accumulate and feed back to inhibit BMAL1/CLOCK (negative limb). An auxiliary loop: BMAL1/CLOCK targets REV-ERBα (Nr1d1), which represses Bmal1 via RORE elements; ROR transcription factors compete with REV-ERBα to activate Bmal1. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Ex vivo isolated heart studies** (constant temperature, 1 hour post-perfusion to wash out ANS residual): time-of-day differences in APD, effective refractory period (ERP), Ca²⁺ transient duration, and adrenergic responsiveness persist — confirming intrinsic cardiac clock function. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- At the **start of the dark (active) cycle**: shorter APD and ERP, reduced adrenergic responsiveness, greater arrhythmia resistance — a time-of-day peak in myocardial substrate protection coinciding with peak activity. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Bmal1 cardiomyocyte-specific knockout** prolongs RR and QT intervals, decreases steady-state ion channel mRNA levels, reduces depolarizing (INa, If) and repolarizing (IKr) currents, alters pacemaking, and abolishes time-of-day differences in cardiac electrophysiology. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Aging reduces circadian amplitude:** Aged mice (18–20 months) lose the time-of-day peak in arrhythmia resistance seen in young mice; middle-aged women show attenuated HR day-night rhythms in some human studies. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Forced desynchrony in humans** (20-h day protocol): 24-h heart rate rhythms persist when disconnected from external cues — strong evidence for intrinsic circadian control of cardiac function in humans. ([[sources/circadian-scd-jmcc-2025]], rating: high)
+Contemporary studies (Oregon SUDS, SCD-HeFT) no longer confirm a distinct morning SCA peak, likely reflecting widespread beta-blocker use blunting morning sympathetic surges, modern lifestyle factors (shift work, irregular sleep), and improved cardiovascular risk factor management. However, overall daytime SCA incidence remains elevated regardless of age, sex, or coronary artery disease status, mirroring persistent daytime arrhythmogenic triggers. Disease states degrade day-night rhythms in substrate protection through three patterns: reduced amplitude, reduced average protection level, or an adverse phase shift aligning peak vulnerability with peak trigger frequency ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
 
-### Most Robust Rhythmically Expressed Genes (REGs) in the Heart
-Genes are ranked by consistency across four databases (CircaDB D:D/L:D; CircaAge young/aged/old; CircaMET DRF/NRF; GEO GSE262714 male/female Bmal1 KO vs. control):
+### Extrinsic Regulation by the SCN and Autonomic Nervous System
+
+The SCN, entrained to light via the retinohypothalamic tract, orchestrates neurohumoral rhythms (including autonomic tone, cortisol, catecholamines, and melatonin) that drive day-night cardiovascular variation. In rodents, SCN lesions abolish day-night rhythms in locomotor activity, heart rate, and QT intervals, and pharmacological blockade of cardiac autonomic receptors disrupts heart rate and QT rhythmicity ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
+
+| Parameter | Primary Driver | Physiological Observation | Clinical Nuance |
+|---|---|---|---|
+| RR interval | Autonomic nervous system (ANS) | • Reinnervated heart transplants show 20 to 25 bpm day-night HR amplitude<br>• Denervated transplants drop to 5 to 10 bpm | • Residual amplitude reflects body temperature, catecholamines, extracellular K⁺ rhythms, and possibly residual intrinsic clock function<br>• Sympathetic denervation impairs cardiac clock entrainment |
+| QT / QTc interval | Heart rate, ANS, and body temperature | • Closely tracks the day-night RR rhythm, peaking early morning and nadiring midafternoon<br>• Influenced by core body temperature oscillations | • A morning QTc spike shortly after waking was historically documented<br>• Persistence of this spike in contemporary populations remains uncertain |
+
+### Intrinsic Cardiomyocyte Molecular Clock
+
+Virtually all cells, including cardiomyocytes, harbor a transcription-translation feedback loop. In the positive limb, the BMAL1/CLOCK heterodimer activates transcription of *Per* and *Cry* genes; in the negative limb, accumulated PER/CRY proteins inhibit BMAL1/CLOCK. In the auxiliary loop, BMAL1/CLOCK drives REV-ERBα (*Nr1d1*), which represses *Bmal1* via RORE elements in competition with activating ROR transcription factors ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
+
+Ex vivo isolated heart studies performed at constant temperature after 1 hour of perfusion washout show persistent time-of-day differences in action potential duration (APD), effective refractory period (ERP), Ca²⁺ transient duration, and adrenergic responsiveness. At the start of the dark (active) cycle, cardiomyocytes display shorter APD and ERP, reduced adrenergic responsiveness, and greater arrhythmia resistance, creating a peak in myocardial substrate protection aligned with peak activity ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
+
+Cardiomyocyte-specific *Bmal1* knockout prolongs RR and QT intervals, reduces steady-state ion channel mRNA levels, diminishes depolarizing (INa, If) and repolarizing (IKr) currents, alters pacemaking, and abolishes time-of-day differences in cardiac electrophysiology. In humans, forced desynchrony protocols (20-hour day) confirm that 24-hour heart rate rhythms persist independent of external cues, supporting intrinsic circadian cardiac control. Aging attenuates this amplitude: aged mice (18–20 months) lose the time-of-day peak in arrhythmia resistance seen in young mice, and some human studies report attenuated day-night heart rate rhythms in middle-aged women ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
+
+### Robust Rhythmically Expressed Genes in the Heart
+
+Cross-database evaluation across CircaDB (D:D/L:D), CircaAge (young/aged/old), CircaMET (DRF/NRF), and GEO GSE262714 (male/female *Bmal1* knockout vs. control) identifies the most consistent cardiac rhythmically expressed genes (REGs) ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]):
 
 | Gene | Protein | Function | Key REG Evidence |
 |---|---|---|---|
-| **Kcnh2** | Kv11.1/IKr | Ventricular repolarization | D:D p=2.4e-7; all CircaAge (weakens in Old); both sexes GEO; both feeding schedules |
-| **Gja1** | Cx43 | Gap junction/conduction | D:D p=3.2e-5; all CircaAge ages; both sexes GEO; BMAL1-dependent (abolished in KO) |
-| **Scn5a** | Nav1.5 | AP upstroke | D:D p=5.0e-3 only; female WT GEO p=1.6e-4; male not rhythmic |
-| **Hcn4** | HCN4/If | Pacemaker | D:D p=9.2e-3 |
-| **Pkp2** | Plakophilin-2 | Desmosomal adhesion | D:D p=3.0e-3; L:D; DRF; NRF; both sexes GEO; BMAL1-dependent |
-| **Dsc2** | Desmocollin-2 | Desmosomal adhesion | D:D p=4.4e-4; young CircaAge; NRF; female WT GEO |
-| **Dsg2** | Desmoglein-2 | Desmosomal adhesion | Young and old CircaAge; NRF; female WT GEO |
-| **Arntl1** (Bmal1) | BMAL1 | Core clock | All databases, all conditions |
-| **Clock** | CLOCK | Core clock | All databases, all conditions |
-| **Per2** | PER2 | Negative limb | All databases, all conditions |
-| **Cry2** | CRY2 | Negative limb | All databases, all conditions |
-| **Nr1d1** | REV-ERBα | Auxiliary loop | All databases, all conditions |
+| *Kcnh2* | Kv11.1 / IKr | Ventricular repolarization | • D:D p=2.4e-7; all CircaAge groups (weakens in Old)<br>• Both sexes GEO; both feeding schedules |
+| *Gja1* | Cx43 | Gap junction / conduction | • D:D p=3.2e-5; all CircaAge ages<br>• Both sexes GEO; BMAL1-dependent (abolished in KO) |
+| *Scn5a* | Nav1.5 | AP upstroke | • D:D p=5.0e-3 only<br>• Female WT GEO p=1.6e-4; male not rhythmic |
+| *Hcn4* | HCN4 / If | Pacemaker | D:D p=9.2e-3 |
+| *Pkp2* | Plakophilin-2 | Desmosomal adhesion | • D:D p=3.0e-3; L:D; DRF; NRF<br>• Both sexes GEO; BMAL1-dependent |
+| *Dsc2* | Desmocollin-2 | Desmosomal adhesion | • D:D p=4.4e-4; young CircaAge<br>• NRF; female WT GEO |
+| *Dsg2* | Desmoglein-2 | Desmosomal adhesion | • Young and old CircaAge<br>• NRF; female WT GEO |
+| *Arntl1* (*Bmal1*) | BMAL1 | Core clock | All databases, all conditions |
+| *Clock* | CLOCK | Core clock | All databases, all conditions |
+| *Per2* | PER2 | Negative limb | All databases, all conditions |
+| *Cry2* | CRY2 | Negative limb | All databases, all conditions |
+| *Nr1d1* | REV-ERBα | Auxiliary loop | All databases, all conditions |
 
-([[sources/circadian-scd-jmcc-2025]], rating: high)
+*Kcnh2* rhythmicity declines with advanced age (young p=1.5e-3, aged p=1.0e-4, old p=0.056 [not significant]). Sex differences are prominent: *Kcnh2* is rhythmic in both sexes but stronger in females (p=1.4e-8 vs. p=1.81e-3); *Kcna4* and *Kcnk2* are rhythmic in females only, whereas *Kcnj3* is rhythmic in males only, and several sex differences are BMAL1-independent. Notably, the core desmosomal genes mutated in ARVC (*Pkp2* [[entities/PKP2|PKP2]], *Dsg2* [[entities/DSG2|DSG2]], and *Dsc2* [[entities/DSC2|DSC2]]) rank among the most robust cardiac REGs, suggesting an unexplored mechanism for time-of-day arrhythmia risk in [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
 
-- **Kcnh2 age dependence:** Rhythmicity declines with advanced age (Young p=1.5e-3, Aged p=1.0e-4, Old p=0.056 [not significant]). ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Sex differences in rhythmicity:** Kcnh2 rhythmic in both sexes but stronger in females (p=1.4e-8 vs. p=1.81e-3); Kcna4 and Kcnk2 rhythmic in females only; Kcnj3 rhythmic in males only; some sex differences are BMAL1-independent. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **ARVC-linked structural genes as cardiac REGs:** Pkp2, Dsg2, Dsc2 (core desmosomal proteins mutated in ARVC) are among the most robust circadian REGs in the heart across multiple databases. Circadian variation in desmosomal protein levels may represent an unexplored mechanism of time-of-day arrhythmia risk in ARVC. See [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]. ([[sources/circadian-scd-jmcc-2025]], rating: high)
+### Direct and Indirect Clock Regulation of Ion Channels
 
-### Direct Clock Regulation of Ion Channel Transcription
-- **BMAL1/CLOCK directly transactivate Kcnh2, Scn5a, and Hcn4** via E-box elements in their promoters (confirmed by luciferase reporter assays for Kcnh2 and Scn5a). ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- Bmal1 KO in cardiomyocytes reduces Kv11.1 current (IKr), Nav1.5 current (INa), and HCN4 current (If) — linking transcriptional rhythmicity to functional ionic rhythm. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-
-### Indirect Clock Regulation (Transcriptional Intermediaries)
-- **KLF15 pathway:** BMAL1/CLOCK → circadian expression of KLF15 (Krüppel-like factor 15) → KLF15 protein drives Kcnip2 expression → KChIP2 modulates Kv4.2 (Ito) → influences cardiac repolarization. First demonstrated by Jeyaraj et al. (2012). ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **E4BP4:** Additional clock-controlled repressor transcription factor that provides a second regulatory layer for Kcnip2 — demonstrating multi-pathway indirect clock-to-channel regulation. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Tbx5 and Gata4** exhibit circadian expression patterns in the heart; as critical cardiac transcription factors, their rhythmic regulation has broad potential effects on myocardial substrate properties. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **miRNA:** Bmal1 KO → ~70% upregulation of differentially expressed miRNAs; REV-ERBα/β double KO increases cardiomyocyte miRNAs; clock-driven miRNAs regulate Gja1 (Cx43) and Kcnj2 (Kir2.1) post-transcriptionally. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Steroid hormones:** Sex hormones (oestrogen, testosterone) regulate K⁺ channel expression (IKr, IKs) through genomic and non-genomic pathways; glucocorticoids modulate ion channels via GR; steroid hormone receptors may be circadianly regulated, adding a temporal layer to hormone-mediated channel regulation. ([[sources/circadian-scd-jmcc-2025]], rating: high)
+| Regulatory Layer | Key Pathway / Mediator | Downstream Target / Current | Functional Consequence |
+|---|---|---|---|
+| Direct transcriptional | BMAL1/CLOCK via promoter E-box elements | • *Kcnh2* (luciferase confirmed)<br>• *Scn5a* (luciferase confirmed)<br>• *Hcn4* | • *Bmal1* KO reduces IKr, INa, and If currents<br>• Links clock phase directly to ionic rhythm |
+| Indirect transcriptional (KLF15) | BMAL1/CLOCK to KLF15 (Jeyaraj et al., 2012) | *Kcnip2* (KChIP2) modulating Kv4.2 (Ito) | Generates circadian variation in early cardiac repolarization |
+| Indirect transcriptional (other TFs) | • E4BP4 repressor<br>• Tbx5 and Gata4 | • *Kcnip2* (second regulatory layer)<br>• Broad cardiac substrate genes | Adds multi-layer temporal control over ion channel networks |
+| Post-transcriptional (miRNA) | • *Bmal1* KO (~70% differentially expressed miRNAs upregulated)<br>• REV-ERBα/β double KO raises cardiomyocyte miRNAs | • *Gja1* (Cx43)<br>• *Kcnj2* (Kir2.1) | Fine-tunes gap junction and inward rectifier protein abundance |
+| Steroid hormones | • Estrogen and testosterone<br>• Glucocorticoids via GR | • K⁺ channels (IKr, IKs)<br>• Genomic and non-genomic pathways | Circadianly regulated steroid receptors layer temporal modulation onto sex- and stress-hormone effects |
 
 ### mRNA-to-Protein Translation: The Half-Life Problem
-- Rhythmic mRNA does not reliably produce rhythmic protein; protein amplitude is generally much smaller than mRNA amplitude due to protein stability. Only proteins with short half-lives (t½ ≤6 h) show meaningful protein oscillation; proteins with longer half-lives buffer mRNA oscillations. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Kv11.1 (KCNH2):** Wild-type t½ ≈ 12 h → blunted protein rhythm under normal conditions despite robust Kcnh2 mRNA oscillation. Decreased mRNA oscillation amplitude (e.g., in aging or disease) → reduced steady-state protein → less IKr → longer APD. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **LQT2 mechanism:** KCNH2 mutations shortening Kv11.1 t½ to <6 h produce two simultaneous effects: (1) lower median steady-state Kv11.1 protein → less IKr → longer APD baseline; and (2) larger protein amplitude oscillation → larger time-of-day APD swing → arrhythmias at predictable times of day. This may explain why some LQT2 patients have time-of-day clustering of arrhythmic events. See [[entities/Long-QT-Syndrome]]. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- The rhythmic proteome in cardiac tissue is primarily regulated at translational and posttranslational levels — meaning only a subset of transcriptional REGs will produce functionally rhythmic proteins. ([[sources/circadian-scd-jmcc-2025]], rating: high)
 
----
+Rhythmic mRNA does not reliably produce rhythmic protein, because protein stability buffers transcriptional oscillations and attenuates protein amplitude. Meaningful circadian protein oscillation generally requires a short protein half-life (t½ ≤6 h); the rhythmic cardiac proteome is regulated primarily at translational and posttranslational levels ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
 
-## Contradictions / Open Questions
-- **Loss of morning SCA peak — mechanism uncertain:** Multiple mechanisms are proposed (beta-blockers, lifestyle changes, improved risk factor management) but the causal attribution is poorly established. Contemporary SCA registries show diverse circadian patterns without a consistent morning peak in many populations; whether this reflects a true population-level shift or sampling and ascertainment differences is unresolved. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Intrinsic cardiac clock vs. extrinsic ANS in transplanted hearts:** The residual amplitude in denervated transplanted hearts reflects body temperature, catecholamines, extracellular K⁺ cycling, AND the status of the intrinsic cardiac clock. Cardiac clock entrainment depends on sympathetic stimulation; transplanted hearts may have disrupted intrinsic clock function. The relative contribution of these mechanisms to residual rhythmicity is not established. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **mRNA oscillation amplitude → functional protein oscillation → physiological consequence:** This causal chain is largely assumed rather than directly demonstrated for most cardiac ion channels. Direct proteomic measurement of circadian protein oscillations for cardiac ion channels in humans is essentially absent. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **Aging reduces circadian amplitude — mechanism and clinical implication:** Aged mice lose the time-of-day arrhythmia protection peak; Kcnh2 loses rhythmicity in old mice. Whether this translates to higher time-of-day-independent arrhythmia risk in elderly humans remains unproven. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **No clinical translation yet:** All insights remain mechanistic or epidemiological. No RCT has demonstrated SCD reduction by optimizing drug timing (chronotherapy) based on circadian principles in cardiac patients. The review explicitly notes this as a future direction. ([[sources/circadian-scd-jmcc-2025]], rating: high)
+Wild-type Kv11.1 (encoded by *KCNH2*) has a half-life of approximately 12 h, yielding only a blunted protein rhythm despite robust *Kcnh2* mRNA oscillation. When mRNA oscillation amplitude falls (as in aging or disease), steady-state protein drops, reducing IKr and prolonging APD. Conversely, [[entities/Long-QT-Syndrome|LQT2]] mutations that shorten Kv11.1 half-life below 6 h produce two simultaneous effects: lower median steady-state Kv11.1 protein (reducing IKr and prolonging baseline APD) and larger protein oscillation amplitude (creating wider time-of-day APD swings and predictable arrhythmia clustering) ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
 
----
+## Other Subtopics & Evidences
 
-## Bioinformatic Resources
-- **CircaDB** (http://circadb.org): Multiple tissues and organisms; D:D and L:D datasets; 2–4h resolution; interactive threshold filtering
-- **CircaAge** (https://circaage.shinyapps.io/circaage/): D:D male mouse; Young/Aged/Old comparison; age-related shifts in circadian amplitude and phase
-- **CircaMET** (http://www.circametdb.org.cn): L:D female mouse heart; DRF vs. NRF metabolic-circadian interaction
-- **GEO GSE262714**: D:D sex-specific (male/female) data in cardiomyocyte-specific Bmal1 KO vs. control
+### Chronotherapy Implications and Bioinformatic Databases
 
----
+Although no randomized trial yet guides circadian drug dosing in arrhythmology, empirical beta-blocker therapy blunts morning sympathetic triggers and may contribute to the attenuation of the historical morning SCA peak. Identifying disease-specific or mutation-specific vulnerability windows (such as short half-life *KCNH2* variants in LQT2) remains a theoretical framework for future chronotherapy studies ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
 
-## Connections
-- Related to [[concepts/Sudden-Cardiac-Death]] — circadian distribution of SCA/SCD and trigger-substrate framework
-- Related to [[concepts/Cardiac-Action-Potential]] — circadian modulation of APD, IKr, INa, If
-- Related to [[entities/Long-QT-Syndrome]] — LQT2/KCNH2 protein half-life and time-of-day APD amplification
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — Pkp2/Dsg2/Dsc2 as robust circadian REGs in the heart
-- Related to [[entities/Atrial-Fibrillation]] — Gja1/Cx43 as BMAL1-dependent circadian REG relevant to AF substrate
-- Related to [[concepts/Electrical-Remodeling]] — clock-driven transcriptional remodeling of ion channel expression
-- Related to [[concepts/OSA-Arrhythmogenic-Substrate]] — circadian clock disruption by OSA; shared pathway with SCA risk
-- Related to [[sources/circadian-scd-jmcc-2025]]
+Four publicly available databases underpin the cross-study REG synthesis ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]):
 
-## Sources
-- [[sources/circadian-scd-jmcc-2025]]
+| Database | Species / Condition | Key Design Features | Primary Use |
+|---|---|---|---|
+| CircaDB (http://circadb.org) | Multiple tissues and organisms; D:D and L:D | • 2 to 4 h sampling resolution<br>• Interactive threshold filtering | Free-running vs. masked rhythm comparison |
+| CircaAge (https://circaage.shinyapps.io/circaage/) | D:D male mouse heart | Young, Aged, and Old cohorts | Age-related shifts in circadian amplitude and phase |
+| CircaMET (http://www.circametdb.org.cn) | L:D female mouse heart | Day-restricted (DRF) vs. night-restricted feeding (NRF) | Metabolic-circadian interaction profiling |
+| GEO GSE262714 | D:D male and female mouse heart | Cardiomyocyte-specific *Bmal1* KO vs. control | Sex-specific and BMAL1-dependent REG testing |
+
+## Knowledge Gaps
+
+- **Loss of morning SCA peak:** Whether attenuation reflects beta-blocker therapy, modern lifestyle changes, improved risk factor control, or registry sampling and ascertainment differences remains unresolved ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
+- **Intrinsic clock versus extrinsic ANS after transplant:** In denervated transplanted hearts, the relative contributions of body temperature, catecholamines, extracellular K⁺ cycling, and residual versus disrupted intrinsic clock function are unestablished ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
+- **mRNA-to-protein-to-phenotype gap:** Direct circadian proteomic measurements of cardiac ion channels in humans are essentially absent, so the causal chain from mRNA oscillation to functional arrhythmia susceptibility remains largely assumed ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
+- **Aging and clinical arrhythmia risk:** Aged mice lose the time-of-day arrhythmia protection peak and *Kcnh2* rhythmicity, but whether this drives higher time-of-day-independent risk in elderly humans is unproven ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
+- **Clinical translation and species limits:** Mechanistic data derive predominantly from rodents, and no randomized controlled trial has demonstrated SCD reduction via circadian-guided chronotherapy ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[concepts/Sudden-Cardiac-Death]]
+- [[concepts/Cardiac-Action-Potential]]
+- [[entities/Long-QT-Syndrome]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy]]
+- [[entities/Atrial-Fibrillation]]
+- [[concepts/Electrical-Remodeling]]
+- [[concepts/OSA-Arrhythmogenic-Substrate]]
+- [[entities/PKP2]]
+- [[entities/DSG2]]
+- [[entities/DSC2]]
+
+### Sources
+
+- [[sources/circadian-scd-jmcc-2025]] — Delisle BP, Prabhat A, Burgess DE, et al. *J Mol Cell Cardiol*. 2025;200:93–112.

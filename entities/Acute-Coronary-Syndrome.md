@@ -110,7 +110,7 @@ Post-discharge recommendations reconverge around atherosclerotic plaque stabiliz
 | [[concepts/CT-Coronary-Angiography-in-Acute-Chest-Pain]] | AHA 2021 / ACC 2022 ED CCTA pathways vs TARGET-CTCA |
 | [[concepts/ST-T-Changes]] · [[concepts/Hyperacute-T-waves]] · [[concepts/Sgarbossa-Criteria]] | STEMI equivalents, HATW score, and LBBB/paced occlusion criteria |
 
-- **Chronic phase & prevention:** [[entities/Chronic-Coronary-Disease]] · [[concepts/Dyslipidemia-Management]] · [[concepts/Colchicine-in-Cardiovascular-Disease]] · [[concepts/Cardiac-Rehabilitation]] · [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] · [[concepts/GLP-1-Receptor-Agonists]] · [[entities/Finerenone]] · [[entities/HFrEF]] · [[entities/HFpEF]] · [[concepts/Potassium-and-Ventricular-Arrhythmias]]
+- **Chronic phase & prevention:** [[entities/Chronic-Coronary-Disease]] · [[concepts/Dyslipidemia-Management]] · [[concepts/Colchicine-in-Cardiovascular-Disease]] · [[concepts/Cardiac-Rehabilitation]] · [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] · [[concepts/GLP-1-Receptor-Agonists]] · [[entities/Finerenone]] · [[entities/HFrEF]] · [[entities/HFpEF]] · [[concepts/VT-Management]]
 - **ECG, imaging & special contexts:** [[concepts/Wellens-Syndrome]] · [[entities/PMCardio-Queen-of-Hearts]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Myocardial-Viability]] · [[entities/Heart-Failure]] · [[entities/Atrial-Fibrillation]] · [[entities/Frailty-in-Cardiovascular-Disease]] · [[entities/Takotsubo]] · [[concepts/Pericarditis]] · [[concepts/Cardiopulmonary-Resuscitation]] · [[concepts/Perioperative-Cardiovascular-Assessment]]
 
 ### Sources

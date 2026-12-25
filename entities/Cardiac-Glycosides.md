@@ -2,66 +2,88 @@
 dg-publish: true
 title: "Cardiac Glycosides"
 tags: [cardiac-glycosides, digoxin, digitoxin, heart-failure, HFrEF, antiarrhythmic-drugs, drug-toxicity]
-last_updated: 2026-12-09
+last_updated: 2026-12-26
 aliases: ["Digoxin", "Digitoxin", "Digitalis", "Cardiac Glycosides in HFrEF"]
 summary: "Na+/K+-ATPase inhibitors (digoxin, digitoxin) providing positive inotropy and vagotonic AV nodal slowing; reduce HFrEF hospitalization (HR 0.79; DIGIT-HF composite HR 0.82) without mortality reduction."
 ---
 
 # Cardiac Glycosides
 
-## Details
+## Introduction
 
-Cardiac glycosides (*Digitalis purpurea* / *Digitalis lanata* derivatives) inhibit cardiomyocyte Na⁺/K⁺-ATPase, increasing intracellular Ca²⁺ (positive inotropy) and enhancing vagal tone (heart-rate slowing). **Digoxin** and **digitoxin** share identical pharmacodynamics but differ substantially in clearance and therapeutic monitoring. They remain the only positive inotropes with RCT evidence for reducing heart failure hospitalization without increasing mortality, positioned as fourth-line adjuncts for symptomatic HFrEF and rate-control options in AF. ([[sources/cardiac-glycosides-hfrEF-fcvm-2026]], rating: medium; [[sources/digitoxin-hfref-digithf-nejm-2025]], rating: high)
+Cardiac glycosides (*Digitalis purpurea* and *Digitalis lanata* derivatives) inhibit cardiomyocyte Na⁺/K⁺-ATPase, raising intracellular Ca²⁺ for positive inotropy and enhancing vagal tone to slow AV nodal conduction ([[sources/cardiac-glycosides-hfrEF-fcvm-2026|FCVM 2026 Cardiac Glycosides]]). Digoxin and digitoxin share identical pharmacodynamics but differ in clearance and therapeutic monitoring. They remain fourth-line adjuncts for symptomatic HFrEF and rate-control options in atrial fibrillation (AF), reducing heart failure hospitalization without lowering mortality ([[sources/digitoxin-hfref-digithf-nejm-2025|DIGIT-HF]]).
 
-## Key Facts
+## Guideline Recommendations Summary
 
-### Mechanism of Action
-- Inhibits Na⁺/K⁺-ATPase → intracellular Na⁺ rises → reduced Ca²⁺ extrusion via Na⁺/Ca²⁺ exchanger → higher sarcoplasmic Ca²⁺ → **positive inotropy**; indirect vagotonic sympathetic suppression slows AV nodal conduction for AF rate control. ([[sources/cardiac-glycosides-hfrEF-fcvm-2026]], rating: medium)
-- Shortens action potential duration and QT interval; at toxic levels, Ca²⁺ overload triggers delayed afterdepolarizations and arrhythmias. ([[sources/drug-arrhythmia-aha-2020]], rating: very high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| **Symptomatic HFrEF** | • Fourth-line adjunct despite or intolerant of GDMT<br>• Reduces HF hospitalization; neutral on all-cause mortality | • [[sources/HF-AHA-2022\|AHA/ACC/HFSA 2022]]: COR IIb, Level B-R<br>• ESC 2021: IIb/C in sinus rhythm<br>• Digitoxin lacks preferential upgrade over digoxin yet | **COR IIb** (B-R AHA; C ESC) |
+| **AF rate control** | • Useful adjunct when beta-blockers or CCBs are poorly tolerated or cause hypotension<br>• Effective at rest via vagotonic AV nodal slowing | • RATE-AF supports digoxin vs bisoprolol in elderly AF + HFpEF<br>• Fewer dizziness, lethargy, and hypotension events with digoxin | Guideline-supported option ([[sources/HF-AHA-2022\|AHA/ACC/HFSA 2022]]) |
+| **Pre-excited AF (WPW)** | • Strictly contraindicated<br>• Shortens accessory pathway refractoriness, risking VF/SCD | Consistent contraindication ([[sources/svt-aha-2015\|AHA 2015 SVT]]) | **Class III: Harm** |
+| **Obstructive HCM** | • Positive inotropy may worsen LVOTO<br>• Discontinuation is reasonable | Consistent caution ([[sources/HCM-AHA-2024\|AHA 2024 HCM]]) | **Class IIb** (discontinue) |
+| **Interactions & toxicity** | • Correct hypokalemia and hypomagnesemia pre-initiation<br>• Reduce digoxin dose with P-gp inhibitors and perform TDM | • Treat life-threatening toxicity with digoxin immune Fab<br>• Toxicity risk rises >2 ng/mL or in CKD | Safety mandate ([[sources/drug-arrhythmia-aha-2020\|AHA 2020 Drug Arrhythmia]]) |
 
-### Pharmacokinetics: Digoxin vs Digitoxin
+## Detailed Discussion
+
+### Mechanism of Action and Pharmacokinetics
+
+Inhibition of Na⁺/K⁺-ATPase raises intracellular Na⁺, reduces Ca²⁺ extrusion via the Na⁺/Ca²⁺ exchanger, and increases sarcoplasmic Ca²⁺ to produce positive inotropy, while indirect vagotonic sympathetic suppression slows AV nodal conduction for AF rate control ([[sources/cardiac-glycosides-hfrEF-fcvm-2026|FCVM 2026 Cardiac Glycosides]], rating: medium). Cardiac glycosides shorten action potential duration and the QT interval; at toxic concentrations, intracellular Ca²⁺ overload triggers delayed afterdepolarizations and malignant arrhythmias ([[sources/drug-arrhythmia-aha-2020|AHA 2020 Drug Arrhythmia]], rating: very high).
 
 | Property | Digoxin | Digitoxin |
 |---|---|---|
-| **Lipophilicity / protein binding** | Hydrophilic; low protein binding | Lipophilic; ~97% protein-bound, higher oral absorption |
-| **Primary clearance** | **Renal (~85%)** — adjust in CKD | **Hepatic / enterohepatic** — usable in severe CKD |
-| **Target serum range (TDM)** | **0.5–0.9 ng/mL** (toxic >2 ng/mL) | **8–18 ng/mL** (DIGIT-HF protocol; 0.07 mg daily start) |
-| **Key modern RCT** | DIG (1997, n=6,800); DECISION (ongoing) | DIGIT-HF (2025, n=1,212) |
+| **Lipophilicity / protein binding** | Hydrophilic; low protein binding | Lipophilic; ~97% protein-bound; higher oral absorption |
+| **Primary clearance** | Renal (~85%); adjust in CKD | Hepatic / enterohepatic; usable in severe CKD |
+| **Target serum range (TDM)** | • 0.5–0.9 ng/mL therapeutic target<br>• Toxic >2 ng/mL | • 8–18 ng/mL (DIGIT-HF protocol)<br>• 0.07 mg daily start |
+| **Key modern RCT** | • DIG (1997, n=6,800)<br>• DECISION (ongoing) | DIGIT-HF (2025, n=1,212) |
 
-([[sources/cardiac-glycosides-hfrEF-fcvm-2026]], rating: medium; [[sources/digitoxin-hfref-digithf-nejm-2025]], rating: high)
+*(Table: [[sources/cardiac-glycosides-hfrEF-fcvm-2026|FCVM 2026 Cardiac Glycosides]], rating: medium; [[sources/digitoxin-hfref-digithf-nejm-2025|DIGIT-HF]], rating: high.)*
 
 ### Clinical Evidence in HFrEF
-- **Mortality (neutral):** Across 6 RCTs (n=8,488), cardiac glycosides vs placebo show no all-cause mortality reduction (**HR 0.98**, 95% CI 0.92–1.04), driven largely by DIG (1997, n=6,800). ([[sources/cardiac-glycosides-hfrEF-fcvm-2026]], rating: medium)
-- **HF hospitalization (benefit):** Pooled across 5 RCTs, **HR 0.79 (95% CI 0.67–0.94)**; benefit is DIG-sensitive (excluding DIG yields HR 0.71, 95% CI 0.44–1.15) and concentrated at lower digoxin levels (0.5–0.9 ng/mL). Background HF mortality has declined substantially since 1997 (Swedish registry: 33.4 → 23.8 per 100,000 by 2022), narrowing absolute benefit. ([[sources/cardiac-glycosides-hfrEF-fcvm-2026]], rating: medium)
-- **DIGIT-HF (NEJM 2025, n=1,212):** First glycoside RCT on contemporary GDMT (ARNI 39.5%, SGLT2i 19.3%); digitoxin vs placebo reduced the primary composite of all-cause death or first HF hospitalization (**HR 0.82**, 95% CI 0.69–0.98; P=0.03; **NNT 22**). Individual death and hospitalization components were underpowered (NS); mortality noninferiority was confirmed. Serious adverse events were 4.7% vs 2.8%. ([[sources/digitoxin-hfref-digithf-nejm-2025]], rating: high)
-- **Guidelines:** AHA/ACC/HFSA 2022 **COR IIb, Level B-R** (ESC 2021 **IIb/C** in sinus rhythm) for symptomatic HFrEF despite or intolerant of GDMT to reduce HF hospitalization. Digitoxin has not yet received a preferential guideline upgrade over digoxin; the ongoing DECISION trial tests low-dose digoxin on modern GDMT. ([[sources/HF-AHA-2022]], rating: very high; [[sources/cardiac-glycosides-hfrEF-fcvm-2026]], rating: medium)
 
-### Clinical Indication 2: AF Rate Control
-- **RATE-AF (elderly AF + HFpEF):** Digoxin vs bisoprolol showed similar 6-month primary quality of life, with several 12-month secondary QOL and functional endpoints favoring digoxin and fewer adverse events (dizziness, lethargy, hypotension) than bisoprolol. Useful when beta-blockers or CCBs are poorly tolerated or contraindicated by hypotension. ([[sources/HF-AHA-2022]], rating: very high)
+- **Mortality (neutral):** Across 6 RCTs (n=8,488), cardiac glycosides versus placebo showed no reduction in all-cause mortality (HR 0.98, 95% CI 0.92–1.04), driven predominantly by DIG (1997, n=6,800; [[sources/cardiac-glycosides-hfrEF-fcvm-2026|FCVM 2026 Cardiac Glycosides]]).
+- **HF hospitalization (benefit):** Pooled across 5 RCTs, HF hospitalization fell (HR 0.79, 95% CI 0.67–0.94), concentrated at lower digoxin levels (0.5–0.9 ng/mL); excluding DIG yields HR 0.71 (95% CI 0.44–1.15). Declining background HF mortality since 1997 (Swedish registry: 33.4 → 23.8 per 100,000 by 2022) narrows absolute benefit.
+- **DIGIT-HF (contemporary GDMT RCT):** Among 1,212 patients on modern background therapy (ARNI 39.5%, SGLT2i 19.3%), digitoxin reduced the primary composite of all-cause death or first HF hospitalization versus placebo (HR 0.82, 95% CI 0.69–0.98; P=0.03; NNT 22), confirming mortality noninferiority ([[sources/digitoxin-hfref-digithf-nejm-2025|DIGIT-HF]], rating: high). Individual death and hospitalization components were underpowered (NS); serious adverse events occurred in 4.7% vs 2.8%.
+- **Guideline positioning:** AHA/ACC/HFSA 2022 assigns COR IIb, Level B-R (ESC 2021 IIb/C in sinus rhythm) for symptomatic HFrEF despite or intolerant of GDMT to reduce HF hospitalization ([[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]], rating: very high). Ongoing DECISION evaluates low-dose digoxin on contemporary GDMT.
+
+### AF Rate Control
+
+In **RATE-AF** (elderly AF with HFpEF), digoxin versus bisoprolol produced similar 6-month primary quality of life, with several 12-month secondary quality-of-life and functional endpoints favoring digoxin and fewer adverse events (dizziness, lethargy, hypotension) than bisoprolol ([[sources/HF-AHA-2022|AHA/ACC/HFSA 2022]]). This supports digoxin when beta-blockers or calcium-channel blockers are poorly tolerated or limited by hypotension.
 
 ### Contraindications, Interactions, and Toxicity
-- **Pre-excited AF (WPW) — Class III: Harm:** Shortens accessory pathway refractoriness, risking rapid ventricular response and VF/SCD. ([[sources/svt-aha-2015]], rating: high)
-- **HCM with LVOTO:** Positive inotropy may worsen obstruction; discontinuation is reasonable (Class IIb). ([[sources/HCM-AHA-2024]], rating: high)
-- **Electrolytes & P-gp interactions:** Correct hypokalemia and hypomagnesemia before starting. **Amiodarone**, **dronedarone** (1.7–2.5× digoxin rise), **verapamil**, and **quinidine** increase digoxin concentrations and require empiric dose reduction plus TDM. ([[sources/drug-arrhythmia-aha-2020]], rating: very high; [[sources/dronedarone-circ-2009]], rating: medium)
-- **Toxicity:** Classic rhythms include paroxysmal atrial tachycardia with AV block, bidirectional/fascicular VT, sinus bradycardia, and high-grade AV block (risk ↑ when >2 ng/mL or in CKD). Treat life-threatening toxicity with **digoxin immune Fab**. ([[sources/drug-arrhythmia-aha-2020]], rating: very high)
 
-## Contradictions / Open Questions
+- **Pre-excited AF (WPW) — Class III: Harm:** Shortening accessory pathway refractoriness risks rapid ventricular response, VF, and sudden cardiac death ([[sources/svt-aha-2015|AHA 2015 SVT]], rating: high).
+- **HCM with LVOTO:** Positive inotropy can worsen outflow obstruction; discontinuation is reasonable (Class IIb; [[sources/HCM-AHA-2024|AHA 2024 HCM]], rating: high).
+- **Electrolytes and P-gp interactions:** Correct hypokalemia and hypomagnesemia before initiation. Amiodarone, dronedarone (1.7–2.5× digoxin rise), verapamil, and quinidine increase digoxin concentrations and require empiric dose reduction plus TDM ([[sources/drug-arrhythmia-aha-2020|AHA 2020 Drug Arrhythmia]]; [[sources/dronedarone-circ-2009|Circ 2009 Dronedarone]], rating: medium).
+- **Toxicity rhythms and antidote:** Classic manifestations include paroxysmal atrial tachycardia with AV block, bidirectional or fascicular ventricular tachycardia (see [[concepts/VT-Management]]), sinus bradycardia, and high-grade AV block (risk increases above 2 ng/mL or in CKD). Treat life-threatening toxicity with digoxin immune Fab ([[sources/drug-arrhythmia-aha-2020|AHA 2020 Drug Arrhythmia]]).
 
-- **Digitoxin vs digoxin superiority unproven:** Network meta-analysis (indirect via placebo) shows no statistically significant difference (mortality HR 0.93; HFH HR 1.35) and is confounded by the ~30-year GDMT gap between DIG (1997) and DIGIT-HF (2025); no head-to-head RCT exists. ([[sources/cardiac-glycosides-hfrEF-fcvm-2026]], rating: medium; [[sources/digitoxin-hfref-digithf-nejm-2025]], rating: high)
-- **Observational mortality signal vs RCTs:** Prior observational meta-analyses (e.g., Vamos 2015) linked digoxin to higher mortality due to confounding by indication; RCT-only syntheses show neutral mortality (HR 0.98). ([[sources/cardiac-glycosides-hfrEF-fcvm-2026]], rating: medium)
-- **DIG-dependence and modern SGLT2i-era GDMT:** Pooled HFH reduction loses significance if DIG is excluded, and DIGIT-HF had only 19.3% SGLT2i use. DECISION will test whether low-dose digoxin adds incremental benefit on full quadruple GDMT. ([[sources/cardiac-glycosides-hfrEF-fcvm-2026]], rating: medium; [[sources/digitoxin-hfref-digithf-nejm-2025]], rating: high)
-- **Concentration-guided digoxin dosing:** Target 0.5–0.9 ng/mL rests on DIG post-hoc analyses rather than prospective randomized TDM testing.
+## Other Subtopics & Evidences
 
-## Connections
+- **Observational vs RCT discordance:** Prior observational meta-analyses (e.g., Vamos 2015) linked digoxin to higher mortality due to confounding by indication, whereas RCT-only syntheses demonstrate neutral mortality (HR 0.98; [[sources/cardiac-glycosides-hfrEF-fcvm-2026|FCVM 2026 Cardiac Glycosides]]).
+- **Unique positive-inotrope profile:** Digoxin and digitoxin remain the only positive inotropes with RCT evidence for lowering HF hospitalization without increasing all-cause mortality.
 
-- Related to [[entities/HFrEF]] and [[entities/HFrEF]] — fourth-line adjunct for symptom and hospitalization reduction
-- Related to [[entities/Heart-Failure]], [[concepts/Diuretic-Resistance]], [[concepts/Iron-Deficiency-in-HF]], and [[entities/Heart-Failure|CAM in Heart Failure]] — broader HF adjunct therapy context
-- Related to [[entities/Atrial-Fibrillation]] and [[concepts/Antiarrhythmic-Drugs]] — AF rate control (RATE-AF)
-- Related to [[entities/Amiodarone]] and [[entities/Dronedarone]] — P-gp interactions raising digoxin concentrations
-- Related to [[concepts/Drug-Induced-Arrhythmia]] — toxicity rhythms and Fab antidote
-- Related to [[entities/HCM]] — avoid in obstructive HCM
+## Knowledge Gaps
 
-## Sources
+- **Digitoxin vs digoxin superiority unproven:** Indirect network meta-analysis via placebo shows no significant difference between digitoxin and digoxin (mortality HR 0.93; HF hospitalization HR 1.35) and is confounded by the ~30-year GDMT gap between DIG (1997) and DIGIT-HF (2025); no head-to-head RCT exists ([[sources/cardiac-glycosides-hfrEF-fcvm-2026|FCVM 2026 Cardiac Glycosides]]; [[sources/digitoxin-hfref-digithf-nejm-2025|DIGIT-HF]]).
+- **DIG-dependence and modern quadruple GDMT:** Pooled HF hospitalization reduction loses statistical significance if DIG is excluded, and DIGIT-HF enrolled only 19.3% SGLT2i users. Ongoing DECISION will clarify incremental benefit of low-dose digoxin on contemporary quadruple GDMT.
+- **Concentration-guided dosing:** The 0.5–0.9 ng/mL digoxin target rests on post-hoc DIG analyses rather than prospective randomized therapeutic drug monitoring trials.
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[entities/HFrEF]]: fourth-line adjunct for symptom and hospitalization reduction
+- [[entities/Heart-Failure]]: broader HF adjunct therapy context
+- [[concepts/Diuretic-Resistance]]: decongestive HF management context
+- [[concepts/Iron-Deficiency-in-HF]]: parallel non-GDMT HF adjunct
+- [[entities/Atrial-Fibrillation]]: AF rate control (RATE-AF)
+- [[concepts/Antiarrhythmic-Drugs]]: rate-control pharmacology overview
+- [[entities/Amiodarone]]: P-gp interaction raising digoxin levels
+- [[entities/Dronedarone]]: P-gp interaction raising digoxin levels
+- [[concepts/Drug-Induced-Arrhythmia]]: toxicity rhythms and digoxin immune Fab
+- [[concepts/VT-Management]]: bidirectional and fascicular VT in digitalis toxicity
+- [[entities/HCM]]: avoid in obstructive HCM
+
+### Sources
 
 - [[sources/cardiac-glycosides-hfrEF-fcvm-2026]]
 - [[sources/digitoxin-hfref-digithf-nejm-2025]]

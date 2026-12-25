@@ -1,145 +1,110 @@
 ---
 dg-publish: true
 title: "Conduction Disorders in Young Adults"
-tags: [conduction-disorders, atrioventricular-block, genetics, cardiomyopathy, young-adults]
-last_updated: 2026-05-02
+tags: [conduction-disorders, atrioventricular-block, genetics, cardiomyopathy, young-adults, permanent-pacing]
+last_updated: 2026-12-26
+aliases: ["Young Adult Conduction Disease", "Early-Onset CCD", "Progressive Cardiac Conduction Disease"]
+summary: "Acquired, congenital, neuromuscular, and genetic cardiac conduction disorders presenting before age 50 years, integrating contemporary etiologic data and ESC 2021 pacing, imaging, genetic testing, and gene-specific device indications."
 ---
 
 # Conduction Disorders in Young Adults
 
-## Definition
-Cardiac conduction disorders (CCDs) in young adults are defined by the Heart Rhythm Society, European Heart Rhythm Association, and Asia Pacific Heart Rhythm Society as unexplained progressive conduction abnormalities in adults aged <50 years, occurring in structurally normal hearts and in the absence of skeletal myopathies. This definition encompasses a heterogeneous group of acquired and hereditary conditions that produce atrioventricular block, bundle branch block, sick sinus syndrome, and intraventricular conduction delay.
+## Introduction
+Cardiac conduction disorders (CCDs) in young adults are unexplained progressive conduction abnormalities presenting before age 50 years with structurally normal hearts and no skeletal myopathy (HRS/EHRA/APHRS). Representing ~13% of all CCDs, non-ischemic etiologies predominate (post-surgical, congenital, infectious, infiltrative, genetic), while ~50% remain idiopathic. First pacemaker implantation before age 50 carries a 3- to 4-fold higher 5-year adverse event risk, making etiologic and genetic characterization vital before device choice.
 
-## Key Concepts
+## Guideline Recommendations Summary
 
-- **Definition:** Unexplained progressive AV block, bundle branch block, or sinus node disease in adults <50 years without structural heart disease or skeletal myopathy; ~50% remain idiopathic after routine workup.
-- **Non-ischemic predominance:** Unlike older adults, CAD accounts for only 1.4% of AV block in young adults; post-surgical, congenital, infectious (Lyme, Chagas), inflammatory (cardiac sarcoidosis, myocarditis), and genetic causes (*LMNA*, *SCN5A*, *DES*, *NKX2-5*) predominate.
-- **Genetic red flags:** Young-onset conduction disease plus early AF or family history of SCD warrants CMR and cardiomyopathy/arrhythmia gene panel testing before routine pacemaker-only management.
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Diagnostic imaging and tissue characterization | • Perform 12-lead ECG, ambulatory monitoring, and echocardiography in all young adults with suspected bradycardia or BBB<br>• Use multimodality imaging (CMR, CT, PET) to characterize myocardial tissue and uncover sarcoidosis or occult cardiomyopathy, especially <60 yr | • ESC 2021 assigns formal grading for baseline imaging and <60 yr tissue characterization<br>• Contemporary review recommends CMR in all young adults with bundle branch blocks | ESC 2021: I/C (baseline imaging), IIa/C (CMR/CT/PET <60 yr) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021\|ESC 2021 Pacing]]) |
+| Genetic testing and cascade screening | • Offer genetic testing in early-onset (<50 yr) progressive CCD<br>• Use a comprehensive panel covering both ion channel (SCN5A, TRPM4) and structural/cardiomyopathy genes (LMNA, DES)<br>• Perform cascade testing in first-degree relatives after a pathogenic variant is found | • ESC 2021 formally grades index and family testing<br>• Real-world uptake remains low due to cost, awareness, and resource constraints | ESC 2021: IIa/C (index <50 yr and family cascade testing) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021\|ESC 2021 Pacing]]) |
+| Congenital and post-op CHD AV block | • Pace congenital complete or high-degree AV block with risk factors (symptoms, pauses >3× escape cycle, broad QRS escape, prolonged QT, complex ectopy, mean daytime HR <50 bpm)<br>• Consider pacing in asymptomatic congenital block without risk factors | ESC 2021 downgraded persistent post-op bifascicular block plus transient complete AVB from Class IIa to IIb | ESC 2021: I/C (with risk factors), IIb/C (without risk factors; post-op bifascicular + transient complete AVB) |
+| Structural, inflammatory, and neuromuscular disease | • Cardiac sarcoidosis with permanent or transient AVB warrants a pacing-capable device (CRT-D if LVEF <50%)<br>• LMNA mutation with conventional PM criteria or prolonged PR + LBBB warrants ICD with pacing (if ≥1 yr survival)<br>• Myotonic dystrophy type 1: pace any 2nd-/3rd-degree AVB or HV ≥70 ms; Kearns-Sayre: pace PR prolongation, any AVB, BBB, or fascicular block | • Device class diverges by gene: ICD over PM for LMNA due to high ventricular arrhythmia risk, whereas PM (not ICD) for Kearns-Sayre complete AVB risk<br>• HCM LVOTO pacing restricted to select drug-refractory cases unsuitable for septal reduction | ESC 2021: I/C (DM1 AVB/HV ≥70 ms), IIa/C (sarcoidosis PM or CRT-D, LMNA ICD, Kearns-Sayre conduction disease), IIb/B or IIb/C (HCM LVOTO), IIb/C (DM1 PR ≥240/QRS ≥120 ms; prophylactic Kearns-Sayre) |
+| Functional / reflex AV block in young adults | • Do not pace transient, reversible, or preventable AV block (e.g., typical Lyme carditis)<br>• Do not pace without documented cardioinhibitory reflex<br>• Dual-chamber pacing for severe recurrent unpredictable cardioinhibitory syncope is graded for patients >40 yr | Under age 40 yr, guideline evidence for pacing reflex/functional AVB is limited; cardioneuroablation remains investigational | ESC 2021: I/A (>40 yr documented cardioinhibition), III/B (no cardioinhibition), III/C (reversible causes) |
+| Pacing modality in young recipients | • Minimize unnecessary ventricular pacing (AV hysteresis, AAI-DDD mode switching)<br>• Conduction system pacing (CSP) preferred physiologically to avoid long-term pacing-induced cardiomyopathy<br>• Use CRT over RV pacing in HFrEF (<40%) with high-degree AVB | • ESC 2021 grades CRT over RV pacing I/A (HFrEF <40%) and HBP IIb/C (LVEF >40%, >20% VP), while deferring formal COR/LOE for LBBAP<br>• JAHA 2025 favors CSP (HBP or LBBAP) in young adults despite no youth-specific RCT | • ESC 2021: I/A (CRT vs RVP <40%), IIb/C (HBP if LVEF >40%, >20% VP)<br>• JAHA 2025: narrative consensus favoring CSP ([[sources/conduction-disorders-jaha-2025\|JAHA 2025 Review]]) |
 
-## Epidemiology
-- CCDs in young adults represent approximately **13% of all conduction disorders**, though this is likely an underestimate due to underrecognition and retrospective study designs. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Danish nationwide study leading causes of AVB in young adults:** post-cardiac surgery (15.3%), congenital AVB (9.0%), cardioinhibitory reflex (5.0%), congenital heart disease (4.2%), post-RF ablation (3.4%), cardiomyopathies (3.0%). Ischemic heart disease accounts for only **1.4%** — markedly less than in older adults. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- The **underlying cause remains unknown in ~50%** of young adults with CCD — a major clinical gap. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- Migration patterns are reshaping the landscape: individuals from regions where infectious and genetic CCDs are more prevalent (e.g., Chagas-endemic Latin America) introduce previously uncommon presentations to non-endemic settings. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+## Detailed Discussion
 
-## Acquired Causes
+### Epidemiology and Non-Ischemic Predominance
+CCDs in adults under 50 years account for ~13% of all conduction disorders, though this likely underestimates true prevalence because of underrecognition and retrospective registries ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]], rating: high). In a Danish nationwide study of AV block in young adults, leading causes were post-cardiac surgery (15.3%), congenital AVB (9.0%), cardioinhibitory reflex (5.0%), congenital heart disease (4.2%), post-radiofrequency ablation (3.4%), and cardiomyopathies (3.0%); ischemic heart disease represented only **1.4%**. Roughly **50% remain idiopathic**. Migration patterns are expanding the spectrum in non-endemic regions, notably chronic *Trypanosoma cruzi* (Chagas) infection.
 
-### Lyme Carditis
-- Advanced AVB is the primary cardiac manifestation in **80–90%** of patients with cardiac Lyme involvement, due to *Borrelia burgdorferi* affinity for cardiac tissue and resulting autoimmune-mediated inflammation. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- AVB is typically transient; pacemaker implantation required in only ~0.03 per 100,000 population. Antibiotic treatment is the cornerstone. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+### Acquired Causes
 
-### Myocarditis
-- Advanced AVB can be the initial and sole symptom of viral myocarditis; present in up to **1.7% (non-advanced) and 1.1% (advanced)** of acute myocarditis patients in a large database study (n=31,760). In fulminant myocarditis, advanced AVB present in **~7%**. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+| Acquired Etiology | Key Prevalence and Clinical Features | Specific Management Notes |
+| --- | --- | --- |
+| Lyme carditis | • Advanced AVB in 80 to 90% of cardiac Lyme<br>• Driven by *Borrelia burgdorferi* myocardial affinity and inflammation | • Usually transient; pacemaker rate ~0.03 per 100,000<br>• Antibiotics are the cornerstone; avoid premature PPM |
+| Myocarditis | • Acute myocarditis (NIS n=31,760): 1.7% non-advanced, 1.1% advanced AVB<br>• Fulminant myocarditis: ~7% advanced AVB; 18% arrhythmic symptoms in European study | • Advanced AVB can be the sole presenting sign<br>• Supportive care and etiology-directed treatment |
+| Chagas disease | • Chronic *T. cruzi* infection<br>• ECG signature: RBBB + left anterior fascicular block (>50%) with variable AVB | • Increasing relevance in non-endemic regions via migration<br>• Screen origin/exposure history |
+| Autoimmune disease | • RA: AV nodal infiltration, RBBB in ~35%<br>• SLE: sinus or AV nodal dysfunction in up to 70% | • Treat underlying autoimmune disorder<br>• Pace persistent advanced AVB |
+| Congenital heart block | • Maternal anti-SSA/Ro antibodies (transplacental FcRn); peak 18 to 24 wk gestation<br>• 93% complete AVB in affected neonates; 17.5% mortality; 10% CMP-related HF | • Two-thirds need PPM before adulthood<br>• Transplacental steroid + IVIG reverses 2nd-degree block in 25% |
+| Cardiac sarcoidosis | • ~30% of adults <60 yr with unexplained AVB<br>• CMR or biopsy detects sarcoidosis in 25 to 34%<br>• 44% (143/325) in Finnish registry presented with Mobitz II/3rd-degree AVB | • Corticosteroids may reverse AVB, but reversibility is unpredictable<br>• ESC 2021 IIa/C: pacing-capable device (CRT-D if LVEF <50%) |
+| Iatrogenic CCD | • PPM after CABG (1 to 3%), MVR (5%), AVR (up to 12%)<br>• Post-CHD: VSD closure ~3% late AVB; ToF universal RBBB<br>• Immune checkpoint inhibitors: emerging cause of AVB | • Observe ≥5 days post-op (ESC 2021 I/C)<br>• Screen ICI-treated patients presenting with conduction delay |
 
-### Chagas Disease
-- Chronic *Trypanosoma cruzi* infection; increasingly relevant in non-endemic regions due to migration.
-- ECG signature: RBBB + left anterior hemiblock (>50% of patients), with varying degrees of AVB. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+### Familial, Genetic, and Congenital Heart Disease Causes
 
-### Autoimmune Disease
-- Rheumatoid arthritis: AV node infiltration → RBBB in **~35%**; complete AVB rare but typical when it occurs.
-- Systemic lupus erythematosus: sinus/AV node dysfunction in up to **70%** of patients.
-- **Congenital heart block (maternal anti-SSA antibodies):** Fetal bradycardia peak onset at 18–24 weeks' gestation; 93% of affected neonates have complete AVB; mortality 17.5%; two-thirds require pacemaker before adulthood; transplacental corticosteroid + IV gamma-globulin reverses 2nd-degree block in **25%** of cases. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+| Gene or Syndrome | Inheritance / Cardiac Phenotype | Conduction Profile and Device Implication |
+| --- | --- | --- |
+| [[entities/SCN5A]] (Nav1.5) | • Most common familial isolated CCD gene (**76%**)<br>• Loss-of-function: CCD, Brugada, SSS; gain-of-function: LQT3 | • Variable intrafamilial phenotypes<br>• Highest SCD risk tier alongside DES and LMNA |
+| TRPM4 | Ca²⁺-activated channel in pacemaker cells and Purkinje fibers | Linked to sick sinus syndrome and progressive AVB |
+| [[entities/LMNA]] (Lamin A/C) | • ~6% DCM, up to 10% familial DCM, up to **33%** DCM + CCD<br>• Conduction defects precede LV dysfunction (3rd to 4th decade) | • ESC 2021 IIa/C: **ICD with pacing** over PM (≥1 yr survival)<br>• 46% of sudden deaths had PM alone; appropriate ICD therapies 42% (3 yr), 52% (5 yr) |
+| [[entities/HCM]] | • Frequent LBBB/RBBB; complete AVB in up to **15%**<br>• Additional risk from septal reduction therapy | • Pace for advanced AVB; ICD per HCM risk score<br>• ESC 2021 IIb/B or IIb/C pacing for drug-refractory LVOTO if unsuitable for SRT |
+| [[concepts/Arrhythmogenic-Cardiomyopathy]] | Predominantly intraventricular conduction delays; AVB in **10%** | Pace for advanced AVB; ICD per ACM risk score |
+| [[entities/Anderson-Fabry-Disease]] (GLA) | • Early short PR interval; late fibrosis causes progressive AVB<br>• **6%** of young Fabry patients need bradyarrhythmia devices | • ICD or CRT-D if symptomatic bradycardia with LVEF ≤35% or SCD criteria<br>• See [[concepts/Fabry-Cardiomyopathy]] |
+| [[entities/PRKAG2-Cardiac-Syndrome]] | Glycogen storage pseudohypertrophy + progressive conduction impairment | Frequently requires permanent pacemaker; monitor VA risk |
+| Myotonic dystrophy type 1 (DMPK) | • **80%** cardiac involvement (type 2 milder: 10 to 20%, 1st-degree AVB/BBB)<br>• Life-threatening IVCD and AVB | • ESC 2021 I/C: 2nd-/3rd-degree AVB or HV ≥70 ms (± symptoms)<br>• ESC 2021 IIb/C: PR ≥240 ms or QRS ≥120 ms |
+| [[entities/EMD]] (Emery-Dreifuss) | Progressive conduction disease with atrial standstill, AVB, and SCD | Early device evaluation; assess ICD need |
+| Kearns-Sayre (mtDNA/RRM2B) | Mitochondrial myopathy; ~50% cardiac involvement | • ESC 2021 IIa/C: PR prolongation, any AVB, BBB, or fascicular block (PM, not ICD)<br>• IIb/C prophylactic without CCD; see [[concepts/Mitochondrial-Cardiomyopathy]] |
+| Holt-Oram syndrome (TBX5) | • Autosomal dominant (0.7 to 1/100,000); ASD/VSD + forelimb defects<br>• Rhythm disturbances in **30%** (higher with missense variants) | Sinus bradycardia, AVB, early-onset AF/flutter even without overt structural defect |
+| NKX2-5 | • Familial ASD + AVB (unrelated to defect or surgery)<br>• AF/flutter in ~1/3; cardiomyopathy-related SCD risk | Screen familial ASD for NKX2-5 to guide ICD evaluation |
+| CC-TGA | AVB in ~10% initially; **30 to 38%** develop complete AVB long-term | [[concepts/Conduction-System-Pacing]] preferred over univentricular pacing to limit systemic RV dyssynchrony |
 
-### Cardiac Sarcoidosis
-- AVB of different degrees is the most common manifestation of cardiac sarcoidosis.
-- **~30% of patients aged <60 with unexplained AVB have undiagnosed cardiac sarcoidosis** — making systematic evaluation for sarcoidosis essential in young patients with unexplained conduction disease. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- Myocardial biopsy or CMR reveals sarcoidosis in **25–34%** of young and middle-aged patients with unexplained AVB. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- Corticosteroids may reverse AVB; however, permanent pacing should be considered even for transient block due to unpredictable reversibility. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+### Diagnostic Workup and Genetic Testing
+- **First-line ECG and imaging:** Obtain 12-lead ECG and 24-hour Holter (ECG clues include RBBB with fragmentation in sarcoidosis, short PR in Fabry, and SND plus first-degree delay in LMNA) plus echocardiography ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]). Perform CMR in **all young adults with bundle branch blocks** and when structural cardiomyopathy is suspected ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]], rating: very high): LMNA shows mid-myocardial fibrosis ([[concepts/Late-Gadolinium-Enhancement]] linked to VA risk even in asymptomatic carriers), Fabry shows low native T1 plus midwall/subepicardial LGE, and acute cardiac sarcoidosis shows interventricular septal LGE with T2 edema.
+- **Targeted labs and EPS:** Check CBC, renal function, inflammatory markers, autoimmune/infectious serologies (Lyme, *T. cruzi*), cardiac biomarkers, and enzyme assays (alpha-galactosidase for Fabry, acid maltase for [[concepts/Danon-Disease]]). Reserve EPS for borderline AVB with ambiguous symptoms (supra-, intra-, or infra-Hisian localization) or intraventricular conduction delay with unexplained syncope ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]).
+- **Genetic testing:** [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]] recommends genetic testing in all patients <50 years with progressive CCD and cascade testing in relatives of mutation-positive probands (Class IIa, C). Because isolated CCD and cardiomyopathy-associated CCD overlap phenotypically, use a **comprehensive panel covering both ion channel and structural genes**; [[entities/SCN5A]], [[entities/DES]], and [[entities/LMNA]] confer the highest SCD risk ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]). Asymptomatic children may defer testing given incomplete penetrance, while asymptomatic adult carriers require longitudinal surveillance. See [[concepts/Genetic-Testing-in-Cardiomyopathy]] and [[concepts/Cascade-Family-Screening]].
 
-### Iatrogenic CCDs
-- Permanent pacemaker post-cardiac surgery: **1–3%** after CABG, **5%** after mitral valve replacement, **up to 12%** after aortic valve replacement. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- Immune checkpoint inhibitors: increasing reports of bradyarrhythmias and AVB as immune-related adverse events. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+### Device Selection and Long-Term Outcomes
+- **Physiologic pacing priority:** In young adults facing decades of pacing, [[concepts/Conduction-System-Pacing]] ([[concepts/His-Bundle-Pacing]] or [[concepts/Left-Bundle-Branch-Area-Pacing]]) is preferred to preserve physiologic LV activation and prevent [[concepts/Pacing-Induced-Cardiomyopathy]] (12.3% incidence with >20% RV pacing; HR 6.76, P=0.002) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]; [[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]). Program AV hysteresis and AAI-DDD mode switching to minimize unnecessary ventricular pacing.
+- **Gene-specific and disease-specific devices:** Use ICD over pacemaker in [[entities/LMNA]] (ESC 2021 IIa/C) and ICD/CRT-D in Fabry or Danon disease with LVEF ≤35% or SCD criteria; use permanent pacemaker (not ICD) in Kearns-Sayre syndrome; tailor HCM/ACM devices to disease-specific SCD risk scores; and consider permanent pacing even for transient cardiac sarcoidosis AVB (ESC 2021 IIa/C; CRT-D if LVEF <50%). In Lyme carditis, antibiotics alone usually suffice.
+- **Adverse long-term prognosis:** Patients receiving their first pacemaker **before age 50** experience a **3- to 4-fold increased risk** of death, heart failure hospitalization, ventricular tachyarrhythmia, or cardiac arrest, highest within the **first 5 years** post-implant (particularly for persistent AVB)—unlike older patients with structurally normal hearts, whose survival parallels the general population ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]).
 
-## Familial / Genetic Causes
+## Other Subtopics & Evidences
 
-### Isolated Ion Channel Mutations
-- **SCN5A:** Most common gene in familial isolated CCD; detected in **76% of familial CCD cases**. Loss-of-function → familial CCD, Brugada syndrome, sick sinus syndrome. Gain-of-function → LQT3. Same mutation can produce different phenotypes within a family. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **TRPM4:** Ca²⁺-activated channel in pacemaker cells and Purkinje fibres; linked to sick sinus syndrome and AVB. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+### Functional AV Block and Congenital Follow-Up Caveats
+Cardioinhibitory reflex accounts for 5.0% of AVB pacemakers implanted before age 50 ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]). Under [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]], Class I, A dual-chamber pacing for severe recurrent unpredictable cardioinhibitory reflex syncope applies to patients >40 years with documented spontaneous, CSS, or tilt-induced asystole; pacing without documented cardioinhibition (III/B) or for transient correctable causes (III/C) is contraindicated. In repaired congenital heart disease, ESC 2021 downgraded persistent post-operative bifascicular block with transient complete AVB from Class IIa to Class IIb, reflecting cautious patient selection given lifelong lead burden.
 
-### Cardiomyopathy-Associated CCD
-- **LMNA (Lamin A/C):** Found in ~6% of DCM, up to **33% of patients with both DCM and CCD**. In young adults, conduction defects and arrhythmias **typically precede LV dysfunction** by years, manifesting in the 3rd or 4th decade. ESC 2021 recommends **ICD over pacemaker** in LMNA-related disease given high concurrent VA risk. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **HCM:** LBBB and RBBB are frequent; AVB can progress to complete block in **up to 15%** of patients; additional risk from septal reduction therapies. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **ACM (Arrhythmogenic Cardiomyopathy):** Primarily intraventricular conduction delays; **AVB in 10%** of ACM patients. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+## Knowledge Gaps
+- **Idiopathic etiology (~50%):** Half of young adults with CCD have no identified cause despite imaging and genetic advances, creating uncertainty in prognosis and surveillance ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]).
+- **No standardized follow-up protocol:** Cardiologists frequently manage young unexplained CCD without validated monitoring intervals ("no guidelines land"); large multicenter prospective registries are needed.
+- **Genetic testing underuse:** Despite ESC 2021 Class IIa, C endorsement, real-world testing lags due to cost, access, and awareness, risking missed familial CCD and preventable SCD.
+- **Lack of youth-specific CSP trials:** Preference for [[concepts/Conduction-System-Pacing]] over RV pacing in young adults rests on physiological rationale and broader adult trials rather than randomized trials in young CCD cohorts; ESC 2021 issued no formal COR/LOE for LBBAP.
+- **Sarcoidosis workup sequence:** Although 25–34% of unexplained young AVB proves to be cardiac sarcoidosis, optimal sequencing of CMR, FDG-PET, and endomyocardial biopsy is not guideline-standardized.
+- **Population generalizability:** Most epidemiologic estimates come from European (Danish and Italian) cohorts; true burdens in regions with endemic Chagas disease or distinct genetic backgrounds remain uncertain.
 
-### Metabolic and Neuromuscular Disorders
-- **Anderson–Fabry disease (GLA):** Short PR interval is an early finding; progressive AVB occurs later with conduction tissue fibrosis. **6% of young Fabry patients require bradyarrhythmia devices**. For symptomatic bradycardia with LVEF ≤35%: ICD or CRT-D preferred over pacemaker. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **PRKAG2 glycogen storage cardiomyopathy:** Pseudohypertrophy + progressive conduction impairment; often requires pacemaker. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Myotonic dystrophy type 1 (DMPK):** **80%** of patients have cardiac involvement; life-threatening IVCD and AVB common. Type 2 has milder cardiac involvement (10–20%, typically 1st-degree AVB and BBB). ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Emery–Dreifuss muscular dystrophy (EMD):** Progressive conduction abnormalities → AVB and SCD. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Kearns–Sayre syndrome (mtDNA/RRM2B):** ~50% with cardiac complications; conduction disease may progress to complete AVB and SCD. ESC 2021 recommends **permanent pacemaker** specifically due to complete AVB risk. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+## Related Topics & Sources
 
-### CCDs Associated With Congenital Heart Disease
-- **Holt–Oram syndrome (TBX5):** ASD/VSD + forelimb defects; rhythm disturbances in **30%**; spectrum includes sinus bradycardia, AVB, early-onset AF/flutter. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **NKX2-5:** Familial ASD + AVB (not related to structural defect or surgery); AF/flutter in **~1/3** of patients; SCD risk associated with cardiomyopathy; NKX2-5 screening recommended in familial ASD to assess ICD indication. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **CC-TGA:** 30–38% develop complete AVB at long-term follow-up; conduction system pacing preferred over univentricular pacing to prevent systemic RV dyssynchrony. ([[sources/conduction-disorders-jaha-2025]], rating: high)
+### Related Topics
+- [[concepts/Atrioventricular-Block]]: classification, acute management, PAVB, and adult pacing thresholds
+- [[concepts/Conduction-System-Pacing]]: preferred physiologic pacing modality in young recipients
+- [[concepts/His-Bundle-Pacing]]: ESC 2021 graded physiologic pacing option
+- [[concepts/Left-Bundle-Branch-Area-Pacing]]: distal-to-His alternative lacking 2021 COR/LOE
+- [[concepts/Pacing-Induced-Cardiomyopathy]]: long-term RV pacing hazard driving CSP selection
+- [[concepts/Genetic-Testing-in-Cardiomyopathy]]: comprehensive panel design and variant interpretation
+- [[concepts/Cascade-Family-Screening]]: first-degree relative evaluation in familial CCD
+- [[concepts/Late-Gadolinium-Enhancement]]: CMR risk stratification in LMNA, Fabry, and sarcoidosis
+- [[concepts/Mitochondrial-Cardiomyopathy]]: Kearns-Sayre syndrome conduction disease
+- [[concepts/Fabry-Cardiomyopathy]]: Anderson-Fabry conduction fibrosis and imaging
+- [[concepts/Danon-Disease]]: metabolic phenocopy requiring SCD/ICD evaluation
+- [[concepts/Arrhythmogenic-Cardiomyopathy]]: AVB in 10% and arrhythmic risk scoring
+- [[entities/LMNA]]: laminopathy ICD-over-pacemaker indication
+- [[entities/SCN5A]]: dominant familial isolated CCD gene
+- [[entities/DES]]: desminopathy high-SCD-risk CCD gene
+- [[entities/EMD]]: Emery-Dreifuss muscular dystrophy conduction disease
+- [[entities/PRKAG2-Cardiac-Syndrome]]: glycogen storage pseudohypertrophy with AVB
+- [[entities/Anderson-Fabry-Disease]]: X-linked lysosomal disorder with short PR and late AVB
+- [[entities/HCM]]: progressive AVB and septal reduction conduction risk
+- [[entities/DCM]]: LMNA-related cardiomyopathy with antecedent CCD
 
-## Diagnostic Workup
-
-### First-Line
-- 12-lead ECG + 24-hour Holter monitoring — cornerstone; ECG may be pathognomonic (e.g., RBBB + QRS fragmentation in sarcoidosis; short PR in Fabry disease; sinus node dysfunction and first-degree AV delay in LMNA disease). ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- Echocardiography (first-line structural imaging); CMR for suspected structural cardiomyopathy — **all young adults with BBBs should be assessed for underlying structural heart disease**. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **LMNA CMR:** Mid-myocardial fibrosis even in asymptomatic carriers; LGE linked to ventricular arrhythmia risk.
-- **Fabry disease CMR:** Low native T1 (glycosphingolipid overload) + midwall/subepicardial LGE.
-- **Cardiac sarcoidosis CMR:** IVS LGE + active T2 edema in acute phase.
-- Laboratory work: CBC, renal profile, inflammatory markers; specific antibodies for autoimmune/infectious causes; enzyme assays for metabolic disorders (galactosidase for Fabry, acid maltase for Danon disease); cardiac biomarkers. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-
-### Electrophysiology Study
-- Not routinely used; reserved for: borderline AVB with ambiguous symptoms (supra/intra/infra-Hisian localization) and intraventricular conduction delays with unexplained syncope. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-
-### Genetic Testing
-- Current European guidelines recommend genetic testing in **all patients <50 with progressive CCD**. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- A **comprehensive panel including both ion channel genes** (SCN5A, TRPM4) **and structural/cardiomyopathy genes** (LMNA, DES, and others) is recommended given phenotypic overlap between isolated CCD and cardiomyopathy-associated CCD. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- Genes associated with **highest SCD risk:** SCN5A, DES, LMNA. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- If mutation identified in index case: genetic counselling + cascade testing of first-degree relatives; asymptomatic children may defer due to incomplete penetrance; regular monitoring of asymptomatic carriers essential. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- Genetic testing **remains underused** in practice due to limited awareness, resource constraints, and cost — leading to underdiagnosis and increased risk of HF, tachyarrhythmias, or SCD. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-
-## Management
-
-### Device Therapy
-- **Conduction system pacing** (His-bundle or left bundle branch area pacing) is the **preferred modality** for young adults requiring pacing — maintains physiological LV activation and avoids long-term pacing-induced cardiomyopathy. ([[sources/conduction-disorders-jaha-2025]], rating: high; [[concepts/Conduction-System-Pacing]])
-- AV hysteresis programming and AAI-DDD mode switching should be used to minimise unnecessary ventricular pacing. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-
-### Gene-Specific Device Decisions
-- **LMNA:** ESC 2021 recommends **ICD over pacemaker** due to high concurrent VT/VA risk even when pacing is the primary indication. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Kearns–Sayre syndrome:** **Permanent pacemaker** (not ICD) due to complete AVB risk. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Anderson–Fabry disease / Danon disease:** ICD or CRT-D for symptomatic bradycardia with LVEF ≤35% or meeting SCD primary prevention criteria. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **HCM:** Pacemaker for advanced AVB, or ICD based on HCM-specific risk score. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **ACM:** Pacemaker for advanced AVB, or ICD based on ACM-specific risk score. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-
-### Disease-Specific Therapies
-- Cardiac sarcoidosis: corticosteroids may reverse AVB; permanent pacing indicated regardless of block reversibility. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- Lyme carditis: antibiotics usually sufficient; pacemaker rarely required. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-
-## Long-Term Outcomes
-- Patients receiving first pacemaker **before age 50** have a **3–4-fold increased risk** of death, HF hospitalisation, ventricular tachyarrhythmia, or cardiac arrest — risk highest within the **first 5 years** post-implantation, particularly for persistent AVB. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- Older patients with conduction disorders without structural heart disease have survival rates similar to the general population — the adverse prognosis specifically applies to young pacemaker recipients with CCD. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- No standardised diagnostic protocol or follow-up guidelines exist; cardiologists frequently manage these patients in a "no guidelines land." Large multicenter prospective registries are needed. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-
-## Contradictions / Open Questions
-- **Cause unknown in ~50% of cases:** Despite advances in genetic screening, the aetiology remains unidentified in approximately half of young adults with CCD — creating management uncertainty and risk of under-surveillance. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **No standardised follow-up protocol:** No validated monitoring frequency or investigation protocol exists for young adults with unexplained CCD, leaving clinicians without evidence-based guidance. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Genetic testing underused:** European guidelines recommend testing for all <50 with progressive CCD, but uptake is limited by cost, awareness, and access — likely leading to systematic underdiagnosis of familial CCD and missed opportunities for SCD prevention. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Conduction system pacing RCT evidence lacking in this population:** The preference for CSP over conventional RV pacing in young adults is physiologically motivated but not specifically validated in prospective trials targeting the young adult CCD population. Evidence extrapolated from broader CRT/CSP trials. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Sarcoidosis systematic workup not standardised:** Given that 25–34% of unexplained young AVB proves to be cardiac sarcoidosis on biopsy/CMR, the optimal diagnostic pathway (CMR first vs. biopsy first vs. PET-CT) and which patients should proceed to invasive evaluation is not guideline-defined. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-- **Epidemiological estimates from non-diverse populations:** Most CCD epidemiological data from Europe; generalisability to populations where Chagas disease, tropical infections, and different genetic backgrounds are prevalent is uncertain. ([[sources/conduction-disorders-jaha-2025]], rating: high)
-
-## Connections
-- Related to [[sources/conduction-disorders-jaha-2025]]
-- Related to [[entities/LMNA]]
-- Related to [[entities/SCN5A]]
-- Related to [[entities/Anderson-Fabry-Disease]]
-- Related to [[entities/HCM]]
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
-- Related to [[entities/DCM]]
-- Related to [[concepts/Conduction-System-Pacing]]
-- Related to [[concepts/His-Bundle-Pacing]]
-- Related to [[concepts/Left-Bundle-Branch-Area-Pacing]]
-- Related to [[concepts/Genetic-Testing-in-Cardiomyopathy]]
-- Related to [[concepts/Mitochondrial-Cardiomyopathy]]
-- Related to [[concepts/Fabry-Cardiomyopathy]]
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- Related to [[concepts/Cascade-Family-Screening]]
-- Related to [[concepts/Late-Gadolinium-Enhancement]]
-
-## Sources
+### Sources
 - [[sources/conduction-disorders-jaha-2025]]
+- [[sources/Cardiac-Pacing-Cardiac-EHJ-2021]]

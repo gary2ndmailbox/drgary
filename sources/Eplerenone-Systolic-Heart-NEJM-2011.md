@@ -110,7 +110,7 @@ Median follow-up was 21 months (4,783 patient-years total).
 ## Key Concepts Mentioned
 - [[entities/HFrEF]]: foundational MRA pillar across NYHA class II HFrEF
 - [[concepts/Beta-Blockers]]: mandatory background therapy (86.6% vs 86.9%)
-- [[concepts/Potassium-and-Ventricular-Arrhythmias]]: protection against hypokalemia (<4.0 and <3.5 mmol/L) alongside hyperkalemia monitoring
+- [[concepts/VT-Management]]: protection against hypokalemia (<4.0 and <3.5 mmol/L) alongside hyperkalemia monitoring
 - [[entities/Acute-Coronary-Syndrome|MRA Therapy Post-MI]]: mechanistic and trial continuity with EPHESUS and RALES
 - [[concepts/Chronic-Kidney-Disease]]: renal-adjusted dosing (eGFR 30–49 mL/min/1.73 m²) and exclusion below 30 mL/min/1.73 m²
 - [[concepts/Cardiac-Resynchronization-Therapy]]: baseline device therapy and LVEF 31%–35% QRS >130 ms entry criterion

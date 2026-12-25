@@ -133,9 +133,9 @@ Guidelines endorse lenient rate control first-line because stricter targets add 
 |---|---|---|---|
 | **Flecainide** | IC | • Acute cardioversion (up to 95% within 1 h)<br>• Pill-in-the-pocket (75%–85% by 6–8 h)<br>• Sinus-rhythm maintenance | • Structurally normal hearts only<br>• AV nodal blocker mandatory (1:1 flutter risk) |
 | **Amiodarone** | III | • Acute cardioversion (35%–65%)<br>• Maintenance (84% freedom at 1 y, 45% at 5 y) | • Only safe AAD in HFrEF; no mortality benefit there (SCD-HeFT)<br>• Thyroid, pulmonary, neurologic toxicity |
-| **Dronedarone** | III | Paroxysmal or persistent AF (including CAD, HFmrEF, HFpEF, valvular HD) | • Contraindicated in severe systolic HF (ANDROMEDA HR 2.13)<br>• Contraindicated in permanent AF (PALLAS) |
+| **Dronedarone** | III | Paroxysmal or persistent AF (including CAD, HFmrEF, HFpEF, valvular HD) | • Contraindicated in severe systolic HF (ANDROMEDA HR 2.13)<br>• Contraindicated in permanent AF ([[sources/Dronedarone-High-Risk-NEJM-2011\|PALLAS]] HR 2.29) |
 
-(Table: [[sources/flecainide-af-europace-2011|Europace 2011 Flecainide]], rating: medium; [[sources/amiodarone-cvdrug-2020|CV Drugs 2020 Amiodarone]], rating: high; [[sources/dronedarone-circ-2009|Circ 2009 Dronedarone]], rating: medium. See [[concepts/Antiarrhythmic-Drugs]], [[entities/Amiodarone]], [[entities/Dronedarone]], and [[entities/Flecainide]].)
+(Table: [[sources/flecainide-af-europace-2011|Europace 2011 Flecainide]], rating: medium; [[sources/amiodarone-cvdrug-2020|CV Drugs 2020 Amiodarone]], rating: high; [[sources/dronedarone-circ-2009|Circ 2009 Dronedarone]], rating: medium. In paroxysmal or persistent AF/AFL, [[sources/Dronedarone-ATHENA-NEJM-2009|ATHENA]] (rating: high; n=4,628) lowered first CV hospitalization or death (31.9% vs 39.4%; HR 0.76, 95% CI 0.69–0.84; P<0.001), whereas in high-risk permanent AF, [[sources/Dronedarone-High-Risk-NEJM-2011|PALLAS]] (rating: high; n=3,236, stopped early) roughly doubled stroke/MI/systemic embolism/CV death (8.2 vs 3.6/100 pt-yr; HR 2.29, 95% CI 1.34–3.94; P=0.002). See [[concepts/Antiarrhythmic-Drugs]], [[entities/Amiodarone]], [[entities/Dronedarone]], and [[entities/Flecainide]].)
 
 - **First-line catheter ablation and progression:** Class I/A for symptomatic paroxysmal AF across ESC 2024, AHA 2023 (young/low comorbidity), and APHRS 2026. At 3 years in [[sources/Progression-Atrial-Fibrillation-NEJM-2023|EARLY-AF 3-Year]] (n=303, ILR monitoring), first-line cryoballoon cut progression to persistent AF versus AADs (1.9% vs 7.4%; NNT 18; HR 0.25, 95% CI 0.09–0.70) and hospitalization (5.2% vs 16.8%; RR 0.31). In persistent AF, [[sources/PFA-LPeAF-AVANT-GUARD-NEJM-2026|AVANT GUARD]] raised 12-month success with PFA versus AADs (56% vs 30%; HR 0.46), informing APHRS IIa/B guidance; ablation also associates with lower dementia (HR 0.60; [[sources/ca-af-ehj-2024|EHJ 2024 Ablation Cognition]]). Conversely, [[sources/Catheter-Ablation-Symptomatic-Lancet-2026|PVI-SHAM-AF]] *(supplementary)* (n=262, 6 mo) showed no AFEQT superiority over active sham (19.0 vs 15.6; diff 2.6, P=0.36) despite halving Holter AF (21% vs 41%).
 - **Broad symptomatic AF ablation:** In [[sources/Catheter-Ablation-Vs-JAMA-2019|CABANA]] (n=2,204, median 48.5 mo, 27.5% crossover), ablation versus drugs did not reduce intention-to-treat primary death/stroke/bleeding/arrest (8.0% vs 9.2%; HR 0.86, 95% CI 0.65–1.15; P=0.30) or mortality (5.2% vs 6.1%; HR 0.85), though death/CV hospitalization (51.7% vs 58.1%; HR 0.83) and AF recurrence (HR 0.52) fell. Adjusted treatment-received analyses favored ablation (primary HR 0.67; mortality HR 0.60) but remain vulnerable to selection bias.
@@ -304,6 +304,8 @@ Additional linked pages: [[concepts/Factor-XI-Inhibition]] · [[concepts/OSA-Arr
 - [[sources/ca-af-ehj-2024]]
 - [[sources/amiodarone-cvdrug-2020]]
 - [[sources/dronedarone-circ-2009]]
+- [[sources/Dronedarone-ATHENA-NEJM-2009]]
+- [[sources/Dronedarone-High-Risk-NEJM-2011]]
 - [[sources/flecainide-af-europace-2011]]
 
 **Genetics and biological therapy**

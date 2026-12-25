@@ -167,7 +167,7 @@ Novel pre-test probability tool for CPVT1 (RyR2-mediated CPVT). Integrates:
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — largest CPVT multicenter series (63 patients, 92% event rate reduction); triple therapy concept
 - [[concepts/Sudden-Cardiac-Death]] — primary outcome; 30–50% by age 35 untreated
 - [[concepts/Electrical-Storm]] — ICD shock-triggered adrenergic cascade in CPVT
-- [[concepts/Bidirectional-Ventricular-Tachycardia]] — pathognomonic arrhythmia pattern
+- [[concepts/VT-Management]] — pathognomonic arrhythmia pattern
 - [[concepts/Gene-Editing-Risk-Benefit-Framework]] — CRISPR/Cas9 and AAV strategies reviewed
 - [[concepts/AAV-Gene-Delivery]] — CASQ2 replacement; CaMKII peptide strategies
 

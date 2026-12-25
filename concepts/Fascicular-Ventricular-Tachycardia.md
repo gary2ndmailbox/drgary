@@ -2,97 +2,87 @@
 dg-publish: true
 title: "Fascicular Ventricular Tachycardia"
 tags: [fascicular-ventricular-tachycardia, ventricular-arrhythmias, electrocardiography, idiopathic-VT, verapamil-sensitive]
-last_updated: 2026-05-21
+last_updated: 2026-12-26
+aliases: ["Belhassen VT", "ILVT", "Idiopathic Left Ventricular Tachycardia", "Verapamil-Sensitive VT", "LPF-VT"]
+summary: "Idiopathic verapamil-sensitive macroreentrant VT arising from the left Purkinje fascicular network in structurally normal hearts; rapid Purkinje exit causes standard WCT algorithms to misclassify LPF-VT as SVT with RBBB+LAHB aberrancy."
 ---
 
 # Fascicular Ventricular Tachycardia
 
-## Definition
-Fascicular ventricular tachycardia (FVT) is idiopathic VT originating from or near the left fascicular (Purkinje) network in structurally normal hearts. It is the most common form of idiopathic left VT. The defining clinical features are: (1) RBBB-pattern QRS with left or right axis deviation; (2) termination by IV verapamil (calcium channel blocker sensitivity); (3) inducibility on EP study; (4) absence of structural heart disease. Because activation exits through the Purkinje system, initial ventricular activation is FAST — the opposite of myocardial VT — causing all standard wide-complex tachycardia algorithms to misclassify FVT as SVT with aberrancy.
+## Introduction
+Fascicular ventricular tachycardia (FVT), the commonest form of idiopathic left ventricular tachycardia (Belhassen VT), arises from macroreentry within the left Purkinje fascicular network in structurally normal hearts. Defining hallmarks are RBBB-pattern QRS with axis deviation, IV verapamil sensitivity, and EP inducibility; rapid Purkinje-mediated initial activation causes all standard [[concepts/Wide-Complex-Tachycardia|wide-complex tachycardia (WCT) algorithms]] to misclassify it as SVT with aberrancy ([[sources/lpfvt-svt-circep-2017|Circ EP 2017 LPF-VT]], rating: high).
 
-## Key Concepts
+## Guideline Recommendations Summary
 
-### Subtypes
-Three recognised subtypes based on fascicular exit site:
-1. **Left posterior fascicular VT (LPF-VT)** — most common (~80%): RBBB morphology + left-axis deviation (superior axis, typically −70° to −100°); exits from left posterior fascicle or adjacent Purkinje network
-2. **Left anterior fascicular VT (LAF-VT)** — ~15%: RBBB morphology + right-axis deviation; exits from left anterior fascicle
-3. **Upper septal (interfascicular) VT** — rare (~5%): narrow QRS with normal axis; circuit involves upper septal Purkinje network
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Diagnostic approach to RBBB+LAHB tachycardia | • Search first for AV dissociation or fusion/capture beats (diagnostic of VT)<br>• Exclude structural heart disease before using idiopathic criteria<br>• In normal hearts, apply the 4-criterion Michowitz model rather than Brugada, Vereckei, or Chen LLA algorithms | • Standard algorithms assume slow initial myocardial activation and systematically fail in LPF-VT<br>• Precordial RS time does not separate LPF-VT from RBBB+LAHB SVT (median 62 vs 70 ms, P=0.4) | Original cohort model (not prospectively validated; [[sources/lpfvt-svt-circep-2017\|Circ EP 2017 LPF-VT]]) |
+| Acute termination | • IV verapamil terminates FVT by blocking the calcium-channel-dependent slow Purkinje zone<br>• Never administer IV verapamil to undifferentiated WCT | Misdiagnosis as SVT with aberrancy can precipitate hemodynamic collapse if the rhythm is structural VT or pre-excited AF | Established clinical standard ([[sources/lpfvt-svt-circep-2017\|Circ EP 2017 LPF-VT]]) |
+| Definitive therapy | • Catheter ablation targeting the slow conduction zone of the posterior fascicle or posterior Purkinje network<br>• High curative success rate | Must distinguish from posterior papillary muscle VT (non-verapamil-sensitive, focal, typically QRS >160 ms) | Established EP standard |
 
-### Mechanism
-- **Macroreentry within the Purkinje network**: the circuit involves a slow-conduction zone (verapamil-sensitive calcium-channel-dependent tissue) and a fast-conduction retrograde limb via the posterior or anterior fascicle
-- Verapamil sensitivity: the slow zone of the circuit is calcium-channel-dependent; IV verapamil terminates LPF-VT by blocking slow conduction in this zone
-- Because the VT exits directly through the left Purkinje fascicle, the **initial ventricular activation is rapid** (Purkinje-mediated, not muscle-to-muscle) — this is the physiological basis for all algorithm failures
+## Detailed Discussion
 
-### Why Standard WCT Algorithms Fail for LPF-VT
-All mainstream WCT algorithms assume VT involves slow initial myocardial activation. LPF-VT violates this assumption ([[sources/lpfvt-svt-circep-2017]] — high):
+### Subtypes and Macroreentrant Mechanism
+Three subtypes are defined by fascicular exit site:
+1. **Left posterior fascicular VT (LPF-VT, ~80%):** RBBB morphology with left-axis deviation (superior axis, typically -70° to -100°), exiting from the left posterior fascicle or adjacent Purkinje network.
+2. **Left anterior fascicular VT (LAF-VT, ~15%):** RBBB morphology with right-axis deviation, exiting from the left anterior fascicle.
+3. **Upper septal (interfascicular) VT (~5%):** Narrow QRS with normal axis involving the upper septal Purkinje network.
+
+The circuit is macroreentry within the Purkinje network combining a slow-conduction zone (calcium-channel-dependent, explaining termination by IV verapamil) and a fast retrograde limb via the posterior or anterior fascicle. Because ventricular activation exits directly through the left Purkinje system, initial activation is rapid rather than muscle-to-muscle, inverting the foundational assumption behind standard WCT algorithms.
+
+### Why Standard WCT Algorithms Fail in LPF-VT
 
 | Criterion | Assumes in VT | LPF-VT Reality | Consequence |
 |---|---|---|---|
-| RS interval >100 ms (Brugada Step 2; [[sources/vt-brugada-circ-1991]]) | Slow muscle-to-muscle spread | <80 ms (median 62 ms; Purkinje exit) | Classified as SVT |
-| Vi/Vt ≤1 (Vereckei Step 4; [[sources/vt-vereckei-ehj-2007]]) | Slow initial / fast terminal | Vi/Vt >1 (fast initial Purkinje) | Classified as SVT |
-| Initial R in aVR (Vereckei Step 2) | Initial slow superior force → R wave | Narrow q precedes R (qR complex; q <40 ms) | Criterion not triggered |
+| RS interval >100 ms (Brugada Step 2; [[sources/vt-brugada-circ-1991\|Brugada 1991]]) | Slow muscle-to-muscle spread | <80 ms (median 62 ms; Purkinje exit) | Classified as SVT |
+| Vi/Vt <=1 (Vereckei Step 4; [[sources/vt-vereckei-ehj-2007\|Vereckei 2007]]) | Slow initial / fast terminal | Vi/Vt >1 (fast initial Purkinje) | Classified as SVT |
+| Initial R in aVR (Vereckei Step 2) | Initial slow superior force producing R wave | Narrow q precedes R (qR complex; q <40 ms) | Criterion not triggered |
 | QRS >140 ms (Wellens) | Wide due to myocardial spread | Mean 127.5 ms; most <140 ms | Wrong direction |
-| Absence of BBB/fascicular morphology (Vereckei Step 3) | VT has atypical morphology | LPF-VT has fascicular-block morphology | Classified as SVT at Step 3 |
-| OQL pattern (Chen LLA Criterion 3; [[sources/vt-chen-hrs-2019]]) | VT produces concordant vertical frontal vector | LPF-VT inferior leads discordant (biphasic) — no OQL | LLA Criterion 3 not met; Criteria 1/2 also typically absent |
+| Absence of BBB/fascicular pattern (Vereckei Step 3) | VT has atypical morphology | LPF-VT mimics fascicular block | Classified as SVT at Step 3 |
+| OQL pattern (Chen LLA Criterion 3; [[sources/vt-chen-hrs-2019\|Chen 2019]]) | Concordant vertical frontal vector | Discordant (biphasic) inferior leads | LLA Criterion 3 not met; Criteria 1/2 usually absent |
 
-### Clinical Context — LPF-VT vs SVT with RBBB+LAHB
-The closest ECG mimic is SVT with RBBB + left anterior hemiblock (LAHB) aberrancy. Standard criteria that distinguish structural VT from SVT do NOT reliably distinguish LPF-VT from RBBB+LAHB SVT ([[sources/lpfvt-svt-circep-2017]] — high).
+Algorithm source ratings on first citation: [[sources/vt-brugada-circ-1991|Brugada 1991]] (rating: very high), [[sources/vt-vereckei-ehj-2007|Vereckei 2007]] (rating: high), [[sources/vt-chen-hrs-2019|Chen 2019]] (rating: high).
 
-**Key distinguishing features (Michowitz 2017, multivariate model; n=183 LPF-VT vs 61 RBBB+LAHB):**
+### Distinguishing LPF-VT from SVT with RBBB+LAHB Aberrancy
+The closest ECG mimic of LPF-VT is SVT with RBBB plus left anterior hemiblock (LAHB). In the multivariate cohort analysis by [[sources/lpfvt-svt-circep-2017|Circ EP 2017 LPF-VT]] (n=183 LPF-VT vs n=61 RBBB+LAHB), four criteria achieved sensitivity 82.1%, specificity 78.3%, and AUC 0.889:
 
-| Criterion | LPF-VT | RBBB+LAHB | OR | Notes |
+| Criterion | LPF-VT | RBBB+LAHB | Odds Ratio | Key Caveat |
 |---|---|---|---|---|
-| Atypical V1 morphology (R′ NOT > R) | 45.8% | 8.2% | 5.1 | 54% of LPF-VT have TYPICAL V1 — cannot use typical V1 to exclude VT |
-| Positive QRS in aVR (R>S or R>Q) | 94.2% | 50.8% | 19.2 | qR pattern common in LPF-VT; narrow q <40 ms → Vereckei "initial R" NOT triggered |
-| V6 R/S ratio ≤1 | 88.3% | 59% | 6.7 | Overlap large; R/S <0.15 in V6 = seen ONLY in LPF-VT (21.9%) |
-| QRS ≤140 ms | most | minority | 7.7 | RBBB+LAHB is WIDER than LPF-VT — Wellens criterion inverted |
+| Atypical V1 morphology (R' not > R) | 45.8% | 8.2% | 5.1 | 54% of LPF-VT show typical V1; cannot exclude VT |
+| Positive QRS in aVR (R>S or R>Q) | 94.2% | 50.8% | 19.2 | qR pattern with narrow q <40 ms misses Vereckei initial-R rule |
+| V6 R/S ratio <=1 | 88.3% | 59.0% | 6.7 | Substantial overlap; R/S <0.15 seen only in LPF-VT (21.9%) |
+| QRS <=140 ms | Most | Minority | 7.7 | RBBB+LAHB is wider; Wellens criterion is inverted |
 
-**Practical counting rule:**
-- **0–1 positive criteria → RBBB+LAHB aberrancy** (virtually excludes LPF-VT)
-- **2 criteria → probable LPF-VT**
-- **≥3 criteria → high probability LPF-VT**
-- Model Sn 82.1%, Sp 78.3%, AUC 0.889
+- **Practical 4-criterion rule:** 0 to 1 positive criteria favors RBBB+LAHB aberrancy (virtually excludes LPF-VT); 2 criteria indicates probable LPF-VT; >=3 criteria indicates high probability of LPF-VT.
+- **Single discriminators seen only in LPF-VT:** QRS <120 ms (31.0%), QRS axis <-100° (16.7%), and V6 R/S ratio <0.15 (21.9%).
+- **AV dissociation and fusion/capture beats:** Present in ~70% of LPF-VT cases when actively sought (Andrade et al. 1996); always inspect for these first because they confirm VT without needing morphology rules.
+- **Stepwise bedside sequence:** (1) Check AV dissociation or fusion/capture beats (if yes, VT confirmed); (2) Check structural heart disease (if yes, apply Brugada, Vereckei, or Basel algorithms); (3) In structurally normal hearts with RBBB+LAHB morphology, apply the 4-criterion model.
 
-**Single discriminators (seen ONLY in LPF-VT):**
-- QRS <120 ms (31% of LPF-VT)
-- QRS axis <−100° (16.7% of LPF-VT)
-- V6 R/S ratio <0.15 (21.9% of LPF-VT)
+### Acute Termination and Catheter Ablation
+IV verapamil reliably terminates FVT by inhibiting calcium-channel-dependent conduction in the slow Purkinje limb, but must never be given empirically for WCT of uncertain etiology due to collapse risk in structural VT or pre-excited AF. Catheter ablation targeting the slow conduction zone of the posterior fascicle or posterior Purkinje network is curative with high procedural success.
 
-**Precordial RS time is NOT discriminating**: median 62 ms (LPF-VT) vs 70 ms (RBBB+LAHB), P=0.4 — both groups fall below any clinically useful threshold.
+## Other Subtopics & Evidences
 
-### AV Dissociation and Fusion Beats
-- AV dissociation is present in ~70% of LPF-VT patients when specifically sought (Andrade et al. 1996)
-- When present, AV dissociation is diagnostic of VT and should always be looked for first before applying morphological criteria
-- When absent (1:1 VA conduction or retrograde P concealed), and when fusion/capture beats are absent, ECG diagnosis becomes challenging — the 4-criterion model should then be applied
+### Differential Diagnosis: Posterior Papillary Muscle VT
+Posterior papillary muscle VT (PPM-VT) shares left-axis RBBB-like features and can exhibit R/S <1 in lead I (overlapping with 33.5% of LPF-VT), yet it is focal, non-verapamil-sensitive, and shows variable spontaneous morphologies ([[sources/lpfvt-svt-circep-2017|Circ EP 2017 LPF-VT]]). The single most reliable differentiator favoring PPM-VT is QRS >160 ms, which is rarely seen in LPF-VT.
 
-### Clinical Approach to RBBB+LAHB-Pattern Tachycardia (Figure 5, Michowitz 2017)
-1. **AV dissociation or fusion/capture beats present?** → Yes → VT confirmed
-2. **Structural heart disease?** → Yes → apply standard WCT algorithms (Brugada, Vereckei, Basel)
-3. **No structural disease, RBBB+LAHB-like morphology** → apply 4-criterion model:
-   - Check: (1) atypical V1; (2) positive aVR; (3) V6 R/S ≤1; (4) QRS ≤140 ms
-   - ≥3 criteria: LPF-VT; ≤1 criterion: RBBB+LAHB aberrancy
+## Knowledge Gaps
+- **Lack of prospective validation:** The 4-criterion Michowitz model has not been validated in an independent prospective cohort; internal cross-validation may overestimate real-world accuracy ([[sources/lpfvt-svt-circep-2017|Circ EP 2017 LPF-VT]]).
+- **Sinus-rhythm control limitation:** Controls in the 2017 study were older patients in sinus rhythm rather than active SVT; rate-dependent morphology shifts during SVT may lower specificity.
+- **Sex differences:** Women with LPF-VT exhibit positive aVR less often than men (88% vs 99%), raising concern for reduced model performance and untested sex-specific thresholds.
+- **Understudied non-LPF subtypes:** LAF-VT (RBBB with right-axis deviation) and upper septal FVT lack systematic comparison against matched SVT mimics.
+- **Boundary with PPM-VT:** ECG overlap and the mechanistic boundary between LPF-VT and posterior papillary muscle VT remain incompletely defined.
 
-### Treatment
-- **Acute termination**: IV verapamil (calcium channel blocker) — terminates by blocking the slow Purkinje zone
-- **Catheter ablation**: curative; success rate high; typical target is the slow conduction zone of the posterior fascicle or posterior Purkinje network
-- **Caution**: IV verapamil should NOT be given to any WCT of uncertain origin — risk of haemodynamic collapse if the diagnosis is wrong and the underlying rhythm is structural VT or pre-excited AF
+## Related Topics & Sources
 
-### LPF-VT vs Posterior Papillary Muscle VT
-- PPM-VT: NOT verapamil-sensitive; focal mechanism; QRS >160 ms (rarely seen in LPF-VT); variable spontaneous morphologies
-- Overlap in R/S <1 in lead I (33.5% of LPF-VT)
-- Most reliable single distinguisher of PPM-VT: QRS >160 ms
+### Related Topics
+- [[concepts/Wide-Complex-Tachycardia|Wide-Complex Tachycardia]]
+- [[concepts/VT-Management|VT Management (including bidirectional VT)]]
+- [[concepts/ECG-Conduction-Disturbances|ECG Conduction Disturbances]]
+- [[concepts/PVC-Mapping-Ablation|PVC Mapping and Ablation]]
 
-## Contradictions / Open Questions
-- The 4-criterion model has NOT been prospectively validated — performance in an independent cohort is unknown; internal cross-validation may overestimate real-world accuracy
-- Control group in Michowitz 2017 was in sinus rhythm (older patients), not tachycardia — rate-dependent changes to RBBB+LAHB morphology during SVT may reduce specificity of the model in clinical practice
-- Sex differences: women with LPF-VT have positive aVR less frequently (88% vs 99% men) — model performance may be lower in women; whether sex-specific thresholds improve accuracy is unstudied
-- LAF-VT (RBBB + right axis) and upper septal FVT have not been systematically characterised against SVT with RBBB+right axis or narrow-QRS SVT respectively
-- The relationship between LPF-VT and posterior papillary muscle VT remains incompletely defined — ECG overlap is significant and mechanistic boundary is unclear
-
-## Connections
-- Related to [[concepts/Wide-Complex-Tachycardia]] — LPF-VT is the most clinically important blind spot of all standard WCT algorithms
-- Related to [[concepts/Bidirectional-Ventricular-Tachycardia]] — separate entity; bifascicular VT (alternating fascicular origin) seen in digitalis toxicity and Andersen-Tawil syndrome
-- Related to [[concepts/ECG-Conduction-Disturbances]] — RBBB and LAHB morphological criteria
-
-## Sources
-- [[sources/lpfvt-svt-circep-2017]]
+### Sources
+- [[sources/lpfvt-svt-circep-2017|Circ EP 2017 LPF-VT]]
+- [[sources/vt-brugada-circ-1991|Brugada 1991]]
+- [[sources/vt-vereckei-ehj-2007|Vereckei 2007]]
+- [[sources/vt-chen-hrs-2019|Chen 2019]]

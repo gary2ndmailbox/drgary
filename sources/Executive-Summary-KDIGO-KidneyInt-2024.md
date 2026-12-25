@@ -220,7 +220,7 @@ Although Chapter 6 of the full guideline supplement holds the complete research 
 - [[NOAC-Perioperative|NOAC Perioperative Management]]
 - [[AF-Special-Populations|AF in Special Populations]]
 - [[Coronary-Revascularization|Coronary Revascularization]]
-- [[Potassium-and-Ventricular-Arrhythmias|Potassium and Ventricular Arrhythmias]]
+- [[concepts/VT-Management|Potassium and Ventricular Arrhythmias]]
 - [[Colchicine-in-Cardiovascular-Disease|Colchicine in Cardiovascular Disease]]
 - CGA classification (Cause, GFR category, Albuminuria category)
 - Race-free GFR estimation (eGFRcr, eGFRcys, eGFRcr-cys, measured GFR)

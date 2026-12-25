@@ -2,269 +2,177 @@
 dg-publish: true
 title: "ST-T Changes"
 tags: [electrocardiography, ST-T-changes, myocardial-ischemia, cardiac-electrophysiology, electrolyte-disturbances]
-last_updated: 2026-12-19
+last_updated: 2026-12-26
 aliases: ["ST Elevation", "ST Depression", "T Wave Inversion", "TWI"]
-summary: "ST-T interpretation is the part of the ECG most often read in isolation and most often misread."
+summary: "Framework for classifying primary versus secondary ST-T abnormalities, localizing acute coronary occlusion beyond STEMI thresholds, and triaging isolated inferior T-wave inversion in athletes."
 ---
 
 # ST-T Changes
 
-**Contents.** [[#Introduction]] · [[#Definition]] · [[#Key Concepts]] · [[#Hyperacute T-Waves]] · [[#Wellens Syndrome]] · [[#Sgarbossa Criteria]] · [[#Q-Wave Remodeling]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
-
-**Detailed pages.**
-
-| Detailed page | Covers |
-|---|---|
-| [[concepts/Hyperacute-T-waves]] | T/R ratio, symmetry and bulk; de Winter pattern |
-| [[concepts/Wellens-Syndrome]] | Post-ischaemic proximal LAD T-wave warning pattern |
-| [[concepts/Sgarbossa-Criteria]] | Ischaemia in LBBB and paced rhythms |
-| [[concepts/Q-Wave-Remodeling]] | Infarct size, regression and electrical silence |
-
 ## Introduction
 
-ST-T interpretation is the part of the ECG most often read in isolation and most often misread. The principles and the four patterns that deserve their own page can be summarised in brief.
+ST-T abnormalities reflect deviations of the ST segment or T-wave morphology caused by **primary** myocardial processes (ischemia, electrolytes, drugs, tachycardia) with a normal preceding QRS, or **secondary** repolarization shifts following abnormal depolarization (LBBB, LVH, pre-excitation, PVCs, pacing) ([[sources/STT-mechanism-ACA-2026|ST-T Mechanism ACA 2026]]). Accurate interpretation requires standardized PR-baseline measurement, age- and sex-specific limits, and recognition of occlusion myocardial infarction (OMI) patterns that fail conventional STEMI thresholds ([[sources/ecg-sttu-aha-2009|AHA/ACCF/HRS 2009 ST-T/U]]; [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025|LAD OMI EHJACC 2025]]).
 
-- **Primary versus secondary is the first question.** Primary changes come from the myocardium — ischaemia, electrolytes, drugs, tachycardia — and leave the QRS normal; secondary changes follow abnormal depolarisation in LBBB, LVH, pre-excitation, PVCs or pacing.
-- **Measure at J+40 ms against the PR segment,** and compare with the age-, sex- and race-specific limits rather than a universal 0.1 mV rule. ([[sources/ecg-sttu-aha-2009]], rating: high)
-- **Subendocardial ischaemia depresses the ST segment and inverts the T wave; transmural ischaemia elevates it.** The direction of injury current relative to the baseline explains both.
-- **Electrolyte disturbance produces primary changes too,** and hyperkalaemia can mimic infarction with a sine-wave pattern. ([[sources/STT-mechanism-ACA-2026]], rating: medium)
-- **A normal QRS with an abnormal ST-T is the rule that separates ischaemia from the conduction and hypertrophy mimics.**
-- **Occlusion patterns often fail the STEMI threshold,** which is why hyperacute T waves, Wellens, de Winter and terminal QRS distortion are read as warning patterns rather than as variants. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+## Guideline Recommendations Summary
 
-## Definition
-ST-T abnormalities are deviations of the ST segment or T-wave morphology from normal on the surface ECG. They are classified as **primary** (repolarization abnormalities — caused by ischemia, electrolytes, drugs, tachycardia) or **secondary** (depolarization abnormalities — caused by LBBB, LVH, pre-excitation, PVCs, pacemaker). This distinction is clinically essential because primary changes imply a primary myocardial process, while secondary changes are a downstream consequence of abnormal depolarization.
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| **ST measurement & normal limits** | • Measure ST deviation vertically from the PR segment at J+40 ms ([[sources/ecg-sttu-aha-2009\|AHA/ACCF/HRS 2009 ST-T/U]])<br>• Abnormal J-point elevation: V2–V3 ≥0.20 mV (men ≥40 y), ≥0.25 mV (men <40 y), ≥0.15 mV (women); other leads ≥0.1 mV<br>• Abnormal J-point depression: ≥0.05 mV in V2–V3; ≥0.1 mV in all other leads | • Exercise testing uses J-60 or J-80 ms when the J-point is non-isoelectric ([[sources/STT-mechanism-ACA-2026\|ST-T Mechanism ACA 2026]])<br>• ST-T Mechanism ACA 2026 also cites >0.5 mm horizontal/downsloping depression and >0.1 mV limb / >0.2 mV precordial elevation<br>• Normal V1–V2 elevation slopes steeply down rather than horizontally | AHA/ACCF/HRS standardization (no formal COR/LOE) |
+| **ED acute chest pain triage & STEMI equivalents** | • Obtain 12-lead ECG within 10 min of arrival with EMS tracing review, prior ECG comparison, serial tracings, and expert over-read ([[sources/2022-ACC-Expert-JACC-2022\|2022 ACC Chest Pain ECDP]])<br>• Designate posterior MI, de Winter sign, hyperacute T waves or subtle STE (<1 mm with reciprocal STD), and Sgarbossa/modified Sgarbossa as STEMI equivalents | • New LBBB alone is no longer a STEMI equivalent<br>• High-risk non-equivalent ischemia (Wellens syndrome; aVR STE ± V1 with multilead STD) requires urgent individualized evaluation rather than automatic fibrinolysis/cath activation<br>• Nonischemic ECGs (including isolated LVH repolarization or BBB without Sgarbossa) remain eligible for accelerated hs-cTn pathways | ACC Expert Consensus (no formal COR/LOE) |
+| **Sgarbossa criteria in LBBB / pacing** | • Use concordant STE ≥1 mm, concordant STD ≥1 mm (V1–V3), or discordant ST shift to identify acute MI in LBBB and ventricular paced rhythms ([[sources/ecg-ischemia-aha-2009\|AHA/ACCF/HRS 2009 Ischemia]])<br>• RBBB and fascicular blocks use standard STE thresholds without Sgarbossa criteria | • 2009 AHA retains original discordant STE ≥5 mm rule<br>• 2022 ACC ECDP endorses both original and modified Sgarbossa (STE:S ratio ≥0.25), citing sensitivity gain from 52% to 91% in LAD occlusion ([[sources/2022-ACC-Expert-JACC-2022\|2022 ACC Chest Pain ECDP]]) | AHA/ACCF/HRS & ACC consensus (no formal COR/LOE) |
+| **Recording prerequisites & RV leads** | • Do not substitute Mason-Likar torso placement for standard 12-lead serial ST comparison; label torso-lead tracings explicitly ([[sources/ecg-technology-aha-2007\|AHA/ACCF/HRS 2007 Tech]])<br>• Record V3R/V4R immediately in all inferior wall ischemia ([[sources/ecg-ischemia-aha-2009\|AHA/ACCF/HRS 2009 Ischemia]]) | • Cabrera sequence (aVL, I, −aVR, II, aVF, III) is AHA-recommended as an alternative frontal display<br>• V3R/V4R STE threshold is ≥0.05 mV (≥0.1 mV in men <30 y) and is often transient | AHA/ACCF/HRS standardization (no formal COR/LOE) |
+| **LVH secondary ST-T terminology** | • Use "secondary ST-T abnormality" as the preferred descriptor in LVH ([[sources/ecg-chambers-aha-2009\|AHA/ACCF/HRS 2009 Chambers]])<br>• Treat LVH ST-T shifts as major supporting evidence indicating larger LV mass and higher CV risk | • Deprecates the terms "strain," "systolic overload," and "diastolic overload"<br>• Clinical reports frequently still retain "strain" despite guideline advice | AHA/ACCF/HRS standardization (no formal COR/LOE) |
+| **Isolated inferior TWI in athletes** | • Treat isolated partial inferior TWI confined to leads III and aVF as benign under the 2017 International Criteria<br>• Evaluate complete inferior TWI (leads II, III, and aVF) with contextual clinical assessment and imaging | • Observational football cohort showed 0/505 (0%) major pathology with partial III/aVF TWI vs 4/89 (4.5%) with complete II/III/aVF TWI ([[sources/Significance-Isolated-Inferior-BrJ-2026\|Yamagata 2026 Inferior TWI]])<br>• Not yet formally incorporated into AHA 2009 general adult standards | Supplementary observational evidence |
 
-## Key Concepts
+## Detailed Discussion
 
-### Measurement
-- ST deviation is measured as the vertical distance from the PR-segment baseline to the J-point, taken **40 ms after the J-point** (J+40).
-- When the baseline is unclear or J-point is non-isoelectric (due to AP dispersion), measure at **J-60 or J-80** — standard in exercise stress testing.
-- Significant ST depression: >0.5 mm horizontal or downsloping below baseline.
-- Significant ST elevation: >0.1 mV in limb leads or >0.2 mV in precordial leads. ([[sources/STT-mechanism-ACA-2026]], rating: medium)
-- **AHA/ACCF/HRS 2009 ST elevation normal limits (J-point, 98th percentile)**:
-  - White men <40 years in V2: ~0.30 mV (up to 0.33 mV ages 24–29)
-  - White men ≥40 years in V2: ~0.25 mV; White women in V2: ~0.15 mV
-  - Black men ≥40 years in V2: ~0.20 mV; Black women: ~0.15 mV
-  - Normal J-point elevation in V1–V2 characteristically shows **steeply downsloping** ST segment; ischemia shows more horizontal ST — morphology is as important as amplitude ([[sources/ecg-sttu-aha-2009]], rating: high)
-- **AHA/ACCF/HRS 2009 thresholds for abnormal J-point elevation**:
-  - V2–V3: ≥0.20 mV (men ≥40); ≥0.25 mV (men <40); ≥0.15 mV (women)
-  - All other leads: ≥0.1 mV (men and women) ([[sources/ecg-sttu-aha-2009]], rating: high)
-- **AHA/ACCF/HRS 2009 threshold for abnormal J-point depression**: ≥0.05 mV in V2–V3; ≥0.1 mV in all other leads ([[sources/ecg-sttu-aha-2009]], rating: high)
+### Measurement & Normal Reference Limits
 
-### Primary ST-T Changes — Myocardial Ischemia
-- Hypoxia → ↓ ATP → ↓ Na⁺/K⁺ ATPase + ATP-sensitive K⁺ channel opening → ↑ extracellular K⁺ → partial depolarization (resting membrane potential less negative than −90 mV).
-- Partial depolarization shortens APD → ischemic myocardium repolarizes earlier than normal → reversal of the normal epicardium-to-endocardium repolarization direction.
-- **Subendocardial ischemia (NSTE-ACS):** Partial coronary occlusion; during TP/PQ segment, ischemic subendocardium (higher resting voltage) drives current toward overlying normal myocardium → TP/PQ baseline is elevated; ST segment, which remains at its true normal position during phase II of AP, appears **depressed** relative to the elevated baseline. T-wave becomes **inverted** (arrow-shaped tip) due to reversal of repolarization direction.
-- **Transmural ischemia (STE-ACS):** Total coronary occlusion; during TP/PQ segment, current flows away from ischemic zone toward surrounding normal myocardium → TP/PQ baseline is depressed; ST segment appears **elevated** relative to the depressed baseline.
-- Key ECG rule: In ischemia-related ST-T changes, the **preceding QRS complex has normal morphology** — this is the critical distinguisher from secondary ST-T changes. ([[sources/STT-mechanism-ACA-2026]])
-- **de Winter pattern** (exception): Total proximal LAD occlusion may present with upsloping ST depression + prominent T waves rather than classic ST elevation. ([[sources/STT-mechanism-ACA-2026]])
+ST deviation is measured vertically from the PR-segment baseline at J+40 ms, shifting to J-60 or J-80 ms during exercise stress testing when the J-point is non-isoelectric ([[sources/STT-mechanism-ACA-2026|ST-T Mechanism ACA 2026]]). Because benign J-point elevation varies by age, sex, and race, AHA/ACCF/HRS 2009 specifies 98th-percentile V2 normal limits: White men <40 years ~0.30 mV (up to 0.33 mV at ages 24–29), White men ≥40 years ~0.25 mV, Black men ≥40 years ~0.20 mV, and White or Black women ~0.15 mV ([[sources/ecg-sttu-aha-2009|AHA/ACCF/HRS 2009 ST-T/U]]). Normal V1–V2 J-point elevation slopes steeply downward, whereas ischemic elevation tends toward a horizontal contour.
 
-### ECG Recording Prerequisites for Accurate ST Assessment
-- **Mason-Likar torso lead placement** (used in exercise ECG and ambulatory monitoring) is NOT interchangeable with the standard 12-lead ECG for ST assessment — distorts augmented limb leads and precordial leads; can produce false-positive and false-negative ischemia criteria; tracings must be labeled as such ([[sources/ecg-technology-aha-2007]], rating: high)
-- **Cabrera lead display** (aVL→I→−aVR→II→aVF→III) is the AHA-recommended alternative display for frontal plane leads; improves visual identification of contiguous infarction territories and spatial vector analysis ([[sources/ecg-technology-aha-2007]], rating: high)
+For recording fidelity, Mason-Likar torso electrodes distort augmented limb and precordial ST vectors, risking false-positive or false-negative ischemia calls; the Cabrera display (aVL→I→−aVR→II→aVF→III) improves contiguous frontal territory assessment ([[sources/ecg-technology-aha-2007|AHA/ACCF/HRS 2007 Tech]]).
 
-### Coronary Artery Localization from ST-Segment Patterns (AHA 2009)
-ST-segment spatial vector analysis correlates with occluded artery and occlusion site. The affected anatomic region is identified by which leads show STE; reciprocal STD confirms the vector direction. ([[sources/ecg-ischemia-aha-2009]], rating: very high)
+### Primary ST-T Changes: Ischemia, Electrolytes & Demand
 
-**Anterior wall — LAD occlusion:**
-- Proximal LAD (above 1st septal and 1st diagonal): STE in V1–V4, I, aVL, often aVR; reciprocal STD in II, III, aVF, often V5; more STE in aVL than aVR; more STD in III than II
-- Mid-LAD (between 1st septal and 1st diagonal): V1 not elevated (basal septum spared); STE in aVL, STD in III
-- Distal LAD (below both branches): no STE in V1/aVR/aVL; STE in II/III/aVF may occur; STE more prominent in V3–V6, less in V2
+In acute myocardial ischemia, hypoxia depletes ATP, inhibits Na⁺/K⁺ ATPase, opens ATP-sensitive K⁺ channels, and raises extracellular K⁺, causing partial depolarization (resting potential less negative than −90 mV) and action potential duration (APD) shortening ([[sources/STT-mechanism-ACA-2026|ST-T Mechanism ACA 2026]]). Reversed epicardium-to-endocardium repolarization follows. In subendocardial ischemia (NSTE-ACS), diastolic injury current elevates the TP/PQ baseline so the ST segment appears depressed relative to baseline, with arrow-shaped T-wave inversion. In transmural ischemia (STE-ACS), injury current depresses the TP/PQ baseline so the ST segment appears elevated. A normal preceding QRS distinguishes primary ischemia from secondary changes, with the de Winter pattern (proximal LAD occlusion with upsloping ST depression and peaked T waves) representing a classic exception.
 
-**Inferior wall — RCA vs LCx:**
-- RCA occlusion: greater STE in III vs II; often STD in I and aVL; right ventricular involvement when proximal (STE in V3R/V4R and often V1)
-- LCx occlusion: greater STE in II vs III; isoelectric or elevated in I/aVL; no V1 STE
-- Posterior (lateral) ischemia: STD in V1–V3; reciprocal of STE that would be seen in posterior/V7–V9 leads
+Electrolyte disturbances and rate-related supply-demand mismatch also generate primary changes ([[sources/STT-mechanism-ACA-2026|ST-T Mechanism ACA 2026]]):
 
-**Left main / multivessel disease:** STD >0.1 mV in ≥8 leads + STE in aVR and/or V1 at rest → 75% predictive accuracy for 3-vessel or left main stenosis; automated algorithms should suggest this pattern. ([[sources/ecg-ischemia-aha-2009]], rating: very high)
+| Cause | Cellular Mechanism | ECG Features | Acute Clinical Action |
+|---|---|---|---|
+| **Hypokalemia** | • Inhibits Na⁺/K⁺ ATPase (hyperpolarization, no partial depolarization)<br>• Inhibits IKr, prolonging APD and widening transmural gradient | • ST depression and T-wave flattening or inversion<br>• Prolonged QT and apparent prominent U waves (T-U fusion)<br>• Risk of EAD-triggered tachyarrhythmias | IV KCl repletion |
+| **Mild hyperkalemia** | • Higher extracellular K⁺ causes partial depolarization<br>• Shortened APD with steeper phase 2–3 repolarization slope | • Tall, peaked ("tented") T waves<br>• Shortened QT interval | Address underlying cause and monitor K⁺ |
+| **Severe hyperkalemia** | • Na⁺ channel inactivation slows phase 0 depolarization<br>• Progressive intraventricular conduction failure | • Widened QRS, prolonged PR, flattened/absent P waves<br>• Sine-wave pattern, block, ST depression (MI mimic) | • Emergent IV calcium (membrane stabilization)<br>• NaHCO₃, K⁺-binding resins, or dialysis |
+| **Tachycardia / sympathetic surge** | • Higher myocardial O₂ demand<br>• Shorter diastolic filling and coronary perfusion time | • Subendocardial-type ST depression<br>• T-wave inversion | Rate or rhythm control (resolution differentiates from CAD) |
 
-**Right ventricular infarction (proximal RCA):** V3R/V4R STE ≥0.05 mV (men <30 years: ≥0.1 mV); RV STE is transient — V3R/V4R must be recorded immediately after symptom onset; recommended in all patients with inferior wall ischemia. ([[sources/ecg-ischemia-aha-2009]], rating: very high)
+### Secondary ST-T Changes & Cardiac Memory
 
-**Branch-level localisation relative to the first septal perforator (S1) and first diagonal (D1).** Engelen et al. correlated the acute ECG with the angiographic occlusion site in 100 patients with a first anterior infarction: ([[sources/ECG-LAD-AMI-JACC-1999]], rating: medium)
+Slow, cell-to-cell depolarization from abnormal activation allows subendocardial myocytes to repolarize before subepicardial cells, producing ST-T vectors discordant to the QRS ([[sources/STT-mechanism-ACA-2026|ST-T Mechanism ACA 2026]]). Persistent secondary T-wave inversions outlasting the altered activation sequence represent [[concepts/Cardiac-Memory|cardiac memory]], which accumulates over repeated episodes ([[sources/Cardiac-Memory-JACC-1993|Geller & Rosen Circ 1993]]).
 
-| Finding | Localises | Performance |
+| Condition | Key QRS / Conduction Feature | Secondary ST-T Pattern | Mechanism & Nuance |
+|---|---|---|---|
+| **LBBB** | QRS >120 ms; broad S in V1–V2; notched R in V5–V6 | Discordant T-wave inversion | • RV-to-LV cell-to-cell spread bypasses Purkinje network<br>• Negative concordance is abnormal (criterion 7, [[sources/ecg-bbb-aha-2009\|AHA/ACCF/HRS 2009 BBB]]) |
+| **LVH** | High voltage; R-peak time >50 ms (V5–V6); SV1+RV5 >35 mm | ST depression + T inversion in I, aVL, V5–V6 | • Reversed APD75 gradient and interstitial fibrosis (not fully established)<br>• Term "strain" discouraged; indicates larger LV mass and CV risk ([[sources/ecg-chambers-aha-2009\|AHA/ACCF/HRS 2009 Chambers]]) |
+| **Pre-excitation (WPW)** | Short PR (<120 ms); delta wave; widened QRS | ST depression + T inversion in leads with positive delta wave | Abnormal ventricular insertion site alters depolarization sequence |
+| **PVCs** | Widened QRS; absent preceding P wave | Discordant ST-T opposite to QRS direction | Ectopic focus causes slow intramyocardial activation |
+| **RV pacing** | Pacing spike; QRS >120 ms; absent/retrograde P | Discordant ST-T (expected in paced rhythm) | Prolonged pacing can induce hours-to-days cardiac memory after sinus return |
+| **Severe hyperkalemia (mimic)** | Sine-wave QRS; absent P waves | ST depression mimicking MI | Primary electrolyte toxicity presenting with secondary-appearing wide QRS |
+
+### Coronary Artery & Branch-Level Localization
+
+Spatial ST-segment vectors and reciprocal depression localize the culprit vessel and occlusion level ([[sources/ecg-ischemia-aha-2009|AHA/ACCF/HRS 2009 Ischemia]]). In **proximal LAD** occlusion (above S1 and D1), STE involves V1–V4, I, aVL, and often aVR (aVL > aVR) with reciprocal STD in II, III, aVF (III > II) and often V5. **Mid-LAD** occlusion (between S1 and D1) spares V1 (basal septum) with STE in aVL and STD in III. **Distal LAD** occlusion (below S1 and D1) lacks STE in V1/aVR/aVL, emphasizes V3–V6 over V2, and may show inferior STE. In **inferior MI**, **RCA** occlusion shows STE III > II, frequent STD in I/aVL, and proximal RV involvement (V3R/V4R and often V1); **LCx** occlusion shows STE II > III, isoelectric or elevated I/aVL, and no V1 STE. **Posterior/lateral** ischemia produces anterior STD in V1–V3 reciprocal to V7–V9 STE. **Left main or 3-vessel disease** is suggested by resting STD >0.1 mV in ≥8 leads plus STE in aVR and/or V1 (75% predictive accuracy; automated alerts recommended).
+
+In 100 patients with first anterior MI, Engelen et al. mapped acute ECG signs relative to S1 and D1 ([[sources/ECG-LAD-AMI-JACC-1999|Engelen JACC 1999]]):
+
+| ECG Finding | Angiographic Level | Diagnostic Performance |
 |---|---|---|
 | ST elevation in aVR (any) | Proximal to S1 | 43% sensitive, 95% specific |
 | Complete RBBB | Proximal to S1 | 14% sensitive, 100% specific |
 | ST depression in V5 | Proximal to S1 | 17% sensitive, 98% specific |
 | ST elevation in V1 ≥2.5 mm | Proximal to S1 | 12% sensitive, 100% specific |
 | Inferior ST depression ≥1.0 mm | Proximal to S1 or D1 | Likelihood ratio 2.1–17.0 by lead |
-| Absence of inferior ST depression | Distal to S1 or D1 | 90% of such patients distal to D1 |
-| Q waves in V4–V6 | Distal to S1 | V6 100% specific, 17% sensitive |
+| Absence of inferior ST depression | Distal to S1 or D1 | 90% distal to D1 |
+| Q waves in V4–V6 | Distal to S1 | V6: 17% sensitive, 100% specific |
 | Q wave in aVL | Proximal to D1 | 44% sensitive, 85% specific |
 | ST depression in aVL | Distal to D1 | 22% sensitive, 95% specific |
 
-- **The traditional "anteroseptal" label localises poorly:** in 57% of patients with ST elevation in V1–V3 the occlusion was distal to S1, and in 23% distal to the second septal perforator. ([[sources/ECG-LAD-AMI-JACC-1999]])
-- **These criteria are specific rather than sensitive.** Absence of aVR elevation, a V6 Q wave or ST elevation in V1 ≥2.5 mm excludes little, and leads I and aVL did not discriminate (ST elevation present in 83% proximal and 61% distal to D1).
+These signs are specific rather than sensitive, and leads I/aVL did not reliably discriminate D1 level (STE in 83% proximal vs 61% distal). Notably, traditional "anteroseptal" STE (V1–V3) localized poorly: 57% were distal to S1 and 23% distal to S2 ([[sources/ECG-LAD-AMI-JACC-1999|Engelen JACC 1999]]).
 
-### Primary ST-T Changes — Electrolyte Disturbances
+### ED Triage Tiers & STEMI-Equivalent Patterns
 
-#### Hypokalemia
-- Inhibits Na⁺/K⁺ ATPase → hyperpolarization (resting potential more negative); unlike ischemia, no partial depolarization.
-- Inhibits IKr (delayed rectifier) → reduced repolarization reserve → prolonged APD.
-- ECG: **ST depression, T-wave inversion or flattening, prolonged QT interval, prominent U waves**.
-- Mechanism of arrhythmia risk: wide transmural APD gradient → EAD-triggered tachyarrhythmias; treatment by IV KCl infusion. ([[sources/STT-mechanism-ACA-2026]])
+The 2022 ACC ED Acute Chest Pain pathway sorts ECGs into three tiers: (1) STEMI or STEMI equivalent (emergent reperfusion evaluation), (2) ischemic ST-T abnormalities (high-risk NSTE-ACS; excluded from accelerated hs-cTn pathways), and (3) nonischemic tracings (normal, nonspecific, LVH ± repolarization changes, or BBB/pacing without Sgarbossa; eligible for accelerated pathways) ([[sources/2022-ACC-Expert-JACC-2022|2022 ACC Chest Pain ECDP]]).
 
-#### Hyperkalemia
-- ↑ Extracellular K⁺ → partial depolarization → shortened APD → exaggerated phase 2–3 slope → fast repolarization.
-- **Mild hyperkalemia ECG:** Tall, peaked ("tented") T waves + shortened QT interval.
-- **Severe hyperkalemia ECG:** Na⁺ channel inactivation → slowed phase 0 → widened QRS + prolonged PR + flattened/absent P waves + **sine-wave pattern** + conduction block + ST depression (may mimic MI).
-- Represents impending cardiac arrest; emergency management: NaHCO₃, IV calcium (membrane stabilisation), K⁺ binding resins, dialysis. ([[sources/STT-mechanism-ACA-2026]])
-
-### Primary ST-T Changes — Tachycardia and Sympathetic Activation
-- ST depression and T-wave inversion can result from subendocardial ischemia secondary to demand-supply mismatch: increased myocardial O₂ demand + reduced diastolic filling time + reduced coronary perfusion time.
-- Resolves on rate/rhythm control — clinical differentiator from coronary artery disease. ([[sources/STT-mechanism-ACA-2026]])
-
-### Secondary ST-T Changes
-Common mechanism across all secondary causes: abnormal (slow, cell-to-cell) endocardium-to-epicardium depolarization → subendocardium repolarizes before subepicardium → reversed repolarization → **discordant ST-T changes relative to QRS complex**.
-- **Cardiac memory is the persistent form:** secondary T-wave changes that outlast the altered activation sequence by hours to days, accumulate with repeated episodes, and are therefore present after the QRS has normalised. See [[concepts/Cardiac-Memory]]. ([[sources/Cardiac-Memory-JACC-1993]], rating: medium)
-
-| Condition | Key ECG Feature | ST-T Change |
+| ECG Pattern | Operational Definition (2022 ACC ECDP) | Clinical Correlate & Action |
 |---|---|---|
-| LBBB | QRS >120 ms; broad S in V1-2; notched R in V5-6 | T-wave inversion discordant to QRS |
-| LVH | Increased QRS voltage; R-wave peak time >50 ms (V5-6); SV1+RV5 >35 mm | ST depression + T inversion ("secondary ST-T abnormality" — term "strain" is discouraged per AHA 2009) in I, aVL, V5-6 |
-| Pre-excitation (WPW) | Short PR (<120 ms); delta wave; prolonged QRS | ST depression + T inversion in leads with positive delta wave |
-| PVCs | Widened QRS; absent P wave | Discordant ST-T; T opposite to QRS direction |
-| RV Pacing | Pacing spike; QRS >120 ms; retrograde or absent P | Discordant ST-T (normal finding in paced rhythm) |
-| Hyperkalemia (severe) | Sine-wave pattern; absent P waves | ST depression (may mimic MI) |
+| **Posterior MI** *(equivalent)* | • Anterior STD (e.g., V1–V3)<br>• Confirm with posterior-lead STE or TTE wall-motion abnormality | Acute posterior transmural MI; emergent angiography |
+| **de Winter sign** *(equivalent)* | Tall, prominent, symmetrical T waves arising from upsloping precordial STD >1 mm (± aVR STE) | Proximal LAD occlusion; immediate angiography |
+| **Hyperacute T waves / subtle STE** *(equivalent)* | Hyperacute T waves (excluding electrolytes or marked LVH) or STE <1 mm, especially with reciprocal STD | Early coronary occlusion with outcomes comparable to overt STEMI; evaluate for emergent angiography |
+| **Sgarbossa / modified Sgarbossa** *(equivalent)* | • Original or modified ratio criteria in LBBB or ventricular pacing<br>• Modified ratio raises sensitivity from 52% to 91% in LAD occlusion | • Treat as STEMI equivalent<br>• Urgent bedside TTE may aid equivocal LBBB (coexistent cardiomyopathy limits specificity) |
+| **aVR STE (± V1) + multilead STD** *(high-risk diffuse)* | Resting aVR (± V1) STE paired with diffuse multilead STD | • Typically left main/3-vessel ischemia or supply-demand mismatch (~10% acute occlusion)<br>• Correct precipitants first; emergent angiography if persistent ischemia or instability |
+| **Wellens syndrome** *(high-risk ischemia)* | Biphasic or deeply inverted anterior precordial T waves after ischemic pain resolves | Critical proximal LAD stenosis; manage as high-risk NSTE-ACS (stress testing contraindicated) |
 
-([[sources/STT-mechanism-ACA-2026]])
+### OMI Patterns Beyond Standard STEMI Criteria
 
-#### LBBB Mechanism
-LV depolarized by RV-to-LV cell-to-cell spread (bypassing Purkinje) → slower spread → subendocardial myocytes repolarize before subepicardial → repolarization direction reversed → discordant T-wave. ([[sources/STT-mechanism-ACA-2026]])
+Conventional STEMI thresholds (≥1–2.5 mm STE in ≥2 contiguous leads) achieve only 43% meta-analytic sensitivity for acute coronary occlusion and miss 38% of total LAD TIMI-0 occlusions across all serial tracings, whereas expert and AI (PMCardio Queen of Hearts) interpretation reached 100% first-ECG sensitivity for LAD TIMI-0 cases ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025|LAD OMI EHJACC 2025]]). Notably, in 16/16 patients with serial ECGs, hyperacute T waves never progressed to diagnostic STE.
 
-#### LVH Mechanism
-Reversal of the normal endocardial/epicardial APD gradient (APD75 reversal); interstitial fibrosis disrupts conduction → repolarization heterogeneity → T-wave inversion. Mechanism not fully established. ([[sources/STT-mechanism-ACA-2026]])
-
-**AHA 2009 terminology:** The term "strain" is **discouraged**; "secondary ST-T abnormality" is the preferred descriptor. "Systolic overload" and "diastolic overload" are also deprecated — both have limited accuracy and should not appear in ECG reports. ST-T abnormalities in LVH are associated with larger LV mass and higher CV risk than voltage criteria alone; they serve as major supporting evidence for the LVH diagnosis. ([[sources/ecg-chambers-aha-2009]], rating: high); see [[concepts/ECG-Ventricular-Hypertrophy]]
-
-### 2022 ACC Formal STEMI-Equivalent ECG Patterns and ED Triage
-
-The 2022 ACC Expert Consensus Decision Pathway on Acute Chest Pain in the Emergency Department requires a 12-lead ECG within 10 minutes of arrival (with review of prehospital EMS tracings, prior ECG comparison, serial ECGs, and expert over-read for equivocal findings) and sorts ED ECGs into three operational tiers: (1) **STEMI or STEMI equivalent** (immediate reperfusion / emergent angiography), (2) **ischemic ST-segment or T-wave abnormalities** (high-risk NSTE-ACS; excluded from accelerated hs-cTn clinical decision pathways), and (3) **nonischemic** (normal, nonspecific findings, LVH with or without repolarization ST-T changes, or LBBB/RBBB/ventricular pacing not meeting Sgarbossa or modified Sgarbossa criteria; eligible for accelerated clinical decision pathways). ([[sources/2022-ACC-Expert-JACC-2022]], rating: very high)
-
-Because standard STEMI thresholds miss a substantial minority of acute coronary occlusions, the 2022 ACC pathway formally designates specific **STEMI-equivalent** occlusion patterns prompting emergent coronary angiography evaluation, while separating distinct **high-risk non-STEMI-equivalent ischemic patterns** that require nuanced management:
-
-| ECG Pattern | 2022 ACC ECDP Operational Definition | Clinical Correlate and Action |
+| Subtle LAD OMI Finding | Prevalence | Key Feature |
 |---|---|---|
-| Posterior MI (STEMI equivalent) | Anterior ST-segment depression (e.g., V1–V3); confirm with ST-segment elevation on posterior leads or emergent TTE showing posterior/inferior wall motion abnormality | Acute posterior transmural MI; emergent coronary angiography (reperfusion delay worsens outcomes) |
-| de Winter's sign (STEMI equivalent) | Tall, prominent, symmetrical T waves arising from upsloping ST-segment depression >1 mm in precordial leads | Proximal LAD occlusion; immediate coronary angiography |
-| Hyperacute T waves and subtle STE (STEMI equivalent) | Hyperacute T waves (excluding electrolyte abnormalities or significant LVH) or STE <1 mm, especially with reciprocal ST-segment depression | Early coronary occlusion with outcomes comparable to overt STEMI; evaluate for emergent angiography |
-| Sgarbossa / modified Sgarbossa in LBBB or ventricular pacing (STEMI equivalent) | Original Sgarbossa or modified Sgarbossa criteria (ST/T-wave ratio modification improved sensitivity from 52% to 91% with similar specificity in acute LAD occlusion). **New LBBB alone is no longer a STEMI equivalent** | Treat similarly to STEMI (emergent coronary angiography); urgent clinician-performed bedside TTE may assist in equivocal LBBB, though coexistent cardiomyopathy limits specificity |
-| aVR STE (± V1) + multilead STD (high-risk diffuse ischemia) | ST-segment elevation in aVR (± V1) combined with diffuse multilead ST-segment depression | High morbidity and mortality; typically left main/3-vessel diffuse ischemia or demand/supply mismatch (~10% acute coronary occlusion). Treat supply/demand precipitants first; consider emergent angiography if persistent ischemia/ECG changes or hemodynamic instability |
-| Wellens syndrome (high-risk ischemia) | Biphasic or inverted anterior precordial T waves recorded after ischemic pain resolution | Critical proximal LAD stenosis with high risk of subsequent transmural MI; manage as high-risk NSTE-ACS |
+| Subtle STE (<1 mm) | 85% | Fails standard threshold despite acute occlusion |
+| Hyperacute T waves (incl. de Winter) | 85% | High T/R ratio, excessive symmetry, and T-wave "bulk" |
+| Pathologic Q waves | 70% | Accompanies subtle STE in established early occlusion |
+| Reciprocal STD and/or T-wave inversion | 50% | Confirms opposing injury vector |
+| Terminal QRS distortion | 20% | Loss of both J-wave and S-wave where S-wave is expected |
+| Inferior STE + aVL STD/T-wave inversion | 20% | Reflects wrap-around or concomitant territorial shift |
 
-([[sources/2022-ACC-Expert-JACC-2022]])
+For dedicated deep dives into these hallmark patterns, see [[concepts/Hyperacute-T-waves|Hyperacute T-Waves]] (T/R ratio, bulk, symmetry, de Winter subset), [[concepts/Wellens-Syndrome|Wellens Syndrome]] (inverted T >0.5 mV in V2–V4, occasionally V5, QT prolongation, pain-free post-chest pain without STE or Q waves; intracranial hemorrhage "CVA pattern" is the primary mimic), [[concepts/Sgarbossa-Criteria|Sgarbossa Criteria]] (concordant STE ≥1 mm, concordant STD ≥1 mm in V1–V3, original discordant STE ≥5 mm vs modified STE:S ≥0.25; concordant shifts carry higher 30-day mortality), and [[concepts/Q-Wave-Remodeling|Q-Wave Remodeling]] (pathologic Q ≥0.02 s in V2–V3 or ≥0.03 s and ≥0.1 mV elsewhere tracks infarct size rather than transmurality; 23% non-diagnostic at 1 week and 44% at 5 years despite LGE scar, representing pseudo-normalization with equivalent prognosis) ([[sources/qwave-mri-jacc-imaging-2012|Q-Wave CMR JACC 2012]]; [[sources/ecg-ischemia-aha-2009|AHA/ACCF/HRS 2009 Ischemia]]). For the broader OMI/NOMI paradigm, see [[entities/Acute-Coronary-Syndrome|Acute Coronary Syndrome]].
 
-### OMI ECG Patterns Beyond STEMI Criteria
-Standard STEMI ECG criteria (≥1–2.5 mm STE at J-point in ≥2 contiguous leads) have only **43% sensitivity** for acute coronary occlusion by meta-analysis and miss **38% of total LAD occlusions** (TIMI-0 flow) on all serial ECGs. The following OMI ECG findings, when identified by expert or AI interpretation, achieve 100% sensitivity for LAD OMI where STEMI criteria fail: ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+## Other Subtopics & Evidences
 
-| OMI ECG Finding | Prevalence in Subtle LAD OMI |
-|---|---|
-| Subtle STE (<1 mm, not meeting criteria) | 85% |
-| Hyperacute T-waves (incl. de Winter pattern) | 85% |
-| Pathologic Q-waves (associated with subtle STE) | 70% |
-| Reciprocal STD and/or T-wave inversion | 50% |
-| Terminal QRS distortion | 20% |
-| Inferior STE + aVL STD/T-wave inversion | 20% |
+### Isolated Inferior T-Wave Inversion in Elite Athletes
 
-- **Hyperacute T-waves** are not defined by amplitude alone: the T/R amplitude ratio is the key discriminator from benign early repolarization; excessive symmetry and increased T-wave "bulk" are additional features. See [[concepts/Hyperacute-T-waves]].
-- **Terminal QRS distortion:** absence of both J-wave and S-wave in a lead where an S-wave would be expected, preceding any subtle STE.
-- **de Winter pattern:** upsloping STD in V1–V6 with peaked T-waves ± STE in aVR; signifies proximal LAD occlusion; subset of the hyperacute T-wave category.
-- **Modified Sgarbossa criteria** (concordant STE ≥1 mm, concordant STD ≥1 mm in V1–V3, discordant STE:S ratio ≥0.25): apply when LBBB or ventricular paced rhythm are present.
-- Critically, **serial ECGs do not reliably evolve from subtle patterns to STEMI criteria** in total LAD occlusion: in 16/16 patients with serial ECGs, hyperacute T-waves never progressed to diagnostic STE. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- For the full OMI/NOMI framework see [[entities/Acute-Coronary-Syndrome]].
+In a retrospective national screening cohort of 17,685 consecutive elite English football players (mean age 17.5±4.4 years; 15.3% female; 2017–2024; blinded 2025 re-adjudication under 2017 International Criteria), isolated inferior TWI (≥1 mm without anterior/lateral TWI or other 2017 IC abnormalities) occurred in 594 athletes (3.4%): 505 (2.9%) partial (III and aVF only; zero had isolated II+aVF without III) and 89 (0.5%) complete (II, III, and aVF) ([[sources/Significance-Isolated-Inferior-BrJ-2026|Yamagata 2026 Inferior TWI]]). Isolated inferior TWI was more prevalent in males than females (3.8% vs 1.0%, P<0.001) and varied by ethnicity (partial: 4.8% Black, 3.6% Asian, 3.1% mixed-race, 2.3% White; complete: 1.0% Black, 0.4% White, 0.4% mixed-race, 0% Asian).
 
-### T-Wave Normal Values and Quantitative Descriptors (AHA/ACCF/HRS 2009)
-- **Normal T-wave polarity in adults ≥20 years**: inverted in aVR; upright or inverted in aVL, III, V1; upright in I, II, V3–V6
-- Normal T-wave amplitude in V2: up to 1.0–1.4 mV in men (up to 1.6 mV in men 18–29); 0.7–1.0 mV in women
-- T-wave in V5–V6 slightly negative (<0.1 mV) in only 2% of White men/women ≥60 — lateral T-wave negativity is clinically important
-- **Quantitative T-wave classification (leads I, II, aVL, V2–V6)**:
-  - **Inverted**: −0.1 to −0.5 mV
-  - **Deep negative**: −0.5 to −1.0 mV
-  - **Giant negative**: < −1.0 mV
-  - **Low**: <10% of R-wave amplitude in same lead
-  - **Flat**: between +0.1 and −0.1 mV in leads I, II, aVL (R wave >0.3 mV), V4–V6
-- **Giant T-wave inversion** (< −1.0 mV) is generally limited to three entities: **hypertrophic cardiomyopathy, NSTEMI, and neurological events** (especially intracranial hemorrhage)
-- Minor T-wave abnormalities: classify as "slight" or "indeterminate"; list most common causes; always compare with prior ECGs ([[sources/ecg-sttu-aha-2009]], rating: high)
+| Outcome / Echo Parameter | Normal ECG (n=15,263) | Partial Inferior TWI: III/aVF (n=505) | Complete Inferior TWI: II/III/aVF (n=89) | P Value |
+|---|---|---|---|---|
+| **Major cardiac pathology** | 9 (0.06%) | 0 (0%) | 4 (4.5%) | <0.001 |
+| **Relevant myocardial pathology** | NR | 0 (0%) | • 3 (3.4%): 1 HCM (16 mm, LGE)<br>• 2 nonischemic scars on CMR (normal echo) | NR |
+| **Minor cardiac condition** | 202 (1.3%) | 10 (2.0%) | 1 (1.1%) | 0.37 |
+| **Indexed LVEDD (mm/m²)** | 27.1±2.4 | 26.6±2.4 | 25.6±2.4 | <0.001 |
+| **Max LV wall thickness (mm)** | 9.0±1.4 | 9.4±1.3 | 9.7±1.6 | <0.001 |
+| **LVEF (%)** | 61.8±5.3 | 62.2±5.4 | 62.6±6.5 | 0.083 |
 
-### U Wave (AHA/ACCF/HRS 2009)
-- Mechanoelectric phenomenon: low-amplitude, low-frequency deflection following the T wave; most evident in V2–V3
-- Normal amplitude: ~0.33 mV or ~11% of T-wave amplitude in V2–V3
-- Heart-rate dependent: rarely present at HR >95 bpm; present in 90% of cases at HR <65 bpm
-- Apparent increased U-wave amplitude with hypokalemia is more likely **T-U fusion** than true U-wave increase; T-U fusion also occurs with sympathetic activation and prolonged QT (LQTS)
-- **Inverted U wave in V2–V5 is abnormal**: associated with acute ischemia (transient) and hypertension
-- Abnormal U waves are subtle and frequently overlooked; ECG report should include U wave statements when: U wave is inverted; U wave is merged with T; U wave amplitude exceeds T-wave amplitude ([[sources/ecg-sttu-aha-2009]], rating: high)
+All 4 major diagnoses in the complete inferior TWI group occurred in males (3 myocardial pathologies: 15-year-old Black athlete with asymmetric HCM and LGE, 22-year-old White and 18-year-old Black athletes with normal echo and nonischemic CMR scar; plus 1 incidental 24-year-old Black athlete with anomalous RCA); all returned to play via shared decision-making ([[sources/Significance-Isolated-Inferior-BrJ-2026|Yamagata 2026 Inferior TWI]]). Key limitations include retrospective verification bias (89.9% complete vs 10.9% partial underwent further testing), selective rather than universal CMR, single-sport/country sampling, female underrepresentation (only 2 complete inferior TWI cases), and low absolute myocardial event counts (n=3).
 
-## Hyperacute T-Waves
+### T-Wave Normal Values & Quantitative Descriptors
 
-Full detail: [[concepts/Hyperacute-T-waves]].
+In adults ≥20 years, normal T waves are inverted in aVR, upright or inverted in aVL/III/V1, and upright in I, II, and V3–V6 ([[sources/ecg-sttu-aha-2009|AHA/ACCF/HRS 2009 ST-T/U]]). Normal V2 amplitude reaches 1.0–1.4 mV in men (up to 1.6 mV at ages 18–29) and 0.7–1.0 mV in women; slightly negative V5–V6 T waves (<0.1 mV) occur in only 2% of White adults ≥60 years.
 
-- **Not defined by amplitude alone:** the T/R ratio discriminates a hyperacute T wave from benign early repolarisation, with excessive symmetry and increased T-wave "bulk" as additional features.
-- **The commonest OMI finding in subtle LAD occlusion** (85% of cases), and the one that serial ECGs rarely evolve past into diagnostic ST elevation. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- **de Winter morphology** — upsloping ST depression in V1–V6 with peaked T waves ± ST elevation in aVR — is a subset signifying proximal LAD occlusion.
-
-## Wellens Syndrome
-
-Full detail: [[concepts/Wellens-Syndrome]].
-
-- **Pattern:** deeply inverted T waves (>0.5 mV) in V2–V3–V4, occasionally V5, with significant QT prolongation, recorded in a pain-free state after chest pain, without ST elevation or new Q waves. ([[sources/ecg-ischemia-aha-2009]], rating: very high)
-- **It marks critical proximal LAD stenosis with collateral circulation,** and a high proportion proceed to anterior STEMI if unrecognised; stress testing is contraindicated.
-- **The identical pattern occurs after intracranial haemorrhage** ("CVA pattern"), the main non-coronary differential.
-
-## Sgarbossa Criteria
-
-Full detail: [[concepts/Sgarbossa-Criteria]].
-
-LBBB secondary ST-T changes mask ischaemia; only concordant or excessively discordant ST shifts indicate superimposed infarction:
-
-| Criterion | Finding | Performance |
+| T-Wave Descriptor (I, II, aVL, V2–V6) | Amplitude Criterion | Clinical Note |
 |---|---|---|
-| 1 | Concordant STE ≥1 mm in leads with positive QRS | High specificity, low sensitivity |
-| 2 | Concordant STD ≥1 mm in V1–V3 (leads with dominant S) | High specificity, low sensitivity |
-| 3 (original) | Discordant STE ≥5 mm in leads with negative QRS | Very low specificity and sensitivity |
-| 3 (modified) | Discordant STE:S ratio ≥0.25 in any lead | Improved accuracy; replaces the ≥5 mm rule |
+| **Inverted** | −0.1 to −0.5 mV | Compare with prior ECGs and lead context |
+| **Deep negative** | −0.5 to −1.0 mV | Assess for ischemia, Wellens, or cardiomyopathy |
+| **Giant negative** | <−1.0 mV | Mainly HCM, NSTEMI, or neurologic events (especially intracranial hemorrhage) |
+| **Low** | <10% of R-wave amplitude (same lead) | Nonspecific unless dynamic or associated with symptoms |
+| **Flat** | +0.1 to −0.1 mV (when R >0.3 mV in I, II, aVL, V4–V6) | Report as "slight" or "indeterminate" minor abnormality with common causes |
 
-- **RBBB and fascicular blocks do not require Sgarbossa criteria** — standard ST elevation thresholds apply.
-- **LBBB with concordant ST changes carries higher 30-day mortality** than LBBB with an enzyme rise but no concordant change, and the same criteria are applied to ventricular paced rhythms. ([[sources/ecg-ischemia-aha-2009]], rating: very high)
+### U-Wave Evaluation
 
-## Q-Wave Remodeling
+The U wave is a low-amplitude mechanoelectric deflection best seen in V2–V3, averaging ~0.33 mV (~11% of T-wave amplitude), present in 90% of recordings at HR <65 bpm and rare at HR >95 bpm ([[sources/ecg-sttu-aha-2009|AHA/ACCF/HRS 2009 ST-T/U]]). Apparent U-wave prominence in hypokalemia, sympathetic activation, or LQTS usually reflects **T-U fusion** rather than isolated U-wave enlargement. **Inverted U waves in V2–V5** are abnormal and indicate transient acute ischemia or hypertension. Reports should flag U waves when inverted, merged with the T wave, or exceeding T-wave amplitude.
 
-Full detail: [[concepts/Q-Wave-Remodeling]].
+## Knowledge Gaps
 
-- **Pathological Q waves** (≥0.02 s in V2–V3; ≥0.03 s and ≥0.1 mV in I, aVL, V4–V6, II, III, aVF) develop within hours of infarction and record depolarisation vectors directed away from the electrode.
-- **Presence tracks infarct size rather than transmurality:** 23% of reperfused STEMI patients have non-diagnostic ECGs at one week despite LGE-confirmed infarction, and 44% by five years as the infarct shrinks. ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
-- **Regression is pseudo-normalisation,** not healing: scar persists on LGE-CMR and electrically silent infarction carries equivalent prognosis to overt Q-wave infarction.
+- **LVH secondary ST-T versus superimposed ischemia:** No validated ECG criteria reliably separate chronic LVH secondary ST-T changes from acute subendocardial ischemia in hypertensive heart disease or HCM ([[sources/STT-mechanism-ACA-2026|ST-T Mechanism ACA 2026]]).
+- **Lack of prospective OMI outcome trials:** Although the 2022 ACC ECDP adds STEMI equivalents to narrow the sensitivity gap, no randomized outcome trial compares occlusion-based versus conventional STEMI activation pathways ([[sources/2022-ACC-Expert-JACC-2022|2022 ACC Chest Pain ECDP]]; [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025|LAD OMI EHJACC 2025]]).
+- **Unstandardized hyperacute T-wave cutoff:** Hyperacute T waves lack a guideline-endorsed quantitative threshold despite appearing in 85% of subtle LAD OMI cases ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025|LAD OMI EHJACC 2025]]).
+- **Injury current model precision:** Quantitative accuracy of the classical diastolic TP/PQ injury current model in human ischemia remains debated ([[sources/STT-mechanism-ACA-2026|ST-T Mechanism ACA 2026]]).
+- **Cross-setting baseline mismatch:** Clinical J+40 ms and stress-testing J-60/J-80 ms conventions are not interchangeable during serial comparison ([[sources/STT-mechanism-ACA-2026|ST-T Mechanism ACA 2026]]).
+- **Occult scar prevalence in athlete inferior TWI:** Selective CMR and low female/event counts leave true subclinical myocardial scar rates uncertain in complete inferior TWI and female athletes ([[sources/Significance-Isolated-Inferior-BrJ-2026|Yamagata 2026 Inferior TWI]]).
 
-## Contradictions / Open Questions
-- **LVH strain pattern vs. ischemia overlap:** The strain pattern (ST depression + T inversion in lateral leads) in LVH is mechanistically secondary, but clinically it can coexist with or mask underlying subendocardial ischemia in hypertensive or HCM patients — no validated ECG criteria reliably differentiate the two. ([[sources/STT-mechanism-ACA-2026]])
-- **Sgarbossa original vs. modified discordant criterion:** The original criterion 3 (discordant STE ≥5 mm) showed very low specificity and sensitivity in HERO-2 and is retained in the 2009 AHA ECG standard ([[sources/ecg-ischemia-aha-2009]], rating: very high). The 2022 ACC ED Acute Chest Pain ECDP now formally endorses both original and modified Sgarbossa criteria (noting sensitivity improvement from 52% to 91% with similar specificity in acute LAD occlusion) as STEMI equivalents in LBBB and ventricular paced rhythms, while confirming that new LBBB alone is no longer a STEMI equivalent. ([[sources/2022-ACC-Expert-JACC-2022]], rating: very high); ([[sources/STT-mechanism-ACA-2026]])
-- **Injury current theory completeness:** The injury current / diastolic current model of ST changes (TP/PQ baseline shift) is the dominant teaching model, but its quantitative accuracy in human ischemia has been questioned; alternative models exist. ([[sources/STT-mechanism-ACA-2026]])
-- **STEMI criteria inadequacy for occlusion MI:** Standard STEMI STE criteria have only 43% sensitivity for acute coronary occlusion by meta-analysis and miss 38% of total LAD TIMI-0 occlusions on all serial ECGs, and serial ECGs do not reliably evolve to STEMI criteria in subtle OMI. Expert interpretation and AI (PMCardio Queen of Hearts) both achieved 100% sensitivity on the first ECG for all LAD TIMI-0 cases. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high) The 2022 ACC ECDP partially bridges this gap by formally designating posterior MI, de Winter's sign, hyperacute T waves, subtle STE <1 mm with reciprocal STD, and modified Sgarbossa as STEMI equivalents warranting emergent angiography evaluation, yet retains the STEMI/NSTE-ACS framework and provides no prospective outcome trial comparing occlusion-based vs standard activation. See [[entities/Acute-Coronary-Syndrome]]. ([[sources/2022-ACC-Expert-JACC-2022]], rating: very high)
-- **Hyperacute T-wave definition:** No validated quantitative threshold exists for hyperacute T-waves — the most prevalent OMI ECG finding in subtle cases (85%). The T/R ratio approach has empirical support but no guideline-endorsed cutoff. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- **The ST measurement baseline is not standardised across settings.** Clinical reading measures at J+40 ms, whereas exercise testing measures at J−60 or J−80 ms when the J-point is not isoelectric; the two conventions are not interchangeable for serial comparison. ([[sources/STT-mechanism-ACA-2026]], rating: medium)
+## Related Topics & Sources
 
-## Connections
-- Part of [[concepts/ECG]] — the parent overview
-- Related to [[concepts/Cardiac-Action-Potential]]
-- Related to [[concepts/Cardiac-Repolarization]]
-- Related to [[concepts/Torsades-de-Pointes]]
-- Related to [[entities/Atrial-Fibrillation]]
-- Related to [[entities/HCM]]
-- Related to [[entities/Long-QT-Syndrome]]
-- Related to [[entities/Acute-Coronary-Syndrome]] — OMI ECG findings beyond STEMI criteria
-- Related to [[concepts/Hyperacute-T-waves]] — most common OMI ECG finding in subtle cases
-- Related to [[entities/Acute-Coronary-Syndrome]] — clinical context for ischemia-related ST-T changes
-- Related to [[sources/STT-mechanism-ACA-2026]]
-- Related to [[concepts/Q-Wave-Remodeling]]
-- Related to [[sources/qwave-mri-jacc-imaging-2012]]
-- Related to [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]]
-- Related to [[concepts/Wellens-Syndrome]] — proximal LAD T-wave warning pattern
-- Related to [[concepts/Sgarbossa-Criteria]] — LBBB ischemia recognition
-- Related to [[concepts/ECG-Ventricular-Hypertrophy]] — LVH secondary ST-T criteria and AHA terminology
-- Related to [[concepts/ECG-Conduction-Disturbances]] — secondary ST-T in LBBB/RBBB; concordance principles; AHA 2009 LBBB criterion 7 (negative concordance = abnormal)
-- Related to [[concepts/ECG-Lead-Standards]] — Mason-Likar not interchangeable for serial ST comparison; Cabrera sequence for infarction localization; right-sided leads (V3R/V4R) for RV infarction
+### Related Topics
+- [[concepts/ECG]]
+- [[concepts/Hyperacute-T-waves]]
+- [[concepts/Wellens-Syndrome]]
+- [[concepts/Sgarbossa-Criteria]]
+- [[concepts/Q-Wave-Remodeling]]
+- [[concepts/Cardiac-Memory]]
+- [[concepts/ECG-Ventricular-Hypertrophy]]
+- [[concepts/ECG-Conduction-Disturbances]]
+- [[concepts/ECG-Lead-Standards]]
+- [[concepts/Cardiac-Action-Potential]]
+- [[concepts/Cardiac-Repolarization]]
+- [[concepts/Torsades-de-Pointes]]
+- [[concepts/Sports-Cardiology-SDM]]
+- [[concepts/Athletes-Heart]]
+- [[concepts/Late-Gadolinium-Enhancement]]
+- [[concepts/Sudden-Cardiac-Death]]
+- [[entities/Acute-Coronary-Syndrome]]
+- [[entities/Atrial-Fibrillation]]
+- [[entities/HCM]]
+- [[entities/Long-QT-Syndrome]]
 
-## Sources
+### Sources
 - [[sources/2022-ACC-Expert-JACC-2022]]
 - [[sources/STT-mechanism-ACA-2026]]
 - [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]]
@@ -275,3 +183,5 @@ Full detail: [[concepts/Q-Wave-Remodeling]].
 - [[sources/ecg-bbb-aha-2009]]
 - [[sources/ECG-LAD-AMI-JACC-1999]]
 - [[sources/ecg-technology-aha-2007]]
+- [[sources/Cardiac-Memory-JACC-1993]]
+- [[sources/Significance-Isolated-Inferior-BrJ-2026]]

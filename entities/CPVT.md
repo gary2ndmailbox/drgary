@@ -19,7 +19,7 @@ summary: "Inherited arrhythmia syndrome defined by exercise- or emotion-triggere
 | [[entities/RYR2]] | CPVT1 hotspot architecture, domain-by-domain onset, variant catalog, and opposite CRDS loss-of-function phenotype |
 | [[entities/CASQ2]] | CPVT2 autosomal recessive and dominant mechanisms and AAV gene-therapy targets |
 | [[concepts/Calmodulinopathy]] | CALM1/2/3 regulatory-partner disease and neonatal bidirectional VT |
-| [[concepts/Bidirectional-Ventricular-Tachycardia]] | Hallmark arrhythmia mechanism and differential diagnosis including Andersen-Tawil syndrome |
+| [[concepts/VT-Management]] | Hallmark arrhythmia mechanism and differential diagnosis including Andersen-Tawil syndrome |
 | [[concepts/Left-Cardiac-Sympathetic-Denervation]] | Surgical technique, complication rates, and comparative channelopathy outcomes |
 
 ## Details
@@ -90,7 +90,7 @@ The HRS consensus establishes four diagnostic routes ([[sources/cpvt-jcm-2024]])
 - **Diagnostic arbiter:** a rare *RYR2* missense sits in 3% of healthy individuals, so a compelling phenotype gives only ~20:1 odds of variant causality; the exercise test remains the diagnostic arbiter. Per the 2013 HRS/EHRA/APHRS consensus, a CPVT1 pathogenic variant equals a clinical diagnosis and compels cascade testing plus consideration of prophylactic beta-blockade in asymptomatic carriers. ([[sources/inherited-arrhythmias-nrdp-2020]])
 - **PVC morphology and CPET:** late-coupled, LBBB pattern with inferior axis is most sensitive and specific, alongside higher workload onset, bigeminy at peak stress, QRS >120 ms, coupling interval >400 ms, and disappearance within the first minute of recovery. On CPET, the ventilatory anaerobic threshold consistently precedes ectopy. ([[sources/cpvt-jcm-2024]])
 - **Epinephrine challenge limitations:** missed up to 70% of *RYR2* carriers (n=81) who failed to reach target heart rate; protocol and criteria live in [[concepts/Pharmacological-Provocation-Testing]]. ([[sources/pharmacological-provocation-europace-2025]], rating: high)
-- Differential diagnosis of bidirectional VT (including Andersen-Tawil syndrome): [[concepts/Bidirectional-Ventricular-Tachycardia]].
+- Differential diagnosis of bidirectional VT (including Andersen-Tawil syndrome): [[concepts/VT-Management]].
 
 ### Giudicessi Diagnostic Scorecard
 A pre-test probability tool for *RYR2*-mediated CPVT requiring at least one exercise or Holter finding; integrating phenotype cuts the *RYR2* VUS rate from **48% to 7%**. ([[sources/cpvt-jcm-2024]])
@@ -150,7 +150,7 @@ Management follows a strict escalation sequence: **nonselective beta-blockade** 
 - Related to [[entities/RYR2]] — CPVT1 gene, variant landscape, and opposite CRDS loss-of-function phenotype
 - Related to [[entities/CASQ2]] — CPVT2, severity, and AAV gene-therapy target
 - Related to [[concepts/Calmodulinopathy]] — regulatory-partner form of CPVT
-- Related to [[concepts/Bidirectional-Ventricular-Tachycardia]] — hallmark arrhythmia and differential diagnosis
+- Related to [[concepts/VT-Management]] — hallmark arrhythmia and differential diagnosis
 - Related to [[concepts/Pharmacological-Provocation-Testing]] — exercise and epinephrine testing
 - Related to [[entities/Flecainide]] — first add-on antiarrhythmic drug
 - Related to [[concepts/Left-Cardiac-Sympathetic-Denervation]] — surgical escalation

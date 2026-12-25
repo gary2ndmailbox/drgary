@@ -2,59 +2,74 @@
 dg-publish: true
 title: "Q-Wave Remodeling"
 tags: [myocardial-infarction, electrocardiography, late-gadolinium-enhancement, stemi, cardiac-mri]
-last_updated: 2026-05-01
+last_updated: 2026-12-26
+aliases: ["Q-wave Regression", "Q-Wave Pseudo-Normalization", "Post-Infarction Q-Wave Loss"]
+summary: "Post-infarction Q-wave remodeling denotes progressive regression of pathological Q waves after reperfused MI, producing ECG pseudo-normalization while irreversible scar persists on LGE-CMR."
 ---
 
 # Q-Wave Remodeling
 
-## Definition
-Post-infarction Q-wave remodeling refers to the progressive regression (loss) of pathological Q waves on the ECG following reperfused myocardial infarction. It represents **pseudo-normalization** of the ECG — irreversible myocardial scar confirmed by LGE-CMR persists despite the ECG appearing normal. This phenomenon is increasingly common in the reperfusion era due to smaller residual infarct sizes after primary PCI, and has important clinical implications for the diagnosis of prior MI.
+## Introduction
 
-## Key Concepts
+Post-infarction Q-wave remodeling is the progressive regression (loss) of pathological Q waves on the 12-lead ECG following reperfused myocardial infarction. This process represents pseudo-normalization rather than myocardial healing: late gadolinium enhancement cardiac magnetic resonance (LGE-CMR) confirms persistent irreversible scar despite a normal-appearing tracing. Smaller residual infarct sizes in the primary PCI era make Q-wave loss increasingly common and limit the ECG for excluding prior infarction.
 
-### Prevalence and Time Course
-- At 1 week post-reperfused STEMI, **23% of patients** already have non-diagnostic ECGs by ESC/ACCF/AHA/WHF criteria, despite confirmed LGE-CMR infarction ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
-- By 5 years, the proportion of non-diagnostic ECGs **doubles to 44%**; all new non-diagnostic ECGs emerge within the first year — no further conversion between 1 and 5 years ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
-- Q-wave regression is more common in the modern reperfusion era compared to the pre-PCI era, because successful reperfusion results in smaller residual infarct sizes
+## Guideline Recommendations Summary
 
-### Determinant: Infarct Size, Not Transmurality
-- **The primary ECG determinant of Q-wave presence is total infarct size (endocardial extent), not transmural extent** — a principle consistent across multiple CMR validation studies ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
-- Transmural LGE may persist even when the ECG is non-diagnostic, provided the total infarct mass is below the threshold for surface ECG detection
-- A **relative infarct size of 6.2% of LV mass at 1 year** is the optimal threshold for predicting Q-wave presence: sensitivity 89%, specificity 74%, AUC 0.85 (95% CI 0.75–0.96) ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
-- Non-diagnostic ECGs are associated with significantly smaller infarct size, smaller area at risk, and smaller LV volumes vs diagnostic ECGs (all p<0.05)
-- A moderate positive correlation between relative infarct size and Q-wave count exists for anterior infarcts at long-term follow-up (r≈0.56–0.58); absent in the acute phase and uncertain for nonanterior infarcts ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Pathological Q-wave definition | • Retain the classical threshold of duration ≥40 ms and/or depth ≥25% of the R wave in the same lead<br>• Use ECG criteria alongside clinical context and imaging | 5th UDMI 2026 reverts to the classical threshold because it correlates better with transmural MI on CMR than alternative earlier UDMI definitions | 5th UDMI 2026: consensus task force, no formal COR/LOE ([[sources/5thMI-AHA-2026\|5th UDMI 2026]]) |
+| Silent or prior MI confirmation | • Do not rely on the ECG alone to diagnose or exclude prior MI, especially in nonanterior territories<br>• Confirm suspected prior MI with imaging, preferably LGE-CMR | • Q waves have poor specificity for isolated silent MI diagnosis and rising false-negative rates after primary PCI<br>• CMR detects persistent transmural or subendocardial scar below the ECG detection threshold | • 5th UDMI 2026: consensus task force, no formal COR/LOE ([[sources/5thMI-AHA-2026\|5th UDMI 2026]])<br>• CMR validation cohort, no formal COR/LOE ([[sources/qwave-mri-jacc-imaging-2012\|Florian et al. 2012]]) |
 
-### Location Dependence
-- **Anterior MIs** are reliably detected by ECG: all anterior MIs correctly localized in the Florian 2012 validation cohort
-- **Nonanterior (inferior/lateral) MIs** are disproportionately prone to non-diagnostic ECGs: lateral infarcts are frequently electrically silent; inferior MIs extending to the lateral wall are often mislocalised or missed
-- In 7 of 19 nonanterior Q-wave infarcts, the location or extent was misjudged by ECG vs LGE-CMR at baseline ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
-- Most new non-diagnostic ECGs at follow-up are in the nonanterior group, explained by smaller baseline infarct sizes in that territory and inherently lower ECG sensitivity for posterior/lateral myocardium
+## Detailed Discussion
 
-### Pseudo-Normalization vs True Normalization
-- LGE-CMR at 5-year follow-up confirms **persistent irreversible scar** in all patients including those with regressed Q waves — pseudo-normalization, not true healing ([[sources/qwave-mri-jacc-imaging-2012]], rating: high)
-- Infarct transmurality is maintained at 5 years in the majority: 14/15 anterior and 12/17 nonanterior transmural MIs persist despite Q-wave regression
-- The ECG normalization after MI was first described by Cox (Lancet 1967); LGE-CMR now provides definitive in vivo proof that scar persists throughout
-- LGE extent decreases in the first months post-infarction (infarct shrinkage 20→9 g at 5 years), which can drop the infarct below the 6.2% detection threshold — the mechanism of pseudo-normalization
+### Prevalence and Time Course After Reperfused STEMI
+In the primary PCI era, successful reperfusion limits residual infarct mass, producing much higher rates of Q-wave regression than the pre-reperfusion era ([[sources/qwave-mri-jacc-imaging-2012|Florian et al. 2012]], rating: high).
 
-### Clinical Implications
-- **ECG alone is insufficient to exclude prior MI**, particularly for nonanterior territories and in the reperfusion era
-- Electrically silent MIs (no Q waves but LGE-confirmed scar) carry a **prognosis equivalent to overt Q-wave MIs** — unrecognized MI represents a true clinical risk gap (Barbier 2006, Krittayaphong 2009, Kwong 2008)
-- **LGE-CMR is the recommended technique** to detect myocardial damage in patients with suspected previous MI and non-diagnostic ECG, especially nonanterior territories
-- The ESC/ACCF/AHA/WHF Q-wave criteria have a substantial and increasing false-negative rate in the reperfusion era
+| Time Post-STEMI | Non-Diagnostic ECG Rate | Trajectory Notes |
+| --- | --- | --- |
+| 1 week | 23% | Occurs despite LGE-CMR-confirmed infarction by ESC/ACCF/AHA/WHF criteria |
+| 1 year | ~44% | All new conversions from diagnostic to non-diagnostic ECGs occur during the first year |
+| 5 years | 44% | Double the 1-week rate; zero additional conversion between year 1 and year 5 |
 
-## Contradictions / Open Questions
-- **Era-dependence of the infarct size threshold:** The 6.2% cutoff (reperfusion era, Florian 2012) is substantially lower than the 17% reported by Kaandorp et al. (conservative therapy era) — the threshold cannot be extrapolated across eras or treatment strategies ([[sources/qwave-mri-jacc-imaging-2012]])
-- **Q-wave count as a quantitative proxy for infarct size:** Moderate correlation for anterior infarcts at long-term follow-up, but absent in the acute phase and uncertain in nonanterior infarcts — the number of Q waves is an unreliable quantitative infarct size marker ([[sources/qwave-mri-jacc-imaging-2012]])
-- **Applicability beyond ESC/ACCF/AHA/WHF criteria:** Only this criteria set was validated; Minnesota code, Novacode, and WHO MONICA may have different performance characteristics in the same population
-- **ECG confounders (LBBB, LVH, paced rhythm):** Excluded from the Florian 2012 validation cohort — Q-wave remodeling in the presence of these confounders is unstudied
+### Infarct Size Versus Transmurality
+Across CMR validation studies, the primary ECG determinant of pathological Q waves is **total infarct size (endocardial extent)** rather than transmural extent ([[sources/qwave-mri-jacc-imaging-2012|Florian et al. 2012]], rating: high). A transmural scar can yield a completely non-diagnostic ECG if total infarct mass sits below the surface detection threshold.
 
-## Connections
-- Part of [[concepts/ST-T-Changes]] — the parent overview
-- Related to [[concepts/Late-Gadolinium-Enhancement]] — LGE-CMR as reference standard for MI detection; pseudo-normalization concept
-- Related to [[concepts/ST-T-Changes]] — Q-wave criteria (ESC/ACCF/AHA/WHF); ECG interpretation in ischemia
-- Related to [[concepts/Myocardial-Viability]] — transmural LGE extent, scar persistence, viability thresholds
-- Related to [[entities/Acute-Coronary-Syndrome]] — STEMI, primary PCI reperfusion context
-- Related to [[sources/qwave-mri-jacc-imaging-2012]]
+- **Optimal 1-year threshold:** relative infarct size of **6.2% of LV mass** predicts Q-wave presence with 89% sensitivity, 74% specificity, and AUC 0.85 (95% CI 0.75 to 0.96).
+- **Group differences:** non-diagnostic ECGs correlate with significantly smaller infarct size, smaller area at risk, and smaller LV volumes compared with diagnostic ECGs (all p<0.05).
+- **Q-wave count correlation:** anterior infarcts show a moderate positive correlation between relative infarct size and Q-wave count at long-term follow-up (r ≈ 0.56 to 0.58), absent acutely and uncertain in nonanterior infarcts.
 
-## Sources
+### Territory Dependence and Mislocalization
+Anterior MIs are reliably detected: every anterior MI was correctly localized in the Florian 2012 validation cohort. By contrast, nonanterior (inferior and lateral) MIs disproportionately convert to non-diagnostic tracings because baseline infarct sizes tend to be smaller and lateral/posterior walls have inherently lower surface ECG sensitivity. In 7 of 19 nonanterior Q-wave infarcts, ECG misjudged either location or extent compared with LGE-CMR at baseline, and most new non-diagnostic tracings during follow-up occurred in the nonanterior group ([[sources/qwave-mri-jacc-imaging-2012|Florian et al. 2012]], rating: high).
+
+### Pseudo-Normalization Mechanism and Clinical Consequences
+Follow-up LGE-CMR at 5 years confirms persistent irreversible scar in all patients, including those whose Q waves disappeared — confirming pseudo-normalization first noted clinically by Cox (Lancet 1967) ([[sources/qwave-mri-jacc-imaging-2012|Florian et al. 2012]], rating: high). Transmurality persisted at 5 years in 14 of 15 anterior and 12 of 17 nonanterior transmural infarcts despite Q-wave regression. Early scar shrinkage during the first months post-MI (mean 20 g down to 9 g at 5 years) lowers total scar burden beneath the 6.2% detection threshold, erasing the surface Q wave while leaving scar intact.
+
+Clinically, electrically silent MIs (LGE-confirmed scar without pathological Q waves) carry a prognosis equivalent to overt Q-wave MIs (Barbier 2006, Krittayaphong 2009, Kwong 2008). Relying on the ECG alone therefore creates a real risk gap for unrecognized prior infarction, making [[concepts/Late-Gadolinium-Enhancement|LGE-CMR]] the preferred confirmatory test when prior MI is suspected despite a non-diagnostic ECG.
+
+## Other Subtopics & Evidences
+
+- **Comparison with older conservative-era cutoffs:** In the pre-PCI conservative therapy era, Kaandorp et al. reported a substantially higher infarct-size threshold (17% of LV mass) for Q-wave detection than the 6.2% reperfusion-era cutoff, highlighting how scar remodeling dynamics shifted with primary PCI ([[sources/qwave-mri-jacc-imaging-2012|Florian et al. 2012]], rating: high).
+- **Fifth Universal Definition context:** [[sources/5thMI-AHA-2026|5th UDMI 2026]] emphasizes CMR with LGE to confirm suspected silent or unrecognized myocardial infarction because Q waves alone carry poor specificity while post-reperfusion regression raises false-negative rates.
+
+## Knowledge Gaps
+
+- **Era-dependence of infarct-size cutoffs:** The 6.2% LV-mass threshold (reperfusion era) diverges markedly from the 17% conservative-era threshold and cannot be extrapolated universally across eras or treatment strategies ([[sources/qwave-mri-jacc-imaging-2012|Florian et al. 2012]]).
+- **Q-wave count as a quantitative proxy:** Because correlation with infarct size is only moderate for chronic anterior MI, absent acutely, and uncertain in nonanterior MI, Q-wave count is unreliable for sizing infarcts ([[sources/qwave-mri-jacc-imaging-2012|Florian et al. 2012]]).
+- **ECG criteria generalizability:** Only ESC/ACCF/AHA/WHF Q-wave criteria were validated in Florian 2012; Minnesota Code, Novacode, and WHO MONICA criteria may exhibit different sensitivity and regression rates.
+- **Excluded ECG confounders:** Patients with LBBB, LVH, or ventricular paced rhythms were excluded from Florian 2012, leaving Q-wave remodeling in the presence of those confounders unstudied.
+
+## Related Topics & Sources
+
+### Related Topics
+
+| Topic | Focus |
+| --- | --- |
+| [[concepts/ST-T-Changes]] | Parent overview of ischemia, Q-wave criteria, and repolarization changes |
+| [[concepts/ECG]] | Master 12-lead ECG interpretation hub |
+| [[concepts/Late-Gadolinium-Enhancement]] | LGE-CMR reference standard demonstrating persistent scar |
+| [[concepts/Myocardial-Viability]] | Transmural scar thresholds and viability interpretation |
+| [[entities/Acute-Coronary-Syndrome]] | Primary PCI reperfusion context for post-MI remodeling |
+
+### Sources
 - [[sources/qwave-mri-jacc-imaging-2012]]
+- [[sources/5thMI-AHA-2026]]

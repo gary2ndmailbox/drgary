@@ -123,7 +123,7 @@ Arrhythmia subtypes detected more often with monitoring, with wide intervals:
 ## Key Concepts Mentioned
 - [[concepts/Syncope]] — the condition; ASPIRED is the first randomized test of whether the diagnostic yield of ambulatory monitoring converts into patient benefit, and it does not
 - [[concepts/Vasovagal-Syncope]] — the commonest cause of syncope and the population in which monitoring is least likely to be diagnostic
-- [[concepts/Carotid-Sinus-Syndrome]] — a reflex cause that ambulatory ECG monitoring cannot detect, relevant to the trial's null result
+- [[concepts/Syncope]] — a reflex cause that ambulatory ECG monitoring cannot detect, relevant to the trial's null result
 - [[concepts/Orthostatic-Hypotension]] — another non-arrhythmic mechanism unaffected by rhythm monitoring
 - [[concepts/Sudden-Cardiac-Death]] — relevant to the arrhythmia subtypes detected more often (non-sustained VT, pauses, bradycardia)
 - [[entities/Atrial-Fibrillation]] — detected arrhythmia driving anticoagulation decisions in some trial patients

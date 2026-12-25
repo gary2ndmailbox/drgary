@@ -1,73 +1,92 @@
 ---
 dg-publish: true
-title: "Hyperacute T-waves"
+title: "Hyperacute T-Waves"
 tags: [occlusion-MI, ECG-diagnosis, LAD-occlusion, myocardial-ischemia, hyperacute-T-waves]
-last_updated: 2026-05-03
+last_updated: 2026-12-26
+aliases: ["HATW", "Hyperacute T-waves", "Hyperacute T wave", "de Winter Pattern"]
+summary: "Hyperacute T-waves are disproportionately large, broad, symmetric T-waves representing early acute coronary occlusion (OMI), including the de Winter variant and the first validated quantitative HATW score."
 ---
 
-# Hyperacute T-waves
+# Hyperacute T-Waves
 
-## Definition
-Hyperacute T-waves (HATWs) are tall, broad, often symmetric T-waves that appear in the earliest phase of acute myocardial ischaemia due to coronary occlusion. They represent one of the earliest ECG manifestations of OMI, preceding — or in many cases replacing — diagnostic ST-elevation. They are **not defined by amplitude alone**; the critical feature is a disproportionately large T-wave relative to the QRS complex, particularly an elevated T-wave to R-wave amplitude ratio in the anterior leads, combined with excessive symmetry and increased T-wave "bulk" (area under the curve relative to QRS amplitude).
+## Introduction
 
-The first validated quantitative definition (Meyers et al. 2025) defines HATWs by two components: **T-wave magnitude** (area under the curve from J-point to T-wave end, relative to total QRS amplitude) and **T-wave symmetry** (time from T-wave peak to end relative to time from J-point to T-wave peak), combined via logistic regression into a unitless HATW score between 0 and 1. A per-ECG threshold of ≥2 contiguous leads with mean HATW score ≥0.7 achieves 98–99% specificity for OMI, matching the specificity of STEMI criteria. ([[sources/hatw-jacc-advances-2025]], rating: very high)
+Hyperacute T-waves (HATWs) are tall, broad, often symmetric T-waves that arise during early acute myocardial ischemia and frequently substitute for, rather than precede, diagnostic ST-segment elevation. Defined by proportionality to the QRS complex rather than peak amplitude alone, HATWs are the most common ECG sign in subtle occlusion myocardial infarction (OMI). The 2022 ACC Chest Pain pathway classifies both HATWs and the de Winter variant as STEMI equivalents warranting emergent angiography evaluation.
 
-## Key Concepts
+## Guideline Recommendations Summary
 
-### Mechanism and Timing
-- Hyperacute T-waves reflect early subepicardial ischaemia: the still-intact subendocardium repolarizes before the ischaemic subepicardium → T-wave vectors are directed toward the ischaemic zone → tall, wide T-waves in leads facing that zone.
-- They are classically described as a transitional finding preceding ST-elevation. However, **this transition is not reliable**: in a cohort of 20 total LAD occlusions (TIMI-0) with hyperacute T-waves on their first ECG, 16/16 (100%) who had subsequent serial ECGs never evolved to STEMI criteria. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- Prevalence: **85% of total LAD occlusions not meeting STEMI criteria** had hyperacute T-waves — making it the single most common OMI ECG finding in subtle cases. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Emergent triage of HATWs | • Treat HATWs (after excluding electrolyte disturbance or significant LVH) as a STEMI equivalent requiring emergent coronary angiography evaluation<br>• Apply expert ECG over-reading or validated AI interpretation when STEMI thresholds are absent | • 2022 ACC ECDP and 2017 ESC STEMI guidelines recognize HATWs conceptually but supply no quantitative cutoff<br>• Meyers et al. 2025 supplies the first validated software-based HATW score (≥2 contiguous leads ≥0.7) | ACC 2022 ECDP: expert consensus pathway, no formal COR/LOE ([[sources/2022-ACC-Expert-JACC-2022\|ACC 2022 ECDP]]) |
+| de Winter pattern | • Treat upsloping ST depression >1 mm in precordial leads with tall, symmetric peaked T waves (± aVR STE) as a proximal LAD occlusion equivalent<br>• Activate emergent coronary angiography without awaiting classic ST elevation | • Explicitly listed as a standalone STEMI equivalent in the 2022 ACC ECDP<br>• Poorly captured by the 2-variable HATW score; requires a 3-variable extension incorporating ST depression | ACC 2022 ECDP: expert consensus pathway, no formal COR/LOE ([[sources/2022-ACC-Expert-JACC-2022\|ACC 2022 ECDP]]) |
+| Quantitative HATW score | • Combine T-wave area relative to QRS amplitude with T-wave symmetry via automated software<br>• Threshold of ≥2 contiguous leads with mean score ≥0.7 yields 98% to 99% specificity for OMI | • Amplitude-only cutoffs cannot achieve 98% specificity with >10% sensitivity<br>• Requires automated computation and is not feasible for manual bedside calculation | Validation study, no formal guideline COR/LOE ([[sources/hatw-jacc-advances-2025\|Meyers et al. 2025 HATW]]) |
 
-### Morphologic Features
-- The T/R amplitude ratio is the key discriminator between hyperacute T-waves and normal variant early repolarization (benign early repolarization): in anterior OMI, R-wave amplitude is reduced (loss of septal/anterior voltage) while T-wave amplitude is preserved or increased → elevated ratio. In benign early repolarization, both R-wave and T-wave amplitudes are large. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- The "bulk" of the T-wave — its width and area under the curve relative to QRS size — is considered more important than peak amplitude.
-- Excessive T-wave symmetry (equal ascending and descending limbs) distinguishes hyperacute T-waves from the typical asymmetric T-wave of normal repolarisation.
-- Smith's formula (for subtle anterior OMI vs benign early repolarization): uses R-wave amplitude in V4, corrected QT interval, and STE 60 ms after the J-point in V3. Driver et al. added total QRS amplitude in V2 to improve the model.
+## Detailed Discussion
 
-### de Winter Pattern (Hyperacute T-wave Variant)
-- A specific hyperacute T-wave variant signifying proximal LAD occlusion: upsloping ST depression in V1–V6 + peaked ("hyperacute") T-waves, with or without STE in aVR.
-- The mechanism is identical to hyperacute T-waves; the upsloping STD reflects the specific pattern of ischaemia in tight proximal LAD occlusion.
-- Recognised in the 2022 ACC Chest Pain guideline as a criterion for emergent cath lab activation. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
-- Listed as an OMI ECG finding in the STEMI criteria failure cohort (included within the hyperacute T-wave category). ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+### Mechanism and Non-Evolution on Serial ECGs
+HATWs reflect early subepicardial ischemia: intact subendocardial myocytes repolarize ahead of ischemic subepicardial tissue, directing the T-wave vector toward the ischemic zone to produce tall, wide positive T waves in overlying leads. Traditional teaching portrays HATWs as a brief transitional stage preceding classic ST-segment elevation, but serial ECG evidence contradicts that expectation.
 
-### AI Recognition
-- The PMCardio Queen of Hearts AI model correctly identified hyperacute T-waves in all 20 subtle LAD OMI cases, as demonstrated by saliency maps highlighting the T-wave morphology in V2–V4. The exact computational mechanism by which the model recognises hyperacute T-waves is not fully understood. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high)
+In the DOMI-ARIGATO LAD TIMI-0 sub-study, 17 of 20 (85%) total LAD occlusions that never met STEMI criteria exhibited HATWs, and 16 of 16 patients with serial pre-angiography ECGs never evolved to diagnostic ST-segment elevation ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025|Meyers et al. 2025]], rating: high). A separate published cohort of 17 TIMI-0 LAD patients with diagnostic HATWs on initial ECG similarly showed zero evolution to diagnostic ST-elevation on serial tracings ([[sources/hatw-jacc-advances-2025|Meyers et al. 2025 HATW]], rating: very high).
 
-### Quantitative HATW Score (Meyers et al. 2025)
-- The first objective, validated HATW definition was derived from 1,261 patients (2,079 ECGs) with expert-annotated HATWs across 5 international PCI centers, and validated in a separate 1,395-patient cohort. ([[sources/hatw-jacc-advances-2025]], rating: very high)
-- **Components:** T-wave magnitude (area under curve J-point to T-wave end, relative to total QRS amplitude) + T-wave symmetry (time from T-wave peak to end relative to time from J-point to T-wave peak). Combined via 2-layer feedforward neural network into a score 0–1.
-- **Lead eligibility criteria:** not aVR; QRS ≤110 ms; QRS amplitude ≥0.1 mV; positive T-wave ≥0.1 mV; T-wave start-to-peak and peak-to-end each ≥40 ms; T-wave neither inverted nor biphasic. Lead V₁ excluded (insufficient HATW annotations).
-- **Per-ECG threshold:** ≥2 contiguous leads with mean HATW score ≥0.7.
-- **Performance (validation, non-STEMI patients, n=1,300):** 98.4% specificity, 20.7% sensitivity, 47.4% PPV, 94.5% NPV, LR+ 12.54, LR− 0.81. Using expert chart review OMI definition: 99.6% specificity, 30.3% sensitivity, LR+ 72.10.
-- **All-patients comparison:** HATW score (97% spec, 45% sens) vs STEMI criteria (97% spec, 41% sens) — not statistically different. HATW score and/or STEMI criteria: 96% spec, 53% sens.
-- **T-wave amplitude alone is insufficient:** could not achieve 98% specificity and >10% sensitivity simultaneously. The ratio of T-wave area to QRS amplitude significantly outperformed simple amplitude.
-- **Clinical yield:** Of 38 patients with negative STEMI criteria but positive HATW score, 32 (84%) had a culprit lesion causing AMI; only 5 (13%) ruled out by serial negative troponins.
-- **Practical limitation:** The HATW score requires automated software for T-wave area measurement — not feasible as a bedside hand calculation. Intended as a tool for AI/automated ECG interpretation systems rather than manual use.
-- Analysis divided into 3 lead groups (limb leads, V₁–V₃, V₄–V₆) because HATW characteristics differ by lead group.
-- A 3-variable version adding ST-segment depression (to capture de Winter T-waves and reciprocal STD) was also developed (see supplement). ([[sources/hatw-jacc-advances-2025]], rating: very high)
+### Morphologic Features and Differential Diagnosis
+The key visual discriminator between anterior HATWs and benign early repolarization is **proportionality**, not absolute T-wave height ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025|Meyers et al. 2025]], rating: high):
 
-### Clinical Significance
-- Hyperacute T-waves in the appropriate clinical context (chest pain, risk factors) should prompt expert ECG review or AI-assisted interpretation, even in the absence of STEMI criteria.
-- The 2022 ACC Chest Pain guideline and 2017 ESC STEMI guideline acknowledged hyperacute T-waves as a STEMI equivalent requiring emergent reperfusion, but previously provided no quantitative definition — the Meyers et al. 2025 HATW score is the first to fill this gap. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high) ([[sources/hatw-jacc-advances-2025]], rating: very high)
-- 42% of HATW-positive OMI patients (TIMI 0–1) did not receive angiography within 90 minutes despite ACC recommendations — a significant care gap. ([[sources/hatw-jacc-advances-2025]], rating: very high)
+| Feature | Hyperacute T-Waves (Anterior OMI) | Benign Early Repolarization / Normal Variant |
+| --- | --- | --- |
+| T/R amplitude ratio | • Elevated ratio<br>• R-wave amplitude drops while T wave stays tall or grows | • Preserved ratio<br>• Both R-wave and T-wave amplitudes are large |
+| T-wave bulk (area) | Broad base and large area relative to QRS size | Narrower relative to QRS amplitude |
+| Symmetry | Excessive symmetry (equal ascending and descending limbs) | Asymmetric (slower upslope, steeper downslope) |
+| Clinical context | Acute ischemic symptoms; exclude hyperkalemia and significant LVH | Often asymptomatic young adults; stable vs prior tracings |
 
-## Contradictions / Open Questions
-- **First quantitative definition now exists, but external validation needed:** The Meyers et al. 2025 HATW score (T-wave magnitude + symmetry, ≥0.7 in 2 contiguous leads) is the first validated quantitative HATW definition with clinically useful performance. However, it requires external validation in independent cohorts, lower-prevalence populations, and diverse racial/ethnic groups (race-stratified performance data were not available). ([[sources/hatw-jacc-advances-2025]], rating: very high)
-- **Software dependency:** The HATW score cannot be calculated by hand — it requires automated software measurement of T-wave area. This limits bedside applicability; the primary near-term use is in AI/automated ECG interpretation systems. ([[sources/hatw-jacc-advances-2025]], rating: very high)
-- **Incomplete morphology capture:** T-wave magnitude and symmetry do not capture all HATW features used by experts (T-wave concavity, reciprocal negative hyperacute T-waves, comparison with prior ECG). A 3-variable score adding ST-segment depression partially addresses this. ([[sources/hatw-jacc-advances-2025]], rating: very high)
-- **Do hyperacute T-waves evolve to STEMI criteria?** The traditional teaching is that hyperacute T-waves are a transitional stage that will evolve to classic ST-elevation. The DOMI-ARIGATO sub-study directly contradicts this: 16/16 cases with serial ECGs never evolved to STEMI criteria. Meyers et al. 2025 reinforce this: a separate published cohort of 17 TIMI-0 LAD patients with diagnostic HATWs on first ECG — none developed diagnostic STE on subsequent serial ECGs. ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]], rating: high) ([[sources/hatw-jacc-advances-2025]], rating: very high)
-- **de Winter T-waves not fully captured:** The 2-variable HATW score does not optimally identify de Winter T-waves (which feature ST depression in leads with hyperacute T-waves). A 3-variable score incorporating ST-segment depression is under development. ([[sources/hatw-jacc-advances-2025]], rating: very high)
+For subtle anterior OMI versus benign early repolarization, **Smith's formula** incorporates R-wave amplitude in V4, corrected QT interval, and ST elevation 60 ms after the J-point in V3; **Driver et al.** added total QRS amplitude in V2 to refine discrimination.
 
-## Connections
-- Part of [[concepts/ST-T-Changes]] — the parent overview
-- Related to [[entities/Acute-Coronary-Syndrome]] — hyperacute T-waves are the most common OMI ECG finding in subtle cases
-- Related to [[concepts/ST-T-Changes]] — mechanism of T-wave changes in ischaemia; de Winter pattern
-- Related to [[entities/PMCardio-Queen-of-Hearts]] — AI model that reliably identifies hyperacute T-waves via saliency mapping
-- Related to [[entities/Acute-Coronary-Syndrome]] — clinical context for hyperacute T-waves
-- Related to [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]]
-- Related to [[sources/hatw-jacc-advances-2025]] — first quantitative HATW definition and validation
+### de Winter Pattern (Proximal LAD Variant)
+The de Winter pattern is a specific HATW variant indicating tight proximal LAD occlusion: upsloping ST-segment depression (>1 mm) in V1 to V6 coupled with peaked, symmetric hyperacute T waves, with or without ST elevation in aVR ([[sources/2022-ACC-Expert-JACC-2022|ACC 2022 ECDP]], rating: very high; [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025|Meyers et al. 2025]], rating: high). Its electrophysiologic basis parallels classic HATWs, modified by a baseline ST-depression shift during severe proximal LAD ischemia. It is recognized in the 2022 ACC Chest Pain pathway as an indication for immediate coronary angiography.
 
-## Sources
+### Quantitative HATW Score and Diagnostic Performance
+[[sources/hatw-jacc-advances-2025|Meyers et al. 2025 HATW]] (rating: very high) derived the first objective quantitative HATW definition from 1,261 patients (2,079 ECGs) across 5 international PCI centers and validated it in a separate 1,395-patient cohort. Two variables — T-wave magnitude (area under the curve from J-point to T-wave end divided by total QRS amplitude) and T-wave symmetry (peak-to-end time divided by J-point-to-peak time) — feed a 2-layer feedforward neural network generating a unitless score from 0 to 1 across 3 separate lead groups (limb leads, V1 to V3, and V4 to V6).
+
+- **Lead eligibility rules:** exclude aVR and V1 (insufficient annotations); require QRS ≤110 ms, QRS amplitude ≥0.1 mV, positive T-wave ≥0.1 mV, start-to-peak and peak-to-end durations each ≥40 ms, and neither inverted nor biphasic T waves.
+- **Per-ECG positive threshold:** ≥2 contiguous leads with mean HATW score ≥0.7.
+
+| Cohort / Comparison | Specificity | Sensitivity | Additional Metrics |
+| --- | --- | --- | --- |
+| Validation, non-STEMI (n=1,300) | 98.4% | 20.7% | • PPV 47.4%, NPV 94.5%<br>• LR+ 12.54, LR- 0.81 |
+| Expert chart-review OMI definition | 99.6% | 30.3% | LR+ 72.10 |
+| All patients: HATW score alone | 97% | 45% | Not statistically different from STEMI criteria |
+| All patients: STEMI criteria alone | 97% | 41% | Comparable specificity baseline |
+| All patients: HATW score and/or STEMI | 96% | 53% | Incremental sensitivity with 1% specificity cost |
+
+Among 38 patients with negative STEMI criteria but positive HATW scores, 32 (84%) had a culprit lesion causing acute MI, whereas only 5 (13%) were ruled out by serial negative troponins. By contrast, T-wave amplitude alone could not simultaneously achieve 98% specificity and >10% sensitivity.
+
+## Other Subtopics & Evidences
+
+- **Care gap in reperfusion timing:** Despite ACC guidance endorsing emergent angiography, 42% of HATW-positive OMI patients with TIMI 0 to 1 flow did not undergo angiography within 90 minutes ([[sources/hatw-jacc-advances-2025|Meyers et al. 2025 HATW]], rating: very high).
+- **AI recognition:** In the DOMI-ARIGATO LAD TIMI-0 cohort, [[entities/PMCardio-Queen-of-Hearts|PMCardio Queen of Hearts]] achieved 100% sensitivity across all 53 LAD TIMI-0 cases (including all 20 missed by standard STEMI criteria), with saliency maps highlighting precordial T-wave morphology in V2 to V4; the exact internal computational weighting remains opaque ([[sources/failure-stemi-criteria-lad-omi-ehjacc-2025|Meyers et al. 2025]], rating: high).
+- **Three-variable extension:** A 3-variable supplemental model adding ST-segment depression was developed to better capture de Winter morphology and reciprocal ST depression ([[sources/hatw-jacc-advances-2025|Meyers et al. 2025 HATW]], rating: very high).
+
+## Knowledge Gaps
+
+- **External and demographic validation:** The quantitative HATW score needs validation in independent lower-prevalence cohorts and across diverse racial and ethnic groups, as race-stratified performance data were unavailable ([[sources/hatw-jacc-advances-2025|Meyers et al. 2025 HATW]]).
+- **Software dependency:** Because T-wave area-to-QRS computation cannot be performed reliably by hand, clinical deployment is currently restricted to automated and AI-assisted ECG platforms ([[sources/hatw-jacc-advances-2025|Meyers et al. 2025 HATW]]).
+- **Incomplete morphology capture:** Two-variable magnitude and symmetry metrics omit T-wave concavity, reciprocal negative HATWs, and comparison against prior ECGs; the 3-variable extension incorporating ST depression remains under development ([[sources/hatw-jacc-advances-2025|Meyers et al. 2025 HATW]]).
+- **de Winter detection:** The baseline 2-variable score does not optimally detect de Winter T waves because ST depression accompanies the peaked T wave in the same leads ([[sources/hatw-jacc-advances-2025|Meyers et al. 2025 HATW]]).
+- **Guideline operationalization:** Although the 2022 ACC Chest Pain pathway and 2017 ESC STEMI guideline classify HATWs as STEMI equivalents, neither yet embeds a formal quantitative definition.
+
+## Related Topics & Sources
+
+### Related Topics
+
+| Topic | Focus |
+| --- | --- |
+| [[concepts/ST-T-Changes]] | Parent overview of primary vs secondary ST-T changes and OMI patterns |
+| [[concepts/ECG]] | Master 12-lead ECG interpretation hub |
+| [[concepts/Wellens-Syndrome]] | Post-ischemic anterior T-wave inversion warning pattern |
+| [[concepts/Sgarbossa-Criteria]] | Parallel OMI detection toolkit for LBBB and ventricular pacing |
+| [[entities/Acute-Coronary-Syndrome]] | Clinical context and OMI/NOMI framework |
+| [[entities/PMCardio-Queen-of-Hearts]] | AI ECG model highlighting anterior HATW morphology |
+
+### Sources
 - [[sources/failure-stemi-criteria-lad-omi-ehjacc-2025]]
 - [[sources/hatw-jacc-advances-2025]]
+- [[sources/2022-ACC-Expert-JACC-2022]]

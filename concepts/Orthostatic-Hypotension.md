@@ -1,96 +1,79 @@
 ---
 dg-publish: true
 title: "Orthostatic Hypotension"
-tags: [orthostatic-hypotension, autonomic-dysfunction, syncope, neurogenic-OH, dysautonomia]
-last_updated: 2026-05-23
+tags: [orthostatic-hypotension, autonomic-dysfunction, neurogenic-oh, syncope, dysautonomia]
+last_updated: 2026-12-26
+aliases: ["OH", "Postural Hypotension", "Neurogenic Orthostatic Hypotension"]
+summary: "Clinical guide to initial, classic, delayed, and neurogenic orthostatic hypotension, integrating ACC/AHA/HRS 2017 and ESC 2018 syncope guidelines with the Hospital Authority bedside protocol."
 ---
 
 # Orthostatic Hypotension
 
-## Definition
-**Orthostatic hypotension (OH)** is defined as a drop in systolic BP ≥20 mmHg or diastolic BP ≥10 mmHg with assumption of an upright posture from supine. [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
+## Introduction
+Orthostatic hypotension (OH) is defined as a sustained drop in systolic BP ≥20 mmHg or diastolic BP ≥10 mmHg upon assuming an upright posture from supine. Subtypes include initial (immediate, within 15 seconds), classic (within 3 minutes), delayed (>3 minutes), and neurogenic OH caused by central or peripheral autonomic failure rather than dehydration or medications alone. OH accounts for roughly 9% of community syncope presentations and carries substantially elevated mortality when autonomic failure is present.
 
-**Subtypes**:
-- **Initial (immediate) OH**: Transient BP decrease within 15 seconds of standing, with presyncope or syncope
-- **Classic OH**: Sustained reduction of systolic BP ≥20 mmHg or diastolic ≥10 mmHg within 3 minutes of upright posture
-- **Delayed OH**: Sustained reduction of systolic BP ≥20 mmHg (or ≥30 mmHg in supine hypertension) or diastolic ≥10 mmHg that takes >3 minutes to develop; gradual decline until threshold reached; may progress to classic OH in 54% over 10 years
-- **Neurogenic OH**: OH due to autonomic nervous system dysfunction; NOT solely due to environmental triggers (dehydration or drugs); caused by central or peripheral autonomic nerve lesions
+## Guideline Recommendations Summary
 
-## Key Concepts
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Diagnostic evaluation and active standing | • Measure BP and HR supine and through 3 min active standing at initial evaluation; extend to ≥10 min if delayed OH suspected<br>• ESC 2018 confirms OH syncope when SBP fall ≥20 mmHg, DBP fall ≥10 mmHg, or SBP <90 mmHg reproduces symptoms | • ESC 2018 adds continuous beat-to-beat BP for suspected short-lived variations such as initial OH (IIb, C)<br>• Both societies recommend tilt testing for delayed OH | • ESC 2018: I/C (active stand), IIb/C (continuous BP), IIa/B (tilt) ([[sources/2018-ESC-Guidelines-EHJ-2018\|ESC 2018 Syncope]])<br>• ACC/AHA/HRS 2017: IIa/B-NR (tilt for delayed OH) ([[sources/syncope-aha-acc-hrs-2017\|ACC/AHA/HRS 2017]]) |
+| Autonomic testing and 24-h ABPM | • Formal autonomic evaluation useful when neurodegenerative disease or autonomic failure is suspected<br>• Assess nocturnal and supine hypertension | • ESC 2018 explicitly recommends 24-h ABPM to detect nocturnal hypertension (I, B) and Valsalva/deep-breathing tests (IIa, B)<br>• ACC/AHA/HRS 2017 covers autonomic referral (IIa, C-LD) without grading ABPM | • ESC 2018: I/B (ABPM nocturnal HTN), IIa/B (Valsalva/deep breathing), IIa/C (ABPM daily OH)<br>• ACC/AHA/HRS 2017: IIa/C-LD (autonomic referral) |
+| Education, fluids, salt, and drug withdrawal | • Educate patients on diagnosis, prognosis, and trigger avoidance<br>• Optimize hydration (2 to 3 L/d) and salt (10 g/d NaCl absent HTN) and reduce or stop offending drugs | • ESC 2018 grades education and fluid/salt I/C and drug modification IIa/B<br>• ACC/AHA/HRS 2017 grades acute water ingestion I/B-R (≥240 to 480 mL pressor effect) and drug/dehydration management IIb/C-LD | • ESC 2018: I/C (education; salt/fluid), IIa/B (drug modification)<br>• ACC/AHA/HRS 2017: I/B-R (acute water), IIb/C-LD (drug/dehydration OH) |
+| Physical measures (PCM, compression, head-up tilt) | • Isometric PCM (leg crossing, squatting) and waist-high/abdominal compression reduce venous pooling<br>• Head-up tilt sleeping (>10 degrees) limits nocturnal diuresis and expands volume | ESC 2018 upgrades head-up tilt sleeping to IIa/C versus ACC/AHA/HRS 2017 IIb/C-LD | • ESC 2018: IIa/B (binders/stockings), IIa/C (PCM; head-up tilt)<br>• ACC/AHA/HRS 2017: IIa/C-LD (PCM; compression), IIb/C-LD (head-up tilt) |
+| Pharmacotherapy (midodrine, fludrocortisone, droxidopa, pyridostigmine) | • Midodrine is well supported for persistent symptomatic OH<br>• Fludrocortisone, droxidopa, and pyridostigmine serve as additional options depending on comorbidities and supine BP | • Fludrocortisone: ESC 2018 IIa/C (and HA handbook first-line) vs ACC/AHA/HRS 2017 IIb/C-LD<br>• Droxidopa: ACC/AHA/HRS 2017 IIa/B-R; ESC 2018 notes short-term benefit lost after 8 wk<br>• Pyridostigmine: ACC/AHA/HRS 2017 IIb/C-LD (less supine HTN) | • Midodrine: IIa/B (ESC), IIa/B-R (AHA)<br>• Fludrocortisone: IIa/C (ESC), IIb/C-LD (AHA)<br>• Droxidopa: IIa/B-R (AHA)<br>• Pyridostigmine: IIb/C-LD (AHA) |
 
-### Pathophysiology
-- Standing → gravitational blood pooling (500–800 mL) in splanchnic and lower limb venous beds → reduced venous return → decreased cardiac output
-- Normal response: autonomic-mediated vasoconstriction + heart rate increase + increased cardiac contractility
-- OH = failure of these compensatory autonomic mechanisms [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- **Neurogenic OH mechanism**: Defective vasoconstrictor response from:
-  - **Central autonomic degenerative disorders**: Multiple system atrophy (MSA), Parkinson's disease, Lewy body dementia
-  - **Peripheral autonomic dysfunction**: Pure autonomic failure, diabetic autonomic neuropathy, amyloidosis, immune-mediated neuropathies, hereditary sensory and autonomic neuropathies, inflammatory neuropathies, HIV, porphyria, vitamin B12 deficiency
+## Detailed Discussion
 
-### Clinical Features
-- Syncope or presyncope in upright position
-- Neurogenic OH distinguishing features: persistent and progressive generalized weakness, fatigue, visual blurring, cognitive slowing, leg buckling, "coat hanger" headache (trapezius ischemia)
-- Symptoms provoked or exacerbated by exertion, prolonged standing, meals, increased ambient temperature
-- Delayed OH may cause syncope only after prolonged standing — often missed with routine 3-minute orthostatic vital signs
+### Classification, Pathophysiology, and Epidemiology
+- **Subtypes and progression:** Initial OH causes transient BP drop within 15 seconds of standing; classic OH occurs within 3 minutes; delayed OH develops after >3 minutes (≥20 mmHg SBP or ≥30 mmHg in supine hypertension, or ≥10 mmHg DBP) and progresses to classic OH in 54% over 10 years ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]], rating: very high). Only 46% of patients with OH manifest it within 3 minutes of tilt (15% at 3–10 min; 39% after >10 min).
+- **Hemodynamic mechanism:** Standing pools 500–800 mL of blood in splanchnic and lower-limb veins, decreasing venous return and cardiac output. OH reflects failure of compensatory autonomic vasoconstriction, tachycardia, and contractility; 10-year mortality is 29% in delayed OH versus 64% in baseline OH and 9% in controls ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]).
+- **Causes of OH:** Drug-induced OH (vasodilators, diuretics, antidepressants, dopaminergic agents) and volume depletion (hemorrhage, diarrhea, vomiting) are most common ([[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]], rating: very high). Neurogenic OH reflects central degenerative disorders (multiple system atrophy, Parkinson disease, dementia with Lewy bodies) or peripheral autonomic failure (pure autonomic failure, diabetes, amyloidosis, spinal cord injury, autoimmune/paraneoplastic, immune/inflammatory/hereditary neuropathies, HIV, porphyria, kidney failure, vitamin B12 deficiency).
 
-### Epidemiology
-- OH responsible for ~9% of syncope presentations in the community [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- Delayed OH prevalence: only 46% of patients with OH manifest it within 3 minutes of tilt; 15% between 3–10 minutes; 39% only after >10 minutes
-- 10-year mortality in delayed OH: 29% (vs 64% in baseline OH and 9% in controls)
-- Dehydration and medications are the most common causes; neurogenic OH is less prevalent but clinically more complex
+### Clinical Features and Diagnostic Protocol
+- **Symptoms:** Upright syncope or presyncope, progressive weakness, fatigue, visual blurring, cognitive slowing, leg buckling, and "coat hanger" headache (trapezius ischemia), worsened by exertion, prolonged standing, meals, and warm ambient temperature ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]).
+- **Active stand, tilt testing, and likelihood tiers:** Standard bedside testing records BP and HR supine, immediately standing, and at 3 minutes (extending to ≥10 min if delayed OH suspected). [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]] classifies syncope as **confirmed** (I, C) when BP fall (≥20/10 mmHg or SBP <90 mmHg) reproduces symptoms, **likely** (IIa, C) when asymptomatic fall accompanies typical history (or symptomatic fall with atypical history), and **possible** (IIb, C) when asymptomatic fall accompanies less consistent history. Tilt testing at 60° for up to 10 minutes detects delayed OH missed at 3 minutes (IIa, B-NR / IIa, B).
+- **Autonomic evaluation and antibody testing:** Referral for autonomic testing is indicated for Parkinsonism, CNS signs, peripheral neuropathies, progressive autonomic dysfunction, postprandial hypotension, or neuropathic POTS ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]). [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]] recommends Valsalva and deep-breathing tests (IIa, B), secondary tests (30:15 ratio, cold pressor, handgrip, mental arithmetic; IIb, C), brain MRI for Parkinsonism/ataxia/cognitive impairment (I, C), and paraneoplastic (anti-Hu, PCA-2, CRMP-5) plus antiganglionic acetylcholine receptor antibodies in acute/subacute multidomain autonomic failure (I, B).
 
-### Diagnosis
+### Non-Pharmacological and Pharmacological Management
 
-**Orthostatic vital signs protocol**:
-- BP and HR in lying, then immediately standing, then after 3 minutes; extend to 10+ minutes if delayed OH suspected or symptoms persist with normal initial readings
-- Tilt-table testing (Class IIa, B-NR): useful when delayed OH suspected; up to 10 minutes of upright tilt at 60° detects delayed OH missed by standard testing [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
+| Intervention | ACC/AHA/HRS 2017 | ESC 2018 | Practical Notes and Adverse Effects |
+| --- | --- | --- | --- |
+| Acute water ingestion | I, B-R | Not separately graded (fluid I, C) | • ≥240 mL peaks at 30 min; ≥480 mL adds pressor benefit<br>• Sympathetically driven; temporary relief, not chronic substitute |
+| Physical counterpressure maneuvers | IIa, C-LD | IIa, C | • Leg crossing, squatting (largest effect), maximal handgrip<br>• Requires prodrome and physical ability |
+| Compression garments | IIa, C-LD | IIa, B | • Thigh-high minimum; abdominal binders/waist-high preferred<br>• Below-knee stockings ineffective |
+| Head-up tilt sleeping (>10°) | IIb, C-LD | IIa, C | Reduces nocturnal polyuria/diuresis and promotes volume expansion |
+| Midodrine | IIa, B-R | IIa, B | • Peripheral α-1 agonist; dose-dependent BP rise<br>• Limits: supine HTN, scalp tingling, piloerection, urinary retention |
+| Droxidopa | IIa, B-R | Not formally graded | • Norepinephrine precursor approved for neurogenic OH<br>• 4 short-term RCTs (n=485): benefit at 2 wk lost after 8 wk |
+| Fludrocortisone | IIb, C-LD | IIa, C | • Mineralocorticoid (0.1 to 0.3 mg daily); volume expansion<br>• Monitor K⁺; risk of edema, hypokalemia; not superior to midodrine |
+| Pyridostigmine | IIb, C-LD | Adjunct option | • Acetylcholinesterase inhibitor enhancing ganglionic transmission<br>• Less supine hypertension than midodrine |
 
-**Autonomic evaluation (Class IIa, C-LD)**: Referral for autonomic evaluation is useful in selected patients with syncope and known or suspected neurodegenerative disease to improve diagnostic and prognostic accuracy [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- Indicated when: Parkinsonism, other CNS features, peripheral neuropathies, progressive autonomic dysfunction, postprandial hypotension, known neuropathic POTS
-- Goals: determine underlying cause, provide prognostic information, therapeutic implications
+- **Older adults and BP targets:** In older OH patients at fall risk, [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]] advises avoiding aggressive BP lowering, revising systolic BP targets to 140–150 mmHg, and preferring ACE inhibitors, ARBs, or CCBs over diuretics and beta-blockers. Symptomatic neurodegenerative therapies often worsen OH and require multidisciplinary coordination with neurology or autonomic specialists ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]).
 
-### Management
+## Other Subtopics & Evidences
 
-**Neurogenic OH:**
+### Targeted Adjuncts for Refractory Autonomic Failure
+[[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]] notes desmopressin for nocturnal polyuria, octreotide for postprandial hypotension, and erythropoietin for anemia as selective adjuncts alongside standard measures. Ambulatory and home BP monitoring (IIa, C / IIb, C) help document daily OH fluctuations and supine hypertension during drug titration.
 
-| Intervention | COR | LOE | Notes |
-|---|---|---|---|
-| Acute water ingestion | I | B-R | Temporary relief; ≥240 mL with peak effect at 30 min; ≥480 mL additional benefit; sympathetically driven pressor effect; NOT for routine long-term use |
-| Physical counter-pressure maneuvers | IIa | C-LD | Leg crossing, squatting, maximal handgrip increase BP; largest effect with squatting; limited by need for prodrome and physical ability |
-| Compression garments | IIa | C-LD | Thigh-high minimum; abdominal compression preferred; shorter garments (below knee only) not proved effective |
-| Midodrine | IIa | B-R | Peripheral α-1 agonist; dose-dependent BP increase; limited by supine hypertension, scalp tingling, piloerection, urinary retention |
-| Droxidopa | IIa | B-R | Norepinephrine precursor; approved for neurogenic OH; reduces OH symptoms |
-| Fludrocortisone | IIb | C-LD | Mineralocorticoid; volume expansion via sodium/water retention; monitor potassium; risk of edema/hypokalemia; not superior to midodrine |
-| Pyridostigmine | IIb | C-LD | Acetylcholinesterase inhibitor; enhances ganglionic transmission; less supine hypertension than midodrine |
-| Head-up tilt sleeping | IIb | C-LD | >10° head elevation reduces nocturnal diuresis and promotes volume expansion |
+### Local Hospital Authority Bedside Protocol
+- **Active stand and ΔHR/ΔSBP screen:** Measure BP after 5 minutes supine and at 1 and 3 minutes standing (head-up tilt if active stand negative). A ratio of **ΔHR/ΔSBP <0.5 beats/min/mmHg** suggests neurogenic OH and warrants formal autonomic evaluation ([[sources/Handbook-HA-2024|HA Handbook 2024]], rating: high).
+- **Non-pharmacologic targets:** Salt >10 g/day (or 24-h urine sodium >170 mmol), fluid 1.5–2.5 L/day, water bolus before standing, physical counterpressure maneuvers, abdominal binders/stockings, and head-of-bed elevation.
+- **Dosing and contraindications:** Fludrocortisone 50 µg daily titrated to 300 µg (or mild pedal edema); midodrine 2.5 mg BID up to 10 mg TID (contraindicated in severe heart disease, AKI, urinary retention, pheochromocytoma, and thyrotoxicosis); pyridostigmine 30–60 mg BID/TID ([[sources/Handbook-HA-2024|HA Handbook 2024]]).
 
-**Drug-induced/dehydration OH (Class IIb, C-LD)** [[sources/syncope-aha-acc-hrs-2017]] (rating: very high):
-- Identify and withdraw or reduce offending agents (diuretics, vasodilators, antihypertensives, antidepressants) with prescribing provider
-- Ensure adequate fluid and salt intake
+## Knowledge Gaps
+- **Fludrocortisone ordering conflict:** The local HA handbook describes fludrocortisone as first-line monotherapy (up to 300 µg), ESC 2018 grades it IIa/C, and ACC/AHA/HRS 2017 grades it IIb/C-LD (below midodrine IIa/B-R) because it was not superior to midodrine ([[sources/Handbook-HA-2024|HA Handbook 2024]]; [[sources/2018-ESC-Guidelines-EHJ-2018|ESC 2018 Syncope]]; [[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]).
+- **Droxidopa durability vs guideline grade:** ACC/AHA/HRS 2017 gives droxidopa IIa/B-R, whereas ESC 2018 highlights loss of benefit beyond 8 weeks across 4 short-term RCTs (n=485) and no head-to-head RCT compares droxidopa with midodrine.
+- **Delayed OH management thresholds:** Although 54% progress to classic OH and 10-year mortality reaches 29%, no RCT defines when to initiate treatment for delayed OH ([[sources/syncope-aha-acc-hrs-2017|ACC/AHA/HRS 2017]]).
+- **Supine hypertension vs daytime control:** Volume expansion and vasopressors frequently precipitate nocturnal/supine hypertension, yet no consensus defines safe nighttime versus daytime BP targets.
+- **Autonomic lab referral evidence:** Indications for formal autonomic laboratory testing remain expert consensus (IIa, C-LD) without RCTs proving incremental outcome benefit.
 
-**Complex neurogenic OH** — Care coordination note:
-- Many symptomatic treatments for neurodegenerative disease worsen OH — balance management of neurodegenerative symptoms against OH control
-- May require neurologist, cardiologist, or autonomic specialist with expertise in these complex patients
+## Related Topics & Sources
 
-### Hospital Authority protocol
+### Related Topics
+- [[concepts/Syncope]]: master hub integrating OH, reflex syncope, and ED risk stratification
+- [[concepts/Vasovagal-Syncope]]: shared orthostatic physiology; may coexist in older patients
+- [[concepts/POTS]]: orthostatic intolerance defined by absence of OH
 
-- **Bedside measurement:** 5 minutes supine, then blood pressure at 1 and 3 minutes standing; head-up tilt if the active stand is negative.
-- **Screening ratio for neurogenic OH:** a **change in heart rate divided by change in systolic pressure <0.5 beats/min/mmHg** on standing or tilt suggests autonomic dysfunction and warrants formal evaluation.
-- **Non-pharmacological:** salt >10 g/day or 24-hour urinary sodium >170 mmol; fluid 1.5–2.5 L/day; water bolus before standing; physical counter-manoeuvres before standing; abdominal binders or stockings; head of bed elevated to reduce supine hypertension and nocturnal diuresis.
-- **Drugs with doses:** fludrocortisone 50 µg daily, increasing to 300 µg or until mild pedal oedema; midodrine 2.5 mg BD up to 10 mg TDS, contraindicated in severe heart disease, acute kidney injury, urinary retention, phaeochromocytoma and thyrotoxicosis; pyridostigmine 30–60 mg BD/TDS. ([[sources/Handbook-HA-2024]], rating: high)
-
-## Contradictions / Open Questions
-
-- **Fludrocortisone is first-line in the handbook and Class IIb in the AHA table on this page.** The handbook calls it "first line monotherapy," titrated to 300 µg; the syncope guideline grades it IIb/C-LD, one step below midodrine at IIa/B-R, on the basis that it was not superior to midodrine. Two documents, one drug, opposite ordering — and the page now presents both without resolving them. ([[sources/Handbook-HA-2024]], rating: high; [[sources/syncope-aha-acc-hrs-2017]])
-- Delayed OH: 10-year data show 54% progress to classic OH and 29% 10-year mortality, but management thresholds for delayed OH are not established [[sources/syncope-aha-acc-hrs-2017]] (rating: very high)
-- Autonomic evaluation criteria for referral are expert-consensus based (Class IIa, C-LD); no RCTs define which patients most benefit from formal autonomic lab evaluation
-- Supine hypertension is a major treatment complication of volume expansion and vasopressor therapy in neurogenic OH — no consensus on safe BP targets at night vs daytime
-- Role of droxidopa vs midodrine as first-line: both Class IIa B-R; no head-to-head RCT
-
-## Connections
-- Related to [[concepts/Syncope]] — OH is a major etiology category
-- Related to [[concepts/Vasovagal-Syncope]] — shared orthostatic physiology; VVS can coexist
-- Related to [[concepts/POTS]] — POTS is defined by absence of OH; differentiation required; shared autonomic pathophysiology
-
-## Sources
+### Sources
 - [[sources/syncope-aha-acc-hrs-2017]]
+- [[sources/2018-ESC-Guidelines-EHJ-2018]]
 - [[sources/Handbook-HA-2024]]

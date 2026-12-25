@@ -110,7 +110,7 @@ Algorithms, cardiac arrhythmia, catheter ablation, electrocardiography, outflow 
 - Alternative ECG configuration studies (V4/V8, V3R/V7) validated primarily in single centers; broad applicability not established
 
 ## Key Concepts Mentioned
-- [[concepts/OTVA-ECG-Localization]] — comprehensive algorithm and signature synthesis
+- [[concepts/PVC-Mapping-Ablation]] — comprehensive algorithm and signature synthesis
 - [[concepts/PVC-Mapping-Ablation]] — ablation strategy informed by ECG localization
 - [[concepts/PVC-Induced-Cardiomyopathy]] — non-RVOT sites higher risk
 

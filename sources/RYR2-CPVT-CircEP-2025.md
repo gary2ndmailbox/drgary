@@ -103,7 +103,7 @@ exons, humans, incidence, phenotype, treatment outcome
 - Statistical model required ≥5 patients per group — many rare variants excluded from domain/exon comparisons.
 
 ## Key Concepts Mentioned
-- [[concepts/Bidirectional-Ventricular-Tachycardia]] — hallmark CPVT arrhythmia; 315/321 patients with stress testing had polymorphic VT
+- [[concepts/VT-Management]] — hallmark CPVT arrhythmia; 315/321 patients with stress testing had polymorphic VT
 - [[concepts/Sudden-Cardiac-Death]] — 30–50% CPVT mortality by age 40; positive family history in 349/492 patients
 - [[concepts/Variant-Reclassification]] — VUS "genetic purgatory" in RYR2; database foundation for ML pathogenicity predictor
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — invasive therapy option for β-blocker-refractory CPVT

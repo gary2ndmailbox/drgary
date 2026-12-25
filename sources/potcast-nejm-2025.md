@@ -89,7 +89,7 @@ Potassium, ventricular arrhythmias, ICD, mineralocorticoid receptor antagonist, 
 - **European-descent majority:** Potential ethnic group differences in potassium handling
 
 ## Key Concepts Mentioned
-- [[concepts/Potassium-and-Ventricular-Arrhythmias]] — central thesis of the trial
+- [[concepts/VT-Management]] — central thesis of the trial
 - [[concepts/Cardiac-Action-Potential]] — electrophysiological basis of potassium effects
 - [[concepts/Electrical-Storm]] — extreme manifestation of ventricular arrhythmia burden
 

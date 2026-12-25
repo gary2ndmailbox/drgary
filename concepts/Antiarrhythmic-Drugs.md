@@ -2,95 +2,129 @@
 dg-publish: true
 title: "Antiarrhythmic Drugs"
 tags: [antiarrhythmic-drugs, atrial-fibrillation, ventricular-arrhythmias, pharmacology, proarrhythmia]
-last_updated: 2026-05-16
+last_updated: 2026-12-26
 aliases: ["AAD", "AADs", "Vaughan Williams"]
-summary: "Antiarrhythmic drugs (AADs) modify cardiac ion channel function, automaticity, conduction, or refractoriness to suppress or prevent arrhythmias."
+summary: "Master hub for antiarrhythmic drugs (AADs), covering Vaughan Williams classes, substrate-dependent selection, landmark trials (CAST, ATHENA, PALLAS, VANISH, SCD-HeFT), and multisystem toxicity."
 ---
 
 # Antiarrhythmic Drugs
 
-## Definition
-Antiarrhythmic drugs (AADs) modify cardiac ion channel function, automaticity, conduction, or refractoriness to suppress or prevent arrhythmias. The Vaughan Williams classification groups them into Class I (Na⁺ channel blockers: IA, IB, IC), Class II (beta-blockers), Class III (K⁺ channel blockers/prolonging agents), and Class IV (Ca²⁺ channel blockers). Most clinically important AADs have actions across multiple classes. All AADs carry proarrhythmic potential; drug selection depends on arrhythmia mechanism, underlying cardiac substrate, and comorbidities.
+## Introduction
+Antiarrhythmic drugs (AADs) modify cardiac ion channel function, automaticity, conduction, or refractoriness to suppress or prevent arrhythmias. The Vaughan Williams classification groups agents into Class I (Na⁺ channel blockers), Class II (beta-blockers), Class III (K⁺ channel blockers), and Class IV (Ca²⁺ channel blockers), though most clinical agents span multiple classes. Drug selection depends on arrhythmia mechanism, cardiac substrate, and comorbidities because every AAD carries proarrhythmic risk.
 
-## Key Concepts
+- [[entities/Amiodarone]]: multichannel Class III anchor, dosing, interactions, and multisystem monitoring
+- [[entities/Dronedarone]]: non-iodinated benzofuran analog for nonpermanent AF without severe heart failure
+- [[entities/Flecainide]]: Class IC agent for structurally normal hearts and CPVT; contraindicated post-MI
+- [[entities/Cardiac-Glycosides]]: vagomimetic AV nodal rate control with narrow therapeutic index
+- [[concepts/Amiodarone-Pulmonary-Toxicity]]: lipoid effect versus inflammatory toxicity patterns and steroid taper
+- [[concepts/Amiodarone-Induced-Thyroid-Disorders]]: Type 1, Type 2, mixed AIT, and hypothyroidism management
+- [[concepts/Drug-Induced-Arrhythmia]]: acquired QTc prolongation, Class IC flutter, and proarrhythmia mechanisms
 
-### Class IC — Flecainide
+## Guideline Recommendations Summary
 
-- **Primary mechanism:** Blocks fast inward Na⁺ current (INa) with slow unbinding (t½ >10 s) → post-repolarisation refractoriness (PRR). PRR prolongs atrial effective refractory period beyond APD, reducing sustainable re-entrant circuits in AF without requiring APD prolongation — accounting for minimal TdP risk. Effects are use- and rate-dependent: most potent at high AF rates (300–600 bpm), less potent during sinus rhythm. ([[sources/flecainide-af-europace-2011]] — medium; COI declared)
-- **Atrial cardioversion:** IV flecainide restores sinus rhythm in up to 95% of recent-onset AF (<48h) within 1h; superior to IV amiodarone and propafenone in head-to-head RCT (90% vs 72% vs 64%). Oral loading dose ("pill-in-the-pocket") achieves 50–60% conversion at 3h, 75–85% at 6–8h. ([[sources/flecainide-af-europace-2011]] — medium)
-- **SR maintenance:** 65% short-term, 49% long-term response; superior symptom control vs placebo (31% complete symptom freedom vs 9%). ([[sources/flecainide-af-europace-2011]])
-- **RyR2 open-state blockade (CPVT mechanism):** Flecainide inhibits cardiac RyR2 Ca²⁺ release channels, reducing diastolic Ca²⁺ sparks and preventing triggered arrhythmias — mechanistically distinct from Na⁺ channel blockade; the basis for its off-label use in CPVT. ([[sources/flecainide-af-europace-2011]] — medium)
-- **Class 1C flutter — proarrhythmia:** Slows AF to atrial flutter at ~200 bpm without slowing AV conduction → 1:1 AV conduction producing bizarre wide-QRS tachycardia. Concurrent AV nodal blocking drug is mandatory. QRS widening on ECG is a premonitory sign of ventricular proarrhythmia; regular monitoring required. ([[sources/flecainide-af-europace-2011]])
-- **CAST contraindication:** CAST (1991) demonstrated increased mortality in post-MI patients receiving flecainide — proarrhythmia from use-dependent Na⁺ blockade interacting with ischaemic scar. Absolute contraindications: CAD, prior MI, LVEF <35%, structural cardiomyopathy, Brugada syndrome. Late proarrhythmia can occur at any time if cardiac substrate changes after initial selection. ([[sources/flecainide-af-europace-2011]] — medium; COI declared)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| VF and pulseless VT arrest | • Amiodarone is the primary AAD in the ACLS algorithm<br>• Reserved for shock-refractory VF or pulseless VT | • ARREST and ALIVE showed early survival benefit over placebo and lidocaine<br>• Kudenchuk 2016 showed no overall survival benefit, with a signal limited to witnessed arrest | Strong (AHA Class IA, [[sources/amiodarone-cvdrug-2020\|Amiodarone Review 2020]]) |
+| AF rhythm control with structurally normal heart | • Class IC agents (flecainide, propafenone) or dronedarone are effective first-line options<br>• Mandatory concurrent AV nodal blocker with Class IC therapy | • Flecainide yields faster acute cardioversion than IV amiodarone or propafenone<br>• Dronedarone reduces CV hospitalization or death in paroxysmal or persistent AF (ATHENA) | Strong consensus ([[sources/flecainide-af-europace-2011\|Flecainide AF Review 2011]]; [[sources/Dronedarone-ATHENA-NEJM-2009\|ATHENA]]) |
+| AF or ectopy with CAD, prior MI, or HFrEF | • Class IC agents are absolutely contraindicated after MI or in structural cardiomyopathy<br>• Amiodarone is the only recommended AAD for rhythm control in HFrEF | • CAST demonstrated excess arrhythmic death with encainide and flecainide post-MI<br>• Catheter ablation outperforms amiodarone in AF with HF (70% vs 34% AF-free at 2 yr) | Strong consensus / contraindicated for Class IC ([[sources/Flecainide-CAST-NEJM-1991\|CAST]]; [[sources/HF-ESC-2021\|ESC HF 2021]]) |
+| Dronedarone in permanent AF or severe HF | • Absolutely contraindicated in NYHA III or IV HF with LVEF <=35% (ANDROMEDA)<br>• Contraindicated in high-risk permanent AF (PALLAS) | • Opposite direction of effect compared with paroxysmal or persistent AF in ATHENA<br>• Excess mortality and stroke emerged rapidly despite shorter half-life than amiodarone | Strong consensus / contraindicated ([[sources/dronedarone-circ-2009\|Dronedarone Review 2009]]; [[sources/Dronedarone-High-Risk-NEJM-2011\|PALLAS]]) |
+| Recurrent VT in ischemic cardiomyopathy with ICD | • Amiodarone plus beta-blocker reduces recurrent ICD shocks more than beta-blocker alone or sotalol<br>• Catheter ablation is preferred over escalating AADs after breakthrough VT | • VANISH showed lower composite death, VT storm, or shock with ablation, driven by baseline amiodarone failure<br>• Drug escalation carries higher systemic toxicity, including fatal pulmonary and hepatic events | Strong RCT evidence ([[sources/Ventricular-Tachycardia-Ablation-NEJM-2016\|VANISH]]; [[sources/amiodarone-cvdrug-2020\|Amiodarone Review 2020]]) |
+| Primary prevention in HFrEF (no ICD indication) | • Prophylactic amiodarone does not replace an ICD for primary prevention of sudden death<br>• Avoid routine prophylactic use, especially in NYHA III HF | • SCD-HeFT showed neutral overall mortality versus placebo<br>• Prespecified NYHA III subgroup experienced significantly higher mortality | Strong RCT evidence ([[sources/icd-hfref-scdheft-nejm-2005\|SCD-HeFT]]) |
+| Organ toxicity surveillance | • Baseline and serial monitoring is mandatory for amiodarone across thyroid, lung, liver, heart, eye, and skin<br>• Continue thyroid surveillance at least 1 yr post-cessation | • Dronedarone eliminates iodine-related thyroid and pulmonary toxicity over intermediate follow-up<br>• Isolated DLCO decline without clinical or imaging findings does not require stopping amiodarone | Expert consensus ([[sources/amiodarone-cvdrug-2020\|Amiodarone Review 2020]]) |
 
-### Class III — Amiodarone
+## Detailed Discussion
 
-- **Mechanism (multichannel):** Amiodarone has actions across all four Vaughan Williams classes. Primary effect: IKr blockade (class III) → prolonged APD and QTc, mediated by the active metabolite desethylamiodarone after loading. Additional: INa blockade (class I; slows phase 0 conduction velocity); non-competitive β-blockade (class II; reduces automaticity and AV nodal conduction); L-type Ca²⁺ channel blockade (class IV; slows AV node). Acute IV amiodarone acts mainly via Na/Ca/β mechanisms; the class III effect emerges only after desethylamiodarone accumulates. ([[sources/amiodarone-cvdrug-2020]], rating: high)
-- **Low TdP risk despite QTc prolongation:** Unlike quinidine and sotalol, amiodarone does **not** increase transmural dispersion of repolarisation — this accounts for its relatively low incidence of Torsades de Pointes despite significant QTc prolongation. ([[sources/amiodarone-cvdrug-2020]], [[sources/drug-arrhythmia-aha-2020]])
-- **Pharmacokinetics:** Oral bioavailability 30–50% (enhanced 2.4–3.8× with food — take with meals). Three-phase distribution: central (~24 h) → peripheral/solid organ (~7 days) → deep fat tissue (~4 weeks). Full ventricular antiarrhythmic effect at ~10 weeks of loading. Half-life **50–60 days**; drug effect persists up to 3 months post-discontinuation. No renal dose adjustment required. ([[sources/amiodarone-cvdrug-2020]])
-- **VF / Cardiac arrest (Class IA):** Only antiarrhythmic in the ACLS algorithm. ARREST trial: higher survival to hospital admission vs placebo (44% vs 34%; P=0.03). ALIVE trial: superior to lidocaine in shock-resistant VF (22.8% vs 12.0%; P=0.009). Kudenchuk 2016 (n=3,026): no overall survival benefit; benefit signal in witnessed arrest subgroup only. ([[sources/amiodarone-cvdrug-2020]])
-- **VT — ICD storm / recurrent VT prevention:** First-line for recurrent ICD shocks. OPTIC study: amiodarone + β-blocker had lowest ICD shock rate vs β-blocker alone or sotalol. VANISH trial: catheter ablation superior to drug escalation (including amiodarone) in ischaemic cardiomyopathy with recurrent VT. ([[sources/amiodarone-cvdrug-2020]])
-- **AF — rhythm control:** Acute pharmacologic cardioversion: 35–65% (lower than electrical cardioversion 70–90%). Long-term SR maintenance (pooled AFFIRM + AF-CHF, n=3,307): 84% at 1 year, 45% at 5 years. In AF + HFrEF, amiodarone is the **only safe antiarrhythmic** — propafenone, flecainide, and dronedarone are associated with worse outcomes. Maintenance dose 200 mg/day (100 mg/day in elderly). Catheter ablation superior to amiodarone for AF + HF (Di Biase 2016 RCT: 70% vs 34% AF-free at 2 years). ([[sources/amiodarone-cvdrug-2020]], [[sources/HF-ESC-2021]])
-- **SCD-HeFT — no mortality benefit in HFrEF:** n=2,521; LVEF ≤35%; NYHA II–III. Overall HR 1.06 vs placebo (P=0.53) — no survival benefit. Prespecified NYHA interaction (P=0.004): NYHA II HR 0.85 (neutral); **NYHA III HR 1.44 (97.5% CI 1.05–1.97) — statistically significant increased mortality.** Amiodarone does not replace ICD for primary prevention; caution in NYHA III. ([[sources/icd-hfref-scdheft-nejm-2005]], [[sources/amiodarone-cvdrug-2020]])
-- **Toxicity — structured monitoring required:**
+### Class IC Agents and the CAST Paradigm
+Flecainide blocks fast inward Na⁺ current (INa) with slow unbinding (t½ >10 s), creating post-repolarization refractoriness (PRR) that extends atrial effective refractory period beyond action potential duration without prolonging repolarization. Because PRR does not depend on QT prolongation, torsades de pointes (TdP) risk is minimal; however, use-dependent blockade is strongest at high atrial rates (300–600 bpm) and accelerates risk in diseased ventricles ([[sources/flecainide-af-europace-2011|Flecainide AF Review 2011]], rating: medium; COI declared).
 
-| Organ | Toxicity | Relative Risk | Monitoring |
-|-------|----------|---------------|------------|
-| Thyroid | Hyper/hypothyroidism (2–24%) | RR 4.4 | TSH + free T4 every 3 months; continue ≥1 year post-cessation |
-| Lung | Interstitial pneumonitis, organising pneumonia, fibrosis (0.1%), ARDS | RR 1.77 | Baseline CXR + PFTs + DLCO; high-risk every 3–6 months; isolated DLCO decrease alone does NOT warrant stopping |
-| Liver | Transaminitis (0.5–1%); rare fatal hepatic failure | RR 2.3 | LFTs every 6 months; stop if AST/ALT >2× ULN |
-| Heart | Bradycardia (2–5%); QTc prolongation | RR 1.9 | ECG at baseline and annually |
-| Eye | Corneal microdeposits (up to 90%); optic neuropathy (rare) | — | Baseline + annual slit-lamp |
-| Skin | Photosensitivity (25–75%); hyperpigmentation (4–9%) | RR 1.99 | Annual exam; sunscreen |
+In recent-onset AF (<48 h), IV flecainide restores sinus rhythm in up to 95% within 1 h and outperformed IV amiodarone and propafenone in a head-to-head RCT (90% vs 72% vs 64%). Oral pill-in-the-pocket dosing converts 50–60% at 3 h and 75–85% at 6–8 h, while maintenance achieves 65% short-term and 49% long-term sinus rhythm response with higher complete symptom freedom than placebo (31% vs 9%) ([[sources/flecainide-af-europace-2011|Flecainide AF Review 2011]]).
 
-- **Key drug interactions:** Warfarin (↓ CYP2C9/3A4 → reduce warfarin 30–50%); simvastatin (max 20 mg; CYP3A4 inhibition); digoxin (P-gp inhibition → toxicity); flecainide (reduce dose 50%; CYP2D6); Class Ia/III AADs (contraindicated or avoid — additive QTc); β-blockers/non-DHP CCBs (additive bradycardia); sofosbuvir (FDA black box — fatal bradycardia). ([[sources/amiodarone-cvdrug-2020]])
-- See [[entities/Amiodarone]] for full pharmacology, dosing, thyroid/pulmonary toxicity management, and drug interactions. See [[concepts/Amiodarone-Induced-Thyroid-Disorders]] and [[concepts/Amiodarone-Pulmonary-Toxicity]] for dedicated toxicity frameworks.
+- **Class IC flutter:** Slowing AF to atrial flutter near 200 bpm without slowing AV nodal conduction permits 1:1 conduction and wide-QRS tachycardia. A concurrent AV nodal blocker is mandatory, and progressive QRS widening flags ventricular proarrhythmia ([[sources/flecainide-af-europace-2011|Flecainide AF Review 2011]]).
+- **CAST trial:** In 1,498 post-MI patients with ectopy suppressed during titration (mean 10 months), encainide or flecainide increased all-cause death or cardiac arrest versus placebo (63/755 vs 26/743; RR 2.38, 95% CI 1.59–3.57; P=0.0001) and arrhythmic death or arrest (43 vs 16; RR 2.64, 95% CI 1.60–4.36; P=0.0004), establishing absolute contraindications in CAD, prior MI, LVEF <35%, structural cardiomyopathy, and Brugada syndrome ([[sources/Flecainide-CAST-NEJM-1991|CAST]], rating: high).
+- **RyR2 blockade (CPVT):** Beyond Na⁺ channels, flecainide inhibits cardiac RyR2 Ca²⁺ release channels, reducing diastolic Ca²⁺ sparks and triggered arrhythmias—the basis for off-label therapy in catecholaminergic polymorphic VT ([[sources/flecainide-af-europace-2011|Flecainide AF Review 2011]]).
 
-### Class III — Dronedarone
+### Amiodarone Multichannel Efficacy and Outcome Trials
+Amiodarone exhibits activity across all four Vaughan Williams classes: IKr blockade (Class III, mediated by desethylamiodarone after loading), INa blockade (Class I), noncompetitive beta-blockade (Class II), and L-type Ca²⁺ blockade (Class IV). Acute IV amiodarone acts primarily through Na/Ca/beta mechanisms before desethylamiodarone accumulates; unlike quinidine and sotalol, it does not increase transmural dispersion of repolarization, explaining low TdP incidence despite marked QTc prolongation ([[sources/amiodarone-cvdrug-2020|Amiodarone Review 2020]], rating: high; [[sources/drug-arrhythmia-aha-2020|AHA Drug-Induced Arrhythmia 2020]], rating: very high).
 
-- **Structure vs amiodarone:** Non-iodinated benzofuran derivative; loss of iodine eliminates thyroid and pulmonary toxicity. Half-life ~24h (vs 40–55 days for amiodarone). Multichannel blockade: IKr, IKs, IK1, IK-Ach, INa, ICa-L, plus non-competitive beta-adrenergic antagonism. ([[sources/dronedarone-circ-2009]] — medium)
-- **IK-Ach blockade:** 100-fold more potent than amiodarone (IC50 ~10 nmol/L); therapeutically relevant as IK-Ach is constitutively active in chronic AF and drives vagally mediated AF. ([[sources/dronedarone-circ-2009]] — medium)
-- **ATHENA (n=4,628):** 24.2% relative risk reduction in the composite of CV hospitalisation or all-cause death (HR 0.76; p<0.001); stroke reduced 34%; CV death reduced 29%. All-cause mortality HR 0.84 (NS). First AAD to demonstrate morbidity-mortality benefit in a high-risk AF population. ([[sources/dronedarone-circ-2009]] — medium)
-- **ANDROMEDA — mortality hazard in severe HF (TERMINATED):** n=627; excess mortality dronedarone 8.1% vs placebo 3.8% (HR 2.13) in NYHA III/IV + LVEF ≤35%. Mechanism: potent INa blockade (10× more potent than amiodarone) impairs ventricular contractility in the failing myocardium. **Absolute contraindication in NYHA III/IV systolic HF.** ([[sources/dronedarone-circ-2009]] — medium)
-- **Drug interactions:** CYP3A4 inhibitors can increase dronedarone exposure up to 25-fold (contraindicated). Increases digoxin levels 1.7–2.5-fold; simvastatin levels 2–4-fold (myopathy risk). Inhibits tubular creatinine secretion → apparent creatinine elevation not reflecting GFR reduction. ([[sources/dronedarone-circ-2009]])
-- **Pre-approval trial data (2008 review):** DAFNE established **800 mg/day** as the effective rhythm-control dose (55% relative reduction in AF recurrence; higher doses were not better and caused QTc prolongation); EURIDIS/ADONIS showed a **64.1% vs 75.2%** 12-month recurrence rate (HR 0.75) with no thyroid, pulmonary or proarrhythmic events over 12 months; ERATO showed a **−11.7 bpm resting** and **−24.5 bpm exercise** rate reduction in permanent AF; ATHENA showed a **24.2%** reduction in CV hospitalisation or death ([[sources/dronedarone-jce-2008]], rating: medium)
-- **The 2008 review's safety conclusion did not survive subsequent trials:** PALLAS later showed excess cardiovascular events in permanent AF, DIONYSOS showed amiodarone superiority for rhythm control, and ANDROMEDA's mortality excess (8% vs 3.8%) became an absolute contraindication in NYHA III–IV/LVEF ≤35% ([[sources/dronedarone-jce-2008]], rating: medium; [[sources/dronedarone-circ-2009]])
+- **Cardiac arrest:** ARREST improved survival to hospital admission versus placebo (44% vs 34%; P=0.03) and ALIVE outperformed lidocaine in shock-resistant VF (22.8% vs 12.0%; P=0.009), whereas Kudenchuk 2016 (n=3,026) showed no overall survival benefit beyond a witnessed-arrest subgroup signal ([[sources/amiodarone-cvdrug-2020|Amiodarone Review 2020]]).
+- **Recurrent VT and VANISH:** OPTIC demonstrated the lowest ICD shock rate with amiodarone plus beta-blocker versus beta-blocker alone or sotalol. In VANISH (n=259 ischemic cardiomyopathy, ICD, recurrent VT despite AAD; mean 27.9 months), catheter ablation reduced composite death, VT storm, or appropriate ICD shock after 30 days versus escalated AAD (59.1% vs 68.5%; HR 0.72, 95% CI 0.53–0.98; P=0.04), driven by the baseline amiodarone stratum (61.2% vs 77.4%; HR 0.55, 95% CI 0.38–0.80; P=0.001) with fewer treatment-related adverse events (22 vs 51, P=0.002; 3 AAD-attributed deaths) ([[sources/Ventricular-Tachycardia-Ablation-NEJM-2016|VANISH]], rating: high).
+- **Primary prevention in HFrEF:** In SCD-HeFT (n=2,521; LVEF <=35%, NYHA II–III), amiodarone was neutral overall versus placebo (HR 1.06; P=0.53), but a prespecified NYHA interaction (P=0.004) showed neutrality in NYHA II (HR 0.85) and increased mortality in NYHA III (HR 1.44, 97.5% CI 1.05–1.97) ([[sources/icd-hfref-scdheft-nejm-2005|SCD-HeFT]], rating: very high).
+- **AF rhythm control:** Acute pharmacologic cardioversion succeeds in 35–65% (versus 70–90% electrical). Pooled AFFIRM plus AF-CHF data (n=3,307) show 84% sinus rhythm at 1 year and 45% at 5 years; typical maintenance is 200 mg/day (100 mg/day in older adults), though catheter ablation outperformed amiodarone in AF with HF (Di Biase 2016: 70% vs 34% AF-free at 2 years) ([[sources/amiodarone-cvdrug-2020|Amiodarone Review 2020]]; [[sources/HF-ESC-2021|ESC HF 2021]], rating: very high).
 
-### General Principles
+### Dronedarone and Substrate-Specific Contraindications
+Dronedarone is a non-iodinated benzofuran derivative of amiodarone with a half-life near 24 h (versus 50–60 days for amiodarone), avoiding iodine-mediated thyroid and pulmonary toxicity. It blocks IKr, IKs, IK1, IK-Ach (100-fold more potent than amiodarone, IC50 ~10 nmol/L; relevant to vagally mediated and chronic AF), INa (10-fold more potent), ICa-L, and beta-adrenergic receptors ([[sources/dronedarone-circ-2009|Dronedarone Review 2009]], rating: medium).
 
-- **Substrate dependence:** AAD safety and efficacy are critically dependent on the underlying cardiac substrate. Drugs safe in structurally normal hearts (flecainide, dronedarone) become proarrhythmic in ischaemic or failing myocardium. ([[sources/flecainide-af-europace-2011]], [[sources/dronedarone-circ-2009]])
-- **Genotype-specific pharmacology:** Drug response can differ markedly by mutation — mexiletine for LQT3 (INaLate blockade); amiodarone and sotalol are ineffective in SQTS1 despite being IKr blockers (ion channel mutations alter drug-channel gating). Precision pharmacotherapy requires variant-level characterisation. ([[sources/channelopathies-jaha-2025]])
-- **Rate-control AADs (Class II/IV):** Beta-blockers and non-dihydropyridine calcium channel blockers (verapamil, diltiazem) slow AV conduction for ventricular rate control in AF but do not restore sinus rhythm. Digoxin is effective at rest but not during exertion.
+- **ATHENA (paroxysmal/persistent AF):** In 4,628 patients (mean 21 months), dronedarone 400 mg twice daily reduced first unplanned CV hospitalization or all-cause death versus placebo (31.9% vs 39.4%; HR 0.76, 95% CI 0.69–0.84; P<0.001), CV death (2.7% vs 3.9%; HR 0.71, P=0.03), and arrhythmic death (1.1% vs 2.1%; HR 0.55, P=0.01), with neutral all-cause death (5.0% vs 6.0%; HR 0.84, P=0.18) ([[sources/Dronedarone-ATHENA-NEJM-2009|ATHENA]], rating: high). A 34% stroke reduction was also reported in secondary review analyses ([[sources/dronedarone-circ-2009|Dronedarone Review 2009]]).
+- **ANDROMEDA (severe systolic HF):** Terminated early (n=627) for excess mortality (8.1% vs 3.8%; HR 2.13) in NYHA III–IV HF with LVEF <=35%, attributed to potent INa blockade impairing ventricular contractility ([[sources/dronedarone-circ-2009|Dronedarone Review 2009]]).
+- **PALLAS (permanent AF):** Terminated early at 3,236 patients (median 3.5 months) because dronedarone doubled stroke, MI, systemic embolism, or CV death (43 vs 19; 8.2 vs 3.6 per 100 patient-years; HR 2.29, 95% CI 1.34–3.94; P=0.002) and unplanned CV hospitalization or death (127 vs 67; 25.3 vs 12.9 per 100 patient-years; HR 1.95, 95% CI 1.45–2.62; P<0.001), alongside higher stroke (HR 2.32, P=0.02), HF hospitalization (HR 1.81, P=0.02), and arrhythmic death (HR 3.26, P=0.03) ([[sources/Dronedarone-High-Risk-NEJM-2011|PALLAS]], rating: high).
+- **Pre-approval rhythm and rate trials:** DAFNE established 800 mg/day as the optimal dose (55% relative AF recurrence reduction; higher doses added QTc prolongation). EURIDIS/ADONIS showed 64.1% vs 75.2% 12-month AF recurrence (HR 0.75) without thyroid, pulmonary, or proarrhythmic signals at 1 year. ERATO lowered resting (−11.7 bpm) and exercise (−24.5 bpm) ventricular rates in permanent AF, though the 2008 review's favorable safety optimism was overturned by ANDROMEDA, DIONYSOS, and PALLAS ([[sources/dronedarone-jce-2008|Dronedarone Review 2008]], rating: medium; [[sources/dronedarone-circ-2009|Dronedarone Review 2009]]).
 
-## Contradictions / Open Questions
+## Other Subtopics & Evidences
 
-- **Amiodarone in HFrEF — NYHA III harm signal vs "only safe AAD" designation:** SCD-HeFT showed overall HR 1.06 (neutral) in LVEF ≤35%, establishing amiodarone as the "only safe antiarrhythmic in HFrEF." However, the prespecified NYHA class interaction (P=0.004) revealed HR 1.44 (97.5% CI 1.05–1.97) in NYHA III — a statistically significant increased mortality risk. Guidelines have not stratified this safety designation by NYHA class. Whether this reflects drug toxicity or disease severity confounding remains unresolved. ([[sources/icd-hfref-scdheft-nejm-2005]], [[sources/amiodarone-cvdrug-2020]], [[sources/HF-ESC-2021]])
-- **Amiodarone vs procainamide for hemodynamically stable VT:** PROCAMIO RCT (n=62) showed procainamide superior to amiodarone for acute termination and safety; however procainamide is unavailable as a long-term oral agent in the USA, limiting practical applicability. Amiodarone remains widely used due to clinical familiarity despite this trial evidence. ([[sources/amiodarone-cvdrug-2020]])
-- **Dronedarone vs amiodarone efficacy:** Dronedarone is safer (no thyroid/pulmonary toxicity) but less efficacious for rhythm control; the DIONYSOS trial confirmed lower rhythm efficacy. No head-to-head RCT with hard mortality endpoints definitively resolves the superiority question in patients without severe LV dysfunction. ([[sources/dronedarone-circ-2009]])
-- **Flecainide late proarrhythmia:** CAST mortality was attributed to proarrhythmia in structural heart disease. Late proarrhythmia can occur at any time if cardiac substrate changes (e.g., patient develops CAD). Ongoing substrate monitoring after initial selection is required but not systematically performed. ([[sources/flecainide-af-europace-2011]])
-- **Amiodarone/sotalol inefficacy in SQTS1:** Mechanistically unexpected — both are IKr blockers but ineffective in SQTS1 (KCNH2 GOF). Suggests that channel mutations alter drug-binding affinity or kinetics in ways not predictable from drug class alone. ([[sources/channelopathies-jaha-2025]])
+### Comparative Summary of Landmark AAD Trials
 
-## Connections
-- Related to [[entities/Amiodarone]]
-- Related to [[entities/Flecainide]]
-- Related to [[entities/Dronedarone]]
-- Related to [[entities/Atrial-Fibrillation]]
-- Related to [[entities/Heart-Failure]]
-- Related to [[entities/CPVT]]
-- Related to [[concepts/Drug-Induced-Arrhythmia]]
-- Related to [[concepts/Cardiac-Action-Potential]]
-- Related to [[concepts/Torsades-de-Pointes]]
-- Related to [[concepts/Amiodarone-Induced-Thyroid-Disorders]]
-- Related to [[concepts/Amiodarone-Pulmonary-Toxicity]]
-- Related to [[concepts/Precision-Medicine-LQTS]]
-- Related to [[concepts/Channelopathies]]
+| Trial | Population (n) | Key Outcome | Clinical Implication |
+|---|---|---|---|
+| [[sources/Flecainide-CAST-NEJM-1991\|CAST]] | Post-MI with suppressed ectopy (n=1,498) | • Death or cardiac arrest RR 2.38 (63/755 vs 26/743; P=0.0001)<br>• Arrhythmic death or arrest RR 2.64 (43 vs 16; P=0.0004) | • Overturned ectopy suppression surrogate<br>• Class IC agents contraindicated post-MI or in CAD |
+| [[sources/icd-hfref-scdheft-nejm-2005\|SCD-HeFT]] | HFrEF LVEF <=35%, NYHA II or III (n=2,521) | • Overall death HR 1.06 (P=0.53)<br>• NYHA III interaction HR 1.44 (97.5% CI 1.05 to 1.97; P=0.004) | • Amiodarone does not replace ICD<br>• Caution in NYHA III HF |
+| [[sources/Dronedarone-ATHENA-NEJM-2009\|ATHENA]] | Paroxysmal or persistent AF/flutter with risk factors (n=4,628) | • CV hosp. or death HR 0.76 (31.9% vs 39.4%; P<0.001)<br>• CV death HR 0.71 (P=0.03); all-cause HR 0.84 (P=0.18) | • First AAD with morbidity reduction in high-risk nonpermanent AF<br>• No thyroid/lung signal at 21 months |
+| ANDROMEDA ([[sources/dronedarone-circ-2009\|Review 2009]]) | NYHA III or IV HF, LVEF <=35% (n=627) | • All-cause death 8.1% vs 3.8% (HR 2.13)<br>• Terminated early for harm | Absolute contraindication in severe systolic HF |
+| [[sources/Dronedarone-High-Risk-NEJM-2011\|PALLAS]] | High-risk permanent AF (n=3,236) | • Stroke/MI/SE/CV death HR 2.29 (8.2 vs 3.6/100 pt-yr; P=0.002)<br>• CV hosp. or death HR 1.95 (P<0.001) | • Contraindicated in permanent AF<br>• Digoxin rose 33% via P-gp inhibition |
+| [[sources/Ventricular-Tachycardia-Ablation-NEJM-2016\|VANISH]] | Ischemic CM, ICD, recurrent VT on AAD (n=259) | • Death/VT storm/shock HR 0.72 (59.1% vs 68.5%; P=0.04)<br>• Baseline amiodarone stratum HR 0.55 (P=0.001) | • Ablation preferred over escalating AADs<br>• Fewer AEs with ablation (22 vs 51) |
 
-- Related to [[concepts/Beta-Blockers]] — overlapping class; sotalol carries both beta-blocking and class III activity
+### Amiodarone Pharmacokinetics, Monitoring, and Interactions
+Oral bioavailability is 30–50% (increased 2.4–3.8× with food; take with meals). Distribution follows three phases: central (~24 h), peripheral/solid organ (~7 days), and deep adipose (~4 weeks), reaching full ventricular effect at ~10 weeks. Half-life is 50–60 days with effects persisting up to 3 months post-cessation; no renal adjustment is required ([[sources/amiodarone-cvdrug-2020|Amiodarone Review 2020]]).
 
-## Sources
+| Organ | Toxicity (Incidence) | Relative Risk | Monitoring Strategy |
+|---|---|---|---|
+| Thyroid | Hyper- or hypothyroidism (2 to 24%) | RR 4.4 | TSH and free T4 every 3 months; continue >=1 yr post-cessation |
+| Lung | Interstitial pneumonitis, organizing pneumonia, fibrosis (0.1%), ARDS | RR 1.77 | Baseline CXR, PFTs, and DLCO; high-risk every 3 to 6 months; isolated DLCO decline alone does not warrant stopping |
+| Liver | Transaminitis (0.5 to 1%); rare fatal hepatic failure | RR 2.3 | LFTs every 6 months; stop if AST or ALT >2x ULN |
+| Heart | Bradycardia (2 to 5%); QTc prolongation | RR 1.9 | ECG at baseline and annually |
+| Eye | Corneal microdeposits (up to 90%); optic neuropathy (rare) | NA | Baseline and annual slit-lamp examination |
+| Skin | Photosensitivity (25 to 75%); hyperpigmentation (4 to 9%) | RR 1.99 | Annual skin examination; sunscreen |
+
+Key amiodarone interactions include warfarin (CYP2C9/3A4 inhibition; reduce dose 30–50%), simvastatin (max 20 mg; CYP3A4), digoxin (P-gp inhibition), flecainide (reduce 50%; CYP2D6), Class IA/III AADs (contraindicated or avoid for additive QTc prolongation), beta-blockers/non-DHP CCBs (bradycardia), and sofosbuvir (FDA black box warning for fatal bradycardia) ([[sources/amiodarone-cvdrug-2020|Amiodarone Review 2020]]). Dronedarone exposure increases up to 25-fold with strong CYP3A4 inhibitors (contraindicated); it raises digoxin 1.7–2.5-fold and simvastatin 2–4-fold, and inhibits tubular creatinine secretion without reducing GFR ([[sources/dronedarone-circ-2009|Dronedarone Review 2009]]).
+
+### Substrate Dependence, Genotype-Specific Therapy, and Rate-Control Agents
+AAD safety depends on underlying substrate: agents safe in structurally normal hearts become proarrhythmic in ischemic or failing myocardium ([[sources/flecainide-af-europace-2011|Flecainide AF Review 2011]]; [[sources/dronedarone-circ-2009|Dronedarone Review 2009]]). Variant-level gating alters drug response: mexiletine targets INaLate in LQT3, whereas amiodarone and sotalol fail in SQTS1 despite being IKr blockers ([[sources/channelopathies-jaha-2025|Channelopathies Review 2025]], rating: high). Class II beta-blockers and Class IV non-DHP calcium channel blockers (verapamil, diltiazem) control ventricular rate via AV nodal slowing without restoring sinus rhythm; [[entities/Cardiac-Glycosides|digoxin]] controls resting but not exertional rate.
+
+## Knowledge Gaps
+- **Amiodarone NYHA III mortality signal:** SCD-HeFT showed neutral overall survival (HR 1.06) yet increased mortality in NYHA III (HR 1.44; interaction P=0.004). Guidelines have not stratified HFrEF safety recommendations by NYHA class, and whether the signal reflects drug toxicity or confounding severity remains unresolved ([[sources/icd-hfref-scdheft-nejm-2005|SCD-HeFT]]; [[sources/HF-ESC-2021|ESC HF 2021]]).
+- **Amiodarone versus procainamide for stable VT:** PROCAMIO (n=62) favored procainamide for acute termination and safety, yet lack of oral procainamide in the US preserves amiodarone's dominance ([[sources/amiodarone-cvdrug-2020|Amiodarone Review 2020]]).
+- **Dronedarone versus amiodarone hard endpoints:** DIONYSOS confirmed lower rhythm efficacy with dronedarone, but no head-to-head mortality RCT resolves optimal selection in patients without severe LV dysfunction ([[sources/dronedarone-circ-2009|Dronedarone Review 2009]]).
+- **Late Class IC proarrhythmia surveillance:** Substrate can evolve after initial selection (e.g., incident CAD), creating late CAST-like proarrhythmia risk without standardized longitudinal reassessment protocols ([[sources/flecainide-af-europace-2011|Flecainide AF Review 2011]]).
+- **SQTS1 resistance to IKr blockers:** Inefficacy of amiodarone and sotalol in KCNH2 gain-of-function SQTS1 shows drug class alone cannot predict mutation-level binding kinetics ([[sources/channelopathies-jaha-2025|Channelopathies Review 2025]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[entities/Amiodarone]]
+- [[entities/Dronedarone]]
+- [[entities/Flecainide]]
+- [[entities/Cardiac-Glycosides]]
+- [[entities/Atrial-Fibrillation]]
+- [[entities/Heart-Failure]]
+- [[entities/CPVT]]
+- [[concepts/Beta-Blockers]] — overlapping class; sotalol combines beta-blockade with Class III activity
+- [[concepts/Drug-Induced-Arrhythmia]]
+- [[concepts/Cardiac-Action-Potential]]
+- [[concepts/Torsades-de-Pointes]]
+- [[concepts/Amiodarone-Induced-Thyroid-Disorders]]
+- [[concepts/Amiodarone-Pulmonary-Toxicity]]
+- [[concepts/Precision-Medicine-LQTS]]
+- [[concepts/Channelopathies]]
+
+### Sources
 - [[sources/amiodarone-cvdrug-2020]]
 - [[sources/dronedarone-circ-2009]]
 - [[sources/dronedarone-jce-2008]]
 - [[sources/flecainide-af-europace-2011]]
 - [[sources/icd-hfref-scdheft-nejm-2005]]
 - [[sources/channelopathies-jaha-2025]]
+- [[sources/drug-arrhythmia-aha-2020]]
+- [[sources/HF-ESC-2021]]
+- [[sources/Flecainide-CAST-NEJM-1991]]
+- [[sources/Dronedarone-ATHENA-NEJM-2009]]
+- [[sources/Dronedarone-High-Risk-NEJM-2011]]
+- [[sources/Ventricular-Tachycardia-Ablation-NEJM-2016]]

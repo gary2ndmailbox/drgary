@@ -27,7 +27,7 @@ KCNJ2 encodes the Kir2.1 inward rectifier potassium channel, which carries the I
 - Related to [[entities/Short-QT-Syndrome]]
 - Related to [[entities/CPVT]]
 - Related to [[concepts/Cardiac-Action-Potential]]
-- Related to [[concepts/Bidirectional-Ventricular-Tachycardia]]
+- Related to [[concepts/VT-Management]]
 - Related to [[concepts/Biological-Pacemaker]]
 
 ## Sources

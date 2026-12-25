@@ -1,163 +1,139 @@
 ---
 dg-publish: true
 title: "SCN5A"
-tags: [genetics, ion-channels, channelopathies, sodium-channel, SCN5A, dilated-cardiomyopathy]
-last_updated: 2026-12-09
-aliases: ["Nav1.5", "Cardiac Sodium Channel", "LQT3 Gene"]
-summary: "Encodes Nav1.5 cardiac voltage-gated sodium channel; gain-of-function causes LQT3 and MEPPC, whereas loss-of-function causes Brugada syndrome, progressive conduction disease, SSS, and SCN5A-DCM."
+tags: [genetics, ion-channels, channelopathies, sodium-channel, SCN5A, dilated-cardiomyopathy, MEPPC, premature-ventricular-complexes]
+last_updated: 2026-12-26
+aliases: ["Nav1.5", "Cardiac Sodium Channel", "LQT3 Gene", "MEPPC", "Multifocal Ectopic Purkinje-Related Premature Contractions", "Multifocal Ectopic Premature Purkinje-Related Complexes"]
+summary: "Encodes Nav1.5 cardiac voltage-gated sodium channel; gain-of-function causes LQT3 and MEPPC (reversible PVC-mediated DCM), whereas loss-of-function causes Brugada syndrome, progressive conduction disease, SSS, atrial standstill, and SCN5A-DCM."
 ---
 
 # SCN5A
 
-## Details
-SCN5A encodes Nav1.5, the α-subunit of the primary cardiac voltage-gated sodium channel. Located on chromosome 3p21–p24 with 28 exons, it is the single most clinically important gene in cardiac channelopathies. The same gene produces entirely distinct syndromes depending on whether the mutation is gain- or loss-of-function — and even within a single mutation, simultaneous gain and loss of function can occur at different phases of the action potential (overlap syndromes). Nav1.5 is preferentially expressed at the intercalated disc, where it interacts with β-subunits, desmosomal proteins (PKP2), gap junction proteins (Cx43), and intracellular scaffolding proteins. Mutations in any of these Nav1.5-interacting proteins can produce SCN5A-like phenotypes.
+## Introduction
+SCN5A encodes Nav1.5, the alpha-subunit of the primary cardiac voltage-gated sodium channel located on chromosome 3p21–p24 (28 exons). It is the single most clinically important gene in cardiac channelopathies because opposite gating defects produce distinct syndromes: gain-of-function causes long QT syndrome type 3 (LQT3) and multifocal ectopic Purkinje-related premature contractions (MEPPC), whereas loss-of-function causes [[entities/Brugada-Syndrome|Brugada syndrome]], progressive cardiac conduction disease, sick sinus syndrome, atrial standstill, and dilated cardiomyopathy ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]], rating: high).
 
-## Key Facts
+## Guideline Recommendations Summary
+
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| LQT3 therapy | • Beta-blockers recommended for LQT3<br>• Mexiletine (late INa blocker) recommended as targeted therapy (Class I, ESC 2022)<br>• ICD for symptomatic patients with QTc >500 ms, resuscitated VF, or hemodynamically compromised VT | • Early skepticism about beta-blockers reversed after later outcome studies showed clear benefit<br>• Variant-level mexiletine and ranolazine sensitivity varies by DIII voltage-sensor conformation | • High consensus (ESC 2022 Class I for mexiletine)<br>• Variant-specific therapy still evolving |
+| Brugada syndrome (LOF) | • Avoid sodium channel blockers (e.g., flecainide, procainamide)<br>• Aggressive fever control<br>• Quinidine or ICD as indicated by risk profile | • Only gene significantly over-represented in BrS (~20% of cases)<br>• Oligogenic architecture means SCN5A-negative relatives may still express BrS | Strong consensus ([[sources/scn5a-jaccep-2018\|JACC EP 2018 SCN5A]]) |
+| MEPPC and SCN5A-DCM | • Genetic testing indicated in IDCM with frequent ventricular ectopy or severe conduction defects<br>• Standard HF GDMT and amiodarone for SCN5A-DCM; avoid sodium channel blockers in LOF<br>• Hydroquinidine, flecainide, or amiodarone for MEPPC/R222Q high-burden Purkinje PVCs | • Direction of functional effect must be verified before prescribing sodium channel blockers<br>• Flecainide is contraindicated in BrS (LOF) but therapeutic in MEPPC (GOF) without conduction disease or CMR fibrosis | • High consensus for HF GDMT and avoiding Na+ blockers in LOF<br>• Expert/case-series guidance for MEPPC |
+| Genetic testing and reporting | • Class I genetic testing for LQTS and type 1 BrS; Class IIa for MEPPC; Class IIb for type 2/3 BrS, familial SND, and familial AF (EHRA/HRS/APHRS/LAHRS)<br>• Report under broad ClinGen "SCN5A-related cardiac rhythm disorder" umbrella when appropriate | • ClinGen classifies SCN5A as Definitive for cardiac rhythm disorder (10/08/2025) and separately Definitive for DCM (03/04/2026)<br>• Broad designation prevents under-recognition of overlap phenotypes | Strong consensus (ClinGen Definitive; EHRA/HRS/APHRS/LAHRS) |
+| Atrial standstill and cascade screening | • Evaluate full SCN5A phenotype spectrum (BrS, LQT3, conduction disease, DCM) in relatives<br>• Pacing for symptomatic conduction disease and sick sinus syndrome | • Relatives negative for atrial standstill may still carry the variant and face BrS, LQT3, or conduction disease<br>• Biallelic disease carries markedly higher childhood event risk | Moderate consensus ([[sources/atrial-standstill-hrs-2026\|HRS 2026 Atrial Standstill]]) |
+
+## Detailed Discussion
 
 ### SCN5A Phenotype Spectrum
 
 | Syndrome | Channel Mechanism | Hallmarks & ClinGen Status | Core Management Rule |
 |---|---|---|---|
-| **LQT3** (5–10% of LQTS) | **Gain-of-function** (↑late INa / window current) | Resting bradycardia, nocturnal/rest events, lethal first event; Definitive (*SCN5A* rhythm disorder) | Beta-blocker + **mexiletine** (Class I, ESC 2022); ICD if symptomatic or QTc >500 ms |
-| **Brugada Syndrome** (~20% *SCN5A*) | **Loss-of-function** (↓peak INa) | Diffuse conduction prolongation, Type 1 ECG, oligogenic architecture; Definitive | Fever control, avoid Na⁺-channel blockers, quinidine/ICD as indicated |
-| **SCN5A-DCM** | LOF (~50%), GOF (~33%), or S4 cation leak | Conduction disease precedes DCM by **15–20y**; arrhythmias in >90%; **ClinGen Definitive (2026)** | HF GDMT + amiodarone; **avoid Na⁺ blockers** (except selected MEPPC/R222Q) |
-| **MEPPC** (*R222Q*) | **Gain-of-function** (Purkinje window current) | High-burden multifocal narrow Purkinje PVCs + reversible DCM | Hydroquinidine, flecainide, or amiodarone suppresses PVCs and reverses DCM |
-| **Lev-Lenègre / SSS / Familial AF** | Predominantly **Loss-of-function** (AF: LOF or GOF) | Progressive PR/QRS widening, AV block, atrial standstill, early-onset AF | Pacing for symptomatic conduction disease; screen for overlap phenotypes |
+| LQT3 (5% to 10% of LQTS) | Gain-of-function (increased late INa / window current) | • Resting bradycardia, nocturnal or rest events, more lethal first event<br>• Definitive (SCN5A rhythm disorder) | • Beta-blocker plus mexiletine (Class I, ESC 2022)<br>• ICD if symptomatic or QTc >500 ms |
+| Brugada syndrome (~20% SCN5A) | Loss-of-function (reduced peak INa) | • Diffuse conduction prolongation, type 1 ECG, oligogenic architecture<br>• Definitive | • Fever control and avoid Na+ channel blockers<br>• Quinidine or ICD as indicated |
+| SCN5A-DCM | • LOF (~50%)<br>• GOF (~33%)<br>• S4 cation leak | • Conduction disease precedes DCM by 15 to 20 years<br>• Arrhythmias in >90%; ClinGen Definitive (03/04/2026) | • HF GDMT plus amiodarone<br>• Avoid Na+ blockers (except selected MEPPC/R222Q) |
+| MEPPC (R222Q, R222P, I141V) | Gain-of-function (Purkinje window current) | • High-burden narrow-complex multifocal Purkinje PVCs<br>• Reversible DCM after ectopy suppression | • Hydroquinidine, flecainide, or amiodarone<br>• Confirm GOF before Na+ blockade |
+| Lev-Lenegre / SSS / Familial AF | Predominantly LOF (AF: LOF or GOF) | • Progressive PR/QRS widening, AV block, atrial standstill, early-onset AF<br>• Definitive for familial AF (ClinGen) | • Pacing for symptomatic conduction disease<br>• Screen for overlap phenotypes |
 
 ### Cardiac Sodium Channel Physiology
-- Nav1.5 drives phase 0 depolarization of atrial, ventricular, and Purkinje myocytes; essential for fast impulse propagation. ([[sources/scn5a-jaccep-2018]], rating: high)
-- Channel gating: S4 voltage sensors drive fast activation → Na⁺ influx; DIII–DIV intracellular linker (IFM motif) drives fast inactivation; slow inactivation requires longer recovery. ([[sources/scn5a-jaccep-2018]])
-- A small fraction (<1%) of Nav1.5 remains open or reactivates during repolarization → **late sodium current (INaL)** and **window current**. Both are normally very small; SCN5A gain-of-function mutations can pathologically amplify them. ([[sources/scn5a-jaccep-2018]])
-- The final phenotypic outcome depends on *which gating property* is altered and *in which direction*. ([[sources/scn5a-jaccep-2018]])
+Nav1.5 drives phase 0 depolarization of atrial, ventricular, and Purkinje myocytes and is essential for fast impulse propagation ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]], rating: high). It localizes preferentially at the intercalated disc, interacting with beta-subunits, desmosomal proteins (PKP2), gap junction proteins (Cx43), and intracellular scaffolding proteins; mutations in these partners can produce SCN5A-like phenotypes. S4 voltage sensors drive fast activation (Na+ influx), the DIII-DIV intracellular linker (IFM motif) mediates fast inactivation, and slow inactivation governs longer recovery. Normally, <1% of Nav1.5 channels remain open or reactivate during repolarization, generating a small late sodium current (INaL) and window current. Pathological amplification of INaL or window current produces gain-of-function phenotypes, whereas reduced peak INa causes loss-of-function syndromes; the clinical syndrome depends on which gating property is altered and in which direction.
 
-### LQT3 (Gain-of-Function)
-- SCN5A gain-of-function mutations → pathological increase in INaL or window current → prolonged plateau → delayed repolarization → QT prolongation. ([[sources/scn5a-jaccep-2018]], [[sources/channelopathies-jaha-2025]])
-- LQT3 accounts for 5–10% of genotype-positive LQTS (behind LQT1 ~35%, LQT2 ~30%). ([[sources/scn5a-jaccep-2018]])
-- **Clinical hallmarks distinguishing LQT3 from LQT1/LQT2:**
-  - Marked resting bradycardia; QT interval prolongs more at slow heart rates, normalizes at faster rates (explains why INaL/window current amplifies at long plateau durations) ([[sources/scn5a-jaccep-2018]])
-  - Arrhythmic events occur predominantly at rest or sleep, not during exercise or emotional stress ([[sources/scn5a-jaccep-2018]])
-  - First cardiac event is more likely to be lethal in LQT3 vs LQT1/LQT2 ([[sources/scn5a-jaccep-2018]])
-  - Phenotypic onset typically after puberty (vs. childhood in LQT1) ([[sources/scn5a-jaccep-2018]])
-- **Downstream consequences:** Persistent Na⁺ influx → intracellular Na⁺ overload → reverse-mode Na⁺/Ca²⁺ exchanger activation → intracellular Ca²⁺ overload → impaired contraction, relaxation, and increased oxygen consumption — a pathway also central to heart failure pathophysiology. ([[sources/scn5a-jaccep-2018]])
-- Caveolin-3, β4-subunit, and α1-syntrophin mutations produce LQT3-like phenotypes by increasing INa or INaL in vitro. ([[sources/scn5a-jaccep-2018]])
+### LQT3 (Gain-of-Function) and Management
+LQT3 accounts for 5% to 10% of genotype-positive [[entities/Long-QT-Syndrome|LQTS]] (behind LQT1 ~35% and LQT2 ~30%) and arises from increased INaL or window current prolonging the action potential plateau and repolarization ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]; [[sources/channelopathies-jaha-2025|JAHA 2025 Channelopathies]], rating: high). Clinical hallmarks include marked resting bradycardia with QT prolongation amplified at slow heart rates, events predominantly at rest or sleep rather than exercise, post-pubertal onset, and a higher lethality of the first cardiac event compared with LQT1/LQT2. Persistent Na+ influx causes intracellular Na+ overload, reverse-mode Na+/Ca2+ exchanger activation, and intracellular Ca2+ overload, impairing contraction and relaxation while raising oxygen consumption. Mutations in caveolin-3, the beta-4 subunit, and alpha-1 syntrophin produce LQT3-like phenotypes by increasing INa or INaL in vitro.
 
-### LQT3 Management
-- **Beta-blockers:** Initially considered ineffective or even detrimental in LQT3 (early clinical and preclinical data); later studies demonstrated a clear benefit — beta-blockers are now recommended for LQT3. ([[sources/scn5a-jaccep-2018]])
-- **Mexiletine (INaL blocker): Class I** (ESC 2022). Short-term studies with mexiletine, flecainide, and ranolazine all demonstrate QT-shortening ability. Long-term mexiletine registry (n=34, median follow-up 36 months): significant reduction in all arrhythmic events. ([[sources/scn5a-jaccep-2018]], [[sources/VA-SCD-ESC-2022]])
-- **ICD:** Indicated in symptomatic patients with QTc >500 ms; also after resuscitated VF or haemodynamically compromised VT. ([[sources/scn5a-jaccep-2018]])
-- **Risk stratification:** Primarily symptomatic status + QTc duration; asymptomatic with QTc >500 ms = high risk. ([[sources/scn5a-jaccep-2018]])
-- **Variant-level drug response and preclinical late-INa candidates:** Experimental profiling indicates that *SCN5A* mexiletine responsiveness depends on Domain-III voltage-sensing domain conformation and trafficking rescue (mexiletine rescues F1473S and Q1475P surface expression), whereas L711V, S941N, M1652R, and I1771M show poor mexiletine sensitivity and fever (41°C) or high intracellular Ca2+ blunts ranolazine block of E1784K. Preclinical studies also report late-INa suppression by SGK1 inhibitors and empagliflozin in *SCN5A*-R1623Q and ΔKPQ models, though clinical efficacy in LQT3 remains untested. ([[sources/Gene-Pharmacological-EBioMed-2024]], rating: low — narrative review of preclinical cellular and small-series data)
+Initial skepticism regarding beta-blockers in LQT3 reversed once later outcome studies demonstrated clear protection. Mexiletine (INaL blocker) carries a Class I recommendation in ESC 2022 guidelines; short-term studies show QT shortening with mexiletine, flecainide, and ranolazine, and a long-term mexiletine registry (n=34, median follow-up 36 months) documented significant reduction in all arrhythmic events ([[sources/VA-SCD-ESC-2022|ESC 2022 VA/SCD]], rating: very high; [[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]). Risk stratification relies on symptoms and QTc duration (asymptomatic QTc >500 ms indicates high risk), with ICD implantation for symptomatic QTc >500 ms, resuscitated VF, or hemodynamically compromised VT.
+
+Experimental profiling shows variant-level pharmacology: mexiletine sensitivity depends on Domain-III voltage-sensing domain conformation and trafficking rescue (rescuing F1473S and Q1475P surface expression), whereas L711V, S941N, M1652R, and I1771M show poor sensitivity, and fever (41°C) or elevated intracellular Ca2+ blunts ranolazine block of E1784K ([[sources/Gene-Pharmacological-EBioMed-2024|eBioMedicine 2024 Gene-Drug]], rating: low). Preclinical SGK1 inhibitors and empagliflozin suppress late INa in SCN5A-R1623Q and delta-KPQ models, though clinical efficacy in LQT3 remains untested.
 
 ### Brugada Syndrome (Loss-of-Function)
-- SCN5A loss-of-function → reduced peak INa via decreased Nav1.5 surface expression, non-functional channels, or gating changes (delayed activation, accelerated inactivation). LOF mutations account for ~20% of BrS (only gene significantly over-represented in BrS vs. healthy controls). ([[sources/scn5a-jaccep-2018]], [[sources/channelopathies-jaha-2025]])
-- BrS is increasingly regarded as part of a cardiomyopathy spectrum with structural RVOT changes on CMR (enlarged ventricular volumes); arrhythmogenic substrate may reside predominantly in the RVOT. ([[sources/scn5a-jaccep-2018]])
-- SCN5A-based BrS is characterised by prolonged conduction intervals throughout the heart at all cardiac levels — more so than non-SCN5A BrS. ([[sources/scn5a-jaccep-2018]])
-- BrS has an oligogenic architecture; SCN5A is the strongest genetic factor but additional common variants (GWAS) contribute; family members without the SCN5A variant may have phenotypic BrS. ([[sources/scn5a-jaccep-2018]])
-- SCN5A loss-of-function in BrS is associated with additional conduction disease: 1st-degree AV block, RBBB, sick sinus syndrome. ([[sources/channelopathies-jaha-2025]])
-- Mutations in Nav1.5 channel-interacting proteins also associated with BrS phenotypes. ([[sources/channelopathies-jaha-2025]])
+Loss-of-function SCN5A mutations reduce peak INa through impaired surface expression, nonfunctional channels, delayed activation, or accelerated inactivation, accounting for ~20% of [[entities/Brugada-Syndrome|Brugada syndrome]] and representing the only gene significantly over-represented versus controls ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]; [[sources/channelopathies-jaha-2025|JAHA 2025 Channelopathies]]). SCN5A-positive BrS exhibits more diffuse conduction prolongation across all cardiac levels than non-SCN5A BrS and frequently overlaps with first-degree AV block, RBBB, and sick sinus syndrome. BrS is increasingly viewed on a cardiomyopathy spectrum featuring structural RVOT changes on CMR (enlarged ventricular volumes) and an oligogenic architecture in which common GWAS variants allow SCN5A-negative relatives to display phenotypic BrS. Mutations in Nav1.5-interacting proteins can also produce BrS phenotypes.
 
 ### SCN5A in Dilated Cardiomyopathy
-- DCM was first linked to SCN5A (D1275N mutation) in a large 5-generation family in 2004; >20 different SCN5A mutations now associated with DCM, >90% missense. ([[sources/scn5a-jaccep-2018]])
-- **Age-dependent penetrance** with phenotypic expression increasing with age. ([[sources/scn5a-jaccep-2018]])
-- **Conduction defects precede DCM by 15–20 years** — first/second-degree AV block, LBBB, RBBB are nearly universal and are the key clinical clue to SCN5A aetiology in unexplained IDCM. ([[sources/scn5a-jaccep-2018]])
-- **Arrhythmias in >90% of SCN5A-DCM:** atrial fibrillation, sick sinus syndrome, PVCs, ventricular tachycardias. ([[sources/scn5a-jaccep-2018]])
-- **Mutation mechanisms in DCM:** ~50% are loss-of-function (reduced membrane expression, adverse gating); ~33% are gain-of-function (increased window current); some cause both; S4-segment missense mutations can create an aberrant cation-leak pore. ([[sources/scn5a-jaccep-2018]])
-- **Three hypotheses for the DCM mechanism:**
-  1. *Direct:* Nav1.5 interacts with cytoskeletal/intercalated disc proteins → structural deformation; or cation leak/Na⁺–Ca²⁺ overload → intracellular acidification or Ca²⁺ overload → impaired contraction
-  2. *Conduction-defect-mediated (indirect):* LOF → conduction slowing → dyssynchrony → DCM; supported by timing (conduction precedes DCM by 15–20 y) and 90%-SCN5A-knockdown mouse models developing progressive DCM-like changes
-  3. *Arrhythmia-mediated:* GOF → long-lasting arrhythmias → tachycardia-induced CMP; supported by reversible DCM cases after arrhythmia suppression (especially MEPPC/R222Q)
-- ([[sources/scn5a-jaccep-2018]], rating: high)
-- **SCN5A-DCM management (ClinGen confirmed Definitive, 03/04/2026):** Standard HF therapy; **avoid sodium channel blockers** (risk of worsening conduction); amiodarone for arrhythmias. In selected patients with high PVC burden, no significant conduction defects, and no CMR fibrosis — hydroquinidine or flecainide may paradoxically be considered (preferably after LV normalisation with HF therapy/amiodarone). ([[sources/scn5a-jaccep-2018]])
-- Genetic testing indicated in IDCM with frequent ventricular ectopy or severe conduction defects. ([[sources/scn5a-jaccep-2018]])
+[[entities/DCM|Dilated cardiomyopathy]] was first linked to SCN5A (D1275N) in a 5-generation family in 2004; >20 SCN5A variants (>90% missense) are now implicated with age-dependent penetrance ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]). Conduction defects (first- or second-degree AV block, LBBB, RBBB) typically precede DCM by 15 to 20 years and serve as the hallmark clue in unexplained idiopathic DCM. Arrhythmias affect >90% of SCN5A-DCM carriers, including AF, sick sinus syndrome, PVCs, and ventricular tachycardia. Approximately 50% of DCM-associated variants are LOF, ~33% are GOF (increased window current), some exhibit both, and S4-segment missense variants can form an aberrant cation-leak pore.
 
-### MEPPC (Multifocal Ectopic Premature Purkinje-Related Complexes)
-- Caused by SCN5A **R222Q** gain-of-function (also R222P, I141V at the same nucleotide): increased window current → premature action potentials during Purkinje cell repolarization. ([[sources/scn5a-jaccep-2018]])
-- **ECG:** High-burden narrow complex polymorphic PVCs; reported in several unrelated families worldwide. ([[sources/scn5a-jaccep-2018]])
-- **Reversible DCM:** Some patients develop DCM that normalises after pharmacological suppression of the ectopy burden (hydroquinidine, flecainide, amiodarone) — supports the arrhythmia-mediated DCM hypothesis. ([[sources/scn5a-jaccep-2018]])
-- See [[concepts/MEPPC]] for full detail.
+Three non-exclusive mechanisms are proposed: (1) direct structural deformation via intercalated disc disruption or cation-leak/Na+-Ca2+ overload causing acidification and impaired contraction; (2) conduction-defect-mediated dyssynchrony, supported by the 15- to 20-year lead time and 90%-SCN5A-knockdown mice developing progressive DCM; and (3) arrhythmia-mediated tachycardia-induced cardiomyopathy, supported by reversible DCM after ectopy suppression in MEPPC/R222Q. Management consists of standard HF therapy and amiodarone for arrhythmias while avoiding sodium channel blockers due to conduction-worsening risk; in selected high-PVC-burden patients without significant conduction disease or CMR fibrosis, hydroquinidine or flecainide may be considered paradoxically, preferably after LV normalization with HF therapy or amiodarone. Genetic testing is indicated in idiopathic DCM with frequent ventricular ectopy or severe conduction defects.
 
-### ClinGen Gene-Disease Validity — SCN5A
-- **SCN5A-related cardiac rhythm disorder (Definitive, 10/08/2025):** ClinGen's Hereditary Cardiovascular Disease GCEP created a broad "SCN5A-related cardiac rhythm disorder" designation as Definitive — recognising that a single SCN5A variant may simultaneously or sequentially produce multiple cardiac syndromes (LQT3, BrS, conduction disease, sick sinus syndrome, AF, DCM). This broad designation is clinically important for variant reporting: variants formerly reported as "pathogenic for Brugada syndrome" may now be more accurately reported under this umbrella classification, avoiding under-recognition of overlapping phenotypes. ([[sources/clingen-summary-2026-05-09]], rating: high; ClinGen classification date: 10/08/2025)
-- **DCM (Definitive, 03/04/2026):** ClinGen separately established SCN5A as a Definitive gene for dilated cardiomyopathy — the most recent cardiovascular classification in the 2026 dataset. This confirms SCN5A-DCM as a standalone established entity and supports including SCN5A on DCM panels (alongside TTN, LMNA, MYH7). ([[sources/clingen-summary-2026-05-09]], rating: high; ClinGen classification date: 03/04/2026)
+### MEPPC (Multifocal Ectopic Purkinje-Related Premature Contractions)
+MEPPC is a distinctive autosomal dominant arrhythmia syndrome caused by SCN5A gain-of-function variants, prototypically R222Q, with R222P and I141V also reported at the same or adjacent nucleotides across unrelated families worldwide ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]). Altered Nav1.5 gating pathologically increases the window current, generating premature action potentials during Purkinje cell repolarization. Purkinje fibers are selectively vulnerable because their prominent phase 4 depolarization and sodium-channel expression profile permit window-current-triggered automaticity.
 
-### Other SCN5A Diseases
-- **Lev-Lenègre syndrome:** Progressive conduction system fibrosis → progressive P-wave/PR/QRS prolongation → bundle branch blocks → complete AVB. SCN5A loss-of-function implicated. ([[sources/scn5a-jaccep-2018]])
-- **Sick sinus syndrome (SSS):** Familial autosomal dominant SSS at younger age; SCN5A loss-of-function most commonly involved. Mouse models with SCN5A LOF mutations mimic SSS. Sinus exit block, atrial standstill (also with connexin-43 polymorphism co-mutation). ([[sources/scn5a-jaccep-2018]])
-- **Atrial fibrillation:** Both LOF (intra-atrial conduction slowing) and GOF (EAD/DAD-triggered AF via prolonged APD or enhanced diastolic Na⁺ entry) mechanisms implicated in familial AF; structural atrial remodelling secondary to Nav1.5 dysfunction may also contribute. ([[sources/scn5a-jaccep-2018]])
-- SCN5A is definitively listed for familial AF by ClinGen alongside KCNA5 and TTN. ([[sources/arrhythmia-genetics-mgenetik-2025]])
-- **Most common gene in familial isolated CCD in young adults:** SCN5A detected in 76% of familial CCD cases <50 years; LOF predominant. ([[sources/conduction-disorders-jaha-2025]])
+Clinically, MEPPC presents on ECG with a very high burden of narrow-complex, polymorphic ventricular ectopy (many PVCs per minute with varying morphologies). The narrow QRS reflects Purkinje origin and distinguishes MEPPC from typical wide-complex myocardial PVCs. A subset of carriers develops dilated cardiomyopathy that reverses with LVEF normalization once ectopy burden is pharmacologically suppressed, offering one of the clearest clinical proofs of the arrhythmia-mediated DCM hypothesis (see also [[concepts/PVC-Induced-Cardiomyopathy|PVC-induced cardiomyopathy]]).
 
-### SCN5A and Atrial Standstill
+Management centers on pharmacological PVC suppression with hydroquinidine, flecainide, or amiodarone, all reported to markedly reduce PVC burden and normalize LVEF in DCM cases, plus standard HF therapy when LV dysfunction is present. Because flecainide provokes Brugada pattern in LOF carriers but treats MEPPC in GOF carriers, mutation functional direction must be confirmed before initiating sodium channel blockade.
 
-- **Atrial standstill is the atrial-level expression of SCN5A loss of function** — complete atrial inexcitability with absent atrial electrograms and failure of atrial capture at maximal pacing output. ([[sources/atrial-standstill-hrs-2026]], rating: medium)
-- **The "exit block" hypothesis:** because sinus node pacemaking is driven primarily by Ca²⁺ channels, *SCN5A* loss does not directly impair automaticity; the lesion is failure of impulse conduction from the sinus node into surrounding atrial myocardium. This remains experimentally unconfirmed. ([[sources/atrial-standstill-hrs-2026]])
-- **Heterozygous loss of function is tolerated in the general population** — gnomAD LOEUF for *SCN5A* is 0.42, above the <0.35 haploinsufficiency threshold — so clinical standstill usually requires a coinherited modifier or a second variant. ([[sources/atrial-standstill-hrs-2026]])
-- **The digenic model:** full phenotypic expression in the Dutch and Japanese families occurred only in individuals carrying both an *SCN5A* mutation and two *GJA5* (connexin 40) promoter polymorphisms (c.-44G>A and c.171A>G, in complete linkage disequilibrium) that cut Cx40 promoter activity below 50%. Reported in 2 families and never independently replicated in 20 years; the homozygous Cx40 polymorphism frequency is ~5.1% in the Japanese general population, so most carriers of the at-risk combination never develop disease. ([[sources/atrial-standstill-hrs-2026]])
-- **Key variants:** p.Leu212Pro, p.Asp1275Asn (the canonical digenic example), p.Val1340Leu (~50% I<sub>Na</sub> reduction, homozygous/consanguineous), p.Arg222Gly (autosomal dominant, progressive biatrial dilatation). ([[sources/atrial-standstill-hrs-2026]])
-- **Biallelic variants are a distinct and severe disease** (systematic review, 61 patients): sick sinus syndrome 65%, atrial standstill 59%, device implantation 76%, major cardiac events 50%, mortality 15% at a mean age of 9 years. Non-missense variants carry earlier onset and higher event risk. ([[sources/atrial-standstill-hrs-2026]])
-- **Haemodynamic collapse can occur without arrhythmia or device failure** in biallelic *SCN5A* disease, extending the phenotype beyond rhythm disturbance. ([[sources/atrial-standstill-hrs-2026]])
-- **Cascade implications:** relatives negative for atrial standstill may still carry the variant and face BrS, LQT3 or conduction disease. Screening must evaluate the full phenotype. See [[concepts/Atrial-Standstill]].
+### ClinGen Gene-Disease Validity
+ClinGen's Hereditary Cardiovascular Disease GCEP designated "SCN5A-related cardiac rhythm disorder" as Definitive (10/08/2025), recognizing that one variant may simultaneously or sequentially cause LQT3, BrS, conduction disease, sick sinus syndrome, AF, or DCM ([[sources/clingen-summary-2026-05-09|ClinGen 2026 Summary]], rating: high). Reporting variants under this umbrella prevents under-recognition of overlapping syndromes when a variant was previously labeled solely as Brugada-associated. Separately, ClinGen classified SCN5A as Definitive for dilated cardiomyopathy (03/04/2026), confirming SCN5A-DCM as an established entity warranting inclusion on DCM gene panels alongside TTN, LMNA, and MYH7.
 
-### SCN5A Overlap Syndromes
-- **Prototype:** 1795insD mutation in a large Dutch family — simultaneous LOF features (SSS, bradycardia, conduction disease, Brugada-pattern ECG) and GOF feature (LQT3). ([[sources/scn5a-jaccep-2018]])
-- **Mechanistic resolution:** LOF is manifest during phase 0 (reduced peak INa); GOF is manifest during phases 2–3 (increased INaL and window current). The biophysical effects are dissociated across different phases of the same action potential. ([[sources/scn5a-jaccep-2018]])
-- **Phenotypic modifiers:** Male sex → BrS predominance; female sex → conduction disorders; advancing age → worsening conduction defects; SCN5A intronic SNPs as genetic modifiers. ([[sources/scn5a-jaccep-2018]])
-- Most common clinical overlap combination: BrS + cardiac conduction defects. ([[sources/scn5a-jaccep-2018]])
+### Conduction Disease, Sick Sinus Syndrome, Atrial Fibrillation, and Atrial Standstill
+- **Lev-Lenegre syndrome:** Progressive conduction system fibrosis with P-wave, PR, and QRS prolongation progressing to bundle branch block and complete AV block, linked to SCN5A LOF ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]).
+- **Familial isolated CCD in young adults:** SCN5A is the most common gene, detected in 76% of familial CCD cases younger than 50 years (predominantly LOF) ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Conduction Disorders]], rating: high).
+- **[[concepts/Sinus-Node-Dysfunction|Sick sinus syndrome]]:** Familial autosomal dominant SSS presenting at younger ages; SCN5A LOF is the commonest implicated gene, recapitulated in LOF mouse models with sinus exit block and atrial standstill.
+- **Familial [[entities/Atrial-Fibrillation|atrial fibrillation]]:** Both LOF (intra-atrial conduction slowing) and GOF (EAD/DAD-triggered AF from prolonged APD or diastolic Na+ entry) contribute alongside structural atrial remodeling; ClinGen lists SCN5A as Definitive for familial AF alongside KCNA5 and TTN ([[sources/arrhythmia-genetics-mgenetik-2025|mgenetik 2025 Genetics]], rating: high).
+- **[[concepts/Atrial-Standstill|Atrial standstill]]:** Complete atrial inexcitability with absent atrial electrograms and failure to capture at maximal output, reflecting atrial-level SCN5A LOF ([[sources/atrial-standstill-hrs-2026|HRS 2026 Atrial Standstill]], rating: medium). Because sinus node pacemaking is largely Ca2+-driven, the hypothesized mechanism is sinus-to-atrium "exit block" (experimentally unconfirmed). Heterozygous LOF is tolerated (gnomAD LOEUF 0.42, above the <0.35 haploinsufficiency threshold), so clinical standstill often requires a modifier. In Dutch and Japanese families, full expression occurred with co-inherited GJA5 (connexin 40) promoter polymorphisms (c.-44G>A and c.171A>G in complete linkage disequilibrium, cutting promoter activity below 50%), though this digenic model rests on 2 unreplicated families and homozygous polymorphism prevalence is ~5.1% in Japan. Key variants include p.Leu212Pro, p.Asp1275Asn (canonical digenic example), p.Val1340Leu (~50% INa reduction, homozygous/consanguineous), and p.Arg222Gly (autosomal dominant, progressive biatrial dilation). Biallelic SCN5A variants (systematic review, n=61) cause severe disease: SSS 65%, atrial standstill 59%, device implantation 76%, major cardiac events 50%, mortality 15% at mean age 9 years, and hemodynamic collapse without arrhythmia or device failure; non-missense variants confer earlier onset and higher risk.
 
-### ACM and Desmosomal Interaction
-- SCN5A loss-of-function accounts for ~2% of ACM cases (up to 5–10% with LMNA overlap) — produces arrhythmogenic DCM with broad ECG abnormalities. ([[sources/acm-hrs-2019]])
-- Nav1.5 co-precipitates with desmosomal protein PKP2 and AJ protein N-cadherin; PKP2 mutations reduce INa amplitude and kinetics; SCN5A mutations can reduce N-cadherin cluster size at the intercalated disc. ([[sources/acm-hrs-2019]])
+### Overlap Syndromes and Desmosomal Interaction
+The prototype overlap variant is 1795insD in a large Dutch family, combining LOF (SSS, bradycardia, conduction disease, Brugada pattern) and GOF (LQT3) features ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]). Biophysical effects dissociate across the action potential: LOF reduces peak INa during phase 0, whereas GOF amplifies INaL and window current during phases 2 and 3. Phenotypic modifiers include male sex (BrS predominance), female sex (conduction disorders), advancing age (progressive conduction delay), and SCN5A intronic SNPs; the commonest clinical overlap is BrS plus conduction disease.
 
-### Gene Therapy Constraints
-- SCN5A coding sequence ~6,048 bp approaches/exceeds standard AAV packaging capacity (~4.7 kb) — direct replacement is infeasible with current vectors. ([[sources/gene-therapy-arrhythmia-2025]])
-- **BrS workaround:** AAV9-mediated MOG1 overexpression enhances Nav1.5 trafficking to the cell surface, compensating for trafficking-deficient LOF mutations. Reversed arrhythmic phenotype in SCN5A-G1746R knock-in mice. ([[sources/gene-therapy-arrhythmia-2025]])
-- **A second, complementary route — SCN10A-short.** An intronic *SCN10A* enhancer governs expression of a small protein from the last seven exons, and it is this protein rather than Nav1.5 that accounts for the I<sub>Na</sub> increase linked to *SCN10A* intronic SNPs in GWAS. AAV9-SCN10A-short restored upstroke velocity, peak I<sub>Na</sub> density and conduction velocity to wild type in *SCN5A* haploinsufficient mice, and separately reduced reentrant VT after ischaemia-reperfusion. MOG1 corrects **trafficking**; SCN10A-short increases **current amplitude** — useful where the defect is gating rather than localisation. ([[sources/gene-therapy-arrhythmia-cjca-2026]], rating: high)
-- **LQT3 base editing:** ABE8e-SpRY split across dual AAV9 corrected SCN5A-M1875T in mice: 54% editing efficiency, QTc normalised, late INa reduced 66%; ~20% editing sufficient to prevent arrhythmias (source-sink electrotonic coupling through gap junctions). ([[sources/gene-therapy-arrhythmia-2025]])
+In [[concepts/Arrhythmogenic-Cardiomyopathy|arrhythmogenic cardiomyopathy]], SCN5A LOF accounts for ~2% of cases (up to 5% to 10% with [[entities/LMNA|LMNA]] overlap), producing arrhythmogenic DCM with broad ECG abnormalities ([[sources/acm-hrs-2019|HRS 2019 ACM]], rating: very high). Nav1.5 co-precipitates with PKP2 and N-cadherin at the intercalated disc; PKP2 mutations reduce INa amplitude and kinetics, whereas SCN5A mutations can reduce N-cadherin cluster size.
 
-## Contradictions / Open Questions
-- **SCN5A bidirectional phenotype — opposite syndromes, opposite drug responses, same gene:** GOF (LQT3) requires late Na⁺ channel blockade (mexiletine); LOF (BrS) is worsened by sodium channel blockers (flecainide, procainamide — which are both diagnostic provocateurs in BrS). A patient with a novel SCN5A VUS prescribed a sodium channel blocker for another indication could be harmed if the variant is loss-of-function. Functional characterisation of variant direction is critical before pharmacological decisions. ([[sources/channelopathies-jaha-2025]])
-- **LQT3 beta-blocker reversal:** Early clinical and preclinical data suggested beta-blockers were ineffective or potentially detrimental in LQT3; later studies demonstrated clear benefit. This reversal illustrates how mechanistic assumptions (LQT3 events at rest/bradycardia → beta-blockers should worsen) can mislead clinical practice until long-term outcome data mature. ([[sources/scn5a-jaccep-2018]])
-- **SCN5A-DCM pathomechanism uncertain:** The three mechanistic hypotheses (direct structural, conduction-defect-mediated, arrhythmia-mediated) are not mutually exclusive, and their relative contributions remain unknown. The observation that conduction defects precede DCM by 15–20 years strongly supports hypothesis 2, but some patients with reversible DCM after ectopy suppression (MEPPC) support hypothesis 3. No mechanistic intervention has been validated clinically. ([[sources/scn5a-jaccep-2018]])
-- **SCN5A coding sequence exceeds AAV packaging capacity:** At ~6,048 bp, direct gene replacement is infeasible. The MOG1 trafficking workaround addresses only trafficking-deficient LOF variants; base editing addresses only specific point mutations. Neither strategy covers the full SCN5A mutation spectrum. ([[sources/gene-therapy-arrhythmia-2025]])
-- **Every current SCN5A strategy treats a subset of variants, and none treats the gene.** MOG1 requires a trafficking defect; base editing requires a known point mutation; SCN10A-short raises total I<sub>Na</sub> without correcting the channel itself. There is no variant-agnostic replacement analogous to the *PKP2* or *CASQ2* programmes, and the cargo ceiling is the reason. ([[sources/gene-therapy-arrhythmia-cjca-2026]], rating: high)
-- **SCN5A loss-of-function in ACM — management complexity:** SCN5A LOF accounts for ~2% of ACM (up to 5–10% with LMNA overlap) and produces arrhythmogenic DCM. These patients may be initially evaluated with ARVC 2010 Task Force Criteria (designed for desmosomal ACM) and could receive contraindicated sodium channel blockers if the genotype is not identified. ([[sources/acm-hrs-2019]])
-- **Connexin 40 or connexin 43 — the sources disagree.** The *SCN5A* clinical review describes atrial standstill arising with a co-inherited polymorphism in **connexin 43** (which is *GJA1*), while the atrial standstill literature and the primary Groenewegen 2003 paper identify **connexin 40** (*GJA5*) as the modifier. Only one can be correct, and because the digenic model rests on 2 unreplicated families, the distinction has never been resolved. ([[sources/scn5a-jaccep-2018]], rating: high; [[sources/atrial-standstill-hrs-2026]], rating: medium)
+## Other Subtopics & Evidences
 
-## Connections
-- Related to [[sources/scn5a-jaccep-2018]]
-- Related to [[sources/conduction-disorders-jaha-2025]]
-- Related to [[sources/channelopathies-jaha-2025]]
-- Related to [[sources/gene-therapy-arrhythmia-2025]]
-- Related to [[sources/acm-hrs-2019]]
-- Related to [[sources/VA-SCD-ESC-2022]]
-- Related to [[concepts/Conduction-Disorders-in-Young-Adults]]
-- Related to [[concepts/Cardiac-Action-Potential]]
-- Related to [[concepts/Channelopathies]]
-- Related to [[concepts/MEPPC]]
-- Related to [[entities/Long-QT-Syndrome]]
-- Related to [[entities/Brugada-Syndrome]]
-- Related to [[entities/DCM]]
-- Related to [[entities/Early-Repolarization-Syndrome]]
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- Related to [[concepts/Gene-Silencing-Therapy]]
-- Related to [[concepts/Cardiogenetic-Centers]]
-- Related to [[concepts/ClinGen-Gene-Disease-Validity]]
-- Related to [[concepts/Atrial-Standstill]] — atrial-level loss of function; exit block and the digenic *GJA5* model
-- Related to [[concepts/Sinus-Node-Dysfunction]] — SCN5A is the commonest gene in familial sick sinus syndrome
-- Related to [[entities/EMD]] · [[entities/LMNA]] — the two nuclear-envelope routes to the same atrial silence
-- Related to [[sources/clingen-summary-2026-05-09]]
+### Gene Therapy Strategies and Packaging Constraints
+The SCN5A coding sequence (~6,048 bp) exceeds standard AAV packaging capacity (~4.7 kb), precluding direct single-vector gene replacement ([[sources/gene-therapy-arrhythmia-2025|2025 Gene Therapy Review]], rating: high). Three mutation- or mechanism-restricted workarounds are under preclinical study:
+- **AAV9-MOG1 (trafficking rescue for BrS):** MOG1 overexpression enhances Nav1.5 surface trafficking and reversed arrhythmias in SCN5A-G1746R knock-in mice ([[sources/gene-therapy-arrhythmia-2025|2025 Gene Therapy Review]]).
+- **AAV9-SCN10A-short (current augmentation):** An intronic SCN10A enhancer drives expression of a short protein from the last 7 exons that accounts for the INa increase tied to SCN10A GWAS SNPs. AAV9-SCN10A-short restored upstroke velocity, peak INa density, and conduction velocity to wild-type in SCN5A-haploinsufficient mice and reduced reentrant VT after ischemia-reperfusion, offering value when the defect is gating rather than trafficking ([[sources/gene-therapy-arrhythmia-cjca-2026|CJCA 2026 Gene Therapy]], rating: high).
+- **Dual-AAV9 base editing (LQT3):** ABE8e-SpRY corrected SCN5A-M1875T in mice with 54% editing efficiency, normalized QTc, and reduced late INa by 66%; ~20% editing sufficed to prevent arrhythmias via gap-junction source-sink coupling ([[sources/gene-therapy-arrhythmia-2025|2025 Gene Therapy Review]]).
 
-## Sources
-- [[sources/atrial-standstill-hrs-2026]]
-- [[sources/VA-SCD-ESC-2022]]
-- [[sources/acm-hrs-2019]]
-- [[sources/arrhythmia-genetics-mgenetik-2025]]
-- [[sources/channelopathies-jaha-2025]]
-- [[sources/clingen-summary-2026-05-09]]
-- [[sources/conduction-disorders-jaha-2025]]
-- [[sources/gene-therapy-arrhythmia-2025]]
-- [[sources/scn5a-jaccep-2018]]
-- [[sources/Gene-Pharmacological-EBioMed-2024]]
+### Key SCN5A Variants Across Syndromes
+
+| Variant | Primary Phenotype | Mechanism / Key Clinical Note |
+|---|---|---|
+| R222Q (also R222P, I141V) | MEPPC / reversible DCM | • GOF window current in Purkinje cells<br>• Narrow-complex polymorphic PVCs; responds to hydroquinidine, flecainide, or amiodarone |
+| D1275N (p.Asp1275Asn) | DCM / atrial standstill | • First SCN5A-DCM mutation (2004, 5-generation family)<br>• Canonical digenic atrial standstill example with GJA5 polymorphisms |
+| 1795insD | Overlap syndrome | • Combined LOF (phase 0 peak INa) and GOF (phases 2 to 3 INaL/window current)<br>• BrS, SSS, CCD, and LQT3 in same Dutch family |
+| p.Leu212Pro / p.Val1340Leu / p.Arg222Gly | Atrial standstill | • p.Val1340Leu reduces INa ~50% (homozygous/consanguineous)<br>• p.Arg222Gly causes AD progressive biatrial dilation |
+| F1473S / Q1475P | LQT3 | Mexiletine rescues surface expression via DIII VSD conformation |
+| L711V / S941N / M1652R / I1771M | LQT3 | Poor mexiletine sensitivity in experimental profiling |
+| E1784K | LQT3 / overlap | Fever (41°C) or high intracellular Ca2+ blunts ranolazine block |
+| R1623Q / delta-KPQ | LQT3 | Preclinical late-INa suppression with SGK1 inhibitors and empagliflozin |
+| G1746R / M1875T | Preclinical BrS / LQT3 gene therapy | • G1746R rescued by AAV9-MOG1 trafficking<br>• M1875T corrected by dual-AAV9 ABE8e-SpRY base editing |
+
+## Knowledge Gaps
+- **Bidirectional pharmacology and novel VUS risk:** Opposite SCN5A directions require opposite drugs; prescribing a sodium channel blocker to a carrier of an uncharacterized VUS risks harm if the variant is LOF. Functional characterization of variant direction is essential before therapy ([[sources/channelopathies-jaha-2025|JAHA 2025 Channelopathies]]).
+- **LQT3 beta-blocker reversal lesson:** Early mechanistic reasoning warned beta-blockers might worsen rest/bradycardia-linked LQT3, yet mature outcome data showed clear benefit ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]).
+- **MEPPC vs SCN5A-DCM causal direction:** Whether all MEPPC carriers with DCM have fully reversible cardiomyopathy remains unknown, and the relative contributions of the three SCN5A-DCM mechanisms (structural, conduction-mediated, arrhythmia-mediated) have no clinically validated mechanistic intervention ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]).
+- **Gene therapy ceiling:** No variant-agnostic SCN5A replacement exists because the ~6,048 bp coding sequence exceeds AAV capacity; MOG1, SCN10A-short, and base editing each address only a subset of variants ([[sources/gene-therapy-arrhythmia-cjca-2026|CJCA 2026 Gene Therapy]]).
+- **ACM diagnostic misclassification:** SCN5A LOF patients presenting with arrhythmogenic DCM may be evaluated under desmosomal ARVC 2010 Task Force Criteria and exposed to contraindicated sodium channel blockers if genotyping is omitted ([[sources/acm-hrs-2019|HRS 2019 ACM]]).
+- **Connexin 40 vs connexin 43 discrepancy:** The 2018 SCN5A clinical review cites a connexin 43 (GJA1) polymorphism modifier for atrial standstill, whereas the HRS 2026 atrial standstill review and primary Groenewegen 2003 report specify connexin 40 (GJA5). Because the digenic model rests on 2 unreplicated families, this conflict remains unresolved ([[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]; [[sources/atrial-standstill-hrs-2026|HRS 2026 Atrial Standstill]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Conduction-Disorders-in-Young-Adults|Conduction Disorders in Young Adults]]
+- [[concepts/Cardiac-Action-Potential|Cardiac Action Potential]]
+- [[concepts/Channelopathies|Channelopathies]]
+- [[entities/Long-QT-Syndrome|Long QT Syndrome]]
+- [[entities/Brugada-Syndrome|Brugada Syndrome]]
+- [[entities/DCM|Dilated Cardiomyopathy]]
+- [[entities/Early-Repolarization-Syndrome|Early Repolarization Syndrome]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|Arrhythmogenic Cardiomyopathy]]
+- [[concepts/PVC-Induced-Cardiomyopathy|PVC-Induced Cardiomyopathy]]
+- [[concepts/Gene-Silencing-Therapy|Gene Silencing Therapy]]
+- [[concepts/Cardiogenetic-Centers|Cardiogenetic Centers]]
+- [[concepts/ClinGen-Gene-Disease-Validity|ClinGen Gene-Disease Validity]]
+- [[concepts/Atrial-Standstill|Atrial Standstill]]
+- [[concepts/Sinus-Node-Dysfunction|Sinus Node Dysfunction]]
+- [[entities/EMD|EMD]]
+- [[entities/LMNA|LMNA]]
+- [[entities/Flecainide|Flecainide]]
+
+### Sources
+- [[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]
+- [[sources/VA-SCD-ESC-2022|ESC 2022 VA/SCD]]
+- [[sources/channelopathies-jaha-2025|JAHA 2025 Channelopathies]]
+- [[sources/clingen-summary-2026-05-09|ClinGen 2026 Summary]]
+- [[sources/acm-hrs-2019|HRS 2019 ACM]]
+- [[sources/arrhythmia-genetics-mgenetik-2025|mgenetik 2025 Genetics]]
+- [[sources/conduction-disorders-jaha-2025|JAHA 2025 Conduction Disorders]]
+- [[sources/atrial-standstill-hrs-2026|HRS 2026 Atrial Standstill]]
+- [[sources/gene-therapy-arrhythmia-2025|2025 Gene Therapy Review]]
+- [[sources/gene-therapy-arrhythmia-cjca-2026|CJCA 2026 Gene Therapy]]
+- [[sources/Gene-Pharmacological-EBioMed-2024|eBioMedicine 2024 Gene-Drug]]

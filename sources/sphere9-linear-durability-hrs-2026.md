@@ -113,7 +113,7 @@ Atrial fibrillation, catheter ablation, pulsed field ablation, radiofrequency ab
 - [[concepts/Atrial-Cardiomyopathy]] — the substrate that makes linear lesions necessary in persistent AF
 
 ## Key Entities Mentioned
-- [[entities/Sphere-9]] — the dual-energy lattice-tip catheter under study
+- [[concepts/Pulsed-Field-Ablation]] — the dual-energy lattice-tip catheter under study
 - Medtronic — manufacturer; provided technical support. No separate entity page is warranted
 - [[entities/Atrial-Fibrillation]] — the disease treated
 

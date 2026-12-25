@@ -1,113 +1,126 @@
 ---
 dg-publish: true
 title: "VA Risk Stratification in Dilated Cardiomyopathy"
-tags: [dilated-cardiomyopathy, ventricular-arrhythmias, ICD, sudden-cardiac-death, risk-stratification]
-last_updated: 2026-10-24
+tags: [dilated-cardiomyopathy, ventricular-arrhythmias, ICD, sudden-cardiac-death, risk-stratification, late-gadolinium-enhancement]
+last_updated: 2026-12-26
 aliases: ["DCM SCD Risk", "DCM Arrhythmia Risk"]
-summary: "Risk stratification for ventricular arrhythmias (VA) and sudden cardiac death (SCD) in non-ischaemic dilated cardiomyopathy (DCM) is the process of identifying which patients are at high enough arrhythmic..."
+summary: "Multiparametric assessment of ventricular arrhythmia and SCD risk in nonischemic DCM combining genotype (LMNA, FLNC, DSP, RBM20, PLN, TTN), CMR late gadolinium enhancement, LVEF, and clinical markers beyond the LVEF ≤35% threshold."
 ---
 
 # VA Risk Stratification in Dilated Cardiomyopathy
 
-## Definition
-Risk stratification for ventricular arrhythmias (VA) and sudden cardiac death (SCD) in non-ischaemic dilated cardiomyopathy (DCM) is the process of identifying which patients are at high enough arrhythmic risk to benefit from implantable cardioverter-defibrillator (ICD) implantation. LVEF ≤35% has been the traditional threshold, but this criterion — derived from ischaemic disease — is increasingly recognized as insufficient for non-ischaemic DCM.
+## Introduction
 
-## Key Concepts
+Risk stratification for ventricular arrhythmias (VA) and sudden cardiac death (SCD) in nonischemic dilated cardiomyopathy (DCM) identifies patients most likely to benefit from implantable cardioverter-defibrillator (ICD) therapy. The traditional LVEF ≤35% cutoff, extrapolated from ischemic disease, fails to capture many high-risk DCM patients with preserved or mildly reduced ejection fraction ([[sources/VA-DCM-Sammani-2020|Sammani 2020]], rating: high; [[sources/esc-cmp-2023|ESC 2023 CMP]], rating: very high).
 
-### Annual Event Rate and Baseline Risk
-- The crude annual rate of sustained VA (sustained VT, VF, resuscitated SCD, or appropriate ICD discharge) in DCM is **approximately 4.5%** (meta-analysis, 55 studies, 11,451 patients, mean follow-up 3.7 years). ([[sources/VA-DCM-Sammani-2020]], high)
-- This event rate supports ICD evaluation in this population. ([[sources/VA-DCM-Sammani-2020]], high)
+## Guideline Recommendations Summary
 
-### Pooled Risk Predictors (Meta-Analysis Data)
-Key pooled hazard ratios from the largest VA-specific DCM meta-analysis (Sammani 2020):
-- **LGE presence on CMR:** HR 5.55 [4.02–7.67] — strongest single predictor ([[sources/VA-DCM-Sammani-2020]], high)
-- **Prior sustained VA:** HR 4.15 [1.32–13.02] — high heterogeneity (I²=93%) ([[sources/VA-DCM-Sammani-2020]], high)
-- **Hypertension:** HR 1.95 [1.26–3.00] ([[sources/VA-DCM-Sammani-2020]], high)
-- **LVEF per 10% decrease (echocardiography only):** HR 1.45 [1.19–1.78] — significant only when measured by echo, not when CMR and echo are pooled ([[sources/VA-DCM-Sammani-2020]], high)
-- **LV dilatation (LVEDV/LVESV per 10 mL/m²):** HR 1.10 for both parameters — small but significant ([[sources/VA-DCM-Sammani-2020]], high)
-- **Younger age (per 10-year increase):** HR 0.82 [0.74–1.00] — younger age confers higher risk ([[sources/VA-DCM-Sammani-2020]], high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Primary Prevention ICD (LVEF ≤35%) | • Reassess LVEF after ≥3 months of optimal GDMT before ICD decision<br>• Consider ICD only when expected good-quality survival exceeds 1 year | • SCD-HeFT supported equal ICD benefit in NICM vs. ICM; DANISH showed halved SCD without all-cause mortality reduction<br>• ESC 2022 downgraded DCM/HNDCM LVEF ≤35% (NYHA II–III) from Class I (2015) to Class IIa | • ESC 2022 DCM LVEF ≤35%: Class IIa<br>• ESC 2023 NDLVC LVEF ≤35%: Class IIa, LOE A |
+| Multiparametric ICD Threshold (LVEF 35–50%) | • Incorporate LGE on CMR, syncope, inducible SMVT, and high-risk genotype alongside LVEF<br>• Perform genetic testing in DCM/NDLVC (panel including *LMNA*, *PLN*, *RBM20*, *FLNC*, *DES*, *DSP*, *TMEM43*) | • ESC 2022 formalizes HNDCM and sets LVEF <50% + ≥2 risk factors for ICD<br>• ESC 2023 replaces HNDCM with NDLVC and emphasizes genotype-specific calculators (*LMNA*, *PLN*) | • ESC 2022 multi-factor LVEF <50%: Class IIa<br>• ESC 2023 high-risk genotype LVEF >35%: Class IIa, LOE C<br>• ESC 2022/2023 genetic testing: Class I |
+| CMR Tissue Characterization | • Obtain contrast-enhanced CMR at initial evaluation for etiology and risk assessment<br>• Repeat serial CMR every 2–5 years as appropriate | • ESC 2022 grades CMR in DCM/HNDCM as Class IIa<br>• ESC 2023 upgrades initial contrast-enhanced CMR across cardiomyopathies to Class I, LOE B | • ESC 2022 DCM CMR: Class IIa<br>• ESC 2023 initial CMP CMR: Class I, LOE B |
+| Exercise Restriction and Genotype Counseling | • Avoid competitive sports and high-intensity exercise in *LMNA* carriers and high-risk NDLVC<br>• Perform cascade testing in first-degree relatives when a P/LP variant is found | *TTN* truncating variants confer high DCM prevalence with distinct hypertrabeculation patterns but milder arrhythmic penetrance than nuclear envelope genes | • ESC 2022 *LMNA* competitive sports: Class III<br>• ESC 2023 cascade family testing: Class I |
 
-### Non-Pooled Predictors (Systematic Review Signal)
-- **Non-sustained VT:** 9 of 14 studies reported significantly increased arrhythmic risk; could not be pooled due to missing HRs. Supported by AMIOVIRT and DEFINITE trial populations. ([[sources/VA-DCM-Sammani-2020]], high)
-- **T-wave alternans (TWA):** HR 6.5 [2.46–17.14]; clinical utility limited by poor standardization. ([[sources/VA-DCM-Sammani-2020]], high)
-- **Genetic mutations — PLN, LMNA, FLNC:** Each independently associated with VA risk in DCM; FLNC truncating variants associated with VA/SCD in 82% of patients in cohort studies. ([[sources/VA-DCM-Sammani-2020]], high)
+## Detailed Discussion
 
-### Non-Significant Predictors
-- Male sex (trend only), NYHA class, family history of DCM, AF, LBBB, QRS duration, LVEF <30% or <35% as categorical thresholds, signal-averaged ECG, standard biomarkers (BNP, ANP, eGFR). ([[sources/VA-DCM-Sammani-2020]], high)
-- **Left ventricular hypertrabeculation — added to this list at 1,160 patients.** In the largest genotyped DCM cohort, hypertrabeculation was present in 30.5% and carried no arrhythmic signal after adjustment (HR 0.93, 95% CI 0.59–1.48); unadjusted it appeared *protective* (HR 0.64) because hypertrabeculated patients had higher LVEF and less LGE. It should not enter any risk model as a variable. ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[entities/DCM|LV Hypertrabeculation]].
+### Baseline VA Event Rate and Pooled Meta-Analysis Predictors
 
-### What Actually Predicts Major Ventricular Arrhythmia in Genotyped DCM
+Across 55 studies (11,451 patients; mean follow-up 3.7 years), the crude annual rate of sustained VA (sustained VT, VF, resuscitated SCD, or appropriate ICD therapy) in nonischemic DCM is approximately 4.5% ([[sources/VA-DCM-Sammani-2020|Sammani 2020]], rating: high). Pooled unadjusted random-effects hazard ratios from that systematic review identify structural fibrosis and prior arrhythmia as the dominant predictors, whereas several conventional clinical variables were non-significant:
 
-The Circulation 2026 cohort provides a clean, centrally adjudicated hierarchy (median follow-up 5.1 years, 136 MVA events, 11.7%):
+| Predictor Category | Variable | Pooled / Reported Estimate | Clinical Interpretation |
+| --- | --- | --- | --- |
+| Significant Pooled | LGE presence on CMR | • HR 5.55 (95% CI 4.02–7.67)<br>• 8 pooled studies, uniform direction | Strongest single pooled imaging predictor |
+| Significant Pooled | Prior sustained VA | • HR 4.15 (95% CI 1.32–13.02)<br>• High heterogeneity (I² = 93%) | Secondary prevention ICD population |
+| Significant Pooled | Hypertension | • HR 1.95 (95% CI 1.26–3.00)<br>• Potential fibrosis/remodeling link | Modifiable risk target needing study |
+| Significant Pooled | Echo LVEF (per 10% decrease) | • HR 1.45 (95% CI 1.19–1.78)<br>• I² = 0% (echo only) | Non-significant when CMR + echo pooled (HR 1.30) |
+| Significant Pooled | LV dilatation (LVEDV/LVESV per 10 mL/m²) | • HR 1.10 for both CMR indices<br>• Small effect size | Modest additive value beyond LVEF |
+| Significant Pooled | Age (per 10-year increase) | HR 0.82 (95% CI 0.74–1.00) | Younger age confers higher arrhythmic risk |
+| Non-Pooled Signal | Non-sustained VT / T-wave alternans | • NSVT significant in 9/14 studies<br>• TWA HR 6.5 (95% CI 2.46–17.14) | TWA limited by poor standardization |
+| Non-Significant | Clinical / ECG / categorical LVEF | • LVEF <30% (HR 1.52) and <35% (HR 2.4) NS<br>• Male sex, NYHA class, AF, LBBB, QRS, family history of DCM, SAECG, BNP/ANP/eGFR all NS | Categorical LVEF cutoffs perform poorly alone |
 
-| Predictor | Adjusted HR (95% CI) |
-|---|---|
-| Nuclear envelope genotype (*LMNA*, *FLNC* group) | **4.4 (2.0–9.8)** |
-| LGE present | **3.1 (2.1–4.8)** |
-| LVEF, per 1% decrease | **1.03 (1.01–1.05)** |
-| Hypertrabeculation | 0.93 (0.59–1.48) |
+*Source: [[sources/VA-DCM-Sammani-2020|Sammani 2020]] (moderate overall evidence quality; unadjusted HRs).*
 
-- **Genotype now outranks every imaging variable**, and by a wide margin. This is the strongest single argument for including genotype in DCM risk stratification, and it is consistent with the genotype-specific calculators already endorsed by ESC 2023.
-- For advanced heart failure in the same cohort, the predictors were genotype, LGE, NYHA class and LVEF — the same four variables, without hypertrabeculation. ([[sources/trabeculation-dcm-circ-2026]], rating: high)
+### Genetics and the Genotyped DCM Hierarchy
 
-### Diastolic Dysfunction as LVEF-Independent Arrhythmic Risk Predictor
-- Grade III diastolic dysfunction (restrictive pattern) confers **HR 3.52 (95% CI 2.00–6.22; P<0.001)** for arrhythmic death or RCA in ischaemic and dilated cardiomyopathy, independent of LVEF. ([[sources/arrhythmia-diastolic-circep-2020]], rating: medium)
-- This association persists in both LVEF ≤35% (P=0.001) and LVEF >35% (P=0.014) subgroups, with 41% cumulative AD/RCA risk at 8 years in grade III patients with LVEF >35% — identifying a high-risk group missed by standard primary prevention ICD criteria. ([[sources/arrhythmia-diastolic-circep-2020]], rating: medium)
-- Cardiomyopathy aetiology (ischaemic vs. dilated) was not a significant confounder — the grade III effect was aetiology-independent. ([[sources/arrhythmia-diastolic-circep-2020]], rating: medium)
-- Grade I dysfunction was independently protective (HR 0.41; P=0.002); grade II was neutral. No patient with normal diastolic function died of arrhythmic death over 8 years. ([[sources/arrhythmia-diastolic-circep-2020]], rating: medium)
-- **Caveat:** Pilot study (n=210, single centre); diastolic grading used pre-2016 ASE criteria. Not included in current ESC/AHA VA risk stratification frameworks. See [[concepts/LV-Diastolic-Function]] for grading methodology.
+Genetic testing yields pathogenic or likely pathogenic variants in ~30% of DCM cases, led most commonly by *TTN*, alongside *LMNA*, *RBM20*, *MYH7*, and NDLVC-overlapping genes *DSP*, *FLNC* (truncating), *DES*, *PLN*, and *TMEM43* ([[sources/esc-cmp-2023|ESC 2023 CMP]], rating: very high). Truncating *FLNC* variants are linked to VA/SCD in up to 82% of patients in cohort series ([[sources/VA-DCM-Sammani-2020|Sammani 2020]]), while *LMNA* carriers face elevated risk particularly with LVEF <45%, NSVT, male sex, or non-missense variants ([[sources/vt-dcm-hrs-2018|Ebert 2019 / HRS]], rating: high). Characteristic CMR LGE patterns mirror genotype: ring-like subepicardial LGE in *DSP*, *FLNC*, and *PLN*; septal mid-wall LGE in *LMNA*; and heterogeneous patterns in *TTN* and *RBM20* ([[sources/esc-cmp-2023|ESC 2023 CMP]]).
 
-### LVEF Limitations
-- The standard ICD threshold of LVEF ≤35% was established by **SCD-HeFT** (Bardy et al., NEJM 2005; n=2,521; 48% non-ischaemic; LVEF ≤35%; median 45.5 months): ICD HR 0.77 (P=0.007) with no aetiology interaction (P=0.68), confirming primary prevention benefit applies equally to non-ischaemic HF. However, the subsequent **DANISH trial** (n=1,116; LVEF ≤35%; median 67.6 months; enrolled 2008–2014, after ARNi availability) showed no all-cause mortality benefit in NICM (HR 0.87; P=0.28), despite halving SCD (HR 0.50; P=0.005); benefit was age-dependent (HR 0.64 in age <68 subgroup, P=0.01). The discordance between SCD-HeFT (ACEi + BB background only) and DANISH (partial ARNi era) may reflect progressive GDMT improvements independently reducing arrhythmic substrate. ([[sources/icd-hfref-scdheft-nejm-2005]], [[sources/icd-nicm-danish-nejm-2016]], [[sources/VA-SCD-ESC-2022]], [[sources/VA-DCM-Sammani-2020]], high)
-- LVEF as a continuous echocardiographic variable predicts VA (HR 1.45 per 10%), but categorical cutoffs (LVEF <30% or <35%) are non-significant in pooled analysis, suggesting LVEF should not be the sole criterion. ([[sources/VA-DCM-Sammani-2020]], high)
-- Genotype-specific ICD criteria now extended to LVEF 35–50% range for high-risk genotypes (PLN, LMNA, FLNC, RBM20) with additional risk factors. ([[sources/VA-SCD-ESC-2022]])
+In the largest centrally adjudicated genotyped DCM cohort (n = 1,160; 86% genetically tested; median follow-up 5.1 years; 136 major VA events, 11.7%), nuclear envelope genotype outranked every imaging marker ([[sources/trabeculation-dcm-circ-2026|Mora-Ayestarán 2026]], rating: high):
 
-### Multi-Parameter Risk Stratification (Current Guidelines)
-- **ESC 2022 multi-risk-factor ICD threshold (Class IIa):** ICD in DCM/HNDCM with LVEF <50% AND ≥2 of: syncope, LGE on CMR, inducible SMVT at PES, pathogenic mutation in LMNA/PLN/FLNC/RBM20. ([[sources/VA-SCD-ESC-2022]])
-- **ESC CMP 2023:** Genotype-guided ICD considered in PLN, LMNA, FLNC, RBM20, DES, TMEM43 carriers with LVEF >35% and additional risk factors (NSVT, syncope, LGE). ([[sources/esc-cmp-2023]])
-- **Genotype-specific calculators:** LMNA risk-VTA calculator (lmna-risk-vta.fr); PLN p.Arg14del risk calculator endorsed for ICD decisions in respective mutation carriers. ([[sources/esc-cmp-2023]])
+| Predictor | Adjusted HR (95% CI) for Major VA | Note |
+| --- | --- | --- |
+| Nuclear envelope genotype (*LMNA*, *FLNC* group) | 4.4 (2.0–9.8) | • Strongest independent predictor<br>• Outranks LGE and LVEF |
+| LGE present on CMR | 3.1 (2.1–4.8) | Present in 31.0% of cohort |
+| LVEF (per 1% decrease) | 1.03 (1.01–1.05) | Continuous rather than binary effect |
+| LV hypertrabeculation (FD ≥1.30) | • 0.93 (0.59–1.48), P = 0.769<br>• Unadjusted HR 0.64 (0.42–0.97) | • Present in 30.5%; apparent protection confounded by milder disease<br>• Common in *MYH7* (71.4%) and *TTN* (37.7%), rare in nuclear envelope (5%) |
 
-### Review Synthesis — ECG, Programmed Stimulation, Imaging and Genetics (Ebert 2019)
-- **ECG-based markers:** in a meta-analysis of risk tools, T-wave alternans (TWA) and fragmented QRS had the highest odds ratios for arrhythmic events, with TWA the most sensitive; all non-autonomic parameters were significantly associated, but sensitivity (28.8–74.2%) and specificity (36.2–78.4%) are too low for individual decisions. ([[sources/vt-dcm-hrs-2018]], rating: high)
-- **Programmed ventricular stimulation (PVS):** pooled sensitivity 28.8%, specificity 87.1%, PPV 29.2% and NPV 86.9% — useful mainly to exclude risk. QRS prolongation during PVS, reflecting progressive activation delay, predicts inducible polymorphic VT/VF and correlates with long interstitial fibrosis strands rather than focal LGE. ([[sources/vt-dcm-hrs-2018]], rating: high)
-- **Imaging:** LGE-CMR detects fibrosis in 40–50% of DCM; midwall LGE identifies elevated SCD risk at LVEF ≥40%, while absence of LGE may identify low risk even at LVEF ≤35%. Patients without LGE can still have polymorphic VT/VF, especially after out-of-hospital cardiac arrest. ([[sources/vt-dcm-hrs-2018]], rating: high)
-- **Syncope:** event rates in DCM with syncope are similar to those with sustained VT, supporting syncope as a high-risk marker. ([[sources/vt-dcm-hrs-2018]], rating: high)
-- **Genetics:** LMNA carriers with LVEF <45%, non-sustained VT, male sex or non-missense variants are at independent risk; DES and FLNC truncating variants are also associated with arrhythmic risk, though the cohorts are small. ([[sources/vt-dcm-hrs-2018]], rating: high)
+### LVEF Limitations: SCD-HeFT vs. DANISH
 
-### Future Directions
-- A dedicated DCM-VA risk calculator analogous to HCM Risk-SCD and the ARVC risk model is needed.
-- Such a model should incorporate: younger age, hypertension, prior (non-)sustained VA, LVEF (echo), LV dilatation, LGE, genetic mutations (PLN, LMNA, FLNC), and sex.
-- Competing risk analysis (VA vs. HF-related outcomes) is essential for accurate real-world risk estimation. ([[sources/VA-DCM-Sammani-2020]], high)
+In SCD-HeFT (n = 2,521; 48% nonischemic; median LVEF 25%; median follow-up 45.5 months; ACEi + 69% beta-blocker background), shock-only ICD reduced all-cause mortality versus placebo by 23% relative (HR 0.77, 97.5% CI 0.62–0.96, P = 0.007; absolute −7.2% at 5 years) with no etiology interaction (P = 0.68), whereas amiodarone was neutral overall (HR 1.06, P = 0.53) and harmful in NYHA III (HR 1.44, interaction P = 0.004) ([[sources/icd-hfref-scdheft-nejm-2005|SCD-HeFT 2005]], rating: very high).
 
-## Contradictions / Open Questions
-- **LVEF echo vs. CMR discordance:** LVEF predicts VA only when measured by echocardiography (HR 1.45 significant), but not when CMR and echo are pooled (HR 1.30 non-significant). The modality-specific difference may reflect population-selection differences or systematic underestimation of LVEF by echo in DCM. This has practical implications for how LVEF thresholds are applied in ICD guidelines. ([[sources/VA-DCM-Sammani-2020]], high)
-- **ESC 2022 dual ICD thresholds:** Two Class IIa criteria (standard LVEF ≤35% and multi-factor LVEF <50%) coexist without guidance on which applies when a patient qualifies under both. ([[sources/VA-SCD-ESC-2022]])
-- **Quality of evidence is moderate:** Crude (unadjusted) HRs are pooled; confounder adjustment was limited in most primary studies. The true independent contribution of each risk factor remains uncertain. ([[sources/VA-DCM-Sammani-2020]], high)
-- **Competing risks not modelled:** DCM patients face both arrhythmic death and HF-related death/transplantation. Competing risks modelling may change individual risk estimates substantially. ([[sources/VA-DCM-Sammani-2020]], high)
-- **Diastolic grade III as an additional ICD selection criterion (LVEF >35%):** Current multi-parameter frameworks (LGE, genotype, LVEF, NSVT, syncope) do not incorporate diastolic grading. The Pezawas pilot study (n=210) found 41% cumulative AD/RCA risk in LVEF >35% patients with grade III dysfunction — comparable to conventional high-risk cohorts. The data are insufficient for guideline incorporation, and the pre-2016 diastolic grading criteria limit direct translation. Prospective validation in large cohorts using contemporary ASE diastolic grading is needed. ([[sources/arrhythmia-diastolic-circep-2020]], rating: medium)
-- **Every individual non-invasive marker is too weak to decide alone.** T-wave alternans and fragmented QRS top the odds ratios but have sensitivity of 28.8–74.2% and specificity of 36.2–78.4%; programmed stimulation has a positive predictive value of only 29.2%. How to combine them — and whether any combination beats the current multi-factor rule — remains untested in a prospective DCM cohort. ([[sources/vt-dcm-hrs-2018]], rating: high)
-- **The best-powered DCM cohort to date still cannot tell us how to combine its own predictors.** Genotype and LGE are each strong, adjusted hazard ratios are multiplicative in form but not in biology, and no validated combined calculator exists — the gap identified under Future Directions remains open, now with one more variable (nuclear envelope genotype) that clearly belongs in it. ([[sources/trabeculation-dcm-circ-2026]], rating: high)
-- **A negative LGE-CMR does not exclude an arrhythmogenic substrate.** Whole-heart histology shows that diffuse and patchy fibrosis can be invisible to LGE regardless of the sequence used, and patients without LGE still develop polymorphic VT/VF, particularly after cardiac arrest. Whether T1 mapping closes this gap is unproven. ([[sources/vt-dcm-hrs-2018]], rating: high)
+By contrast, DANISH (n = 1,116; nonischemic LVEF ≤35%, 58% CRT in both arms; enrolled 2008–2014 prior to ARNi and SGLT2i; median follow-up 67.6 months) found no all-cause mortality benefit with ICD (120 vs. 131 deaths; 21.6% vs. 23.4%; HR 0.87, 95% CI 0.68–1.12, P = 0.28), despite halving SCD (24 vs. 46 events; HR 0.50, 95% CI 0.31–0.82, P = 0.005) ([[sources/icd-nicm-danish-nejm-2016|DANISH 2016]], rating: high). High non-CV competing mortality (31% of deaths) attenuated total survival benefit; all-cause mortality favored ICD only in patients aged <68 years (HR 0.64, 95% CI 0.45–0.90, P = 0.01) versus ≥68 years (HR 1.05, P = 0.84), while device infections rose sixfold (HR 6.35, P = 0.006) and inappropriate shocks occurred in 5.9%.
 
-## Connections
-- Related to [[entities/DCM]]
-- Related to [[entities/DCM|LV Hypertrabeculation]] — the trait that adds nothing to this model
-- Related to [[entities/LMNA]]
-- Related to [[entities/PLN]]
-- Related to [[entities/FLNC]]
-- Related to [[entities/NDLVC]]
-- Related to [[concepts/Late-Gadolinium-Enhancement]]
-- Related to [[concepts/Sudden-Cardiac-Death]]
-- Related to [[concepts/HCM-Risk-SCD]]
-- Related to [[concepts/Cascade-Family-Screening]]
-- Related to [[concepts/LV-Diastolic-Function]] — grade III diastolic dysfunction as LVEF-independent arrhythmic predictor
+### ECG, Programmed Stimulation, Imaging, and Syncope
 
-## Sources
+In a comprehensive review synthesis ([[sources/vt-dcm-hrs-2018|Ebert 2019 / HRS]], rating: high):
+
+- **ECG markers:** T-wave alternans and fragmented QRS yielded the highest odds ratios, but sensitivity (28.8–74.2%) and specificity (36.2–78.4%) remain too low for standalone clinical decisions.
+- **Programmed ventricular stimulation (PVS):** Pooled sensitivity 28.8%, specificity 87.1%, PPV 29.2%, and NPV 86.9% make PVS useful mainly to exclude risk; QRS prolongation during PVS correlates with diffuse interstitial fibrosis strands and inducible polymorphic VT/VF.
+- **CMR LGE:** Detects focal fibrosis in 40–50% of DCM; midwall LGE signals elevated SCD risk even at LVEF ≥40%, whereas LGE absence generally indicates lower risk even at LVEF ≤35%, though polymorphic VT/VF still occurs without LGE.
+- **Syncope:** Unexplained syncope in DCM confers arrhythmic event rates comparable to prior sustained VT, validating its inclusion in multiparametric models.
+
+### Risk Calculators and ESC 2023 Integration
+
+| Tool / Model | Target Population | Core Inputs / Scope | Status |
+| --- | --- | --- | --- |
+| *LMNA* Risk-VTA Calculator (lmna-risk-vta.fr) | *LMNA* cardiomyopathy carriers | Gene-specific VA risk score (see [[sources/vt-dcm-hrs-2018\|Ebert 2019 / HRS]] for *LMNA* clinical markers: LVEF <45%, NSVT, male sex, non-missense variant) | Endorsed in [[sources/esc-cmp-2023\|ESC 2023 CMP]] |
+| *PLN* p.Arg14del Calculator | *PLN* p.Arg14del mutation carriers | Genotype-specific VA risk variables | Endorsed in [[sources/esc-cmp-2023\|ESC 2023 CMP]] |
+| ESC 2022 Multiparametric Rule | DCM / HNDCM (NDLVC) with LVEF <50% | ≥2 of syncope, LGE on CMR, inducible SMVT, *LMNA*/*PLN*/*FLNC*/*RBM20* variant | Class IIa ICD rule ([[sources/VA-SCD-ESC-2022\|ESC 2022 VA/SCD]]) |
+| Proposed Unified DCM-VA Model | General nonischemic DCM | Age, HTN, prior VA/NSVT, echo LVEF, LV volume, LGE, *PLN*/*LMNA*/*FLNC*, sex, competing HF risk | Unvalidated; research priority ([[sources/VA-DCM-Sammani-2020\|Sammani 2020]]) |
+
+Analogous validated calculators exist for [[concepts/HCM-Risk-SCD|HCM Risk-SCD]] and ARVC, whereas a single unified competing-risk calculator for all nonischemic DCM remains an unmet need.
+
+## Other Subtopics & Evidences
+
+### Diastolic Dysfunction as an LVEF-Independent Predictor
+
+In a single-center pilot study (n = 210, pre-2016 ASE grading), grade III restrictive diastolic dysfunction predicted arrhythmic death or resuscitated cardiac arrest independently of LVEF (HR 3.52, 95% CI 2.00–6.22, P < 0.001) across both ischemic and dilated cardiomyopathies ([[sources/arrhythmia-diastolic-circep-2020|Pezawas 2020]], rating: medium). Among grade III patients with LVEF >35%, cumulative 8-year arrhythmic death/arrest reached 41% (P = 0.014; LVEF ≤35% subgroup P = 0.001). Grade I dysfunction was protective (HR 0.41, P = 0.002), grade II was neutral, and patients with normal diastolic function had zero arrhythmic deaths over 8 years. Because of small size and outdated grading criteria, diastolic function is not yet part of ESC/AHA ICD frameworks; see [[concepts/LV-Diastolic-Function]].
+
+## Knowledge Gaps
+
+- **Echo vs. CMR LVEF discordance:** LVEF significantly predicts VA in [[sources/VA-DCM-Sammani-2020|Sammani 2020]] when measured by echocardiography alone (HR 1.45) but not when CMR and echo are pooled (HR 1.30), complicating standardized threshold application.
+- **Dual ESC 2022 ICD thresholds:** Standard LVEF ≤35% and multiparametric LVEF <50% Class IIa recommendations coexist without explicit prioritization when patients qualify under both ([[sources/VA-SCD-ESC-2022|ESC 2022 VA/SCD]]).
+- **Missing unified, competing-risk DCM calculator:** Neither unadjusted pooled HRs ([[sources/VA-DCM-Sammani-2020|Sammani 2020]]) nor adjusted genotype-first cohorts ([[sources/trabeculation-dcm-circ-2026|Mora-Ayestarán 2026]]) resolve how to combine multiplicative risk factors while accounting for competing HF mortality/transplantation; no prospective validation confirms superiority of combined non-invasive markers over current rules ([[sources/vt-dcm-hrs-2018|Ebert 2019 / HRS]]).
+- **Negative LGE does not exclude substrate:** Diffuse and patchy interstitial fibrosis visible on histology may escape LGE-CMR, and patients without LGE can still experience polymorphic VT/VF; whether T1 mapping closes this gap remains unproven ([[sources/vt-dcm-hrs-2018|Ebert 2019 / HRS]]).
+- **Contemporary quadruple GDMT era:** Both SCD-HeFT and DANISH predate routine ARNi and SGLT2i therapy, leaving contemporary residual SCD reduction uncertain.
+- **Diastolic grade III validation:** Prospective validation using contemporary ASE diastolic grading in large multicenter DCM cohorts is required before clinical adoption ([[sources/arrhythmia-diastolic-circep-2020|Pezawas 2020]]).
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[entities/DCM]]
+- [[entities/NDLVC]]
+- [[entities/LMNA]]
+- [[entities/PLN]]
+- [[entities/FLNC]]
+- [[entities/DSP]]
+- [[entities/RBM20]]
+- [[entities/TTN]]
+- [[entities/ICD]]
+- [[concepts/Late-Gadolinium-Enhancement]]
+- [[concepts/Sudden-Cardiac-Death]]
+- [[concepts/HCM-Risk-SCD]]
+- [[concepts/Cascade-Family-Screening]]
+- [[concepts/LV-Diastolic-Function]]
+
+### Sources
+
 - [[sources/VA-DCM-Sammani-2020]]
 - [[sources/VA-SCD-ESC-2022]]
 - [[sources/esc-cmp-2023]]
-- [[sources/arrhythmia-diastolic-circep-2020]]
-- [[sources/icd-nicm-danish-nejm-2016]]
-- [[sources/icd-hfref-scdheft-nejm-2005]]
-- [[sources/vt-dcm-hrs-2018]]
 - [[sources/trabeculation-dcm-circ-2026]]
+- [[sources/icd-hfref-scdheft-nejm-2005]]
+- [[sources/icd-nicm-danish-nejm-2016]]
+- [[sources/vt-dcm-hrs-2018]]
+- [[sources/arrhythmia-diastolic-circep-2020]]

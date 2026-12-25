@@ -119,7 +119,7 @@ Long QT syndrome; short QT syndrome; catecholaminergic polymorphic ventricular t
 - [[concepts/Cardiac-Action-Potential]]
 - [[concepts/Cardiac-Repolarization]]
 - [[concepts/Torsades-de-Pointes]]
-- [[concepts/Bidirectional-Ventricular-Tachycardia]]
+- [[concepts/VT-Management]]
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]]
 - [[concepts/LQTS-Pregnancy-Management]]
 - [[concepts/Arrhythmia-in-Pregnancy]]
