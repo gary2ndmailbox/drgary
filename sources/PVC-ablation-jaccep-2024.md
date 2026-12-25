@@ -130,7 +130,7 @@ Catheter ablation; mapping; premature ventricular complexes; ventricular arrhyth
 - [[concepts/Electrical-Storm]] — PVC-triggered VF (short-coupled VF) context
 
 ## Key Entities Mentioned
-- [[entities/ARVC]] — epicardial PVCs as marker; intramural substrate context
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — epicardial PVCs as marker; intramural substrate context
 - [[entities/DCM]] — PVC-induced cardiomyopathy as reversible DCM mimic
 
 ## Wiki Pages Updated

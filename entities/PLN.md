@@ -48,7 +48,7 @@ PLN encodes phospholamban, a small membrane protein in the sarcoplasmic reticulu
 - **Dual classification in ACM/ARVC and NDLVC — management pathway ambiguity:** PLN is listed as an ARVC-associated gene (Table 5, ESC 2023) with autosomal dominant inheritance and also as a high-risk NDLVC genotype. Patients with PLN-related disease may meet criteria for either classification depending on imaging phenotype at presentation. The management implications overlap substantially but are framed within two different diagnostic pathways with different monitoring recommendations. ([[sources/esc-cmp-2023]], [[sources/acm-hrs-2019]])
 
 ## Connections
-- Related to [[entities/ALVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[concepts/Sudden-Cardiac-Death]]
 - Related to [[concepts/Cascade-Family-Screening]]

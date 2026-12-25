@@ -7,74 +7,91 @@ tags:
   - catheter-ablation
   - electrical-storm
   - apical-aneurysm
-last_updated: 2026-11-12
+last_updated: 2026-12-25
+aliases: ["VT in HCM", "HCM Ventricular Tachycardia", "HCM VT Ablation"]
+summary: "Clinical phenotypes, three-dimensional scar substrate distribution, apical aneurysm mapping, catheter ablation outcomes, electrical storm management, and native vs lead-related VT in hypertrophic cardiomyopathy."
 ---
 
 # Ventricular Tachycardia in Hypertrophic Cardiomyopathy
 
-## Definition
-Ventricular tachycardia in hypertrophic cardiomyopathy (HCM) is not a single entity. In young patients with myocyte disarray and increased left ventricular mass, the dominant arrhythmia is polymorphic ventricular tachycardia or ventricular fibrillation; sustained monomorphic ventricular tachycardia is less common and usually reflects scar-related re-entry in older patients, dilated-phase HCM, or an apical aneurysm. The distinction matters clinically because monomorphic ventricular tachycardia is mappable and ablatable, whereas polymorphic ventricular tachycardia and ventricular fibrillation are treated with defibrillation and substrate-independent strategies. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+## Introduction
 
-## Key Concepts
+Ventricular tachycardia (VT) in [[entities/HCM|hypertrophic cardiomyopathy (HCM)]] encompasses two distinct arrhythmia syndromes: polymorphic VT or ventricular fibrillation in younger patients with myocyte disarray, and scar-mediated monomorphic VT in older patients, dilated-phase HCM, or apical aneurysms. Because monomorphic VT is mappable and ablatable whereas polymorphic VT requires defibrillation, substrate recognition guides therapy alongside [[concepts/HCM-Risk-SCD|HCM sudden cardiac death risk stratification]].
 
-### Mechanisms and substrate distribution
-- **Most HCM-related monomorphic ventricular tachycardias are three-dimensional re-entrant circuits with mid-myocardial involvement.** In the largest reported ablation cohort (32 patients, 28 mapped ventricular tachycardias), 25 were scar-mediated re-entries, 2 were focal, and 1 was bundle branch re-entry. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **The distribution is regionally biased:** left ventricular lateral wall 15 patients (46.9%), apical aneurysm 6 (18.8%), superior basal region 6 (18.8%), left posterior papillary muscle 3 (9.4%), interventricular septum 1 (3.1%), and His-Purkinje system 1 (3.1%). ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **The depth of the circuit varies by region.** Incomplete endocardial re-entry accounted for 17.9% of circuits, incomplete epicardial re-entry for 28.6%, transmural re-entry for 14.3%, and exclusive mid-myocardial re-entry for 28.6%. The lateral wall was predominantly incomplete epicardial (77.8%), the apical aneurysm predominantly transmural (66.7%), and the superior basal region predominantly exclusive mid-myocardial (87.5%). ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **Septal hypertrophy and fibrosis are common, but septal ventricular tachycardia is rare.** Only one of 32 patients had a septal circuit, and it was exclusively mid-myocardial; the reason for the dissociation between septal substrate and septal arrhythmia is unknown. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **Late gadolinium enhancement is intramural or subepicardial**, corresponding to the low-voltage areas and critical isthmus in most patients; cardiac magnetic resonance was available in only 9 of 32 patients, so the imaging–electrophysiology correlation remains incomplete. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+## Guideline Recommendations Summary
 
-### Apical aneurysm phenotype
-- **Apical aneurysm ventricular tachycardia has a characteristic electrocardiogram:** northwest axis in 80% and QS complexes across the lateral precordial leads in 100%, with right bundle branch block morphology in 67% and left bundle branch block in 33%. ([[sources/apical-hcm-vt-ablation-jacep-2018]], rating: medium)
-- **The substrate is endocardial in most patients.** Endocardial voltage mapping showed a low-voltage area and late potentials within the aneurysm in 80% of patients; endocardial ablation rendered the clinical ventricular tachycardia non-inducible in all 15 patients (100% acute success), with recurrence in 13.3% at 12 months in the original series. ([[sources/apical-hcm-vt-ablation-jacep-2018]], rating: medium)
-- **The apical-aneurysm subgroup does better than dilated-phase HCM.** In the meta-analysis, acute success was 96.45% versus 85% (P for interaction = 0.02), and freedom from recurrent ventricular tachycardia after the last ablation was 96.45% versus 79.7% (P = 0.03). ([[sources/hcm-vt-ablation-meta-jce-2023]], rating: medium)
-- **Transmural circuits are common in the aneurysm.** In the Jin cohort, 66.7% of apical-aneurysm circuits were transmural, and 4 of 6 patients underwent combined endocardial and epicardial ablation; the long-term success rate after the index procedure was 83.3%. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **Apical aneurysm is a high-risk phenotype.** Five of 23 patients with HCM and electrical storm had an apical aneurysm (21.7%), and the paper cites a five-fold increase in arrhythmic events with aneurysm. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
+Evidence on HCM-VT ablation and electrical storm derives primarily from observational cohorts and meta-analysis ([[sources/hcm-vt-ablation-jacep-2025|JACCEP 2025 VT]]; [[sources/hcm-vt-ablation-meta-jce-2023|JCE 2023 Meta]]; [[sources/apical-hcm-vt-ablation-jacep-2018|JACCEP 2018 Apical]]; [[sources/hcm-electrical-storm-jacep-2025|JACCEP 2025 Storm]]). Full guideline ICD and antiarrhythmic recommendations appear on [[concepts/HCM-Risk-SCD|HCM Risk-SCD]] and [[concepts/HCM-Management|HCM Management]].
 
-### Catheter ablation outcomes
-| Cohort | Patients | Acute success | Freedom from VT after index | After last ablation | Follow-up |
-|---|---:|---:|---:|---:|---:|
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Defibrillator protection | • Implantable cardioverter-defibrillator (ICD) protection remains necessary even after acutely successful VT ablation<br>• Apical aneurysm denotes a high-risk phenotype (five-fold higher arrhythmic events cited) | • One patient refusing an ICD died suddenly 17 days after successful apical aneurysm ablation ([[sources/apical-hcm-vt-ablation-jacep-2018\|JACCEP 2018 Apical]])<br>• Cited guideline context: AHA 2024 treats apical aneurysm with transmural scar as a major SCD risk factor (Class IIa), while ESC 2023 declines it as a sole indication | Mixed |
+| Catheter ablation for monomorphic VT | • Observational series report high acute success (84.5%–100%) and 70%–83% durable VT freedom<br>• Repeat procedures (up to 27.9%) and epicardial mapping are frequently required | • Apical aneurysm outperforms dilated-phase HCM (acute 96.45% vs 85%, P=0.02; final freedom 96.45% vs 79.7%, P=0.03)<br>• Superior basal and septal circuits achieved 0% index-procedure long-term success in the largest mapped cohort | Mixed |
+| Apical aneurysm ablation approach | • Target low-voltage areas and late potentials within the aneurysm<br>• Classic ECG displays northwest axis (80%) and lateral precordial QS complexes (100%) | • Endocardial-only ablation achieved 100% acute success and 86.7% 12-month freedom in one series (n=15)<br>• Combined endocardial-epicardial ablation was performed in 4 of 6 aneurysm patients in a cohort with 66.7% transmural circuits | Weak |
+| Electrical storm management | • Monomorphic VT predominates (78.3%) over ventricular fibrillation (30.4%)<br>• Prompt antiarrhythmic therapy (amiodarone, beta-blockers, lidocaine, magnesium) frequently stabilizes acute storm | • Only dedicated multicenter HCM storm cohort found no significant recurrence or survival benefit from catheter ablation<br>• Short- and medium-term mortality remains substantial (9% in-hospital; 26% at median 18 months) | Weak |
+
+## Detailed Discussion
+
+### Mechanisms and Substrate Distribution
+
+- **Three-dimensional scar-mediated reentry:** In the largest reported ablation cohort (32 patients, 28 mapped VTs), 25 were scar-mediated reentries, 2 were focal, and 1 was bundle branch reentry. Most circuits involved mid-myocardial substrate. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+- **Regional bias:** Circuits localized to the left ventricular lateral wall in 15 patients (46.9%), apical aneurysm in 6 (18.8%), superior basal region in 6 (18.8%), left posterior papillary muscle in 3 (9.4%), interventricular septum in 1 (3.1%), and His-Purkinje system in 1 (3.1%). ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+- **Depth varies by region:** Incomplete endocardial reentry accounted for 17.9% of circuits, incomplete epicardial reentry for 28.6%, transmural reentry for 14.3%, and exclusive mid-myocardial reentry for 28.6%. Lateral wall circuits were predominantly incomplete epicardial (77.8%), apical aneurysm circuits predominantly transmural (66.7%), and superior basal circuits predominantly exclusive mid-myocardial (87.5%). ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+- **Septal substrate-arrhythmia dissociation:** Despite frequent septal hypertrophy and fibrosis, only 1 of 32 patients exhibited a septal circuit (exclusively mid-myocardial); the cause of this dissociation remains unknown. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+- **Imaging correlation:** Intramural or subepicardial [[concepts/Late-Gadolinium-Enhancement|late gadolinium enhancement (LGE)]] corresponded to low-voltage areas and critical isthmuses in most patients, but cardiac magnetic resonance was available in only 9 of 32 patients, leaving imaging-electrophysiology correlation incomplete. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+
+### Apical Aneurysm Phenotype
+
+- **Characteristic ECG:** Apical aneurysm VT exhibits a northwest axis in 80% and QS complexes across lateral precordial leads in 100%, with right bundle branch block morphology in 67% and left bundle branch block morphology in 33%. ([[sources/apical-hcm-vt-ablation-jacep-2018]], rating: medium)
+- **Endocardial substrate:** Endocardial voltage mapping revealed low-voltage areas and late potentials within the aneurysm in 80% of patients. Endocardial ablation rendered clinical VT non-inducible in all 15 patients (100% acute success), with 13.3% recurrence at 12 months. ([[sources/apical-hcm-vt-ablation-jacep-2018]], rating: medium)
+- **Comparison with dilated-phase HCM:** In meta-analysis, apical aneurysm patients achieved higher acute success (96.45% vs 85%; P for interaction = 0.02) and greater freedom from recurrent VT after last ablation (96.45% vs 79.7%; P = 0.03) than dilated-phase HCM. ([[sources/hcm-vt-ablation-meta-jce-2023]], rating: medium)
+- **Transmural involvement:** In the Jin cohort, 66.7% of apical aneurysm circuits were transmural, and 4 of 6 patients underwent combined endocardial and epicardial ablation, yielding 83.3% long-term success after the index procedure. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+- **High-risk storm marker:** Five of 23 patients (21.7%) with HCM and electrical storm had an apical aneurysm, reflecting the cited five-fold elevation in arrhythmic events. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
+
+### Catheter Ablation Outcomes
+
+| Cohort | Patients | Acute Success | Freedom from VT After Index | After Last Ablation | Follow-Up |
+| --- | ---: | ---: | ---: | ---: | ---: |
 | Meta-analysis (Garg 2023) | 68 | 84.5% | 70.2% | 82.8% | 18.3 ± 11.7 months |
-| Single-centre (Jin 2025) | 32 | 87.5% | 62.5% | 71.9% | median 31 months |
-| Apical aneurysm (Igarashi 2018) | 15 | 100% | 86.7% at 12 months | — | 12 months |
+| Single-center (Jin 2025) | 32 | 87.5% | 62.5% | 71.9% | median 31 months |
+| Apical aneurysm (Igarashi 2018) | 15 | 100% | 86.7% at 12 months | Not reported | 12 months |
 
-- **Outcome depends on the site of origin.** In the Jin cohort, long-term success after the index procedure was 73.3% for lateral wall, 83.3% for apical aneurysm, 100% for papillary muscle, 100% for His-Purkinje, 0% for superior basal region and 0% for the single septal circuit. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **Repeat procedures are common.** In the meta-analysis, 27.9% required multiple ablations; in the Jin cohort, 5 patients underwent repeat ablation, mostly at the same site, and the overall success after multiple procedures was 71.9%. ([[sources/hcm-vt-ablation-meta-jce-2023]], rating: medium) ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **Complications are not negligible.** The pooled complication rate was 9.1%, including pericardial effusion requiring drainage, complete atrioventricular block, left anterior descending artery occlusion, phrenic nerve palsy and groin haematoma; mortality was 0.8%. ([[sources/hcm-vt-ablation-meta-jce-2023]], rating: medium)
-- **An implantable cardioverter-defibrillator remains necessary after ablation.** One patient in the apical-aneurysm series who refused an ICD died suddenly 17 days after an apparently successful ablation. ([[sources/apical-hcm-vt-ablation-jacep-2018]], rating: medium)
+- **Outcome by site of origin:** Index-procedure long-term success in the Jin cohort was 73.3% for lateral wall, 83.3% for apical aneurysm, 100% for papillary muscle, 100% for His-Purkinje, 0% for superior basal region, and 0% for the single septal circuit. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+- **Repeat procedures:** Multiple ablations were required in 27.9% of patients in the meta-analysis. In the Jin cohort, 5 patients underwent repeat ablation (mostly at the same site), reaching 71.9% overall success after multiple procedures. ([[sources/hcm-vt-ablation-meta-jce-2023]], rating: medium; [[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+- **Procedural risk:** Pooled complication rate was 9.1%, including pericardial effusion requiring drainage, complete atrioventricular block, left anterior descending artery occlusion, phrenic nerve palsy, and groin hematoma; procedural mortality was 0.8%. ([[sources/hcm-vt-ablation-meta-jce-2023]], rating: medium)
+- **Ongoing ICD requirement:** Catheter ablation does not replace defibrillator therapy. One patient in the apical aneurysm series who refused an ICD died suddenly 17 days after an apparently successful ablation. ([[sources/apical-hcm-vt-ablation-jacep-2018]], rating: medium)
 
-### Electrical storm in HCM
-- **Monomorphic ventricular tachycardia dominates.** In the first dedicated multicentre cohort, 78.3% of patients had monomorphic ventricular tachycardia and 30.4% had ventricular fibrillation. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
-- **Antiarrhythmic drugs often suffice.** Amiodarone was used in 87%, beta-blockers in 70%, lidocaine in 39.1% and magnesium in 34.8%; only 13% required deep sedation, 8.6% extracorporeal membrane oxygenation and 4.3% stellate ganglion block. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
-- **Ablation did not improve outcomes in this cohort.** Ten patients (43.5%) underwent ablation; recurrence occurred in 2 of the ablated group versus 6 of the non-ablated group (risk ratio 0.67; 95% CI 0.37–1.22; P = 0.380), and ablation was not associated with freedom from recurrence (HR 2.52; 95% CI 0.56–11.4; P = 0.231) or survival (P = 0.125). ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
-- **Mortality is high.** In-hospital mortality was 9%, one-year survival was 82.7%, and 26% of patients died over a median follow-up of 18 months. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
+### Electrical Storm in HCM
 
-### Native HCM-VT versus lead-related VT
-The HCM-VT literature maps native scar-related circuits in the lateral wall, apical aneurysm, superior basal region, septum and papillary muscle. A lead inserted into HCM myocardium is a different potential substrate: local trauma, fibrosis and mechanical irritation at the insertion site can create or mark a slow-conduction zone. The HCM-VT ablation cohorts do not address lead insertion sites, and the lead-related proarrhythmia literature is separate. A ventricular tachycardia that maps to a lead insertion site rather than to a recognised HCM substrate should therefore be interpreted as lead-associated until proven otherwise; this is the question raised by the present case.
+- **Arrhythmia profile:** In the first dedicated multicenter cohort (23 patients), 78.3% presented with monomorphic VT and 30.4% with ventricular fibrillation. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
+- **Medical stabilization:** Antiarrhythmic therapy frequently controlled acute storm: amiodarone was used in 87%, beta-blockers in 70%, lidocaine in 39.1%, and magnesium in 34.8%. Only 13% required deep sedation, 8.6% extracorporeal membrane oxygenation, and 4.3% stellate ganglion block. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
+- **Ablation outcomes in storm:** Ten patients (43.5%) underwent ablation. Recurrence occurred in 2 ablated vs 6 non-ablated patients (risk ratio 0.67; 95% CI 0.37–1.22; P = 0.380), and ablation was not associated with freedom from recurrence (HR 2.52; 95% CI 0.56–11.4; P = 0.231) or survival (P = 0.125). ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
+- **Mortality:** In-hospital mortality was 9%, one-year survival was 82.7%, and 26% died over a median follow-up of 18 months. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
 
-## Contradictions / Open Questions
-- **Ablation in HCM electrical storm: benefit unproven.** The only dedicated HCM electrical-storm cohort found no association between ablation and recurrence or survival, whereas HCM-VT ablation cohorts report high acute success and durable freedom in non-storm patients. The difference may reflect storm severity, substrate, epicardial access, single versus multiple procedures, and selection bias. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium) ([[sources/hcm-vt-ablation-meta-jce-2023]], rating: medium) ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **Apical aneurysm VT: endocardial alone or combined endo-epicardial?** The Igarashi series achieved 100% acute success and 13.3% recurrence with endocardial ablation alone, whereas the Jin cohort found transmural re-entry in 66.7% of apical-aneurysm circuits and used combined endocardial-epicardial ablation in most. The optimal strategy is unresolved. ([[sources/apical-hcm-vt-ablation-jacep-2018]], rating: medium) ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **Septal VT is rare but has the worst outcome.** The septum is the most common site of hypertrophy and fibrosis, yet only one of 32 patients had a septal circuit, and that patient had 0% long-term success after the index procedure. Whether this reflects a true biological resistance or a mapping/ablation limitation is unknown. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **Who should undergo ablation versus antiarrhythmic drugs?** No randomised trial exists. The electrical-storm cohort's ablation group had lower ejection fraction and more prior ventricular arrhythmia, suggesting selection by disease severity rather than a random comparison. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
-- **Apical aneurysm as an ICD indication remains guideline-concordant only in the United States.** AHA 2024 treats apical aneurysm with transmural scar as a major sudden-death risk factor (Class IIa), whereas ESC 2023 declines to accept it as a sole indication; these papers reinforce the high-risk phenotype but do not resolve the disagreement. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
-- **How often does a lead insertion site create a VT substrate in HCM?** The HCM-VT mapping literature does not address lead insertion sites, and the lead-related proarrhythmia literature is separate. The incidence, mechanism and optimal management of lead-associated VT in HCM are unknown.
-- **Long-term durability after ablation is uncertain.** Freedom from recurrence is 70–83% in observational cohorts, repeat procedures are common, and there is no randomised comparison with antiarrhythmic drugs or with a uniform ablation strategy. ([[sources/hcm-vt-ablation-meta-jce-2023]], rating: medium) ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+## Other Subtopics & Evidences
 
-## Connections
-- Part of [[concepts/VT-Ablation]] — the ventricular ablation hub
-- [[entities/HCM]] — the parent cardiomyopathy
-- [[concepts/HCM-Management]] — management of HCM, including ventricular arrhythmia
-- [[concepts/HCM-Risk-SCD]] — sudden-death risk and ICD selection
-- [[concepts/Electrical-Storm]] — the electrical-storm syndrome and acute management
-- [[concepts/VT-Ablation]] — the general ablation framework
-- [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy]] — the non-ischaemic substrate
-- [[concepts/Epicardial-VT-Ablation]] — the epicardial approach
-- [[concepts/Late-Gadolinium-Enhancement]] — scar imaging
-- [[entities/ICD]] — device therapy
+### Native HCM-VT vs Lead-Related VT
 
-## Sources
-- [[sources/hcm-vt-ablation-jacep-2025]]
-- [[sources/hcm-vt-ablation-meta-jce-2023]]
-- [[sources/apical-hcm-vt-ablation-jacep-2018]]
-- [[sources/hcm-electrical-storm-jacep-2025]]
+The HCM-VT mapping literature characterizes native scar-related circuits in the lateral wall, apical aneurysm, superior basal region, septum, and papillary muscle. By contrast, a lead inserted into HCM myocardium creates a distinct potential substrate via local trauma, fibrosis, and mechanical irritation at the insertion site, forming or marking a slow-conduction zone. Existing HCM-VT ablation cohorts do not address lead insertion sites, and the lead-related proarrhythmia literature is separate. Consequently, a VT mapping to a lead insertion site rather than a recognized native HCM substrate should be interpreted as lead-associated until proven otherwise.
+
+## Knowledge Gaps
+
+1. **Ablation benefit in HCM electrical storm remains unproven:** The sole dedicated HCM electrical storm cohort showed no association between ablation and recurrence or survival, whereas non-storm ablation cohorts report high acute success and durable freedom. Storm severity, substrate depth, epicardial access, procedure count, and selection bias may explain the discrepancy. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium; [[sources/hcm-vt-ablation-meta-jce-2023]], rating: medium; [[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+2. **Apical aneurysm strategy (endocardial vs endo-epicardial):** Igarashi achieved 100% acute success and 13.3% 12-month recurrence using endocardial ablation alone, whereas Jin identified transmural reentry in 66.7% of aneurysm circuits and applied combined endocardial-epicardial ablation in most cases. Optimal lesion strategy remains unresolved. ([[sources/apical-hcm-vt-ablation-jacep-2018]], rating: medium; [[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+3. **Septal VT rarity and poor durability:** Although the septum is the most common site of hypertrophy and fibrosis, only 1 of 32 patients had a septal circuit, with 0% index-procedure long-term success. Whether this reflects biological resistance or mapping and ablation depth limitations is unknown. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+4. **Ablation vs antiarrhythmic drugs:** No randomized trial compares strategies. In the electrical storm cohort, ablated patients had lower ejection fraction and more prior ventricular arrhythmias, indicating confounding by disease severity. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
+5. **Apical aneurysm ICD indication divergence:** Cited guideline context notes AHA 2024 recognizes apical aneurysm with transmural scar as a major SCD risk factor (Class IIa), while ESC 2023 declines it as a sole indication; existing arrhythmia cohorts reinforce the high-risk phenotype without resolving the disagreement. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
+6. **Lead-associated VT in HCM:** Incidence, mechanisms, and optimal management of lead insertion-site VT in HCM remain unknown because current HCM-VT mapping cohorts omit lead-related substrates.
+7. **Long-term durability:** Observational VT freedom of 70%–83% relies on frequent repeat procedures, with no randomized comparison against antiarrhythmic drugs or standardized ablation strategies. ([[sources/hcm-vt-ablation-meta-jce-2023]], rating: medium; [[sources/hcm-vt-ablation-jacep-2025]], rating: high)
+
+## Related Topics & Sources
+
+### Entities & Concepts
+- **Parent hubs & siblings:** [[concepts/VT-Ablation|VT Ablation]], [[entities/HCM|Hypertrophic Cardiomyopathy (HCM)]], [[concepts/HCM-Management|HCM Management]], [[concepts/HCM-Risk-SCD|HCM Risk-SCD]]
+- **Arrhythmia frameworks & approaches:** [[concepts/Electrical-Storm|Electrical Storm]], [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy|VT Ablation in Nonischemic Cardiomyopathy]], [[concepts/Epicardial-VT-Ablation|Epicardial VT Ablation]]
+- **Imaging & device therapy:** [[concepts/Late-Gadolinium-Enhancement|Late Gadolinium Enhancement]], [[entities/ICD|ICD]]
+
+### Key Sources
+- [[sources/hcm-vt-ablation-jacep-2025|JACCEP 2025 HCM VT Ablation]]
+- [[sources/hcm-vt-ablation-meta-jce-2023|JCE 2023 HCM VT Ablation Meta-Analysis]]
+- [[sources/apical-hcm-vt-ablation-jacep-2018|JACCEP 2018 Apical Aneurysm VT Ablation]]
+- [[sources/hcm-electrical-storm-jacep-2025|JACCEP 2025 HCM Electrical Storm]]

@@ -154,7 +154,7 @@ See [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] for the structural and repr
 - Related to [[entities/Flecainide]] — preferred for fetal SVT
 - Related to [[concepts/Adverse-Pregnancy-Outcomes]] — arrhythmias increase perinatal complications
 - Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — genetic cardiomyopathy as an arrhythmic diagnosis
-- Related to [[entities/ARVC]] — postpartum ventricular arrhythmia risk
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — postpartum ventricular arrhythmia risk
 
 ## Sources
 - [[sources/arrhythmia-pregnancy-hrs-2023]]

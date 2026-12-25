@@ -134,7 +134,7 @@ Cardiomyopathy, genetics, genetic analysis, practice guideline, secondary findin
 ## Key Entities Mentioned
 - [[entities/HCM]] — 30–60% genetic testing yield; MYH7/MYBPC3 account for ~80% of solved cases; sarcomere-first but genocopies important in paediatric cases
 - [[entities/DCM]] — 10–40% yield; TTNtv most common (10–20%); LMNA second most common (5.5%); BAG3 and RBM20 each ~2%
-- [[entities/ARVC]] — 10–50% yield; desmosomal gene panel; digenic inheritance and compound heterozygosity frequent; exercise role in pathogenesis
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — 10–50% yield; desmosomal gene panel; digenic inheritance and compound heterozygosity frequent; exercise role in pathogenesis
 - [[entities/RCM]] — 10–60% yield; often shares HCM genes; TTR amyloidosis important differential
 - [[entities/LMNA]] — Guideline 9: early ICD before LVEF <35% due to progressive conduction disease + early VA risk
 - [[entities/TTN]] — TTNtv 10–20% of DCM; interpretation challenging due to large gene size and frequency in reference populations; not all TTNtv are disease-causing

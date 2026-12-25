@@ -112,7 +112,7 @@ Cardiomyopathy, arrhythmia, genetic testing, diagnostic yield, hypertrophic card
 - [[entities/TTN]] — second most common gene (11.7%); listed as heightened arrhythmia risk gene
 - [[entities/LMNA]] — listed as heightened arrhythmia risk gene; gene-specific management implications
 - [[entities/DCM]] — 19.1% yield; consistent with prior estimates
-- [[entities/ARVC]] — lowest VUS rate (46.0%); 18.8% yield
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — lowest VUS rate (46.0%); 18.8% yield
 - [[entities/HCM]] — highest yield in young patients (40.4% age 19–39)
 
 ## Wiki Pages Updated
@@ -122,5 +122,5 @@ Cardiomyopathy, arrhythmia, genetic testing, diagnostic yield, hypertrophic card
 - [[wiki/concepts/Cascade-Family-Screening]] (updated)
 - [[wiki/entities/LMNA]] (updated)
 - [[wiki/entities/TTN]] (updated)
-- [[wiki/entities/ARVC]] (updated)
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] (updated)
 - [[wiki/entities/DCM]] (updated)

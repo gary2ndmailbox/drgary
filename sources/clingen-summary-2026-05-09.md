@@ -209,7 +209,7 @@ See [[concepts/ClinGen-Gene-Disease-Validity]].
 ## Key Entities Mentioned
 - [[entities/HCM]] — definitive: MYBPC3/MYH7/TNNC1/TPM1/FHOD3/CSRP3/ALPK3/ACTC1; disputed: CALR3/MYH6/CASQ2/DSP/VCL/KCNQ1/ANKRD1
 - [[entities/DCM]] — definitive: TTN/LMNA/MYH7/SCN5A/DES/FLNC/BAG3/RBM20/TNNC1/TNNT2; disputed: PKP2
-- [[entities/ARVC]] — definitive: PKP2/DSG2/DSC2/TMEM43/DSP(ACM); refuting: RYR2/TNNC1/TNNI3/TNNT2/TPM1
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — definitive: PKP2/DSG2/DSC2/TMEM43/DSP(ACM); refuting: RYR2/TNNC1/TNNI3/TNNT2/TPM1
 - [[entities/Brugada-Syndrome]] — SCN5A only definitive; KCNH2/CACNA1C/ABCC9/SCN10A/TRPM4/SCN3B disputed/refuting
 - [[entities/CPVT]] — definitive: RYR2/CASQ2/TECRL/TRDN; moderate: CALM1/2/3; disputed: PKP2/KCNJ2
 - [[entities/Long-QT-Syndrome]] — definitive: KCNQ1/KCNH2/CALM1/2/3; strong: TRDN; disputed: SCN4B
@@ -223,7 +223,7 @@ See [[concepts/ClinGen-Gene-Disease-Validity]].
 - [[wiki/concepts/ClinGen-Gene-Disease-Validity]] — new concept page
 - [[wiki/entities/HCM]] — ClinGen section added
 - [[wiki/entities/DCM]] — ClinGen section added
-- [[wiki/entities/ARVC]] — ClinGen refuted genes added to Contradictions
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — ClinGen refuted genes added to Contradictions
 - [[wiki/entities/Brugada-Syndrome]] — disputed genes section updated
 - [[wiki/entities/CPVT]] — gene validity table updated
 - [[wiki/entities/Long-QT-Syndrome]] — ClinGen LQTS gene validity updated

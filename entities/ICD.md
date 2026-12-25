@@ -154,7 +154,7 @@ Full detail: [[concepts/ICD-Programming]].
 - [[concepts/HCM-Risk-SCD]] — the risk-factor model behind A(8) in HCM
 - [[entities/HCM]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] — ARVC ratings
-- [[entities/ARVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - [[entities/LMNA]] — A(7–8) at LVEF 35–45%
 - [[concepts/VA-Risk-Stratification-DCM]] — LGE plus intermediate LVEF in non-ischaemic disease
 - [[concepts/LV-Diastolic-Function]] — grade III dysfunction as a candidate criterion

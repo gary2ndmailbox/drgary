@@ -129,7 +129,7 @@ Cardiac conduction disorders (CCDs) in young adults are defined by the Heart Rhy
 - Related to [[entities/SCN5A]]
 - Related to [[entities/Anderson-Fabry-Disease]]
 - Related to [[entities/HCM]]
-- Related to [[entities/ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - Related to [[entities/DCM]]
 - Related to [[concepts/Conduction-System-Pacing]]
 - Related to [[concepts/His-Bundle-Pacing]]

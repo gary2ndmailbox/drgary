@@ -176,7 +176,7 @@ Right ventricular (RV) failure is a clinical syndrome of inadequate right ventri
 - Related to [[concepts/Lung-Transplantation-PAH]] — RV recovery post-transplant; perioperative ECMO strategy
 - Related to [[entities/Pulmonary-Embolism]]
 - Related to [[concepts/Acute-PE-Clinical-Categories]] — PE's A–E categories rest on RV dysfunction assessment; Table 4 cut-offs differ from the general thresholds above
-- Related to [[entities/ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - Related to [[entities/Heart-Failure]]
 - Related to [[entities/HFpEF]]
 

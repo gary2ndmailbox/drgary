@@ -157,8 +157,8 @@ Atrial standstill is the clearest example in this wiki of a single phenotype gen
 
 ## Connections
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- Related to [[entities/ARVC]]
-- Related to [[entities/ALVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - Related to [[entities/PKP2]]
 - Related to [[entities/HCM]]
 - Related to [[concepts/Cardiogenetic-Centers]]

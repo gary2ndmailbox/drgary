@@ -189,7 +189,7 @@ Athletes, cardiovascular abnormalities, sports, sudden cardiac arrest, shared de
 ## Key Entities Mentioned
 - [[entities/HCM]] — no universal restriction; LIVE-HCM supports SDM approach
 - [[entities/DCM]] — reasonable to consider competitive sports; LMNA warrants close surveillance
-- [[entities/ARVC]] — PKP2 restriction maintained; non-PKP2 ACM can consider sports with SDM
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — PKP2 restriction maintained; non-PKP2 ACM can consider sports with SDM
 - [[entities/Long-QT-Syndrome]] — competitive sports reasonable under expert supervision; zero deaths in largest cohort
 - [[entities/CPVT]] — competitive sports can be considered with stable disease and therapy optimization
 - [[entities/Brugada-Syndrome]] — no sports restrictions; trigger avoidance recommended

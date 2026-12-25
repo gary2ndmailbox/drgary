@@ -136,7 +136,7 @@ AHA Scientific Statements, aneurysm, arrhythmia, cardiomyopathy, cardiovascular 
 ## Key Entities Mentioned
 - [[entities/HCM]] — definitive gene panel (8 genes); ClinGen curation; genotype-guided management
 - [[entities/DCM]] — comprehensive gene panel; TTR testing in RCM
-- [[entities/ARVC]] — gene panel; DCM panel overlap recommended
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — gene panel; DCM panel overlap recommended
 - [[entities/Brugada-Syndrome]] — SCN5A only definitively causal (of 21 evaluated); type 2/3 ECG not indication for testing
 - [[entities/Long-QT-Syndrome]] — KCNQ1/KCNH2/SCN5A definitive; QTc thresholds for testing indication
 - [[entities/CPVT]] — RYR2/CASQ2 panel; major diagnostic criterion

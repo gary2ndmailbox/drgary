@@ -113,7 +113,7 @@ Any of: (1) maximum dose reached; (2) type 1 Brugada pattern achieved; (3) QRS w
 ## Connections
 - Related to [[entities/Brugada-Syndrome]] — primary clinical application of SCB testing
 - Related to [[entities/CPVT]] — epinephrine testing when EST not feasible
-- Related to [[entities/ARVC]] — isoproterenol testing; false-positive SCB rate
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — isoproterenol testing; false-positive SCB rate
 - Related to [[entities/Long-QT-Syndrome]] — epinephrine testing no longer recommended
 - Related to [[concepts/Shanghai-Score-System]] — drug-induced type 1 non-diagnostic in isolation
 - Related to [[concepts/Coronary-Vasospasm]] — acetylcholine/ergonovine protocol and COVADIS criteria

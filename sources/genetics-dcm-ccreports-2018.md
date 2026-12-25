@@ -127,8 +127,8 @@ Dilated cardiomyopathy; next-generation sequencing; genotype–phenotype correla
 - [[entities/PLN]]
 - [[entities/SCN5A]]
 - [[entities/RBM20]]
-- [[entities/ALVC]]
-- [[entities/ARVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 
 ## Wiki Pages Updated
 - wiki/sources/genetics-dcm-ccreports-2018.md — created

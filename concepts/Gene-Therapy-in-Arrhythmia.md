@@ -169,7 +169,7 @@ Where the approach cannot reach: polygenic disease such as most Brugada syndrome
 - **Governance:** [[concepts/Gene-Editing-Risk-Benefit-Framework]] — somatic editing limits and off-target risk
 - **The disease templates:** [[entities/CPVT]] · [[entities/PKP2]] · [[entities/PLN]] — the three with human trials
 - **The channelopathies targeted:** [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/SCN5A]] · [[concepts/Calmodulinopathy]]
-- **The cardiomyopathies targeted:** [[entities/ARVC]] · [[entities/TMEM43]] · [[entities/CASQ2]] · [[entities/RYR2]] · [[concepts/Arrhythmogenic-Cardiomyopathy]]
+- **The cardiomyopathies targeted:** [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] · [[entities/TMEM43]] · [[entities/CASQ2]] · [[entities/RYR2]] · [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - **Where the safety experience comes from:** [[concepts/Danon-Disease]] · [[concepts/Pompe-Disease]] — the two cardiac AAV programmes with human follow-up
 - **What it competes with:** [[entities/ICD]] · [[concepts/Left-Cardiac-Sympathetic-Denervation]] · [[entities/Amiodarone]] — devices and drugs that manage risk without modifying mechanism
 - **The acquired-disease frontier:** [[entities/Atrial-Fibrillation]] · [[concepts/VT-Ablation-Ischemic-Cardiomyopathy]]

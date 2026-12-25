@@ -11,7 +11,7 @@ summary: "Evidence-based exercise and competitive sport guidance for ARVC and AC
 
 ## Introduction
 
-Exercise restriction in ARVC addresses the dose-dependent link between competitive or high-intensity endurance exercise and disease penetrance, ventricular structural progression, and sustained ventricular arrhythmias ([[sources/acm-hrs-2019]], rating: very high). Because exercise represents the most actionable modifiable risk factor in [[entities/ARVC]], modern guidance has evolved from blanket restriction toward genotype-stratified counseling separating *PKP2* from non-*PKP2* arrhythmogenic cardiomyopathy ([[sources/competitive-sports-aha-2025]], rating: very high; [[sources/ACM-Genotype-Mx-JCE-2024]], rating: high).
+Exercise restriction in ARVC addresses the dose-dependent link between competitive or high-intensity endurance exercise and disease penetrance, ventricular structural progression, and sustained ventricular arrhythmias ([[sources/acm-hrs-2019]], rating: very high). Because exercise represents the most actionable modifiable risk factor in [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]], modern guidance has evolved from blanket restriction toward genotype-stratified counseling separating *PKP2* from non-*PKP2* arrhythmogenic cardiomyopathy ([[sources/competitive-sports-aha-2025]], rating: very high; [[sources/ACM-Genotype-Mx-JCE-2024]], rating: high).
 
 ## Guideline Recommendations Summary
 
@@ -87,7 +87,6 @@ For the first time in a major US scientific statement, [[sources/competitive-spo
 
 ### Related Topics
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- [[entities/ARVC]]
 - [[entities/PKP2]]
 - [[concepts/Sudden-Cardiac-Death]]
 - [[concepts/Sports-Cardiology-SDM]]

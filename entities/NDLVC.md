@@ -45,7 +45,7 @@ Ambulatory ECG monitoring is critical because arrhythmias and conduction delay c
 
 ### Genetic Architecture and Overlap
 
-ESC 2023 recommends genetic testing in all NDLVC patients and precautionary long-term evaluation of first-degree relatives because penetrance is age-dependent ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Core implicated genes include *DSP*, truncating *FLNC*, *DES*, *LMNA*, *PLN*, and *RBM20*, with substantial overlap across [[entities/DCM]], [[entities/ARVC]], and [[entities/ALVC]]. *DSP* variants cause a distinctive phenotype featuring prominent LV fibrosis and recurrent myocarditis-like inflammatory episodes.
+ESC 2023 recommends genetic testing in all NDLVC patients and precautionary long-term evaluation of first-degree relatives because penetrance is age-dependent ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Core implicated genes include *DSP*, truncating *FLNC*, *DES*, *LMNA*, *PLN*, and *RBM20*, with substantial overlap across [[entities/DCM]], [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]], and [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]. *DSP* variants cause a distinctive phenotype featuring prominent LV fibrosis and recurrent myocarditis-like inflammatory episodes.
 
 Within the broader [[sources/acm-hrs-2019|HRS 2019 ACM]] core panel, *SCN5A* variants account for roughly 2% of ACM and cause arrhythmogenic DCM or hypertrabeculation phenotypes; Nav1.5 co-precipitates with PKP2 and N-cadherin, linking primary desmosomal defects to secondary sodium-current impairment.
 
@@ -75,7 +75,7 @@ Gene-specific calculators support individualized counseling for *LMNA* (https://
 ### Related Topics
 - [[entities/Cardiomyopathy|Cardiomyopathy]] (master phenotypic hub)
 - [[concepts/Arrhythmogenic-Cardiomyopathy|Arrhythmogenic Cardiomyopathy]] (competing ACM/ALVC taxonomy)
-- [[entities/DCM]], [[entities/ARVC]], [[entities/ALVC]]
+- [[entities/DCM]], [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]], [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - [[entities/DSP]], [[entities/FLNC]], [[entities/PLN]], [[entities/LMNA]], [[entities/RBM20]], [[entities/SCN5A]]
 - [[concepts/Late-Gadolinium-Enhancement]], [[concepts/Sudden-Cardiac-Death]], [[concepts/Cascade-Family-Screening]]
 

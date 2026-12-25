@@ -116,7 +116,7 @@ Guidelines • Arrhythmia • Arrhythmogenic right ventricular cardiomyopathy �
 - [[entities/HCM]] — most common cardiomyopathy; comprehensive management update
 - [[entities/DCM]] — genotype-guided ICD thresholds
 - [[entities/NDLVC]] — new phenotypic category; high SCD risk
-- [[entities/ARVC]] — maintained as phenotype; LV-dominant disease → NDLVC
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — maintained as phenotype; LV-dominant disease → NDLVC
 - [[entities/RCM]] — rare; transplantation-oriented management
 - [[entities/Mavacamten]] — cardiac myosin ATPase inhibitor; Class IIa, Level A for obstructive HCM
 - [[entities/ATTR-Amyloidosis]] — tafamidis therapy; scintigraphy diagnosis

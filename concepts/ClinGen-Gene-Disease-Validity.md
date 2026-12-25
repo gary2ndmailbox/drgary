@@ -79,7 +79,7 @@ Disease-specific expert panels in cardiovascular medicine:
 - Related to [[sources/arrhythmia-genetics-mgenetik-2025]]
 - Related to [[entities/HCM]]
 - Related to [[entities/DCM]]
-- Related to [[entities/ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - Related to [[entities/Brugada-Syndrome]]
 - Related to [[entities/CPVT]]
 - Related to [[entities/Long-QT-Syndrome]]

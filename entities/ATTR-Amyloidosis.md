@@ -148,7 +148,7 @@ Per the 2021 addendum, SPECT at 2–3 hours is mandatory and planar H/CL ratio �
 
 ### Related Topics
 
-- **Differential diagnosis:** [[entities/AL-Amyloidosis]] (dFLC staging, clone-directed emergency) · [[entities/RCM]] · [[entities/HCM]] · [[entities/Anderson-Fabry-Disease]] · [[concepts/Constrictive-vs-Restrictive]]
+- **Differential diagnosis:** [[entities/AL-Amyloidosis]] (dFLC staging, clone-directed emergency) · [[entities/RCM]] · [[entities/HCM]] · [[entities/Anderson-Fabry-Disease]] · [[concepts/Constrictive-Pericarditis|Constrictive vs Restrictive]]
 - **Imaging:** [[concepts/Cardiac-Amyloidosis-Imaging]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/LV-Diastolic-Function]]
 - **Therapy & gene medicine:** [[concepts/TTR-Stabilizer-Therapy]] · [[entities/Vutrisiran]] · [[entities/Nexiguran-Ziclumeran]] · [[concepts/Gene-Silencing-Therapy]] · [[concepts/Gene-Editing-Risk-Benefit-Framework]] · [[concepts/Lipid-Gene-Therapy]]
 - **Heart failure, valves & rhythm:** [[entities/Cardiomyopathy]] · [[entities/Heart-Failure]] · [[entities/HFpEF]] · [[concepts/Aortic-Stenosis]] · [[concepts/Valvular-Heart-Disease]] · [[entities/Atrial-Fibrillation]] · [[concepts/Sudden-Cardiac-Death]]

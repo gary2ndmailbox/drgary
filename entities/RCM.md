@@ -34,7 +34,7 @@ Primary RCM is exceedingly rare, with a reported childhood incidence of approxim
 
 ### Differential Diagnosis and Endomyocardial Biopsy
 
-Clinical evaluation must distinguish primary RCM from infiltrative, storage, and inflammatory mimics that demand distinct therapies, including amyloidosis, hemochromatosis, Anderson-Fabry disease, sarcoidosis, eosinophilic myocarditis, and giant cell myocarditis ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Hemodynamic assessment separates RCM from constrictive pericarditis (see [[concepts/Constrictive-vs-Restrictive]]). On CMR, biventricular apical obliteration with endocardial [[concepts/Late-Gadolinium-Enhancement|LGE]] points toward endomyocardial fibrosis (EMF) or hypereosinophilia. Endomyocardial biopsy may be required to confirm eosinophilic myocarditis, giant cell myocarditis, or infiltrative disease.
+Clinical evaluation must distinguish primary RCM from infiltrative, storage, and inflammatory mimics that demand distinct therapies, including amyloidosis, hemochromatosis, Anderson-Fabry disease, sarcoidosis, eosinophilic myocarditis, and giant cell myocarditis ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Invasive and noninvasive hemodynamic assessment separates RCM from constrictive pericarditis (see [[concepts/Constrictive-Pericarditis|Constrictive Pericarditis]] for ventricular interdependence, systolic area index, and imaging comparison). On CMR, biventricular apical obliteration with endocardial [[concepts/Late-Gadolinium-Enhancement|LGE]] points toward endomyocardial fibrosis (EMF) or hypereosinophilia. Endomyocardial biopsy may be required to confirm eosinophilic myocarditis, giant cell myocarditis, or infiltrative disease.
 
 ### Supportive Management and Transplant Timing
 
@@ -56,7 +56,7 @@ No specific disease-modifying medical therapy exists for idiopathic RCM. Care ce
 ### Related Topics
 - [[entities/Cardiomyopathy|Cardiomyopathy]] (master phenotypic hub)
 - [[entities/ATTR-Amyloidosis]], [[entities/Anderson-Fabry-Disease]]
-- [[concepts/Late-Gadolinium-Enhancement]], [[concepts/Constrictive-vs-Restrictive]]
+- [[concepts/Late-Gadolinium-Enhancement]], [[concepts/Constrictive-Pericarditis|Constrictive Pericarditis]]
 
 ### Sources
 - [[sources/esc-cmp-2023]]

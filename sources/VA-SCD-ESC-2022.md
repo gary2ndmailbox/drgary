@@ -209,7 +209,7 @@ Guidelines · Anti-arrhythmic drugs · Cardiac magnetic resonance · Cardiomyopa
 - [[entities/Early-Repolarization-Syndrome]] — ICD after SCA Class I; no therapy for asymptomatic
 - [[entities/Idiopathic-Ventricular-Fibrillation]] — systematic exclusion criteria; ICD Class I
 - [[entities/Andersen-Tawil-Syndrome]] — dedicated section; KCNJ2 testing Class I
-- [[entities/ARVC]] — exercise avoidance now Class I; ATP-capable ICD Class IIa
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — exercise avoidance now Class I; ATP-capable ICD Class IIa
 - [[entities/HCM]] — ICD at 5-year risk ≥6% Class I; risk assessment annually Class I
 - [[entities/DCM]] — multi-risk-factor ICD threshold formalized (LVEF <50% + ≥2 factors)
 - [[entities/LMNA]] — competitive sports contraindicated (Class III) with LMNA mutation

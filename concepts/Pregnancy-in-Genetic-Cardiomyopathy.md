@@ -113,7 +113,7 @@ Pregnancy in genetic cardiomyopathy is the management of a woman who carries a p
 - Related to [[entities/Peripartum-Cardiomyopathy]] — PPCM as a genetic disease in ~15%
 - Related to [[entities/HCM]] — mWHO II–III, myosin inhibitor contraindication, assisted second stage
 - Related to [[entities/DCM]] — the highest-risk phenotype
-- Related to [[entities/ARVC]] — the postpartum arrhythmic window
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — the postpartum arrhythmic window
 - Related to [[entities/FLNC]] — truncating variants with ~70% penetrance and high arrhythmic risk
 - Related to [[entities/LMNA]] — 90–95% penetrance by age 60, invisible to mWHO
 - Related to [[entities/TTN]] — *TTNtvs* in >10% of PPCM

@@ -132,7 +132,7 @@ Genetic testing • Atrial fibrillation • Cardiomyopathy • Rare variants •
 - [[entities/SCN5A]] — GOF → LQTS-associated EOAF; LOF → Brugada + atrial arrhythmia
 - [[entities/KCNQ1]] — GOF and LOF both co-segregate with EOAF; QT abnormalities and SCD risk
 - [[entities/DCM]] — genetic yield in non-familial DCM (~10%) comparable to EOAF; Class IB ESC recommendation for testing
-- [[entities/ARVC]] — PKP2 truncating variants enriched in EOAF; exercise restriction
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — PKP2 truncating variants enriched in EOAF; exercise restriction
 - [[entities/HCM]] — MYBPC3/MYH7 variants enriched in EOAF; sarcomere variants → AF and atrial myopathy
 - [[entities/Atrial-Fibrillation]] — primary disease; Class IIb recommendation for genetic testing ≤45 years (ACC/AHA 2023)
 - [[entities/MYH6]] — atrial-predominant myosin; enriched in EOAF

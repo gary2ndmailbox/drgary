@@ -30,7 +30,7 @@ Late gadolinium enhancement (LGE) is a cardiac MRI technique that detects myocar
 | Ischemic MI / viability | Subendocardial to transmural (coronary territory) | Transmurality >50%: <10% recovery; <25%: >90% recovery (sens 95%, NPV 90%) |
 | [[entities/HCM]] | Patchy midwall in hypertrophied segments and RV insertion points (~65%) | ≥15% LV mass: 2.32× SCD risk (ICD shared decision-making) |
 | [[entities/DCM]] / [[entities/NDLVC]] | Septal midwall (*LMNA*), ring-like subepicardial (*DSP*, *FLNC*, *PLN*), lateral epicardial (dystrophin) | Strongest VA predictor in DCM (HR 5.55; LGE + QRS ≥120 ms HR 9.53) |
-| [[entities/ARVC]] | Transmural RV + subepicardial/midwall LV free wall | Detects LV involvement missed by echo or Task Force Criteria |
+| [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] | Transmural RV + subepicardial/midwall LV free wall | Detects LV involvement missed by echo or Task Force Criteria |
 | [[entities/ATTR-Amyloidosis]] / [[entities/AL-Amyloidosis]] | Diffuse subendocardial (AL) or transmural (ATTR), basal predilection | PSIR mandatory (myocardium nulls before blood pool); ECV >0.40 rises early |
 | [[entities/Anderson-Fabry-Disease]] | Basal inferolateral midwall | Low native T1 + basal inferolateral LGE (pathognomonic) |
 | [[concepts/Immune-Mediated-Myocardial-Inflammation]] | Nonischemic subepicardial/midwall (basal septum ± inferolateral in sarcoid) | Pair with T2 mapping or FDG-PET to distinguish active injury from scar |
@@ -70,7 +70,7 @@ In reperfused STEMI, **23–44% show non-diagnostic ECGs** over 5 years despite 
 ### Related Topics
 
 - [[entities/Cardiomyopathy]] (master hub integrating CMR across all five phenotypes)
-- [[entities/HCM]] · [[concepts/HCM-Risk-SCD]] · [[entities/DCM]] · [[entities/NDLVC]] · [[entities/ARVC]] · [[entities/RCM]]
+- [[entities/HCM]] · [[concepts/HCM-Risk-SCD]] · [[entities/DCM]] · [[entities/NDLVC]] · [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] · [[entities/RCM]]
 - [[entities/Anderson-Fabry-Disease]] · [[entities/ATTR-Amyloidosis]] · [[concepts/Cardiac-Amyloidosis-Imaging]]
 - [[entities/DSP]] · [[entities/LMNA]] · [[entities/PLN]] · [[concepts/VA-Risk-Stratification-DCM]]
 - [[concepts/Myocardial-Viability]] · [[concepts/Q-Wave-Remodeling]] · [[concepts/Atrial-Cardiomyopathy]]

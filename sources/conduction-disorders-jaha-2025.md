@@ -153,7 +153,7 @@ Atrioventricular block; cardiac conduction disorders; genetic; myocardial diseas
 - [[entities/SCN5A]] — most common familial isolated CCD gene; 76% prevalence; LOF → CCD/Brugada; GOF → LQT3
 - [[entities/Anderson-Fabry-Disease]] — short PR as early conduction sign; 6% require bradyarrhythmia devices
 - [[entities/HCM]] — AVB in up to 15%; additional risk from septal reduction therapy
-- [[entities/ARVC]] — AVB in 10% of ACM patients
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — AVB in 10% of ACM patients
 - [[entities/DCM]] — CCD common, especially in LMNA-DCM (up to 33%)
 
 ## Wiki Pages Updated

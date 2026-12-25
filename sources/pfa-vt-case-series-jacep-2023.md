@@ -77,7 +77,7 @@ Pulsed-field ablation; ventricular tachycardia
 - [[concepts/VT-Ablation]] — procedural context and endpoints
 - [[concepts/Epicardial-VT-Ablation]] — the approach case 3 ultimately required
 - [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy]] — arrhythmogenic cardiomyopathy substrate
-- [[entities/ARVC]] — case 3's underlying disease
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — case 3's underlying disease
 
 ## Key Entities Mentioned
 - Farawave pentaspline catheter and Farastar generator (Farapulse)

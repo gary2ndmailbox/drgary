@@ -97,7 +97,7 @@ ATP delivers a burst of paced beats faster than the VT cycle length through the 
 | Brugada syndrome | Isoproterenol for electrical storm; quinidine for suppression; ICD for survivors of cardiac arrest. See [[entities/Brugada-Syndrome]]. ([[sources/VA-SCD-ESC-2022]], rating: very high) |
 | Idiopathic VF | ICD Class I; isoproterenol and quinidine for recurrent short-coupled PVC-triggered VF. See [[entities/Idiopathic-Ventricular-Fibrillation]]. ([[sources/VA-SCD-ESC-2022]], rating: very high) |
 | Short QT syndrome | Quinidine first-line; amiodarone and sotalol are ineffective in SQTS1. See [[entities/Short-QT-Syndrome]]. ([[sources/VA-SCD-ESC-2022]], rating: very high) |
-| ARVC | Beta-blockers for VA reduction, flecainide as add-on; ICD for arrhythmic syncope or high-risk phenotype, with ATP-capable programming. See [[entities/ARVC]]. ([[sources/VA-SCD-ESC-2022]], rating: very high) |
+| ARVC | Beta-blockers for VA reduction, flecainide as add-on; ICD for arrhythmic syncope or high-risk phenotype, with ATP-capable programming. See [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]. ([[sources/VA-SCD-ESC-2022]], rating: very high) |
 | HCM | ICD guided by the HCM risk calculator; beta-blockers or verapamil for symptoms; rhythm control for AF uses sotalol, dofetilide or amiodarone. See [[concepts/HCM-Risk-SCD]]. ([[sources/esc-cmp-2023]], rating: very high) ([[sources/HCM-NEJM-2025]], rating: very high) |
 
 ### Special populations
@@ -133,7 +133,7 @@ ATP delivers a burst of paced beats faster than the VT cycle length through the 
 - Related to [[concepts/PVC-Mapping-Ablation]] — mapping and ablation technique
 - Related to [[concepts/Left-Cardiac-Sympathetic-Denervation]] — refractory VT and CPVT
 - Related to [[concepts/VA-Risk-Stratification-DCM]] and [[entities/DCM]] — non-ischaemic substrate
-- Related to [[entities/ARVC]], [[entities/HCM]] and [[concepts/HCM-Risk-SCD]] — cardiomyopathy-specific risk
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]], [[entities/HCM]] and [[concepts/HCM-Risk-SCD]] — cardiomyopathy-specific risk
 - Related to [[entities/CPVT]], [[entities/Long-QT-Syndrome]], [[concepts/Torsades-de-Pointes]], [[entities/Brugada-Syndrome]], [[entities/Idiopathic-Ventricular-Fibrillation]] and [[entities/Short-QT-Syndrome]] — inherited arrhythmia syndromes
 - Related to [[concepts/Fascicular-Ventricular-Tachycardia]] — verapamil-sensitive VT
 - Related to [[concepts/Arrhythmia-in-Pregnancy]] and [[concepts/Periprocedural-CIED-Management]] — special situations

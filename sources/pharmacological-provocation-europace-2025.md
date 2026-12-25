@@ -119,7 +119,7 @@ drug challenge, provocation testing, sodium channel blocker test, ajmaline, flec
 ## Key Entities Mentioned
 - [[entities/Brugada-Syndrome]] — primary focus; SCB testing indications/contraindications/clinical scenarios
 - [[entities/CPVT]] — epinephrine testing guidance; EST preferred over epinephrine
-- [[entities/ARVC]] — isoproterenol testing; 16% ajmaline false-positive rate
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — isoproterenol testing; 16% ajmaline false-positive rate
 - [[entities/Long-QT-Syndrome]] — epinephrine testing no longer recommended
 - [[entities/SCN5A]] — P/LP variant carriers should generally not undergo SCB testing
 

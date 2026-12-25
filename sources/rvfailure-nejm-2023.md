@@ -144,7 +144,7 @@ Right ventricular failure, pulmonary arterial hypertension, RV–PA coupling, pr
 ## Key Entities Mentioned
 - [[concepts/Pulmonary-Hypertension]] — leading cause of chronic RV afterload elevation
 - [[entities/Pulmonary-Embolism]] — classic acute afterload excess cause
-- [[entities/ARVC]] — RV contractility disorder; fibrofatty dysplasia
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — RV contractility disorder; fibrofatty dysplasia
 - [[entities/Heart-Failure]] — LHF as most common RV failure cause
 
 ## Wiki Pages Updated

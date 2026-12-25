@@ -97,7 +97,7 @@ Atrial fibrillation, early-onset, rare variants, whole genome sequencing, cardio
 - [[entities/FLNC]] — common VUS gene; AC/DCM overlap
 - [[entities/RYR2]] — common VUS gene; CPVT gene
 - [[entities/Atrial-Fibrillation]] — primary clinical phenotype
-- [[entities/ARVC]] — genetic overlap syndrome (2.9%)
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — genetic overlap syndrome (2.9%)
 
 ## Limitations of the Document
 - The optimal age cutoff for recommending genetic testing in AF remains undefined — this paper suggests up to age 60 but prior proposals used 45 years.

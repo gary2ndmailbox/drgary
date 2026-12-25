@@ -121,7 +121,7 @@ Epicardial ablation; ventricular tachycardia; pericardial access; epicardial sca
 - [[concepts/VT-Ablation-Nonischemic-Cardiomyopathy]] — the main epicardial substrate
 - [[concepts/Late-Gadolinium-Enhancement]] — imaging of epicardial scar
 - [[concepts/Ventricular-PFA]] — an emerging energy source not covered here
-- [[entities/ARVC]] — the classic epicardial cardiomyopathy
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — the classic epicardial cardiomyopathy
 - [[entities/Brugada-Syndrome]] — epicardial RVOT substrate
 - [[concepts/Electrical-Storm]] — a common indication for epicardial rescue ablation
 

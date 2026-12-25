@@ -139,7 +139,7 @@ This is the review's conceptual core and is treated on its own page: [[concepts/
 
 ## Key Entities Mentioned
 
-[[entities/CPVT]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/SCN5A]] · [[entities/PKP2]] · [[entities/TMEM43]] · [[entities/PLN]] · [[entities/ARVC]] · [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/Atrial-Fibrillation]]
+[[entities/CPVT]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/SCN5A]] · [[entities/PKP2]] · [[entities/TMEM43]] · [[entities/PLN]] · [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] · [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/Atrial-Fibrillation]]
 
 Named but unlinked: DSC2 · DSP · FLNC · LMNA · RBM20 · GJA1 · GJA5 · SCN10A · MOG1 · DWORF · TECRL · TRDN · HEROIC-PKP2 · RIDGE-1 · RP-A601 · PULSE
 

@@ -148,8 +148,8 @@ ACM, ARVC, cardiac arrest/sudden death, clinical electrophysiology, gene specifi
 - [[entities/TMEM43]] — p.Ser358Leu founder; near-fully penetrant males, highly malignant, exercise harm
 - [[entities/PLN]] — p.Arg14del founder; exercise NOT risk factor (unique), sex NOT risk factor, dedicated calculator
 - [[entities/DES]] — desmin; wide phenotype spectrum, 80% cardiac, high conduction disease burden
-- [[entities/ARVC]] — best-characterized ACM subtype; risk calculator overpredicts in gene-elusive, poor in DSP
-- [[entities/ALVC]] — left-dominant ACM; DSP-cardiomyopathy is archetype
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — best-characterized ACM subtype; risk calculator overpredicts in gene-elusive, poor in DSP
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]] — left-dominant ACM; DSP-cardiomyopathy is archetype
 - [[entities/Flecainide]] — PKP2cKO mouse efficacy; RCT NCT03685149 pending
 - [[entities/LMNA]] — potential ACM gene in gene-elusive patients
 - [[entities/FLNC]] — potential ACM gene; linked to ACM
@@ -164,7 +164,7 @@ ACM, ARVC, cardiac arrest/sudden death, clinical electrophysiology, gene specifi
 - [[entities/PKP2]] — updated
 - [[entities/DSP]] — updated
 - [[entities/PLN]] — updated
-- [[entities/ARVC]] — updated
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — updated
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] — updated
 - [[concepts/Exercise-Restriction-in-ARVC]] — updated
 - [[wiki/sourceindex]] — updated

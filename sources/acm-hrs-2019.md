@@ -133,8 +133,8 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; Cascade family screening; Catheter ab
 - [[concepts/Cardiac-Action-Potential]] — disrupted by desmosomal dysfunction via Nav1.5
 
 ## Key Entities Mentioned
-- [[entities/ARVC]] — best-characterized ACM; desmosomal disease
-- [[entities/ALVC]] — LV-predominant ACM; less-defined diagnostic criteria
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — best-characterized ACM; desmosomal disease
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]] — LV-predominant ACM; less-defined diagnostic criteria
 - [[entities/PKP2]] — most common ARVC gene; plakophilin-2
 - [[entities/DSP]] — desmoplakin; causes both ARVC and ALVC; cardiocutaneous syndromes
 - [[entities/LMNA]] — lamin A/C; causes progressive conduction disease + ALVC

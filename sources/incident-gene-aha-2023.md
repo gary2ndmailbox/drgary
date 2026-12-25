@@ -114,7 +114,7 @@ AHA Scientific Statements · aortic diseases · cardiomyopathies · cardiovascul
 ## Key Entities Mentioned
 - [[entities/HCM]] — ACMG-78 HCM genes; expected to move to CDC Tier 1
 - [[entities/DCM]] — ACMG-78 DCM genes
-- [[entities/ARVC]] — ACMG-78 ACM/ARVC genes
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — ACMG-78 ACM/ARVC genes
 - [[entities/Long-QT-Syndrome]] — KCNQ1, KCNH2, SCN5A; CALM1/2/3 and TRDN as ClinGen definitive
 - [[entities/Brugada-Syndrome]] — SCN5A incidental findings
 - [[entities/CPVT]] — RYR2, CASQ2, TRDN; cascade testing rules

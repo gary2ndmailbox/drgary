@@ -55,7 +55,7 @@ The subcutaneous ICD (S-ICD; Boston Scientific EMBLEM) delivers defibrillation v
 - Related to [[entities/ICD]] — subcutaneous variant; same SCD prevention goal; differs in ATP capability
 - Related to [[entities/Heart-Failure]] — primary prevention LVEF ≤35% A(7)
 - Related to [[entities/HCM]] — A(7) for primary prevention
-- Related to [[entities/ARVC]] — M(5); ATP need limits suitability
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — M(5); ATP need limits suitability
 - Related to [[concepts/Sudden-Cardiac-Death]] — SCD prevention without intracardiac hardware
 - Related to [[concepts/Conduction-Disorders-in-Young-Adults]] — young patients with long device lifetime benefit most
 

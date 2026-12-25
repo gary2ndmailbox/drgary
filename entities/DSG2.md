@@ -27,7 +27,7 @@ DSG2 encodes desmoglein-2, one of two cardiac-predominant desmosomal cadherins (
 - Related to [[entities/PKP2]]
 - Related to [[entities/DSP]]
 - Related to [[entities/JUP]]
-- Related to [[entities/ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[sources/ACM-Genotype-Mx-JCE-2024]]

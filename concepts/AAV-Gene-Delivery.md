@@ -118,7 +118,7 @@ Adeno-associated virus (AAV) vectors are the dominant platform for cardiac gene 
 - Related to [[entities/CPVT]]
 - Related to [[entities/Long-QT-Syndrome]]
 - Related to [[entities/Brugada-Syndrome]]
-- Related to [[entities/ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - Related to [[entities/RYR2]]
 - Related to [[entities/SCN5A]]
 

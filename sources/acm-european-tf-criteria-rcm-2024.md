@@ -98,8 +98,8 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; biventricular ACM; European Task Forc
 - [[concepts/Sudden-Cardiac-Death]]
 
 ## Key Entities Mentioned
-- [[entities/ARVC]]
-- [[entities/ALVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - [[entities/NDLVC]]
 - [[entities/DSP]]
 - [[entities/PKP2]]
@@ -110,8 +110,8 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; biventricular ACM; European Task Forc
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
-- [[entities/ARVC]]
-- [[entities/ALVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - [[entities/NDLVC]]
 - [[wiki/sourceindex]]
 - [[wiki/wikiindex]]

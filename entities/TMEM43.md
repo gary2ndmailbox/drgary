@@ -38,7 +38,7 @@ TMEM43 encodes transmembrane protein 43 and was the first non-desmosomal gene id
 - Related to [[entities/PKP2]]
 - Related to [[entities/PLN]]
 - Related to [[entities/DES]]
-- Related to [[entities/ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[concepts/Exercise-Restriction-in-ARVC]]
 - Related to [[sources/ACM-Genotype-Mx-JCE-2024]]

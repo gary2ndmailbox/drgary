@@ -262,7 +262,7 @@ Ventricular tachycardia · Ventricular fibrillation · Sudden cardiac death · I
 - [[concepts/VA-Risk-Stratification-DCM]] — Lamin A/C risk factors; NICM ICD criteria
 
 ## Key Entities Mentioned
-- [[entities/ARVC]] — Class I ICD indications; MRI role; exercise restriction
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — Class I ICD indications; MRI role; exercise restriction
 - [[entities/HCM]] — SCD risk factors table; ICD recommendations; genetics
 - [[entities/Brugada-Syndrome]] — quinidine; EPS controversy; pharmacological unmasking
 - [[entities/Long-QT-Syndrome]] — beta-blockers; mexiletine; LCSD

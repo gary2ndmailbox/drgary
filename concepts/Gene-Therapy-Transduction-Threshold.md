@@ -80,7 +80,7 @@ The two figures are not in conflict; they measure different things. But the stru
 - **The silencing strategies that rely on it:** [[concepts/Gene-Silencing-Therapy]] · [[concepts/SupRep-Therapy]] — partial knockdown is sufficient precisely because of this threshold
 - **The editing strategies that rely on it:** [[concepts/CRISPR-Cas9-in-Channelopathies]] · [[concepts/Gene-Editing-Risk-Benefit-Framework]]
 - **The electrical principle underneath:** [[concepts/Cardiac-Refractoriness]] · [[concepts/Cardiac-Action-Potential]] — dispersion of refractoriness and the source–sink relationship
-- **Where the threshold is highest:** [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[entities/ARVC]] — fibrosis and reduced coupling both raise it
+- **Where the threshold is highest:** [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — fibrosis and reduced coupling both raise it
 - **The diseases tested against it:** [[entities/CPVT]] · [[entities/Long-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/PKP2]]
 
 ## Sources

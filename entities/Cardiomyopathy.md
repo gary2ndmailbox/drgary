@@ -14,7 +14,7 @@ summary: "Master hub for inherited and acquired myocardial disorders: ESC 2023 f
 Cardiomyopathies are myocardial disorders with structural and functional abnormality unexplained solely by coronary artery disease, hypertension, valvular disease, or congenital heart disease ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Modern diagnosis uses a phenotype-first, etiology-oriented framework combining multimodality imaging, pedigree analysis, and genetic testing to guide targeted therapy, device selection, and family screening.
 
 **Core cardiomyopathy topic spokes:**
-- **Core phenotypes:** [[entities/HCM]] (hypertrophy, LVOTO, myosin inhibitors, SCD risk) · [[entities/DCM]] (LV dilation, HFrEF GDMT, *TTN*/*LMNA*/*FLNC*, devices) · [[entities/NDLVC]] (nonischemic scar/fatty replacement without dilation) · [[concepts/Arrhythmogenic-Cardiomyopathy]] (terminology and spectrum) · [[entities/ARVC]] (predominantly RV fibrofatty disease) · [[entities/ALVC]] (left-dominant overlap) · [[entities/RCM]] (restrictive physiology, biatrial enlargement)
+- **Core phenotypes:** [[entities/HCM]] (hypertrophy, LVOTO, myosin inhibitors, SCD risk) · [[entities/DCM]] (LV dilation, HFrEF GDMT, *TTN*/*LMNA*/*FLNC*, devices) · [[entities/NDLVC]] (nonischemic scar/fatty replacement without dilation) · [[concepts/Arrhythmogenic-Cardiomyopathy|ACM (ARVC/ALVC)]] (RV, biventricular, and LV-dominant fibrofatty/scar phenotypes, *PKP2*, *DSP*) · [[entities/RCM]] (restrictive physiology, biatrial enlargement) · [[concepts/Constrictive-Pericarditis|Constrictive Pericarditis (RCM mimic)]]
 - **Infiltrative, storage & secondary:** [[entities/ATTR-Amyloidosis]] (stabilizers, silencers, bone scintigraphy) · [[entities/AL-Amyloidosis]] (monoclonal light-chain disease) · [[entities/Anderson-Fabry-Disease]] (ERT, low native T1) · [[concepts/Danon-Disease]] (X-linked *LAMP2*) · [[concepts/Pompe-Disease]] (GSD IIa, ERT) · [[concepts/Arrhythmia-Induced-Cardiomyopathy]] (reversible tachycardiomyopathy) · [[concepts/Immune-Mediated-Myocardial-Inflammation]] (myocarditis, sarcoidosis) · [[entities/Takotsubo]] (excluded transient syndrome) · [[entities/Peripartum-Cardiomyopathy]] (pregnancy-associated HF, *TTN*tv)
 - **Diagnostics & peer hub:** [[concepts/Late-Gadolinium-Enhancement]] (CMR scar patterns, prognostic thresholds) · [[concepts/Genetic-Testing-in-Cardiomyopathy]] (panel design, variant interpretation) · [[concepts/Cascade-Family-Screening]] · [[entities/Heart-Failure]] (HFrEF/HFpEF peer hub)
 
@@ -41,7 +41,7 @@ The 2023 ESC Guidelines replaced single-modality diagnostic algorithms with a un
 | [[entities/HCM]] | LV wall thickness ≥15 mm (≥13 mm in relatives) unexplained by loading | ~0.2% (~1:500) | *MYBPC3*, *MYH7*, *TNNI3*, *TNNT2*; genocopies (Fabry, ATTR, *PRKAG2*, Danon) |
 | [[entities/DCM]] | LV dilation + global or regional systolic dysfunction without CAD or loading | 0.036–0.400% | *TTN*, *LMNA*, *RBM20*, *FLNC*, *BAG3*, *SCN5A*, *DES*, *PLN*; toxins, myocarditis, PPCM |
 | [[entities/NDLVC]] | Nonischemic LV scar/fatty replacement ± wall-motion abnormality, or isolated global hypokinesia without dilation | Newly defined (2023) | *DSP*, *FLNC* truncating, *DES*, *LMNA*, *PLN* |
-| [[entities/ARVC]] | Predominantly RV dysfunction + fibrofatty replacement | ~0.078% | *PKP2*, *DSP*, *DSG2*, *DSC2*, *JUP* |
+| [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC (ACM)]] | Predominantly RV dysfunction + fibrofatty replacement | ~0.078% | *PKP2*, *DSP*, *DSG2*, *DSC2*, *JUP* |
 | [[entities/RCM]] | Restrictive physiology + normal/reduced diastolic volumes + normal wall thickness | Rare | Sarcomeric, *DES*, *FLNC*, *BAG3*, amyloidosis, RASopathies |
 
 Phenotypes may coexist within the same family and evolve across a lifetime; classification always follows the predominant phenotype at presentation. Importantly, ESC 2023 explicitly rejects "arrhythmogenic cardiomyopathy (ACM)" as a standalone subtype because it lacks a consistent morphological definition; ARVC remains a distinct phenotype, while predominantly left-ventricular arrhythmogenic disease is routed to [[entities/NDLVC]] or [[entities/DCM]] ([[concepts/Arrhythmogenic-Cardiomyopathy]]).
@@ -111,12 +111,13 @@ All symptomatic cardiomyopathy phenotypes presenting with HF interface directly 
 | [[entities/HCM]] | Core phenotype | LV hypertrophy, LVOTO, myosin inhibitors, SRT, SCD risk |
 | [[entities/DCM]] | Core phenotype | LV dilation, HFrEF GDMT, genetics, hypertrabeculation, alcohol, devices, pregnancy |
 | [[entities/NDLVC]] | Core phenotype | Nonischemic scar/fatty replacement without dilation; *DSP*/*FLNC*/*LMNA*/*PLN* |
-| [[entities/ARVC]] | Core phenotype | RV-predominant fibrofatty disease; *PKP2* and exercise restriction |
+| [[concepts/Arrhythmogenic-Cardiomyopathy|ACM (ARVC/ALVC)]] | Core phenotype | RV, biventricular, and LV-dominant fibrofatty/scar phenotypes; *PKP2* and *DSP* |
 | [[entities/RCM]] | Core phenotype | Restrictive physiology, biatrial enlargement, transplant timing |
+| [[concepts/Constrictive-Pericarditis|Constrictive Pericarditis (RCM mimic)]] | Mimic / differential | External pericardial constraint; respiratory discordance, pericardiectomy |
 | [[entities/ATTR-Amyloidosis]] | Infiltrative spoke | Wild-type and hereditary TTR amyloidosis; stabilizers, silencers, monitoring |
 | [[entities/Heart-Failure]] | Peer master hub | HFrEF/HFpEF, acute decompensation, Stage D, cardiorenal syndrome |
 
-Additional links: [[concepts/Arrhythmogenic-Cardiomyopathy]], [[entities/ALVC]], [[entities/AL-Amyloidosis]], [[entities/Anderson-Fabry-Disease]], [[concepts/Danon-Disease]], [[concepts/Pompe-Disease]], [[concepts/Arrhythmia-Induced-Cardiomyopathy]], [[concepts/Immune-Mediated-Myocardial-Inflammation]], [[entities/Takotsubo]], [[entities/Peripartum-Cardiomyopathy]], [[concepts/Late-Gadolinium-Enhancement]], [[concepts/Genetic-Testing-in-Cardiomyopathy]], [[concepts/Cascade-Family-Screening]], [[concepts/Sudden-Cardiac-Death]], [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]], [[concepts/Sports-Cardiology-SDM]].
+Additional links: [[entities/AL-Amyloidosis]], [[entities/Anderson-Fabry-Disease]], [[concepts/Danon-Disease]], [[concepts/Pompe-Disease]], [[concepts/Arrhythmia-Induced-Cardiomyopathy]], [[concepts/Immune-Mediated-Myocardial-Inflammation]], [[entities/Takotsubo]], [[entities/Peripartum-Cardiomyopathy]], [[concepts/Late-Gadolinium-Enhancement]], [[concepts/Genetic-Testing-in-Cardiomyopathy]], [[concepts/Cascade-Family-Screening]], [[concepts/Sudden-Cardiac-Death]], [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]], [[concepts/Sports-Cardiology-SDM]].
 
 ### Sources
 

@@ -27,7 +27,7 @@ JUP encodes plakoglobin (γ-catenin), an armadillo protein and critical componen
 - Related to [[entities/DSP]]
 - Related to [[entities/DSG2]]
 - Related to [[entities/DSC2]]
-- Related to [[entities/ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[sources/ACM-Genotype-Mx-JCE-2024]]

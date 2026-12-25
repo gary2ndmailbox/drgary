@@ -53,7 +53,7 @@ PKP2 encodes plakophilin-2, an armadillo protein and critical component of the c
 ## Connections
 - Related to [[sources/genetic-af-cjc-2024]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- Related to [[entities/ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[entities/SCN5A]]
 - Related to [[concepts/Exercise-Restriction-in-ARVC]]

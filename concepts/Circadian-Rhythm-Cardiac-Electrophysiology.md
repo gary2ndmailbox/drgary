@@ -60,7 +60,7 @@ Genes are ranked by consistency across four databases (CircaDB D:D/L:D; CircaAge
 
 - **Kcnh2 age dependence:** Rhythmicity declines with advanced age (Young p=1.5e-3, Aged p=1.0e-4, Old p=0.056 [not significant]). ([[sources/circadian-scd-jmcc-2025]], rating: high)
 - **Sex differences in rhythmicity:** Kcnh2 rhythmic in both sexes but stronger in females (p=1.4e-8 vs. p=1.81e-3); Kcna4 and Kcnk2 rhythmic in females only; Kcnj3 rhythmic in males only; some sex differences are BMAL1-independent. ([[sources/circadian-scd-jmcc-2025]], rating: high)
-- **ARVC-linked structural genes as cardiac REGs:** Pkp2, Dsg2, Dsc2 (core desmosomal proteins mutated in ARVC) are among the most robust circadian REGs in the heart across multiple databases. Circadian variation in desmosomal protein levels may represent an unexplored mechanism of time-of-day arrhythmia risk in ARVC. See [[entities/ARVC]]. ([[sources/circadian-scd-jmcc-2025]], rating: high)
+- **ARVC-linked structural genes as cardiac REGs:** Pkp2, Dsg2, Dsc2 (core desmosomal proteins mutated in ARVC) are among the most robust circadian REGs in the heart across multiple databases. Circadian variation in desmosomal protein levels may represent an unexplored mechanism of time-of-day arrhythmia risk in ARVC. See [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]. ([[sources/circadian-scd-jmcc-2025]], rating: high)
 
 ### Direct Clock Regulation of Ion Channel Transcription
 - **BMAL1/CLOCK directly transactivate Kcnh2, Scn5a, and Hcn4** via E-box elements in their promoters (confirmed by luciferase reporter assays for Kcnh2 and Scn5a). ([[sources/circadian-scd-jmcc-2025]], rating: high)
@@ -102,7 +102,7 @@ Genes are ranked by consistency across four databases (CircaDB D:D/L:D; CircaAge
 - Related to [[concepts/Sudden-Cardiac-Death]] — circadian distribution of SCA/SCD and trigger-substrate framework
 - Related to [[concepts/Cardiac-Action-Potential]] — circadian modulation of APD, IKr, INa, If
 - Related to [[entities/Long-QT-Syndrome]] — LQT2/KCNH2 protein half-life and time-of-day APD amplification
-- Related to [[entities/ARVC]] — Pkp2/Dsg2/Dsc2 as robust circadian REGs in the heart
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — Pkp2/Dsg2/Dsc2 as robust circadian REGs in the heart
 - Related to [[entities/Atrial-Fibrillation]] — Gja1/Cx43 as BMAL1-dependent circadian REG relevant to AF substrate
 - Related to [[concepts/Electrical-Remodeling]] — clock-driven transcriptional remodeling of ion channel expression
 - Related to [[concepts/OSA-Arrhythmogenic-Substrate]] — circadian clock disruption by OSA; shared pathway with SCA risk

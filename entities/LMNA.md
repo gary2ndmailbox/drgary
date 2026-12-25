@@ -101,7 +101,7 @@ LMNA encodes lamins A and C, nuclear envelope proteins that form the structural 
 - Related to [[concepts/Conduction-Disorders-in-Young-Adults]]
 - Related to [[sources/genetic-eoaf-ehj-2024]]
 - Related to [[sources/genetic-af-cjc-2024]]
-- Related to [[entities/ALVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[concepts/Cascade-Family-Screening]]
 - Related to [[concepts/Sudden-Cardiac-Death]]

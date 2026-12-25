@@ -99,7 +99,7 @@ This spoke covers chronic and acute heart failure, cardiogenic shock, valvular d
 - [[concepts/Cardiogenic-Shock]] — SCAI staging, support and weaning
 - [[concepts/Right-Ventricular-Failure]] — the chamber that limits advanced therapy
 - [[concepts/Pulmonary-Artery-Pulsatility-Index]] and [[concepts/RV-PA-Coupling]] — the indices built from these measurements
-- [[concepts/Constrictive-vs-Restrictive]] — the haemodynamic differentiation the ratio begins
+- [[concepts/Constrictive-Pericarditis|Constrictive vs Restrictive]] — the haemodynamic differentiation the ratio begins
 - [[concepts/Intracardiac-Shunts]] — oximetry runs and shunt calculation
 - [[concepts/Aortic-Stenosis]] — the valve lesion where the catheter arbitrates
 - [[concepts/Cardiorenal-Syndrome]] — congestion and renal function

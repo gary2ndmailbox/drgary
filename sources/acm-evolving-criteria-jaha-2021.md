@@ -90,8 +90,8 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; Task Force criteria; Padua criteria; 
 - [[concepts/Cascade-Family-Screening]]
 
 ## Key Entities Mentioned
-- [[entities/ARVC]]
-- [[entities/ALVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - [[entities/NDLVC]]
 - [[entities/DSP]]
 - [[entities/FLNC]]
@@ -103,8 +103,8 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; Task Force criteria; Padua criteria; 
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
-- [[entities/ARVC]]
-- [[entities/ALVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - [[wiki/sourceindex]]
 - [[wiki/wikiindex]]
 

@@ -83,7 +83,7 @@ Sudden cardiac death (SCD) is an unexpected death due to a cardiovascular event 
 - Related to [[concepts/Electrical-Storm]]
 - Related to [[entities/Andersen-Tawil-Syndrome]]
 - Related to [[concepts/VA-Risk-Stratification-DCM]]
-- Related to [[entities/ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - Related to [[entities/DCM]]
 - Related to [[entities/PLN]]
 - Related to [[entities/LMNA]]

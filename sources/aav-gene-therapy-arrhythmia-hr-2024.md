@@ -119,7 +119,7 @@ AAV; Gene therapy; Arrhythmia; Genetic heart disease; Biotechnology
 
 ## Key Entities Mentioned
 - [[entities/CPVT]] — CASQ2 replacement (4 studies; single injection; ≥1-year durability); RYR2 editing; CaM protein; CaMKII inhibitor
-- [[entities/ARVC]] — PKP2 gene replacement (only arrhythmia target in clinical trial); PLN-R14del CRISPR; GJA1-20k; BAG5
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — PKP2 gene replacement (only arrhythmia target in clinical trial); PLN-R14del CRISPR; GJA1-20k; BAG5
 - [[entities/Brugada-Syndrome]] — MOG1 chaperone gene therapy
 - [[entities/Long-QT-Syndrome]] — SCN5A p.T1307M ABE; 20% editing threshold sufficient
 - [[entities/RYR2]] — allelic silencing and CRISPR for CPVT; >150 variants limits scalability

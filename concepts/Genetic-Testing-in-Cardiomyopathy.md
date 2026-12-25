@@ -214,7 +214,7 @@ A large real-world cohort study (n=4,782) using a no-charge sponsored combined p
 - Related to [[entities/Cardiomyopathy|Cardiomyopathy]]
 - Related to [[entities/HCM]]
 - Related to [[entities/DCM]]
-- Related to [[entities/ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - Related to [[entities/RCM]]
 - Related to [[entities/LMNA]]
 - Related to [[entities/TTN]]

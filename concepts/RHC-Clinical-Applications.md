@@ -25,7 +25,7 @@ The same six measurements serve every context, but what counts as actionable cha
 ### Chronic Heart Failure
 
 - **The haemodynamic phenotypes are defined by the pulmonary artery pressure, the wedge pressure, the right atrial pressure and the resistance together.** Biventricular failure — the typical pattern — has a mean pulmonary artery pressure of 25–35 mmHg, wedge above 15, right atrial pressure above 8, resistance of 2–5 WU and mild-to-moderate right ventricular dysfunction. The right-heart-predominant pattern has a mean pressure above 35, right atrial pressure above 12, resistance above 5 WU (which may fall after diuresis), cardiac index below 2.2 L/min/m², severe tricuspid regurgitation and cardio-hepato-renal syndrome. ([[sources/rhc-hf-ehj-2025]], rating: high)
-- **Constrictive pericarditis and restrictive cardiomyopathy** both raise the right atrial to wedge ratio above 0.5 and are separated by their behaviour in inspiration — discordant in constriction, concordant in restriction, with diastolic flow reversal in the hepatic vein in restriction. Simultaneous right and left catheterisation is often needed, and cardiac magnetic resonance is the alternative when it is contraindicated. The criteria are on [[concepts/Constrictive-vs-Restrictive]]. ([[sources/rhc-hf-ehj-2025]])
+- **Constrictive pericarditis and restrictive cardiomyopathy** both raise the right atrial to wedge ratio above 0.5 and are separated by their behaviour in inspiration — discordant in constriction, concordant in restriction, with diastolic flow reversal in the hepatic vein in restriction. Simultaneous right and left catheterisation is often needed, and cardiac magnetic resonance is the alternative when it is contraindicated. The criteria are on [[concepts/Constrictive-Pericarditis|Constrictive vs Restrictive]]. ([[sources/rhc-hf-ehj-2025]])
 - **Guideline positions differ.** ESC gives Class 2a where heart failure is thought due to constrictive pericarditis, restrictive cardiomyopathy, congenital heart disease or a high-output state; Class 2b to confirm HFpEF in selected patients and for wireless pulmonary artery monitoring, where CHAMPION showed a 33% reduction in heart failure hospitalisation. AHA makes routine catheterisation Class 3, on the grounds that it does not provide enough information to guide treatment. ([[sources/rhc-hf-ehj-2025]])
 
 ### Acute Heart Failure
@@ -134,7 +134,7 @@ The same six measurements serve every context, but what counts as actionable cha
 - [[entities/HFpEF]] — preserved ejection fraction and the exercise criteria
 - [[concepts/Cardiogenic-Shock]] — SCAI staging, support and weaning
 - [[concepts/Pulmonary-Hypertension]] — classification and treatment arms
-- [[concepts/Constrictive-vs-Restrictive]] — the differentiation the ratio begins
+- [[concepts/Constrictive-Pericarditis|Constrictive vs Restrictive]] — the differentiation the ratio begins
 - [[concepts/Right-Ventricular-Failure]] — the chamber that decides transplant and LVAD candidacy
 - [[concepts/Aortic-Stenosis]] and [[concepts/Primary-Mitral-Regurgitation]] — valve lesions where the catheter arbitrates
 - [[concepts/Cardiorenal-Syndrome]] — congestion and renal function

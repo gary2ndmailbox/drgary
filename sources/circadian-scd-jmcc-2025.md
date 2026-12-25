@@ -117,7 +117,7 @@ Circadian clock, Ion channels, Arrhythmias, Triggers, Myocardial substrate, Sudd
 
 ## Key Entities Mentioned
 - [[entities/Long-QT-Syndrome]] — LQT2/KCNH2 mutations, protein half-life, time-of-day APD variation
-- [[entities/ARVC]] — Pkp2, Dsg2, Dsc2 are robust cardiac REGs; circadian structural gene expression implications
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — Pkp2, Dsg2, Dsc2 are robust cardiac REGs; circadian structural gene expression implications
 - [[entities/Atrial-Fibrillation]] — Gja1/Cx43 is a circadian REG (relevant to conduction/AF substrate)
 
 ---

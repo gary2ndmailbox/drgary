@@ -100,8 +100,8 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; biventricular ACM; Padua criteria; ca
 - [[concepts/Exercise-Restriction-in-ARVC]]
 
 ## Key Entities Mentioned
-- [[entities/ARVC]]
-- [[entities/ALVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - [[entities/NDLVC]]
 - [[entities/DSP]]
 - [[entities/FLNC]]
@@ -112,8 +112,8 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; biventricular ACM; Padua criteria; ca
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
-- [[entities/ARVC]]
-- [[entities/ALVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - [[entities/NDLVC]]
 - [[wiki/sourceindex]]
 - [[wiki/wikiindex]]

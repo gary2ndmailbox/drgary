@@ -122,7 +122,7 @@ Epicardial VT ablation is catheter mapping and energy delivery on the epicardial
 - Related to [[concepts/Ventricular-PFA]] — endocardial transmural ablation as an alternative to epicardial access
 - Related to [[concepts/Late-Gadolinium-Enhancement]] — imaging epicardial scar
 - Related to [[concepts/Electrical-Storm]] — a common indication for rescue epicardial ablation
-- Related to [[entities/ARVC]] — the classic epicardial cardiomyopathy
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — the classic epicardial cardiomyopathy
 - Related to [[entities/Brugada-Syndrome]] — epicardial RVOT substrate
 - Related to [[concepts/VT-Management]] — overall care pathway
 

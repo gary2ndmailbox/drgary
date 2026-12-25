@@ -39,7 +39,7 @@ FLNC encodes filamin-C (γ-filamin), a striated muscle-specific actin crosslinki
 - **FLNC VUS in AF panels — management uncertainty:** FLNC harbored 81 VUSs in the early-onset AF cohort, making it the second highest VUS-burden gene. Because FLNC is associated with potentially fatal ventricular arrhythmias rather than AF, a FLNC VUS in an AF patient raises concerns disproportionate to its clinical actionability — a genetic counseling dilemma with no guideline resolution. ([[sources/eoaf-jama-2021]])
 
 ## Connections
-- Related to [[entities/ALVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[concepts/Sudden-Cardiac-Death]]
 - Related to [[concepts/Early-Onset-Atrial-Fibrillation]]

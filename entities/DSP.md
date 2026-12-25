@@ -40,8 +40,8 @@ DSP encodes desmoplakin, the most abundant protein of the cardiac desmosome and 
 
 ## Connections
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- Related to [[entities/ARVC]]
-- Related to [[entities/ALVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[entities/PKP2]]
 - Related to [[entities/NDLVC]]

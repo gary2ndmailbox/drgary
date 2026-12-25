@@ -86,7 +86,7 @@ The contemporary clinical framework governing competitive sports participation d
 ## Connections
 - Related to [[entities/HCM]]
 - Related to [[entities/DCM]]
-- Related to [[entities/ARVC]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - Related to [[entities/Long-QT-Syndrome]]
 - Related to [[entities/CPVT]]
 - Related to [[entities/Brugada-Syndrome]]

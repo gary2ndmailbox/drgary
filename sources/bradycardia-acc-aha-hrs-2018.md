@@ -186,7 +186,7 @@ Bradycardia, sinus node dysfunction, sick sinus syndrome, atrioventricular block
 - [[entities/Atrial-Fibrillation]] — tachy-brady syndrome; AF + symptomatic bradycardia → PPM indication
 - [[entities/CRT-Devices]] — physiologic pacing option for LVEF 36–50% with high ventricular pacing burden
 - [[entities/Anderson-Fabry-Disease]] — PPM consideration for QRS >110 ms
-- [[entities/ARVC]] — mentioned in context of neuromuscular disease conduction disorders
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — mentioned in context of neuromuscular disease conduction disorders
 
 ## Wiki Pages Updated
 - wiki/sources/bradycardia-acc-aha-hrs-2018.md — created
