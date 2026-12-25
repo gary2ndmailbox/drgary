@@ -132,7 +132,7 @@ PCSK9, LDL cholesterol, LDL receptor, familial hypercholesterolemia, evolocumab,
 
 ## Key Entities Mentioned
 - [[entities/Evolocumab]] — FOURIER trial; HoFH genotype-specific response; PAD benefit
-- [[entities/Alirocumab]] — ODYSSEY Outcomes; titration scheme; nominal mortality signal
+- [[concepts/PCSK9-Inhibitors|Alirocumab]] — ODYSSEY Outcomes; titration scheme; nominal mortality signal
 - [[entities/Inclisiran]] — ORION-1 Phase II siRNA; Q6-month dosing; future CVOT
 
 ## Wiki Pages Updated

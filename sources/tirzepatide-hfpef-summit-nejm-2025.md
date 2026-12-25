@@ -97,8 +97,8 @@ Heart failure with preserved ejection fraction, obesity, tirzepatide, GIP recept
 
 ## Key Concepts Mentioned
 - [[entities/HFpEF]] — primary patient population; obesity-HFpEF phenotype
-- [[concepts/Visceral-Adiposity]] — epicardial adipose tissue as mechanistic mediator; GIP receptor expression in epicardial adipocytes
-- [[concepts/Obesity-Paradox]] — SUMMIT extends refutation of obesity paradox in HFpEF to hard outcomes
+- [[entities/Obesity|Visceral Adiposity]] — epicardial adipose tissue as mechanistic mediator; GIP receptor expression in epicardial adipocytes
+- [[entities/Obesity|Obesity Paradox]] — SUMMIT extends refutation of obesity paradox in HFpEF to hard outcomes
 
 ## Key Entities Mentioned
 - [[entities/Tirzepatide]] — investigational agent (dual GIP/GLP-1 RA); primary subject of trial

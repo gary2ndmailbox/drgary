@@ -119,7 +119,7 @@ From 101,510 baseline Kailuan participants (June 2006 to October 2007; biennial 
 
 - [[concepts/ASCVD-Risk-Assessment]]
 - [[concepts/Dyslipidemia-Management]]
-- [[concepts/Hypertension-Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - [[concepts/Chronic-Kidney-Disease]]
 - [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Metabolic Syndrome / CKM]]
 - Logistic recalibration and calibration-in-the-large

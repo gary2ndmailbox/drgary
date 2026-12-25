@@ -139,10 +139,10 @@ Obesity, cardiovascular disease, weight management, GLP-1 receptor agonist, NuSH
 ---
 
 ## Key Concepts Mentioned
-- [[concepts/NuSH-Therapies]] — defining framework for liraglutide/semaglutide/tirzepatide drug class
+- [[concepts/GLP-1-Receptor-Agonists|NuSH Therapies]] — defining framework for liraglutide/semaglutide/tirzepatide drug class
 - [[concepts/GLP-1-Receptor-Agonists]] — pharmacology, CVOT data, class safety profile
-- [[concepts/Obesity-Paradox]] — this guidance and SELECT/SUMMIT data further undermine the paradox for intentional pharmacologic weight loss
-- [[concepts/Visceral-Adiposity]] — central adiposity and CVD risk mechanisms
+- [[entities/Obesity|Obesity Paradox]] — this guidance and SELECT/SUMMIT data further undermine the paradox for intentional pharmacologic weight loss
+- [[entities/Obesity|Visceral Adiposity]] — central adiposity and CVD risk mechanisms
 
 ## Key Entities Mentioned
 - [[entities/Obesity]] — disease definition, epidemiology, CV consequences, weight thresholds

@@ -98,7 +98,7 @@ Lorundrostat, aldosterone synthase inhibitor, uncontrolled hypertension, treatme
 
 ## Key Concepts Mentioned
 - [[concepts/Aldosterone-Synthase-Inhibitors]] — ADVANCE-HTN establishes lorundrostat phase 2b efficacy and safety; 50 mg optimal dose; MATE1 transporter caveat
-- [[concepts/Blood-Pressure-Target-T2DM]] — resistant HT population context (this trial excluded poorly controlled DM indirectly via BP eligibility)
+- [[entities/Hypertension|Blood Pressure Target in T2DM]] — resistant HT population context (this trial excluded poorly controlled DM indirectly via BP eligibility)
 
 ## Key Entities Mentioned
 - [[entities/Hypertension]] — resistant hypertension management; lorundrostat as emerging add-on agent

@@ -354,7 +354,7 @@ Major complications are defined as events resulting in permanent injury or death
 - [[Sinus-Node-Dysfunction]]
 - [[SVT-Management]]
 - [[HCM-Management]]
-- [[Hypertension-Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - [[Subclinical-AF]]
 - [[Poststroke-AF-Monitoring]]
 - [[Remote-Patient-Monitoring]]

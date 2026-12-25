@@ -100,12 +100,12 @@ The 2026 CKM guideline places PREVENT at the center of 10-year and 30-year CVD r
 
 - [[ASCVD-Risk-Assessment|ASCVD Risk Assessment]] (PREVENT vs PCE vs China-PAR validation and calibration)
 - [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Metabolic Syndrome]] (CKM syndrome staging 0 to 4 and waist circumference cutpoints)
-- [[Visceral-Adiposity|Visceral Adiposity]] (lean obesity phenotype and higher body fat percentage at lower BMI in Asians)
+- [[entities/Obesity|Visceral Adiposity]] (lean obesity phenotype and higher body fat percentage at lower BMI in Asians)
 - [[Chronic-Kidney-Disease|Chronic Kidney Disease]] (434.3 million affected in Asia, including 65.6 million in stages 4-5)
 - [[Cardiorenal-Syndrome|Cardiorenal Syndrome]] (integrated heart-kidney-metabolic framing)
 - [[concepts/Chronic-Kidney-Disease|SGLT2 Inhibitors in CKD]] (multinational RCT applicability)
 - [[GLP-1-Receptor-Agonists|GLP-1 Receptor Agonists]] (multinational RCT applicability)
-- [[Obesity-Paradox|Obesity Paradox]] (related contrast; this paper addresses the "Asian paradox" of BMI)
+- [[entities/Obesity|Obesity Paradox]] (related contrast; this paper addresses the "Asian paradox" of BMI)
 - Cardiovascular-kidney-metabolic (CKM) syndrome staging (no dedicated vault concept page yet)
 - PREVENT risk equation and Social Deprivation Index (no dedicated vault concept page yet)
 

@@ -153,7 +153,7 @@ Finerenone, nonsteroidal mineralocorticoid receptor antagonist, chronic kidney d
 - [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]]: complementary therapy class (6.7% baseline use) with hypothesis of additive cardiorenal benefit
 - [[concepts/Cardiorenal-Syndrome]]: MR overactivation linking cardiac and renal inflammation/fibrosis, HHF prevention, and ESKD reduction
 - [[concepts/GLP-1-Receptor-Agonists]]: concurrent background therapy in 7.2% of participants
-- [[concepts/Hypertension-Management]]: modest systolic BP reduction (-3.2 mm Hg at month 4) and fewer hypertension AEs (6.4% vs 9.0%)
+- [[entities/Hypertension|Hypertension Management]]: modest systolic BP reduction (-3.2 mm Hg at month 4) and fewer hypertension AEs (6.4% vs 9.0%)
 
 ## Key Entities Mentioned
 - [[entities/Finerenone]]: selective nonsteroidal MRA evaluated across FIDELIO-DKD and FIGARO-DKD

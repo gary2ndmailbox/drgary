@@ -63,7 +63,7 @@ Resistant hypertension; Network meta-analysis; Spironolactone; Aldosterone synth
 
 ## Key Concepts Mentioned
 - [[concepts/Aldosterone-Synthase-Inhibitors]] (baxdrostat positioning vs MRAs and lorundrostat exclusion)
-- [[concepts/Hypertension-Management]] (fourth-line resistant hypertension sequencing and guideline definitions)
+- [[entities/Hypertension|Hypertension Management]] (fourth-line resistant hypertension sequencing and guideline definitions)
 - [[concepts/Renal-Denervation]] (excluded comparator pathway reserved after medical optimization)
 - Bayesian network meta-analysis and SUCRA ranking probabilities
 - Office versus 24-hour ambulatory blood pressure monitoring

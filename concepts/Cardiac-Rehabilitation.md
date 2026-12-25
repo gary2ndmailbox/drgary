@@ -145,7 +145,7 @@ Traditional CR was built for younger post-surgical patients, leaving older and f
 - [[entities/Heart-Failure]] · [[entities/HFpEF]] · [[concepts/Decompensated-HF-Management]]: HF indications, phenotypes, and delivery-mode debate
 - [[concepts/Cardiopulmonary-Exercise-Testing]] · [[concepts/VO2max]] · [[concepts/HCM-Exercise]]: threshold testing and exercise physiology
 - [[concepts/Iron-Deficiency-in-HF]] · [[concepts/Cardiac-Resynchronization-Therapy]] · [[entities/COPD]]: key HF comorbidities and device synergy
-- [[concepts/Dyslipidemia]] · [[concepts/Heart-Healthy-Dietary-Patterns]] · [[concepts/Obesity-Paradox]]: secondary-prevention risk-factor targets
+- [[concepts/Dyslipidemia]] · [[concepts/Heart-Healthy-Dietary-Patterns]] · [[entities/Obesity|Obesity Paradox]]: secondary-prevention risk-factor targets
 - [[entities/Frailty-in-Cardiovascular-Disease]]: SPPB screening, Otago program, and PIpELINe
 - [[concepts/Autonomic-Dysfunction-in-Cancer]]: cardio-oncology rehabilitation (CORE)
 

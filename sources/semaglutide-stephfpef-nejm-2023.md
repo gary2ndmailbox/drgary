@@ -86,8 +86,8 @@ Heart failure with preserved ejection fraction; obesity; semaglutide; GLP-1 rece
 
 ## Key Concepts Mentioned
 - [[entities/HFpEF]] — primary disease target; obesity-HFpEF as distinct phenotype
-- [[concepts/Obesity-Paradox]] — STEP-HFpEF directly contradicts the obesity paradox concept by demonstrating that intentional pharmacologic weight loss benefits HFpEF patients
-- [[concepts/Visceral-Adiposity]] — visceral fat reduction proposed as key mechanism of semaglutide benefit in HFpEF
+- [[entities/Obesity|Obesity Paradox]] — STEP-HFpEF directly contradicts the obesity paradox concept by demonstrating that intentional pharmacologic weight loss benefits HFpEF patients
+- [[entities/Obesity|Visceral Adiposity]] — visceral fat reduction proposed as key mechanism of semaglutide benefit in HFpEF
 
 ## Key Entities Mentioned
 - [[entities/Semaglutide]] — GLP-1 receptor agonist; 2.4mg SC weekly; primary intervention

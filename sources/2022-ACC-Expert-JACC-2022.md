@@ -112,7 +112,7 @@ Standard 12-lead STEMI criteria miss a significant minority of acute coronary oc
 - [[concepts/Pericardial-Effusion]]
 - [[concepts/Immune-Mediated-Myocardial-Inflammation]]
 - [[concepts/Dyslipidemia-Management]]
-- [[concepts/Hypertension-Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - [[concepts/Beta-Blockers]]
 - [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]]
 - [[concepts/Cardiac-Rehabilitation]]

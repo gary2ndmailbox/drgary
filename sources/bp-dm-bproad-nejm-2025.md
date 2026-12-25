@@ -84,7 +84,7 @@ Type 2 diabetes, systolic blood pressure, intensive treatment, standard treatmen
 - Hyperkalemia monitoring essential when multiple antihypertensives (especially RAASi) are combined
 
 ## Key Concepts Mentioned
-- [[concepts/Blood-Pressure-Target-T2DM]] — central concept of this trial; intensive vs standard SBP targets in T2DM
+- [[entities/Hypertension|Blood Pressure Target in T2DM]] — central concept of this trial; intensive vs standard SBP targets in T2DM
 - [[concepts/ASCVD-Risk-Assessment]] — CVD risk definition used for patient eligibility
 
 ## Key Entities Mentioned

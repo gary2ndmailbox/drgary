@@ -71,7 +71,7 @@ Cardiorenal-metabolic disease, type 2 diabetes, obesity, prediabetes, dyslipidem
 ## Key Concepts Mentioned
 - [[concepts/ASCVD-Risk-Assessment]]
 - [[concepts/Aldosterone-Synthase-Inhibitors]]
-- [[concepts/Blood-Pressure-Target-T2DM]]
+- [[entities/Hypertension|Blood Pressure Target in T2DM]]
 - [[concepts/Cardiorenal-Syndrome]]
 - [[concepts/Chronic-Kidney-Disease]]
 - [[concepts/Colchicine-in-Cardiovascular-Disease]]
@@ -80,7 +80,7 @@ Cardiorenal-metabolic disease, type 2 diabetes, obesity, prediabetes, dyslipidem
 - [[concepts/Familial-Hypercholesterolemia]]
 - [[concepts/GLP-1-Receptor-Agonists]]
 - [[concepts/Heart-Healthy-Dietary-Patterns]]
-- [[concepts/Hypertension-Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - [[concepts/PCSK9-Inhibitors]]
 - [[concepts/Pulmonary-Hypertension]]
 - [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]]

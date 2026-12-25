@@ -111,14 +111,14 @@ Retatrutide, triple hormone receptor agonist, GIP, GLP-1, glucagon, obesity, kne
 ## Key Concepts Mentioned
 
 - [[concepts/GLP-1-Receptor-Agonists]] — the incretin class and its cardiovascular evidence
-- [[concepts/NuSH-Therapies]] — nutrient-stimulated hormone therapies for obesity
+- [[concepts/GLP-1-Receptor-Agonists|NuSH Therapies]] — nutrient-stimulated hormone therapies for obesity
 - [[entities/HFpEF]] — obesity-HFpEF as a downstream phenotype
-- [[concepts/Obesity-Paradox]] — intentional versus unintentional weight loss
-- [[concepts/Visceral-Adiposity]] — the mechanistic target of incretin-based therapy
+- [[entities/Obesity|Obesity Paradox]] — intentional versus unintentional weight loss
+- [[entities/Obesity|Visceral Adiposity]] — the mechanistic target of incretin-based therapy
 
 ## Key Entities Mentioned
 
-- [[entities/Retatrutide]] — the drug, its pharmacology and the TRIUMPH programme
+- [[concepts/GLP-1-Receptor-Agonists|Retatrutide]] — the drug, its pharmacology and the TRIUMPH programme
 - [[entities/Tirzepatide]] — the dual GIP/GLP-1 comparator
 - [[entities/Semaglutide]] — the GLP-1 comparator
 - [[entities/Obesity]] — the treated disease

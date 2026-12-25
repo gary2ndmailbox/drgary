@@ -153,12 +153,12 @@ The **Calculate-Personalize-Reclassify (C-P-R)** framework sequences (1) quantit
 - [[GLP-1-Receptor-Agonists|GLP-1 Receptor Agonists]] (semaglutide, SOUL, SUSTAIN-6, PIONEER-6, LEADER)
 - [[concepts/Chronic-Kidney-Disease|SGLT2 Inhibitors in CKD]] (CANVAS, CREDENCE, DAPA-CKD, EMPA-KIDNEY)
 - [[Dyslipidemia-Management|Dyslipidemia Management]] (2026 dyslipidemia guideline alignment)
-- [[Hypertension-Management|Hypertension Management]] (2025 high BP guideline alignment; PREVENT-CVD ≥7.5%)
-- [[Blood-Pressure-Target-T2DM|Blood Pressure Target in T2DM]] (intensive SBP targets)
+- [[entities/Hypertension|Hypertension Management]] (2025 high BP guideline alignment; PREVENT-CVD ≥7.5%)
+- [[entities/Hypertension|Blood Pressure Target in T2DM]] (intensive SBP targets)
 - [[Lifes-Essential-8|Life's Essential 8]] (primordial prevention in stage 0 CKM)
 - [[Adverse-Pregnancy-Outcomes|Adverse Pregnancy Outcomes]] (CKM/ASCVD risk enhancer and peripartum transition)
 - [[Lipoprotein-a|Lipoprotein(a)]] (referenced external validation context)
-- [[Visceral-Adiposity|Visceral Adiposity]] (excess/dysfunctional adiposity across CKM stages)
+- [[entities/Obesity|Visceral Adiposity]] (excess/dysfunctional adiposity across CKM stages)
 
 ## Key Entities Mentioned
 

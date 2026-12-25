@@ -187,7 +187,7 @@ Acute coronary syndrome, ST-elevation myocardial infarction, non-ST-elevation ac
 - [[entities/Type-2-Diabetes]]: inpatient glycemic evaluation and SGLT2i/GLP-1 RA selection
 - [[entities/Takotsubo]]: key differential diagnosis in MINOCA
 - [[entities/Sacubitril-Valsartan]]: neutral PARADISE-MI trial in acute MI
-- [[entities/Alirocumab]]: early PCSK9 inhibition post-ACS (ODYSSEY OUTCOMES)
+- [[concepts/PCSK9-Inhibitors|Alirocumab]]: early PCSK9 inhibition post-ACS (ODYSSEY OUTCOMES)
 - [[entities/Evolocumab]]: PCSK9 inhibition for LDL-C goal attainment
 - [[entities/Amiodarone]]: rate control in AF with acute HF and acute VT/VF therapy
 - Aspirin, clopidogrel, prasugrel, ticagrelor, cangrelor, eptifibatide, tirofiban, unfractionated heparin, enoxaparin, bivalirudin, fondaparinux, tenecteplase, alteplase, reteplase, rivaroxaban, apixaban, dabigatran, edoxaban, warfarin, metoprolol, atorvastatin, rosuvastatin, ezetimibe, icosapent ethyl, ramipril, valsartan, eplerenone, colchicine, GRACE risk score, ARC-HBR, PRECISE-DAPT, ISAR-REACT 5, ACCOAST, ATLANTIC, BRIGHT-4, OASIS-5, OASIS-6, TWILIGHT, TICO, MASTER DAPT, STOPDAPT-2-ACS, TROPICAL-ACS, POPular Genetics, TALOS-AMI, AUGUSTUS, COACT, TOMAHAWK, SHOCK, IABP-SHOCK II, CULPRIT-SHOCK, COMPLETE, FLOWER-MI, FRAME-AMI, SECURE, COLCOT, LoDoCo2, REALITY, OAT, IAMI

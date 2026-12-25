@@ -2,147 +2,94 @@
 dg-publish: true
 title: "Renal Denervation"
 tags: [hypertension, resistant-hypertension, renal-denervation, catheter-based-therapy, sympathetic-nervous-system]
-last_updated: 2026-10-15
-aliases: ["RDN"]
-summary: "Renal denervation (RDN) is a catheter-based procedure that ablates the renal sympathetic nerves to reduce blood pressure by suppressing sympathetic outflow to the kidney."
+last_updated: 2026-12-25
+aliases: ["RDN", "Catheter-Based Renal Denervation"]
+summary: "Renal denervation (RDN) is a catheter-based procedure ablating renal sympathetic nerves to lower blood pressure, receiving Class IIb/COR 2b recommendations in ESC 2024 and AHA/ACC 2025 guidelines for selected patients."
 ---
 
 # Renal Denervation
 
-## Definition
-Renal denervation (RDN) is a catheter-based procedure that ablates the renal sympathetic nerves to reduce blood pressure by suppressing sympathetic outflow to the kidney. FDA-approved in November 2023 as an adjunctive treatment for patients with uncontrolled hypertension in whom lifestyle modifications and antihypertensive medications do not adequately control blood pressure. ([[sources/rnd-aha-2024]], rating: high)
+## Introduction
 
-## Key Concepts
+Renal denervation (RDN) is a catheter-based procedure that ablates perivascular renal sympathetic nerves to lower blood pressure in uncontrolled and resistant [[entities/Hypertension|hypertension]]. Approved by the FDA in November 2023 as adjunctive therapy, second-generation radiofrequency and ultrasound systems deliver office and ambulatory reductions comparable to one antihypertensive agent. Both ESC 2024 and AHA/ACC 2025 guidelines endorse selective Class IIb/COR 2b use without recommending RDN as first-line treatment.
 
-### Physiological Basis
-- Renal sympathetic nerves regulate BP through three level-dependent mechanisms ([[sources/rnd-aha-2024]], rating: high):
-  - **Low activation:** renin release
-  - **Moderate activation:** sodium reabsorption (antinatriuresis)
-  - **High activation:** increased renal vascular resistance
-- Knowledge of renal nerve physiology dates to mid-1800s; percutaneous methods developed after work with direct electrical stimulation and complete surgical denervation
+## Guideline Recommendations Summary
 
-### Device Types and Mechanisms
-Three main RDN systems have been studied ([[sources/rnd-aha-2024]], rating: high):
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Resistant hypertension (uncontrolled on ≥3 drugs incl. diuretic) | May be considered as adjunctive therapy in carefully selected patients after shared decision-making | ESC specifies medium-to-high volume center and multidisciplinary assessment; AHA specifies office SBP 140–180 mmHg, DBP ≥90 mmHg, and eGFR ≥40 mL/min/1.73 m² | • ESC 2024: Class IIb, Level B ([[sources/ht-esc-2024\|ESC 2024]])<br>• AHA/ACC 2025: COR 2b ([[sources/HT-AHA-2025\|AHA/ACC 2025]]) |
+| Uncontrolled HT on <3 drugs with elevated CVD risk | ESC permits consideration with shared risk-benefit discussion | AHA/ACC 2025 restricts COR 2b to resistant hypertension or intolerable medication side effects | ESC 2024: Class IIb, Level A ([[sources/ht-esc-2024\|ESC 2024]]); not extended in AHA/ACC 2025 |
+| First-line BP intervention | Not recommended regardless of clinical setting | Upgraded from Class III (2018 ESC) to IIb only for selected adjunctive indications, never initial therapy | ESC 2024: Class III, Level C ([[sources/ht-esc-2024\|ESC 2024]]) |
+| eGFR <40 mL/min/1.73 m² or secondary HT | Not recommended due to insufficient evidence | Pre-procedure workup must screen universally for primary aldosteronism and exclude secondary causes | ESC 2024: Class III, Level C ([[sources/ht-esc-2024\|ESC 2024]]) |
+| Regulatory and multidisciplinary selection | • FDA approved Symplicity Spyral and Paradise System (Nov 2023)<br>• Require hypertension specialist plus trained proceduralist | Shared decision-making must align patient expectations (actual mean 5–10 mmHg SBP drop vs patient expectations often ≥10 mmHg) | FDA/scientific statement consensus; no formal COR/LOE ([[sources/rnd-aha-2024\|AHA 2024]]) |
+
+## Detailed Discussion
+
+### Physiological Basis and Device Evolution
+
+Renal sympathetic nerves modulate BP in a level-dependent manner: low activation stimulates renin release, moderate activation drives sodium reabsorption (antinatriuresis), and high activation increases renal vascular resistance ([[sources/rnd-aha-2024|AHA 2024]]). Early prototypes (Symplicity Flex monoelectrode, Vessix bipolar) delivered incomplete ablation and contributed to neutral early trials. Second-generation protocols incorporate branch and accessory renal arteries, yielding more complete periadventitial denervation.
+
+### Clinical Trial Evidence by Population
+
+In drug-naive or washout patients (six sham-controlled RCTs assessing 2–3 month ambulatory endpoints), SPYRAL OFF-MED Pivotal (n=331, −4.7 vs −0.6 mmHg 24-hour SBP; P<0.01), RADIANCE-HTN SOLO (n=146, −8.5 vs −2.2 mmHg daytime SBP; P<0.01), and RADIANCE II (n=150, −7.9 vs −1.8 mmHg; P<0.01; office SBP −5.5 mmHg in both SOLO and RADIANCE II) demonstrated reductions approximating one antihypertensive medication, whereas REDUCE HTN: REINFORCE (n=51) and TARGET BP OFF-MED (n=106, 8 weeks) were neutral ([[sources/rnd-aha-2024|AHA 2024]]).
+
+Among patients taking 1–5 antihypertensives, medication protocol heterogeneity drove variable outcomes: SPYRAL ON-MED pilot (n=80) showed a 7.4 mmHg 24-hour SBP advantage (P<0.01), whereas SPYRAL ON-MED Expansion (n=257) was neutral due to sham-arm medication intensification (29.9% vs 17.3%; P=0.02), and TARGET BP I (n=301, Peregrine) yielded −3.2 mmHg at 3 months (P=0.049) ([[sources/rnd-aha-2024|AHA 2024]]).
+
+In resistant hypertension (≈19.7% of treated hypertensive adults; 2× CVD risk), early unipolar RF trials (SYMPLICITY HTN-3, Desch, ReSET) were negative, whereas DENERHTN (−5.9 mmHg daytime SBP; P=0.03) and RADIANCE-HTN TRIO (−4.5 mmHg daytime SBP; P=0.02) were positive with standardized therapy and adherence tracking ([[sources/rnd-aha-2024|AHA 2024]]). In head-to-head RADIOSOUND-HTN, ultrasound RDN (−13.2 mmHg) outperformed main-artery RF (−6.7 mmHg) and main-plus-branch RF (−8.3 mmHg; P=0.04), though unipolar RF was inferior or equivalent to spironolactone in DENERVHTA and Prague-15.
+
+### Patient Selection, Workup, and Contraindications
+
+Candidates require sustained uncontrolled hypertension confirmed by 24-hour ABPM or appropriate home BP to exclude white-coat effects, alongside resistant hypertension or intolerance/nonadherence preventing medication escalation ([[sources/rnd-aha-2024|AHA 2024]]). Absolute contraindications include pregnancy, fibromuscular dysplasia, stented renal artery, renal artery aneurysm, significant renal artery stenosis (>50%), and known kidney or adrenal-secreting tumor; limited data exist in stage 1 hypertension, isolated systolic hypertension, stage 4–5 CKD, single kidney, and kidney transplant recipients. Mandatory workup includes serum creatinine, urinalysis (eGFR ≥40 mL/min/1.73 m² in most trials), universal primary aldosteronism screening (normal K⁺ does not exclude it), and selective hormonal or vascular imaging.
+
+### Procedural Safety, Durability, and Shared Decision-Making
+
+Femoral-access procedures take ~1 hour with serious adverse events below 1% (dissection, access complications, death) and post-procedure pain >2 days as the most common event (12%) ([[sources/rnd-aha-2024|AHA 2024]]). No adverse effect on renal function has been seen, and post-procedure renal artery stenosis averages ~0.2%/year (0.25–0.5% requiring stenting noted in [[sources/ht-esc-2024|ESC 2024]]), peaking within 6 months. Three-year Global SYMPLICITY Registry data (uncontrolled, no sham) reported −16.5±28.6 mmHg office and −8.0±20.0 mmHg 24-hour SBP with no late safety signals. Multidisciplinary teams are essential because >96% of interested patients expect ≥10 mmHg SBP lowering (40% in Germany expect stopping all medications) despite average 5–10 mmHg trial effects.
+
+### Guideline Divergence and Cost-Effectiveness
+
+ESC 2024 upgraded RDN from Class III (2018) to Class IIb across both resistant hypertension (Level B) and higher-risk uncontrolled hypertension on <3 drugs (Level A), whereas AHA/ACC 2025 limits COR 2b to resistant hypertension or intolerable drug side effects ([[sources/ht-esc-2024|ESC 2024]]; [[sources/HT-AHA-2025|AHA/ACC 2025]]). ESC 2024 explicitly notes that RDN's average effect (~6 mmHg office, ~4 mmHg 24-hour ABPM) equals one low-cost generic medication, leaving cost-effectiveness unestablished outside high-risk resistant or nonadherent patients.
+
+## Other Subtopics & Evidences
+
+### RDN Device Systems
 
 | System | Manufacturer | Mechanism | FDA Status |
-|---|---|---|---|
-| Symplicity Spyral | Medtronic | Radiofrequency — 4-electrode spiral catheter delivering medium-frequency AC current, heating periadventitial space without arterial wall injury | Approved Nov 2023 |
-| Paradise System | Recor Medical | Intravascular ultrasound via balloon catheter with simultaneous luminal cooling (protects arterial wall) | Approved Nov 2023 |
-| Peregrine System | Ablative Solutions | Chemical — dehydrated alcohol injected via 3 microneedles into the perivascular space | Not FDA-approved |
+| --- | --- | --- | --- |
+| Symplicity Spyral | Medtronic | Radiofrequency: 4-electrode spiral catheter delivering medium-frequency AC current to periadventitial space | Approved Nov 2023 |
+| Paradise System | Recor Medical | Intravascular ultrasound via balloon catheter with simultaneous luminal cooling protecting arterial wall | Approved Nov 2023 |
+| Peregrine System | Ablative Solutions | Chemical: dehydrated alcohol injected via 3 microneedles into perivascular space | Not FDA-approved |
 
-- Earlier RF prototypes (Symplicity Flex monoelectrode, Vessix bipolar) caused incomplete denervation — now superseded
-- More extensive denervation (incorporating branching/accessory renal arteries in addition to main arteries) in newer protocols improves outcomes
+Source: [[sources/rnd-aha-2024|AHA 2024]].
 
-### Efficacy — Drug-Naive / Washout Patients
-- 6 RCTs with ambulatory SBP endpoints at 2–3 months ([[sources/rnd-aha-2024]], rating: high):
-  - **SPYRAL OFF-MED Pivotal** (n=331, Spyral): −4.7 mmHg 24h SBP vs −0.6 mmHg sham (p<0.01)
-  - **RADIANCE-HTN SOLO** (n=146, Paradise): −8.5 mmHg daytime SBP vs −2.2 mmHg sham (p<0.01)
-  - **RADIANCE II** (n=150, Paradise): −7.9 mmHg vs −1.8 mmHg sham (p<0.01); office SBP −5.5 mmHg in both SOLO and RADIANCE II
-  - **REDUCE HTN: REINFORCE** (n=51, Vessix): No difference
-  - **TARGET BP OFF-MED** (n=106, Peregrine): No difference at 8 weeks; lower medication burden at 12 months
-- Summary: majority of trials positive; BP reduction equivalent to approximately 1 additional antihypertensive drug
+### Response Rates and Predictors
 
-### Efficacy — Patients on 1–5 Antihypertensives
-- Results more variable due to medication protocol heterogeneity ([[sources/rnd-aha-2024]], rating: high):
-  - **SPYRAL ON-MED pilot** (n=80): RDN superior by 7.4 mmHg 24h SBP (p<0.01)
-  - **SPYRAL ON-MED Expansion** (n=257): No significant difference — unexpectedly large sham arm reduction (4.5 mmHg) from protocol-violating medication intensification in sham arm (29.9% vs 17.3%; p=0.02)
-  - **TARGET BP I** (n=301, Peregrine): Modest but significant −3.2 mmHg at 3 months (p=0.049)
+- Approximately 60–70% of patients achieve a ≥5 mmHg reduction in office or daytime ambulatory SBP at 2–3 months after ultrasound RDN, and 24% achieve daytime/home BP <135/85 mmHg versus 12% on sham with lower medication burden ([[sources/rnd-aha-2024|AHA 2024]]).
+- Higher baseline BP is the most consistent predictor of response; lower baseline BP, arterial stiffness, accessory arteries, aging, comorbidities, and medication shifts attenuate response. Higher sympathetic markers (BP variability, resting heart rate, renin) and orthostatic hypertension remain unvalidated candidate predictors.
+- Patient interest reaches ~30% among medicated and 35–40% among unmedicated adults globally.
 
-### Efficacy — Resistant Hypertension (RH)
-- RH defined as BP above goal on ≥3 drugs (complementary mechanisms, including diuretic) or at goal on ≥4 drugs; prevalence ≈19.7% of treated hypertensive adults; 2× CVD risk ([[sources/rnd-aha-2024]], rating: high)
-- 10 sham-controlled RCTs; early trials with Symplicity Flex (unipolar) negative (SYMPLICITY HTN-3, Desch, ReSET) — attributed to incomplete denervation and medication intensification in sham arms
-- **DENERHTN** (standardised triple therapy + adherence monitoring): −5.9 mmHg daytime SBP (95% CI −11.3 to −0.5; p=0.03)
-- **RADIANCE-HTN TRIO** (standardised triple-pill): −4.5 mmHg daytime SBP (95% CI −8.5 to −0.3; p=0.02)
-- **RADIOSOUND-HTN** (only head-to-head trial): Ultrasound-based RDN (Paradise, −13.2 mmHg daytime) > radiofrequency main-artery alone (−6.7 mmHg) or main+branch (−8.3 mmHg) at 3 months (p=0.04)
-- Unipolar RF vs spironolactone: RDN inferior or equivalent (DENERVHTA, Prague-15)
-- Global SYMPLICITY Registry (3 years, no sham control): office SBP −16.5±28.6 mmHg; 24h ambulatory SBP −8.0±20.0 mmHg — sustained but uncontrolled data
+### Methodological Precedent: Sham Control Across Denervation Fields
 
-### Overall Response Rate
-- 60–70% of patients achieve a meaningful ≥5 mmHg reduction in office or daytime ambulatory SBP within 2–3 months of ultrasound RDN ([[sources/rnd-aha-2024]], rating: high)
-- 24% of RDN patients achieve target daytime/home BP <135/85 mmHg vs 12% sham, with lower medication burden in the RDN arm
-- Higher baseline BP is the most consistent predictor of greater BP reduction; no other clinical predictor reliably validated
+The SYMPLICITY trajectory (positive unblinded trials followed by neutral sham-controlled SYMPLICITY HTN-3) established that procedural denervation trials cannot be interpreted reliably without sham controls. In group 2 pulmonary hypertension, PADN-HF-PH reported lower clinical worsening (HR 0.49; P=0.006) in an open-label trial lacking sham control, prompting a confirmatory sham-controlled trial (NCT07214376) ([[sources/padn-hf-ph-nejm-2026|PADN-HF-PH]]). Consequently, renal denervation history anchors cautious interpretation of [[concepts/Pulmonary-Artery-Denervation|Pulmonary Artery Denervation]] pending blinded sham data.
 
-### Patient Selection Framework
-**Indications** ([[sources/rnd-aha-2024]], rating: high):
-- Sustained, uncontrolled hypertension confirmed with 24h ABPM or appropriate home BP (to exclude white-coat hypertension)
-- True resistant hypertension (≥3 drugs including diuretic above goal, or ≥4 drugs to maintain goal)
-- Uncontrolled BP despite medication intolerance, non-adherence, or inability to escalate therapy
+## Knowledge Gaps
 
-**Absolute contraindications:**
-- Pregnancy
-- Fibromuscular dysplasia
-- Stented renal artery
-- Renal artery aneurysm
-- Significant renal artery stenosis (>50%)
-- Known kidney or adrenal-secreting tumour
+- **Divergent indication scope between guidelines:** ESC 2024 extends Class IIb, A to elevated-risk patients on <3 drugs, whereas AHA/ACC 2025 limits COR 2b to resistant hypertension ([[sources/ht-esc-2024|ESC 2024]]; [[sources/HT-AHA-2025|AHA/ACC 2025]]).
+- **No cardiovascular outcomes trials:** Every completed RCT uses BP endpoints only; hard reductions in MI, stroke, or mortality remain extrapolated (a 10 mmHg BP drop historically yields 10–20% fewer CV events).
+- **Cross-trial and device heterogeneity:** Negative older and expansion trials (SYMPLICITY HTN-3, REDUCE HTN: REINFORCE, TARGET BP OFF-MED) complicate generalizing efficacy across catheter platforms ([[sources/rnd-aha-2024|AHA 2024]]).
+- **Sequencing relative to spironolactone:** Unipolar RF RDN was inferior or equivalent to spironolactone in DENERVHTA and Prague-15, and combined MRA plus RDN strategies remain unstudied ([[sources/rnd-aha-2024|AHA 2024]]; [[sources/HT-AHA-2025|AHA/ACC 2025]]).
+- **Human reinnervation and long-term durability:** Animal models demonstrate partial or full reinnervation despite persistent BP lowering, while human sham-controlled safety and durability data do not extend beyond 3 years.
+- **Absence of validated responder biomarkers:** No clinical parameter or biomarker reliably identifies prospective responders beyond higher baseline BP.
+- **Unproven cost-effectiveness:** Economic value relative to inexpensive generic antihypertensives remains unestablished.
 
-**Limited data / use with caution:**
-- Stage 1 hypertension
-- Isolated systolic hypertension
-- Stage 4–5 CKD
-- Single kidney
-- Kidney transplant recipients
+## Related Topics & Sources
 
-**Mandatory pre-procedure workup:**
-- Serum creatinine + urinalysis (eGFR ≥40 mL/min/1.73m² required in most RCTs)
-- Universal screening for primary aldosteronism (present but often undiagnosed; normal K⁺ does not exclude it)
-- Based on clinical suspicion: hormonal testing (Cushing, phaeochromocytoma, thyroid, hyperparathyroidism), imaging (RAS, fibromuscular dysplasia, aortic coarctation)
+### Related Topics
+- [[entities/Hypertension|Hypertension]] (primary disease entity; RDN as adjunctive treatment)
+- [[concepts/ASCVD-Risk-Assessment|ASCVD Risk Assessment]] (resistant hypertension as a high CVD risk state)
+- [[concepts/Cuffless-BP-Monitoring|Cuffless BP Monitoring]] (monitoring considerations in RDN candidates)
+- [[concepts/Pulmonary-Artery-Denervation|Pulmonary Artery Denervation]] (parallel procedural denervation modality informed by RDN's sham-control precedent)
 
-### Safety Profile
-- Procedure via femoral artery access; duration ≈1 hour ([[sources/rnd-aha-2024]], rating: high)
-- **Procedural risks:** same as standard femoral arterial access (haemorrhage, infection, arterial dissection, thromboembolism, AV fistula, pseudoaneurysm, contrast, radiation)
-- Serious adverse events <1% (renal artery dissection, access site complications, death)
-- Most common adverse event: pain lasting >2 days post-procedure (12%)
-- **No deleterious effect on kidney function** — including in moderate-to-severe CKD and systolic HF
-- Renal artery stenosis post-procedure: estimated incidence 0.2%/year; similar to natural rate in hypertensive patients; greatest risk within first 6 months
-- 3-year Global SYMPLICITY Registry: no late safety signals
-- **Reinnervation:** Animal models show partial/full reinnervation with persistent BP reduction — functional significance in humans unclear; theoretical concern remains
-
-### Response Variability and Durability
-- Factors associated with attenuated response: lower baseline BP, higher arterial stiffness, anatomical variants (accessory arteries), development of comorbidities, aging, medication changes ([[sources/rnd-aha-2024]], rating: high)
-- Some patients exhibit partial response or return to baseline values over time
-- Proposed but unvalidated predictors of greater response: higher sympathetic activity markers (BP variability, resting heart rate, renin), orthostatic hypertension
-
-### Shared Decision-Making and Patient Expectations
-- ≈30% of medicated patients and 35–40% of unmedicated patients globally are interested in RDN ([[sources/rnd-aha-2024]], rating: high)
-- Patient expectation gap: >96% expect ≥10 mmHg SBP reduction; actual outcomes are 5–10 mmHg; 40% in Germany expect to stop all medications post-RDN
-- A 10 mmHg BP reduction is associated with 10–20% decline in CV morbidity/mortality; RDN's 5–10 mmHg reduction could yield similar benefit — no completed CVD outcomes trial
-- Multidisciplinary team (hypertension specialist + trained proceduralist: interventional radiologist, interventional cardiologist, or vascular surgeon) required for candidate selection and post-procedure follow-up
-- Physician concerns: invasive procedure, limited long-term data, continued medication reliance
-
-## ESC 2024 Guideline Recommendations (Upgraded from Class III in 2018)
-([[sources/ht-esc-2024]], rating: very high)
-
-| Indication | Class | Level | Key conditions |
-|---|---|---|---|
-| Resistant HT (uncontrolled on 3-drug combination incl. diuretic) | IIb | B | Medium-to-high volume centre; patient preference; multidisciplinary assessment |
-| Increased CVD risk + uncontrolled HT on <3 drugs | IIb | A | Patient preference; shared risk-benefit discussion |
-| First-line BP intervention | III | C | Not recommended regardless of setting |
-| eGFR <40 mL/min/1.73 m² or secondary HT causes | III | C | Insufficient evidence |
-
-- **2018 → 2024 change:** 2018 ESC guidelines classified all device-based BP therapy as Class III (not recommended); 2024 upgrades RDN to Class IIb based on second-generation sham-controlled trial data
-- **Comparison with AHA 2025 (COR 2b):** Both ESC 2024 and AHA 2025 converge on RDN as an option for carefully selected patients with refractory/resistant hypertension — neither recommends it as routine first or second-line therapy
-- **Unresolved issue (ESC 2024 explicit):** No adequately powered CVD outcomes trial exists; RDN effect (~6 mmHg office SBP, ~4 mmHg 24h ABPM) is equivalent to 1 standard medication and most medications are now generic — cost-effectiveness not established except potentially in high-risk resistant HT with non-adherence
-- Renal artery stenosis/dissection requiring stenting: 0.25–0.5%; no long-term sham-controlled safety data beyond 3 years
-
-## Contradictions / Open Questions
-- **ESC 2024 vs AHA 2025 — indication scope:** ESC IIb, A for increased CVD risk patients with uncontrolled HT on <3 drugs (broader) vs AHA 2025 COR 2b for resistant HT only — ESC allows consideration earlier in the medication escalation pathway ([[sources/ht-esc-2024]], rating: very high; [[sources/HT-AHA-2025]], rating: very high)
-- **Inconsistent RCT efficacy:** Early trials (SYMPLICITY HTN-3, REDUCE HTN:REINFORCE, TARGET BP OFF-MED) negative; newer trials with better technique, drug surveillance, and sham control largely positive — creates uncertainty about generalising across device types ([[sources/rnd-aha-2024]], rating: high)
-- **No CVD outcomes data:** All RCT endpoints are BP-based; no completed trial demonstrates reduction in MI, stroke, or death
-- **Spironolactone vs RDN:** Two trials (DENERVHTA, Prague-15) show unipolar RF RDN inferior or equivalent to spironolactone as 4th agent — optimal sequencing unclear; MRA + RDN combination not studied ([[sources/rnd-aha-2024]], rating: high; [[sources/HT-AHA-2025]], rating: very high)
-- **Reinnervation in humans:** Animal models show reinnervation with persistent effect; human durability data limited to registry observational data
-- **Responder identification:** No clinical or biomarker predictor reliably identifies prospective responders
-- **Cost-effectiveness:** Unknown vs generic pharmacotherapy, which is now very low cost
-- **This field is now the reference precedent for every other denervation claim — including pulmonary-artery denervation.** The SYMPLICITY sequence (positive unblinded trials, then a neutral sham-controlled trial in HTN-3) established that **procedural denervation trials cannot be interpreted without a sham control**, and that early unblinded effect sizes are unreliable. **PADN-HF-PH (2026) then repeated the pattern** in group 2 pulmonary hypertension: a positive open-label trial without sham control (clinical worsening HR 0.49, P=0.006) in a condition with no alternative therapy, with a confirmatory sham-controlled trial now running (NCT07214376). The renal-denervation experience is the reason to withhold conclusions from PADN-HF-PH on its own. See [[concepts/Pulmonary-Artery-Denervation]]. ([[sources/padn-hf-ph-nejm-2026]], rating: high)
-
-## Connections
-- Related to [[entities/Hypertension]] (primary disease entity; RDN as adjunctive treatment)
-- Related to [[concepts/ASCVD-Risk-Assessment]] (resistant hypertension as high CVD risk state)
-- Related to [[concepts/Cuffless-BP-Monitoring]] (BP monitoring approach in RDN candidates)
-- Related to [[sources/HT-AHA-2025]] (2025 AHA hypertension guideline: RDN COR 2b)
-- Related to [[concepts/Pulmonary-Artery-Denervation]] — the same procedural-denervation concept applied to the pulmonary circulation; this page's sham-control history is the standard against which PADN-HF-PH must be read
-
-## Sources
+### Sources
 - [[sources/ht-esc-2024]]
 - [[sources/HT-AHA-2025]]
 - [[sources/rnd-aha-2024]]

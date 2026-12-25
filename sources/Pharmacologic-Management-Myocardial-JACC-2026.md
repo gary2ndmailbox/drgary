@@ -132,7 +132,7 @@ ACC scientific statement, acute myocardial infarction, acute coronary syndromes,
 - [[entities/Sacubitril-Valsartan]]: PARADISE-MI null result early post-MI
 - [[entities/Finerenone]]: benefit in HF with EF ≥40%, unstudied post-MI
 - [[entities/Semaglutide]]: oral (SOUL) and injectable (SELECT) cardiovascular outcomes
-- [[entities/Olezarsen]]: APOC3 inhibition in atherosclerosis (ESSENCE-TIMI 73b)
+- [[concepts/Hypertriglyceridemia-Management|Olezarsen]]: APOC3 inhibition in atherosclerosis (ESSENCE-TIMI 73b)
 - [[entities/Type-2-Diabetes]]: SGLT2i and GLP-1 RA indications post-MI
 - [[entities/Obesity]]: GLP-1 RA secondary prevention without diabetes
 - [[entities/Hypertension]]: high-risk feature for post-MI ACEi and very high-risk ASCVD

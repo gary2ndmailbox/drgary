@@ -35,7 +35,7 @@ Always exclude [[concepts/Constrictive-Pericarditis]] and identify specific unde
 
 | Phenotype / Mimic | Prevalence / Feature in HFpEF | Targeted Management Action | Dedicated Page |
 |---|---|---|---|
-| Hypertensive & obesity-metabolic | • Commonest substrates<br>• Overweight +38%, class 1 obesity +56% HFpEF risk | • SBP <130 mm Hg (ARNI/ARB + MRA)<br>• Incretin therapy if BMI ≥30 | [[entities/Hypertension]], [[entities/Obesity]], [[concepts/Visceral-Adiposity]] |
+| Hypertensive & obesity-metabolic | • Commonest substrates<br>• Overweight +38%, class 1 obesity +56% HFpEF risk | • SBP <130 mm Hg (ARNI/ARB + MRA)<br>• Incretin therapy if BMI ≥30 | [[entities/Hypertension]], [[entities/Obesity]], [[entities/Obesity|Visceral Adiposity]] |
 | [[entities/ATTR-Amyloidosis]] / AL | 5–13% of HFpEF (14% biopsy series) | • Mandatory 3-step screen<br>• TTR stabilizers/silencers or hematology care | [[concepts/Cardiac-Amyloidosis-Imaging]], [[entities/AL-Amyloidosis]] |
 | Fabry & Danon storage disease | • 40% of Fabry meet HF criteria (91% HFpEF)<br>• Diastolic dysfunction precedes LVH | • SGLT2i + enzyme/chaperone therapy<br>• **Never** use cardiac myosin inhibitors | [[concepts/Fabry-Cardiomyopathy]], [[concepts/Danon-Disease]] |
 | Sarcomeric HCM & valvular disease | • Preserved-EF HCM<br>• AS or MR elevating LAP | Dedicated SCD/LVOTO pathway or valve intervention | [[entities/HCM]], [[concepts/Aortic-Stenosis]], [[concepts/Mitral-Regurgitation]] |
@@ -73,7 +73,7 @@ Guidelines prioritize SGLT2 inhibitors and MRAs because both reduce worsening HF
 1. **Decongest to euvolemia:** Individualized loop diuretics (I/A); avoid chronic outpatient thiazides due to occult electrolyte disturbance (reserve short-term add-on IIa for resistant edema; [[concepts/Diuretic-Resistance]]).
 2. **Initiate an SGLT2 inhibitor (I/A):** Fixed oral dose across all LVEF ≥50% (pooled CV death HR 0.88, P=0.052, reflecting half the CV death rate of [[entities/HFrEF]]: 3.8 vs 7.9/100 py; [[sources/HF-update-ESC-2023|ESC 2023 HF Update]]).
 3. **Add an MRA (I/A):** ESC 2026 grades steroidal and nonsteroidal MRAs jointly based on pooled TOPCAT + FINEARTS-HF; ACC 2026 ECDP names [[entities/Finerenone]] preferred (hyperkalemia 3.0% vs 1.4%; additive benefit atop SGLT2i) with spironolactone as cost/access alternative (18.7% hyperkalemia in TOPCAT) and eplerenone for gynecomastia.
-4. **Target obesity-HFpEF (BMI ≥30 kg/m²):** Add [[entities/Semaglutide]] or [[entities/Tirzepatide]] (ESC IIa/B1; ACC recommended; [[concepts/NuSH-Therapies]]; [[concepts/GLP-1-Receptor-Agonists]]), yielding KCCQ gains 4–15× larger than other HFpEF drugs plus 43.5% CRP reduction and hard HF-event reduction in SUMMIT. Pair with resistance exercise and nutritional protein to preserve lean mass.
+4. **Target obesity-HFpEF (BMI ≥30 kg/m²):** Add [[entities/Semaglutide]] or [[entities/Tirzepatide]] (ESC IIa/B1; ACC recommended; [[concepts/GLP-1-Receptor-Agonists|NuSH Therapies]]; [[concepts/GLP-1-Receptor-Agonists]]), yielding KCCQ gains 4–15× larger than other HFpEF drugs plus 43.5% CRP reduction and hard HF-event reduction in SUMMIT. Pair with resistance exercise and nutritional protein to preserve lean mass.
 5. **Control hypertension (<130 mm Hg) and conditional ARNI:** Prefer RAAS inhibition (ARNI > ARB > ACEi; [[sources/HT-AHA-2025|AHA/ACC 2025 HTN]], rating: very high). Reserve [[entities/Sacubitril-Valsartan]] (ESC IIb/C; AHA 2b) for women or LVEF ≤57% needing additional BP control.
 
 ### Beta-Blockers, Iron Deficiency, and Interventional Signals
@@ -88,7 +88,7 @@ Limiting beta-blockers and withholding unproven agents protects chronotropic res
 
 - **Hong Kong Hospital Authority handbook divergence:** [[sources/Handbook-HA-2024|HA Handbook v9.1]] (rating: high) groups HFmrEF and HFpEF under diuretics plus SGLT2i with MRA and ARNI listed only as "to be considered" (AHA 2022 stance), retains a single NT-proBNP <125 pg/mL rule-out rather than age-adjusted cutoffs, and omits ESC 2026's "never previously <50%" exclusion.
 - **Exercise training and cardiac rehabilitation:** Structured aerobic and resistance training improves peak VO₂ and KCCQ in HFpEF independent of LVEF and is essential alongside incretin therapy to prevent sarcopenia ([[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]]; [[concepts/Cardiopulmonary-Exercise-Testing]]).
-- **Refuting the obesity paradox:** Intentional pharmacologic weight loss in [[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]] and [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]] produced large symptom and HF-event benefits, confirming that observational "obesity paradox" survival curves reflected unintentional cardiac cachexia rather than harm from weight loss ([[concepts/Obesity-Paradox]]).
+- **Refuting the obesity paradox:** Intentional pharmacologic weight loss in [[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]] and [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]] produced large symptom and HF-event benefits, confirming that observational "obesity paradox" survival curves reflected unintentional cardiac cachexia rather than harm from weight loss ([[entities/Obesity|Obesity Paradox]]).
 
 ## Knowledge Gaps
 
@@ -110,9 +110,9 @@ Limiting beta-blockers and withholding unproven agents protects chronotropic res
 | [[concepts/Decompensated-HF-Management]] | Acute decongestion (65.3% of CLOROTIC were elderly HFpEF), EMPULSE, STRONG-HF |
 | [[concepts/LV-Diastolic-Function]] · [[concepts/Atrial-Cardiomyopathy\|left atrial strain]] · [[concepts/Atrial-Cardiomyopathy]] | ASE 2025 diastolic algorithm, LARS ≤18%, and atrial failure markers |
 | [[concepts/Right-Heart-Catheterization]] · [[concepts/Pulmonary-Hypertension]] · [[concepts/Pulmonary-Artery-Denervation]] | Exercise/fluid provocation for latent HFpEF and Group 2 PH management |
-| [[entities/Finerenone]] · [[entities/Sacubitril-Valsartan]] · [[entities/Semaglutide]] · [[entities/Tirzepatide]] · [[concepts/NuSH-Therapies]] | HFpEF drug pharmacology, dosing, and outcome trial details |
+| [[entities/Finerenone]] · [[entities/Sacubitril-Valsartan]] · [[entities/Semaglutide]] · [[entities/Tirzepatide]] · [[concepts/GLP-1-Receptor-Agonists|NuSH Therapies]] | HFpEF drug pharmacology, dosing, and outcome trial details |
 | [[entities/ATTR-Amyloidosis]] · [[concepts/Fabry-Cardiomyopathy]] · [[concepts/Constrictive-Pericarditis]] · [[concepts/Immune-Mediated-Myocardial-Inflammation]] | HFpEF mimics and infiltrative/inflammatory etiologies |
-| [[entities/Obesity]] · [[concepts/Obesity-Paradox]] · [[entities/COPD]] · [[concepts/Cardiorenal-Syndrome]] · [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]] | Core comorbidities and non-pharmacological care |
+| [[entities/Obesity]] · [[entities/Obesity|Obesity Paradox]] · [[entities/COPD]] · [[concepts/Cardiorenal-Syndrome]] · [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]] | Core comorbidities and non-pharmacological care |
 
 ### Sources
 

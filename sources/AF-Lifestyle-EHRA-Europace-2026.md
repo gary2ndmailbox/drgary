@@ -144,7 +144,7 @@ The authors position LRFM as an integral disease-modifying component of the 2024
 - [[concepts/Beta-Blockers]]
 - [[concepts/OSA-Arrhythmogenic-Substrate]]
 - [[entities/Atrial-Fibrillation|epicardial adipose tissue arrhythmogenesis]]
-- [[concepts/Hypertension-Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - [[entities/HFrEF]]
 - [[entities/HFpEF]]
 - [[concepts/Heart-Healthy-Dietary-Patterns]]

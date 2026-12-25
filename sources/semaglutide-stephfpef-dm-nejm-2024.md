@@ -105,8 +105,8 @@ Semaglutide; GLP-1 receptor agonist; Heart failure with preserved ejection fract
 - [[entities/HFpEF]] — the target phenotype
 - [[entities/Obesity]] — the obesity-HFpEF phenotype and weight-loss mechanism
 - [[entities/Heart-Failure]] — HF events and NT-proBNP
-- [[concepts/Visceral-Adiposity]] — proposed mechanistic link
-- [[concepts/Obesity-Paradox]] — intentional versus unintentional weight loss
+- [[entities/Obesity|Visceral Adiposity]] — proposed mechanistic link
+- [[entities/Obesity|Obesity Paradox]] — intentional versus unintentional weight loss
 
 ## Key Entities Mentioned
 - Novo Nordisk — sponsor and manufacturer of semaglutide

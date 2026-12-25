@@ -196,9 +196,9 @@ HMOD indicates long-standing elevated BP and confers incremental CVD risk. Key a
 - **Sex and gender:** considered throughout (strength), but many trials still under-represented women and sex-specific thresholds for HMOD not uniformly validated
 
 ## Key Concepts Mentioned
-- [[concepts/Hypertension-HMOD]] — hypertension-mediated organ damage assessment framework
+- [[entities/Hypertension|Hypertension-Mediated Organ Damage]] — hypertension-mediated organ damage assessment framework
 - [[concepts/Renal-Denervation]] — upgraded from Class III (2018) to Class IIb (2024) for resistant HT
-- [[concepts/Blood-Pressure-Target-T2DM]] — new ESC target of 120–129 mmHg aligns with BPROAD evidence
+- [[entities/Hypertension|Blood Pressure Target in T2DM]] — new ESC target of 120–129 mmHg aligns with BPROAD evidence
 - [[concepts/Aldosterone-Synthase-Inhibitors]] — not yet incorporated but complement ESC primary aldosteronism focus
 - [[concepts/Hypertensive-Disorders-of-Pregnancy]] — ESC 2024 updates treatment threshold to ≥140/90 mmHg for all types
 - [[concepts/Cuffless-BP-Monitoring]] — not recommended for routine clinical use (consistent with AHA 2026)

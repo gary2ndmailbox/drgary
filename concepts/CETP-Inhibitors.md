@@ -2,77 +2,95 @@
 dg-publish: true
 title: "CETP Inhibitors"
 tags: [dyslipidemia, CETP-inhibitor, LDL-cholesterol, lipid-lowering-therapy, ASCVD]
-last_updated: 2026-05-20
+last_updated: 2026-12-25
+summary: "Mechanism, predecessor trial failures (torcetrapib, dalcetrapib, evacetrapib, anacetrapib), obicetrapib pharmacology and BROADWAY phase 3 results, and ongoing BROOKLYN cardiovascular outcomes positioning."
 ---
 
 # CETP Inhibitors
 
-## Definition
-Cholesteryl ester transfer protein (CETP) inhibitors block the plasma protein that mediates exchange of cholesteryl esters from HDL to VLDL/LDL particles. Inhibition raises HDL-C and — depending on the agent's selectivity — also lowers LDL-C and Lp(a) via redistribution of cholesteryl esters back to HDL. The drug class has had a turbulent development history, but obicetrapib (a next-generation hydrophilic, highly selective agent) is the most advanced surviving candidate after multiple predecessor failures.
+## Introduction
 
-## Key Concepts
+Cholesteryl ester transfer protein (CETP) inhibitors block cholesteryl ester exchange from HDL to ApoB-containing lipoproteins, raising HDL-C and, with selective agents, lowering LDL-C and Lp(a). After multiple predecessor failures, obicetrapib (a hydrophilic, highly selective oral agent) is the lead surviving candidate based on the BROADWAY phase 3 trial. No current guideline endorses CETP inhibitors pending definitive cardiovascular outcomes data from BROOKLYN.
 
-### Mechanism of Action
-- CETP shuttles cholesteryl esters from HDL to ApoB-containing lipoproteins (LDL, VLDL); inhibition reverses this flux, raising HDL-C and lowering LDL-C and non-HDL-C [[sources/obicetrapib-broadway-nejm-2025]] (high)
-- Genomic analyses confirm that naturally low CETP levels correlate with lower LDL-C and ApoB — not merely with higher HDL-C — supporting the LDL-lowering pathway as the cardiovascular benefit mechanism [[sources/obicetrapib-broadway-nejm-2025]] (high)
-- CETP inhibitors also lower Lp(a) — by redirecting apolipoprotein B–containing particles — in contrast to statins, which can modestly raise Lp(a) [[sources/obicetrapib-broadway-nejm-2025]] (high)
+## Guideline Recommendations Summary
+
+No major society guideline currently recommends CETP inhibitors for clinical use; clinical positioning draws on [[sources/obicetrapib-broadway-nejm-2025|BROADWAY (NEJM 2025)]].
+
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Current guideline recommendation status | • Not endorsed for routine ASCVD prevention pending cardiovascular outcomes proof<br>• Statins, ezetimibe, PCSK9 inhibitors, and bempedoic acid remain established options<br>• Pure HDL-C raising is not a recommended therapeutic target | • No formal ACC/AHA or ESC class of recommendation exists for obicetrapib or earlier CETP inhibitors<br>• Future guideline adoption hinges on MACE reduction beyond surrogate lipid endpoints | Strong |
+| Regulatory and investigational positioning | • Obicetrapib remains investigational following phase 3 lipid efficacy in BROADWAY<br>• Hydrophilic selectivity resolves the adipose accumulation issue that halted anacetrapib<br>• Ongoing BROOKLYN outcomes trial (NCT05202509) is required prior to clinical positioning | • [[sources/obicetrapib-broadway-nejm-2025\|BROADWAY]]: established add-on LDL-C and Lp(a) lowering on max tolerated therapy<br>• Only 4% of participants received PCSK9 inhibitors, limiting triple-therapy evidence | Moderate |
+| Mechanistic interpretation of CV benefit | • Human genomics and REVEAL link cardiovascular benefit to LDL-C and ApoB reduction<br>• Off-target toxicity (not CETP blockade) drove torcetrapib mortality harm<br>• Simultaneous Lp(a) lowering distinguishes obicetrapib from statins and ezetimibe | • Prior futile trials (dalcetrapib, evacetrapib) differed by weak LDL-C reduction or short follow-up<br>• Clinical value of obicetrapib's Lp(a) reduction and +136% HDL-C rise remains unproven | Moderate |
+
+## Detailed Discussion
+
+### Mechanism of Action and Genetic Validation
+
+**Clinical rationale:** Selective CETP inhibition lowers atherogenic ApoB-containing lipoproteins rather than relying solely on HDL-C elevation, aligning with Mendelian randomization evidence.
+
+- **Lipoprotein flux:** CETP transfers cholesteryl esters from HDL to VLDL and LDL particles. Blocking CETP reverses this exchange, raising HDL-C while lowering LDL-C and non-HDL-C ([[sources/obicetrapib-broadway-nejm-2025]]).
+- **Genetic support:** Naturally low CETP activity correlates with lower LDL-C and ApoB, not just higher HDL-C, implicating the LDL-C-lowering axis as the primary mechanism of cardiovascular protection.
+- **Lp(a) reduction:** By redirecting ApoB-containing particles, CETP inhibitors also reduce Lp(a), contrasting with statins, which can modestly raise Lp(a) ([[sources/obicetrapib-broadway-nejm-2025]]).
 
 ### Class History and Predecessor Failures
-- **Torcetrapib (Pfizer):** First-in-class CETP inhibitor; Phase 3 ILLUMINATE trial terminated early due to 60% increase in CV mortality. Off-target aldosterone stimulation, blood pressure elevation, and electrolyte abnormalities drove harm — unrelated to CETP mechanism itself [[sources/obicetrapib-broadway-nejm-2025]] (high)
-- **Dalcetrapib (Roche):** Modest CETP inhibitor with minimal LDL-C–lowering effect; dal-OUTCOMES trial (n>15,000) terminated for futility — 0% CV event reduction; pure HDL-C raising without LDL-C lowering was insufficient for CV benefit [[sources/obicetrapib-broadway-nejm-2025]] (high)
-- **Evacetrapib (Eli Lilly):** Potent CETP inhibitor but ACCELERATE trial (n=12,093; 26-month follow-up) terminated for futility; treatment duration may have been inadequate relative to the degree of LDL-C reduction achieved [[sources/obicetrapib-broadway-nejm-2025]] (high)
-- **Anacetrapib (Merck):** Most potent CETP inhibitor studied at scale; REVEAL trial (n=30,449; median 4.1 years): 9% reduction in major coronary events; benefit attributed to non-HDL-C/LDL-C lowering (not HDL-C raising); not developed further due to prolonged tissue accumulation in adipose tissue [[sources/obicetrapib-broadway-nejm-2025]] (high)
 
-### Obicetrapib — Pharmacology
-- Highly selective, hydrophilic CETP inhibitor with avid binding to the CETP tunnel due to its physicochemical properties [[sources/obicetrapib-broadway-nejm-2025]] (high)
-- **Hydrophilicity is key:** Unlike anacetrapib (lipophilic), obicetrapib does NOT accumulate in adipose tissue — removing the long tissue half-life concern [[sources/obicetrapib-broadway-nejm-2025]] (high)
-- Oral administration; 10 mg once daily; suitable for combination with statins, ezetimibe, PCSK9 inhibitors
+**Clinical rationale:** Understanding why four earlier CETP inhibitors failed separates off-target drug toxicity and inadequate trial design from the underlying target biology.
 
-### BROADWAY Trial — Key Results
-**Design:** Multinational phase 3 RCT (n=2,530; 188 sites; China/Europe/Japan/US); HeFH or established ASCVD on maximum tolerated lipid-lowering therapy; obicetrapib 10 mg OD vs placebo for 365 days; 2:1 randomisation; primary endpoint: percent LDL-C change at day 84 [[sources/obicetrapib-broadway-nejm-2025]] (high)
+| Agent | Sponsor | Key Trial | Outcome | Primary Reason for Halt |
+| --- | --- | --- | --- | --- |
+| Torcetrapib | Pfizer | ILLUMINATE (Phase 3) | Early stop; +60% CV mortality | Off-target aldosterone stimulation, blood pressure rise, electrolyte shifts |
+| Dalcetrapib | Roche | dal-OUTCOMES (n>15,000) | Futility; 0% CV event reduction | Minimal LDL-C lowering; pure HDL-C raising insufficient |
+| Evacetrapib | Eli Lilly | ACCELERATE (n=12,093; 26 mo) | Futility | Follow-up duration may have been too short for LDL-C delta |
+| Anacetrapib | Merck | REVEAL (n=30,449; median 4.1 y) | 9% major coronary event reduction | Benefit linked to non-HDL-C/LDL-C; halted for adipose tissue accumulation |
 
-**Lipid Effects at Day 84:**
-| Parameter | Between-group difference |
-|---|---|
-| LDL-C (primary) | **−32.6 pp (P<0.001)** |
-| ApoB | −18.9 pp |
-| Non-HDL-C | −29.4 pp |
-| Lp(a) | −33.5 pp |
-| Triglycerides | −7.8 pp |
+### Obicetrapib Pharmacology and BROADWAY Phase 3 Trial
+
+**Clinical rationale:** Obicetrapib is a hydrophilic, highly selective oral CETP inhibitor (10 mg once daily) that binds avidly to the CETP tunnel while avoiding the lipophilic adipose tissue retention seen with anacetrapib, making it suitable for combination with statins, ezetimibe, and PCSK9 inhibitors ([[sources/obicetrapib-broadway-nejm-2025]]).
+
+- **BROADWAY design:** Multinational phase 3 RCT (n=2,530; 188 sites across China, Europe, Japan, and the US) enrolling patients with HeFH or established ASCVD on maximally tolerated lipid-lowering therapy. Participants were randomized 2:1 to obicetrapib 10 mg daily or placebo for 365 days; primary endpoint was percent LDL-C change at day 84 ([[sources/obicetrapib-broadway-nejm-2025]]).
+
+| Lipid Parameter (Day 84) | Between-Group Difference |
+| --- | --- |
+| LDL-C (primary endpoint) | -32.6 pp (P<0.001) |
+| ApoB | -18.9 pp |
+| Non-HDL-C | -29.4 pp |
+| Lp(a) | -33.5 pp |
+| Triglycerides | -7.8 pp |
 | HDL-C | +136.3 pp |
 | ApoA1 | +43.2 pp |
 
-- **Absolute LDL-C achieved:** 62.8 mg/dL (obicetrapib) vs 92.3 mg/dL (placebo) from mean baseline 98 mg/dL
-- **Target attainment at day 84:** <55 mg/dL in 51.0% vs 8.0%; <70 mg/dL in 68.4% vs 27.5%
-- LDL-C reduction diminished by Day 365 (−24.0 pp), partly attributable to 11.5% premature discontinuation [[sources/obicetrapib-broadway-nejm-2025]] (high)
+- **Achieved LDL-C and durability:** From a mean baseline of 98 mg/dL, day 84 LDL-C reached 62.8 mg/dL with obicetrapib vs 92.3 mg/dL with placebo. Target attainment at day 84 was 51.0% vs 8.0% for <55 mg/dL and 68.4% vs 27.5% for <70 mg/dL. By day 365, the between-group LDL-C difference attenuated to -24.0 pp, partly attributable to 11.5% premature discontinuation ([[sources/obicetrapib-broadway-nejm-2025]]).
+- **Safety and exploratory outcomes:** Overall adverse events were comparable to placebo (59.7% vs 60.8%). New-onset diabetes or worsening glycemia occurred in 35.1% vs 40.0%, numerically favoring obicetrapib. No aldosterone elevation or blood pressure increase occurred, contrasting with torcetrapib. Exploratory cardiovascular events (unpowered) showed HR 0.79 (95% CI 0.54-1.15) ([[sources/obicetrapib-broadway-nejm-2025]]).
 
-**Safety in BROADWAY:**
-- Adverse events comparable to placebo (59.7% vs 60.8%)
-- New-onset diabetes/worsening glycaemia: **35.1% vs 40.0%** (numerically favoured obicetrapib — contrast with torcetrapib off-target effects)
-- No aldosterone changes, no blood pressure increase
-- Exploratory CV events (not powered): HR 0.79 (95% CI 0.54–1.15) [[sources/obicetrapib-broadway-nejm-2025]] (high)
+### Emerging Place in Therapy
 
-### Cardiovascular Outcomes Trial
-- **BROOKLYN trial (NCT05202509):** Large, long-term outcomes trial of obicetrapib; results awaited; will determine if the lipid benefits translate to reduced MACE [[sources/obicetrapib-broadway-nejm-2025]] (high)
+**Clinical rationale:** If validated by hard outcomes, obicetrapib fills an oral potency niche between ezetimibe and injectable PCSK9 inhibitors while offering concurrent Lp(a) lowering.
 
-### Place in Therapy — Emerging Positioning
-- Obicetrapib's ~30% additional LDL-C reduction on top of maximum statin ± ezetimibe occupies a space between ezetimibe (~18% additional reduction) and PCSK9 inhibitors (~45–64%) as an oral option
-- Particularly relevant for patients who cannot or will not use injectable PCSK9 inhibitors (cost, access, needle aversion)
-- The simultaneous Lp(a) lowering (−33.5%) distinguishes obicetrapib from statins and ezetimibe, which do not lower (and may raise) Lp(a) [[sources/obicetrapib-broadway-nejm-2025]] (high)
-- BROADWAY enrolled only 4% on PCSK9 inhibitors; incremental benefit on top of triple lipid-lowering therapy not yet characterised
+- **Potency gap:** Roughly 30% additional LDL-C lowering on top of maximally tolerated statin with or without ezetimibe bridges ezetimibe (~18% incremental) and injectable PCSK9 inhibitors (45% to 64%).
+- **Patient preference:** Provides an oral alternative for patients unable or unwilling to use injectable PCSK9 inhibitors because of cost, access, or needle aversion.
+- **Distinct lipid profile:** Concurrent -33.5% Lp(a) lowering distinguishes obicetrapib from statins and ezetimibe, which do not reduce (and may modestly raise) Lp(a).
 
-## Contradictions / Open Questions
-- **No CV outcomes data yet:** BROADWAY is a lipid surrogate endpoint trial only; whether a 30% add-on LDL-C reduction translates to MACE reduction requires BROOKLYN results. Anacetrapib's REVEAL showed a 9% MACE reduction with a comparable degree of LDL-C lowering — obicetrapib should achieve at least similar benefit if the mechanism holds [[sources/obicetrapib-broadway-nejm-2025]] (high)
-- **LDL-C effect diminishes at 1 year:** The between-group difference declined from −36.6 pp (Day 30) to −24.0 pp (Day 365). This partially reflects discontinuations (11.5% dropout rate) but raises questions about whether LDL-C lowering is pharmacologically attenuated over time or whether compliance drives the difference — important for long-term outcomes projections
-- **High HDL-C elevation clinical relevance:** HDL-C rose by +136.3 pp. Prior CETP inhibitor experience shows HDL-C raising has not translated to CV benefit (dalcetrapib, ILLUMINATE); the clinical significance of obicetrapib's HDL-C elevation remains uncertain and is not expected to drive outcomes independent of LDL-C lowering
-- **Lp(a) lowering causality:** Obicetrapib lowers Lp(a) by ~33.5%, but patients were not selected for elevated Lp(a); the clinical significance of this Lp(a) reduction in patients with high baseline Lp(a) has not been characterised
-- **Comparison with injectable PCSK9 inhibitors:** PCSK9 mAbs achieve 45–64% LDL-C reduction vs 30% with obicetrapib monotherapy; however PCSK9 mAbs have only 15–30% Lp(a) lowering vs 33.5% with obicetrapib — the two agents have complementary lipid profiles; head-to-head data are absent
+## Other Subtopics & Evidences
 
-## Connections
-- Related to [[concepts/Dyslipidemia]] — obicetrapib as emerging oral nonstatin LDL-C–lowering agent
-- Related to [[concepts/Familial-Hypercholesterolemia]] — HeFH patients enrolled in BROADWAY; oral add-on option when injectable agents not feasible
-- Related to [[concepts/Lipoprotein-a]] — obicetrapib lowers Lp(a) by 33.5%; contrasts with statins (may raise Lp(a))
-- Related to [[concepts/ASCVD-Risk-Assessment]] — treatment gap between statin and PCSK9 inhibitor use in secondary prevention
+- **BROOKLYN cardiovascular outcomes trial (NCT05202509):** Large, long-term phase 3 outcomes study evaluating whether obicetrapib's lipid changes translate into fewer MACE events ([[sources/obicetrapib-broadway-nejm-2025]]).
+- **REVEAL benchmark:** Anacetrapib achieved a 9% reduction in major coronary events over 4.1 years at a comparable LDL-C reduction; if the mechanism generalizes without adipose accumulation, obicetrapib would be expected to match or exceed that signal.
 
-## Sources
-- [[sources/obicetrapib-broadway-nejm-2025]]
+## Knowledge Gaps
+
+- **No CV outcomes data yet:** BROADWAY is strictly a lipid surrogate-endpoint trial; definitive positioning requires BROOKLYN results ([[sources/obicetrapib-broadway-nejm-2025]]).
+- **Attenuated 1-year LDL-C effect:** Between-group LDL-C lowering declined from -36.6 pp at day 30 to -24.0 pp at day 365; whether pharmacological attenuation or the 11.5% discontinuation rate explains this drop is important for long-term event projections.
+- **Clinical relevance of +136.3 pp HDL-C rise:** Given neutral HDL-C-raising outcomes in dalcetrapib and harm in torcetrapib, marked HDL-C elevation is not expected to drive independent cardiovascular benefit.
+- **Lp(a) reduction in unselected cohorts:** BROADWAY did not enrich for elevated baseline Lp(a), so clinical benefit of the 33.5% Lp(a) reduction in high-Lp(a) patients remains uncharacterized.
+- **Missing head-to-head and triple-therapy comparisons:** No trial compares oral obicetrapib (~30% LDL-C, 33.5% Lp(a) reduction) directly against PCSK9 mAbs (45-64% LDL-C, 15-30% Lp(a) reduction), and only 4% of BROADWAY patients used background PCSK9 inhibitors.
+
+## Related Topics & Sources
+
+### Related Pages
+- [[concepts/Dyslipidemia]] - Broader dyslipidemia goals and emerging classes
+- [[concepts/Dyslipidemia-Management]] - Stepwise statin and nonstatin escalation ladder
+- [[concepts/Familial-Hypercholesterolemia]] - HeFH population represented in BROADWAY
+- [[concepts/Lipoprotein-a]] - Dual Lp(a)-lowering profile vs statins
+- [[concepts/ASCVD-Risk-Assessment]] - Secondary-prevention treatment gap
+
+### Key Sources
+- [[sources/obicetrapib-broadway-nejm-2025|BROADWAY Trial: Obicetrapib (NEJM 2025)]]

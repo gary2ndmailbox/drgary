@@ -114,8 +114,8 @@ AHA Scientific Statements, atrial fibrillation, cardiovascular diseases, coronar
 - Medical weight loss interventions used in trials achieved only modest weight loss (5–10 kg), insufficient to separate from the surgery data.
 
 ## Key Concepts Mentioned
-- [[concepts/Visceral-Adiposity]] — central CVD risk marker beyond BMI; VAT, epicardial and pericardial fat
-- [[concepts/Obesity-Paradox]] — improved short-term CVD outcomes in overweight/mild obesity
+- [[entities/Obesity|Visceral Adiposity]] — central CVD risk marker beyond BMI; VAT, epicardial and pericardial fat
+- [[entities/Obesity|Obesity Paradox]] — improved short-term CVD outcomes in overweight/mild obesity
 - [[entities/HFpEF]] — obesity as dominant HFpEF risk factor; distinct obesity-HFpEF phenotype
 - [[concepts/Sudden-Cardiac-Death]] — obesity as most common nonischaemic SCD cause
 - [[concepts/LVOTO]] — LV diastolic dysfunction in obesity

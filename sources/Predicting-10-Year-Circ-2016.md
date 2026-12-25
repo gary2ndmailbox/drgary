@@ -126,7 +126,7 @@ Clinically meaningful risk categories evaluated in validation calibration charts
 
 - [[concepts/ASCVD-Risk-Assessment]]
 - [[concepts/Dyslipidemia-Management]]
-- [[concepts/Hypertension-Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - Central obesity and waist circumference
 - Geographic and urban-rural cardiovascular risk stratification
 - Integrated discrimination improvement (IDI)

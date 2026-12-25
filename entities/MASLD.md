@@ -2,104 +2,98 @@
 dg-publish: true
 title: "MASLD (Metabolic Dysfunction–Associated Steatotic Liver Disease)"
 tags: [MASLD, metabolic-syndrome, cardiovascular-risk, liver-disease, GLP-1-agonists]
-last_updated: 2026-05-18
+last_updated: 2026-12-25
 aliases: ["NAFLD", "Fatty Liver Disease"]
+summary: "MASLD (formerly NAFLD) affects up to 38% of adults worldwide and 65% of patients with type 2 diabetes; cardiovascular disease is the leading cause of death, motivating FIB-4 risk stratification, weight loss, GLP-1-based therapy, and resmetirom in F2-F3 MASH."
 ---
 
 # MASLD (Metabolic Dysfunction–Associated Steatotic Liver Disease)
 
-## Details
-MASLD (formerly NAFLD) is the most common chronic liver disease, affecting up to 38% of adults worldwide. It is defined by hepatic steatosis plus at least one metabolic syndrome trait (overweight/obesity, abdominal obesity, hypertension, dysglycaemia, or atherogenic dyslipidaemia) in the absence of significant alcohol consumption and other secondary causes. MASH (formerly NASH) is the inflammatory form affecting ~30% of MASLD patients and is the primary driver of progressive fibrosis, cirrhosis, and hepatocellular carcinoma. For cardiologists, MASLD is critical: **cardiovascular disease is the leading cause of death**, and MASLD independently increases CV events, AF, and heart failure risk.
+## Introduction
 
-## Key Facts
+MASLD (formerly NAFLD) is the most common chronic liver disease, affecting up to 38% of adults worldwide and 65% with [[entities/Type-2-Diabetes|type 2 diabetes]]. Defined by hepatic steatosis plus at least one metabolic syndrome trait (overweight/obesity, abdominal obesity, hypertension, dysglycemia, or atherogenic dyslipidemia) without significant alcohol intake or secondary causes, roughly 30% progress to inflammatory MASH. Cardiovascular disease is the leading cause of death, making integrated fibrosis staging and cardiometabolic risk reduction essential.
 
-- **Prevalence:** Affects up to 38% of adults globally and 65% of patients with type 2 diabetes; ~30% progress to inflammatory MASH.
-- **Cardiovascular priority:** Cardiovascular disease is the leading cause of death in MASLD, with independently elevated risk of ASCVD, AF, and heart failure.
-- **Risk stratification:** Fibrosis stage (FIB-4 → elastography) drives both hepatic and cardiovascular prognosis; cardiometabolic therapies (GLP-1 RAs, SGLT2 inhibitors, statins) address shared risk.
+## Guideline Recommendations Summary
 
-## Epidemiology
-- Up to 38% of the adult population worldwide; 65% prevalence in type 2 diabetes (meta-analysis, ~1.8 million persons). ([[sources/masld-nejm-2025]], rating: high)
-- Global DALYs: 1.69 million (1990) → 3.67 million (2021) — ×2.2 increase over three decades; largest increases in China and India. ([[sources/masld-nejm-2025]], rating: high)
-- HCC incidence: 1.25/1000 person-years in MASLD; ~20/1000 in MASLD-related cirrhosis. ([[sources/masld-nejm-2025]], rating: high)
+The matrix below integrates MASLD screening and management recommendations from [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]] and contemporary clinical evidence synthesized in [[sources/masld-nejm-2025|NEJM 2025]].
 
-## Pathophysiology
-- Central driver: accumulation of intrahepatic lipid droplets — both inert lipids and toxic lipids that activate cellular stress pathways. ([[sources/masld-nejm-2025]], rating: high)
-- Three main hepatic fatty acid sources: (1) free fatty acid flux from insulin-resistant adipose tissue; (2) de novo hepatic lipogenesis; (3) dietary chylomicron lipid uptake. Impaired VLDL secretion and mitochondrial oxidation accelerate progression. ([[sources/masld-nejm-2025]], rating: high)
-- **Genetics (heritability ~50%):** PNPLA3 I148M polymorphism = most common variant; increases risk of hepatic fat accumulation, MASH, fibrosis, cirrhosis, and HCC. TM6SF2 variant increases liver-specific risk but paradoxically attenuates cardiovascular risk by retaining lipoproteins in liver — MASLD subtypes may have divergent hepatic vs. CV trajectories. ([[sources/masld-nejm-2025]], rating: high)
-- Key progression drivers: visceral adiposity, insulin resistance, type 2 diabetes (predominant), obesity, hypertension, hypothyroidism. Oestrogens are protective. Fructose, saturated/trans fats, and alcohol worsen disease; Mediterranean diet is protective. ([[sources/masld-nejm-2025]], rating: high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Fibrosis screening with FIB-4 | • Calculate the FIB-4 index routinely in at-risk adults with [[entities/Cardiovascular-Kidney-Metabolic-Syndrome\|CKM syndrome]] to stratify liver fibrosis risk<br>• Refer patients with clinically significant fibrosis (>=stage 2) to gastroenterology/hepatology ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]) | • [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]: Diabetes or >=2 cardiometabolic risk factors, calculate FIB-4 every 1 to 2 years (COR 1, B-NR)<br>• **Stage 1 prediabetes:** Reasonable to calculate FIB-4 every 2 to 3 years (COR 2a, C-LD)<br>• [[sources/masld-nejm-2025\|NEJM 2025]]: Indeterminate FIB-4 (1.30 to 2.67) triggers ELF, VCTE (FibroScan), MRE, or biopsy | Strong |
+| Lifestyle and weight-loss therapy | Implement physical activity and dietary weight-loss therapy, adding obesity pharmacotherapy and/or metabolic and bariatric surgery (MBS) as needed to curb progression and improve CKM risk ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]). | • [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]: COR 1, B-R; notes >=10% weight loss drives remission and MBS induces remission even in advanced stages<br>• [[sources/masld-nejm-2025\|NEJM 2025]]: Tiered weight-loss goals of >=5% (steatosis), 7% to 10% (inflammation), and >=10% (fibrosis reduction) | Strong |
+| GLP-1-based therapy | Use GLP-1-based therapy with proven benefit in CKM syndrome with MASLD plus T2D or MASH with clinically significant fibrosis to promote histologic improvement ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]). | • [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]: COR 1, B-R, specifically citing [[entities/Semaglutide\|semaglutide]] for MASH stage 2-3 fibrosis<br>• [[sources/masld-nejm-2025\|NEJM 2025]]: Supported by ESSENCE phase 3 (semaglutide) and SYNERGY-NASH phase 2b ([[entities/Tirzepatide\|tirzepatide]]); semaglutide failed to reduce fibrosis in compensated cirrhosis | Strong (F2-F3) |
+| Liver-directed therapy and statins | • Resmetirom (THR-beta agonist) is approved for noncirrhotic MASH with stage 2-3 fibrosis<br>• Continue statins safely to reduce cardiovascular risk ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]; [[sources/masld-nejm-2025\|NEJM 2025]]) | • [[sources/masld-nejm-2025\|NEJM 2025]]: Resmetirom holds conditional FDA approval (March 2024) on 52-week histologic surrogates from MAESTRO-NASH; hard liver outcomes pending<br>• [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]]: Explicitly notes statins are safe and effective in MASLD | Conditional (Resmetirom) / Strong (Statins) |
 
-## Natural History and Fibrosis Staging
-- Spectrum: isolated steatosis → MASH (lipotoxic hepatocellular damage + lobular inflammation, ~30%) → progressive fibrosis → cirrhosis → HCC.
-- Fibrosis staging: F0 (none), F1 (perisinusoidal/portal), F2 (perisinusoidal + portal/periportal), F3 (septal/bridging), F4 (cirrhosis). ([[sources/masld-nejm-2025]], rating: high)
-- Clinically significant fibrosis ≥F2 = strong predictor of all-cause death and liver-related complications. Time to cirrhosis: ~30–35 years from F0/F1; ~19–20 years from F2; 5–6 years from F3. ([[sources/masld-nejm-2025]], rating: high)
-- **At-risk MASH** = MASH + ≥F2 fibrosis = key indication for liver-directed pharmacotherapy (regulatory endpoint for conditional drug approval). ([[sources/masld-nejm-2025]], rating: high)
+## Detailed Discussion
 
-## Cardiovascular and Extrahepatic Risks
-- **CVD is the leading cause of death** in MASLD, exceeding liver-related mortality in most cohorts. ([[sources/masld-nejm-2025]], rating: high)
-- MASLD increases fatal/nonfatal CV events ×1.5 independent of traditional risk factors; ×2.5 with higher fibrosis stages. ([[sources/masld-nejm-2025]], rating: high)
-- **Atrial fibrillation:** MASLD associated with ×1.2–1.5 increased long-term AF risk (meta-analysis, Liver Int 2025). ([[sources/masld-nejm-2025]], rating: high)
-- **New-onset heart failure:** MASLD associated with ×1.2–1.5 increased risk (meta-analysis, ~11 million individuals). ([[sources/masld-nejm-2025]], rating: high)
-- **New-onset type 2 diabetes:** ×2.2 risk increase; ×3.4 with advanced liver disease. ([[sources/masld-nejm-2025]], rating: high)
-- **CKD** and **extrahepatic cancers** (especially colorectal, other GI, breast): ×1.2–1.5 each. ([[sources/masld-nejm-2025]], rating: high)
-- Note: TM6SF2 genetic variant dissociates hepatic from CV risk — patients with this variant have higher liver risk but lower cardiovascular risk, suggesting MASLD is not a uniform CV risk entity. ([[sources/masld-nejm-2025]], rating: high)
+### Epidemiology, Pathophysiology, and Natural History
 
-## Risk Stratification
-- **FIB-4 index** (age × AST / [platelet × √ALT]) — first-line noninvasive fibrosis biomarker:
-  - <1.30 = low risk → manage in primary care, reassess over time
-  - 1.30–2.67 = indeterminate → Enhanced Liver Fibrosis (ELF) test, vibration-controlled transient elastography, or liver histology
-  - >2.67 = high risk → hepatologist referral
-- Additional testing for indeterminate FIB-4: ELF test, FibroScan (vibration-controlled transient elastography), magnetic resonance elastography, liver biopsy. ([[sources/masld-nejm-2025]], rating: high)
+- **Global burden:** MASLD affects up to 38% of adults globally and 65% of adults with [[entities/Type-2-Diabetes|type 2 diabetes]] (meta-analysis, ~1.8 million persons). Global DALYs rose 2.2-fold from 1.69 million (1990) to 3.67 million (2021), with the largest increases in China and India. Hepatocellular carcinoma (HCC) incidence is 1.25/1,000 person-years in MASLD overall and ~20/1,000 person-years in MASLD-related cirrhosis ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **Lipid accumulation and drivers:** Intrahepatic accumulation of inert and lipotoxic lipid droplets activates cellular stress pathways. Three sources supply hepatic fatty acids: free fatty acid flux from insulin-resistant adipose tissue, de novo hepatic lipogenesis, and dietary chylomicron uptake; impaired VLDL secretion and mitochondrial oxidation accelerate injury. Key progression drivers include visceral adiposity, insulin resistance, T2D (predominant), [[entities/Obesity|obesity]], hypertension, hypothyroidism, fructose, saturated/trans fats, and alcohol; estrogens and a Mediterranean diet are protective ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **Genetics (heritability ~50%):** The PNPLA3 I148M polymorphism is the most common variant and elevates risk for hepatic fat, MASH, fibrosis, cirrhosis, and HCC. Conversely, the TM6SF2 variant increases liver-specific risk while paradoxically attenuating cardiovascular risk by retaining lipoproteins inside the liver ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **Fibrosis staging and progression:** The disease spans isolated steatosis to MASH (~30%; lipotoxic injury and lobular inflammation), progressive fibrosis, cirrhosis, and HCC. Fibrosis stages progress from F0 (none), F1 (perisinusoidal/portal), F2 (perisinusoidal plus portal/periportal), F3 (septal/bridging), to F4 (cirrhosis). Clinically significant fibrosis (>=F2) strongly predicts all-cause death and liver events; median progression to cirrhosis takes ~30 to 35 years from F0/F1, ~19 to 20 years from F2, and 5 to 6 years from F3. **At-risk MASH** (MASH plus >=F2) is the regulatory indication for liver-directed pharmacotherapy ([[sources/masld-nejm-2025|NEJM 2025]]).
 
-## Management
+### Cardiovascular and Extrahepatic Risks
 
-### Lifestyle
-- Cornerstone of treatment. Weight loss targets: ≥5% for steatosis reduction; 7–10% for inflammation; ≥10% for fibrosis reduction. Long-term dietary adherence is the key challenge. ([[sources/masld-nejm-2025]], rating: high)
+- **CVD mortality:** Cardiovascular disease is the leading cause of death in MASLD, exceeding liver-related mortality in most cohorts. MASLD increases fatal/nonfatal CV events 1.5-fold independently of traditional risk factors, rising to 2.5-fold with advanced fibrosis ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **Arrhythmia and heart failure:** MASLD elevates long-term [[entities/Atrial-Fibrillation|atrial fibrillation]] risk 1.2- to 1.5-fold and new-onset heart failure (including [[entities/HFpEF|HFpEF]]) risk 1.2- to 1.5-fold (meta-analysis, ~11 million individuals) ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **Metabolic, renal, and oncologic risk:** New-onset T2D risk increases 2.2-fold (3.4-fold with advanced liver disease); [[concepts/Chronic-Kidney-Disease|CKD]] and extrahepatic cancers (especially colorectal, other gastrointestinal, and breast) increase 1.2- to 1.5-fold each. Because TM6SF2 dissociates liver from CV risk, MASLD does not represent a uniform cardiovascular risk entity ([[sources/masld-nejm-2025|NEJM 2025]]).
 
-### Resmetirom (First FDA-Approved Drug, March 2024)
-- Oral THR-β-selective agonist; liver-directed; approved for noncirrhotic MASH + moderate-to-advanced fibrosis (F2–F3).
-- **MAESTRO-NASH phase 3** (n=966; 52 weeks): MASH resolution 62.9% vs 34.3%; fibrosis reduction 36.8% vs 22.4%; neutral weight and insulin; reduces LDL-C, TG, Lp(a); free T4 reduced ~15–20% (TSH/T3 unaffected); nausea/diarrhea common.
-- No validated predictors of response. Long-term outcomes (cirrhosis, liver death) pending. Thyroid, gonadal, and bone surveillance warranted. ([[sources/masld-nejm-2025]], rating: high)
+### Risk Stratification and Screening Pathways
 
-### Incretin-Based Therapies
-- **Semaglutide 2.4mg/week (ESSENCE phase 3, part 1, n=800; F2–F3; 72 weeks):** Superior on both histologic co-primary endpoints; 32.7% vs 16.1% MASH resolution with fibrosis reduction. Fails to reduce fibrosis in MASH-related cirrhosis (phase 2b). Real-world: lower risk of cirrhosis, hepatic decompensation, HCC vs. other glucose-lowering drugs. ([[sources/masld-nejm-2025]], rating: high) — see [[entities/Semaglutide]]
-- **Tirzepatide (SYNERGY-NASH phase 2b, n=190; F2–F3; 52 weeks):** MASH resolution 56–62% vs 44%; fibrosis reduction 51–55% vs 30%; ~15% weight loss. ([[sources/masld-nejm-2025]], rating: high) — see [[entities/Tirzepatide]]
-- **Survodutide** (GLP-1/glucagon dual agonist, phase 2b): MASH improvement 47–62% vs 14%; fibrosis reduction 32%(6mg) vs 18%; 10–15% weight loss; notable: increased heart rate; 20% discontinuation rate due to AEs.
-- **Retatrutide** (GIP/GLP-1/glucagon triple agonist, phase 2a): ~80% liver fat reduction at highest doses; >85% hepatic steatosis resolution — most potent liver fat reduction reported to date.
-- No head-to-head comparisons between any incretin agents in MASLD yet. ([[sources/masld-nejm-2025]], rating: high)
+The **FIB-4 index** (age × AST / [platelet × √ALT]) serves as the first-line noninvasive fibrosis biomarker ([[sources/masld-nejm-2025|NEJM 2025]]). Under [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]], calculate FIB-4 every **1 to 2 years** in CKM syndrome with diabetes or >=2 cardiometabolic risk factors (COR 1, B-NR), and every **2 to 3 years** in CKM Stage 1 prediabetes (COR 2a, C-LD).
 
-### PPAR Agonists
-- **Pioglitazone** (PPAR-γ; meta-analysis, ~500 patients): reduces fibrosis and MASH regardless of T2DM; weight gain +2.7%.
-- **Lanifibranor** (pan-PPAR; NATIVE phase 2b, n=247; 24 weeks): MASH resolution and fibrosis vs placebo; weight gain ~2.5%; phase 3 (72 weeks, F2–F3) ongoing. ([[sources/masld-nejm-2025]], rating: high)
+- **FIB-4 <1.30 (low risk):** Manage in primary care and reassess periodically.
+- **FIB-4 1.30 to 2.67 (indeterminate):** Perform secondary testing with the Enhanced Liver Fibrosis (ELF) test, vibration-controlled transient elastography (VCTE / FibroScan), magnetic resonance elastography (MRE), or liver histology/biopsy.
+- **FIB-4 >2.67 (high risk):** Refer to hepatology/gastroenterology (also refer for confirmed >=stage 2 fibrosis).
 
-### FGF21 Analogues
-- Efruxifermin, pegbelfermin, pegozafermin — meta-analysis 5 phase 2 trials (~600 patients): MASH resolution and fibrosis improvement; neutral weight.
-- **SYMMETRY (efruxifermin in compensated cirrhosis, n=181; 96 weeks):** Cirrhosis reversal 29% vs 11% — first signal of cirrhosis reversal in MASH pharmacotherapy. Phase 3 ongoing. ([[sources/masld-nejm-2025]], rating: high)
+### Pharmacologic and Lifestyle Management
 
-### SGLT2 Inhibitors
-- Established CV and renal benefits; additional hepatoprotection.
-- **Dapagliflozin phase 2b** (n=154; 48 weeks): MASH resolution 23% vs 8%; fibrosis reduction 45% vs 20%.
-- SGLT2i associated with lower long-term liver event risk vs other glucose-lowering drugs (except GLP-1 RAs). ([[sources/masld-nejm-2025]], rating: high)
+Lifestyle modification remains foundational, targeting >=5% weight loss for steatosis reduction, 7% to 10% for inflammation, and >=10% for fibrosis reduction and remission, though long-term dietary adherence is challenging ([[sources/masld-nejm-2025|NEJM 2025]]; [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]). MBS induces remission even in advanced stages.
 
-### Future: Combination Therapy
-- Anticipated: semaglutide + resmetirom ± PPAR agonists/FGF21 analogues ± genetically targeted therapy.
-- Genotyping (PNPLA3, TM6SF2) may define subtypes with different treatment trajectories. ([[sources/masld-nejm-2025]], rating: high)
+| Agent / Class | Pivotal Trial / Evidence | Key Hepatic & Metabolic Effects | Clinical & Regulatory Role |
+| --- | --- | --- | --- |
+| **Resmetirom** (oral THR-beta-selective agonist) | **MAESTRO-NASH** phase 3 (n = 966; 52 wk; F2-F3) | MASH resolution 62.9% vs 34.3%; fibrosis reduction 36.8% vs 22.4%; reduces LDL-C, TG, Lp(a); weight/insulin neutral; free T4 down ~15% to 20% (TSH/T3 unaffected); GI adverse events | First FDA-approved drug (March 2024) for noncirrhotic MASH with F2-F3 fibrosis; thyroid, gonadal, and bone surveillance warranted ([[sources/masld-nejm-2025\|NEJM 2025]]) |
+| **[[entities/Semaglutide\|Semaglutide]] 2.4 mg/wk** ([[concepts/GLP-1-Receptor-Agonists\|GLP-1 RA]]) | **ESSENCE** phase 3 part 1 (n = 800; 72 wk; F2-F3) | Superior on co-primary histologic endpoints; 32.7% vs 16.1% MASH resolution with fibrosis reduction; real-world lower cirrhosis, decompensation, and HCC | Cited by [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|AHA/ACC/ADA/ASN 2026]] (COR 1, B-R) for MASH F2-F3; failed to reduce fibrosis in compensated cirrhosis (phase 2b, n = 71) |
+| **[[entities/Tirzepatide\|Tirzepatide]]** (dual GIP/GLP-1 RA) | **SYNERGY-NASH** phase 2b (n = 190; 52 wk; F2-F3) | MASH resolution 56% to 62% vs 44%; fibrosis reduction 51% to 55% vs 30%; ~15% weight loss | Strong phase 2b histologic efficacy; no head-to-head MASLD trials ([[sources/masld-nejm-2025\|NEJM 2025]]) |
+| **Survodutide** (GLP-1/glucagon dual agonist) | Phase 2b trial | MASH improvement 47% to 62% vs 14%; fibrosis reduction 32% (6 mg) vs 18%; 10% to 15% weight loss | Notable heart rate increase and 20% adverse-event discontinuation ([[sources/masld-nejm-2025\|NEJM 2025]]) |
+| **Retatrutide** (GIP/GLP-1/glucagon triple agonist) | Phase 2a trial | ~80% liver fat reduction at highest doses; >85% hepatic steatosis resolution | Investigational; most potent liver fat reduction reported to date ([[sources/masld-nejm-2025\|NEJM 2025]]) |
+| **PPAR agonists** (pioglitazone; lanifibranor) | Meta-analysis (~500 pts); **NATIVE** phase 2b (n = 247; 24 wk) | Pioglitazone (PPAR-gamma) lowers fibrosis/MASH regardless of T2D (+2.7% weight); lanifibranor (pan-PPAR) improves MASH/fibrosis (+2.5% weight) | Lanifibranor phase 3 (72 wk, F2-F3) ongoing ([[sources/masld-nejm-2025\|NEJM 2025]]) |
+| **FGF21 analogs** (efruxifermin, pegbelfermin, pegozafermin) | Meta-analysis (5 phase 2 trials, ~600 pts); **SYMMETRY** (n = 181; 96 wk) | Meta-analysis shows MASH resolution/fibrosis gain, weight neutral; SYMMETRY (compensated cirrhosis) showed cirrhosis reversal 29% vs 11% | First pharmacologic signal of cirrhosis reversal; phase 3 ongoing ([[sources/masld-nejm-2025\|NEJM 2025]]) |
+| **SGLT2 inhibitors** (dapagliflozin) | Dapagliflozin phase 2b (n = 154; 48 wk) | MASH resolution 23% vs 8%; fibrosis reduction 45% vs 20%; lower long-term liver event risk vs non-GLP-1 glucose-lowering drugs | Established CV and kidney protection with added hepatoprotection ([[sources/masld-nejm-2025\|NEJM 2025]]) |
 
-## Contradictions / Open Questions
-- **Surrogate endpoint approval — hard outcome data pending:** Resmetirom received conditional FDA approval based on 52-week histologic surrogate endpoints (MASH resolution, fibrosis reduction). Whether this translates to reduced cirrhosis, liver failure, or liver death is unproven; MAESTRO-NASH-OUTCOMES trial ongoing. ([[sources/masld-nejm-2025]], rating: high)
-- **Semaglutide fails to reduce fibrosis in cirrhosis:** Despite strong effects on MASH resolution in non-cirrhotic disease, semaglutide did not reduce liver fibrosis or resolve MASH in compensated cirrhosis (phase 2b, n=71; 48 weeks). The mechanism underlying this discordance — and whether longer treatment or combination with resmetirom would overcome it — is unknown. ([[sources/masld-nejm-2025]], rating: high)
-- **No pharmacotherapy for cirrhotic MASLD:** At-risk MASH (F2–F3) is the only regulatory-approved treatment target. Advanced cirrhosis (F4) has no approved liver-directed pharmacotherapy; efruxifermin (SYMMETRY) shows promise but requires phase 3 confirmation. ([[sources/masld-nejm-2025]], rating: high)
-- **TM6SF2 variant — liver vs. CV risk dissociation:** TM6SF2 variant increases hepatic fat retention and MASLD severity but reduces atherogenic dyslipidaemia and CV event risk. MASLD is therefore not a uniform CV risk condition — polygenic risk scores and genotyping are needed to stratify hepatic vs. CV risk in individual patients. ([[sources/masld-nejm-2025]], rating: high)
-- **No head-to-head comparisons:** Semaglutide, tirzepatide, retatrutide, resmetirom, lanifibranor, FGF21 analogues, and SGLT2 inhibitors have all been tested against placebo only. Optimal agent, sequencing, and combination remain entirely undefined. ([[sources/masld-nejm-2025]], rating: high)
-- **No validated stoppage rules for resmetirom:** Phase 3 study of 52-week resmetirom followed by noninvasive biomarker reassessment is ongoing; criteria for identifying non-responders who should discontinue are not yet validated. ([[sources/masld-nejm-2025]], rating: high)
-- **Survodutide heart rate increase:** Survodutide (GLP-1/glucagon dual agonist) increased heart rate and had a 20% discontinuation rate due to AEs — higher than any other MASLD agent. The cardiovascular safety of glucagon receptor agonism requires dedicated monitoring. ([[sources/masld-nejm-2025]], rating: high)
+## Other Subtopics & Evidences
 
-## Connections
-- Related to [[entities/Atrial-Fibrillation]] — MASLD increases AF risk ×1.2–1.5; shared metabolic substrate (visceral adiposity, insulin resistance, inflammation)
-- Related to [[entities/HFpEF]] — MASLD increases HF risk ×1.2–1.5; GLP-1 RA and SGLT2i benefit both conditions
-- Related to [[entities/Semaglutide]] — ESSENCE phase 3 MASH data; GLP-1 class hepatoprotection
-- Related to [[entities/Tirzepatide]] — SYNERGY-NASH phase 2b MASH data
-- Related to [[entities/Obesity]] — overlapping risk factor; shared therapeutic pathways
-- Related to [[concepts/Obesity-Paradox]] — MASLD and intentional weight loss with incretin therapy
+### Combination Therapy, Precision Subtyping, and Cardiometabolic Co-Management
 
-## Sources
-- [[sources/masld-nejm-2025]]
+- **Anticipated combination regimens:** Future care will likely combine metabolic and liver-directed mechanisms, such as semaglutide plus resmetirom with or without PPAR agonists, FGF21 analogs, or genetically targeted therapies ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **Genotype-guided stratification:** Genotyping PNPLA3 and TM6SF2 may distinguish MASLD subtypes with divergent hepatic progression and cardiovascular event trajectories, enabling personalized therapy selection ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **Statin safety and cardiovascular priority:** Statins are safe and effective in MASLD and remain essential alongside BP and glycemic control to reduce elevated ASCVD mortality ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]).
+
+## Knowledge Gaps
+
+- **Surrogate-endpoint approval pending hard outcomes:** Resmetirom received conditional FDA approval on 52-week histologic surrogates; confirmation of reduced cirrhosis, liver failure, or mortality awaits MAESTRO-NASH-OUTCOMES ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **Lack of approved therapy for cirrhotic MASLD (F4):** Semaglutide failed to reduce fibrosis or resolve MASH in compensated cirrhosis (phase 2b, n = 71; 48 wk), leaving F4 disease without approved liver-directed pharmacotherapy pending phase 3 efruxifermin confirmation ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **No head-to-head trials or sequencing data:** Semaglutide, tirzepatide, retatrutide, resmetirom, lanifibranor, FGF21 analogs, and SGLT2 inhibitors have only been tested against placebo; optimal agent choice, sequencing, and combination remain undefined ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **Unvalidated resmetirom stoppage rules:** Criteria to identify nonresponders who should discontinue therapy after 52 weeks of noninvasive reassessment are not yet validated ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **Glucagon agonism CV safety:** Survodutide increased heart rate and carried a 20% adverse-event discontinuation rate, warranting dedicated CV safety monitoring for glucagon receptor agonism ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **TM6SF2 hepatic vs CV risk dissociation:** Polygenic risk scores and genotyping are needed to clarify heterogeneous CV risk across MASLD subtypes ([[sources/masld-nejm-2025|NEJM 2025]]).
+- **Systematic FIB-4 screening outcomes:** Prospective evidence is still needed to verify whether routine FIB-4 screening improves recognition, early therapy, and hard clinical outcomes in CKM populations ([[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Cardiovascular-Kidney-Metabolic (CKM) Syndrome]]
+- [[entities/Obesity|Obesity]]
+- [[entities/Type-2-Diabetes|Type 2 Diabetes]]
+- [[concepts/GLP-1-Receptor-Agonists|GLP-1 Receptor Agonists]]
+- [[entities/Semaglutide|Semaglutide]]
+- [[entities/Tirzepatide|Tirzepatide]]
+- [[entities/Atrial-Fibrillation|Atrial Fibrillation]]
+- [[entities/HFpEF|HFpEF]]
+- [[concepts/Chronic-Kidney-Disease|Chronic Kidney Disease]]
+- [[concepts/Dyslipidemia|Dyslipidemia]]
+
+### Sources
+- [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|AHA/ACC/ADA/ASN 2026 CKM Guideline]]
+- [[sources/masld-nejm-2025|MASLD Review (NEJM 2025)]]

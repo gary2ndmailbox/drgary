@@ -112,7 +112,7 @@ FREEDOM confirmed the earlier retrospective diabetic subgroup signal from BARI (
 - [[concepts/Chronic-Kidney-Disease]]
 - [[concepts/DAPT-Strategies]]
 - [[concepts/Dyslipidemia-Management]]
-- [[concepts/Hypertension-Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - [[concepts/Beta-Blockers]]
 - [[concepts/Coronary-Physiology-Guidance]]
 

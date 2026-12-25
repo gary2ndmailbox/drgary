@@ -94,7 +94,7 @@ Genetics, Cholesterol, Triglycerides, Coronary artery disease, Monoclonal antibo
 - [[concepts/Hypertriglyceridemia-Management]] — ANGPTL3 as pan-lipid target including TG
 
 ## Key Entities Mentioned
-- [[entities/Evinacumab]] — anti-ANGPTL3 mAb; FDA/EMA approved HoFH
+- [[concepts/ANGPTL3-Inhibition|Evinacumab]] — anti-ANGPTL3 mAb; FDA/EMA approved HoFH
 - [[concepts/ANGPTL3-Inhibition]] — vupanorsen (GalNAc-ASO ANGPTL3 inhibitor; discontinued TRANSLATE-TIMI 70)
 
 ## Wiki Pages Updated

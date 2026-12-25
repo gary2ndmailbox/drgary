@@ -2,74 +2,89 @@
 dg-publish: true
 title: "Hypertensive Crisis"
 tags: [hypertensive-emergency, hypertensive-urgency, hypertension, labetalol, nitroprusside, emergency]
-last_updated: 2026-10-25
+last_updated: 2026-12-25
 aliases: ["Hypertensive Emergency", "Hypertensive Urgency"]
-summary: "Hypertensive crisis is severe blood-pressure elevation divided by whether target-organ damage is occurring."
+summary: "Hypertensive crisis is severe blood pressure elevation (>180/120 mmHg) stratified by whether acute target-organ damage is present, determining intravenous titration targets versus oral therapy."
 ---
 
 # Hypertensive Crisis
 
-## Definition
+## Introduction
 
-Hypertensive crisis is severe blood-pressure elevation divided by whether target-organ damage is occurring. **Hypertensive emergency** is blood pressure above 180/120 mmHg with new or worsening target-organ damage; **hypertensive urgency** is severe elevation in a stable patient with no acute or impending organ damage. The number itself does not distinguish them — the organ does.
+Hypertensive crisis is severe blood pressure elevation (>180/120 mmHg) stratified by acute target-organ damage rather than the absolute reading. Hypertensive emergency involves new or worsening organ injury requiring monitored intravenous titration, whereas hypertensive urgency represents stable elevation managed with oral therapy. Acute lowering rates depend on whether compelling conditions such as aortic dissection, eclampsia, or pheochromocytoma crisis are present.
 
-## Key Concepts
+## Guideline Recommendations Summary
 
-### Emergency — the rate of reduction is the treatment
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Classification threshold | Define hypertensive crisis as BP >180/120 mmHg, split into emergency (new or worsening target-organ damage) versus urgency (no acute organ damage) | The absolute number alone does not separate emergency from urgency; organ injury determines the pathway | Handbook guidance; no formal COR/LOE ([[sources/Handbook-HA-2024\|Handbook HA 2024]]) |
+| Compelling conditions lowering rate | • Reduce systolic BP to <140 mmHg within the first hour for severe preeclampsia/eclampsia or pheochromocytoma crisis<br>• Reduce systolic BP to <120 mmHg within the first hour for aortic dissection | Standard 25% cap is overridden to protect against catastrophic dissection propagation, eclampsia, or catecholamine surge | Handbook guidance; no formal COR/LOE ([[sources/Handbook-HA-2024\|Handbook HA 2024]]) |
+| Standard emergency lowering rate | • Reduce systolic BP by no more than 25% in the first hour<br>• Target 160/100 mmHg over 2–6 hours<br>• Lower cautiously toward normal over 24–48 hours | Avoids cerebral, coronary, or renal hypoperfusion caused by acute rightward-shifted autoregulation | Handbook guidance; no formal COR/LOE ([[sources/Handbook-HA-2024\|Handbook HA 2024]]) |
+| Emergency monitoring setting | Admit to ICU or CCU with continuous BP monitoring and titratable intravenous agents | Continuous hemodynamic feedback is required to prevent over-rapid reduction | Handbook guidance; no formal COR/LOE ([[sources/Handbook-HA-2024\|Handbook HA 2024]]) |
+| Hypertensive urgency management | • Reinstitute or intensify oral antihypertensive therapy<br>• Evaluate for secondary causes such as renal artery stenosis | Avoid intravenous drugs because rapid lowering risks iatrogenic hypoperfusion and ischemia | Handbook guidance; no formal COR/LOE ([[sources/Handbook-HA-2024\|Handbook HA 2024]]) |
 
-- With a **compelling condition** — aortic dissection, severe pre-eclampsia or eclampsia, phaeochromocytoma crisis — reduce systolic pressure to **<140 mmHg within the first hour**, and to **<120 mmHg in aortic dissection**.
-- Without a compelling condition, **reduce systolic pressure by no more than 25% in the first hour**, then to 160/100 mmHg over the next 2–6 hours, then cautiously towards normal over 24–48 hours.
-- Admit to ICU or CCU with continuous blood-pressure monitoring.
-- ([[sources/Handbook-HA-2024]], rating: high)
+## Detailed Discussion
 
-### Intravenous agents for hypertensive emergency
+### Diagnostic Distinction and Autoregulatory Rationale
+
+The clinical divide between hypertensive emergency and urgency rests on acute or impending target-organ damage rather than the BP reading alone ([[sources/Handbook-HA-2024|Handbook HA 2024]]). Patients presenting with BP above 180/120 mmHg and evidence of acute organ injury (such as flash pulmonary edema, acute coronary syndrome, aortic dissection, eclampsia, or encephalopathy) require immediate hemodynamic stabilization. Conversely, stable patients without organ injury generally have nonadherence or medication withdrawal as the underlying trigger.
+
+### Rate of Blood Pressure Reduction
+
+In hypertensive emergencies, the rate of reduction is as critical as the target pressure itself. Without a compelling condition, systolic BP should fall by no more than 25% during the first hour, progress to 160/100 mmHg over 2–6 hours, and approach normal cautiously over 24–48 hours ([[sources/Handbook-HA-2024|Handbook HA 2024]]). That graduated schedule protects organs adapted to chronic high pressure, whereas aortic dissection (<120 mmHg), severe preeclampsia or eclampsia (<140 mmHg), and pheochromocytoma crisis (<140 mmHg) warrant faster first-hour lowering to interrupt acute vascular or obstetric injury.
+
+### Intravenous Agent Selection and Condition-Specific Principles
+
+Continuous ICU or CCU monitoring accompanies titratable intravenous therapy ([[sources/Handbook-HA-2024|Handbook HA 2024]]). Labetalol is the first-line agent for most emergencies but must be avoided in acute left ventricular failure. Sodium nitroprusside enables rapid titration but carries light sensitivity, a 48-hour duration cap, renal dose limits, and pregnancy restrictions. Hydralazine has an unpredictable, prolonged effect and is avoided in acute myocardial infarction (MI) and aortic dissection, while phentolamine targets catecholamine-driven crises.
+
+### Management of Hypertensive Urgency
+
+In stable patients without acute target-organ damage, management focuses on restarting or intensifying oral antihypertensive therapy rather than initiating parenteral agents ([[sources/Handbook-HA-2024|Handbook HA 2024]]). Intravenous lowering in this setting invites the same over-rapid drop that emergency protocols are designed to prevent. Clinical evaluation should also consider secondary etiologies, including renal artery stenosis.
+
+## Other Subtopics & Evidences
+
+### Intravenous Agents for Hypertensive Emergency
 
 | Agent | Dose | Notes |
-|---|---|---|
-| Labetalol | 20 mg IV, then 20–80 mg every 10 min to a maximum of 300 mg; then 0.5–2 mg/min (up to 10 mg/min) | First line for most emergencies; avoid in acute LV failure |
-| Sodium nitroprusside | 0.25–0.5 µg/kg/min, increasing by 0.5 µg/kg/min every 5 min to a maximum of 10 µg/kg/min | Limit to <3 µg/kg/min if eGFR <30; protect from light and discard after 12 h; avoid in pregnancy and beyond 48 h |
-| Hydralazine | 10–20 mg slow IV over 20 min, repeat 4–6-hourly | Unpredictable and prolonged effect; not first line; avoid in AMI and dissection |
+| --- | --- | --- |
+| Labetalol | 20 mg IV, then 20–80 mg every 10 min to max 300 mg; then 0.5–2 mg/min (up to 10 mg/min) | First line for most emergencies; avoid in acute LV failure |
+| Sodium nitroprusside | 0.25–0.5 µg/kg/min, increasing by 0.5 µg/kg/min every 5 min to max 10 µg/kg/min | Limit to <3 µg/kg/min if eGFR <30; protect from light and discard after 12 h; avoid in pregnancy and beyond 48 h |
+| Hydralazine | 10–20 mg slow IV over 20 min, repeat every 4–6 hours | Unpredictable and prolonged effect; not first line; avoid in acute MI and dissection |
 | Phentolamine | 5–10 mg IV, repeat every 10–20 min | Catecholamine crisis |
 
-(Table: [[sources/Handbook-HA-2024]])
+Source: [[sources/Handbook-HA-2024|Handbook HA 2024]].
 
-### Condition-specific choices
+### Condition-Specific Drug Selection
 
-| Condition | Prefer | Avoid |
-|---|---|---|
-| Acute pulmonary oedema | Nitroprusside or GTN plus a loop diuretic | Diazoxide, hydralazine; labetalol and β-blockers in LV dysfunction |
+| Condition | Preferred Agents | Agents to Avoid |
+| --- | --- | --- |
+| Acute pulmonary edema | Nitroprusside or nitroglycerin plus a loop diuretic | Diazoxide, hydralazine; labetalol and beta-blockers in LV dysfunction |
 | Angina or acute MI | Nitroglycerin, nitroprusside, labetalol, calcium channel blocker | Diazoxide, hydralazine |
-| Sympathomimetic excess, clonidine withdrawal, phaeochromocytoma | Phentolamine, labetalol, nitroprusside | β-blockers — unopposed α-vasoconstriction raises pressure further |
+| Sympathomimetic excess, clonidine withdrawal, pheochromocytoma | Phentolamine, labetalol, nitroprusside | Beta-blockers (unopposed alpha-vasoconstriction raises BP further) |
 | Aortic dissection | Nitroprusside plus labetalol or propranolol | Any vasodilator before rate control; hydralazine, diazoxide |
 | Pregnancy | IV hydralazine, nicardipine, labetalol | Nitroprusside (cyanide toxicity), ACE inhibitors |
 
-(Table: [[sources/Handbook-HA-2024]])
+Source: [[sources/Handbook-HA-2024|Handbook HA 2024]].
 
-### Urgency
+## Knowledge Gaps
 
-- No acute organ damage. Most such patients have withdrawn from or are non-compliant with antihypertensive therapy.
-- Treatment is reinstitution or intensification of **oral** therapy — not intravenous drugs, which risk precisely the over-rapid reduction the emergency protocol is built to avoid.
-- Look for secondary causes, such as renal artery stenosis.
+- **Arbitrary 180/120 mmHg cutoff:** The threshold is adopted by convention without measurement-derived justification, so a patient at 175/115 mmHg with hypertensive encephalopathy is an emergency by mechanism yet falls outside the numerical definition ([[sources/Handbook-HA-2024|Handbook HA 2024]]).
+- **Physiology rather than trial evidence for the 25% rule:** First-hour lowering caps rely on cerebral autoregulation physiology rather than randomized trial data, and no source in this wiki directly tests that threshold.
+- **Incomplete list of compelling conditions:** Acute ischemic stroke, intracerebral hemorrhage, and acute coronary syndrome are excluded from the handbook's compelling-condition list (stroke syndromes explicitly noted as not discussed), requiring cross-reference to disease-specific protocols.
+- **Internal tension regarding hydralazine:** Hydralazine is listed among emergency agents and preferred pregnancy options despite simultaneous cautions that its unpredictable and prolonged duration makes it unsuitable as first line, without specifying which clinical profiles warrant it.
+- **Context-dependent beta-blockade rules:** Labetalol is listed as first line for most emergencies, dissection, and sympathetic crisis, yet beta-blockers are contraindicated in sympathomimetic excess (unopposed alpha-vasoconstriction) and acute LV failure, making mechanism-based selection essential for safe prescribing.
+- **Limited cross-guideline reconciliation in the wiki:** [[entities/Hypertension|Hypertension]] synthesizes newer ESC and AHA material on chronic care without detailing crisis thresholds, leaving open whether recent guideline updates modified these acute targets.
 
-## Contradictions / Open Questions
+## Related Topics & Sources
 
-- **The 180/120 threshold is a convention, not a measurement-derived cut-off.** The handbook adopts it without discussion, and every recommendation downstream inherits the arbitrariness. A patient at 175/115 with hypertensive encephalopathy is an emergency by mechanism yet misses the definition. ([[sources/Handbook-HA-2024]], rating: high)
-- **The "25% in the first hour" rule is physiology, not trial evidence.** It rests on the argument that cerebral autoregulation has shifted rightwards in chronic hypertension, so a normal pressure reached quickly is a hypotensive pressure to that patient's brain. The handbook gives the rule without the reasoning and without a citation, and the wiki holds no source testing it.
-- **The compelling-condition list is shorter than the conditions that behave compellingly.** Dissection, eclampsia and phaeochromocytoma crisis are named. Acute ischaemic stroke, intracerebral haemorrhage and acute coronary syndrome are excluded — the handbook says the first two are "not discussed here" — leaving the reader to infer their targets from other sources the page does not link.
-- **Hydralazine is listed despite being described as unsuitable for first line.** It appears in the agent table for hypertensive emergency and again in the pregnancy row, while the note says its unpredictable and prolonged effect makes it a poor first choice. The page therefore recommends and discourages the same drug without saying which patient gets it.
-- **β-blockade is contraindicated and preferred for the same pressure depending on mechanism.** Labetalol is first-line for most emergencies and is the agent named for the sympathetic-crisis and dissection rows, yet β-blockers are prohibited in sympathomimetic crisis and in acute LV failure. The rule is not "avoid β-blockers" or "use them" but an unreconciled dependence on the mechanism, which the agent table alone does not make safe.
-- **The wiki's hypertension page covers none of this.** [[entities/Hypertension]] is built on newer ESC and AHA material and contains no crisis, emergency or urgency content at all, so there is nothing to check these targets against and nothing recording whether the newer guidelines moved them.
+### Related Topics
+- [[entities/Hypertension|Hypertension]] (chronic disease underlying crisis presentations)
+- [[concepts/Acute-Aortic-Syndrome|Acute Aortic Syndrome]] (compelling emergency overriding the 25% rule)
+- [[concepts/Decompensated-HF-Management|Decompensated HF Management]] (flash pulmonary edema as the most common cardiac presentation)
+- [[concepts/Hypertensive-Disorders-of-Pregnancy|Hypertensive Disorders of Pregnancy]] (eclampsia targets and obstetric agent restrictions)
+- [[concepts/Cardiogenic-Shock|Cardiogenic Shock]] (failure mode of over-treatment and rationale for controlled lowering)
+- [[entities/Acute-Coronary-Syndrome|Acute Coronary Syndrome]] (target-organ consequence where hydralazine and diazoxide are contraindicated)
+- [[entities/Atrial-Fibrillation|Atrial Fibrillation]] (uncontrolled ventricular rate as a reversible precipitant)
 
-## Connections
-
-- Related to [[entities/Hypertension]] — the chronic condition this complicates, and the page that should carry the diagnostic thresholds
-- Related to [[concepts/Acute-Aortic-Syndrome]] — the one emergency whose targets override the 25% rule
-- Related to [[concepts/Decompensated-HF-Management]] — flash oedema is the commonest cardiac presentation of hypertensive emergency
-- Related to [[concepts/Hypertensive-Disorders-of-Pregnancy]] — eclampsia is a compelling indication and has its own drug restrictions
-- Related to [[concepts/Cardiogenic-Shock]] — the failure mode of over-treatment, and the reason for the rate limit
-- Related to [[entities/Acute-Coronary-Syndrome]] — a target-organ consequence, and a condition where hydralazine and diazoxide are contraindicated
-- Related to [[entities/Atrial-Fibrillation]] — uncontrolled rate is a reversible precipitant rather than a pressure problem
-
-## Sources
-
+### Sources
 - [[sources/Handbook-HA-2024]]

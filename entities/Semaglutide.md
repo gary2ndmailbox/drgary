@@ -1,146 +1,114 @@
 ---
 dg-publish: true
 title: "Semaglutide"
-tags: [GLP-1-receptor-agonist, obesity, heart-failure-preserved-ejection-fraction, cardiovascular-outcomes, weight-management, type-2-diabetes, oral-semaglutide]
-last_updated: 2026-12-20
-aliases: ["Ozempic", "Wegovy"]
+tags: [GLP-1-receptor-agonist, obesity, heart-failure-preserved-ejection-fraction, cardiovascular-outcomes, weight-management, type-2-diabetes, oral-semaglutide, chronic-kidney-disease]
+last_updated: 2026-12-25
+aliases: ["Ozempic", "Wegovy", "Rybelsus"]
+summary: "Semaglutide is a long-acting GLP-1 receptor agonist (weekly SC and daily oral formulations) with proven superiority across ASCVD (SUSTAIN-6, SELECT, SOUL), diabetic CKD (FLOW), obesity-HFpEF (STEP-HFpEF, STEP-HFpEF DM), PAD (STRIDE), and MASH (ESSENCE)."
 ---
 
 # Semaglutide
 
-## Details of the Concept
-Semaglutide is a long-acting glucagon-like peptide-1 (GLP-1) receptor agonist administered subcutaneously once weekly. It is approved at 1.0mg for type 2 diabetes management and at 2.4mg for chronic weight management in adults with overweight or obesity. It produces major, sustained weight loss through central appetite suppression and peripheral metabolic effects. In the cardiovascular space, semaglutide has become the first pharmacotherapy to demonstrate large, clinically meaningful benefit in patients with obesity-phenotype HFpEF.
+## Introduction
 
-## Key Facts
+Semaglutide is a long-acting glucagon-like peptide-1 (GLP-1) receptor agonist available as a once-weekly subcutaneous injection (Ozempic, Wegovy) and a once-daily oral tablet (Rybelsus). It induces sustained weight loss via central appetite suppression and peripheral metabolic signaling. Across landmark randomized trials, semaglutide lowers MACE with or without diabetes, protects kidney function in diabetic [[concepts/Chronic-Kidney-Disease|CKD]], improves obesity-related [[entities/HFpEF|HFpEF]], and resolves pre-cirrhotic MASH.
 
-### Pharmacology
-- GLP-1 receptor agonist; 94% sequence homology to native GLP-1; once-weekly SC injection
-- Doses: 0.5mg or 1.0mg weekly (T2DM, Ozempic); 2.4mg weekly (obesity, Wegovy); dose escalation required over 16 weeks to minimize GI side effects
-- Mechanisms: centrally reduces appetite; delays gastric emptying; promotes satiety; reduces body weight, systolic BP, CRP, and atherogenic lipids; likely has direct cardiac anti-inflammatory and hemodynamic effects
+## Guideline Recommendations Summary
 
-### Weight Loss Efficacy
-- STEP 1 trial (Wilding et al., NEJM 2021): 68-week treatment in adults with obesity (no T2DM); mean weight loss −14.9% with semaglutide vs −2.4% placebo
-- In STEP-HFpEF: −13.3% vs −2.6% at 52 weeks ([[sources/semaglutide-stephfpef-nejm-2023]], rating: very high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Obesity + ASCVD without T2DM | Use SC semaglutide 2.4 mg weekly for adults with BMI >=27 kg/m2 and established ASCVD to reduce MACE, independent of diabetes status. | • [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|CKM 2026]]: COR 1, B-R in Stage 4 obesity + ASCVD; projected Cost-Effective at 2025 US prices (moderate certainty)<br>• [[sources/weight-mx-acc-2025\|ACC 2025 NuSH CCG]]: enables cardiologist prescribing without T2DM diagnosis or prior lifestyle failure | Strong |
+| T2DM + CKD (nephroprotection) | Add SC semaglutide 1.0 mg weekly atop RASi and SGLT2i to reduce major kidney disease events, MACE, and all-cause mortality in diabetic CKD. | • [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|CKM 2026]]: post-FLOW COR 1, B-R for UACR >=100 mg/g despite RASi and SGLT2i (cost-effectiveness Indeterminate)<br>• [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]: 10.42 (A) recognizes FLOW cardiorenal benefit<br>• [[sources/Executive-Summary-KDIGO-KidneyInt-2024\|KDIGO 2024]]: predates FLOW (Rec 3.9.1, 1B glycemic) | Strong (post-FLOW) |
+| T2DM + ASCVD / high CV risk | Recommend SC or oral semaglutide with proven CV benefit regardless of baseline HbA1c or metformin; pair with SGLT2i for additive benefit. | • [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|CKM 2026]]: COR 1, A in Stage 2-3 (PREVENT-CVD >=7.5%) and Stage 4 T2DM + ASCVD<br>• [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]: 10.42 (A) integrates both SC (SUSTAIN-6) and oral ([[sources/oral-semaglutide-soul-nejm-2025\|SOUL]]) plus STRIDE for PAD | Strong |
+| Obesity-phenotype HFpEF | Use SC semaglutide 2.4 mg weekly in symptomatic HFpEF with BMI >=30 kg/m2 to improve KCCQ-CSS, exercise function, and worsening HF events. | • [[sources/HFpEF-ACC-JACC-2026\|ACC 2026 HFpEF ECDP]]: BMI >=30 only; pair with exercise and nutrition against sarcopenia<br>• [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]: Grade A for HF symptoms (10.46e) and Grade B for GLP-1 RA HF events (10.46d)<br>• [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|CKM 2026]]: COR 1, A (obesity + HFpEF); COR 2a, B-R (T2DM + HFpEF atop SGLT2i) | Strong |
+| MASH with F2-F3 fibrosis | Consider semaglutide for biopsy-confirmed pre-cirrhotic MASH (F2-F3) or MASLD with T2DM to drive histologic improvement. | • [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|CKM 2026]]: COR 1, B-R explicitly citing semaglutide for stage 2-3 fibrosis<br>• [[sources/masld-nejm-2025\|ESSENCE / phase 2b]]: ineffective in compensated cirrhosis | Moderate / Strong |
 
-### STEP-HFpEF — Obesity-HFpEF (NEJM 2023)
-- Population: 529 patients; HFpEF (LVEF ≥45%) + obesity (BMI ≥30) + no diabetes; 96 sites, 13 countries; 52 weeks
-- **Dual primary endpoints (both P<0.001):**
-  - KCCQ-CSS: +7.8 points (95% CI 4.8–10.9) — 4–15× larger than prior HFpEF pharmacotherapy trials (SGLT2i/sacubitril-valsartan/spironolactone: 0.5–2.3 points)
-  - Body weight: −10.7 percentage points (95% CI −11.9 to −9.4)
-- **Confirmatory secondary endpoints (all P<0.001):**
-  - 6-minute walk distance: +20.3m (95% CI 8.6–32.1)
-  - Hierarchical composite (death/HF events/KCCQ/6MWT): win ratio 1.72 (95% CI 1.37–2.15)
-  - CRP: −43.5% vs −7.3% (treatment ratio 0.61)
-- **Exploratory:** HF hospitalizations 1 vs 12 (HR 0.08); NT-proBNP fell despite weight loss
-- **Safety:** Serious adverse events 13.3% vs 26.7% (P<0.001); cardiac events 2.7% vs 11.3% (P<0.001); GI AEs led to higher discontinuation in semaglutide arm (35 vs 14 total AE discontinuations)
-([[sources/semaglutide-stephfpef-nejm-2023]], rating: very high)
+## Detailed Discussion
 
-### STEP-HFpEF DM — Obesity-HFpEF with Type 2 Diabetes (NEJM 2024)
-- **Population:** 616 patients; HFpEF (LVEF ≥45%), **BMI ≥30**, **type 2 diabetes** (HbA1c ≤10%); 108 sites, 16 countries; 52 weeks; placebo-controlled; 32.8% on SGLT2 inhibitors at baseline ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
-- **Dual primary endpoints:**
-  - **KCCQ-CSS: +13.7 vs +6.4 points; difference +7.3 (95% CI 4.1–10.4); P<0.001**
-  - **Body weight: −9.8% vs −3.4%; difference −6.4 percentage points (95% CI −7.6 to −5.2); P<0.001**
-  ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
-- **Confirmatory secondary:** 6-minute walk distance **+14.3 m** (3.7–24.9; P=0.008); hierarchical composite **win ratio 1.58** (1.29–1.94); CRP **treatment ratio 0.67** (0.55–0.80) ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
-- **Weight loss was ~40% smaller than in STEP-HFpEF (−9.8% vs −13.3%), yet symptom benefit was similar** — the authors argue for mechanisms beyond weight loss (decongestion, vascular/skeletal-muscle/mitochondrial function, epicardial fat, inflammation, insulin resistance) ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
-- **SGLT2 inhibitor interaction (prespecified):** KCCQ benefit **+5.3** (−0.2 to 10.7) with SGLT2i vs **+8.3** (4.5–12.1) without; weight difference **−4.7** vs **−7.2** percentage points — directionally consistent but attenuated in SGLT2i users ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
-- **Adjudicated HF events: 7 vs 18 (HR 0.40; 95% CI 0.15–0.92)** — supportive, not hierarchically tested; NT-proBNP ratio 0.8 (0.7–0.9); HbA1c −0.8 percentage points ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
-- **Safety:** serious adverse events **17.7% vs 28.8% (P=0.002)**; no increase in clinically significant hypoglycaemia or diabetic retinopathy; discontinuation for any AE 10.6% vs 8.2% ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
+### Pharmacology, Formulations, and Weight-Loss Efficacy
 
-### 2026 ACC HFpEF Expert Consensus Pathway
+- **Molecular profile:** 94% sequence homology to native GLP-1. Subcutaneous (SC) semaglutide (89% bioavailability) is dosed once weekly at 0.5-1.0 mg for T2DM (Ozempic; FLOW titrated 0.25 mg -> 0.5 mg -> 1.0 mg over 8 weeks) or 2.4 mg for obesity (Wegovy; escalated over 16 weeks to reduce GI side effects). Oral semaglutide (Rybelsus; 0.4-1% bioavailability) is titrated 3 mg -> 7 mg -> 14 mg once daily, taken fasting with <=120 mL water >=30 minutes before food or medications ([[sources/oral-semaglutide-soul-nejm-2025|SOUL]]).
+- **Mechanisms:** Central appetite suppression, delayed gastric emptying, satiety enhancement, and reductions in body weight, visceral fat, systolic BP, hsCRP, and atherogenic lipids, plus proposed direct vascular, renal, and cardiac anti-inflammatory effects.
+- **Weight-loss trials:** In STEP 1 (Wilding et al., NEJM 2021; 68 wk, adults with obesity without T2DM), mean weight loss was -14.9% vs -2.4% placebo. In STEP-HFpEF (52 wk), weight fell -13.3% vs -2.6% ([[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]]).
 
-- The 2026 ACC HFpEF ECDP recommends semaglutide or tirzepatide for symptomatic HFpEF with BMI ≥30 to improve health status and exercise function and potentially reduce worsening HF events, with exercise and nutritional support to mitigate sarcopenic obesity. ([[sources/HFpEF-ACC-JACC-2026]], rating: very high)
-- The recommendation covers the STEP-HFpEF populations and does not extend to HFpEF with BMI <30; semaglutide's KCCQ benefit remains the largest symptomatic effect of any HFpEF therapy, but no mortality benefit has been shown.
+### Chronic Kidney Disease: FLOW Trial (NEJM 2024)
 
-### Mechanism of Benefit in HFpEF
-- Weight loss with visceral adipose tissue reduction lowers blood volume, pericardial restraint, and ventricular interdependence
-- NT-proBNP fell despite weight loss (normally rises with weight loss in obesity due to reduced clearance) — indicates genuine hemodynamic decongestion beyond simple weight reduction
-- CRP reduction of 43.5% suggests potent anti-inflammatory effects targeting the systemic inflammatory substrate of HFpEF
-- Lower AF/flutter events consistent with improved atrial hemodynamics and inflammation
-- Authors conclude benefits reflect a combination of weight loss-mediated and direct drug mechanisms ([[sources/semaglutide-stephfpef-nejm-2023]], rating: very high)
+**Clinical rationale:** [[sources/Semaglutide-Chronic-Kidney-NEJM-2024|FLOW]] is the first dedicated kidney-outcome RCT of a GLP-1 receptor agonist, establishing SC semaglutide 1.0 mg once weekly as a fourth foundational pillar alongside RAS inhibitors, SGLT2 inhibitors, and finerenone in T2DM with high-risk albuminuric CKD.
 
-### ESSENCE Phase 3 — MASH (NEJM 2025)
-- **Population:** 800 adults with obesity and biopsy-confirmed MASH with moderate-to-advanced fibrosis (F2–F3); 72 weeks
-- Superior to placebo on both histologic co-primary endpoints: resolution of MASH without worsening fibrosis AND ≥1 stage fibrosis reduction without worsening MASH
-- 32.7% vs 16.1% had MASH resolution with concurrent fibrosis reduction (secondary endpoint)
-- **Limitation:** In MASH-related compensated cirrhosis (phase 2b, n=71; 48 weeks), semaglutide reduced liver fat but did NOT reduce fibrosis or resolve MASH — efficacy appears limited to pre-cirrhotic disease
-- Real-world data (GLP-1 RA vs DPP-4i or other glucose-lowering agents): lower risk of new-onset cirrhosis, hepatic decompensation, and HCC
-([[sources/masld-nejm-2025]], rating: high)
+- **Design and cohort:** 3,533 adults (387 sites, 28 countries; 68% very high KDIGO risk) with T2DM (HbA1c <=10%), maximal tolerated ACEi/ARB (95.3%), and eGFR 50-75 + UACR >300-<5,000 mg/g or eGFR 25-<50 + UACR >100-<5,000 mg/g (mean baseline eGFR 47.0 mL/min/1.73 m2; median UACR 567.6 mg/g; 15.6% SGLT2i; 19.2% chronic HF; 22.9% prior MI/stroke). Stopped early for efficacy at median 3.4 years.
+- **Dosing:** Eight-week escalation (0.25 mg/wk x 4 wk, 0.5 mg/wk x 4 wk, then 1.0 mg/wk maintenance); adherence averaged 89% of planned time.
+- **Primary outcome (major kidney disease events: dialysis, transplant, sustained eGFR <15, sustained >=50% eGFR drop, or kidney/CV death):** **331 (18.7%) vs 410 (23.2%); HR 0.76 (95% CI 0.66-0.88; P=0.0003); 3-year NNT 20**. Components: >=50% eGFR drop HR 0.73 (0.59-0.89), eGFR <15 HR 0.80 (0.61-1.06), KRT HR 0.84 (0.63-1.12), kidney-specific composite HR 0.79 (0.66-0.94), kidney death HR 0.97 (5 vs 5), CV death HR 0.71 (0.56-0.89).
+- **Confirmatory secondary outcomes (all met alpha threshold 0.0322):**
+  - **Total annual eGFR slope:** -2.19 vs -3.36 mL/min/1.73 m2/year; **difference +1.16 (95% CI 0.86-1.47; P<0.001)**. Week-12 acute dip was minimal (-1.07 vs -1.05); chronic slope favored semaglutide (+0.94).
+  - **3-point MACE:** 212 (12.0%) vs 254 (14.4%); **HR 0.82 (95% CI 0.68-0.98; P=0.029); 3-year NNT 45** (nonfatal MI HR 0.80; nonfatal stroke HR 1.22, 0.84-1.77).
+  - **All-cause mortality:** 227 (12.8%) vs 279 (15.8%); **HR 0.80 (95% CI 0.67-0.95; P=0.01); 3-year NNT 39**.
+- **Biomarkers, metabolic effects, and subgroups (week 104):** UACR fell 32% relative to placebo (ratio 0.68, 0.62-0.75); weight -4.10 kg; HbA1c -0.81 pp; SBP -2.23 mm Hg; MALE 16 vs 28 (HR 0.56, 0.30-1.02). Cystatin C-based (+3.39) and creatinine-based (+3.30 mL/min/1.73 m2) eGFR changes were nearly identical, arguing against muscle-mass confounding. Baseline SGLT2i subgroup showed HR 1.07 (0.69-1.67; 79 events) vs HR 0.73 (0.63-0.85) without SGLT2i (underpowered; no clear heterogeneity reported).
+- **Safety:** Serious AEs were lower with semaglutide (49.6% vs 53.8%), with fewer serious infections (17.9% vs 21.3%) and cardiac disorders (15.4% vs 18.1%). Permanent GI discontinuations were 4.5% vs 1.1%; acute pancreatitis 0.6% vs 0.4%; serious eye disorders 3.0% vs 1.7% (though systematically recorded diabetic retinopathy was balanced at 22.8% vs 22.5%).
 
-### SELECT Trial — CVD + Obesity Without T2DM (NEJM 2023)
-[[sources/Semaglutide-Cardiovascular-Obesity-NEJM-2023|SELECT]] (rating: very high) is the landmark randomized controlled trial establishing cardiovascular superiority for once-weekly subcutaneous semaglutide 2.4 mg in patients with overweight or obesity and established cardiovascular disease without diabetes, supporting ACC 2025 NuSH therapy recommendations for cardiovascular risk reduction independent of diabetes status ([[sources/weight-mx-acc-2025]], rating: very high).
+### Cardiovascular Outcome Trials: SELECT, SUSTAIN-6, PIONEER 6, and SOUL
 
-- **Population and exposure:** 17,604 patients (8,803 semaglutide vs 8,801 placebo) across 804 sites in 41 countries; age ≥45 years, BMI ≥27 (mean 33.3; 71.5% BMI ≥30), established CVD (prior MI only 67.6%, prior stroke only 17.8%, PAD only 4.4%, ≥2 criteria 8.2%), no diabetes (HbA1c <6.5%; 66.4% prediabetes 5.7-6.4%). Mean follow-up 39.8±9.4 months; mean exposure 34.2±13.7 months; ~77% reached 2.4 mg/week by week 104. Background therapy: lipid-lowering 90.1%, antiplatelet 86.2%, beta-blockers 70.2%, ACEi 45.0%, ARB 29.5%.
-- **Primary outcome (3-point MACE: CV death, nonfatal MI, or nonfatal stroke):** 569 (6.5%) vs 701 (8.0%); **ARD 1.5 percentage points; NNT 67; HR 0.80 (95% CI 0.72-0.90; P<0.001)**.
-- **Confirmatory secondary outcomes (hierarchical testing stopped at CV death):**
-  - Cardiovascular death: 223 (2.5%) vs 262 (3.0%); HR 0.85 (95% CI 0.71-1.01; P=0.07 against nominal threshold 0.023).
-  - Heart failure composite (CV death, HF hospitalization, or urgent HF visit): 300 (3.4%) vs 361 (4.1%); HR 0.82 (95% CI 0.71-0.96).
-  - All-cause death: 375 (4.3%) vs 458 (5.2%); HR 0.81 (95% CI 0.71-0.93).
-- **Key supportive endpoints (unadjusted for multiplicity):** Nonfatal MI 234 (2.7%) vs 322 (3.7%; HR 0.72, 95% CI 0.61-0.85); coronary revascularization 473 (5.4%) vs 608 (6.9%; HR 0.77, 95% CI 0.68-0.87); nonfatal stroke 154 (1.7%) vs 165 (1.9%; HR 0.93, 95% CI 0.74-1.15); HF hospitalization or urgent visit 97 (1.1%) vs 122 (1.4%; HR 0.79, 95% CI 0.60-1.03); 5-component nephropathy composite 155 (1.8%) vs 198 (2.2%; HR 0.78, 95% CI 0.63-0.96); progression to HbA1c ≥6.5% 306 (3.5%) vs 1,059 (12.0%; HR 0.27, 95% CI 0.24-0.31).
-- **104-week cardiometabolic changes:** Body weight −9.39% vs −0.88% (difference −8.51 percentage points; 95% CI −8.75 to −8.27); waist circumference −7.56 vs −1.03 cm (difference −6.53 cm); systolic BP −3.82 vs −0.51 mm Hg (difference −3.31 mm Hg); hsCRP −39.12% vs −2.08% (difference −37.82%); triglycerides −18.34% vs −3.20% (difference −15.64%); LDL-C −5.25% vs −3.14% (difference −2.18%); heart rate +3.79 vs +0.69 beats/min (difference +3.10 beats/min).
-- **Safety:** Serious adverse events were lower with semaglutide (33.4% vs 36.4%; P<0.001), driven by fewer cardiac SAEs (11.5% vs 13.5%). Adverse events leading to permanent discontinuation were higher (16.6% vs 8.2%; P<0.001; NNH 12), mainly gastrointestinal disorders (10.0% vs 2.0%; P<0.001). Gallbladder-related disorders occurred in 2.8% vs 2.3% (P=0.04); acute kidney failure (1.9% vs 2.3%), adjudicated acute pancreatitis (0.2% vs 0.3%), and malignancy (4.8% vs 4.7%) did not differ significantly.
+- **[[sources/Semaglutide-Cardiovascular-Obesity-NEJM-2023|SELECT]] (SC semaglutide 2.4 mg, CVD + obesity without T2DM, NEJM 2023):** 17,604 patients (804 sites, 41 countries; age >=45, BMI >=27, mean 33.3; 67.6% prior MI, 17.8% stroke, 4.4% PAD; 66.4% prediabetes; 90.1% lipid-lowering, 86.2% antiplatelet). Over mean 39.8 months (~77% on 2.4 mg at week 104), 3-point MACE fell to 569 (6.5%) vs 701 (8.0%): **HR 0.80 (95% CI 0.72-0.90; P<0.001; ARD 1.5 pp; NNT 67)**. Hierarchy stopped at CV death (HR 0.85, 0.71-1.01; P=0.07). Supportive outcomes included HF composite HR 0.82 (0.71-0.96), all-cause death HR 0.81 (0.71-0.93), nonfatal MI HR 0.72 (0.61-0.85), coronary revascularization HR 0.77, nonfatal stroke HR 0.93, HF hospitalization/urgent visit HR 0.79 (0.60-1.03), 5-component nephropathy HR 0.78 (0.63-0.96), and progression to HbA1c >=6.5% HR 0.27 (0.24-0.31). Week-104 changes: weight -9.39% vs -0.88% (-8.51 pp), waist -6.53 cm, SBP -3.31 mm Hg, hsCRP -37.82%, triglycerides -15.64%, LDL-C -2.18%, HR +3.10 bpm. SAEs were lower (33.4% vs 36.4%; P<0.001); permanent AE discontinuations higher (16.6% vs 8.2%; NNH 12; GI 10.0% vs 2.0%); gallbladder disorders 2.8% vs 2.3% (P=0.04); pancreatitis 0.2% vs 0.3%.
+- **SUSTAIN-6 (SC semaglutide, T2DM high CV risk, n=3,297, 2.1 yr):** Primary MACE **HR 0.74 (95% CI 0.58-0.95; P=0.02)** for noninferiority and superiority; nonfatal stroke HR 1.61 NS ([[sources/weight-mx-acc-2025|ACC 2025]]).
+- **PIONEER 6 (oral semaglutide, T2DM high CV risk, n=3,183, median 15.8 mo):** Noninferior MACE HR 0.79 (95% CI 0.57-1.11); CV death HR 0.49 (0.27-0.92) was the dominant directional signal; safety demonstration only.
+- **[[sources/oral-semaglutide-soul-nejm-2025|SOUL]] (oral semaglutide 14 mg daily, T2DM + ASCVD/CKD, NEJM 2025):** 9,650 patients (444 sites, 33 countries; age >=50, HbA1c 6.5-10%; baseline eGFR 73.8 mL/min/1.73 m2; 26.9% SGLT2i; median 49.5 mo). **Primary 3-point MACE: HR 0.86 (95% CI 0.77-0.96; P=0.006; 3-year NNT 50)**, driven by nonfatal MI (HR 0.74, 0.61-0.89); CV death HR 0.93 NS; nonfatal stroke HR 0.88 NS. Major 5-point kidney composite missed (HR 0.91, 0.80-1.05; P=0.19), halting hierarchy. Supportive endpoints: major adverse limb events HR 0.71 (0.52-0.96), HF events HR 0.90, all-cause mortality HR 0.91. Week-104 HbA1c -0.56 pp, weight -2.95 kg, hsCRP 1.56 vs 2.01 mg/L. SAEs lower (47.9% vs 50.3%; P=0.02); GI discontinuations 6.4% vs 2.0%.
 
-### Cardiovascular Outcomes Trials — Injectable Semaglutide
-- **SUSTAIN-6 (T2DM, high CV risk; n=3,297; 2 years):** Primary MACE HR 0.74 (P=0.02 for noninferiority; P=0.02 for superiority); nonfatal stroke HR 1.61 (NS)
-- **FLOW trial (T2DM + CKD; 2024):** Primary composite kidney/CV events HR 0.76 (95% CI 0.66–0.88; P=0.0003) — first GLP-1 RA with nephroprotective evidence in CKD; baseline eGFR 47.0 ml/min/1.73 m²
+### Obesity-HFpEF Trials: STEP-HFpEF and STEP-HFpEF DM
 
-### PIONEER 6 — Oral Semaglutide Safety (NEJM 2019)
-- **Population:** n=3,183; T2DM with high cardiovascular risk; median 15.8 months
-- Primary endpoint: MACE HR 0.79 (95% CI 0.57–1.11) — noninferior to placebo; CV death HR 0.49 (95% CI 0.27–0.92) was the dominant directional signal
-- Not powered for superiority; shorter follow-up; safety demonstration only
+- **[[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]] (NEJM 2023; n=529, LVEF >=45%, BMI >=30, no T2DM, 52 wk):** Dual primary endpoints (both P<0.001): **KCCQ-CSS +7.8 points (95% CI 4.8-10.9)** (4-15x larger than prior HFpEF drug trials) and **weight -10.7 pp (-11.9 to -9.4)**. Confirmatory secondaries (P<0.001): 6MWD +20.3 m (8.6-32.1), hierarchical composite win ratio 1.72 (1.37-2.15), CRP -43.5% vs -7.3% (ratio 0.61). Exploratory HF hospitalizations 1 vs 12 (HR 0.08); NT-proBNP fell despite weight loss, indicating true hemodynamic decongestion beyond clearance change. SAEs 13.3% vs 26.7% (P<0.001); cardiac events 2.7% vs 11.3%; AE discontinuations 35 vs 14.
+- **[[sources/semaglutide-stephfpef-dm-nejm-2024|STEP-HFpEF DM]] (NEJM 2024; n=616, LVEF >=45%, BMI >=30, T2DM, 32.8% SGLT2i, 52 wk):** **KCCQ-CSS +13.7 vs +6.4 (+7.3 points, 4.1-10.4; P<0.001)** and **weight -9.8% vs -3.4% (-6.4 pp; P<0.001)**. Confirmatory: 6MWD +14.3 m (P=0.008), win ratio 1.58 (1.29-1.94), CRP ratio 0.67 (0.55-0.80). Weight loss was ~40% smaller than STEP-HFpEF yet symptom relief matched, implicating non-weight mechanisms. Prespecified SGLT2i subgroup: KCCQ +5.3 (-0.2 to 10.7) with vs +8.3 (4.5-12.1) without; weight -4.7 vs -7.2 pp. Adjudicated HF events 7 vs 18 (HR 0.40, 0.15-0.92); NT-proBNP ratio 0.8; HbA1c -0.8 pp; SAEs 17.7% vs 28.8% (P=0.002); no excess severe hypoglycemia or retinopathy.
 
-### SOUL — Oral Semaglutide Cardiovascular Superiority (NEJM 2025)
-- **Population:** n=9,650; T2DM (HbA1c 6.5–10%); age ≥50; ASCVD, CKD, or both; median 49.5 months; 444 sites, 33 countries; 26.9% on SGLT2i at baseline; baseline eGFR 73.8 ml/min/1.73 m²
-- **Oral semaglutide 14mg once daily** (dose-escalated from 3mg; taken fasting)
-- **Primary MACE (3-point):** HR 0.86 (95% CI 0.77–0.96; P=0.006) — first oral GLP-1 RA to achieve CV superiority
-  - Nonfatal MI: HR 0.74 (95% CI 0.61–0.89) — dominant benefit
-  - CV death: HR 0.93 (NS)
-  - Nonfatal stroke: HR 0.88 (NS)
-  - NNT at 3 years = 50 (95% CI 31–125)
-- **Major kidney disease events (confirmatory secondary; 5-point):** HR 0.91 (95% CI 0.80–1.05; P=0.19) — not significant; hierarchy stopped
-- **Major adverse limb events:** HR 0.71 (95% CI 0.52–0.96) — directionally positive; not formally tested (hierarchy stopped)
-- **Heart failure events:** HR 0.90 (95% CI 0.79–1.03); all-cause mortality HR 0.91 (NS)
-- HbA1c difference −0.56 pp; weight difference −2.95 kg; hsCRP 1.56 vs 2.01 mg/L at 104 weeks
-- Serious AEs lower with semaglutide (47.9% vs 50.3%; P=0.02); GI discontinuations 6.4% vs 2.0%
-- ([[sources/oral-semaglutide-soul-nejm-2025]], rating: very high)
+### Liver Disease: ESSENCE Phase 3 (MASH)
 
-### Comparison with Tirzepatide (SUMMIT, NEJM 2025)
-- The SUMMIT trial tested tirzepatide (dual GIP/GLP-1 RA) in a similar obesity-HFpEF population but with longer follow-up (104 vs 52 weeks) and demonstrated for the first time a significant reduction in hard cardiovascular outcomes: composite CV death or worsening HF HR 0.62 (P=0.026)
-- Tirzepatide achieved greater weight loss (−13.9% vs −10.7%) and similar KCCQ-CSS improvement (+6.9 vs +7.8 pts), suggesting that greater weight reduction translates to harder outcome benefits
-- STEP-HFpEF HF hospitalisation reduction was exploratory only (HR 0.08; 13 events); SUMMIT was powered for and met this hard endpoint
-- The addition of GIP receptor agonism in tirzepatide may provide additional anti-inflammatory benefit via GIP receptor expression in epicardial adipocytes — a mechanistic advantage not present with semaglutide
-([[sources/tirzepatide-hfpef-summit-nejm-2025]], rating: very high)
+In 800 adults with obesity and biopsy-confirmed MASH (F2-F3 fibrosis) over 72 weeks, SC semaglutide outperformed placebo on both histologic co-primary endpoints (MASH resolution without worsening fibrosis, and >=1-stage fibrosis reduction without worsening MASH), with **32.7% vs 16.1%** achieving combined resolution plus fibrosis reduction ([[sources/masld-nejm-2025|masld-nejm-2025]]). In MASH-related compensated cirrhosis (phase 2b, n=71, 48 wk), semaglutide lowered liver fat without improving fibrosis or resolving MASH. Real-world cohorts link GLP-1 RAs to lower incident cirrhosis, decompensation, and hepatocellular carcinoma.
 
-## Contradictions / Open Questions
-- **Mechanism of benefit in HFpEF — weight loss vs direct drug effects:** The NT-proBNP reduction despite weight loss suggests a hemodynamic benefit beyond weight loss alone, but the relative contributions of weight loss, anti-inflammatory effects, and direct GLP-1 receptor signaling cannot be disentangled from STEP-HFpEF alone. ([[sources/semaglutide-stephfpef-nejm-2023]], rating: very high)
-- **Obesity paradox contradiction:** STEP-HFpEF demonstrates that intentional pharmacologic weight loss benefits HFpEF patients — directly contradicting observational data suggesting weight loss is associated with worse HF prognosis (the obesity paradox). The distinction between intentional vs. unintentional weight loss is critical: prior negative observational data likely captured cardiac cachexia rather than therapeutic weight loss. ([[sources/semaglutide-stephfpef-nejm-2023]], rating: very high)
-- **Durability beyond 1 year:** No plateau observed at 52 weeks, but long-term data are absent. Whether benefits persist after drug discontinuation is unknown.
-- **Applicability to T2DM population — now answered:** STEP-HFpEF excluded patients with diabetes, but **STEP-HFpEF DM** has since shown consistent benefits in obesity-HFpEF with type 2 diabetes (KCCQ +7.3 points; weight −6.4 percentage points; 6MWD +14.3 m; CRP ratio 0.67), with a favourable safety profile despite 32.8% background SGLT2 inhibitor use. The remaining uncertainty is whether the benefit is smaller in SGLT2i users (KCCQ difference 5.3 vs 8.3 points) and whether the HF-event signal (HR 0.40, 7 vs 18 events) survives a properly powered outcome trial ([[sources/semaglutide-stephfpef-dm-nejm-2024]], rating: very high)
-- **Applicability to HFrEF:** Whether semaglutide benefits patients with HFrEF + obesity remains unknown and is an important unanswered question.
-- **Mortality data (HFpEF):** STEP-HFpEF was underpowered for clinical events (3 vs 4 deaths). The striking reduction in HF hospitalizations (1 vs 12) raises the question of whether longer, powered mortality trials would show survival benefit.
-- **SUMMIT (tirzepatide) achieved hard composite endpoint at 104 weeks — does duration explain the difference from STEP-HFpEF?** STEP-HFpEF ran for 52 weeks with only exploratory HF event data (HR 0.08; 13 events). SUMMIT ran for a median 104 weeks and was powered for and met the composite endpoint (HR 0.62). Both drug and duration may explain the divergence — it remains unknown whether semaglutide over 2 years would demonstrate a similar hard outcome benefit. ([[sources/tirzepatide-hfpef-summit-nejm-2025]], rating: very high)
-- **SOUL oral vs FLOW injectable — divergent kidney outcomes:** SOUL (oral semaglutide 14mg; eGFR 73.8 at baseline) showed no significant kidney benefit (HR 0.91; P=0.19), while FLOW (injectable semaglutide 1mg weekly; eGFR 47.0) demonstrated significant kidney protection (HR 0.76; P=0.0003). This discordance is likely explained by: (1) the much lower baseline eGFR in FLOW (more room for measurable deterioration); (2) oral semaglutide bioavailability of only 0.4–1% vs injectable 89%. Whether the divergence reflects route-specific efficacy or population selection remains unanswered. ([[sources/oral-semaglutide-soul-nejm-2025]], rating: very high)
-- **SOUL nonfatal MI as dominant MACE driver vs PIONEER 6 CV death as dominant signal:** In SOUL (49.5-month median follow-up), nonfatal MI (HR 0.74) drove MACE benefit with no significant CV death reduction (HR 0.93). In PIONEER 6 (15.8 months), CV death reduction (HR 0.49) was the primary directional signal. This inversion likely reflects duration: early mortality benefit captures a different subset of at-risk patients than long-term atherosclerotic event prevention. ([[sources/oral-semaglutide-soul-nejm-2025]], rating: very high)
-- **CV benefit without kidney benefit in SOUL — mechanism implications:** The 14% relative reduction in MACE without significant kidney benefit challenges the assumption that GLP-1 RA cardiovascular and nephroprotective mechanisms are inseparable. The antiatherosclerotic mechanism (anti-inflammatory, LDL/weight reduction, MI prevention) may operate independently of the nephroprotective mechanism, which may require higher systemic drug exposure or more advanced baseline CKD to manifest. ([[sources/oral-semaglutide-soul-nejm-2025]], rating: very high)
+## Other Subtopics & Evidences
 
-## Connections
-- Related to [[entities/HFpEF]] — primary therapeutic target; obesity-HFpEF phenotype
-- Related to [[entities/Obesity]] — approved indication; foundational mechanism
-- Related to [[concepts/Obesity-Paradox]] — STEP-HFpEF contradicts the paradox for intentional weight loss
-- Related to [[concepts/Visceral-Adiposity]] — reduction in visceral fat as proposed primary mechanism
-- Related to [[entities/Heart-Failure]] — emerging role across HF phenotypes
-- Related to [[entities/Tirzepatide]] — class comparator; dual GIP/GLP-1 RA; SUMMIT achieved hard composite endpoint
-- Related to [[entities/MASLD]] — ESSENCE phase 3 superior on both MASH histologic endpoints; GLP-1 RA class hepatoprotection
-- Related to [[entities/Peripheral-Artery-Disease]] — SOUL: major adverse limb events HR 0.71 (directional benefit)
-- Related to [[concepts/GLP-1-Receptor-Agonists]] — drug class; oral vs injectable formulation comparison; class CVOT data
-- Related to [[sources/tirzepatide-hfpef-summit-nejm-2025]] — SUMMIT RCT; comparative context
+### Comparison With Tirzepatide in Obesity-HFpEF (SUMMIT)
 
-## Sources
-- [[sources/Semaglutide-Cardiovascular-Obesity-NEJM-2023]]
-- [[sources/semaglutide-stephfpef-nejm-2023]]
-- [[sources/semaglutide-stephfpef-dm-nejm-2024]]
-- [[sources/tirzepatide-hfpef-summit-nejm-2025]]
-- [[sources/masld-nejm-2025]]
-- [[sources/oral-semaglutide-soul-nejm-2025]]
-- [[sources/weight-mx-acc-2025]]
-- [[sources/HFpEF-ACC-JACC-2026]]
+In [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]] (median 104 wk vs 52 wk in STEP-HFpEF), dual GIP/GLP-1 agonist [[entities/Tirzepatide|tirzepatide]] met a hard composite endpoint (CV death or worsening HF HR 0.62; P=0.026) with greater weight loss (-13.9% vs -10.7%) and similar KCCQ-CSS gain (+6.9 vs +7.8 points). Whether longer duration or epicardial-adipocyte GIP signaling explains the divergence remains unresolved.
+
+### Prescribing Context, PAD, and Safety Framework
+
+- **[[sources/weight-mx-acc-2025|ACC 2025 NuSH framework]]:** Preferred once-weekly obesity pharmacotherapy alongside tirzepatide (2024 annual US cost ~$14,080); long-term continuation is default; compounded semaglutide is strongly discouraged. Contraindications: MTC personal/family history, MEN2, hypersensitivity (no screening thyroid ultrasound required).
+- **PAD walking capacity:** [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]] incorporates STRIDE (2025), showing improved walking capacity with semaglutide in symptomatic PAD with T2DM, complementing SOUL's directional MALE reduction (HR 0.71).
+- **Class context:** See [[concepts/GLP-1-Receptor-Agonists|GLP-1 Receptor Agonists and Incretin (NuSH) Therapies]] for oral vs injectable tables, comorbidity de-escalation rules, economic value ratings, and investigational triple agonism (retatrutide).
+
+## Knowledge Gaps
+
+- **HFpEF mechanism and obesity paradox:** NT-proBNP drops despite weight loss confirm hemodynamic decongestion beyond clearance shifts, but direct receptor vs weight-loss contributions cannot be fully separated. Intentional weight loss benefits contradict observational obesity-paradox data reflecting cardiac cachexia ([[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]]).
+- **Durability, HFrEF, and mortality in HFpEF:** Benefits show no plateau at 52 weeks, yet durability after stopping, efficacy in HFrEF + obesity, and hard mortality impact in HFpEF remain unproven.
+- **SUMMIT vs STEP-HFpEF duration:** Longer follow-up (104 vs 52 weeks) and dual GIP/GLP-1 agonism are confounded; whether 2-year semaglutide matches SUMMIT's hard HF composite is unknown ([[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]]).
+- **SGLT2i interaction attenuation:** STEP-HFpEF DM (KCCQ +5.3 vs +8.3) and FLOW (HR 1.07 vs 0.73; 15.6% SGLT2i) were underpowered for interaction tests; additive efficacy on contemporary SGLT2i + finerenone regimens requires dedicated trials.
+- **SOUL oral vs FLOW injectable kidney divergence:** Neutral kidney outcomes in [[sources/oral-semaglutide-soul-nejm-2025|SOUL]] (HR 0.91; eGFR 73.8; 0.4-1% bioavailability) vs positive [[sources/Semaglutide-Chronic-Kidney-NEJM-2024|FLOW]] (HR 0.76; eGFR 47.0; 89% bioavailability) suggest antiatherosclerotic and nephroprotective mechanisms may be exposure- and stage-dependent.
+- **SOUL nonfatal MI vs PIONEER 6 CV death:** Longer follow-up (49.5 vs 15.8 mo) shifted dominant signal from CV death (HR 0.49) to nonfatal MI (HR 0.74), likely capturing chronic plaque protection versus early vulnerability.
+- **FLOW early termination and eye signal:** Interim cessation at two-thirds of events may modestly inflate effect size; serious eye disorders rose (3.0% vs 1.7%) despite balanced retinopathy (22.8% vs 22.5%), and Black (4.5%) and non-diabetic CKD populations were underrepresented ([[sources/Semaglutide-Chronic-Kidney-NEJM-2024|FLOW]]).
+
+## Related Topics & Sources
+
+### Related Pages
+- [[concepts/GLP-1-Receptor-Agonists|GLP-1 Receptor Agonists and Incretin (NuSH) Therapies]] - Class hub, ACC 2025 NuSH framework, and retatrutide comparator
+- [[entities/Tirzepatide|Tirzepatide]] - Dual GIP/GLP-1 RA comparator; SUMMIT hard HFpEF composite
+- [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Cardiovascular-Kidney-Metabolic (CKM) Syndrome]] - Unified Stage 0-4 guideline framework
+- [[concepts/Chronic-Kidney-Disease|Chronic Kidney Disease]] - Four-pillar cardiorenal therapy integrating FLOW
+- [[concepts/Cardiorenal-Syndrome|Cardiorenal Syndrome]] - Heart-kidney crosstalk and nephroprotection
+- [[entities/HFpEF|HFpEF]] - Obesity-HFpEF phenotype and ACC 2026 ECDP
+- [[entities/Heart-Failure|Heart Failure]] - Emerging incretin role across HF phenotypes
+- [[entities/Obesity|Obesity]] - Approved chronic weight-management indication
+- [[entities/Type-2-Diabetes|Type 2 Diabetes]] - Glycemic, ASCVD, and CKD indications
+- [[entities/MASLD|MASLD]] - ESSENCE phase 3 MASH histologic outcomes
+- [[entities/Peripheral-Artery-Disease|Peripheral Artery Disease]] - SOUL MALE HR 0.71 and STRIDE walking capacity
+- [[entities/Obesity|Obesity Paradox]] - Intentional vs unintentional weight loss
+- [[entities/Obesity|Visceral Adiposity]] - Core pathophysiologic target in HFpEF and ASCVD
+
+### Key Sources
+- [[sources/Semaglutide-Chronic-Kidney-NEJM-2024|FLOW Trial: Semaglutide in Diabetic CKD (NEJM 2024)]]
+- [[sources/Semaglutide-Cardiovascular-Obesity-NEJM-2023|SELECT Trial: Semaglutide in Obesity and CVD (NEJM 2023)]]
+- [[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF Trial (NEJM 2023)]]
+- [[sources/semaglutide-stephfpef-dm-nejm-2024|STEP-HFpEF DM Trial (NEJM 2024)]]
+- [[sources/oral-semaglutide-soul-nejm-2025|SOUL Trial: Oral Semaglutide in High-Risk T2DM (NEJM 2025)]]
+- [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT Trial: Tirzepatide in Obesity-HFpEF (NEJM 2025)]]
+- [[sources/masld-nejm-2025|MASLD/MASH Incretin Therapy Review (NEJM 2025)]]
+- [[sources/weight-mx-acc-2025|2025 ACC Concise Clinical Guidance: Medical Weight Management]]
+- [[sources/HFpEF-ACC-JACC-2026|2026 ACC Expert Consensus Decision Pathway on HFpEF]]
+- [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|2026 AHA/ACC/ADA/ASN CKM Syndrome Guideline]]
+- [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027 Standards of Care: Section 10]]

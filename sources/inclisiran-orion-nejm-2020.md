@@ -113,7 +113,7 @@ P<0.001 for all four co-primary endpoints
 
 ## Key Entities Mentioned
 - [[entities/Inclisiran]] — the drug studied; ORION-10/11 are the Phase 3 efficacy/safety trials
-- [[entities/Evolocumab]] and [[entities/Alirocumab]] — mAb comparator class context
+- [[entities/Evolocumab]] and [[concepts/PCSK9-Inhibitors|Alirocumab]] — mAb comparator class context
 
 ## Wiki Pages Updated
 - `wiki/sources/inclisiran-orion-nejm-2020.md` — created (this file)

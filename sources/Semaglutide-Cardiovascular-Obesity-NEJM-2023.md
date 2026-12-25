@@ -124,9 +124,9 @@ Because cardiovascular death did not meet the nominal two-sided threshold of 0.0
 
 ## Key Concepts Mentioned
 - [[concepts/GLP-1-Receptor-Agonists]]: drug class cardiovascular outcome framework
-- [[concepts/NuSH-Therapies]]: nutrient-stimulated hormone pharmacotherapy framework
-- [[concepts/Obesity-Paradox]]: intentional pharmacologic weight loss improving CVD outcomes
-- [[concepts/Visceral-Adiposity]]: ectopic adipose reduction and cardiometabolic risk
+- [[concepts/GLP-1-Receptor-Agonists|NuSH Therapies]]: nutrient-stimulated hormone pharmacotherapy framework
+- [[entities/Obesity|Obesity Paradox]]: intentional pharmacologic weight loss improving CVD outcomes
+- [[entities/Obesity|Visceral Adiposity]]: ectopic adipose reduction and cardiometabolic risk
 - [[concepts/Atherosclerosis-Pathophysiology]]: systemic inflammation and plaque stability
 
 ## Key Entities Mentioned

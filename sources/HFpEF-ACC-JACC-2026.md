@@ -110,7 +110,7 @@ HFpEF, expert consensus decision pathway, SGLT2 inhibitors, finerenone, mineralo
 - [[concepts/GLP-1-Receptor-Agonists]] — incretin-based therapy in obesity-HFpEF
 - [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]] — the shared cardiorenal drug class
 - [[concepts/Chronic-Kidney-Disease]] — a common comorbidity and management target
-- [[concepts/Obesity-Paradox]] — intentional weight loss in HFpEF
+- [[entities/Obesity|Obesity Paradox]] — intentional weight loss in HFpEF
 
 ## Key Entities Mentioned
 

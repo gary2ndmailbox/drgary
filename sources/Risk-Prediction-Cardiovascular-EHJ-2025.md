@@ -111,7 +111,7 @@ Color bands on the SCORE2 Asia-Pacific risk charts represent categories of predi
 
 - [[concepts/ASCVD-Risk-Assessment]]
 - [[concepts/Dyslipidemia-Management]]
-- [[concepts/Hypertension-Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - [[concepts/Chronic-Kidney-Disease]]
 - Competing risk adjustment
 - Systematic model recalibration

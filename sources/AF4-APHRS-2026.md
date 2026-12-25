@@ -153,7 +153,7 @@ atrial fibrillation; Asia-Pacific; risk factor management; comorbidities; hypert
 - [[concepts/Dyslipidemia-Management]]
 - [[concepts/GLP-1-Receptor-Agonists]]
 - [[concepts/Heart-Healthy-Dietary-Patterns]]
-- [[concepts/Hypertension-Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - [[concepts/NOAC-AF-Management]]
 - [[concepts/NOAC-Perioperative]]
 - [[concepts/OSA-Arrhythmogenic-Substrate]]

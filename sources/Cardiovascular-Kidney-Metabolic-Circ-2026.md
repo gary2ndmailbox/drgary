@@ -359,7 +359,7 @@ Note: Full reference criteria tables (Tables 3 to 5 in the published guideline) 
 - [[concepts/Chronic-Kidney-Disease|SGLT2 Inhibitors in CKD]]
 - [[concepts/Dyslipidemia-Management|Dyslipidemia Management]]
 - [[concepts/Hypertriglyceridemia-Management|Hypertriglyceridemia Management]]
-- [[concepts/Hypertension-Management|Hypertension Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - [[concepts/Adverse-Pregnancy-Outcomes|Adverse Pregnancy Outcomes]]
 - [[concepts/Hypertensive-Disorders-of-Pregnancy|Hypertensive Disorders of Pregnancy]]
 - [[concepts/Venous-Thromboembolism-Anticoagulation|Venous Thromboembolism Anticoagulation]]

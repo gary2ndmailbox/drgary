@@ -91,12 +91,12 @@ Hypertriglyceridemia; apolipoprotein C-III; olezarsen; antisense oligonucleotide
 - **MACE imbalance:** Higher MACE numerically in 80 mg group (5.7%) vs placebo (4.3%) — likely reflects imbalance in baseline risk or chance given lack of CV outcomes powering
 
 ## Key Concepts Mentioned
-- [[concepts/APOC3-Inhibition]] — central mechanism of action; olezarsen selectively silences hepatic APOC3 mRNA
+- [[concepts/Hypertriglyceridemia-Management|APOC3 Inhibition]] — central mechanism of action; olezarsen selectively silences hepatic APOC3 mRNA
 - [[concepts/Dyslipidemia]] — hypertriglyceridemia management; ASO/siRNA as emerging drug class for APOC3 inhibition
 - [[concepts/Hypertriglyceridemia-Management]] — moderate HTG with elevated CV risk as primary target population; olezarsen as first phase 3-proven agent
 
 ## Key Entities Mentioned
-- [[entities/Olezarsen]] — the drug studied; GalNAc-ASO targeting APOC3; FDA-approved for FCS; now phase 3 data in moderate HTG
+- [[concepts/Hypertriglyceridemia-Management|Olezarsen]] — the drug studied; GalNAc-ASO targeting APOC3; FDA-approved for FCS; now phase 3 data in moderate HTG
 
 ## Wiki Pages Updated
 - Created `wiki/sources/olezarsen-essence-timi73b-nejm-2025.md`

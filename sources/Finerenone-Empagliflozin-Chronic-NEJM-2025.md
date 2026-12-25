@@ -136,7 +136,7 @@ Finerenone, empagliflozin, combination therapy, SGLT2 inhibitor, nonsteroidal mi
 - [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]]: empagliflozin monotherapy comparator and potential mitigation of hyperkalemia with MRAs
 - [[concepts/Cardiorenal-Syndrome]]: integrated kidney-cardiovascular protection rationale with combination therapy
 - [[concepts/GLP-1-Receptor-Agonists]]: concurrent background therapy in 22.8% of participants; complementary pillar
-- [[concepts/Hypertension-Management]]: additive reversible systolic BP reduction (-7.4 mm Hg at day 30) with combination therapy
+- [[entities/Hypertension|Hypertension Management]]: additive reversible systolic BP reduction (-7.4 mm Hg at day 30) with combination therapy
 
 ## Key Entities Mentioned
 - [[entities/Finerenone]]: nonsteroidal MRA evaluated alone (10 or 20 mg/day) and combined with empagliflozin

@@ -122,7 +122,7 @@ Across clinically relevant 10-year threshold probabilities (**5%-20%**), all thr
 
 - [[concepts/ASCVD-Risk-Assessment]]
 - [[concepts/Dyslipidemia-Management]]
-- [[concepts/Hypertension-Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - Local model recalibration
 - Calibration-in-the-large and calibration slope
 - Decision curve analysis

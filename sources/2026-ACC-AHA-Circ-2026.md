@@ -142,7 +142,7 @@ The **Calculate-Personalize-Reclassify (CPR)** workflow starts with PREVENT 10-y
 - [[concepts/Lifes-Essential-8]]
 - [[concepts/Dyslipidemia]]
 - [[concepts/Dyslipidemia-Management]]
-- [[concepts/Hypertension-Management]]
+- [[entities/Hypertension|Hypertension Management]]
 - [[concepts/Heart-Healthy-Dietary-Patterns]]
 - [[concepts/Atherosclerosis-Pathophysiology|Subclinical Atherosclerosis]]
 - [[concepts/Lipoprotein-a]]
@@ -156,7 +156,7 @@ The **Calculate-Personalize-Reclassify (CPR)** workflow starts with PREVENT 10-y
 - [[concepts/Chronic-Kidney-Disease|SGLT2 inhibitors in CKD]]
 - [[concepts/Chronic-Kidney-Disease]]
 - [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Metabolic Syndrome / CKM]]
-- [[concepts/Visceral-Adiposity]]
+- [[entities/Obesity|Visceral Adiposity]]
 - [[concepts/Adult-Immunization-CVD]]
 
 ## Key Entities Mentioned

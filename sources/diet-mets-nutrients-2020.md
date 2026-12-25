@@ -115,7 +115,7 @@ Metabolic syndrome; dietary pattern; Mediterranean diet; plant-based diet; DASH 
 ## Key Concepts Mentioned
 - [[entities/Cardiovascular-Kidney-Metabolic-Syndrome|Metabolic Syndrome / CKM]] — central subject; definition, epidemiology, dietary strategies
 - [[concepts/Heart-Healthy-Dietary-Patterns]] — DASH, Mediterranean, plant-based, low-fat, high-protein, Nordic patterns vs MetS
-- [[concepts/Blood-Pressure-Target-T2DM]] — DASH and MedDiet BP effects; T2DM management context
+- [[entities/Hypertension|Blood Pressure Target in T2DM]] — DASH and MedDiet BP effects; T2DM management context
 
 ## Key Entities Mentioned
 - [[entities/Hypertension]] — BP reduction is a primary MetS criterion; DASH most effective pattern for BP

@@ -110,7 +110,7 @@ Arrhythmias, cardiac electrophysiology, cardiovascular diseases, epicardial adip
 
 ## Key Concepts Mentioned
 - [[entities/Atrial-Fibrillation|epicardial adipose tissue arrhythmogenesis]] — central topic; all three arrhythmogenic pathways
-- [[concepts/Visceral-Adiposity]] — EAT as the cardiac ectopic fat depot
+- [[entities/Obesity|Visceral Adiposity]] — EAT as the cardiac ectopic fat depot
 - [[concepts/Electrical-Remodeling]] — adipokine-mediated ion channel and gap junction remodeling
 - [[concepts/Cardiac-Action-Potential]] — APD prolongation, altered RMP, Na⁺ channel inactivation
 - [[concepts/Torsades-de-Pointes]] — EAT-mediated APD prolongation and repolarisation heterogeneity as risk factor

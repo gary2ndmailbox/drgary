@@ -165,7 +165,7 @@ Guidelines · European Society of Cardiology · heart failure · HFrEF · HFpEF 
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]]
 - [[entities/COPD]]
 - [[concepts/GLP-1-Receptor-Agonists]]
-- [[concepts/NuSH-Therapies]]
+- [[concepts/GLP-1-Receptor-Agonists|NuSH Therapies]]
 - [[concepts/Secondary-Mitral-Regurgitation]]
 - [[concepts/Cardiac-Amyloidosis-Imaging]]
 - [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation in HF]]

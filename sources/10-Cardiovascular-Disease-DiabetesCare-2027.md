@@ -223,7 +223,7 @@ Section 10 applies the ADA lettered evidence-grading system (**A**, **B**, **C**
 
 ## Key Concepts Mentioned
 - [[concepts/ASCVD-Risk-Assessment|ASCVD Risk Assessment]]: PREVENT-ASCVD (10- and 30-year) and PREVENT-HF equations; diabetes-specific risk enhancers; CAC = 0 and >100 AU interpretation
-- [[concepts/Blood-Pressure-Target-T2DM|Blood Pressure Target in T2DM]]: <130/80 mmHg standard and SBP <120 mmHg intensive goal for high CV/kidney risk anchored by BPROAD, ESPRIT, STEP, and ACCORD BP
+- [[entities/Hypertension|Blood Pressure Target in T2DM]]: <130/80 mmHg standard and SBP <120 mmHg intensive goal for high CV/kidney risk anchored by BPROAD, ESPRIT, STEP, and ACCORD BP
 - [[concepts/Cardiorenal-Syndrome|Cardiorenal Syndrome]]: CKM syndrome framework linking ASCVD, HF, CKD, and MASLD
 - [[concepts/Chronic-Kidney-Disease|Chronic Kidney Disease]]: albuminuria cutoffs (UACR 30-299 and >=300 mg/g), eGFR <60 and <20/<30 thresholds for ACEi/ARB, SGLT2i/SGLT1/2i, finerenone, and chlorthalidone in stage 4 CKD
 - [[concepts/DAPT-Strategies|DAPT Strategies]]: post-ACS/PCI/TIA DAPT duration, P2Y12 options, TWILIGHT, PEGASUS-TIMI 54, THEMIS-PCI
@@ -231,7 +231,7 @@ Section 10 applies the ADA lettered evidence-grading system (**A**, **B**, **C**
 - [[concepts/Dyslipidemia-Management|Dyslipidemia Management]]: statin intensities, LDL-C/non-HDL-C/apoB targets, statin intolerance, pregnancy counseling
 - [[concepts/GLP-1-Receptor-Agonists|GLP-1 Receptor Agonists]]: injectable and oral semaglutide, liraglutide, dulaglutide, albiglutide, efpeglenatide; HF, CKD, PAD (STRIDE) benefits
 - [[concepts/Heart-Healthy-Dietary-Patterns|Heart-Healthy Dietary Patterns]]: DASH, modified DASH (DASH4D), and Mediterranean eating patterns; sodium <2,300 mg/day
-- [[concepts/Hypertension-Management|Hypertension Management]]: screening, HBPM/ABPM, single-pill dual initiation at >=140/90 mmHg, resistant HTN with MRA
+- [[entities/Hypertension|Hypertension Management]]: screening, HBPM/ABPM, single-pill dual initiation at >=140/90 mmHg, resistant HTN with MRA
 - [[concepts/Hypertensive-Disorders-of-Pregnancy|Hypertensive Disorders of Pregnancy]]: contraindicated vs safe pregnancy antihypertensives, postpartum monitoring, lifetime CV risk
 - [[concepts/Hypertriglyceridemia-Management|Hypertriglyceridemia Management]]: TG >=150/175 and >=500 mg/dL cutoffs, icosapent ethyl (REDUCE-IT), negative fibrate/niacin/n-3 trials
 - [[concepts/Lipoprotein-a|Lipoprotein(a)]]: universal once-lifetime adult measurement (10.18, B) and risk enhancement
@@ -253,7 +253,7 @@ Section 10 applies the ADA lettered evidence-grading system (**A**, **B**, **C**
 - [[entities/Obesity|Obesity]]: driver of CKM/HFpEF and target for GLP-1 RA / dual GIP/GLP-1 RA therapy
 - [[entities/MASLD|MASLD]]: component of CKM syndrome alongside ASCVD, HF, and CKD
 - [[entities/Frailty-in-Cardiovascular-Disease|Frailty in Cardiovascular Disease]]: individualized BP/statin targets in older adults (>75 yr) and multimorbidity
-- [[entities/Alirocumab|Alirocumab]]: PCSK9 mAb (ODYSSEY OUTCOMES, ODYSSEY ALTERNATIVE)
+- [[concepts/PCSK9-Inhibitors|Alirocumab]]: PCSK9 mAb (ODYSSEY OUTCOMES, ODYSSEY ALTERNATIVE)
 - [[entities/Evolocumab|Evolocumab]]: PCSK9 mAb (FOURIER incl. T1DM, VESALIUS-CV, GAUSS 1-3)
 - [[entities/Inclisiran|Inclisiran]]: PCSK9 siRNA (ORION-1/3/10/11; ongoing CVOTs)
 - [[entities/Finerenone|Finerenone]]: nonsteroidal MRA (FIDELIO-DKD, FIGARO-DKD, FIDELITY, FINEARTS-HF)
