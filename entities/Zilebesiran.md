@@ -54,7 +54,7 @@ Source: [[sources/zilebesiran-ht-nejm-2023|NEJM 2023]].
 
 ### RNA Therapeutics Context
 
-Zilebesiran applies the same GalNAc-siRNA hepatocyte delivery platform validated by [[entities/Inclisiran|Inclisiran]] for twice-yearly LDL-C lowering and by [[entities/Vutrisiran|Vutrisiran]] and [[entities/Patisiran|Patisiran]] in transthyretin amyloidosis, adapting gene silencing from lipid or amyloid targets to a dynamic hemodynamic variable.
+Zilebesiran applies the same GalNAc-siRNA hepatocyte delivery platform validated by [[entities/Inclisiran|Inclisiran]] for twice-yearly LDL-C lowering and by [[entities/Vutrisiran|Vutrisiran]] and [[entities/Vutrisiran|Patisiran]] in transthyretin amyloidosis, adapting gene silencing from lipid or amyloid targets to a dynamic hemodynamic variable.
 
 ## Knowledge Gaps
 
@@ -73,7 +73,7 @@ Zilebesiran applies the same GalNAc-siRNA hepatocyte delivery platform validated
 - [[concepts/Gene-Silencing-Therapy|Gene Silencing Therapy]] (GalNAc-siRNA platform applied to a hemodynamic target)
 - [[entities/Inclisiran|Inclisiran]] (closest approved GalNAc-siRNA analog sharing infrequent dosing logic)
 - [[entities/Vutrisiran|Vutrisiran]] (siRNA therapeutic with cardiovascular-adjacent outcomes data)
-- [[entities/Patisiran|Patisiran]] (RNA interference therapeutic in cardiovascular care)
+- [[entities/Vutrisiran|Patisiran]] (RNA interference therapeutic in cardiovascular care)
 - [[concepts/Aldosterone-Synthase-Inhibitors|Aldosterone Synthase Inhibitors]] (parallel investigational RAAS-modulating class for uncontrolled hypertension)
 - [[concepts/Renal-Denervation|Renal Denervation]] (catheter-based alternative when adherence limits therapy)
 - [[concepts/Chronic-Kidney-Disease|Chronic Kidney Disease]] (high-risk untested population for sustained RAAS suppression)

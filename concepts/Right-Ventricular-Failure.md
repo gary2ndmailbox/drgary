@@ -117,7 +117,7 @@ Right ventricular (RV) failure is a clinical syndrome of inadequate right ventri
 - **Myocarditis:** Usually bilateral; isolated RV myocarditis rare
 - **Post-surgical RV dysfunction:** Common after cardiac surgery and LVAD implantation (altered septal geometry, loss of LV contribution to RV, free wall anchoring effect)
 - **Left heart failure:** Most common cause of RV failure; LHF → chronic preload increase + same myopathic process affects RV; RV involvement worsens prognosis significantly ([[sources/rvfailure-nejm-2023]], rating: very high)
-- **ARVC:** Fibrofatty dysplasia of RV → impaired contractility and RV failure; 2010 Task Force Criteria [[concepts/ACM-Diagnostic-Criteria]]; sarcoidosis can mimic ARVC
+- **ARVC:** Fibrofatty dysplasia of RV → impaired contractility and RV failure; 2010 Task Force Criteria [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]; sarcoidosis can mimic ARVC
 - **Systemic sclerosis–PAH:** Unique depressed sarcomere function → worse outcomes than idiopathic PAH
 - **Atrial fibrillation:** Reduces RA emptying fraction and reservoir function → exacerbates RV failure physiology; commonly co-exists ([[sources/rvfailure-nejm-2023]], rating: very high)
 
@@ -171,7 +171,7 @@ Right ventricular (RV) failure is a clinical syndrome of inadequate right ventri
 - Related to [[concepts/PAH-Risk-Stratification]]
 - Related to [[concepts/Right-Heart-Catheterization]]
 - Related to [[concepts/Balloon-Pulmonary-Angioplasty]]
-- Related to [[concepts/ACM-Diagnostic-Criteria]]
+- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
 - Related to [[concepts/ECLS-in-PH]] — VA-ECMO/PA-LA as bridge to transplant; awake ECMO; RVAD contraindicated in PAH
 - Related to [[concepts/Lung-Transplantation-PAH]] — RV recovery post-transplant; perioperative ECMO strategy
 - Related to [[entities/Pulmonary-Embolism]]

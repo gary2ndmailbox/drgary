@@ -105,7 +105,7 @@ Cardiomyopathy · dilated · embolism · genes · prognosis
 
 ## Key Concepts Mentioned
 
-[[concepts/LV-Hypertrabeculation]] · [[concepts/VA-Risk-Stratification-DCM]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]]
+[[entities/DCM|LV Hypertrabeculation]] · [[concepts/VA-Risk-Stratification-DCM]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]]
 
 ## Key Entities Mentioned
 
@@ -116,7 +116,7 @@ Named but unlinked: *BAG3* · *RBM20* · *TNNC1* · *TNNT2* · fractal dimension
 ## Wiki Pages Updated
 
 - `wiki/sources/trabeculation-dcm-circ-2026.md` — created
-- [[concepts/LV-Hypertrabeculation]] — created
+- [[entities/DCM|LV Hypertrabeculation]] — created
 - [[entities/DCM]] — hypertrabeculation as a prognostic null
 - [[entities/TTN]] — 38% prevalence in *TTN*-DCM
 - [[entities/MYH7]] — 71% prevalence, the highest of any gene

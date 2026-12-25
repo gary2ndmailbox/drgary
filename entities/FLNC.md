@@ -46,7 +46,7 @@ FLNC encodes filamin-C (γ-filamin), a striated muscle-specific actin crosslinki
 - Related to [[concepts/VA-Risk-Stratification-DCM]]
 - Related to [[entities/DCM]]
 - Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — postpartum phenotype unmasking
-- Related to [[concepts/LV-Hypertrabeculation]] — low prevalence in cytoskeletal genotypes
+- Related to [[entities/DCM|LV Hypertrabeculation]] — low prevalence in cytoskeletal genotypes
 
 ## Sources
 - [[sources/VA-DCM-Sammani-2020]]

@@ -19,7 +19,7 @@ MYH7 encodes the β-myosin heavy chain, the predominant myosin isoform in adult 
 - **Syndrome assignment:** MYH7 variants in this cohort were classified under the HCM category, consistent with evidence that HCM patients have high rates of AF (~28.8%) compared with inherited arrhythmia patients (~8.2%). ([[sources/eoaf-jama-2021]])
 - **Mechanism:** The leading hypothesis is that MYH7-associated hypertrophy and diastolic dysfunction create atrial pressure and volume overload over time, promoting atrial remodeling and fibrosis that precipitates AF. Alternatively, early-onset AF may predate overt ventricular hypertrophy and represent primary atrial involvement.
 - **Atrial fibrosis substrate in AF ablation:** MYH7 variant–positive HCM patients undergoing AF ablation have significantly more LA low-voltage areas than gene-negative HCM controls (normal voltage 89.9% vs. 94.3%; intermediate scar 5.54% vs. 3.07%; dense scar 4.55% vs. 2.61%), despite similar LA pressures. MYH7 patients show a specific predilection for **dense scar in lateral LA regions** — the clinical significance of which remains uncertain. ([[sources/MYBPC3-MYH7-JACCEP-2024]], rating: medium)
-- **Hypertrabeculation:** *MYH7* has the **highest hypertrabeculation prevalence of any gene in DCM — 71.4% (15 of 21)** — against 38% for *TTN* and 5% for *LMNA*. This sits within the motor sarcomeric group (57% overall), the genotypes with an intermediate rather than adverse prognosis, and the trait carries no prognostic weight within the gene. ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[concepts/LV-Hypertrabeculation]].
+- **Hypertrabeculation:** *MYH7* has the **highest hypertrabeculation prevalence of any gene in DCM — 71.4% (15 of 21)** — against 38% for *TTN* and 5% for *LMNA*. This sits within the motor sarcomeric group (57% overall), the genotypes with an intermediate rather than adverse prognosis, and the trait carries no prognostic weight within the gene. ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[entities/DCM|LV Hypertrabeculation]].
 - **AF ablation outcomes:** Freedom from AF at 12 months in MYH7 variant–positive HCM (83.3%) was not significantly different from controls (73.3%; P=0.92); cumulative freedom at last follow-up was 66.7%. More procedures were needed in the combined gene-positive cohort compared with gene-negative controls (mean 1.67 vs. 1.20; P=0.03). ([[sources/MYBPC3-MYH7-JACCEP-2024]])
 
 ## Contradictions / Open Questions
@@ -39,7 +39,7 @@ MYH7 encodes the β-myosin heavy chain, the predominant myosin isoform in adult 
 - Related to [[concepts/HCM-Risk-SCD]]
 - Related to [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]]
 - Related to [[concepts/Catheter-Ablation-AF]]
-- Related to [[concepts/LV-Hypertrabeculation]] — highest gene-level prevalence (71%)
+- Related to [[entities/DCM|LV Hypertrabeculation]] — highest gene-level prevalence (71%)
 
 ## Sources
 - [[sources/HCM-VA-FCVMed-2022]]

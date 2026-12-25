@@ -2,45 +2,61 @@
 dg-publish: true
 title: "Restrictive Cardiomyopathy (RCM)"
 tags: [cardiomyopathy, genetics, heart-failure]
-last_updated: 2026-04-11
-aliases: ["Restrictive Cardiomyopathy"]
+last_updated: 2026-12-25
+aliases: ["Restrictive Cardiomyopathy", "RCM"]
+summary: "Rare cardiomyopathy phenotype defined by restrictive ventricular physiology, normal or reduced volumes, and normal wall thickness; diagnostic differentiation, sarcomeric and DES/FLNC/BAG3 genetics, supportive therapy, PVR assessment, and early transplant referral."
 ---
 
 # Restrictive Cardiomyopathy (RCM)
 
-## Details
-Restrictive cardiomyopathy (RCM) is a rare cardiomyopathy phenotype defined by restrictive LV and/or RV pathophysiology in the presence of normal or reduced diastolic volumes, normal or reduced systolic volumes, and normal ventricular wall thickness. It commonly presents with biatrial enlargement and progressive diastolic dysfunction, often leading to end-stage heart failure requiring transplantation.
+## Introduction
 
-## Key Facts
+Restrictive cardiomyopathy (RCM) is a rare cardiomyopathy phenotype defined by restrictive LV and/or RV pathophysiology with normal or reduced diastolic and systolic volumes and normal ventricular wall thickness ([[sources/esc-cmp-2023|ESC 2023 CMP]]). It typically presents with biatrial enlargement, preserved initial LVEF, and progressive dyspnea. Rapid clinical deterioration frequently leads to end-stage heart failure requiring cardiac transplantation.
 
-### Diagnosis
-- Defined by: restrictive physiology + normal/reduced diastolic volumes + normal/reduced systolic volumes + normal wall thickness. ([[sources/esc-cmp-2023]])
-- Restrictive physiology may not be present throughout the disease course; initial stages can evolve toward a hypokinetic-dilated phase. ([[sources/esc-cmp-2023]])
-- If restrictive physiology occurs in end-stage HCM or DCM, the preferred terms are "HCM with restrictive physiology" or "DCM with restrictive physiology" — not RCM. ([[sources/esc-cmp-2023]])
-- Common presentation: biatrial enlargement, preserved LVEF initially, progressive dyspnoea.
-- RV and LV apical obliteration with endocardial LGE on CMR suggests endomyocardial fibrosis (EMF) or hypereosinophilia. ([[sources/esc-cmp-2023]])
+## Guideline Recommendations Summary
 
-### Genetics
-- Causative genes include: sarcomeric variants (MYH7, TNNI3, TNNT2), DES, FLNC, BAG3, RASopathies (PTPN11, RAF1). ([[sources/esc-cmp-2023]])
-- Childhood incidence: ~0.0003% — very rare. ([[sources/esc-cmp-2023]])
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Diagnostic definition | • Restrictive physiology with normal or reduced diastolic and systolic volumes and normal wall thickness<br>• End-stage HCM or DCM with restrictive filling retains the parent phenotype label | [[sources/esc-cmp-2023\|ESC 2023 CMP]]: prefers "HCM with restrictive physiology" or "DCM with restrictive physiology" rather than RCM in end-stage progression | ESC 2023 guidance (COR/LOE not specified in summary) |
+| Etiologic workup and biopsy | • CMR evaluates endocardial LGE and apical obliteration suggestive of endomyocardial fibrosis or hypereosinophilia<br>• Endomyocardial biopsy (EMB) supports diagnosis of eosinophilic myocarditis, giant cell myocarditis, or infiltrative disease | [[sources/esc-cmp-2023\|ESC 2023 CMP]]: differentiates primary RCM from treatable infiltrative mimics; notes biopsy sampling limitations | ESC 2023 guidance (COR/LOE not specified in summary) |
+| Medical management | • Largely supportive care with diuretics for congestion<br>• Anticoagulation for atrial fibrillation or thromboembolic risk | [[sources/esc-cmp-2023\|ESC 2023 CMP]]: no disease-specific randomized pharmacotherapy established for idiopathic RCM | Supportive expert consensus |
+| Transplant evaluation | • Pulmonary vascular resistance (PVR) study recommended to guide transplant timing<br>• Early referral for cardiac transplantation given rapid progression | [[sources/esc-cmp-2023\|ESC 2023 CMP]]: elevated PVR contraindicates orthotopic transplantation | ESC 2023 guidance (COR/LOE not specified in summary) |
 
-### Management
-- Management is largely supportive: diuretics for congestion, anticoagulation for AF/thrombus risk.
-- Pulmonary vascular resistance (PVR) study is recommended to guide transplantation timing (elevated PVR contraindicates orthotopic transplantation). ([[sources/esc-cmp-2023]])
-- Cardiac transplantation is the definitive treatment; early referral is recommended due to rapid progression. ([[sources/esc-cmp-2023]])
-- Endomyocardial biopsy may be needed to diagnose eosinophilic myocarditis, giant cell myocarditis, or infiltrative disease. ([[sources/esc-cmp-2023]])
+## Detailed Discussion
 
-## Contradictions / Open Questions
-- **Restrictive physiology evolves to hypokinetic-dilated phase — diagnostic timing challenge:** RCM is defined in part by preserved wall thickness and normal/reduced diastolic volumes, but the same patient may transition to a hypokinetic-dilated phase over time. This phenotypic evolution means an initial RCM label may become diagnostically inappropriate as disease progresses, and the preferred nomenclature shifts to "HCM with restrictive physiology" or "DCM with restrictive physiology" — creating classification discontinuity across the disease course that complicates longitudinal management and research cohort definitions. ([[sources/esc-cmp-2023]])
-- **No randomized trial data for any specific RCM management strategy:** Management of RCM is largely supportive (diuretics for congestion, anticoagulation for AF/thrombus), with cardiac transplantation as the definitive therapy. No RCT exists for any specific medical intervention in RCM. Pulmonary vascular resistance assessment guides transplant eligibility but the timing of transplant referral is guided by expert consensus, not evidence-based thresholds. ([[sources/esc-cmp-2023]])
-- **RCM vs. infiltrative cardiomyopathy overlap — biopsy not always definitive:** RCM differential diagnosis includes infiltrative conditions (amyloidosis, hemochromatosis, Fabry disease, sarcoidosis, eosinophilic myocarditis, giant cell myocarditis), all of which require different treatments. Endomyocardial biopsy is recommended but may have sampling error, particularly in patchy infiltrative diseases like sarcoidosis and giant cell myocarditis. A non-diagnostic biopsy in an RCM patient does not reliably exclude infiltrative disease. ([[sources/esc-cmp-2023]])
+### Diagnostic Definition and Phenotypic Evolution
 
-## Connections
-- Related to [[entities/ATTR-Amyloidosis]]
-- Related to [[entities/Anderson-Fabry-Disease]]
-- Related to [[concepts/Phenotypic-Approach-to-Cardiomyopathy]]
-- Related to [[concepts/Late-Gadolinium-Enhancement]]
-- Related to [[concepts/Constrictive-vs-Restrictive]] — haemodynamic differentiation from constrictive pericarditis
+Under [[sources/esc-cmp-2023|ESC 2023 CMP]] (rating: very high), RCM is diagnosed by restrictive ventricular filling in the presence of normal or reduced diastolic volumes, normal or reduced systolic volumes, and normal wall thickness. Common clinical clues include biatrial enlargement, initially preserved LVEF, and progressive dyspnea. Importantly, restrictive physiology may not persist throughout the entire disease course; early phenotypes can evolve toward a hypokinetic-dilated phase. When restrictive filling appears in end-stage HCM or DCM, ESC recommends labeling it "HCM with restrictive physiology" or "DCM with restrictive physiology" rather than RCM.
 
-## Sources
+### Genetic Architecture and Epidemiology
+
+Primary RCM is exceedingly rare, with a reported childhood incidence of approximately 0.0003% ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Implicated genes include sarcomeric variants (*MYH7*, *TNNI3*, *TNNT2*), *DES*, *FLNC*, *BAG3*, and RASopathies (*PTPN11*, *RAF1*).
+
+### Differential Diagnosis and Endomyocardial Biopsy
+
+Clinical evaluation must distinguish primary RCM from infiltrative, storage, and inflammatory mimics that demand distinct therapies, including amyloidosis, hemochromatosis, Anderson-Fabry disease, sarcoidosis, eosinophilic myocarditis, and giant cell myocarditis ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Hemodynamic assessment separates RCM from constrictive pericarditis (see [[concepts/Constrictive-vs-Restrictive]]). On CMR, biventricular apical obliteration with endocardial [[concepts/Late-Gadolinium-Enhancement|LGE]] points toward endomyocardial fibrosis (EMF) or hypereosinophilia. Endomyocardial biopsy may be required to confirm eosinophilic myocarditis, giant cell myocarditis, or infiltrative disease.
+
+### Supportive Management and Transplant Timing
+
+No specific disease-modifying medical therapy exists for idiopathic RCM. Care centers on congestion relief with diuretics and anticoagulation for atrial fibrillation or intracardiac thrombus risk ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Because clinical progression is often rapid, early referral for cardiac transplantation is recommended as definitive therapy. Pre-transplant pulmonary vascular resistance (PVR) assessment is essential because elevated PVR contraindicates orthotopic heart transplantation.
+
+## Other Subtopics & Evidences
+
+- **Apical obliteration clue on CMR:** RV and LV apical obliteration paired with endocardial LGE favors EMF or hypereosinophilic heart disease over idiopathic genetic RCM ([[sources/esc-cmp-2023|ESC 2023 CMP]]).
+- **Phenotypic label shift across stages:** Progression from restrictive filling to a hypokinetic-dilated phase alters the formal phenotypic classification over longitudinal follow-up, complicating cohort tracking and longitudinal care ([[sources/esc-cmp-2023|ESC 2023 CMP]]).
+
+## Knowledge Gaps
+
+- **Classification discontinuity during progression:** Because RCM requires normal wall thickness and non-dilated volumes, transition toward a hypokinetic-dilated phase leaves the initial label diagnostically mismatched over time, with no harmonized longitudinal terminology ([[sources/esc-cmp-2023|ESC 2023 CMP]]).
+- **Absence of randomized clinical trials:** No randomized trial supports any specific medical intervention in RCM; both supportive regimens and timing of transplant referral rely on expert consensus rather than trial-derived thresholds ([[sources/esc-cmp-2023|ESC 2023 CMP]]).
+- **Limited sensitivity of endomyocardial biopsy:** Patchy infiltrative disorders such as cardiac sarcoidosis and giant cell myocarditis are prone to sampling error, so a non-diagnostic biopsy cannot reliably exclude an actionable mimic ([[sources/esc-cmp-2023|ESC 2023 CMP]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[entities/Cardiomyopathy|Cardiomyopathy]] (master phenotypic hub)
+- [[entities/ATTR-Amyloidosis]], [[entities/Anderson-Fabry-Disease]]
+- [[concepts/Late-Gadolinium-Enhancement]], [[concepts/Constrictive-vs-Restrictive]]
+
+### Sources
 - [[sources/esc-cmp-2023]]

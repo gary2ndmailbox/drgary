@@ -1,165 +1,137 @@
 ---
 dg-publish: true
 title: "HCM: Management"
-tags: [hypertrophic-cardiomyopathy, lvot-obstruction, cardiac-myosin-inhibitors, septal-reduction, atrial-fibrillation]
-last_updated: 2026-12-20
+tags: [hypertrophic-cardiomyopathy, lvot-obstruction, cardiac-myosin-inhibitors, septal-reduction, atrial-fibrillation, pregnancy, exercise, perioperative]
+last_updated: 2026-12-25
+aliases: ["HCM Management", "HOCM Management", "Hypertrophic Cardiomyopathy Treatment"]
+summary: "Comprehensive management of hypertrophic cardiomyopathy organized by physiological stage, covering LVOTO pharmacotherapy, cardiac myosin inhibitors (mavacamten/Camzyos, aficamten), septal reduction therapy, nonobstructive/end-stage heart failure, VT/electrical storm, AF anticoagulation, pregnancy, exercise, and perioperative care."
 ---
 
 # HCM: Management
 
-## Definition
+## Introduction
 
-Management of hypertrophic cardiomyopathy is governed by three questions asked in order: is there obstruction, is the patient at risk of sudden death, and what is the physiological stage of the disease. Obstruction dictates the pharmacological ladder and the choice of septal reduction; risk dictates the ICD decision and is covered on [[concepts/HCM-Risk-SCD]]; the stage — hypercontractile, fibrotic or burned out — dictates whether therapy is aimed at relieving a gradient or at treating systolic heart failure. ([[sources/HCM-NEJM-2025]], rating: very high)
+Hypertrophic cardiomyopathy (HCM) management follows three sequential questions: whether left ventricular outflow tract obstruction (LVOTO) is present, whether sudden cardiac death (SCD) risk warrants defibrillator protection, and which physiological stage predominates. Hypercontractile obstructive disease targets gradient relief, whereas fibrotic or burned-out disease (LVEF <50%) requires systolic heart failure therapy. This page synthesizes guideline-directed therapy, pivotal cardiac myosin inhibitor trials, interventional care, arrhythmias, and special-population protocols.
 
-## Key Concepts
+## Guideline Recommendations Summary
+
+Comparison integrates [[sources/esc-cmp-2023|ESC 2023 CMP]], [[sources/VA-SCD-ESC-2022|ESC 2022 VA-SCD]], [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]], and the December 2026 reaffirmation [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]].
+
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| First-line LVOTO therapy | • Non-vasodilating beta-blocker is Class I first-line for symptomatic LVOTO >=50 mmHg<br>• Verapamil or diltiazem serves as second-line if beta-blockers fail or are not tolerated<br>• Avoid nitrates, PDE-5 inhibitors, and digoxin | • [[sources/aficamten-maplehcm-nejm-2025\|MAPLE-HCM]] showed aficamten monotherapy beat metoprolol on all objective endpoints<br>• Neither guideline has yet promoted myosin inhibitors ahead of beta-blockers | Strong |
+| Cardiac myosin inhibitors | • Mavacamten (Camzyos) and aficamten reduce actin-myosin cross-bridging and dynamic gradients<br>• Serial echocardiographic LVEF monitoring is mandatory; discontinue for persistent LVEF <50% (Class I)<br>• Contraindicated in pregnancy (Class III: Harm) | • AHA 2024/2026 places myosin inhibition Class I (LOE B-R) at step 3 alongside disopyramide and SRT<br>• ESC 2023 places myosin inhibition Class IIa at step 4 below disopyramide<br>• [[sources/2026-AHA-ACC-Circ-2026\|AHA/ACC 2026]] pluralizes Take-Home Message #6 for additional class agents without updating body-text trials | Mixed |
+| Septal reduction therapy | • Offer surgical myectomy or alcohol septal ablation for refractory NYHA III–IV symptoms with LVOTO >=50 mmHg (Class I)<br>• Refer to experienced comprehensive HCM centers | • Repeat reduction is more frequent after alcohol ablation in SHaRe registry data<br>• No randomized trial directly compares myectomy and ablation | Strong |
+| Nonobstructive and early HCM | • Standard heart failure care for systolic dysfunction (LVEF <50%) with transplant/LVAD evaluation<br>• No guideline endorses myosin inhibition for nonobstructive HCM | • AHA 2024/2026 gives valsartan Class IIb (LOE B-R) in early sarcomeric disease (age <=45 y, 13–25 mm)<br>• [[sources/mavacamten-odysseyhcm-nejm-2025\|ODYSSEY-HCM]] was null while [[sources/aficamten-acaciahcm-nejm-2026\|ACACIA-HCM]] met primary endpoints below conventional MCIDs | Weak |
+| Atrial fibrillation | • Anticoagulate all patients with clinical AF regardless of CHA2DS2-VASc score (Class I, LOE B-NR)<br>• Favor rhythm control (sotalol, dofetilide, amiodarone, or ablation) | • AHA 2024/2026 upgrades extended ambulatory AF screening to Class I annually in high-risk patients<br>• Genotype-positive patients experience more atrial fibrosis and repeat ablations ([[sources/MYBPC3-MYH7-JACCEP-2024\|JACCEP 2024]]) | Strong |
+| Pregnancy and preconception | • Manage at comprehensive HCM centers; avoid hypovolemia, Valsalva, and aggressive diuresis<br>• Use phenylephrine and volume for intrapartum hypotension | • Mavacamten is Class III: Harm in pregnancy, creating a preconception myectomy indication in severe LVOTO<br>• mWHO (II–III) and CARPREG II lack HCM-specific validated variables ([[sources/cmp-pregnancy-jaccadv-2026\|JACC Adv 2026]]) | Strong |
+| Exercise and sports | • Abandon universal exercise restriction for most HCM patients<br>• Preserve recreational activity for cardiometabolic health | • AHA 2024/2026: universal restriction Class III: No Benefit; vigorous recreation Class IIa; competitive sport Class IIb after expert SDM ([[sources/competitive-sports-aha-2025\|AHA 2025 Sports]])<br>• ESC 2023 discourages high-intensity/competitive sport in high-risk disease; ESC 2022 Class IIb in low-risk asymptomatic adults | Mixed |
+| Perioperative management | • Avoid inotropes, tachycardia, preload depletion, and peripheral vasodilation (Class 3: Harm, [[sources/periop-aha-2024\|AHA 2024 Periop]])<br>• Treat hypotension with phenylephrine or norepinephrine and volume | • Intraoperative TEE is Class 2a for hemodynamic instability or unexplained deterioration<br>• Neuraxial spinal/epidural anesthesia risks abrupt sympatholytic vasodilation | Strong |
+
+## Detailed Discussion
 
 ### Management by Physiology
 
-The phenotype, not the label, sets the target. The same drug is correct in one row and inert in another.
+Physiology, not the diagnostic label alone, determines the therapeutic target ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]]; [[sources/HCM-NEJM-2025|NEJM 2025]]):
 
-| Stage | Physiology | Therapeutic target | First-line | Escalation |
-|---|---|---|---|---|
-| Obstructive, hypercontractile | Systolic anterior motion of the mitral valve with basal septal hypertrophy; dynamic gradient | Relieve the gradient | Non-vasodilating beta-blocker | Calcium-channel blocker → disopyramide → cardiac myosin inhibitor → septal reduction |
-| Nonobstructive, hypercontractile | Diastolic dysfunction, subendocardial ischaemia and microvascular disease with a preserved ejection fraction | Slow remodelling and treat symptoms | Valsartan in early disease (IIb); otherwise standard heart-failure care | No guideline-endorsed therapy; aficamten has positive phase 3 data (ACACIA-HCM) |
-| Burned out / fibrotic | Cavity dilatation and LVEF <50% | Treat systolic heart failure | Guideline-directed heart-failure therapy | Transplantation or left ventricular assist assessment |
+| Stage | Physiology | Therapeutic Target | First-Line | Escalation |
+| --- | --- | --- | --- | --- |
+| Obstructive, hypercontractile | Systolic anterior motion of mitral valve with basal septal hypertrophy; dynamic gradient | Relieve the gradient | Non-vasodilating beta-blocker | CCB, disopyramide, cardiac myosin inhibitor, or septal reduction |
+| Nonobstructive, hypercontractile | Diastolic dysfunction, subendocardial ischemia, and microvascular disease with preserved EF | Slow remodeling and treat symptoms | Valsartan in early disease (IIb); standard HF care | No guideline-endorsed therapy; aficamten has positive phase 3 data ([[sources/aficamten-acaciahcm-nejm-2026\|ACACIA-HCM]]) |
+| Burned out / fibrotic | Cavity dilation and LVEF <50% | Treat systolic heart failure | Guideline-directed HF therapy | Transplantation or LVAD evaluation |
 
-(Sources: [[sources/esc-cmp-2023]], rating: very high; [[sources/HCM-AHA-2024]], rating: very high; [[sources/HCM-NEJM-2025]], rating: very high; [[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
+### LVOT Obstruction and Medical Therapy
 
-### LVOT Obstruction: Physiology and Medical Therapy
-
-- **Definition and threshold.** LVOTO is a peak Doppler gradient ≥30 mmHg; the treatment threshold is ≥50 mmHg. Approximately 70% of patients have subaortic muscular obstruction. ([[sources/esc-cmp-2023]], rating: very high; [[sources/HCM-NEJM-2025]], rating: very high)
-- **Obstruction is dynamic and varies inversely with LV volume,** worsening with upright posture, Valsalva, exercise and inotropes and improving with increased preload and afterload. It reflects the hypertrophied basal septum together with systolic anterior motion of the mitral valve. This volume-dependence explains most of the drug rules below. ([[sources/HCM-NEJM-2025]])
-- **Stepwise pharmacotherapy** runs from a non-vasodilating beta-blocker through verapamil or diltiazem and disopyramide to a cardiac myosin inhibitor; the ESC 2023 and AHA 2024 grades for each step are tabulated side by side on [[concepts/LVOTO]]. ([[sources/esc-cmp-2023]]; [[sources/HCM-AHA-2024]], rating: very high)
-- **Drugs to avoid.** Nitrates, phosphodiesterase-5 inhibitors and digoxin reduce preload or increase contractility and worsen obstruction. ([[sources/esc-cmp-2023]])
-- **Septal reduction is offered** for LVOTO ≥50 mmHg with NYHA III–IV symptoms refractory to maximal therapy (Class I); see below. ([[sources/esc-cmp-2023]])
+LVOTO is defined as a peak Doppler gradient >=30 mmHg, with **>=50 mmHg** as the threshold for invasive treatment; ~70% of patients exhibit subaortic muscular obstruction ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/HCM-NEJM-2025|NEJM 2025]]). Dynamic obstruction varies inversely with LV volume, worsening with upright posture, Valsalva, exercise, and inotropes while improving with increased preload and afterload. Stepwise therapy proceeds from a non-vasodilating beta-blocker through verapamil or diltiazem and disopyramide to a cardiac myosin inhibitor; side-by-side ESC 2023 and AHA 2024 grading is on [[concepts/LVOTO|LVOTO]]. Nitrates, PDE-5 inhibitors, and digoxin reduce preload or increase contractility and must be avoided.
 
 ### Cardiac Myosin Inhibitors
 
-- **Mechanism.** Mavacamten and aficamten reduce actin–myosin cross-bridge formation, lowering contractility and relieving the gradient without vasodilation — the first therapy directed at the sarcomeric abnormality rather than at loading. See [[entities/Mavacamten]] and [[entities/Aficamten]].
-- **The two obstructive trials point the same way.** Aficamten improved peak oxygen consumption by 1.7 ml/kg/min over placebo on background therapy in SEQUOIA-HCM, and in MAPLE-HCM it beat metoprolol monotherapy on every objective endpoint — metoprolol lowered heart rate by 23.4 bpm and moved neither the gradient, NT-proBNP nor LAVi. Trial sizes, gradient responses, washout behaviour and the nonobstructive data are tabulated on [[concepts/LVOTO]]. ([[sources/aficamten-sequoiahcm-nejm-2024]], rating: very high; [[sources/aficamten-maplehcm-nejm-2025]], rating: very high)
-- **Dose-limiting effect is systolic dysfunction, and its frequency follows the titration target.** Mavacamten produced LVEF <50% in 21.5% versus 1.7% with placebo over 48 weeks in nonobstructive disease; aficamten produced it in 10.5% versus 0.8% when titrated to the maximum tolerated dose, against 1–3.5% in the obstructive trials that titrated to the minimum effective dose. Serial echocardiographic monitoring is mandatory either way. ([[sources/mavacamten-odysseyhcm-nejm-2025]], rating: very high; [[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
-- **Aficamten is the first myosin inhibitor to meet its primary endpoints without obstruction.** In ACACIA-HCM (517 patients, 160 sites, 19 countries), aficamten 5–20 mg improved KCCQ-CSS by 3.0 points (P=0.02) and peak oxygen uptake by 0.67 ml/kg/min (P=0.003) at 36 weeks, with NYHA improvement in 41.9% versus 27.8% and NT-proBNP reduced by 57%. The effect is roughly a third of aficamten's obstructive effect size — the comparison is drawn out on [[concepts/LVOTO]] — and it does not settle the negative ODYSSEY-HCM result with mavacamten. ([[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
-- **2026 AHA/ACC reaffirmation.** The December 2026 Surveillance Committee update formally replaces the 2024 guideline and keeps all COR/LOE recommendations verbatim (including Class I, LOE B-R at step 3, Class I discontinuation for persistent LVEF <50%, and Class III: Harm for mavacamten in pregnancy), updating only Top Take-Home Message #6 to reflect approval of additional agents in the cardiac myosin inhibitor class. The body text still names only mavacamten (noting LVEF <50% in 7% to 10% in approval studies and citing only a 2023 phase 2 aficamten study) and does not incorporate 2024–2026 phase 3 trials (SEQUOIA-HCM, MAPLE-HCM, ODYSSEY-HCM, ACACIA-HCM). ([[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]], rating: very high)
-- **Mavacamten is absolutely contraindicated in pregnancy** (Class III: Harm), which converts the decision to start one into a pre-conception surgical decision — see below. ([[sources/HCM-AHA-2024]])
+- **Mechanism and LVEF monitoring:** **Mavacamten (Camzyos)** and **aficamten** inhibit actin-myosin cross-bridge formation, reducing hypercontractility and relieving obstruction without vasodilation ([[entities/Mavacamten|mavacamten]]; [[entities/Aficamten|aficamten]]). Serial echocardiographic **LVEF monitoring** is mandatory because the dose-limiting toxicity is reversible systolic dysfunction, whose incidence tracks the titration strategy: in obstructive trials targeting minimum effective dose, LVEF <50% occurred in 1–3.5% with aficamten, whereas maximum-tolerated-dose titration in nonobstructive disease yielded **21.5% vs 1.7%** with mavacamten over 48 weeks ([[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]]) and **10.5% vs 0.8%** with aficamten over 36 weeks ([[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM]]).
+- **Obstructive phase 3 evidence:** On background therapy in [[sources/aficamten-sequoiahcm-nejm-2024|SEQUOIA-HCM]], aficamten improved peak VO2 by **1.7 ml/kg/min** versus placebo and met all 10 secondary endpoints. In [[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]], aficamten monotherapy outperformed metoprolol monotherapy across every objective endpoint; metoprolol reduced heart rate by 23.4 bpm without improving gradient, NT-proBNP, or LAVi.
+- **Nonobstructive phase 3 evidence:** [[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]] (580 patients, 201 centers, 22 countries, 48 weeks) showed mavacamten did not improve peak VO2 (P=0.07) or KCCQ-CSS (P=0.06) despite a geometric mean NT-proBNP ratio of 0.41 (59% reduction); LVEF <50% occurred in 21.5% vs 1.7%, and serious heart failure events in 6.6% vs 1.7%. Conversely, [[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM]] (517 patients, 160 sites, 19 countries, 36 weeks, 5–20 mg) improved KCCQ-CSS by **3.0 points (P=0.02)** and peak VO2 by **0.67 ml/kg/min (P=0.003)**, with NYHA improvement in 41.9% vs 27.8% and NT-proBNP reduced by 57%. Effect size is roughly one-third of obstructive gains.
+- **2026 AHA/ACC reaffirmation:** [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]] retains all 2024 COR/LOE recommendations verbatim (Class I, LOE B-R at step 3; Class I discontinuation for persistent LVEF <50%; Class III: Harm in pregnancy) and pluralizes Top Take-Home Message #6 for additional approved agents. Body text still cites only mavacamten (LVEF <50% in 7–10% of approval studies) and a 2023 phase 2 aficamten study, omitting 2024–2026 phase 3 trials.
 
 ### Septal Reduction Therapy
 
-- **Indication and outcomes.** Surgical myectomy and alcohol septal ablation are offered for LVOTO ≥50 mmHg with NYHA III–IV symptoms refractory to maximal medical therapy (Class I). In the SHaRe registry of 10,225 patients, 18% underwent septal reduction — 75% myectomy — with 0.4% thirty-day mortality and 0.6% annual mortality, and repeat reduction more frequent after ablation. Myectomy is durable in experienced hands, including in children. Indications, operative technique, the myectomy-versus-ablation comparison and apical myectomy are on [[concepts/Septal-Reduction-Therapy]]. ([[sources/esc-cmp-2023]], rating: very high; [[sources/HCM-NEJM-2025]], rating: very high)
-- **Document the result after the procedure.** Post-septal ablation assessment must measure both resting and provoked gradients; a residual provocable gradient ≥50 mmHg indicates an incomplete result. ([[sources/hemodynamics-circ-2012]], rating: high)
+Surgical myectomy and alcohol septal ablation carry Class I indications for LVOTO >=50 mmHg with drug-refractory NYHA III–IV symptoms ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/HCM-NEJM-2025|NEJM 2025]]). In the SHaRe registry (10,225 patients), 18% underwent septal reduction (75% myectomy), achieving 0.4% 30-day mortality and 0.6% annual mortality; repeat reduction was more frequent after alcohol ablation. Post-procedural invasive assessment must record both resting and provoked gradients, as a residual provoked gradient >=50 mmHg defines an incomplete result ([[sources/hemodynamics-circ-2012|Circulation 2012]], rating: high). Technique, ablation comparison, and apical myectomy details appear on [[concepts/Septal-Reduction-Therapy|septal reduction therapy]].
 
 ### Nonobstructive and End-Stage Disease
 
-- **Nonobstructive HCM is about one third of overt disease,** and its long-term mortality does not differ significantly from obstructive disease. Five to ten per cent progress to "burned-out" HCM with cavity dilatation and loss of obstruction, requiring transplantation or left ventricular assist support. ([[sources/HCM-NEJM-2025]], rating: very high)
-- **An LVEF <50% in HCM is not equivalent to an LVEF <50% in other disease.** It corresponds physiologically to an LVEF of 35–40% in non-HCM systolic heart failure, and 6–8% of patients present this way. Annual mortality in patients with extensive fibrosis is approximately 2%. ([[sources/HCM-NEJM-2025]])
-- **The physiology dictates the target.** Hypercontractile physiology is treated by relieving obstruction; fibrotic physiology is treated as classic heart failure, including consideration of transplantation. ([[sources/HCM-NEJM-2025]])
-- **Valsartan may slow remodelling in early disease** (Class IIb, Level B-R; AHA 2024). Eligible patients are ≤45 years with a pathogenic or likely pathogenic sarcomeric variant, mild phenotype (NYHA I–II), maximum wall thickness 13–25 mm, no secondary-prevention ICD and no AF. The recommendation rests on a single trial of 178 patients. ([[sources/HCM-AHA-2024]], rating: very high)
-- **The randomised evidence in this phenotype is now split, and the split follows the drug.** ODYSSEY-HCM randomised 580 symptomatic patients across 201 centres in 22 countries for 48 weeks: mavacamten did not improve peak oxygen consumption (P=0.07) or KCCQ-CSS (P=0.06) versus placebo, despite a geometric mean NT-proBNP ratio of 0.41. LVEF fell below 50% in 21.5% versus 1.7%, and serious heart failure events occurred in 6.6% versus 1.7%. ([[sources/mavacamten-odysseyhcm-nejm-2025]], rating: very high)
-- **Aficamten then met both endpoints in the same phenotype**, improving KCCQ-CSS by 3.0 points (P=0.02) and peak oxygen uptake by 0.67 ml/kg/min (P=0.003) over 36 weeks, with NT-proBNP reduced by 57% and LVEF <50% in 10.5% versus 0.8%. The magnitude is small — below the conventional 5-point and 1.0 ml/kg/min thresholds — and the trial was not powered for clinical outcomes. ([[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
-- **The explanatory mechanism is unchanged:** symptoms in nonobstructive disease are driven by diastolic dysfunction, subendocardial ischaemia, reduced LV compliance and microvascular disease. Myosin inhibition addresses the hypercontractile component only, which is why the effect here is a fraction of the obstructive effect rather than absent. **No guideline endorses pharmacotherapy for symptomatic nonobstructive HCM.** ([[sources/aficamten-acaciahcm-nejm-2026]]; [[sources/HCM-AHA-2024]], rating: very high)
+Nonobstructive HCM accounts for ~30% of overt disease, with overall mortality similar to obstructive disease, yet **5–10%** progress to burned-out dilation requiring transplantation or LVAD ([[sources/HCM-NEJM-2025|NEJM 2025]]). Crucially, LVEF <50% in HCM (6–8% of presentations) corresponds physiologically to LVEF 35–40% in non-HCM systolic heart failure, and extensive fibrosis carries ~2% annual mortality. Valsartan holds a Class IIb (LOE B-R) recommendation in early sarcomeric disease (age <=45 y, pathogenic/likely pathogenic variant, NYHA I–II, wall thickness 13–25 mm, no secondary-prevention ICD or AF), resting on one 178-patient trial ([[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]]). Symptoms in nonobstructive disease reflect diastolic dysfunction, subendocardial ischemia, reduced LV compliance, and microvascular disease rather than pure hypercontractility, explaining attenuated myosin-inhibitor responses and the absence of guideline endorsement.
 
 ### Ventricular Tachycardia and Electrical Storm
 
-- **Monomorphic VT in HCM is usually scar-mediated and ablatable.** In the largest ablation cohort, 25 of 28 mapped VTs were scar-mediated three-dimensional re-entries; long-term success after the index procedure was 83.3% in apical aneurysm, 73.3% in lateral wall, and 0% in superior basal and septal circuits. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **Apical aneurysm VT has a characteristic ECG and a favourable ablation response.** The ECG shows northwest axis and QS complexes across the lateral precordial leads; endocardial low-voltage areas and late potentials are present in about 80%; endocardial ablation achieved 100% acute success and 86.7% freedom from recurrence at 12 months in the original series. ([[sources/apical-hcm-vt-ablation-jacep-2018]], rating: medium)
-- **Pooled observational data support ablation for drug-refractory HCM-VT:** 84.5% acute success, 70.2% freedom after the index procedure, 82.8% after the last ablation, 27.9% requiring repeat procedures, and a 9.1% complication rate. ([[sources/hcm-vt-ablation-meta-jce-2023]], rating: medium)
-- **Electrical storm in HCM is usually monomorphic VT and often responds to amiodarone and beta-blockers.** In the only dedicated cohort, ablation was not associated with lower recurrence or better survival; in-hospital mortality was 9% and 26% died over 18 months. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
-- **An ICD remains necessary after ablation**, and apical aneurysm is a high-risk phenotype. Full detail: [[concepts/VT-in-HCM]].
+- **Scar-mediated monomorphic VT:** In the largest mapped cohort, 25 of 28 VTs were scar-mediated three-dimensional reentries; index-procedure long-term success reached **83.3% in apical aneurysm**, **73.3% in lateral wall**, and **0% in superior basal or septal circuits** ([[sources/hcm-vt-ablation-jacep-2025|JACCEP 2025 VT]], rating: high).
+- **Apical aneurysm VT:** Classic ECG shows northwest axis and lateral precordial QS complexes; endocardial low-voltage areas and late potentials occur in ~80%. Endocardial ablation achieved 100% acute success and 86.7% 12-month arrhythmia freedom ([[sources/apical-hcm-vt-ablation-jacep-2018|JACCEP 2018]], rating: medium).
+- **Pooled ablation outcomes:** Meta-analysis reports 84.5% acute success, 70.2% freedom after index ablation, 82.8% after final ablation, 27.9% repeat procedures, and 9.1% complications ([[sources/hcm-vt-ablation-meta-jce-2023|JCE 2023]], rating: medium).
+- **Electrical storm:** Usually monomorphic VT responding to amiodarone and beta-blockers; in the sole dedicated cohort, ablation showed no association with lower recurrence or improved survival (in-hospital mortality 9%; 18-month mortality 26%; [[sources/hcm-electrical-storm-jacep-2025|JACCEP 2025 Storm]], rating: medium). An ICD remains mandatory after ablation. See [[concepts/VT-in-HCM|VT in HCM]] and [[concepts/Electrical-Storm|electrical storm]].
 
 ### Atrial Fibrillation
 
-- **Anticoagulation is mandatory for all patients with clinical AF, independent of CHA₂DS₂-VASc** (Class I, Level B-NR). Strokes occur in patients with a score of zero, so the score cannot be used to withhold therapy. See [[concepts/NOAC-AF-Management]]. ([[sources/HCM-AHA-2024]], rating: very high)
-- **AF affects about one quarter of symptomatic patients,** and CHA₂DS₂-VASc does not identify those at high risk of death. ([[sources/HCM-NEJM-2025]], rating: very high)
-- **Rhythm control is preferred over rate control** because AF is poorly tolerated in a stiff, preload-dependent ventricle. Antiarrhythmics are sotalol, dofetilide or amiodarone, followed by catheter ablation. ([[sources/HCM-AHA-2024]]; [[sources/HCM-NEJM-2025]])
-- **Extended ambulatory monitoring** for AF screening is Class I, upgraded from IIa, performed annually in high-risk patients identified by the HCM-AF score or by risk factors. ([[sources/HCM-AHA-2024]])
-- **Ablation outcome depends on genotype.** In a single-centre retrospective comparison of 27 patients, MYBPC3- or MYH7-positive patients had more left atrial fibrosis on electroanatomical mapping (12.3% abnormal voltage versus 5.7%) despite similar atrial pressures. Freedom from AF at 12 months was similar — about 75% versus 73% — but gene-positive patients required more procedures (1.67 versus 1.20; P=0.03), all remained on antiarrhythmic drugs, and fibrosis progressed at redo procedures. See [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]] and [[concepts/Catheter-Ablation-AF]]. ([[sources/MYBPC3-MYH7-JACCEP-2024]], rating: medium)
+- **Anticoagulation (Class I):** AF affects ~25% of symptomatic patients, and CHA2DS2-VASc fails to stratify thromboembolic or mortality risk; strokes occur at a score of zero ([[sources/HCM-NEJM-2025|NEJM 2025]]; [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]]). Anticoagulation is Class I (LOE B-NR) for all clinical AF independent of CHA2DS2-VASc (see [[concepts/NOAC-AF-Management|NOAC AF management]]).
+- **Rhythm control and screening:** Rhythm control (sotalol, dofetilide, amiodarone, or catheter ablation) is preferred over rate control because AF is poorly tolerated in a stiff, preload-dependent ventricle. Extended ambulatory screening is Class I annually in high-risk patients via the HCM-AF score.
+- **Genotype-specific ablation outcomes:** In a single-center comparison of 27 ablation patients, MYBPC3/MYH7 carriers had more left atrial fibrosis (12.3% vs 5.7% abnormal voltage) despite similar pressures; 12-month AF freedom was comparable (~75% vs 73%), but gene-positive patients required more procedures (1.67 vs 1.20; P=0.03), remained on antiarrhythmics, and showed progressive fibrosis at redo ablation ([[sources/MYBPC3-MYH7-JACCEP-2024|JACCEP 2024]], rating: medium). See [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]] and [[concepts/Catheter-Ablation-AF|catheter ablation of AF]].
 
 ### Pregnancy and Preconception Planning
 
-- **Mavacamten is absolutely contraindicated in pregnancy** (Class III: Harm; AHA 2024). Pregnant patients should be managed at a comprehensive HCM centre. ([[sources/HCM-AHA-2024]], rating: very high)
-- **HCM is generally well tolerated.** Maternal mortality is 0.2%, with no difference between obstructive and nonobstructive disease in ROPAC. A 2025 propensity-matched analysis found no difference in 10-year all-cause mortality between parous and nulliparous women, and in earlier data covering 127 women and 271 pregnancies fewer than 10% had symptom exacerbation. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium; [[sources/HCM-AHA-2024]])
-- **Risk concentrates in three settings:** severe hypertrophy, a resting or provocable gradient above 100 mmHg, and a personal or family history of severe arrhythmia. These patients need individualised delivery planning rather than general reassurance. ([[sources/cmp-pregnancy-jaccadv-2026]])
-- **The myosin inhibitor contraindication converts a pharmacological decision into a surgical one.** Where LVOTO is severe enough that a myosin inhibitor would otherwise be started, myectomy should be performed before pregnancy — a pre-conception indication driven partly by teratogenicity rather than by a change in the myectomy criteria. See [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]].
-- **Haemodynamic principle.** Pregnancy increases blood volume and stroke volume, mildly dilates the LV and can lower the dynamic gradient — but reduced preload, tachycardia or excessive vasodilation worsen obstruction. Avoid hypovolaemia and Valsalva, and do not diurese aggressively.
-- **Intrapartum management.** Treat hypotension promptly with phenylephrine, a pure alpha agonist that avoids tachycardia, together with volume to maintain preload. In severe LVOTO an assisted second stage — labour to full dilatation, labour down, then instrumental delivery without maternal pushing — avoids the haemodynamic cost of prolonged Valsalva. Neuraxial anaesthesia is preferred for most patients. ([[sources/cmp-pregnancy-jaccadv-2026]])
-- **If LVOTO is uncorrected,** beta-blockers or calcium channel blockers are used where LVEF is normal. Beta-blockers remain first-line for arrhythmia; amiodarone is reserved for life-threatening arrhythmia as a single dose.
-- **Risk scores are inadequate.** HCM is mWHO class II–III. CARPREG II recognises LVOTO and ventricular dysfunction as adverse predictors but contains no HCM-specific variables validated in pregnancy cohorts, and neither tool accounts for genotype. See [[concepts/mWHO-Classification]]. ([[sources/cmp-pregnancy-jaccadv-2026]])
+- **Risk profile and prognosis:** HCM is generally well tolerated in pregnancy (maternal mortality 0.2%, with no obstructive vs nonobstructive difference in ROPAC; 10-year mortality equivalent in parous vs nulliparous matched cohorts; <10% symptom exacerbation across 127 women/271 pregnancies; [[sources/cmp-pregnancy-jaccadv-2026|JACC Adv 2026]], rating: medium; [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]]). High-risk features requiring individualized delivery plans are severe hypertrophy, gradient >100 mmHg, and severe prior or familial arrhythmia.
+- **Preconception and intrapartum management:** Because mavacamten is **Class III: Harm**, severe LVOTO warranting myosin inhibition converts into a **preconception myectomy** indication. Maintain preload, avoid hypovolemia, Valsalva, and aggressive diuresis, treat hypotension with phenylephrine plus volume, prefer neuraxial anesthesia carefully, and use an assisted second stage (no prolonged pushing) in severe LVOTO.
+- **Pharmacotherapy and scoring limits:** Beta-blockers or calcium channel blockers manage uncorrected LVOTO with preserved LVEF; beta-blockers lead arrhythmia care, reserving single-dose amiodarone for life-threatening events. HCM maps to mWHO class II–III, and neither mWHO nor CARPREG II captures HCM-specific validated predictors or genotype. See [[concepts/Pregnancy-in-Genetic-Cardiomyopathy|pregnancy in genetic cardiomyopathy]] and [[concepts/mWHO-Classification|mWHO classification]].
 
-### Exercise and Competitive Sport
+### Exercise, Competitive Sport, and Perioperative Care
 
-- **AHA 2024 reversed the default.** Universal restriction from vigorous activity or competitive sport is not indicated for most patients (Class III: No Benefit). Vigorous recreational activity is reasonable after annual expert evaluation (Class IIa), and competitive sport may be considered by HCM-experienced providers (Class IIb). ([[sources/HCM-AHA-2024]], rating: very high)
-- **ESC 2023 individualises instead.** High-intensity exercise and competitive sport are discouraged in high-risk patients, while genotype-positive, phenotype-negative patients without symptoms or risk factors may participate. ESC 2022 allows high-intensity exercise in asymptomatic adults without risk markers as Class IIb. See [[concepts/HCM-Exercise]]. ([[sources/esc-cmp-2023]], rating: very high; [[sources/VA-SCD-ESC-2022]], rating: very high)
-- **The 2025 sports statement separates genotype from phenotype.** Genotype-positive, phenotype-negative athletes can compete, since low arrhythmic risk is well established. Clinical HCM makes competitive sport reasonable to consider after comprehensive expert assessment with shared decision-making, supported by LIVE-HCM — which found no increase in malignant ventricular arrhythmia in HCM patients exercising vigorously — and by multicentre registry data showing low breakthrough event rates. ([[sources/competitive-sports-aha-2025]], rating: very high)
-- **An ICD should not be implanted solely to enable sport.** Inappropriate shock risk is about 5% per year and device-related complication risk about 4% per year. Athletes who stop competing should be told that recreational activity remains important for health and longevity. See [[concepts/Sports-Cardiology-SDM]]. ([[sources/competitive-sports-aha-2025]])
+- **Exercise and sports:** Supported by LIVE-HCM and low registry event rates, [[sources/competitive-sports-aha-2025|AHA/ACC 2025 Sports]] and [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]] allow genotype-positive, phenotype-negative athletes to compete and endorse expert shared decision-making for clinical HCM (Class IIa vigorous recreation; Class IIb competitive sport; Class III: No Benefit universal restriction). ESC 2023 remains more cautious in high-risk clinical disease, whereas ESC 2022 permits high-intensity exercise in low-risk asymptomatic adults (Class IIb). **Never implant an ICD solely to enable sport** (~5%/year inappropriate shocks; ~4%/year device complications). See [[concepts/HCM-Exercise|HCM exercise]] and [[concepts/Sports-Cardiology-SDM|sports cardiology SDM]].
+- **Perioperative care:** Four factors carry **Class 3: Harm** during noncardiac surgery ([[sources/periop-aha-2024|AHA 2024 Periop]], rating: very high); intraoperative TEE is **Class 2a** for instability. See [[concepts/Perioperative-Cardiovascular-Assessment|perioperative cardiovascular assessment]].
 
-### Perioperative Care
+| Factor (Class 3: Harm) | Mechanism | Preferred Substitute |
+| --- | --- | --- |
+| Inotropes (dobutamine, milrinone) | Raise contractility, empty cavity, worsen systolic anterior motion | Phenylephrine or norepinephrine |
+| Tachycardia | Shortens diastole and impairs ventricular filling | Rate control; avoid chronotropes |
+| Excessive preload reduction | Low LV volume intensifies obstruction | Intravenous fluid to preserve preload; avoid aggressive diuresis |
+| Peripheral vasodilation | Lower afterload raises outflow gradient | Vasoconstrictors; avoid abrupt sympatholysis from spinal/epidural anesthesia |
 
-**Four factors constitute a Class 3 Harm** in obstructive HCM during non-cardiac surgery, and each has a defined substitute. ([[sources/periop-aha-2024]], rating: very high)
+## Other Subtopics & Evidences
 
-| Factor | Mechanism | What to do instead |
-|---|---|---|
-| Inotropic agents (dobutamine, milrinone) | Raise contractility, which empties the cavity and worsens systolic anterior motion | Phenylephrine or norepinephrine — vasopressors are preferred to inotropes, which are contraindicated |
-| Tachycardia | Shortens diastole and reduces filling | Control the rate; avoid chronotropes |
-| Excessive preload reduction | A low-volume ventricle obstructs more | Intravenous fluid to hold preload; avoid aggressive diuresis |
-| Peripheral vasodilation | Falling afterload increases the gradient | Vasoconstrictors; avoid spinal or epidural anaesthesia, which produces abrupt sympatholytic vasodilation |
+- **Cardiometabolic comorbidity:** Obesity, hypertension, diabetes, and obstructive sleep apnea are highly prevalent in HCM and worsen prognosis; intensive modification is core disease therapy rather than an adjunct ([[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]]).
+- **Emerging gene-targeted therapies:** Early clinical strategies include CRISPR correction of MYH7, siRNA silencing, and phase 1b MYBPC3 gene replacement, paired with proteomic kinase/hypoxia-inducible profiling and AI screening for genotype-positive, phenotype-negative disease ([[sources/HCM-NEJM-2025|NEJM 2025]]).
 
-- **Intraoperative TEE is reasonable** (Class 2a) in haemodynamically unstable patients and for unexplained intraoperative deterioration, allowing real-time assessment of obstruction severity and volume status. ([[sources/periop-aha-2024]])
-- See [[concepts/Perioperative-Cardiovascular-Assessment]].
+## Knowledge Gaps
 
-### Cardiometabolic Comorbidity
+1. **Beta-blocker priority vs MAPLE-HCM:** Both major guidelines maintain beta-blockers as Class I step 1, yet aficamten monotherapy beat metoprolol across all objective endpoints ([[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]]). No guideline has revised step ordering, and no head-to-head trial compares myosin inhibitors with disopyramide.
+2. **Nonobstructive biomarker-clinical paradox:** [[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]] (-59% NT-proBNP, null primary) and [[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM]] (-57% NT-proBNP, positive primary) achieved nearly identical wall-stress reductions with divergent clinical results; whether differences reflect drug pharmacology, dosing targets, or baseline severity (KCCQ-CSS 56.9 vs 65.7) remains unresolved.
+3. **Sub-MCID trial success without guideline endorsement:** ACACIA-HCM gains (+3.0 KCCQ-CSS, +0.67 ml/kg/min) fall below conventional 5-point and 1.0 ml/kg/min thresholds for which the trial was powered, leaving guideline committees without an established MCID standard for nonobstructive approval.
+4. **Dose-toxicity margin of myosin inhibition:** LVEF <50% reached 21.5% with mavacamten and 10.5% with aficamten in nonobstructive trials (~3-fold obstructive rates). Population-level rare harms and optimal titration targets remain unquantified outside strict serial echocardiographic surveillance.
+5. **Valsartan evidence vs myosin-inhibitor null data:** Class IIb valsartan rests on one 178-patient trial in early disease despite null targeted contractility-lowering results in [[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]].
+6. **Observational comparisons in SRT, exercise, AF, and pregnancy:** No RCT compares myectomy vs alcohol ablation or competitive sports restriction vs participation; genotype-positive AF ablation data stem from 27 patients in one center ([[sources/MYBPC3-MYH7-JACCEP-2024|JACCEP 2024]]); and pregnancy scores lack HCM-specific or genotype calibration ([[sources/cmp-pregnancy-jaccadv-2026|JACC Adv 2026]]).
 
-- **Obesity, hypertension, diabetes and obstructive sleep apnoea are highly prevalent in HCM and worsen prognosis.** Intensive modification is a core component of management rather than an optional adjunct. ([[sources/HCM-AHA-2024]], rating: very high)
+## Related Topics & Sources
 
-### Emerging Therapies
+### Entities & Concepts
+- **Parent hub & siblings:** [[entities/HCM|Hypertrophic Cardiomyopathy (HCM)]], [[concepts/HCM-Risk-SCD|HCM Risk-SCD]], [[concepts/HCM-Mechanism|HCM Mechanism]], [[concepts/VT-in-HCM|VT in HCM]]
+- **Drugs & interventions:** [[entities/Mavacamten|Mavacamten]], [[entities/Aficamten|Aficamten]], [[concepts/LVOTO|LVOTO]], [[concepts/Septal-Reduction-Therapy|Septal Reduction Therapy]], [[Drug-index|Drug Index]]
+- **Arrhythmias & atrial substrate:** [[concepts/Electrical-Storm|Electrical Storm]], [[concepts/NOAC-AF-Management|NOAC AF Management]], [[concepts/Atrial-Cardiomyopathy|HCM Atrial Myopathy]], [[concepts/Catheter-Ablation-AF|Catheter Ablation of AF]]
+- **Special populations & phenocopies:** [[concepts/Pregnancy-in-Genetic-Cardiomyopathy|Pregnancy in Genetic Cardiomyopathy]], [[concepts/mWHO-Classification|mWHO Classification]], [[concepts/HCM-Exercise|HCM Exercise]], [[concepts/Sports-Cardiology-SDM|Sports Cardiology SDM]], [[concepts/Perioperative-Cardiovascular-Assessment|Perioperative Cardiovascular Assessment]], [[entities/Anderson-Fabry-Disease|Anderson-Fabry Disease]], [[entities/ATTR-Amyloidosis|ATTR Amyloidosis]]
 
-- **Gene-targeted approaches are entering early trials:** CRISPR correction of MYH7, siRNA silencing and MYBPC3 replacement in phase 1b, with proteomic profiling of kinase and hypoxia-inducible pathways and AI detection of gene-positive, phenotype-negative disease as parallel strategies. ([[sources/HCM-NEJM-2025]], rating: very high)
+### Key Sources
 
-## Contradictions / Open Questions
-
-- **Beta-blockers are Class I first-line yet inferior on every objective endpoint.** Both AHA 2024 and ESC 2023 make beta-blockade step 1 and place myosin inhibitors at step 3 or 4. MAPLE-HCM then showed aficamten monotherapy beating metoprolol monotherapy on peak oxygen consumption, gradient, NT-proBNP and LAVi, while metoprolol improved nothing despite a 23.4 bpm heart-rate fall. No guideline has been revised, and the trial compared against a beta-blocker rather than against disopyramide, so the ordering of steps 3 and 4 remains untested. ([[sources/aficamten-maplehcm-nejm-2025]], rating: very high)
-- **The biomarker–clinical dissociation was attributed to the phenotype, but it has turned out to be drug-specific.** ODYSSEY-HCM achieved a 59% NT-proBNP reduction with no improvement in either primary clinical endpoint, which was read as evidence that lowering wall stress cannot relieve symptoms generated by diastolic, ischaemic and microvascular disease. ACACIA-HCM then produced an almost identical 57% NT-proBNP reduction **and met both endpoints**. Either the aficamten effect is real and the mavacamten result was a dosing or population artefact, or the ACACIA endpoints crossed thresholds that are not clinically meaningful. Both readings are available from the published data and no trial separates them. ([[sources/mavacamten-odysseyhcm-nejm-2025]], rating: very high; [[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
-- **Two positive-looking endpoints, both below the thresholds the trials themselves use.** ACACIA-HCM's 3.0 KCCQ-CSS points fall short of the 5-point change conventionally taken as clinically important, and 0.67 ml/kg/min falls short of the 1.0 ml/kg/min minimal clinically important difference SEQUOIA-HCM applied to its own positive result. The trial was powered for 5 points and 1.0 ml/kg/min, so it succeeded at two-thirds of the designed effect size. A guideline committee asked to place a therapy on this evidence would be working below every MCID the field has previously used — and none has yet done so. ([[sources/aficamten-acaciahcm-nejm-2026]], rating: very high; [[sources/aficamten-sequoiahcm-nejm-2024]], rating: very high)
-- **Nonobstructive HCM now has a positive trial and no guideline recommendation.** Neither AHA 2024 (reaffirmed verbatim in December 2026) nor ESC 2023 contains a class recommendation for cardiac myosin inhibition in nonobstructive disease, so a clinician reading ACACIA-HCM has evidence and no indication. Whether a future guideline update endorses a therapy whose population-mean benefit is below the accepted MCID, or declines to, is the open question the trial creates rather than answers. ([[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]], rating: very high; [[sources/HCM-AHA-2024]], rating: very high; [[sources/esc-cmp-2023]], rating: very high; [[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
-- **Myosin inhibitor safety at the population level is unquantified, and the dose–toxicity relationship is unresolved.** LVEF fell below 50% in 21.5% of mavacamten-treated patients in ODYSSEY-HCM against 1.7% on placebo, and in 10.5% of aficamten-treated patients in ACACIA-HCM against 0.8% — threefold the rate aficamten produced at minimum effective dose in obstructive trials. Whether the higher exposure was necessary to achieve the ACACIA result or simply addable risk is not known, because the trial did not compare titration strategies. In obstructive disease the same mechanism is the therapeutic one, so the margin between gradient relief and systolic dysfunction is narrow and entirely dependent on adherence to serial imaging. No trial is powered to detect the rare harm. ([[sources/mavacamten-odysseyhcm-nejm-2025]]; [[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
-- **The guideline offers a weak recommendation in the population where the mechanism has failed.** AHA 2024 gives valsartan Class IIb for early nonobstructive disease on one 178-patient trial, while ODYSSEY-HCM showed the more targeted contractility-lowering strategy does not work in the same phenotype. Clinicians are therefore asked to accept a modest, single-trial remodelling claim in a disease where the definitive trial was negative. ([[sources/HCM-AHA-2024]], rating: very high; [[sources/mavacamten-odysseyhcm-nejm-2025]], rating: very high)
-- **Myectomy durability versus ablation invasiveness is unresolved.** Registry data show repeat septal reduction is more frequent after alcohol ablation, but no randomised comparison exists, and the less invasive option remains attractive in patients at surgical risk. The choice is being made on observational registry data with unmeasured confounding by baseline surgical risk. ([[sources/HCM-NEJM-2025]], rating: very high)
-- **Exercise advice depends on geography.** AHA 2024 states that universal restriction is not indicated (Class III: No Benefit) and allows competitive sport after expert assessment, while ESC 2023 continues to discourage high-intensity and competitive sport in high-risk patients. Neither position rests on randomised data, so an identical patient receives opposite advice depending on which guideline their physician follows. ([[sources/HCM-AHA-2024]]; [[sources/esc-cmp-2023]])
-- **Genotype-positive AF ablation achieves the same freedom from AF at a higher procedural cost.** Eventual rhythm outcome was similar at 12 months, but gene-positive patients required more procedures, remained on antiarrhythmic drugs and showed progressive fibrosis at redo. This argues that atrial myopathy in sarcomeric disease is progressive rather than a fixed substrate, and that a single successful ablation in a genotype-positive patient may not be durable — though the comparison is 12 patients against 15 in one centre. ([[sources/MYBPC3-MYH7-JACCEP-2024]], rating: medium)
-- **Pregnancy risk tools do not model HCM.** mWHO places HCM at class II–III and CARPREG II counts LVOTO and ventricular dysfunction as adverse predictors, yet neither contains HCM-specific variables validated in pregnancy cohorts nor accounts for genotype — the same genotype the AF literature shows determines atrial substrate. Pre-conception counselling is therefore extrapolated rather than predicted. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
-
-## Connections
-
-- Part of [[entities/HCM]] — the parent overview
-- Diagnosis, genetics and phenotype — [[concepts/HCM-Diagnosis-and-Phenotype]]
-- SCD risk and ICD selection — [[concepts/HCM-Risk-SCD]]
-- The mechanism behind obstruction and systolic failure — [[concepts/HCM-Mechanism]]
-- Outflow tract obstruction — [[concepts/LVOTO]]
-- Septal reduction — [[concepts/Septal-Reduction-Therapy]]
-- Myosin inhibitors — [[entities/Mavacamten]] and [[entities/Aficamten]]
-- Ventricular tachycardia and electrical storm — [[concepts/VT-in-HCM]] and [[concepts/Electrical-Storm]]
-- Risk calculator — [[concepts/HCM-Risk-SCD]]
-- AF and atrial substrate — [[concepts/NOAC-AF-Management]], [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]] and [[concepts/Catheter-Ablation-AF]]
-- Pregnancy and exercise — [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]], [[concepts/mWHO-Classification]], [[concepts/HCM-Exercise]] and [[concepts/Sports-Cardiology-SDM]]
-- Perioperative management — [[concepts/Perioperative-Cardiovascular-Assessment]]
-- Phenocopies that must be excluded before treating as HCM — [[entities/Anderson-Fabry-Disease]] and [[entities/ATTR-Amyloidosis]]
-- Drug index — [[Drug-index]]
-
-## Sources
-
+**Guidelines and statements**
 - [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]]
-- [[sources/esc-cmp-2023]]
-- [[sources/HCM-AHA-2024]]
-- [[sources/HCM-NEJM-2025]]
-- [[sources/VA-SCD-ESC-2022]]
-- [[sources/aficamten-sequoiahcm-nejm-2024]]
-- [[sources/aficamten-maplehcm-nejm-2025]]
-- [[sources/aficamten-acaciahcm-nejm-2026]]
-- [[sources/mavacamten-odysseyhcm-nejm-2025]]
-- [[sources/competitive-sports-aha-2025]]
-- [[sources/periop-aha-2024]]
-- [[sources/cmp-pregnancy-jaccadv-2026]]
-- [[sources/MYBPC3-MYH7-JACCEP-2024]]
-- [[sources/hcm-vt-ablation-jacep-2025]]
-- [[sources/hcm-vt-ablation-meta-jce-2023]]
-- [[sources/apical-hcm-vt-ablation-jacep-2018]]
-- [[sources/hcm-electrical-storm-jacep-2025]]
-- [[sources/hemodynamics-circ-2012]]
+- [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]]
+- [[sources/esc-cmp-2023|ESC 2023 Cardiomyopathies]]
+- [[sources/VA-SCD-ESC-2022|ESC 2022 VA-SCD]]
+- [[sources/competitive-sports-aha-2025|AHA/ACC 2025 Competitive Sports]]
+- [[sources/periop-aha-2024|AHA/ACC 2024 Perioperative]]
+
+**Reviews, trials, arrhythmias, and pregnancy**
+- [[sources/HCM-NEJM-2025|NEJM 2025 HCM Review]]
+- [[sources/hemodynamics-circ-2012|Circulation 2012 HCM Hemodynamics]]
+- [[sources/aficamten-sequoiahcm-nejm-2024|SEQUOIA-HCM]]
+- [[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]]
+- [[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM]]
+- [[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]]
+- [[sources/MYBPC3-MYH7-JACCEP-2024|JACCEP 2024 MYBPC3/MYH7 AF Ablation]]
+- [[sources/hcm-vt-ablation-jacep-2025|JACCEP 2025 VT Ablation]]
+- [[sources/hcm-vt-ablation-meta-jce-2023|JCE 2023 VT Ablation Meta-Analysis]]
+- [[sources/apical-hcm-vt-ablation-jacep-2018|JACCEP 2018 Apical HCM VT]]
+- [[sources/hcm-electrical-storm-jacep-2025|JACCEP 2025 Electrical Storm]]
+- [[sources/cmp-pregnancy-jaccadv-2026|JACC Adv 2026 CMP Pregnancy]]

@@ -18,7 +18,7 @@ summary: "MYBPC3 encodes cardiac myosin-binding protein C (cMyBP-C), a thick-fil
 | [[concepts/Sarcomere-Biology]] | Sarcomere structure and contractile function |
 | [[concepts/Haploinsufficiency]] | Dosage mechanism in truncating variants |
 
-**Parent.** [[concepts/HCM-Diagnosis-and-Phenotype]] — the HCM diagnosis, genetics and phenotype spoke. Protein-level mechanism is on [[concepts/HCM-Mechanism]].
+**Parent.** [[entities/HCM|HCM Diagnosis and Phenotype]] — the HCM diagnosis, genetics and phenotype spoke. Protein-level mechanism is on [[concepts/HCM-Mechanism]].
 
 ## Details
 MYBPC3 encodes cardiac myosin-binding protein C (cMyBP-C), a thick-filament regulatory protein of the cardiac sarcomere that modulates crossbridge cycling, diastolic relaxation, and filament state transitions via phosphorylation-dependent binding switches. It is the most frequently mutated gene in HCM, accounting for 40–50% of all pathogenic HCM variants; >60% of mutations are truncating and produce haploinsufficiency through NMD/UPS/autophagy-mediated degradation of the truncated protein. MYBPC3 mutations also cause DCM (13% of genetic DCM cases), LVNC, and restrictive CMP, and bi-allelic truncating mutations cause uniformly fatal neonatal cardiomyopathy. A 25-bp South Asian founder deletion present in 4% of South Asians confers a 6.99-fold increased heart failure risk, making MYBPC3 among the most globally important cardiomyopathy genes.
@@ -94,7 +94,7 @@ All identified founder MYBPC3 mutations are truncating, lacking the M-motif phos
 - Related to [[concepts/Sarcomere-Biology]]
 - Related to [[concepts/Cascade-Family-Screening]]
 - Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — 55% lifetime penetrance in preconception counselling
-- Related to [[concepts/LV-Hypertrabeculation]] — 55% prevalence in *MYBPC3*-DCM
+- Related to [[entities/DCM|LV Hypertrabeculation]] — 55% prevalence in *MYBPC3*-DCM
 - Related to [[sources/HCM-VA-FCVMed-2022]]
 - Related to [[sources/MYBPC3-MYH7-JACCEP-2024]]
 - Related to [[sources/mybpc3-gene-2015]]

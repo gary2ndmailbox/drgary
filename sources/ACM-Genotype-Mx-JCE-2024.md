@@ -131,7 +131,7 @@ ACM, ARVC, cardiac arrest/sudden death, clinical electrophysiology, gene specifi
 
 ## Key Concepts Mentioned
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] — umbrella disease entity; genotype-specific management framework
-- [[concepts/ACM-Diagnostic-Criteria]] — 2010 TFC inadequate for non-PKP2 genotypes; Padua criteria alternative
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]] — 2010 TFC inadequate for non-PKP2 genotypes; Padua criteria alternative
 - [[concepts/Cascade-Family-Screening]] — 33% yield at baseline + 33% at 4y; new risk-refined algorithm proposed
 - [[concepts/Exercise-Restriction-in-ARVC]] — gene-specific exercise effect; not applicable to PLN
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] — structural basis; DSG2/DSC2/JUP components

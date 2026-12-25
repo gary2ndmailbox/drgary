@@ -123,7 +123,7 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; Cascade family screening; Catheter ab
 
 ## Key Concepts Mentioned
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] — umbrella framework redefined in this document
-- [[concepts/ACM-Diagnostic-Criteria]] — diagnostic system for ARVC
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]] — diagnostic system for ARVC
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] — unifying pathogenetic hypothesis
 - [[concepts/Exercise-Restriction-in-ARVC]] — dose-dependent exercise-penetrance relationship
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] — primary structural pathology in ARVC

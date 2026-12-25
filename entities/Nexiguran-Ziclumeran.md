@@ -34,7 +34,7 @@ Nexiguran ziclumeran (nex-z, also known as NTLA-2001) is an investigational CRIS
 - Related to [[entities/ATTR-Amyloidosis]] — indication; disease entity
 - Related to [[concepts/CRISPR-Cas9-in-Channelopathies]] — gene editing technology and platform; first clinical application to ATTR
 - Related to [[entities/Vutrisiran]] — comparator RNAi class (HELIOS-B mortality benefit)
-- Related to [[entities/Patisiran]] — comparator RNAi class (APOLLO-B proof-of-concept; not ATTR-CM approved)
+- Related to [[entities/Vutrisiran|Patisiran]] — comparator RNAi class (APOLLO-B proof-of-concept; not ATTR-CM approved)
 - Related to [[concepts/TTR-Stabilizer-Therapy]] — comparator stabilizer class; lifelong dosing vs single-dose gene editing
 - Related to [[concepts/Gene-Editing-Risk-Benefit-Framework]] — ATTR-CM as paradigm case where gene editing is appropriate given residual disease risk on existing therapies
 

@@ -94,7 +94,7 @@ Titin spring stiffness is fine-tuned beat-to-beat through three PTM types — se
 - **Cancer therapy–induced CMP:** TTNtv in 7.5% of cases. ([[sources/esc-cmp-2023]], rating: high)
 - **Peripartum CMP:** TTNtv in 10% of patients. ([[sources/esc-cmp-2023]], rating: high)
 - **Peripartum CMP, prospective sequencing:** in an international study of 469 women with PPCM, **over 10% carried *TTNtvs***, and the variant was associated with a **lower ejection fraction** than other truncating variants — but with **no difference in timing of PPCM presentation, concomitant preeclampsia, or rate of clinical recovery**. TTNtv sets how hard the initial hit lands, not how the disease then behaves. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium) See [[entities/Peripartum-Cardiomyopathy]].
-- **Hypertrabeculation in TTN-DCM: 37.7% (46 of 122)** — high, consistent with the generally favourable prognosis of TTN-DCM, and no association between hypertrabeculation and adverse outcome within TTN carriers (advanced HF 0/46 with hypertrabeculation vs 8/76 without). ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[concepts/LV-Hypertrabeculation]].
+- **Hypertrabeculation in TTN-DCM: 37.7% (46 of 122)** — high, consistent with the generally favourable prognosis of TTN-DCM, and no association between hypertrabeculation and adverse outcome within TTN carriers (advanced HF 0/46 with hypertrabeculation vs 8/76 without). ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[entities/DCM|LV Hypertrabeculation]].
 
 ---
 
@@ -168,7 +168,7 @@ Titin spring stiffness is fine-tuned beat-to-beat through three PTM types — se
 - Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - Related to [[concepts/VA-Risk-Stratification-DCM]]
 - Related to [[concepts/Cascade-Family-Screening]]
-- Related to [[concepts/LV-Hypertrabeculation]] — 38% prevalence in TTN-DCM
+- Related to [[entities/DCM|LV Hypertrabeculation]] — 38% prevalence in TTN-DCM
 - Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — TTNtvs in >10% of PPCM
 - Related to [[entities/Peripartum-Cardiomyopathy]] — shared genetic spectrum
 

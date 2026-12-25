@@ -117,7 +117,7 @@ Left ventricular thrombus, anterior STEMI, dilated cardiomyopathy, late gadolini
 - [[concepts/NOAC-AF-Management]]
 - [[concepts/AF-Stable-CAD-Antithrombotic]]
 - [[concepts/DAPT-Strategies]]
-- [[concepts/LV-Hypertrabeculation]]
+- [[entities/DCM|LV Hypertrabeculation]]
 - [[concepts/Cancer-Therapy-Related-CV-Toxicity]]
 - [[concepts/Cardiac-Amyloidosis-Imaging]]
 - [[concepts/Venous-Thromboembolism-Anticoagulation]]

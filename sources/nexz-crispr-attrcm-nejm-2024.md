@@ -89,7 +89,7 @@ ATTR cardiomyopathy, CRISPR-Cas9, nexiguran ziclumeran, NTLA-2001, transthyretin
 - [[entities/Nexiguran-Ziclumeran]] — CRISPR-Cas9 LNP investigational TTR gene knockout therapy; sponsor Intellia Therapeutics/Regeneron
 - [[entities/ATTR-Amyloidosis]] — disease entity; both ATTRwt and ATTRv included
 - [[entities/Vutrisiran]] — comparator RNAi agent (referenced for TTR knockdown magnitude comparison)
-- [[entities/Patisiran]] — comparator RNAi agent (referenced for TTR knockdown magnitude comparison)
+- [[entities/Vutrisiran|Patisiran]] — comparator RNAi agent (referenced for TTR knockdown magnitude comparison)
 
 ## Wiki Pages Updated
 - Created `wiki/sources/nexz-crispr-attrcm-nejm-2024.md`

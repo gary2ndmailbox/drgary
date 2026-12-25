@@ -188,7 +188,7 @@ Dilated cardiomyopathy, genetic cardiomyopathy, myocarditis, titin, lamin A/C, e
 ## Key Concepts Mentioned
 - [[concepts/VA-Risk-Stratification-DCM]] — genotype-guided ICD decision-making
 - [[concepts/Late-Gadolinium-Enhancement]] — gene-specific LGE patterns; incremental prognostic value
-- [[concepts/Phenotypic-Approach-to-Cardiomyopathy]] — MOGES classification; second hit paradigm
+- [[entities/Cardiomyopathy|Cardiomyopathy]] — MOGES classification; second hit paradigm
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — all DCM patients regardless of family history
 - [[concepts/Gene-Silencing-Therapy]] — ASO/siRNA for PLN-R14del
 - [[concepts/AAV-Gene-Delivery]] — AAV9 LAMP2B Danon disease phase 1

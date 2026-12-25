@@ -11,7 +11,7 @@ summary: "HCM Risk-SCD is a validated quantitative calculator that returns an in
 
 ## Definition
 
-HCM Risk-SCD is a validated quantitative calculator that returns an individual five-year sudden cardiac death probability for patients with hypertrophic cardiomyopathy aged 16 or over; HCM Risk-Kids is the paediatric equivalent for patients under 16. The calculator is applied only after the phenotype has been established, which is covered on [[concepts/HCM-Diagnosis-and-Phenotype]]. ESC 2023 makes the calculator the mandatory first step in risk estimation (Class I, Level B), while AHA 2024 uses the same five-year estimate as one element of shared decision-making (Class IIa) and states that a prespecified threshold should not be the sole arbiter. That difference in role, not any difference in the arithmetic, is what determines how many devices are implanted on each side of the Atlantic. ([[sources/esc-cmp-2023]], rating: very high; [[sources/HCM-AHA-2024]], rating: very high)
+HCM Risk-SCD is a validated quantitative calculator that returns an individual five-year sudden cardiac death probability for patients with hypertrophic cardiomyopathy aged 16 or over; HCM Risk-Kids is the paediatric equivalent for patients under 16. The calculator is applied only after the phenotype has been established, which is covered on [[entities/HCM|HCM Diagnosis and Phenotype]]. ESC 2023 makes the calculator the mandatory first step in risk estimation (Class I, Level B), while AHA 2024 uses the same five-year estimate as one element of shared decision-making (Class IIa) and states that a prespecified threshold should not be the sole arbiter. That difference in role, not any difference in the arithmetic, is what determines how many devices are implanted on each side of the Atlantic. ([[sources/esc-cmp-2023]], rating: very high; [[sources/HCM-AHA-2024]], rating: very high)
 
 ## Key Concepts
 
@@ -89,7 +89,7 @@ HCM Risk-SCD is a validated quantitative calculator that returns an individual f
 ### ECG-Based Scar Detection
 
 - **An explainable model detects and localises LV scar from a standard 12-lead ECG,** with an F1 of 89% and sensitivity of 91% on external validation, without contrast or radiation. ([[sources/lvh-scar-aiecg-naturesr-2025]], rating: high)
-- **It cannot quantify scar and has no prospective validation,** so it is not a substitute for LGE imaging or an input to any risk calculator. See [[concepts/HCM-AI-ECG-Scar]]. ([[sources/lvh-scar-aiecg-naturesr-2025]])
+- **It cannot quantify scar and has no prospective validation,** so it is not a substitute for LGE imaging or an input to any risk calculator. See [[entities/HCM|HCM AI-ECG Scar]]. ([[sources/lvh-scar-aiecg-naturesr-2025]])
 
 ### Investigational Markers
 
@@ -110,10 +110,10 @@ HCM Risk-SCD is a validated quantitative calculator that returns an individual f
 ## Connections
 
 - Part of [[entities/HCM]] — the parent overview
-- Diagnosis and phenotype — [[concepts/HCM-Diagnosis-and-Phenotype]], the page that establishes eligibility for this one
+- Diagnosis and phenotype — [[entities/HCM|HCM Diagnosis and Phenotype]], the page that establishes eligibility for this one
 - Related to [[concepts/Sudden-Cardiac-Death]]
 - Related to [[concepts/Late-Gadolinium-Enhancement]]
-- Related to [[concepts/HCM-AI-ECG-Scar]]
+- Related to [[entities/HCM|HCM AI-ECG Scar]]
 - Related to [[concepts/HCM-Mechanism]]
 - Related to [[entities/ICD]] and [[concepts/ICD-Programming]]
 - Related to [[concepts/VT-in-HCM]] — the arrhythmia this risk model predicts

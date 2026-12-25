@@ -107,7 +107,7 @@ Guidelines · heart failure · natriuretic peptides · ejection fraction · diag
 - [[concepts/Late-Gadolinium-Enhancement]] — CMR fibrosis characterisation in all CMP subtypes
 - [[concepts/VA-Risk-Stratification-DCM]] — gene-specific risk stratification for ICD in DCM
 - [[concepts/Catheter-Ablation-AF]] — CASTLE-AF evidence base for ablation in HFrEF
-- [[concepts/Phenotypic-Approach-to-Cardiomyopathy]] — diagnostic workup framework
+- [[entities/Cardiomyopathy|Cardiomyopathy]] — diagnostic workup framework
 - [[concepts/Genetic-Testing-in-AF]] — minimum gene panel and testing indications
 
 ## Key Entities Mentioned

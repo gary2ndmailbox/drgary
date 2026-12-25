@@ -129,7 +129,7 @@ Cardiomyopathy, genetics, genetic analysis, practice guideline, secondary findin
 - [[concepts/Cascade-Family-Screening]] — 3-generation pedigree, serial phenotypic screening intervals, cascade genetic testing rules
 - [[concepts/Variant-Reclassification]] — VUS cannot be used for predictive testing; downgrading P/LP to VUS has major clinical implications; segregation data essential for reclassification
 - [[concepts/Cardiogenetic-Centers]] — expert multidisciplinary centres recommended; telemedicine as alternative
-- [[concepts/Phenotypic-Approach-to-Cardiomyopathy]] — phenotype-first classification drives gene panel selection and interpretation
+- [[entities/Cardiomyopathy|Cardiomyopathy]] — phenotype-first classification drives gene panel selection and interpretation
 
 ## Key Entities Mentioned
 - [[entities/HCM]] — 30–60% genetic testing yield; MYH7/MYBPC3 account for ~80% of solved cases; sarcomere-first but genocopies important in paediatric cases

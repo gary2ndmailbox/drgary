@@ -211,7 +211,7 @@ A large real-world cohort study (n=4,782) using a no-charge sponsored combined p
 - Related to [[concepts/Cascade-Family-Screening]]
 - Related to [[concepts/Variant-Reclassification]]
 - Related to [[concepts/Cardiogenetic-Centers]]
-- Related to [[concepts/Phenotypic-Approach-to-Cardiomyopathy]]
+- Related to [[entities/Cardiomyopathy|Cardiomyopathy]]
 - Related to [[entities/HCM]]
 - Related to [[entities/DCM]]
 - Related to [[entities/ARVC]]

@@ -2,95 +2,83 @@
 dg-publish: true
 title: "Pacing-Induced Cardiomyopathy"
 tags: [pacing-induced-cardiomyopathy, right-ventricular-pacing, heart-failure, cardiac-pacing, biventricular-pacing]
-last_updated: 2026-11-05
+last_updated: 2026-12-25
 aliases: ["PICM", "RV Pacing Cardiomyopathy"]
-summary: "Pacing-induced cardiomyopathy (PICM) is left ventricular systolic dysfunction caused by frequent right ventricular (RV) pacing, after alternative causes have been excluded."
+summary: "Reversible dyssynchrony-mediated LV systolic dysfunction caused by frequent RV pacing after excluding alternative etiologies; contested 20% to 40% burden band, HRS 2023 surveillance and upgrade grades, and BVP vs conduction-system pacing outcomes."
 ---
 
 # Pacing-Induced Cardiomyopathy
 
-## Definition
-Pacing-induced cardiomyopathy (PICM) is left ventricular systolic dysfunction caused by frequent right ventricular (RV) pacing, after alternative causes have been excluded. The most commonly used definition is a **≥10% decrease in LVEF with a resultant LVEF <50%**, with active exclusion of myocardial infarction, ischaemia, severe valvular disease, uncontrolled tachyarrhythmia, frequent ventricular premature depolarisations and uncontrolled hypertension. It is a dyssynchrony-mediated cardiomyopathy and is potentially reversible if pacing is upgraded to a biventricular or conduction-system strategy. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
+## Introduction
 
-## Key Concepts
+Pacing-induced cardiomyopathy (PICM) is a dyssynchrony-mediated left ventricular systolic dysfunction caused by frequent right ventricular (RV) pacing after excluding alternative etiologies ([[sources/pacing-induced-cmp-hrs-2014|Khurshid 2014]]). The most widely cited definition requires a ≥10% fall in LVEF to <50% without myocardial infarction, ischemia, severe valvular disease, uncontrolled tachyarrhythmia, >20% PVCs, or uncontrolled hypertension. It is frequently reversible after upgrading to biventricular or conduction-system pacing ([[sources/cardiac-physiologic-pacing-hrs-2023|HRS/APHRS/LAHRS 2023 CPP]]).
 
-### Diagnostic Definition
-- **PICM = ≥10% fall in LVEF with resultant LVEF <50%**, diagnosed only after excluding alternative causes (MI, inducible ischaemia, severe valve disease, uncontrolled atrial/ventricular arrhythmia, >20% VPDs, uncontrolled hypertension). ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **There is no single universally agreed definition.** The CRT appropriateness criteria use a different formulation — "LVEF decline ≥10% or LVEF <50% attributable to RV pacing" — and treat it as sufficient grounds for CRT upgrade. ([[sources/icd-crt-auc-2025]], rating: high)
-- The diagnosis is therefore **retrospective and exclusionary**: it requires a baseline LVEF before pacing, a follow-up measurement, and a judgement that no other cause explains the decline. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
+## Guideline Recommendations Summary
 
-### Incidence
-- In a single-centre cohort of **257 eligible patients** (from 1,750 consecutive implants), **50 (19.5%) developed PICM** over a mean **3.3 years**. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- Of the 277 patients meeting inclusion criteria, **70 (25.3%) developed any cardiomyopathy**, but 20 had an alternative explanation and were excluded — so **the incidence depends heavily on how aggressively alternatives are excluded**. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- Prior estimates span a wide range: **9% at 1 year** (Yu et al.) and **26% at 7.8 years** (Zhang et al., without exclusion of alternative causes or echocardiographic confirmation). ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Diagnostic definition and burden threshold | • Retrospective, exclusionary diagnosis requiring pre- and post-pacing LVEF<br>• "Substantial" pacing defined as ≥20%–40% | • [[sources/pacing-induced-cmp-hrs-2014\|Khurshid 2014]]: ≥10% LVEF fall to <50%<br>• [[sources/icd-crt-auc-2025\|ACC/AHA/HRS 2025 AUC]]: LVEF decline ≥10% or LVEF <50% attributable to RVP<br>• [[sources/bradycardia-acc-aha-hrs-2018\|ACC/AHA/HRS 2018]]: uses >40% expected pacing cutoff | No single universal definition |
+| Echocardiographic surveillance | • Periodic assessment of ventricular function with substantial RV pacing unmitigable by programming<br>• Also reasonable in chronic LBBB | [[sources/cardiac-physiologic-pacing-hrs-2023\|HRS/APHRS/LAHRS 2023 CPP]]: suggests every 1–2 years if baseline QRS >115 ms and paced QRS >150 ms | Strong for RVP (COR 1, LOE B-NR); moderate for LBBB (COR 2a, LOE B-NR) |
+| Upfront prevention (cardiac physiologic pacing) | • LVEF 36%–50% with anticipated substantial pacing: CPP reasonable to prevent PICM<br>• Normal LVEF with anticipated substantial pacing: CPP may be reasonable | [[sources/cardiac-physiologic-pacing-hrs-2023\|HRS/APHRS/LAHRS 2023 CPP]]: COR 2a (LOE B-R for CRT; LOE B-NR for HBP/LBBAP) for LVEF 36%–50%; COR 2b, LOE B-NR for normal LVEF | Moderate (2a) to weak (2b) |
+| Upgrade for established PICM | • Biventricular CRT upgrade is first-line established therapy<br>• Revision to conduction-system pacing (CSP) is a reasonable alternative | • [[sources/cardiac-physiologic-pacing-hrs-2023\|HRS/APHRS/LAHRS 2023 CPP]]: BVP CRT COR 1, LOE B-NR; CSP revision COR 2a, LOE B-NR<br>• [[sources/icd-crt-auc-2025\|ACC/AHA/HRS 2025 AUC]]: CRT upgrade Appropriate A(7); CSP-CRT May Be Appropriate M(5–6) | Strong for BVP CRT (1/B-NR, A(7)); moderate for CSP (2a/B-NR, M(5–6)) |
 
-### Risk Factors
-- **Male sex — HR 2.15 (95% CI 1.14–4.02)** — independently associated with PICM. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **Wider native QRS — HR 1.03 per 1 ms (95% CI 1.01–1.05)** — independently associated, in patients **without bundle branch block**. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **Native QRS ≥115 ms was 90% specific** for PICM; **≥100 ms** gave the best balance (**sensitivity 63%, specificity 78%**). ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **Lower baseline LVEF** was associated on univariate testing but **lost significance in the multivariate model (HR 0.97; P = .09)**. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **Not associated:** age, body mass index, coronary disease, atrial fibrillation, hypertension, diabetes, post-surgical heart block, β-blocker or ACE-inhibitor/ARB use, LV dimensions, heart rate, LBBB or RBBB, single-chamber device, **apical versus septal lead position**, paced QRS duration, or pacing percentage. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
+## Detailed Discussion
 
-### Pacing Burden
-- **Risk begins below the conventional 40% threshold:** PICM occurred in **13.0%** of patients pacing **20–39%**, **16.7%** at 40–59%, **26.1%** at 60–79% and **19.8%** at 80–100% (**P = .7** across groups). ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **Pacing percentage did not predict PICM** in this cohort (**HR 1.00, 95% CI 0.99–1.02; P = .7**). The authors offer two explanations: both groups averaged **>80% pacing**, so low burdens were under-represented; or a **threshold model**, in which once the ≥20% insult occurs, predisposition determines the outcome — the model they previously found for VPD burden. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- This challenges the **40% cut-off derived from MOST**, where pacing >40% tripled heart-failure hospitalisation and AF versus <40%; the authors note that MOST's risk also began at **20%**. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- The guidelines nonetheless use **>40% expected pacing** as the trigger for choosing CRT or His bundle pacing over RV pacing when LVEF is 36–50%. ([[sources/bradycardia-acc-aha-hrs-2018]], rating: very high)
+### Definitions, Incidence, and Burden Thresholds
 
-### The 2023 HRS/APHRS/LAHRS Definition and Surveillance
-The first dedicated cardiac physiologic pacing guideline converted the contested burden threshold into an explicitly uncertain band and gave PICM its own graded recommendations. ([[sources/cardiac-physiologic-pacing-hrs-2023]], rating: very high)
+Because no single consensus definition exists, PICM incidence depends heavily on both definition and rigor of exclusion. In a single-center cohort of 257 eligible patients (from 1,750 consecutive implants), 50 (19.5%) developed PICM over a mean 3.3 years; excluding 20 alternative-cause cases from 70 total cardiomyopathies (25.3%) substantially shifted the estimate ([[sources/pacing-induced-cmp-hrs-2014|Khurshid 2014]], rating: medium). Across 26 studies (~58,000 patients) using 15 different definitions, pooled prevalence is 12% (range 5.9%–39% over 0.7–16 years) ([[sources/cardiac-physiologic-pacing-hrs-2023|HRS/APHRS/LAHRS 2023 CPP]], rating: very high). Prior estimates include 9% at 1 year (Yu et al.) and 26% at 7.8 years (Zhang et al., without echocardiographic confirmation or systematic exclusions).
+
+Importantly, risk starts below the traditional 40% pacing cutoff derived from MOST. In [[sources/pacing-induced-cmp-hrs-2014|Khurshid 2014]], PICM occurred in 13.0% at 20–39% pacing, 16.7% at 40–59%, 26.1% at 60–79%, and 19.8% at 80–100% (P = .7 across quartiles; HR 1.00 per percentage point, 95% CI 0.99–1.02), supporting either under-representation of low-burden patients (mean >80% pacing) or a threshold model triggered near ≥20%. While [[sources/bradycardia-acc-aha-hrs-2018|ACC/AHA/HRS 2018]] (rating: very high) uses >40% expected pacing to guide CRT or His-bundle pacing at LVEF 36–50%, [[sources/cardiac-physiologic-pacing-hrs-2023|HRS/APHRS/LAHRS 2023 CPP]] deliberately adopted a ≥20%–40% "substantial pacing" band.
+
+### Risk Factors and Time Course
+
+Independent predictors in [[sources/pacing-induced-cmp-hrs-2014|Khurshid 2014]] included male sex (HR 2.15, 95% CI 1.14–4.02) and wider native QRS duration in patients without bundle branch block (HR 1.03 per ms, 95% CI 1.01–1.05). Native QRS ≥115 ms showed 90% specificity, while ≥100 ms balanced sensitivity (63%) and specificity (78%). Lower baseline LVEF lost significance on multivariate analysis (HR 0.97, P = .09). Age, BMI, CAD, AF, hypertension, diabetes, post-surgical heart block, beta-blocker or ACEi/ARB use, LV size, heart rate, LBBB/RBBB, apical versus septal lead location, paced QRS duration, and pacing percentage were not associated.
+
+Onset spans 1 month to 8.4 years post-implant, indicating persistent cumulative risk ([[sources/pacing-induced-cmp-hrs-2014|Khurshid 2014]]). Mean LVEF dropped from 62.1% to 36.2%, and 36% developed new or worsened mitral regurgitation. Men with native QRS >115 ms may warrant closer scheduled surveillance rather than symptom-triggered imaging.
+
+### Guideline Surveillance and Prevention
+
+The 2023 cardiac physiologic pacing guideline established dedicated graded recommendations for PICM surveillance, prevention, and treatment ([[sources/cardiac-physiologic-pacing-hrs-2023|HRS/APHRS/LAHRS 2023 CPP]], rating: very high):
 
 | Recommendation | COR | LOE |
 |---|---|---|
-| Periodic assessment of ventricular function in patients with substantial right ventricular pacing that cannot be minimised by programming, to detect PICM | 1 | B-NR |
+| Periodic assessment of ventricular function with substantial RV pacing unmitigable by programming | 1 | B-NR |
 | Periodic assessment of ventricular function in chronic LBBB | 2a | B-NR |
 | LVEF 36%–50% with anticipated substantial pacing: CPP is reasonable to prevent PICM | 2a | B-R (CRT); B-NR (HBP, LBBAP) |
 | Normal LVEF with anticipated substantial pacing: CPP may be reasonable | 2b | B-NR |
 | Established PICM: CRT with biventricular pacing | 1 | B-NR |
 | Established PICM: revision of the device to a CSP system | 2a | B-NR |
 
-- **"Substantial" is defined as ≥20%–40% of ventricular pacing**, and "less than substantial" as <20%–40% — a deliberately wide band, because the pre-implant burden cannot be predicted accurately and harm has been observed above 20%. ([[sources/cardiac-physiologic-pacing-hrs-2023]], rating: very high)
-- **Suggested surveillance is every 1–2 years** in high-risk patients — baseline QRS >115 ms and paced QRS >150 ms — with reduced frequency once stable. ([[sources/cardiac-physiologic-pacing-hrs-2023]], rating: very high)
-- **The pooled prevalence is 12%** across 26 studies and nearly 58,000 patients, but the estimate rests on 15 different definitions used in 23 publications, and reported incidence spans **5.9%–39%** over 0.7–16 years. ([[sources/cardiac-physiologic-pacing-hrs-2023]], rating: very high)
-- **Upgrade to conduction system pacing reverses PICM in observational series:** His bundle pacing raised LVEF from 34.3% to 48.2% in 60 patients, and LBBAP from 36.3% to 51.9% in 19 of 20 — but no randomised trial of CSP upgrade exists, which is why it is 2a rather than 1. ([[sources/cardiac-physiologic-pacing-hrs-2023]], rating: very high)
+Pre-emptive CRT upgrade is likewise rated Appropriate A(7) by [[sources/icd-crt-auc-2025|ACC/AHA/HRS 2025 AUC]] (rating: high) for RV pacing >40% with LVEF ≤50%, and established PICM upgrade is rated A(7).
 
-### Time Course and Reversibility
-- **Onset ranged from 1 month to 8.4 years** after implantation, so risk persists with continued exposure. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- Mean LVEF fell from **62.1% to 36.2%**; **36%** developed new or worsened mitral regurgitation. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **28.0% (14/50) underwent biventricular upgrade**, with LVEF improving in all but 2 — from **32.1% before to 44.4% after** upgrade. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
+### Upgrade Strategies and Reversibility
 
-### Prevention and Management
-- **Pre-implant risk stratification:** the authors propose that **men with native QRS >115 ms** warrant closer clinical and echocardiographic follow-up, and may be considered for **upfront biventricular pacing** — while cautioning that most patients do not develop PICM, so universal biventricular pacing would overtreat the majority and the strategy's effectiveness and cost need prospective study. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **Established upgrade criteria:** RV pacing-induced cardiomyopathy (LVEF decline ≥10% or LVEF <50% attributable to RVP) is rated **A(7)** for upgrade to CRT; **RV pacing burden >40% with LVEF ≤50%** is also **A(7)** for pre-emptive upgrade. ([[sources/icd-crt-auc-2025]], rating: high)
-- **Conduction-system pacing is an alternative to biventricular upgrade** in patients who need continued ventricular pacing; CSP-CRT is rated **M(5–6)** pending randomised data, and LBBP has been used successfully in established PICM after long-term RV pacing. ([[sources/icd-crt-auc-2025]], rating: high) ([[sources/denker-pes-lbbap-jce-2020]], rating: low)
-- **Surveillance:** the diagnosis requires a follow-up echocardiogram, so high-risk patients need scheduled imaging rather than symptom-driven assessment — the very inclusion bias that inflates incidence estimates when imaging is symptom-driven. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **LBBP-optimized upgrade can reverse a related cardiomyopathy.** In LBBB-associated non-ischaemic cardiomyopathy (a progressive conduction disease rather than a purely pacing-induced one), LBBP produced LVEF normalisation in 82.2% at 2 years when scar burden was <10%, and 6.9% vs 26.1% composite adverse events compared with a high-scar group. The distinction between PICM and LBBB-associated cardiomyopathy matters, but both are reversible conduction-mediated substrates. ([[sources/mri-lbbap-hrs-2025]], rating: high)
-- **LOT-CRT has been used for upgrade in established PICM** (78-year-old woman, paced QRS 185 ms, LVEF 35%, NT-proBNP 19,032 pg/mL): QRS narrowed to 132 ms, but the first post-implant day was complicated by PVC-triggered VF without a reversible cause, and QT prolongation/T-wave inversion were noted. The case highlights the need for early monitoring after upgrade in severely remodelled ventricles. ([[sources/lot-crt-vt-ane-2026]], rating: low)
+In [[sources/pacing-induced-cmp-hrs-2014|Khurshid 2014]], 28.0% (14/50) underwent biventricular upgrade, improving LVEF in 12 of 14 (mean 32.1% to 44.4%). Observational conduction-system pacing (CSP) series also demonstrate robust recovery: His-bundle pacing raised LVEF from 34.3% to 48.2% (n=60), and LBBAP raised LVEF from 36.3% to 51.9% in 19 of 20 patients, earning COR 2a (LOE B-NR) pending randomized trial confirmation ([[sources/cardiac-physiologic-pacing-hrs-2023|HRS/APHRS/LAHRS 2023 CPP]]). Case evidence confirms LBBP feasibility and electrophysiological mechanics during programmed stimulation ([[sources/denker-pes-lbbap-jce-2020|Denker 2020]], rating: low).
 
-## Contradictions / Open Questions
-- **There is no agreed definition, and the published ones are not interchangeable.** The Khurshid definition (≥10% fall to <50%) and the AUC wording (LVEF decline ≥10% **or** LVEF <50% attributable to RV pacing) can classify different patients; incidence figures inherit the definition. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium) ([[sources/icd-crt-auc-2025]], rating: high)
-- **The incidence range is wide and probably biased upward.** 19.5% here versus 9% at 1 year and 26% at 7.8 years elsewhere; the cohort required a follow-up echocardiogram, which was clinically driven, so symptomatic patients were preferentially included. The authors concede this could **overestimate** the true incidence. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **The 40% pacing threshold is not supported by a dose–response in this cohort.** Incidence was non-monotonic across burden quartiles and pacing percentage was not a predictor; the authors' threshold model is plausible but untested. The clinical consequence — whether to pace less, or to upgrade earlier — is unresolved. The 2023 guideline partially concedes this by replacing >40% with a **≥20%–40%** band, but a range is not a threshold and the decision boundary remains unmeasured. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium) ([[sources/cardiac-physiologic-pacing-hrs-2023]], rating: very high)
-- **The QRS predictor is specific but not sensitive.** ≥115 ms was 90% specific, but the best overall cut-off (≥100 ms) had only **63% sensitivity**, and the model has **no external validation** and no risk score. Most patients who develop PICM would not be identified by this rule alone. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **Why male sex confers risk is unexplained**, and the finding has not been mechanistically validated; it parallels other non-ischaemic cardiomyopathies but no mechanism is offered. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **Reversibility after upgrade is uncontrolled.** LVEF improved in 12/14, but there was no randomised comparison, no core laboratory, and regression to the mean cannot be excluded. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **Whether upfront biventricular pacing is better than RV pacing plus surveillance is untested.** It would overtreat the majority who never develop PICM, and the authors explicitly call for a prospective study of effectiveness and cost. ([[sources/pacing-induced-cmp-hrs-2014]], rating: medium)
-- **Whether conduction-system pacing prevents PICM is unproven.** CSP avoids RV apical dyssynchrony physiologically, but no randomised trial has tested PICM incidence as an endpoint; the evidence is observational and extrapolated from electrical surrogates. ([[sources/icd-crt-auc-2025]], rating: high)
+## Other Subtopics & Evidences
 
-## Connections
-- Related to [[entities/CRT-Devices]] — biventricular upgrade is the established treatment and an A(7) indication
-- Related to [[entities/Heart-Failure]] — PICM is a reversible cause of HFrEF
-- Related to [[concepts/Permanent-Pacing-Indications]] — pacing-mode selection when ventricular pacing is anticipated
-- Related to [[concepts/PVC-Induced-Cardiomyopathy]] — a parallel dyssynchrony-mediated cardiomyopathy; both use QRS width as a risk marker and both have contested burden thresholds
-- Related to [[concepts/Conduction-System-Pacing]] — an alternative strategy that avoids RV apical pacing
-- Related to [[concepts/Left-Bundle-Branch-Area-Pacing]] — used for upgrade in established PICM
-- Related to [[concepts/His-Bundle-Pacing]] — guideline-endorsed alternative when >40% pacing is expected
+- **CMR scar predicts LBBP recovery in LBBB cardiomyopathy:** In the long-term MADURAI LBBP study of LBBB-associated nonischemic cardiomyopathy (a related conduction-mediated substrate distinct from pure RVP-induced disease), LBBP achieved LVEF normalization in 82.2% at 2 years when scar burden was <10%, with composite adverse events of 6.9% versus 26.1% in high-scar ventricles ([[sources/mri-lbbap-hrs-2025|MADURAI LBBP 2025]], rating: high).
+- **Post-upgrade arrhythmia vigilance (LOT-CRT):** A case report of LOT-CRT upgrade for established PICM (paced QRS 185 ms narrowed to 132 ms, LVEF 35%, NT-proBNP 19,032 pg/mL) was complicated on day 1 by PVC-triggered ventricular fibrillation with QT prolongation and T-wave inversion, emphasizing early monitoring after upgrading severely remodeled ventricles ([[sources/lot-crt-vt-ane-2026|LOT-CRT Case 2026]], rating: low).
 
-## Sources
-- [[sources/pacing-induced-cmp-hrs-2014]]
-- [[sources/cardiac-physiologic-pacing-hrs-2023]]
-- [[sources/icd-crt-auc-2025]]
+## Knowledge Gaps
+
+- **Non-interchangeable definitions and upward incidence bias:** Different thresholds (≥10% fall to <50% vs ≥10% fall or <50%) classify non-identical cohorts, and symptom-driven follow-up echocardiograms likely inflate reported incidence ([[sources/pacing-induced-cmp-hrs-2014|Khurshid 2014]]; [[sources/icd-crt-auc-2025|ACC/AHA/HRS 2025 AUC]]).
+- **Unresolved pacing burden boundary:** Absence of a linear dose-response above 20% and replacement of >40% with a ≥20%–40% band leave the exact prevention and upgrade cutoff unmeasured ([[sources/pacing-induced-cmp-hrs-2014|Khurshid 2014]]; [[sources/cardiac-physiologic-pacing-hrs-2023|HRS/APHRS/LAHRS 2023 CPP]]).
+- **Unvalidated risk prediction and unexplained sex risk:** Native QRS ≥100 ms had only 63% sensitivity with no external validation or validated risk score, and the mechanism behind elevated risk in men remains unexplained ([[sources/pacing-induced-cmp-hrs-2014|Khurshid 2014]]).
+- **Lack of randomized prevention and upgrade trials:** Upgrade recovery series lack randomization and core laboratories; upfront biventricular pacing versus surveillance risks overtreating the majority who never develop PICM; and no RCT proves CSP prevents PICM as a primary endpoint ([[sources/pacing-induced-cmp-hrs-2014|Khurshid 2014]]; [[sources/icd-crt-auc-2025|ACC/AHA/HRS 2025 AUC]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[entities/CRT-Devices]], [[entities/Heart-Failure]]
+- [[concepts/Permanent-Pacing-Indications]], [[concepts/PVC-Induced-Cardiomyopathy]]
+- [[concepts/Conduction-System-Pacing]], [[concepts/Left-Bundle-Branch-Area-Pacing]], [[concepts/His-Bundle-Pacing]]
+
+### Sources
 - [[sources/bradycardia-acc-aha-hrs-2018]]
+- [[sources/cardiac-physiologic-pacing-hrs-2023]]
 - [[sources/denker-pes-lbbap-jce-2020]]
-- [[sources/mri-lbbap-hrs-2025]]
+- [[sources/icd-crt-auc-2025]]
 - [[sources/lot-crt-vt-ane-2026]]
+- [[sources/mri-lbbap-hrs-2025]]
+- [[sources/pacing-induced-cmp-hrs-2014]]

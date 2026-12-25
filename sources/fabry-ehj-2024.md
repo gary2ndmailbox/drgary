@@ -118,7 +118,7 @@ Anderson–Fabry disease, Hypertrophic cardiomyopathy, Artificial intelligence, 
 ## Key Concepts Mentioned
 - [[concepts/Fabry-Cardiomyopathy]] — central subject; pathophysiology, staging, cardiac management
 - [[entities/HFpEF]] — 40% of AFD patients have HFpEF by ESC criteria; SGLT2i applicable
-- [[concepts/Phenotypic-Approach-to-Cardiomyopathy]] — AFD is a key HCM genocopy requiring phenotype-based aetiological diagnosis
+- [[entities/Cardiomyopathy|Cardiomyopathy]] — AFD is a key HCM genocopy requiring phenotype-based aetiological diagnosis
 - [[concepts/Late-Gadolinium-Enhancement]] — inferolateral midwall LGE pattern in AFD
 - [[concepts/LVOTO]] — uncommon in AFD; myosin inhibitors contraindicated
 - [[concepts/AAV-Gene-Delivery]] — AAV2/6 gene therapy for AFD in Phase 1/2 trial

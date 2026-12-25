@@ -103,7 +103,7 @@ Third, supportive HF guidance shifts toward cautious use of loop diuretics, MRAs
 - [[entities/ATTR-Amyloidosis]]
 - [[entities/AL-Amyloidosis]]
 - [[entities/Vutrisiran]]
-- [[entities/Patisiran]]
+- [[entities/Vutrisiran|Patisiran]]
 - [[entities/Nexiguran-Ziclumeran]]
 - [[entities/Heart-Failure]]
 - [[entities/HFpEF]]

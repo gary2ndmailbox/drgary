@@ -90,8 +90,8 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; biventricular ACM; Padua criteria; ca
 
 ## Key Concepts Mentioned
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- [[concepts/ACM-Diagnostic-Criteria]]
-- [[concepts/ACM-Diagnostic-Criteria]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
 - [[concepts/Late-Gadolinium-Enhancement]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
@@ -109,9 +109,9 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; biventricular ACM; Padua criteria; ca
 - [[entities/PKP2]]
 
 ## Wiki Pages Updated
-- [[concepts/ACM-Diagnostic-Criteria]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- [[concepts/ACM-Diagnostic-Criteria]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
 - [[entities/ARVC]]
 - [[entities/ALVC]]
 - [[entities/NDLVC]]

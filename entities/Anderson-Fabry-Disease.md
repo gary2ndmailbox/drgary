@@ -2,140 +2,101 @@
 dg-publish: true
 title: "Anderson-Fabry Disease (AFD)"
 tags: [fabry-disease, lysosomal-storage-disorders, cardiomyopathy, hypertrophic-cardiomyopathy, genetics]
-last_updated: 2026-05-02
-aliases: ["Fabry Disease", "Fabry"]
-summary: "Anderson–Fabry disease (AFD) is a rare X-linked lysosomal storage disorder caused by pathogenic variants in the GLA gene, leading to deficiency or dysfunction of the enzyme alpha-galactosidase A (α-Gal A)."
+last_updated: 2026-12-25
+aliases: ["Fabry Disease", "Fabry", "AFD", "Anderson–Fabry Disease"]
+summary: "X-linked lysosomal storage disorder from GLA variants and alpha-galactosidase A deficiency causing Gb3/Lyso-Gb3 accumulation, HCM genocopy, X-linked dominant female burden, ERT and migalastat therapy, and emerging gene therapy."
 ---
 
 # Anderson-Fabry Disease (AFD)
 
-## Details
-Anderson–Fabry disease (AFD) is a rare X-linked lysosomal storage disorder caused by pathogenic variants in the *GLA* gene, leading to deficiency or dysfunction of the enzyme alpha-galactosidase A (α-Gal A). This results in progressive accumulation of globotriaosylceramide (Gb3) and its deacylated catabolite globotriaosylsphingosine (Lyso-Gb3) in the lysosomes of multiple tissues. Progressive organ involvement — particularly cardiac, renal, and neurological — causes reduced quality of life and life expectancy, with **cardiac involvement representing the main cause of morbidity and mortality in both sexes**. AFD accounts for 0.5–1% of all HCM diagnoses and is found in approximately 0.9% of patients with LVH in screening programmes. ([[sources/fabry-ehj-2024]], rating: high; [[sources/esc-cmp-2023]], rating: very high)
+## Introduction
 
----
+Anderson-Fabry disease (AFD) is a rare X-linked lysosomal storage disorder caused by pathogenic *GLA* variants causing deficiency or dysfunction of alpha-galactosidase A (α-Gal A). Progressive lysosomal accumulation of globotriaosylceramide (Gb3) and globotriaosylsphingosine (Lyso-Gb3) drives multiorgan cardiac, renal, and neurologic injury, with cardiac disease causing most mortality in both sexes ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]; [[sources/esc-cmp-2023|ESC 2023 CMP]]). AFD accounts for 0.5–1% of hypertrophic cardiomyopathy diagnoses and approximately 0.9% of screened left ventricular hypertrophy cohorts.
 
-## Key Facts
+## Guideline Recommendations Summary
 
-### Genetics and Molecular Basis
-- **Gene:** *GLA* (Xq22.1) — X-linked; males are hemizygous; females are heterozygous (variable phenotype due to X-inactivation).
-- **Enzyme:** α-galactosidase A (α-Gal A) — responsible for cleavage of Gb3 from glycolipids in the lysosome.
-- **Genotype–phenotype correlation:**
-  - Large deletions, frameshift, stop codons, consensus splicing lesions → classic phenotype
-  - Missense variants (~60% of GLA variants): may be benign (R118C, S126G, A143T, D313Y), classic (R227X, R363H), or late-onset (N215S — Europe/North America; F113L — Portugal; IVS4+919G>A — China/Taiwan)
-- **Genetic variants of unknown significance (GVUS):** Prevalent in screening settings; pathogenicity requires integration of genetic, metabolic, clinical, and histological data; periodic reassessment with geneticists recommended. ([[sources/fabry-ehj-2024]], rating: high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Diagnostic testing | • Males: leukocyte or dried blood spot α-Gal A activity, confirmed by *GLA* sequencing<br>• Females: mandatory *GLA* genetic testing because enzyme activity may be normal<br>• Plasma Lyso-Gb3 distinguishes pathogenic variants from benign GVUS | • [[sources/esc-cmp-2023\|ESC 2023 CMP]]: highlights multimodality red flags and endomyocardial biopsy only for uncertain GVUS<br>• [[sources/fabry-ehj-2024\|EHJ 2024 Fabry]]: emphasizes periodic GVUS reassessment with geneticists and metabolic data integration | Consensus (ungraded in source summaries) |
+| Cardiac imaging and screening | • Screen unexplained LVH/HCM cohorts with α-Gal A and red-flag ECG/imaging review<br>• CMR evaluates basal inferolateral LGE and reduced native T1 | • [[sources/esc-cmp-2023\|ESC 2023 CMP]]: identifies AFD as a key HCM genocopy requiring etiologic confirmation<br>• [[sources/fabry-ehj-2024\|EHJ 2024 Fabry]]: recommends annual ECG, echo, and Holter with CMR every 2–3 years | Consensus (ungraded in source summaries) |
+| Enzyme replacement therapy (ERT) | • Agalsidase alfa, agalsidase beta, or pegunigalsidase alfa IV q2w<br>• Indicated in all classic males regardless of symptoms; initiate at earliest organ involvement in late-onset disease and females | • [[sources/esc-cmp-2023\|ESC 2023 CMP]]: endorses early initiation before irreversible organ damage<br>• [[sources/fabry-pcvd-2025\|PCVD 2025 Fabry]]: flags MRI meta-analysis showing augmented LGE on ERT and persistent cardiac mortality | Guideline consensus; mixed late-onset data |
+| Oral chaperone therapy | • Migalastat q48h for patients ≥12 years with eGFR >30 mL/min/1.73 m² and amenable *GLA* variants<br>• Oral alternative with high bioavailability and lower immunogenicity | • [[sources/fabry-ehj-2024\|EHJ 2024 Fabry]]: cautions that in vitro amenability does not always equal in vivo clinical response<br>• [[sources/fabry-pcvd-2025\|PCVD 2025 Fabry]]: notes efficacy is restricted to early-to-mid-stage misfolded variants | Approved therapy (EMA 2016; FDA 2018) |
+| Conduction and cardiac safety | • Evaluate short PR interval and bradyarrhythmia risk in young patients<br>• Avoid amiodarone, mavacamten, and HCM Risk-SCD scoring | • [[sources/conduction-disorders-jaha-2025\|JAHA 2025 CCD]]: recommends ICD or CRT-D over pacemaker alone if LVEF ≤35% or SCD criteria met<br>• [[sources/fabry-ehj-2024\|EHJ 2024 Fabry]]: favors DOACs over warfarin and SGLT2 inhibitors for HFpEF | Consensus; SGLT2i Class I for HFpEF |
+| Female patient framing | • Treat heterozygous females as patients, not asymptomatic carriers<br>• Assess X-inactivation skewness, cardiac phenotype, and treatment eligibility early | • [[sources/fabry-pcvd-2025\|PCVD 2025 Fabry]]: argues for X-linked dominant classification given 55.4-year mean female age of death<br>• [[sources/fabry-ehj-2024\|EHJ 2024 Fabry]]: emphasizes epigenetic modifiers and variable penetrance | Expert review consensus |
 
-### Clinical Phenotypes
-- **Classic AFD (predominantly males):**
-  - α-Gal A activity <3% of normal; Lyso-Gb3 markedly elevated
-  - Paediatric onset: acroparesthesias (neuropathic pain), angiokeratomas, cornea verticillata, GI symptoms, anhidrosis, heat intolerance
-  - 2nd–4th decade: progressive cardiac, renal, and cerebral involvement
-- **Late-onset AFD (non-classic):**
-  - Residual α-Gal A activity; Lyso-Gb3 elevated but lower than classic
-  - Predominantly single-organ (typically cardiac) involvement in adulthood
-  - Absent or variable classic systemic features; severity of cardiac involvement not significantly different from classic males
-- **Female heterozygotes:**
-  - Phenotype ranges from asymptomatic to as severe as affected males
-  - Determined largely by X-chromosome inactivation skewness and epigenetic factors (DNA methylation, histone modifications, microRNAs, lncRNAs)
-  - Generally milder with later occurrence of organ damage; enzyme activity may be normal → genetic testing mandatory
-- ([[sources/fabry-ehj-2024]], rating: high)
+## Detailed Discussion
 
-### Epidemiology
-- Classic AFD prevalence: ~1:40,000 males historically; late-onset ~1:1,200–1:3,000 in newborn screenings (varies by region)
-- ~1% of renal dialysis, cardiac, and stroke clinic patients have undiagnosed AFD
-- UK Biobank (n=200,643): pathogenic variants for classic AFD 1:200,643; late-onset 1:5,732 ([[sources/fabry-ehj-2024]], rating: high)
+### Genetics, Molecular Basis, and Phenotypes
 
-### Diagnosis
-- **Males:** α-Gal A activity in leucocytes or dry blood spot (diagnostic); confirm with GLA genetic testing
-- **Females:** Enzyme activity may be normal → GLA genetic testing mandatory
-- **Lyso-Gb3 (plasma):** Elevated in pathogenic variants; used to distinguish pathogenic from benign GVUS; monitored on treatment
-- **Cardiac CMR red flags:** Basal-inferolateral LGE + **reduced native T1 values** (reflects Gb3 myocardial storage, not fibrosis — pathognomonic combination). ([[sources/esc-cmp-2023]], rating: very high; [[sources/fabry-ehj-2024]], rating: high)
-- **Echocardiographic red flags:** Concentric biventricular hypertrophy, disproportionate papillary muscle hypertrophy, AV valve thickening, reduced GLS. ([[sources/esc-cmp-2023]], rating: very high)
-- **ECG red flags (early):** Short P-wave duration, short PQ interval, prolonged R-wave peak time — pre-LVH markers. ([[sources/fabry-ehj-2024]], rating: high)
-- **Extracardiac red flags:** Neuropathic pain, angiokeratomas, cornea verticillata, albuminuria, hypohidrosis, GI symptoms, hearing loss, no male-to-male transmission. ([[sources/esc-cmp-2023]], rating: very high)
-- **Endomyocardial biopsy (EM):** Reserved for strong suspicion with uncertain GVUS; lamellar inclusions (Gb3-laden myocytes) on electron microscopy. ([[sources/esc-cmp-2023]], rating: very high)
-- **Screening:** HCM/unexplained LVH populations → AFD prevalence 0.5–4% depending on criteria.
-- **Diagnostic delay:** Average 14 years from symptom onset to diagnosis — unchanged in recent registry data. ([[sources/fabry-ehj-2024]], rating: high)
+AFD results from pathogenic variants in *GLA* on chromosome Xq22.1, disrupting α-Gal A cleavage of Gb3 from lysosomal glycolipids ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]). Large deletions, frameshift lesions, stop codons, and consensus splicing defects typically cause classic AFD, while missense variants (~60% of *GLA* variants) span benign polymorphisms (R118C, S126G, A143T, D313Y), classic mutations (R227X, R363H), and regional late-onset mutations (N215S in Europe/North America, F113L in Portugal, IVS4+919G>A in China/Taiwan). Genetic variants of unknown significance (GVUS) are common in screening cohorts and require integrated genetic, metabolic, clinical, and histologic evaluation with periodic reassessment.
 
-### Cardiac Involvement — See [[concepts/Fabry-Cardiomyopathy]]
-- **HCM genocopy:** biventricular concentric hypertrophy with disproportionate papillary muscle prominence — morphologically indistinguishable from sarcomeric HCM without imaging or biochemistry.
-- **HFpEF is the dominant heart-failure phenotype:** 40% of AFD patients meet ESC criteria and 91% of those are HFpEF; coronary microvascular dysfunction with MINOCA is a common early presentation, particularly in women.
-- The cardiac phenotype, CMR staging, diagnostic red flags, conduction disease and cardiac management are set out in full on [[concepts/Fabry-Cardiomyopathy]]. ([[sources/fabry-ehj-2024]], rating: high)
+| Phenotype | α-Gal A Activity & Lyso-Gb3 | Clinical Profile | Typical Onset |
+|---|---|---|---|
+| Classic (predominantly male) | <3% normal activity; markedly elevated Lyso-Gb3 | Acroparesthesias, angiokeratomas, cornea verticillata, GI symptoms, anhidrosis, heat intolerance; later cardiac, renal, and cerebral injury | Pediatric symptoms; organ damage 2nd–4th decade |
+| Late-onset (non-classic) | Residual activity; elevated but lower Lyso-Gb3 | Predominantly single-organ cardiac involvement with absent or mild systemic features; cardiac severity rivals classic males | Adulthood |
+| Female heterozygotes | May be normal due to X-inactivation; variable Lyso-Gb3 | Asymptomatic to severe disease requiring transplant; shaped by X-chromosome inactivation skewness, DNA methylation, histone changes, microRNAs, and lncRNAs | Variable, generally later |
 
-### Disease-Specific Treatment
+### Epidemiology and Diagnostic Delay
 
-#### Enzyme Replacement Therapy (ERT)
-- **Agalsidase alfa** 0.2 mg/kg IV q2w (EMA); **agalsidase beta** 1.0 mg/kg IV q2w (EMA + FDA from age 2)
-- **Pegunigalsidase alfa** (PEGylated) 1.0 mg/kg IV q2w — FDA/EMA approved 2023; reduced immunogenicity; non-inferior to agalsidase beta
-- Indicated in all males with classic disease at any age, regardless of symptoms; in late-onset/females, initiate at earliest signs of organ involvement
-- Early initiation critical — limited efficacy in advanced irreversible disease
-- Cost ~€300,000/year; anti-drug antibodies (ADAs) can limit ERT efficacy
-- ([[sources/fabry-ehj-2024]], rating: high; [[sources/esc-cmp-2023]], rating: very high)
+Historical estimates placed classic AFD prevalence near 1:40,000 males, whereas newborn screening detects late-onset variants at approximately 1:1,200 to 1:3,000 depending on region ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]). In the UK Biobank (n = 200,643), pathogenic classic and late-onset variants occurred at 1:200,643 and 1:5,732, respectively. Approximately 1% of renal dialysis, cardiac, and stroke clinic populations harbor undiagnosed AFD, yet the average diagnostic delay remains 14 years from symptom onset.
 
-#### Pharmacologic Chaperone (Migalastat)
-- Oral, q48h; for patients ≥12 years with eGFR >30 and amenable GLA variants
-- ~60% of GLA missense variants are in vitro amenable; in vitro amenability ≠ in vivo response in some variants
-- EMA-approved 2016; FDA-approved 2018
-- ([[sources/fabry-ehj-2024]], rating: high)
+### Diagnostic Strategy and Red Flags
 
-#### Emerging Therapies
-- Substrate reduction therapy (lucerastat, venglustat): failed in trials to date; research ongoing
-- Gene therapy (AAV2/6 — isaralgagene civaparvovec): Phase 1/2 (n=13) — supraphysiologic enzyme levels; 5 patients ceased ERT; Phase 3 pending. Safety concern: separate trial on FDA clinical hold (atypical HUS, renal vessel thrombosis)
-- mRNA therapy, siRNA nanoparticle SRT, iPSC-based strategies: preclinical
-- ([[sources/fabry-ehj-2024]], rating: high)
+Enzyme activity alone suffices to screen hemizygous males (leukocytes or dried blood spot), but mandatory *GLA* sequencing is required in females because random X-inactivation frequently preserves normal enzyme activity ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]). Plasma Lyso-Gb3 supports variant adjudication and tracks treatment response. Endomyocardial biopsy demonstrating Gb3-laden lamellar inclusions on electron microscopy is reserved for high clinical suspicion with an unresolved GVUS ([[sources/esc-cmp-2023|ESC 2023 CMP]]).
 
-### Female Fabry Disease — Reframing as X-Linked Dominant
-- Female patients with AFD should be regarded as **patients, not carriers** — unlike Hunter syndrome (also X-linked lysosomal) where females are genuinely rare.
-- Some experts argue AFD should be classified as **X-linked dominant**, given frequency and severity of disease in females.
-- Phenotype ranges from severe (cardiac transplantation in some cases) to asymptomatic; severity determined largely by X-inactivation skewness and epigenetic factors.
-- **Mean age of death in female Fabry patients: 55.4 years** — a major and underappreciated mortality burden.
-- Female patients often face delayed access to treatment from underdiagnosis across the wide phenotypic spectrum.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
+- **ECG red flags (early, pre-LVH):** Short P-wave duration, short PQ/PR interval, and prolonged R-wave peak time ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]; [[sources/conduction-disorders-jaha-2025|JAHA 2025 CCD]]).
+- **Echocardiographic red flags:** Concentric biventricular hypertrophy, disproportionate papillary muscle hypertrophy, AV valve thickening, and reduced global longitudinal strain (GLS) ([[sources/esc-cmp-2023|ESC 2023 CMP]]).
+- **CMR red flags:** Basal inferolateral [[concepts/Late-Gadolinium-Enhancement|late gadolinium enhancement (LGE)]] combined with **reduced native T1 values** reflects Gb3 myocardial storage rather than fibrosis and is nearly pathognomonic ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/fabry-ehj-2024|EHJ 2024 Fabry]]).
+- **Extracardiac red flags:** Neuropathic pain, angiokeratomas, cornea verticillata, albuminuria, hypohidrosis, GI disturbances, hearing loss, and absence of male-to-male transmission ([[sources/esc-cmp-2023|ESC 2023 CMP]]).
 
-### Quality of Life and Fatigue
-- Chronic fatigue is prevalent and debilitating regardless of disease severity or treatment status.
-- **Key finding:** Fatigue in AFD results primarily from **alterations in skeletal muscle energy metabolism** (miR-17/Warburg effect) — not from cardiac failure. This is counterintuitive and has management implications.
-- Additional burdens: neuropathic pain, GI disturbances, depression, thermoregulatory abnormalities.
-- QoL deficits persist even on ERT or chaperone therapy → comprehensive psychosocial support is essential.
-- ([[sources/fabry-pcvd-2025]], rating: medium)
+### Cardiac Involvement and Conduction Disease
 
-### Multidisciplinary Team
-- Core: cardiologist, nephrologist, neurologist, geneticist, paediatrician + multiple cardiology subspecialties
-- Dedicated AFD referral centres reduce diagnostic delay; MetabERN facilitates European cross-border access
-- ([[sources/fabry-ehj-2024]], rating: high)
+AFD behaves as a hypertrophic cardiomyopathy genocopy with concentric biventricular hypertrophy and disproportionate papillary muscle prominence; 40% of patients meet ESC heart failure criteria, of whom 91% have [[entities/HFpEF|HFpEF]], and coronary microvascular dysfunction with [[concepts/MINOCA|MINOCA]] is an early presentation especially in women ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]). Because 6% of young AFD patients require a bradyarrhythmia device, AFD belongs in the differential of unexplained complete heart block in young adults ([[sources/conduction-disorders-jaha-2025|JAHA 2025 CCD]]). When LVEF is ≤35% or primary-prevention criteria are met, an ICD or CRT-D is preferred over a pacemaker alone. Detailed 4-stage CMR staging, histopathology, biomarkers, and cardiac complication management are covered in [[concepts/Fabry-Cardiomyopathy|Fabry Cardiomyopathy]].
 
----
+### Disease-Specific and Emerging Therapies
 
-## Contradictions / Open Questions
-- **Diagnostic delay unchanged:** Average 14 years despite advances in diagnostics. Newborn screening may change this, but raises ethical dilemmas for late-onset variants (when to treat, decade-long prodrome). ([[sources/fabry-ehj-2024]], rating: high)
-- **ERT timing — when does irreversibility begin?** ERT has limited efficacy in advanced disease with irreversible organ damage, but no validated staging system precisely defines when irreversibility begins. Heterogeneous prescribing practice results. ([[sources/esc-cmp-2023]], rating: very high)
-- **Migalastat amenability discrepancy:** In vitro amenability ≠ in vivo treatability in a subset; assay variability between laboratories; some 'amenable' variants require further clinical evidence. ([[sources/fabry-ehj-2024]], rating: high)
-- **AFD HCM mimicry — misuse of HCM tools:** With ~0.9% of LVH patients having AFD, a proportion receiving HCM-directed therapies (mavacamten, HCM Risk-SCD) may have undiagnosed AFD. Pre-treatment α-galactosidase screening is underimplemented. ([[sources/esc-cmp-2023]], rating: very high)
-- **Late-onset treatment evidence:** ERT/migalastat efficacy data in late-onset AFD are weak; most evidence derived from mixed classic/late-onset cohorts. ([[sources/fabry-ehj-2024]], rating: high)
-- **Cost vs. benefit in advanced disease:** At ~€300,000/year, active debate exists on whether to continue disease-specific therapy in patients with irreversible organ damage. ([[sources/fabry-ehj-2024]], rating: high)
-- **ERT may worsen cardiac fibrosis — the ERT paradox:** A meta-analysis of 11 cardiac MRI studies showed ERT **augmented LGE** (increased myocardial fibrosis). Histological data from patients on ERT ≥18 months revealed cardiomyocyte disarray, severe vacuolisation, cell death, and fibrosis. Heart disease remains the most common cause of death in Fabry disease despite ERT. Whether this reflects disease progression, ERT-related direct harm, or selection bias is unresolved. ([[sources/fabry-pcvd-2025]], rating: medium)
-- **Animal model failure limits preclinical research:** GLA-KO rodents have no cardiac phenotype — compensatory upregulation of α-galactosidase B (NAGA/GALB) and GLB1 metabolise Gb3, preventing accumulation. Other transgenic models also fail to replicate human Fabry cardiomyopathy. This is a major bottleneck for therapeutic development. ([[sources/fabry-pcvd-2025]], rating: medium)
-- **Female AFD mortality underappreciated:** Mean age of death 55.4 years in females; some experts argue AFD is X-linked dominant rather than recessive. Female patients are frequently undertreated due to underdiagnosis. ([[sources/fabry-pcvd-2025]], rating: medium)
+Three approved ERT formulations exist: **agalsidase alfa** (0.2 mg/kg IV q2w, EMA), **agalsidase beta** (1.0 mg/kg IV q2w, EMA and FDA from age 2), and PEGylated **pegunigalsidase alfa** (1.0 mg/kg IV q2w, FDA/EMA approved 2023 with reduced immunogenicity and non-inferiority to agalsidase beta) ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]). Early initiation maximizes efficacy before irreversible fibrosis; anti-drug antibodies (ADAs) can blunt benefit, and annual cost reaches approximately €300,000.
 
----
+Oral pharmacologic chaperone therapy with **migalastat** (q48h, age ≥12 years, eGFR >30 mL/min/1.73 m²) stabilizes misfolded α-Gal A in amenable *GLA* missense variants (~60% in vitro), though in vitro amenability can diverge from in vivo response ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]). Among emerging modalities, oral substrate reduction therapy (lucerastat, venglustat) has failed clinical endpoints to date, while mRNA therapy, siRNA nanoparticles, and iPSC-based approaches remain preclinical. Phase 1/2 [[concepts/AAV-Gene-Delivery|AAV2/6 gene therapy]] with isaralgagene civaparvovec (n = 13) achieved supraphysiologic enzyme levels and allowed 5 patients to stop ERT; Phase 3 trials are pending, tempered by a separate AAV trial placed on FDA clinical hold for atypical hemolytic uremic syndrome and renal vessel thrombosis.
 
-## Connections
-- Related to [[sources/conduction-disorders-jaha-2025]]
-- Related to [[concepts/Conduction-Disorders-in-Young-Adults]]
-- Related to [[concepts/Fabry-Cardiomyopathy]]
-- Related to [[entities/HFpEF]] — AFD as genetic cause of HFpEF
-- Related to [[concepts/Phenotypic-Approach-to-Cardiomyopathy]] — AFD is a key HCM genocopy
-- Related to [[concepts/Late-Gadolinium-Enhancement]] — inferolateral LGE pattern; low native T1
-- Related to [[concepts/LVOTO]] — uncommon; myosin inhibitors contraindicated
-- Related to [[concepts/HCM-Risk-SCD]] — not applicable to AFD
-- Related to [[concepts/AAV-Gene-Delivery]] — AAV2/6 gene therapy in Phase 1/2
-- Related to [[entities/Amiodarone]] — contraindicated in AFD
-- Related to [[entities/HCM]] — HCM genocopy differential
-- Related to [[entities/Heart-Failure]]
-- Related to [[sources/fabry-ehj-2024]]
-- Related to [[sources/fabry-pcvd-2025]]
-- Related to [[sources/esc-cmp-2023]]
+### Female Burden, Quality of Life, and Multidisciplinary Care
 
-## Sources
+Unlike Hunter syndrome, heterozygous women with AFD should be managed as **patients, not carriers**, with several experts advocating reclassification as **X-linked dominant** ([[sources/fabry-pcvd-2025|PCVD 2025 Fabry]]). Underdiagnosis delays therapy despite a reported **mean age of death of 55.4 years** in female AFD patients and occasional progression requiring cardiac transplantation. Chronic debilitating fatigue affects both sexes independent of heart failure or treatment status and stems primarily from skeletal muscle energy metabolism alterations driven by **miR-17 and the Warburg effect**. Neuropathic pain, GI symptoms, depression, and thermoregulatory dysfunction commonly persist despite ERT or migalastat, underscoring the need for psychosocial support and dedicated multidisciplinary referral centers uniting cardiology, nephrology, neurology, genetics, and pediatrics ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]).
+
+## Other Subtopics & Evidences
+
+- **Cardiomyopathy mimicry and misused HCM tools:** Because ~0.9% of screened LVH patients have AFD, underimplemented pre-treatment α-Gal A testing risks inappropriate exposure to sarcomeric therapies such as [[entities/Mavacamten|mavacamten]] or unvalidated [[concepts/HCM-Risk-SCD|HCM Risk-SCD]] calculators ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/fabry-ehj-2024|EHJ 2024 Fabry]]).
+- **ERT paradox in cardiac MRI and histology:** A systematic review noted a meta-analysis of 11 cardiac MRI studies in which ERT augmented LGE, alongside biopsy findings of vacuolization, disarray, cell death, and fibrosis after ≥18 months of therapy ([[sources/fabry-pcvd-2025|PCVD 2025 Fabry]]). Whether this reflects natural progression, selection bias, or direct harm remains unresolved.
+- **Amiodarone contraindication:** [[entities/Amiodarone|Amiodarone]] interferes with lysosomal function, worsens enzymatic deficiency, and may attenuate ERT and migalastat efficacy ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]).
+
+## Knowledge Gaps
+
+- **Persistent 14-year diagnostic delay:** Unchanged registry delays highlight awareness gaps, while newborn screening raises ethical dilemmas regarding when to treat late-onset variants with decade-long prodromes ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]).
+- **Undefined irreversibility threshold and cost-effectiveness:** No validated staging system defines when organ damage becomes too advanced to benefit from ~€300,000/year disease-specific therapy, creating heterogeneous prescribing practice ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/fabry-ehj-2024|EHJ 2024 Fabry]]).
+- **Weak late-onset and migalastat in vivo data:** Most efficacy evidence derives from mixed classic/late-onset cohorts, and interlaboratory assay variability leaves certain "amenable" variants without robust clinical confirmation ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]).
+- **Preclinical animal model failure:** *GLA*-knockout rodents lack a cardiac phenotype because compensatory α-galactosidase B (NAGA/GALB) and GLB1 clear Gb3, bottlenecking translational drug testing ([[sources/fabry-pcvd-2025|PCVD 2025 Fabry]]).
+- **Female mortality underrecognition:** Despite a 55.4-year mean age of death in females, phenotypic heterogeneity continues to delay diagnosis and therapy initiation ([[sources/fabry-pcvd-2025|PCVD 2025 Fabry]]).
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[concepts/Fabry-Cardiomyopathy]]: 4-stage CMR evolution, histopathology, biomarkers, and cardiac management
+- [[entities/Cardiomyopathy]]: ESC 2023 five-phenotype framework and HCM genocopy pathway
+- [[entities/HCM]]: sarcomeric differential diagnosis
+- [[entities/HFpEF]]: dominant heart failure phenotype in AFD
+- [[entities/Heart-Failure]]: peer heart failure guideline hub
+- [[concepts/Conduction-Disorders-in-Young-Adults]]: short PR and bradyarrhythmia device context
+- [[concepts/Late-Gadolinium-Enhancement]]: basal inferolateral scar and low native T1
+- [[concepts/LVOTO]]: uncommon phenotype where myosin inhibitors are contraindicated
+- [[concepts/HCM-Risk-SCD]]: explicitly not validated for AFD
+- [[concepts/AAV-Gene-Delivery]]: AAV2/6 gene therapy platform
+- [[entities/Amiodarone]]: contraindicated antiarrhythmic in AFD
+- [[concepts/Danon-Disease]]: X-linked lysosomal storage cardiomyopathy comparison
+- [[concepts/Pompe-Disease]]: lysosomal glycogen storage disease with ERT and AAV9 data
+
+### Sources
+
 - [[sources/conduction-disorders-jaha-2025]]
 - [[sources/esc-cmp-2023]]
 - [[sources/fabry-ehj-2024]]

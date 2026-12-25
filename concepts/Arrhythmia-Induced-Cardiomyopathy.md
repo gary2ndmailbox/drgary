@@ -2,89 +2,82 @@
 dg-publish: true
 title: "Arrhythmia-Induced Cardiomyopathy"
 tags: [arrhythmia-induced-cardiomyopathy, tachycardia-induced-cardiomyopathy, atrial-fibrillation, premature-ventricular-contractions, heart-failure, cardiomyopathy]
-last_updated: 2026-12-09
+last_updated: 2026-12-25
 aliases: ["AiCM", "Tachycardia-Induced Cardiomyopathy", "TCM", "AF-Induced Cardiomyopathy", "AF-CM"]
-summary: "Reversible left ventricular systolic dysfunction caused or worsened by sustained tachycardia (T-CM), atrial fibrillation (AF-CM), or frequent PVCs (PVC-CM), confirmed by LVEF recovery after arrhythmia suppression."
+summary: "Reversible nonischemic LV systolic dysfunction caused or worsened by sustained tachycardia (T-CM), atrial fibrillation (AF-CM), or frequent PVCs (PVC-CM), confirmed by LVEF recovery after arrhythmia suppression."
 ---
 
 # Arrhythmia-Induced Cardiomyopathy
 
-**Contents.** [[#Definition]] · [[#Key Concepts]] · [[#Tachycardia-Induced Cardiomyopathy]] · [[#AF-Induced Cardiomyopathy]] · [[#PVC-Induced Cardiomyopathy]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+## Introduction
 
-**Detailed pages.**
+Arrhythmia-induced cardiomyopathy (AiCM) is a reversible nonischemic left ventricular systolic dysfunction caused solely or partly by an arrhythmia, where arrhythmia elimination improves or normalizes LVEF ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]; [[sources/svt-esc-2019|ESC 2019 SVT]]). The umbrella encompasses tachycardia-induced cardiomyopathy (T-CM), atrial fibrillation-induced cardiomyopathy (AF-CM), and premature ventricular contraction-induced cardiomyopathy (PVC-CM). It excludes pacing-, LBBB-, or pre-excitation-related dyssynchrony cardiomyopathies (see [[concepts/Pacing-Induced-Cardiomyopathy]]).
 
-| Detailed page | Covers |
-|---|---|
-| [[concepts/PVC-Induced-Cardiomyopathy]] | PVC burden predictors, dyssynchrony mechanisms, ablation vs AAD suppression, and superimposed disease |
+## Guideline Recommendations Summary
 
-## Definition
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Suspicion and evaluation | • Suspect T-CM in reduced LVEF with sustained HR >100 bpm<br>• Perform ambulatory ECG monitoring to detect intermittent arrhythmias (preferably 2 weeks) | • [[sources/svt-esc-2019\|ESC 2019 SVT]]: suspicion Class I, Level B; ambulatory monitoring Class IIa, Level B<br>• [[sources/Arrhythmia-CMP-JACC-2019\|JACC 2019 AiCM]]: recommends excluding structural/ischemic etiologies with echo, CMR, and coronary evaluation | Strong suspicion (I/B); moderate monitoring (IIa/B) |
+| First-line therapy for SVT-induced T-CM | • Catheter ablation of culprit arrhythmia (AFL, AVNRT, AVRT/PJRT, focal AT)<br>• Evidence-based HFrEF beta-blockers if ablation fails or is infeasible | • [[sources/svt-esc-2019\|ESC 2019 SVT]]: catheter ablation Class I, Level B; HFrEF beta-blockers Class I, Level A<br>• Inappropriate sinus tachycardia (IST) explicitly excluded from T-CM; beta-blockers preferred over ablation | Strong (I/A to I/B) |
+| Rescue pacing strategy | AV nodal ablation plus physiological pacing (biventricular or His-bundle/CSP) when rate cannot be controlled medically or by targeted ablation | [[sources/svt-esc-2019\|ESC 2019 SVT]]: Class I, Level C | Strong (I/C) |
+| AF-CM rhythm control | • AF catheter ablation preferred over antiarrhythmic drugs alongside full GDMT<br>• Pre-procedural CMR LGE assessment helps predict recovery | [[sources/Arrhythmia-CMP-JACC-2019\|JACC 2019 AiCM]]: review synthesis citing AATAC and CAMERA-MRI; no formal guideline grade listed in source | State-of-the-art review (no COR/LOE listed) |
+| PVC-CM management | • Catheter ablation or antiarrhythmic drugs suppress PVCs in 70–80%, improving LVEF by 10–15%<br>• See [[concepts/PVC-Induced-Cardiomyopathy]] for HRS recommendations | [[sources/Arrhythmia-CMP-JACC-2019\|JACC 2019 AiCM]]: probabilistic ≥10% burden threshold (recovery reported at 6–8%) | Review synthesis (no COR/LOE listed) |
 
-Arrhythmia-induced cardiomyopathy (AiCM) is a reversible nonischemic left ventricular systolic dysfunction caused solely or partly by an arrhythmia, in which arrhythmia elimination produces improvement or normalization of systolic function. The umbrella comprises tachycardia-induced cardiomyopathy (T-CM), atrial fibrillation-induced cardiomyopathy (AF-CM), and premature ventricular contraction-induced cardiomyopathy (PVC-CM). It excludes dyssynchrony cardiomyopathies from chronic right ventricular pacing, LBBB, or pre-excitation (see [[concepts/Pacing-Induced-Cardiomyopathy]]), although those share similar reversibility logic. **Superimposed AiCM** denotes worsening of LV function by an arrhythmia in a patient with pre-existing structural cardiomyopathy. ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high; [[sources/svt-esc-2019]], rating: very high)
+## Detailed Discussion
 
-## Key Concepts
+### Diagnostic Sequence and Phenotypic Spectrum
 
-- **Diagnostic sequence (suspect → exclude → confirm):** Exclude ischemic, valvular, infiltrative, toxic, and genetic etiologies with echocardiography, CMR, and coronary evaluation as indicated; quantify arrhythmia burden with prolonged ambulatory monitoring (preferably a 2-week ECG monitor, as shorter recordings miss intermittent burden); treat the arrhythmia and reassess LVEF at 1–6 months. Recovery confirms the diagnosis. ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high; [[sources/svt-esc-2019]], rating: very high)
-- **Trigger thresholds are probabilistic:** Sustained mean heart rate >100 bpm (T-CM), paroxysmal/persistent AF despite adequate rate control (AF-CM), or PVC burden ≥10% (PVC-CM, though recovery occurs at 6–8%). ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high)
-- **Functional recovery outpaces histological recovery:** Ejection fraction normalizes within weeks to months after arrhythmia elimination, but myocardial fibrosis, diastolic dysfunction, and chamber dilatation can persist. Recurrence of the arrhythmia produces faster and equally severe LV dysfunction, justifying continued follow-up and guideline-directed HF therapy. ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high)
+Diagnosis follows a **suspect, exclude, confirm** pathway: exclude ischemic, valvular, infiltrative, toxic, and genetic causes using echocardiography, CMR, and coronary testing as indicated; quantify arrhythmia burden using prolonged ambulatory monitoring (preferably a 2-week patch/ECG monitor); suppress the arrhythmia; and reassess LVEF at 1–6 months to confirm recovery ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]], rating: high; [[sources/svt-esc-2019|ESC 2019 SVT]], rating: very high). Trigger thresholds are probabilistic rather than absolute.
 
 | Feature | T-CM (Rate-Driven) | AF-CM (AF-Driven) | PVC-CM (Ectopy-Driven) |
 |---|---|---|---|
-| **Trigger** | Sustained tachycardia (focal AT, PJRT, AFL, rapid AF, VT), mean HR >100 bpm | Paroxysmal or persistent AF despite appropriate rate control | Frequent PVCs, typically ≥10% burden |
-| **Mechanism** | Rate-related Ca²⁺-handling remodeling, energy depletion, ↓β1-AR density, oxidative stress | Ventricular irregularity + Ca²⁺ mishandling, loss of atrial contraction, sympathetic activation | LV dyssynchrony and disordered Ca²⁺-induced Ca²⁺ release without scar |
-| **Diagnostic clues** | Reduced LVEF (<30% typical) with LVEDD <65 mm; rapid NT-proBNP drop within 1 wk of rate control | Unexplained NICM + persistent AF; absence of CMR LGE (or scar <10%) predicts recovery | Monomorphic PVCs (outflow tract/epicardial), QRS >150 ms, coupling variability |
-| **First-line therapy** | Catheter ablation of culprit arrhythmia (Class I/B in SVT); HFrEF beta-blocker (Class I/A) if ablation infeasible | Rhythm restoration via AF catheter ablation (preferred over AADs) + GDMT | PVC ablation or AADs (suppress 70–80%) + GDMT |
-| **Typical LVEF recovery** | 4–12 weeks (rapidly improves by ~3 months) | Months after sinus rhythm (8–18% LVEF gain in 60–70%) | 2–12 weeks (10–15% LVEF gain) |
+| Trigger | Sustained tachycardia (focal AT, PJRT, AFL, rapid AF, VT), mean HR >100 bpm | Paroxysmal or persistent AF despite appropriate rate control | Frequent PVCs, typically ≥10% burden |
+| Mechanism | Rate-related Ca²⁺-handling remodeling, energy depletion, ↓β1-AR density, oxidative stress | Ventricular irregularity + Ca²⁺ mishandling, loss of atrial contraction, sympathetic activation | LV dyssynchrony and disordered Ca²⁺-induced Ca²⁺ release without scar |
+| Diagnostic clues | Reduced LVEF (<30% typical) with LVEDD <65 mm; rapid NT-proBNP drop within 1 wk of rate control | Unexplained NICM + persistent AF; absence of CMR LGE (or scar <10%) predicts recovery | Monomorphic PVCs (outflow tract/epicardial), QRS >150 ms, coupling variability |
+| First-line therapy | Catheter ablation of culprit arrhythmia (Class I/B in SVT); HFrEF beta-blocker (Class I/A) if ablation infeasible | Rhythm restoration via AF catheter ablation (preferred over AADs) + GDMT | PVC ablation or AADs (suppress 70–80%) + GDMT |
+| Typical LVEF recovery | 4–12 weeks (rapidly improves by ~3 months) | Months after sinus rhythm (8–18% LVEF gain in 60–70%) | 2–12 weeks (10–15% LVEF gain) |
 
-([[sources/Arrhythmia-CMP-JACC-2019]], rating: high; [[sources/svt-esc-2019]], rating: very high)
+([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]; [[sources/svt-esc-2019|ESC 2019 SVT]])
 
-## Tachycardia-Induced Cardiomyopathy
+### Tachycardia-Induced Cardiomyopathy
 
-### Epidemiology and Culprit Arrhythmias
-- Reported in 2.7% of ablation referrals (including PVC ablation), 4% of pulmonary vein isolation referrals, 10% of atrial tachycardia, and up to 37% of incessant atrial tachycardia. Permanent junctional reciprocating tachycardia (PJRT) carries the highest risk (20–50%). ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high)
-- In children (<18 years), focal AT accounts for 59%, PJRT 23%, and VT 7%. Clinical presentation occurs 3–120 days from symptom onset; mean baseline LVEF is ~29–32%, with NYHA III–IV in 47%, palpitations in 29%, and syncope/presyncope in 12%. SCD is reported in 8–12% despite treatment and resolution. ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high; [[sources/svt-esc-2019]], rating: very high)
-- **IST exception:** Inappropriate sinus tachycardia is explicitly **not** associated with T-CM in ESC 2019; if LV dysfunction coexists, beta-blockers are preferred over ablation. ([[sources/svt-esc-2019]], rating: very high)
+T-CM appears in 2.7% of ablation referrals (including PVC ablation), 4% of pulmonary vein isolation referrals, 10% of atrial tachycardia, and up to 37% of incessant atrial tachycardia, with permanent junctional reciprocating tachycardia (PJRT) carrying the highest risk at 20–50% ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]). In pediatric patients (<18 years), focal AT accounts for 59%, PJRT 23%, and VT 7%. Mean baseline LVEF is roughly 29–32% with NYHA III–IV in 47%, palpitations in 29%, syncope/presyncope in 12%, and SCD reported in 8–12% despite treatment ([[sources/svt-esc-2019|ESC 2019 SVT]]).
 
-### Mechanisms and Animal Models
-- Persistent rapid pacing causes biventricular dilatation with normal wall thickness, reduced dP/dtmax, impaired coronary blood flow, cytoskeletal disruption, abnormal calcium cycling, elevated catecholamines, reduced β1-receptor density, and macrophage-predominant inflammation on biopsy. Filling pressures plateau at 1 week and overt HF develops at 2–4 weeks. ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high; [[sources/svt-esc-2019]], rating: very high)
-- Stopping rapid pacing normalizes right atrial pressure and starts LVEF recovery within 48 hours (full LVEF recovery in 1–2 weeks), whereas LV mass rises 26% at 1 week, calcium cycling normalizes by 4 weeks, and interstitial fibrosis persists. ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high)
+In experimental rapid-pacing models, filling pressures plateau at 1 week and overt heart failure emerges at 2–4 weeks alongside biventricular dilation, reduced dP/dtmax, cytoskeletal disruption, abnormal calcium cycling, elevated catecholamines, reduced β1-receptor density, and macrophage-predominant inflammation. Stopping rapid pacing normalizes right atrial pressure and initiates LVEF recovery within 48 hours (full recovery in 1–2 weeks), though LV mass increases 26% at 1 week and interstitial fibrosis persists ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]).
 
-### Guideline Therapy (ESC 2019)
-- Consider T-CM in any patient with reduced LVEF and sustained HR >100 bpm (**Class I/B**); perform ambulatory ECG monitoring for intermittent arrhythmias (**Class IIa/B**). ([[sources/svt-esc-2019]], rating: very high)
-- **Catheter ablation for SVT-induced T-CM (Class I/B):** First-line curative strategy, particularly for atrial flutter, AVNRT, AVRT/PJRT, and focal AT.
-- **Evidence-based HFrEF beta-blockers (Class I/A):** Indicated if ablation fails or is infeasible; initiate full GDMT (beta-blocker, ACEi/ARB/ARNI, MRA, SGLT2i, diuretics) alongside rhythm control.
-- **AV nodal ablation + physiological pacing (biventricular or His-bundle/CSP, Class I/C):** Rescue option if rate cannot be controlled medically or by targeted ablation. ([[sources/svt-esc-2019]], rating: very high)
+Per [[sources/svt-esc-2019|ESC 2019 SVT]] (rating: very high), catheter ablation is first-line curative therapy (Class I, Level B); evidence-based HFrEF beta-blockers (Class I, Level A) and full GDMT (ACEi/ARB/ARNI, MRA, SGLT2i, diuretics) are indicated when ablation fails or is infeasible; and AV nodal ablation plus physiological pacing (biventricular or His-bundle/CSP, Class I, Level C) serves as rescue therapy. Inappropriate sinus tachycardia (IST) is explicitly **not** associated with T-CM, and beta-blockers are preferred over ablation if LV dysfunction coexists.
 
-## AF-Induced Cardiomyopathy
+### AF-Induced Cardiomyopathy
 
-- **Clinical distinction:** Left ventricular systolic dysfunction occurring in paroxysmal or persistent AF despite appropriate rate control (confirmed on Holter monitoring to exclude uncontrolled rates or coexisting T-CM). ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high)
-- **Mechanism:** No animal model exists; proposed drivers are ventricular cycle irregularity (impaired intracellular Ca²⁺ handling) and loss of atrial mechanical transport with neurohormonal activation, leading to elevated filling pressures and functional mitral regurgitation.
-- **Rhythm restoration outcomes:** Catheter ablation achieves sinus rhythm in 50–88% of AF+HF patients (often requiring a repeat procedure) versus 30–50% with AADs, and yields an 8–18% absolute LVEF gain in 60–70% (2–3% procedural complication rate). In AATAC, ablation outperformed amiodarone for AF freedom (70% vs 34%), HF hospitalizations (31% vs 57%), and all-cause mortality (8% vs 18%) at 2 years. ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high)
-- **Scar and reversibility (CAMERA-MRI):** Absence of ventricular LGE, or scar burden <10%, strongly predicts LVEF normalization after AF ablation, supporting pre-procedural CMR. ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high)
+AF-CM refers to LV systolic dysfunction occurring with paroxysmal or persistent AF despite appropriate rate control confirmed by Holter monitoring ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]). No animal model exists; proposed drivers include ventricular irregularity impairing intracellular Ca²⁺ handling, loss of atrial mechanical transport, neurohormonal activation, and functional mitral regurgitation.
 
-## PVC-Induced Cardiomyopathy
+Catheter ablation achieves sinus rhythm in 50–88% of patients with AF and HF (often requiring repeat procedures) versus 30–50% with antiarrhythmic drugs, producing an 8–18% absolute LVEF gain in 60–70% with a 2–3% procedural complication rate. In AATAC, ablation outperformed amiodarone at 2 years for AF freedom (70% vs 34%), HF hospitalizations (31% vs 57%), and all-cause mortality (8% vs 18%) ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]). In CAMERA-MRI, absence of ventricular LGE or scar burden <10% strongly predicted LVEF normalization after ablation.
 
-Full detail: [[concepts/PVC-Induced-Cardiomyopathy]].
+### PVC-Induced Cardiomyopathy Overview
 
-- **Predictors:** PVC burden (OR 1.25 per 1% increase), QRS duration >150 ms, epicardial origin, male sex, asymptomatic presentation, and coupling-interval variability.
-- **Outcomes:** Catheter ablation or AADs suppress PVCs in 70–80%, producing a 10–15% absolute LVEF improvement and frequently obviating primary-prevention ICD implantation. ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high)
+Full detail is covered in [[concepts/PVC-Induced-Cardiomyopathy]]. Key predictors include PVC burden (OR 1.25 per 1% increase), QRS >150 ms, epicardial origin, male sex, asymptomatic status, and coupling-interval variability. Suppression by ablation or antiarrhythmic drugs succeeds in 70–80%, producing a 10–15% absolute LVEF gain and frequently avoiding primary-prevention ICD implantation ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]).
 
-## Contradictions / Open Questions
+## Other Subtopics & Evidences
 
-- **Causal direction in AF and HF:** AF both causes and results from cardiomyopathy; no baseline clinical, biomarker, or imaging marker reliably distinguishes AF-CM from primary cardiomyopathy before rhythm restoration. ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high)
-- **Unstandardized AF-CM and burden cutoffs:** Studies vary widely on AF duration, rate-control definitions, and recovery criteria; similarly, why ≤30% of patients with >15–20% PVCs develop cardiomyopathy while others do not remains unexplained (rare variants such as *SCN5A* explain only a small fraction). ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high; [[sources/svt-esc-2019]], rating: very high)
-- **Residual myocardial substrate after LVEF normalization:** Persistent fibrosis and diastolic dysfunction mean recurrence is rapid and severe; optimal duration of post-recovery GDMT and surveillance intervals are undefined.
-- **Single-center CMR thresholds and trial gaps:** CAMERA-MRI's <10% LGE cutoff lacks multicenter prospective validation; no RCT directly compares catheter ablation against AADs for T-CM or PVC-CM, and optimal pacing modality after AVN ablation (BVP vs CSP) lacks head-to-head RCT proof. ([[sources/Arrhythmia-CMP-JACC-2019]], rating: high; [[sources/svt-esc-2019]], rating: very high)
-- **Superimposed AiCM expectations:** Arrhythmia control improves symptoms and EF modestly in pre-existing structural cardiomyopathy, but expected recovery ceilings are poorly defined.
+- **Superimposed AiCM:** Denotes arrhythmia-driven deterioration of LV function in pre-existing structural cardiomyopathy; rhythm or rate control yields meaningful symptomatic relief and modest LVEF gains even without full normalization ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]).
+- **Functional recovery outpaces histologic recovery:** LVEF recovers over weeks to months, yet myocardial fibrosis, diastolic dysfunction, and chamber dilation can persist; recurrent arrhythmia triggers faster, equally severe systolic failure, justifying ongoing follow-up and continued GDMT ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]).
 
-## Connections
+## Knowledge Gaps
 
-- Spoke detail — [[concepts/PVC-Induced-Cardiomyopathy]]
-- Culprit arrhythmias — [[entities/Atrial-Fibrillation]], [[concepts/SVT-Management]], [[concepts/AVRT-Accessory-Pathway]], [[concepts/AVNRT]], [[concepts/PVC-Mapping-Ablation]], [[concepts/Inappropriate-Sinus-Tachycardia]] (does not cause T-CM)
-- Rhythm therapy — [[concepts/Catheter-Ablation-AF]], [[entities/Amiodarone]], [[entities/Flecainide]]
-- Differential & syndrome — [[entities/DCM]], [[entities/Heart-Failure]], [[entities/HFrEF]], [[concepts/Pacing-Induced-Cardiomyopathy]]
-- Substrate & imaging — [[concepts/Electrical-Remodeling]], [[concepts/Late-Gadolinium-Enhancement]], [[entities/ICD]], [[entities/CRT-Devices]]
+- **Causal direction in AF and HF:** Because AF both causes and results from cardiomyopathy, no baseline clinical, biomarker, or imaging parameter reliably distinguishes AF-CM from primary cardiomyopathy prior to rhythm restoration ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]).
+- **Unstandardized definitions and susceptibility:** AF duration, rate-control criteria, and recovery thresholds vary across studies, and why ≤30% of patients with >15–20% PVCs develop cardiomyopathy remains largely unexplained (rare *SCN5A* variants explain only a small fraction) ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]; [[sources/svt-esc-2019|ESC 2019 SVT]]).
+- **Post-recovery surveillance and trial gaps:** Optimal post-recovery GDMT duration and surveillance intervals are undefined. CAMERA-MRI's <10% LGE threshold lacks multicenter prospective validation, no RCT compares catheter ablation versus AADs in T-CM or PVC-CM, and BVP versus CSP after AVN ablation lacks head-to-head RCT proof ([[sources/Arrhythmia-CMP-JACC-2019|JACC 2019 AiCM]]; [[sources/svt-esc-2019|ESC 2019 SVT]]).
+- **Superimposed AiCM ceilings:** Expected degrees of LVEF recovery when treating superimposed arrhythmias in structural cardiomyopathy remain poorly quantified.
 
-## Sources
+## Related Topics & Sources
 
+### Related Topics
+- Spoke page: [[concepts/PVC-Induced-Cardiomyopathy]]
+- Culprit arrhythmias: [[entities/Atrial-Fibrillation]], [[concepts/SVT-Management]], [[concepts/AVRT-Accessory-Pathway]], [[concepts/AVNRT]], [[concepts/PVC-Mapping-Ablation]], [[concepts/Inappropriate-Sinus-Tachycardia]]
+- Rhythm therapy: [[concepts/Catheter-Ablation-AF]], [[entities/Amiodarone]], [[entities/Flecainide]]
+- Differential & syndrome: [[entities/DCM]], [[entities/Heart-Failure]], [[entities/HFrEF]], [[concepts/Pacing-Induced-Cardiomyopathy]]
+- Substrate & devices: [[concepts/Electrical-Remodeling]], [[concepts/Late-Gadolinium-Enhancement]], [[entities/ICD]], [[entities/CRT-Devices]]
+
+### Sources
 - [[sources/Arrhythmia-CMP-JACC-2019]]
 - [[sources/svt-esc-2019]]

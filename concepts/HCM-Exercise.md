@@ -2,77 +2,82 @@
 dg-publish: true
 title: "Exercise and Sports Participation in HCM"
 tags: [hypertrophic-cardiomyopathy, lifestyle, sudden-cardiac-death, sports-cardiology]
-last_updated: 2026-10-30
+last_updated: 2026-12-25
+aliases: ["HCM Exercise", "Sports Participation in HCM", "Exercise in HCM"]
+summary: "Evidence-based framework for physical activity, competitive sports, exercise testing, and cardiac rehabilitation in hypertrophic cardiomyopathy (HCM), contrasting AHA 2024/2025 shared decision-making against ESC 2023 caution and ARVC restriction."
 ---
 
 # Exercise and Sports Participation in HCM
 
-## Definition
-The evidence-based framework governing physical activity and competitive sports participation for patients with hypertrophic cardiomyopathy (HCM). The 2024 guidelines replace universal exercise restriction with individualized shared decision-making based on annual expert evaluation.
+## Introduction
 
-## Key Concepts
+Exercise and sports participation guidance in hypertrophic cardiomyopathy (HCM) has shifted from blanket prohibition toward individualized shared decision-making (SDM) anchored by annual expert evaluation. Contemporary North American guidance rejects universal exercise restriction for most patients, emphasizing the cardiovascular health benefits of regular activity alongside structured risk review. Exercise testing and cardiac rehabilitation frameworks further guide safe intensity thresholds and post-procedure recovery.
 
-### The 2024 Guideline Shift: No Universal Restriction
-- **Class III: No Benefit (AHA 2024):** Universal restriction from vigorous physical activity or competitive sports is **not indicated** for most patients with HCM. This is a definitive break from prior guidance and explicitly discourages blanket prohibitions. ([[sources/HCM-AHA-2024]])
-- Short-term studies show light (<3 METs), moderate (3–6 METs), and vigorous (>6 METs) recreational exercise are **not associated with increased ventricular arrhythmia events** in HCM patients. ([[sources/HCM-AHA-2024]])
-- This contrasts with ARVC, where exercise is a proven disease modifier and competitive exercise remains contraindicated (Class III: Harm). See [[concepts/Exercise-Restriction-in-ARVC]].
+## Guideline Recommendations Summary
 
-### Recreational Physical Activity
-- **Class IIa (AHA 2024):** Vigorous recreational activities are reasonable after an **annual comprehensive evaluation and shared decision-making** with an expert professional who balances potential benefits and risks. ([[sources/HCM-AHA-2024]])
-- Annual reassessment required as clinical status can change.
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Universal exercise restriction | • Universal restriction from vigorous activity or competitive sports is no longer endorsed for most HCM patients in North America<br>• Short-term data show no increased ventricular arrhythmias across exercise intensities | • [[sources/HCM-AHA-2024\|AHA 2024]]: Class III: No Benefit for universal restriction<br>• [[sources/esc-cmp-2023\|ESC 2023]]: retains caution discouraging high-intensity and competitive sport in high-risk HCM | Mixed |
+| Recreational physical activity | • Light, moderate, and vigorous recreational exercise are reasonable with annual comprehensive evaluation<br>• Reassess clinical status yearly to capture evolving risk | • AHA 2024 assigns Class IIa for vigorous recreational activity with SDM<br>• [[sources/competitive-sports-aha-2025\|AHA/ACC 2025 Sports]] reinforces individualized continuation | Strong |
+| Competitive sports participation | • May be considered after evaluation by an HCM expert experienced with athletes and annual SDM<br>• Counseling on competitive athletics belongs at comprehensive HCM centers | • AHA 2024 assigns Class IIb; AHA/ACC 2025 Sports calls participation reasonable to consider after expert review<br>• Prophylactic ICD implantation solely to enable sport is explicitly rejected | Mixed |
+| Genotype-positive, phenotype-negative | • Competitive sports participation of any intensity is reasonable<br>• Annual ECG and echocardiographic surveillance is advised during competitive participation | • AHA 2024 assigns Class IIa for competitive sports and Class III: No Benefit against primary-prevention ICD<br>• Low arrhythmic risk is corroborated by prospective registry data | Strong |
+| Exercise stress testing | • Identifies provocable LVOTO, abnormal blood pressure response, chronotropic incompetence, and functional capacity<br>• CPET is preferred when available for peak VO2 and VE/VCO2 prognosis | • AHA 2024 gives Class I (new in 2024) for all pediatric HCM patients regardless of symptoms<br>• Adult baseline evaluation carries Class IIa | Strong |
+| Post-procedure cardiac rehab | • Individualized FITT-based exercise prescriptions underpin safe post-surgical rehabilitation<br>• Apply aerobic intensity safety ceilings below ischemic or arrhythmic thresholds | • [[sources/cardiac-rehab-aha-2024\|AHA/AACVPR 2024 CR]] endorses resistance training (2–3 days/week, 40–60% 1-RM) as a core component<br>• Post-myectomy eligibility aligns with post-surgical referral pathways | Strong |
 
-### Competitive Sports
-- **Class IIb (AHA 2024):** Competitive sports may be considered for patients capable of high physical performance, after review by an HCM expert experienced in managing athletes, with annual comprehensive evaluation and shared decision-making. ([[sources/HCM-AHA-2024]])
-- Counseling on exercise and competitive athletics is a competency reserved for **comprehensive HCM centers** in the AHA 2024 framework. ([[sources/HCM-AHA-2024]])
+## Detailed Discussion
 
-### Genotype-Positive, Phenotype-Negative Patients
-- **Class IIa:** Participation in competitive sports of any intensity is reasonable for genotype-positive, phenotype-negative individuals. ([[sources/HCM-AHA-2024]])
-- SCD is rare in phenotype-negative individuals; a prospective registry of 126 genotype-positive, phenotype-negative individuals — including those exercising vigorously or participating in competitive athletics — reported **no arrhythmic events**. ([[sources/HCM-AHA-2024]])
-- No ICD indicated for primary prevention in these individuals (Class III: No Benefit). ([[sources/HCM-AHA-2024]])
-- Annual ECG/echo assessment if participating in competitive sports. ([[sources/HCM-AHA-2024]])
+### The 2024–2025 Shift Away from Universal Restriction
 
-### Exercise Testing in HCM
-- Exercise stress testing identifies exercise-provoked LVOTO, abnormal BP response, chronotropic incompetence, and exercise capacity.
-- **Class I (NEW 2024):** Exercise stress testing recommended in **all pediatric patients with HCM regardless of symptom status** — children may not describe symptoms readily; identifies ischemic ECG changes and abnormal BP response linked to lower transplant-free survival. ([[sources/HCM-AHA-2024]])
-- **Class IIa:** Exercise stress testing reasonable at initial evaluation for adult HCM patients for functional capacity and prognosis. ([[sources/HCM-AHA-2024]])
-- CPET (with respiratory gas analysis) preferred when available; peak VO2 and VE/VCO2 strongly prognostic. ([[sources/HCM-AHA-2024]])
+[[sources/HCM-AHA-2024|AHA 2024]] issues a Class III: No Benefit recommendation against universal restriction from vigorous physical activity or competitive sports, marking a definitive break from legacy prohibitions. Short-term observational studies found that light (<3 METs), moderate (3–6 METs), and vigorous (>6 METs) recreational exercise were not linked to excess ventricular arrhythmia events. This permissive default diverges directly from arrhythmogenic right ventricular cardiomyopathy (ARVC), where exercise accelerates disease progression and competitive sport remains Class III: Harm; see [[concepts/Exercise-Restriction-in-ARVC|Exercise Restriction in ARVC]].
+
+[[sources/competitive-sports-aha-2025|AHA/ACC 2025 Sports]] (rating: very high) reinforces this SDM framework, explicitly rejecting prophylactic ICD implantation solely to enable return to competitive sports. See [[concepts/Sports-Cardiology-SDM|Sports Cardiology SDM]] for the complete shared decision-making structure.
+
+### Recreational Activity, Competitive Sports, and Genotype-Positive Carriers
+
+Vigorous recreational exercise is reasonable (AHA Class IIa) following annual comprehensive evaluation and SDM weighing benefits and risks ([[sources/HCM-AHA-2024|AHA 2024]]). Competitive sports may be considered (AHA Class IIb) for capable athletes reviewed by an experienced HCM expert at a comprehensive center, with yearly reassessment because clinical phenotype and risk evolve.
+
+For genotype-positive, phenotype-negative individuals, competitive sports of any intensity are reasonable (Class IIa) with annual ECG and echocardiographic follow-up, and no primary-prevention ICD is indicated (Class III: No Benefit) ([[sources/HCM-AHA-2024|AHA 2024]]). A prospective registry of 126 phenotype-negative carriers reported no arrhythmic events, including among vigorous exercisers and competitive athletes.
+
+### Exercise Stress Testing and Practical Considerations
+
+Exercise stress testing detects exercise-provoked LVOTO, abnormal blood pressure responses, chronotropic incompetence, and functional limitation. [[sources/HCM-AHA-2024|AHA 2024]] introduces a Class I recommendation for exercise testing in all pediatric HCM patients regardless of symptoms (given underreporting and links between ischemic changes or abnormal blood pressure response and lower transplant-free survival) and Class IIa for baseline adult evaluation. Cardiopulmonary exercise testing (CPET) is preferred when available because peak VO2 and VE/VCO2 carry strong prognostic weight.
+
+Practically, athletes pursuing rigorous training need an individualized plan, consistent follow-up, and careful hydration because hypovolemia worsens provocable LVOTO. External eligibility decisions by schools, teams, or league physicians may impose requirements distinct from physician-patient SDM ([[sources/HCM-AHA-2024|AHA 2024]]).
 
 ### Cardiac Rehabilitation After HCM Procedures
-- HCM patients who undergo CABG, heart valve repair/replacement, or heart transplantation meet Medicare qualifying criteria for CR; post-myectomy patients may also be eligible as a post-surgical referral. ([[sources/cardiac-rehab-aha-2024]], rating: very high)
-- The AHA/AACVPR 2024 CR framework provides the structured FITT-based prescription (Frequency, Intensity, Time, Type) that underpins individualized exercise programs for HCM patients requiring medically supervised rehabilitation.
-- Aerobic intensity safety ceiling in CR — 10 bpm below HR associated with angina, significant ST changes, AF, SVT, or complex VE — directly maps to the exercise-provoked LVOTO and arrhythmia thresholds relevant in HCM. ([[sources/cardiac-rehab-aha-2024]], rating: very high)
-- Strength training (2–3 days/week, 40–60% 1-RM) is now a standalone CR core component; relevant for HCM patients with post-procedure deconditioning or sarcopenia. ([[sources/cardiac-rehab-aha-2024]], rating: very high)
 
-### Practical Guidance
-- Patients pursuing rigorous training for competition should develop an individualized plan with HCM experts and establish regular follow-up.
-- Hydration management important — provocable LVOTO can be influenced by volume status.
-- Third-party eligibility decisions (team physicians, schools, teams) may involve competing considerations beyond physician-patient shared decision-making.
+HCM patients undergoing CABG, valve repair/replacement, or heart transplantation meet Medicare qualifying criteria for cardiac rehabilitation, and post-myectomy patients may also qualify through post-surgical referral ([[sources/cardiac-rehab-aha-2024|AHA/AACVPR 2024 CR]], rating: very high). The FITT prescription framework (Frequency, Intensity, Time, Type) establishes an aerobic intensity ceiling 10 bpm below the heart rate provoking angina, significant ST changes, AF, SVT, or complex ventricular ectopy, directly mapping to HCM LVOTO and arrhythmic thresholds. Strength training (2–3 days/week at 40–60% 1-RM) is now a standalone core component useful for post-procedure deconditioning or sarcopenia.
 
-### AHA/ACC 2025 Sports Statement Reinforcement
-- The 2025 AHA/ACC scientific statement on competitive sports participation reinforces the no-universal-restriction approach: competitive sports is **reasonable to consider** for HCM athletes after comprehensive expert assessment with SDM. ([[sources/competitive-sports-aha-2025]], rating: very high)
-- **LIVE-HCM trial** (cited as key supporting evidence): individuals with HCM who participated in vigorous exercise — including a subgroup of competitive athletes — did not have increased adverse cardiac events compared with less active individuals with HCM. This directly challenged the previous rationale for universal sport restriction. ([[sources/competitive-sports-aha-2025]])
-- Multicenter SDM registry data: elite athletes with HCM who continued competitive sports after expert evaluation had a low incidence of breakthrough cardiac events and no deaths. ([[sources/competitive-sports-aha-2025]])
-- **Genotype+/phenotype-:** Can participate in competitive sports — low arrhythmic risk well established. ([[sources/competitive-sports-aha-2025]])
-- **ICD should NOT be implanted solely to enable competitive sports participation** — this explicitly rejects a strategy of "prophylactic ICD implant + return to sport" for HCM athletes. ([[sources/competitive-sports-aha-2025]])
-- See [[concepts/Sports-Cardiology-SDM]] for the complete SDM framework governing sports participation decisions.
+## Other Subtopics & Evidences
 
-## Contradictions / Open Questions
-- **AHA 2024 vs. ESC 2023 — fundamentally different stances:** AHA 2024 issues a Class III: No Benefit recommendation against universal exercise restriction, reflecting a permissive default. ESC 2023 retains the recommendation to discourage high-intensity and competitive exercise in high-risk HCM patients, reflecting a cautious default. Neither is backed by randomized data — both rely on observational cohort studies and registries. For a given patient, the recommended course of action differs based on which continent their physician trained. ([[sources/HCM-AHA-2024]], [[sources/esc-cmp-2023]])
-- **Short-term vs. long-term exercise safety:** AHA 2024 cites short-term studies showing no increased VA with vigorous exercise. Long-term outcome data on competitive athletes with HCM who continue training are unavailable; the safety claim for sustained high-intensity exercise over years remains unvalidated. ([[sources/HCM-AHA-2024]])
-- **Contrast with ARVC:** In ARVC, exercise restriction is COR III: Harm with Level B-NR evidence from dose-dependent penetrance data. In HCM, the same recommendation class (III: No Benefit for universal restriction) is used to reach the opposite conclusion. This parallel use of Class III for contradictory clinical guidance reflects a category limitation in guideline evidence grading. ([[sources/HCM-AHA-2024]], see [[concepts/Exercise-Restriction-in-ARVC]])
+### Supporting Cohorts for Competitive Sport Safety
 
-## Connections
-- Related to [[entities/HCM]]
-- Related to [[concepts/LVOTO]]
-- Related to [[concepts/HCM-Risk-SCD]]
-- Related to [[concepts/Exercise-Restriction-in-ARVC]]
-- Related to [[concepts/Sudden-Cardiac-Death]]
-- Related to [[concepts/Cardiac-Rehabilitation]] — CR FITT framework applies to post-procedure HCM rehabilitation; exercise intensity ceiling criteria overlap with HCM arrhythmia thresholds
-- Related to [[concepts/Sports-Cardiology-SDM]]
-- Related to [[sources/competitive-sports-aha-2025]]
+- **LIVE-HCM:** Vigorous exercise, including in a subgroup of competitive athletes with HCM, was not associated with higher adverse cardiac events compared with less active HCM patients, challenging universal restriction rationales ([[sources/competitive-sports-aha-2025|AHA/ACC 2025 Sports]]).
+- **Multicenter SDM athlete registry:** Elite athletes with HCM who continued competing after expert evaluation experienced a low incidence of breakthrough cardiac events and no deaths ([[sources/competitive-sports-aha-2025|AHA/ACC 2025 Sports]]).
 
-## Sources
-- [[sources/HCM-AHA-2024]]
-- [[sources/cardiac-rehab-aha-2024]]
-- [[sources/competitive-sports-aha-2025]]
-- [[sources/esc-cmp-2023]]
+### Guideline Grading Contrast: HCM vs ARVC
+
+Both conditions invoke Class III recommendations but reach opposite clinical defaults: in ARVC, Class III: Harm (Level B-NR) reflects dose-dependent penetrance and disease progression, whereas in HCM, Class III: No Benefit opposes blanket restriction ([[sources/HCM-AHA-2024|AHA 2024]]). This illustrates structural limitations when binary guideline classes summarize opposing observational evidence.
+
+## Knowledge Gaps
+
+- **Transatlantic guideline divergence:** [[sources/HCM-AHA-2024|AHA 2024]] rejects universal restriction (Class III: No Benefit), whereas [[sources/esc-cmp-2023|ESC 2023]] continues discouraging high-intensity and competitive sport in high-risk patients; neither stance rests on randomized data.
+- **Long-term safety of sustained competition:** Evidence supporting vigorous exercise derives largely from short-term cohorts; multi-year outcomes for competitive athletes maintaining peak training volumes remain unvalidated ([[sources/HCM-AHA-2024|AHA 2024]]).
+- **Third-party clearance misalignment:** Legal and institutional eligibility rules for schools and teams remain unstandardized relative to clinical SDM ([[sources/HCM-AHA-2024|AHA 2024]]).
+
+## Related Topics & Sources
+
+**Related Topics**
+- [[entities/HCM|Hypertrophic Cardiomyopathy (HCM)]]
+- [[concepts/LVOTO|Left Ventricular Outflow Tract Obstruction (LVOTO)]]
+- [[concepts/HCM-Risk-SCD|HCM Risk-SCD]]
+- [[concepts/Exercise-Restriction-in-ARVC|Exercise Restriction in ARVC]]
+- [[concepts/Sudden-Cardiac-Death|Sudden Cardiac Death]]
+- [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation]]
+- [[concepts/Sports-Cardiology-SDM|Sports Cardiology SDM]]
+
+**Sources**
+- [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]]
+- [[sources/cardiac-rehab-aha-2024|AHA/AACVPR 2024 CR]]
+- [[sources/competitive-sports-aha-2025|AHA/ACC 2025 Sports]]
+- [[sources/esc-cmp-2023|ESC 2023 CMP]]

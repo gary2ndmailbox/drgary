@@ -99,7 +99,7 @@ ATTR amyloidosis, transthyretin, RNA interference, patisiran, siRNA, LNP, 6-minu
 - [[entities/ATTR-Amyloidosis]] — the disease entity treated
 
 ## Key Entities Mentioned
-- [[entities/Patisiran]] — the investigational therapy
+- [[entities/Vutrisiran|Patisiran]] — the investigational therapy
 - [[entities/Vutrisiran]] — successor agent (GalNAc-SC) that went on to demonstrate mortality benefit in HELIOS-B 2025
 - [[entities/ATTR-Amyloidosis]] — disease entity treated in the trial
 

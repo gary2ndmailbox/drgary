@@ -119,7 +119,7 @@ Pregnancy in genetic cardiomyopathy is the management of a woman who carries a p
 - Related to [[entities/TTN]] — *TTNtvs* in >10% of PPCM
 - Related to [[concepts/Cascade-Family-Screening]] — how genotype-positive women are found before pregnancy
 - Related to [[concepts/Genetic-Testing-in-Cardiomyopathy]] — the testing framework that identifies carriers
-- Related to [[concepts/LV-Hypertrabeculation]] — reversible de novo trabeculation in pregnancy
+- Related to [[entities/DCM|LV Hypertrabeculation]] — reversible de novo trabeculation in pregnancy
 
 ## Sources
 

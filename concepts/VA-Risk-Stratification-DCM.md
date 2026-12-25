@@ -34,7 +34,7 @@ Key pooled hazard ratios from the largest VA-specific DCM meta-analysis (Sammani
 
 ### Non-Significant Predictors
 - Male sex (trend only), NYHA class, family history of DCM, AF, LBBB, QRS duration, LVEF <30% or <35% as categorical thresholds, signal-averaged ECG, standard biomarkers (BNP, ANP, eGFR). ([[sources/VA-DCM-Sammani-2020]], high)
-- **Left ventricular hypertrabeculation — added to this list at 1,160 patients.** In the largest genotyped DCM cohort, hypertrabeculation was present in 30.5% and carried no arrhythmic signal after adjustment (HR 0.93, 95% CI 0.59–1.48); unadjusted it appeared *protective* (HR 0.64) because hypertrabeculated patients had higher LVEF and less LGE. It should not enter any risk model as a variable. ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[concepts/LV-Hypertrabeculation]].
+- **Left ventricular hypertrabeculation — added to this list at 1,160 patients.** In the largest genotyped DCM cohort, hypertrabeculation was present in 30.5% and carried no arrhythmic signal after adjustment (HR 0.93, 95% CI 0.59–1.48); unadjusted it appeared *protective* (HR 0.64) because hypertrabeculated patients had higher LVEF and less LGE. It should not enter any risk model as a variable. ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[entities/DCM|LV Hypertrabeculation]].
 
 ### What Actually Predicts Major Ventricular Arrhythmia in Genotyped DCM
 
@@ -91,7 +91,7 @@ The Circulation 2026 cohort provides a clean, centrally adjudicated hierarchy (m
 
 ## Connections
 - Related to [[entities/DCM]]
-- Related to [[concepts/LV-Hypertrabeculation]] — the trait that adds nothing to this model
+- Related to [[entities/DCM|LV Hypertrabeculation]] — the trait that adds nothing to this model
 - Related to [[entities/LMNA]]
 - Related to [[entities/PLN]]
 - Related to [[entities/FLNC]]

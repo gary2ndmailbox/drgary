@@ -89,8 +89,8 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; biventricular ACM; European Task Forc
 
 ## Key Concepts Mentioned
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- [[concepts/ACM-Diagnostic-Criteria]]
-- [[concepts/ACM-Diagnostic-Criteria]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
 - [[concepts/Late-Gadolinium-Enhancement]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
@@ -107,9 +107,9 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; biventricular ACM; European Task Forc
 - [[entities/DCM]]
 
 ## Wiki Pages Updated
-- [[concepts/ACM-Diagnostic-Criteria]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- [[concepts/ACM-Diagnostic-Criteria]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]]
 - [[entities/ARVC]]
 - [[entities/ALVC]]
 - [[entities/NDLVC]]

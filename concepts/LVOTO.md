@@ -2,128 +2,105 @@
 dg-publish: true
 title: "Left Ventricular Outflow Tract Obstruction (LVOTO)"
 tags: [cardiomyopathy, HCM, lvot-obstruction, diagnostics, pharmacology, cardiac-myosin-inhibitors]
-last_updated: 2026-11-20
-aliases: ["Left Ventricular Outflow Tract Obstruction", "Obstructive HCM"]
-summary: "Dynamic obstruction to left ventricular systolic outflow, caused in hypertrophic cardiomyopathy (HCM) by systolic anterior motion (SAM) of the mitral valve leaflet contacting the interventricular septum."
+last_updated: 2026-12-25
+aliases: ["Left Ventricular Outflow Tract Obstruction", "Obstructive HCM", "LVOTO", "HOCM"]
+summary: "Dynamic subaortic obstruction in hypertrophic cardiomyopathy (HCM) driven by systolic anterior motion (SAM) of the mitral valve, covering provocation diagnostics, invasive hemodynamics, stepwise therapy, cardiac myosin inhibitors, and ESC 2023 vs AHA 2024 divergence."
 ---
 
 # Left Ventricular Outflow Tract Obstruction (LVOTO)
 
-## Definition
+## Introduction
 
-Dynamic obstruction to left ventricular systolic outflow, caused in hypertrophic cardiomyopathy (HCM) by systolic anterior motion (SAM) of the mitral valve leaflet contacting the interventricular septum. By convention a peak instantaneous Doppler gradient of **≥30 mmHg** defines obstruction; **≥50 mmHg** is the point at which the gradient becomes haemodynamically significant and is the usual threshold for septal reduction. This obstructive phenotype is also called hypertrophic obstructive cardiomyopathy (HOCM). ([[sources/esc-cmp-2023]], rating: very high)
+Left ventricular outflow tract obstruction (LVOTO) is dynamic subaortic narrowing in hypertrophic cardiomyopathy (HCM), usually caused by systolic anterior motion (SAM) of the mitral valve contacting the hypertrophied septum. It affects roughly 70% of patients at rest or with provocation and defines hypertrophic obstructive cardiomyopathy (HOCM). A peak Doppler gradient of 30 mmHg or greater defines obstruction, while 50 mmHg or greater is hemodynamically significant and guides advanced therapy.
 
-**The 30–50 mmHg range is not a treatment threshold.** Most patients with a maximum resting or provoked gradient below 50 mmHg are managed as non-obstructive disease, but the ESC guideline permits invasive gradient reduction in a small, selected group with gradients of 30–50 mmHg and no other obvious cause of symptoms — while conceding that data for that group are lacking. ([[sources/esc-cmp-2023]])
+## Guideline Recommendations Summary
 
-## Key Concepts
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Diagnostic thresholds | • Peak Doppler gradient >=30 mmHg defines obstruction<br>• Gradient >=50 mmHg defines hemodynamically significant disease and usual intervention threshold | • [[sources/esc-cmp-2023\|ESC 2023]] permits invasive reduction at 30–50 mmHg in rare symptomatic cases without another cause despite lacking comparative data<br>• [[sources/HCM-AHA-2024\|AHA 2024]] treats <50 mmHg primarily as nonobstructive disease | Strong |
+| Provocation protocol | • Perform 2D Doppler echocardiography at rest and Valsalva in sitting and semi-supine positions, then standing (ESC Class I, Level B)<br>• Add exercise stress echocardiography if resting/Valsalva gradient is <50 mmHg in symptomatic patients | • ESC explicitly discourages dobutamine provocation as nonphysiological and poorly tolerated<br>• [[sources/hemodynamics-circ-2012\|Circulation 2012]] uses isoproterenol during catheterization to unmask labile obstruction before ablation | Strong |
+| First- and second-line drugs | • Non-vasodilating beta-blocker titrated to maximal tolerated dose is step 1 (ESC Class I, Level B; AHA Class 1)<br>• Verapamil or diltiazem is step 2 when beta-blockers fail or are contraindicated (ESC Class I; AHA Class 1, Level B-NR) | • AHA designates verapamil Class 3: Harm in severe resting dyspnea, hypotension, resting gradient >100 mmHg, or infants <6 weeks<br>• Asymptomatic gradient >=50 mmHg: ESC Class IIb for beta-blocker or verapamil; no parallel AHA upgrade | Mixed |
+| Third-line pharmacotherapy | • Combine disopyramide with an AV nodal blocker with QTc monitoring<br>• Cardiac myosin inhibitors must not be combined with disopyramide | • ESC 2023 places disopyramide at step 3 (Class I) and mavacamten at step 4 (Class IIa, Level A)<br>• AHA 2024 elevates mavacamten to step 3 (Class 1, Level B-R), equal to disopyramide and septal reduction | Mixed |
+| Agents to avoid and supportive care | • Avoid vasodilators, nitrates, PDE-5 inhibitors, and digoxin; stopping ACEi/ARB, dihydropyridine CCB, or digoxin is reasonable (AHA Class 2b, Level C-EO)<br>• Use low-dose diuretics cautiously for congestion while avoiding hypovolemia (AHA Class 2b, Level C-EO; ESC Class IIb, Level C) | • Fluid-refractory acute hypotension is treated with IV phenylephrine or pure vasoconstrictor alone or with beta-blocker (AHA Class 1, Level C-LD)<br>• LVEF <50% on myosin inhibition mandates interruption and dose reduction | Strong |
+| Invasive septal reduction | • Indicated for resting or provoked gradient >=50 mmHg with NYHA III–IV symptoms refractory to maximal therapy<br>• Asymptomatic obstruction is not an indication for invasive reduction | • AHA specifies SAM and sufficient anterior septal thickness alongside severe dyspnea or chest pain<br>• Procedural comparison is detailed on [[concepts/Septal-Reduction-Therapy\|Septal Reduction Therapy]] | Strong |
 
-- **It is the common phenotype, not the exception.** Approximately 70% of patients with HCM have subaortic muscular obstruction that can be provoked or exacerbated by exercise or any other stimulus to contractility. ([[sources/HCM-NEJM-2025]], rating: very high)
-- **The mechanism is mechanical but the driver is sarcomeric.** SAM produces the obstruction; excess actin–myosin cross-bridge cycling produces the hyperdynamic ventricle that permits SAM, which is why cardiac myosin inhibitors work and why they fail when there is no obstruction to relieve.
-- **The gradient is not a fixed number.** Heart rate, preload, afterload, contractility, activity, food and alcohol all move it, so a single resting value can badly misrepresent the patient.
-- **Diagnosis is Doppler-based and sequential:** rest, Valsalva, standing, then exercise echocardiography if still unexplained; catheterisation for uncertain severity, before septal reduction, or to distinguish fixed from dynamic obstruction.
-- **The two guidelines diverge at step 3**, not at step 1: both start with beta-blockers and both reach septal reduction, but ESC 2023 places disopyramide above mavacamten, while AHA 2024 makes mavacamten, disopyramide and septal reduction equivalent Class 1 options.
+## Detailed Discussion
 
-### Epidemiology
+### Epidemiology, Pathophysiology, and Provocation
 
-- Approximately **70%** of HCM patients have resting or provocable subaortic obstruction; the remainder have non-obstructive HCM — put at 30–50% of the population in some estimates — for which no pharmacotherapy is approved. ([[sources/HCM-NEJM-2025]], rating: very high; [[sources/mavacamten-odysseyhcm-nejm-2025]], rating: very high)
-- Obstruction is the major cause of exertional symptoms and contributes to sudden cardiac death risk assessment. ([[sources/esc-cmp-2023]], rating: very high)
-- The gradient is one of the variables in the HCM Risk-SCD model, alongside age, unexplained syncope, maximum wall thickness, left atrial diameter, non-sustained VT, family history and LV systolic function. ([[sources/esc-cmp-2023]])
+Approximately 70% of patients with HCM exhibit resting or provocable subaortic obstruction, while the remaining 30% (up to 50% in some estimates) have nonobstructive disease with no approved pharmacotherapy ([[sources/HCM-NEJM-2025|NEJM 2025]], rating: very high; [[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]], rating: very high). LVOTO drives exertional symptoms and enters the HCM Risk-SCD calculator alongside age, unexplained syncope, maximal wall thickness, left atrial diameter, nonsustained VT, family history, and LV systolic function ([[sources/esc-cmp-2023|ESC 2023]], rating: very high).
 
-### Pathophysiology and Provocation
+Mechanistically, excess actin-myosin cross-bridge cycling drives sarcomeric hypercontractility, drawing the mitral leaflet anteriorly during systole until it contacts the septum and produces a late-peaking gradient ([[sources/esc-cmp-2023|ESC 2023]]; [[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]], rating: very high). Because gradients fluctuate dynamically with heart rate, preload, afterload, contractility, food, alcohol, and medications, symptom burden rather than a single resting measurement guides titration ([[sources/HCM-AHA-2024|AHA 2024]], rating: very high). Tachycardia, dehydration, diuretics, vasodilators, and positive inotropes all worsen obstruction.
 
-- **SAM mechanism.** The mitral leaflet is drawn anteriorly during systole, contacts the hypertrophied septum, and creates an obstruction that worsens as systole progresses — hence the late-peaking gradient. ([[sources/esc-cmp-2023]], rating: very high)
-- **Sarcomere hypercontractility is the driver.** Excess cross-bridge cycling generates the hyperdynamic, hypercontractile state that promotes SAM, and is the pharmacological target of cardiac myosin inhibitors. ([[sources/aficamten-maplehcm-nejm-2025]], rating: very high)
-- **Aggravating factors** — tachycardia, reduced preload (dehydration, diuretics, vasodilators), reduced afterload, and positive inotropes all worsen the gradient. ([[sources/HCM-AHA-2024]], rating: very high)
-- **The gradient moves through the day**, varying with heart rate, blood pressure, volume status, activity, medications, food and alcohol intake — which is why symptom response, not the measured number, guides drug titration. ([[sources/HCM-AHA-2024]])
-- **Pressure contour.** Dynamic obstruction produces a spike-and-dome aortic trace — a rapid initial upstroke at valve opening followed by a late systolic pressure fall as obstruction develops — with late-peaking LV pressure. Fixed valvular obstruction instead gives a parvus et tardus upstroke. ([[sources/hemodynamics-circ-2012]], rating: high)
+### Echocardiographic and Invasive Hemodynamic Assessment
 
-### Echocardiographic Diagnosis
+Sequential echocardiography moves from rest to sitting/semi-supine Valsalva, standing, and finally exercise stress echocardiography when symptomatic patients show gradients <50 mmHg; transesophageal echocardiography clarifies valve mechanism pre-procedurally ([[sources/esc-cmp-2023|ESC 2023]]). Dobutamine is avoided because it is nonphysiological and poorly tolerated.
 
-- **Protocol (Class I, Level B).** Two-dimensional Doppler echocardiography at rest and during Valsalva in the sitting and semi-supine positions, then standing if no gradient is provoked. If the patient is symptomatic and the resting or Valsalva gradient is <50 mmHg, add exercise stress echocardiography. ([[sources/esc-cmp-2023]], rating: very high)
-- **Gradient thresholds.** ≥30 mmHg = obstruction present; ≥50 mmHg = haemodynamically significant and the usual treatment threshold. ([[sources/esc-cmp-2023]])
-- **Transoesophageal echocardiography** clarifies mechanism before an invasive procedure. ([[sources/esc-cmp-2023]])
-- **Dobutamine provocation is not advised** — it is not physiological and is poorly tolerated. ([[sources/esc-cmp-2023]])
+In the catheterization laboratory, dynamic LVOTO produces a spike-and-dome aortic contour and late-peaking LV pressure, contrasting with the parvus et tardus trace of fixed valvular stenosis ([[sources/hemodynamics-circ-2012|Circulation 2012]], rating: high). On a post-extrasystolic beat, the Braunwald-Brockenbrough sign shows decreased aortic pulse pressure in dynamic obstruction versus increased pulse pressure in fixed stenosis. When Valsalva and PVC induction fail to elicit a gradient >=50 mmHg, isoproterenol simulates exercise before and after septal ablation. Because catheters entrap easily in hyperdynamic ventricles, transseptal access is preferred; if retrograde access is used, a multipurpose or Rodriguez catheter with distal side holes is favored over a long-sidehole pigtail.
 
-### Invasive Haemodynamic Assessment
+### Stepwise Pharmacological and Invasive Management
 
-- **Spike-and-dome aortic contour** distinguishes dynamic from fixed obstruction at the time of catheterisation. ([[sources/hemodynamics-circ-2012]], rating: high)
-- **Braunwald–Brockenborough sign.** On the post-premature-ventricular-contraction beat, dynamic LVOTO shows a *decrease* in aortic pulse pressure (post-extrasystolic potentiation worsens obstruction), whereas fixed valvular stenosis shows an *increase*. ([[sources/hemodynamics-circ-2012]])
-- **Isoproterenol provocation.** Where Valsalva and PVC induction fail to produce a gradient ≥50 mmHg, isoproterenol simulates exercise and can unmask labile obstruction before septal ablation; it is also used after the procedure to confirm adequate gradient reduction. ([[sources/hemodynamics-circ-2012]])
-- **Technical caution.** Catheters readily entrap in the hypertrophied hyperdynamic ventricle and give erroneous pressures; a transseptal approach is preferred, and if retrograde access is used, a multipurpose or Rodriguez catheter with distal side holes is preferred over a long-sidehole pigtail. ([[sources/hemodynamics-circ-2012]])
+Both guidelines start with non-vasodilating beta-blockers and substitute verapamil or diltiazem second-line, reflecting chronotropic and negative inotropic rationale, though [[sources/HCM-AHA-2024|AHA 2024]] issues a Class 3: Harm warning for verapamil in severe resting dyspnea, hypotension, resting gradients >100 mmHg, or infants <6 weeks ([[sources/esc-cmp-2023|ESC 2023]]). The major divergence occurs at step 3: ESC ranks disopyramide (with QTc monitoring and dose reduction above 500 ms) ahead of mavacamten, whereas AHA places mavacamten, disopyramide, and septal reduction as co-equal Class 1, Level B-R options for adults.
 
-### Pharmacological Management
+Cardiac myosin inhibitors must never be co-administered with disopyramide, though they may pair with beta-blockers or calcium-channel blockers or serve as monotherapy when all three conventional agents are contraindicated ([[sources/esc-cmp-2023|ESC 2023]]). LVEF <50% requires interruption and dose reduction, with restart only after recovery ([[sources/HCM-AHA-2024|AHA 2024]]). Discontinuing vasodilators (ACE inhibitors, ARBs, dihydropyridine calcium-channel blockers) and digoxin may be reasonable, and IV phenylephrine treats fluid-refractory acute hypotension. Patients remaining NYHA III–IV with gradients >=50 mmHg despite maximal therapy proceed to surgical myectomy or alcohol septal ablation; see [[concepts/Septal-Reduction-Therapy|Septal Reduction Therapy]].
 
-| Step | ESC 2023 | AHA 2024 |
-|---|---|---|
-| 1 | Non-vasodilating beta-blocker titrated to maximum tolerated dose — **I B** | Beta-blocker — **1** |
-| 2 | Verapamil or diltiazem if beta-blocker is contraindicated or ineffective — **I** | Non-dihydropyridine calcium-channel blocker substitution — **1 B-NR** |
-| 3 | Disopyramide added to beta-blocker — **I**, with QTc monitoring and dose reduction above 500 ms | Myosin inhibitor (adults), **or** disopyramide with an AV nodal blocker, **or** septal reduction — **1 B-R** |
-| 4 | Mavacamten — **IIa A** | — (elevated to step 3) |
-| Asymptomatic, gradient ≥50 mmHg | Beta-blocker or verapamil may be considered — **IIb** | — |
-| Verapamil cautions | Second-line for obstruction — **I** | **Class 3: Harm** with severe dyspnoea at rest, hypotension, resting gradient >100 mmHg, or age <6 weeks |
+### Cardiac Myosin Inhibitor Evidence
 
-(Sources: [[sources/esc-cmp-2023]], rating: very high; [[sources/HCM-AHA-2024]], rating: very high)
+| Trial | Population and Design | Primary Endpoint | Gradient Effect | LVEF <50% |
+| --- | --- | --- | --- | --- |
+| EXPLORER-HCM (2020) | N=251; obstructive HCM; 30 weeks; mavacamten vs placebo on background therapy | pVO2 + NYHA composite 37% vs 17% (P=0.0005) | Post-exercise -35.6 mmHg; 74% vs 21% <50 mmHg | 5.7% |
+| SEQUOIA-HCM (2024) | N=282; obstructive HCM; 24 weeks; aficamten vs placebo on background therapy | Peak VO2 +1.7 ml/kg/min (P<0.001) | Valsalva -50 mmHg; 49.3% vs 3.6% <30 mmHg | 3.5% |
+| MAPLE-HCM (2025) | N=175; obstructive HCM; 24 weeks; aficamten vs metoprolol monotherapy | Peak VO2 +2.3 ml/kg/min favoring aficamten (P<0.001) | Valsalva -40.7 vs -3.8 mmHg | 1% vs 0% |
 
-- **Myosin inhibitors must not be combined with disopyramide**, though they may be given with a beta-blocker or calcium-channel blocker. In patients with true contraindications to all three conventional agents they may be used as monotherapy. ([[sources/esc-cmp-2023]], rating: very high)
-- **Vasodilators and digoxin.** Discontinuation of ACE inhibitors, ARBs, dihydropyridine calcium-channel blockers or digoxin may be reasonable, because each can worsen dynamic obstruction (AHA 2b C-EO); digoxin, nitrates and phosphodiesterase inhibitors are the agents to avoid. ([[sources/HCM-AHA-2024]], rating: very high)
-- **Low-dose diuretics** may be considered for persistent dyspnoea with volume overload and high filling pressures, with hypovolaemia avoided — **2b C-EO** (AHA), **IIb C** (ESC). ([[sources/HCM-AHA-2024]])
-- **Acute hypotension** that does not respond to fluids is treated with intravenous phenylephrine or another pure vasoconstrictor, alone or with a beta-blocker — **1 C-LD**. ([[sources/HCM-AHA-2024]])
+(Sources: [[sources/mavacamten-explorer-hcm-lancet-2020|EXPLORER-HCM]]; [[sources/aficamten-sequoiahcm-nejm-2024|SEQUOIA-HCM]]; [[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]])
 
-### Invasive Management
+- **EXPLORER-HCM:** Mavacamten improved the peak VO2 and NYHA composite and sharply lowered post-exercise gradients relative to placebo in symptomatic obstructive HCM ([[sources/mavacamten-explorer-hcm-lancet-2020|EXPLORER-HCM]], rating: very high).
+- **SEQUOIA-HCM:** Aficamten raised peak VO2 by 1.7 ml/kg/min and reduced Valsalva gradients by 50 mmHg, with gradients, KCCQ-CSS, and LVEF reverting toward baseline during a 4-week washout ([[sources/aficamten-sequoiahcm-nejm-2024|SEQUOIA-HCM]], rating: very high).
+- **MAPLE-HCM:** Aficamten monotherapy outperformed metoprolol on peak VO2 and gradient reduction, while metoprolol lowered heart rate by 23.4 bpm with only a -3.8 mmHg gradient change and rising NT-proBNP and LAVi ([[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]], rating: very high).
 
-- **ESC indication:** gradient ≥50 mmHg with NYHA III–IV symptoms refractory to maximal drug therapy. ([[sources/esc-cmp-2023]], rating: very high)
-- **AHA indication:** severe dyspnoea or chest pain, usually NYHA III–IV, with a peak gradient ≥50 mmHg at rest or on physiological provocation, systolic anterior motion, and sufficient anterior septal thickness for the procedure. ([[sources/HCM-AHA-2024]], rating: very high)
-- **Options** are surgical myectomy and alcohol septal ablation; the choice, outcomes and complication rates are covered in [[concepts/Septal-Reduction-Therapy]].
-- **Asymptomatic obstruction is not an indication** for an invasive procedure; pharmacological treatment may be considered in selected cases (Class IIb). ([[sources/esc-cmp-2023]])
+For drug-specific pharmacology, dosing, REMS rules, and head-to-head comparisons, see [[entities/Mavacamten|Mavacamten]] and [[entities/Aficamten|Aficamten]].
 
-### Cardiac Myosin Inhibitors
+## Other Subtopics & Evidences
 
-| Trial | Population and design | Primary endpoint | Gradient effect | LVEF <50% |
-|---|---|---|---|---|
-| **EXPLORER-HCM** (Lancet 2020) | N=251; symptomatic obstructive HCM; 30 weeks; mavacamten vs placebo on background therapy | pVO2 + NYHA composite 37% vs 17% (P=0.0005) | Post-exercise −35.6 mmHg; 74% vs 21% below 50 mmHg | 5.7% |
-| **SEQUOIA-HCM** (NEJM 2024) | N=282; 24 weeks; aficamten vs placebo on background therapy | Peak VO2 +1.7 ml/kg/min (P<0.001) | Valsalva −50 mmHg; 49.3% vs 3.6% below 30 mmHg | 3.5% |
-| **MAPLE-HCM** (NEJM 2025) | N=175; 24 weeks; aficamten vs metoprolol, double-dummy, monotherapy | Peak VO2 +2.3 ml/kg/min favouring aficamten (P<0.001) | Valsalva −40.7 vs −3.8 mmHg | 1% vs 0% |
+### Nonobstructive HCM Contrast and Mechanistic Implications
 
-(Sources: [[sources/mavacamten-explorer-hcm-lancet-2020]], rating: very high; [[sources/aficamten-sequoiahcm-nejm-2024]], rating: very high; [[sources/aficamten-maplehcm-nejm-2025]], rating: very high)
+Comparing nonobstructive trials clarifies how much myosin-inhibitor benefit depends on LVOTO relief. Both agents cut NT-proBNP similarly (59% vs 57%), yet exercise and symptom effects shrank to roughly one-third of the obstructive-trial magnitude (1.7–2.3 ml/kg/min).
 
-- **Metoprolol lowered heart rate by 23.4 bpm without moving the gradient** — a −3.8 mmHg change — and NT-proBNP and LAVi rose while peak VO2 fell. The beta-blocker effect appears to be largely chronotropic rather than haemodynamic. ([[sources/aficamten-maplehcm-nejm-2025]], rating: very high)
-- **The benefit reverses on withdrawal.** SEQUOIA-HCM showed gradients, KCCQ-CSS and LVEF returning toward baseline after a 4-week washout, so these agents act on physiology rather than on remodelling. ([[sources/aficamten-sequoiahcm-nejm-2024]], rating: very high)
-- **The gradient sets the size of the benefit, and removing it from the phenotype does not remove the effect.** In non-obstructive HCM, **mavacamten** missed both co-primary endpoints (peak VO2 +0.47 ml/kg/min, P=0.07; KCCQ-CSS +2.7 points, P=0.06) while still cutting NT-proBNP by 59%, and produced LVEF <50% in 21.5% versus 1.7% of placebo patients with more serious heart-failure events. **Aficamten** then met both co-primary endpoints in the same phenotype — peak VO2 +0.67 ml/kg/min (P=0.003) and KCCQ-CSS +3.0 points (P=0.02) — with a 57% NT-proBNP reduction and LVEF <50% in 10.5% versus 0.8%. The non-obstructive effect is therefore roughly a third of the obstructive effect (1.7–2.3 ml/kg/min), not zero, and the two trials disagree about whether it is detectable. ([[sources/mavacamten-odysseyhcm-nejm-2025]], rating: very high; [[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
-- **What the non-obstructive contrast actually establishes:** that LVOTO relief accounts for most of the clinical benefit of myosin inhibition, since the same drug class moves the same biomarker (NT-proBNP) by the same ~57–59% with or without a gradient, while the exercise and symptom effects shrink by two-thirds. The residual benefit in non-obstructive disease is consistent with a small shared contribution from diastolic and energetic effects that were previously assumed to be clinically inert. ([[sources/aficamten-acaciahcm-nejm-2026]]; [[sources/mavacamten-odysseyhcm-nejm-2025]])
-- **LVEF surveillance is mandatory.** A fall below 50% requires interruption and dose reduction, with restart only if LVEF recovers. ([[sources/HCM-AHA-2024]], rating: very high)
-- Trial-level comparisons belong with the drugs: see [[entities/Mavacamten]] and [[entities/Aficamten]].
+- **ODYSSEY-HCM:** Mavacamten missed both co-primary endpoints in nonobstructive HCM (peak VO2 +0.47 ml/kg/min, P=0.07; KCCQ-CSS +2.7, P=0.06) despite a 59% NT-proBNP reduction, with LVEF <50% in 21.5% vs 1.7% and more serious heart failure events ([[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]], rating: very high).
+- **ACACIA-HCM:** Aficamten met both co-primary endpoints in nonobstructive HCM (peak VO2 +0.67 ml/kg/min, P=0.003; KCCQ-CSS +3.0, P=0.02) with a 57% NT-proBNP fall and LVEF <50% in 10.5% vs 0.8%, suggesting a small residual diastolic and energetic effect ([[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM]], rating: very high).
 
-## Contradictions / Open Questions
+### Guideline Tension on Verapamil and Provocation
 
-- **Mavacamten sits at Class I in the United States and Class IIa in Europe.** AHA 2024 makes it a step-3 option equivalent to disopyramide or septal reduction; ESC 2023 places it below disopyramide, and only after that agent has failed or is not tolerated. No head-to-head trial against disopyramide or septal reduction exists, so the two tiers are committee interpretations of the same EXPLORER and VALOR data. ([[sources/HCM-AHA-2024]], rating: very high; [[sources/esc-cmp-2023]], rating: very high)
-- **Verapamil is simultaneously a second-line therapy and a harmful drug.** ESC 2023 lists verapamil or diltiazem as Class I when beta-blockers fail; AHA 2024 designates verapamil Class 3: Harm in severe resting dyspnoea, hypotension, resting gradients above 100 mmHg, and infants under 6 weeks. Both are defensible — the harm is phenotype-specific — but a reader looking for one answer will not find it. ([[sources/HCM-AHA-2024]]; [[sources/esc-cmp-2023]])
-- **First-line beta-blockade is now evidence-challenged.** Both guidelines make beta-blockers step 1, yet MAPLE-HCM showed aficamten monotherapy superior on every objective endpoint including peak VO2, and metoprolol failed to reduce the gradient at all. The counter-argument is that MAPLE-HCM did not test the guideline sequence — beta-blocker first with a myosin inhibitor added — which remains untested and may be better than either drug alone. ([[sources/aficamten-maplehcm-nejm-2025]], rating: very high; [[sources/HCM-AHA-2024]]; [[sources/esc-cmp-2023]])
-- **Two myosin inhibitor trials give opposite answers to the same question.** With the gradient absent, mavacamten missed both co-primary endpoints (P=0.07 and P=0.06) while aficamten met both (P=0.003 and P=0.02), despite NT-proBNP falls of 59% and 57% respectively. If the gradient were the whole explanation for the class effect, neither trial should have separated from placebo; if it explains none of it, both should have. The truth is that it explains most of the effect — but the residual is large enough to be detected by one drug at one titration strategy and not the other, and no trial has crossed the two agents. ([[sources/mavacamten-odysseyhcm-nejm-2025]], rating: very high; [[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
-- **The gradient explains symptoms poorly, and the 30–50 mmHg range is evidence-free.** Many patients with severe obstruction are asymptomatic — most asymptomatic LVOTO needs no treatment — while symptomatic patients frequently have no provocable gradient. The guideline's permission for invasive reduction at 30–50 mmHg in selected cases rests on no comparative data, and the boundary between "obstructive" and "non-obstructive" is a threshold of convention rather than of mechanism. ([[sources/esc-cmp-2023]], rating: very high)
-- **Pharmacological provocation is discouraged in one setting and used in another.** ESC advises against dobutamine because it is non-physiological and poorly tolerated, yet the cath lab relies on isoproterenol — a direct beta agonist with the same conceptual objection — to unmask labile obstruction before septal ablation. The difference is setting and supervision rather than physiology, and no study compares the two strategies' predictive value. ([[sources/esc-cmp-2023]]; [[sources/hemodynamics-circ-2012]], rating: high)
+Verapamil illustrates phenotype-specific framing: [[sources/esc-cmp-2023|ESC 2023]] classifies verapamil or diltiazem as Class I second-line therapy, while [[sources/HCM-AHA-2024|AHA 2024]] designates verapamil Class 3: Harm in severe resting dyspnea, hypotension, resting gradients >100 mmHg, or infants <6 weeks. Similarly, ESC discourages dobutamine echocardiography as nonphysiological, whereas catheterization laboratories routinely use isoproterenol (another beta-agonist) under invasive monitoring ([[sources/hemodynamics-circ-2012|Circulation 2012]]).
 
-## Connections
+## Knowledge Gaps
 
-- **The disease it defines:** [[entities/HCM]] — obstruction is the defining phenotype in roughly 70% and the target of every therapy on this page
-- **The fixed-obstruction differential:** [[concepts/Aortic-Stenosis]] — parvus et tardus and a post-PVC *increase* in pulse pressure, against the spike-and-dome and post-PVC *decrease* of dynamic obstruction
-- **The procedural alternative:** [[concepts/Septal-Reduction-Therapy]] — myectomy and alcohol ablation, their indications and outcomes
-- **Drugs that act on it, or against it:** [[entities/Mavacamten]] · [[entities/Aficamten]] · [[entities/Cardiac-Glycosides]] — digoxin worsens dynamic obstruction
-- **Provocation and exertion:** [[concepts/HCM-Exercise]] · [[concepts/Pharmacological-Provocation-Testing]] — exercise unmasks what rest does not
-- **Prognosis:** [[concepts/HCM-Risk-SCD]] — the gradient is one variable in the risk model, not a stand-alone indication for an ICD
+- **Guideline placement without comparator trials:** No randomized trial compares mavacamten directly against disopyramide or septal reduction, leaving the ESC Class IIa (step 4) vs AHA Class I (step 3) discrepancy unresolved ([[sources/esc-cmp-2023|ESC 2023]]; [[sources/HCM-AHA-2024|AHA 2024]]).
+- **Unvalidated first-line beta-blocker sequence:** [[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]] challenged metoprolol monotherapy, but the guideline-standard strategy of beta-blocker followed by add-on myosin inhibition remains untested against monotherapy.
+- **Divergent nonobstructive trial outcomes:** [[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]] was negative while [[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM]] was positive with nearly identical NT-proBNP reductions; no head-to-head crossover study exists.
+- **Poor symptom-gradient correlation and the 30–50 mmHg zone:** Asymptomatic patients may harbor severe obstruction while symptomatic patients lack provocable gradients, and invasive reduction in the 30–50 mmHg band rests on no comparative data ([[sources/esc-cmp-2023|ESC 2023]]).
+- **Uncompared provocation agents:** No study compares the predictive accuracy or tolerability of dobutamine echocardiography against catheter-based isoproterenol provocation ([[sources/esc-cmp-2023|ESC 2023]]; [[sources/hemodynamics-circ-2012|Circulation 2012]]).
 
-## Sources
+## Related Topics & Sources
 
-**Guidelines**
-- [[sources/esc-cmp-2023]]
-- [[sources/HCM-AHA-2024]]
+**Related Topics**
+- [[entities/HCM|Hypertrophic Cardiomyopathy (HCM)]]
+- [[entities/Mavacamten|Mavacamten]]
+- [[entities/Aficamten|Aficamten]]
+- [[concepts/Septal-Reduction-Therapy|Septal Reduction Therapy]]
+- [[concepts/Aortic-Stenosis|Aortic Stenosis]]
+- [[entities/Cardiac-Glycosides|Cardiac Glycosides]]
+- [[concepts/HCM-Exercise|HCM Exercise]]
+- [[concepts/Pharmacological-Provocation-Testing|Pharmacological Provocation Testing]]
+- [[concepts/HCM-Risk-SCD|HCM Risk-SCD]]
 
-**Reviews and haemodynamics**
-- [[sources/HCM-NEJM-2025]]
-- [[sources/hemodynamics-circ-2012]]
-
-**Trials**
-- [[sources/mavacamten-explorer-hcm-lancet-2020]]
-- [[sources/aficamten-sequoiahcm-nejm-2024]]
-- [[sources/aficamten-maplehcm-nejm-2025]]
-- [[sources/aficamten-acaciahcm-nejm-2026]]
-- [[sources/mavacamten-odysseyhcm-nejm-2025]]
+**Sources**
+- [[sources/esc-cmp-2023|ESC 2023 CMP]]
+- [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]]
+- [[sources/HCM-NEJM-2025|NEJM 2025 HCM Review]]
+- [[sources/hemodynamics-circ-2012|Circulation 2012 Hemodynamics]]
+- [[sources/mavacamten-explorer-hcm-lancet-2020|EXPLORER-HCM (Lancet 2020)]]
+- [[sources/aficamten-sequoiahcm-nejm-2024|SEQUOIA-HCM (NEJM 2024)]]
+- [[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM (NEJM 2025)]]
+- [[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM (NEJM 2026)]]
+- [[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM (NEJM 2025)]]

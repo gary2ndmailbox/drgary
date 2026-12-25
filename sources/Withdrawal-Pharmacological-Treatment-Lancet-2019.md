@@ -86,11 +86,11 @@ Dilated cardiomyopathy, heart failure with improved ejection fraction, treatment
 - **Restricted generalizability:** Results apply to strictly recovered, asymptomatic DCM (LVEF ≥50%, normal LVEDVi, NT-pro-BNP <250 ng/L) and should not be extrapolated uncritically to ischemic or hypertensive cardiomyopathy or partially recovered HFrEF (LVEF 40–49%).
 
 ## Key Concepts Mentioned
-- [[concepts/DCM-Management-and-Devices]]: lifelong GDMT continuation and relapse prevention after reverse remodeling in DCM
+- [[entities/DCM|DCM Management and Devices]]: lifelong GDMT continuation and relapse prevention after reverse remodeling in DCM
 - [[entities/HFrEF]]: pharmacological pillars withdrawn in the protocol and management of HFimpEF
 - [[concepts/Beta-Blockers]]: withdrawal associated with marked heart rate elevation (+15.4 bpm) and potential contribution to relapse
 - [[concepts/Cardiopulmonary-Exercise-Testing]]: baseline and 6-month peak VO2 and exercise time secondary assessments
-- [[concepts/Alcoholic-Cardiomyopathy]]: reversible-trigger subgroup (2 of 4 relapsed upon withdrawal)
+- [[entities/DCM|Alcoholic Cardiomyopathy]]: reversible-trigger subgroup (2 of 4 relapsed upon withdrawal)
 - [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]]: clinical motivation for young women seeking medication cessation before conception
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]]: 12-gene DCM sequencing panel identifying *TTN* truncating variants in 22% of recovered patients
 

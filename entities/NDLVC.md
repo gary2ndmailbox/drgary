@@ -2,77 +2,86 @@
 dg-publish: true
 title: "Non-Dilated Left Ventricular Cardiomyopathy (NDLVC)"
 tags: [cardiomyopathy, sudden-cardiac-death, genetics, multimodality-imaging]
-last_updated: 2026-04-11
-aliases: ["Non-Dilated Left Ventricular Cardiomyopathy"]
-summary: "Non-dilated left ventricular cardiomyopathy (NDLVC) is a newly defined phenotypic category introduced in the 2023 ESC Guidelines, replacing \"hypokinetic non-dilated cardiomyopathy.\" It captures a clinically..."
+last_updated: 2026-12-25
+aliases: ["Non-Dilated Left Ventricular Cardiomyopathy", "NDLVC", "Hypokinetic Non-Dilated Cardiomyopathy"]
+summary: "ESC 2023 cardiomyopathy phenotype defined by non-ischemic LV scar or fatty replacement or isolated global LV hypokinesia without dilation; CMR-guided diagnosis, DSP, FLNC, PLN, LMNA, RBM20, and SCN5A genetics, ICD thresholds, and ALVC nomenclature divergence."
 ---
 
 # Non-Dilated Left Ventricular Cardiomyopathy (NDLVC)
 
-## Details
-Non-dilated left ventricular cardiomyopathy (NDLVC) is a newly defined phenotypic category introduced in the 2023 ESC Guidelines, replacing "hypokinetic non-dilated cardiomyopathy." It captures a clinically important group of patients with myocardial disease who do not meet classical definitions of DCM, ARVC, or other established cardiomyopathies. NDLVC has a high risk of malignant ventricular arrhythmias and sudden cardiac death, disproportionate to the degree of LV systolic impairment.
+## Introduction
 
-## Key Facts
+Non-dilated LV cardiomyopathy (NDLVC) is a phenotypic category introduced in the ESC 2023 cardiomyopathy guidelines to replace hypokinetic non-dilated cardiomyopathy ([[sources/esc-cmp-2023|ESC 2023 CMP]]). It is defined by non-ischemic scar/fatty replacement of the left ventricle (with or without wall-motion abnormalities) or isolated global LV hypokinesia without LV dilation. Patients face substantial risk of malignant ventricular arrhythmias and sudden cardiac death (SCD), often disproportionate to the severity of systolic dysfunction.
 
-### Definition and Phenotype
-- **NDLVC is defined as:** non-ischaemic LV scarring or fatty replacement (with or without wall motion abnormalities) OR isolated global LV hypokinesia without scarring. ([[sources/esc-cmp-2023]])
-- Replaces terminology including: DCM without LV dilatation, ALVC, left-dominant ARVC, arrhythmogenic DCM. ([[sources/esc-cmp-2023]])
-- LV is not dilated by definition; wall thickness is generally normal (not hypertrophied).
-- Arrhythmias (ventricular ectopy, conduction disease) and early structural changes on CMR are often the first clinical manifestations. ([[sources/esc-cmp-2023]])
+## Guideline Recommendations Summary
 
-### Diagnosis
-- **CMR with LGE is the key diagnostic modality** — it confirms non-ischaemic myocardial fibrosis essential for diagnosis in most cases. ([[sources/esc-cmp-2023]])
-- Characteristic LGE distributions by genotype:
-  - DSP, FLNC, PLN → ring-like and/or subepicardial LGE pattern
-  - LMNA → septal mid-wall LGE
-  - TTN, BAG3, DMD, RBM20, myocarditis → more heterogeneous, often less scar, lower LVEF ([[sources/esc-cmp-2023]])
-- ECG monitoring is of particular importance; arrhythmia and conduction disease often precede structural changes. ([[sources/esc-cmp-2023]])
-- Genetic testing is recommended in all NDLVC patients. ([[sources/esc-cmp-2023]])
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Nomenclature and classification | • Non-dilated LV cardiomyopathy defined by non-ischemic scar/fatty replacement or isolated global hypokinesia without dilation<br>• Replaces hypokinetic non-dilated cardiomyopathy, ALVC, left-dominant ARVC, and arrhythmogenic DCM in ESC taxonomy | • [[sources/esc-cmp-2023\|ESC 2023 CMP]]: adopts NDLVC and drops standalone ACM<br>• [[sources/acm-hrs-2019\|HRS 2019 ACM]]: retains ALVC within ACM<br>• [[sources/acm-european-tf-criteria-rcm-2024\|European TF 2024]]: diagnoses ALVC by ring-like LGE and rejects volume-based NDLVC/DCM split | Divergent (no cross-society consensus) |
+| CMR tissue characterization | • Contrast-enhanced CMR with LGE is the foremost diagnostic modality<br>• Identifies non-ischemic fibrosis or fatty replacement and genotype-linked scar patterns | • [[sources/esc-cmp-2023\|ESC 2023 CMP]]: requires non-ischemic scar or isolated hypokinesia<br>• [[sources/acm-european-tf-criteria-rcm-2024\|European TF 2024]]: requires ring-like subepicardial LGE in ≥3 segments plus morpho-functional or structural criterion<br>• [[sources/acm-padua-criteria-ijc-2020\|Padua 2020]]: LV structural/LGE criteria define ALVC | Strong diagnostic role (framework differs) |
+| Genetic testing and family screening | • Genetic testing recommended in all patients with NDLVC<br>• Long-term clinical evaluation advised for first-degree relatives given age-related penetrance | • [[sources/esc-cmp-2023\|ESC 2023 CMP]]: recommends comprehensive testing in all NDLVC probands and relative surveillance<br>• [[sources/acm-hrs-2019\|HRS 2019 ACM]]: core panel includes DSP, LMNA, PLN, FLNC, RBM20, and SCN5A | Consensus recommendation (COR/LOE not specified in summary) |
+| Secondary-prevention ICD | ICD implantation indicated after cardiac arrest or hemodynamically compromised sustained VT | [[sources/esc-cmp-2023\|ESC 2023 CMP]]: Class I, Level C | Strong (I/C) |
+| Primary-prevention ICD (LVEF ≤35%) | ICD recommended for symptomatic heart failure with LVEF ≤35% despite optimal medical therapy (OMT) | [[sources/esc-cmp-2023\|ESC 2023 CMP]]: Class IIa, Level A | Moderate to strong (IIa/A) |
+| Primary-prevention ICD (LVEF >35%) | • High-risk genotypes (*PLN*, *TMEM43*, *DES*, *DSP*, *LMNA*, truncating *FLNC*, *RBM20*) justify lower ICD thresholds<br>• Gene-specific risk calculators guide *LMNA* and *PLN* stratification | • [[sources/esc-cmp-2023\|ESC 2023 CMP]]: Class IIa, Level C with additional risk factors (NSVT, syncope, LGE); Class IIb, Level C without additional risk factors or with risk factors alone<br>• [[sources/VA-SCD-ESC-2022\|ESC 2022 VA/SCD]]: uses LVEF <50% plus ≥2 risk factors framework | Moderate (IIa/C to IIb/C); threshold divergence |
+| Exercise restriction | High-intensity competitive sports should be discouraged in high-risk NDLVC patients | [[sources/esc-cmp-2023\|ESC 2023 CMP]]: applies restriction based on high-risk phenotype/genotype | Recommended (grade not specified in summary) |
 
-### Genetics
-- Key genes: DSP, FLNC (truncating variants), DES, LMNA, PLN.
-- Substantial genetic overlap with DCM and ARVC.
-- DSP variants cause a unique form with high prevalence of LV fibrosis and myocardial inflammatory episodes (myocarditis-like). ([[sources/esc-cmp-2023]])
-- Penetrance is age-related; precautionary long-term evaluation of first-degree relatives is recommended. ([[sources/esc-cmp-2023]])
+## Detailed Discussion
 
-### Management and SCD Prevention
-- Heart failure management: follows 2021 ESC Heart Failure Guidelines.
-- **SCD risk is the dominant clinical concern in NDLVC.**
-- High-risk genotypes with substantially elevated arrhythmic risk (regardless of LVEF): PLN, TMEM43, DES, DSP, LMNA, FLNC (truncating), RBM20. ([[sources/esc-cmp-2023]])
-- **ICD recommendations:**
-  - Secondary prevention (cardiac arrest, haemodynamically compromised sustained VT): Class I, Level C. ([[sources/esc-cmp-2023]])
-  - Primary prevention with HF symptoms + LVEF ≤35% after OMT: Class IIa, Level A. ([[sources/esc-cmp-2023]])
-  - High-risk genotype + LVEF >35% with additional risk factors (NSVT, syncope, LGE): Class IIa, Level C. ([[sources/esc-cmp-2023]])
-  - High-risk genotype + LVEF >35% without additional risk factors: Class IIb, Level C. ([[sources/esc-cmp-2023]])
-  - No high-risk genotype + LVEF >35% with additional risk factors (syncope, LGE): Class IIb, Level C. ([[sources/esc-cmp-2023]])
-- Gene-specific risk calculators: LMNA (https://lmna-risk-vta.fr); PLN p.Arg14del (https://plnriskcalculator.shinyapps.io/final_shiny). ([[sources/esc-cmp-2023]])
-- Exercise restrictions apply: high-intensity competitive sports should be discouraged in high-risk NDLVC patients. ([[sources/esc-cmp-2023]])
+### Definition, Phenotype, and Nomenclature
 
-## Contradictions / Open Questions
-- **ESC 2023 NDLVC vs. HRS 2019 ALVC — irreconcilable nomenclature:** ESC 2023 introduced NDLVC as a replacement for ALVC, left-dominant ARVC, and arrhythmogenic DCM within their classification. HRS 2019 retains ALVC as a subtype of ACM. Patients who would be labeled ALVC under HRS 2019 criteria may or may not meet NDLVC criteria (which require non-ischaemic LV scar or isolated hypokinesia) — the definitions do not map cleanly onto each other. ([[sources/esc-cmp-2023]], [[sources/acm-hrs-2019]])
-- **ICD thresholds for LVEF >35% high-risk genotype — ESC 2022 vs. ESC 2023 inconsistency:** ESC CMP 2023 recommends ICD for high-risk genotype (PLN, TMEM43, DES, DSP, LMNA, FLNC, RBM20) + LVEF >35% with additional risk factors (Class IIa, Level C). ESC VA 2022 uses a multi-risk-factor LVEF <50% + ≥2 factors framework. These two guidelines use different thresholds for the same patient population, creating internal ESC inconsistency. ([[sources/esc-cmp-2023]], [[sources/VA-SCD-ESC-2022]])
-- **NDLVC SCD risk out of proportion to LVEF:** The hallmark of NDLVC is that arrhythmic risk is disproportionately high relative to LV systolic function — patients with LVEF >50% may still be at high SCD risk if they carry a high-risk genotype (especially PLN or DSP). Standard LVEF-based ICD criteria underestimate risk in this population, but the evidence base for genotype-guided ICD in NDLVC with preserved EF is largely observational. ([[sources/esc-cmp-2023]])
-- **NDLVC overlaps almost entirely with ALVC, but the two frameworks diagnose it differently.** The 2023 European Task Force criteria diagnose ALVC by tissue characterisation — ring-like subepicardial LGE ≥3 segments — and explicitly reject ESC 2023's approach of classifying LV-dominant disease as NDLVC or DCM by end-diastolic volume. NDLVC also includes patients with LV dysfunction and no scar, whom the ACM criteria would not diagnose at all. ([[sources/acm-european-tf-criteria-rcm-2024]], rating: high)
-- **The same patient can be NDLVC or ALVC depending on the guideline followed.** ESC 2023 requires non-ischaemic scar or isolated hypokinesia and uses LV volume to separate NDLVC from DCM; the European Task Force requires a qualifying LGE pattern and a morpho-functional or structural criterion, and accepts any aetiology. The definitions are not interchangeable, and no study has compared their prognostic performance. ([[sources/esc-cmp-2023]]; [[sources/acm-european-tf-criteria-rcm-2024]])
+Under [[sources/esc-cmp-2023|ESC 2023 CMP]] (rating: very high), NDLVC requires either non-ischemic LV scarring or fatty replacement (regardless of wall-motion abnormalities) or isolated global LV hypokinesia without scarring, in the absence of LV dilation and with generally normal wall thickness. It consolidates prior overlapping labels: DCM without LV dilation, ALVC, left-dominant ARVC, and arrhythmogenic DCM. Ventricular ectopy, conduction disease, and early structural abnormalities on CMR frequently precede overt systolic failure.
 
-## Connections
-- Related to [[entities/DSP]]
-- Related to [[entities/LMNA]]
-- Related to [[entities/PLN]]
-- Related to [[entities/FLNC]]
-- Related to [[entities/DCM]]
-- Related to [[entities/ARVC]]
-- Related to [[entities/ALVC]]
-- Related to [[concepts/Late-Gadolinium-Enhancement]]
-- Related to [[concepts/Phenotypic-Approach-to-Cardiomyopathy]]
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- Related to [[concepts/ACM-Diagnostic-Criteria]] — the competing Padua/European TF framework
-- Related to [[concepts/Sudden-Cardiac-Death]]
-- Related to [[concepts/Cascade-Family-Screening]]
+By contrast, [[sources/acm-hrs-2019|HRS 2019 ACM]] preserves ALVC inside the broader ACM umbrella, and the [[sources/acm-european-tf-criteria-rcm-2024|European TF 2024]] update (extending [[sources/acm-padua-criteria-ijc-2020|Padua 2020]]) diagnoses ALVC using tissue characterization (ring-like subepicardial LGE across ≥3 LV segments) rather than end-diastolic volume. Thus, ESC 2023 routes non-dilated LV scar syndromes into NDLVC and dilated cases into [[entities/DCM]], whereas ACM task forces classify both by scar pattern and accept non-genetic etiologies.
 
-## Sources
+### Multimodality Diagnosis and LGE Patterns
+
+Cardiac magnetic resonance (CMR) with [[concepts/Late-Gadolinium-Enhancement|late gadolinium enhancement (LGE)]] is the cornerstone of NDLVC diagnosis because it directly confirms non-ischemic myocardial fibrosis essential for most diagnoses ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Characteristic LGE distributions correlate with underlying genotype:
+
+- ***DSP*, *FLNC*, *PLN*:** ring-like and/or subepicardial LGE pattern.
+- ***LMNA*:** septal mid-wall LGE pattern.
+- ***TTN*, *BAG3*, *DMD*, *RBM20*, and prior myocarditis:** more heterogeneous distributions, frequently with less scar and lower LVEF.
+
+Ambulatory ECG monitoring is critical because arrhythmias and conduction delay commonly appear before measurable chamber dysfunction.
+
+### Genetic Architecture and Overlap
+
+ESC 2023 recommends genetic testing in all NDLVC patients and precautionary long-term evaluation of first-degree relatives because penetrance is age-dependent ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Core implicated genes include *DSP*, truncating *FLNC*, *DES*, *LMNA*, *PLN*, and *RBM20*, with substantial overlap across [[entities/DCM]], [[entities/ARVC]], and [[entities/ALVC]]. *DSP* variants cause a distinctive phenotype featuring prominent LV fibrosis and recurrent myocarditis-like inflammatory episodes.
+
+Within the broader [[sources/acm-hrs-2019|HRS 2019 ACM]] core panel, *SCN5A* variants account for roughly 2% of ACM and cause arrhythmogenic DCM or hypertrabeculation phenotypes; Nav1.5 co-precipitates with PKP2 and N-cadherin, linking primary desmosomal defects to secondary sodium-current impairment.
+
+### Heart Failure Management, SCD Risk Stratification, and ICD Thresholds
+
+Heart failure pharmacotherapy follows the 2021 ESC Heart Failure Guidelines, while SCD prevention remains the dominant clinical priority ([[sources/esc-cmp-2023|ESC 2023 CMP]]). High-risk genotypes with substantially elevated arrhythmic risk regardless of LVEF include *PLN*, *TMEM43*, *DES*, *DSP*, *LMNA*, truncating *FLNC*, and *RBM20*.
+
+- **Secondary prevention:** ICD after cardiac arrest or hemodynamically compromised sustained VT (Class I, Level C).
+- **Primary prevention (LVEF ≤35%):** ICD for symptomatic HF with LVEF ≤35% after OMT (Class IIa, Level A).
+- **Primary prevention (LVEF >35%):** ICD may be considered in high-risk genotypes with additional risk factors such as NSVT, syncope, or LGE (Class IIa, Level C), in high-risk genotypes without additional risk factors (Class IIb, Level C), or without a high-risk genotype when syncope or LGE is present (Class IIb, Level C).
+
+Gene-specific calculators support individualized counseling for *LMNA* (https://lmna-risk-vta.fr) and *PLN* p.Arg14del (https://plnriskcalculator.shinyapps.io/final_shiny). High-intensity competitive sports should be discouraged in high-risk NDLVC patients.
+
+## Other Subtopics & Evidences
+
+- **Competing NDLVC versus ALVC diagnostic rules:** [[sources/acm-european-tf-criteria-rcm-2024|European TF 2024]] (rating: high) explicitly rejects classifying LV-dominant disease by end-diastolic volume as NDLVC versus DCM and accepts any etiology fulfilling its LGE plus morpho-functional/structural criteria. Conversely, NDLVC captures isolated LV hypokinesia without scar, which ACM criteria do not diagnose at all.
+- **Internal ESC ICD threshold divergence:** [[sources/esc-cmp-2023|ESC 2023 CMP]] advises ICD consideration for high-risk genotypes with LVEF >35% and additional risk factors (Class IIa, Level C), whereas [[sources/VA-SCD-ESC-2022|ESC 2022 VA/SCD]] applies a multi-risk-factor LVEF <50% plus ≥2 risk factors pathway in the same clinical spectrum.
+
+## Knowledge Gaps
+
+- **Non-interchangeable nomenclature without prognostic comparison:** The same patient can be labeled NDLVC under ESC 2023 or ALVC under HRS 2019, Padua 2020, or European TF 2024 criteria, and no study has directly compared prognostic performance across these frameworks ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/acm-european-tf-criteria-rcm-2024|European TF 2024]]).
+- **Observational evidence for preserved-EF ICD implantation:** Arrhythmic risk in *PLN* and *DSP* frequently exceeds what LVEF predicts even when LVEF is >50%, yet genotype-guided primary-prevention ICD recommendations at LVEF >35% rely largely on observational cohorts ([[sources/esc-cmp-2023|ESC 2023 CMP]]).
+- **Unresolved internal ESC thresholds:** Differences between the ESC 2022 VA/SCD LVEF <50% multi-factor rule and the ESC 2023 LVEF >35% high-risk genotype rule create ambiguity for borderline patients ([[sources/VA-SCD-ESC-2022|ESC 2022 VA/SCD]]; [[sources/esc-cmp-2023|ESC 2023 CMP]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[entities/Cardiomyopathy|Cardiomyopathy]] (master phenotypic hub)
+- [[concepts/Arrhythmogenic-Cardiomyopathy|Arrhythmogenic Cardiomyopathy]] (competing ACM/ALVC taxonomy)
+- [[entities/DCM]], [[entities/ARVC]], [[entities/ALVC]]
+- [[entities/DSP]], [[entities/FLNC]], [[entities/PLN]], [[entities/LMNA]], [[entities/RBM20]], [[entities/SCN5A]]
+- [[concepts/Late-Gadolinium-Enhancement]], [[concepts/Sudden-Cardiac-Death]], [[concepts/Cascade-Family-Screening]]
+
+### Sources
 - [[sources/VA-SCD-ESC-2022]]
+- [[sources/acm-european-tf-criteria-rcm-2024]]
 - [[sources/acm-hrs-2019]]
 - [[sources/acm-padua-criteria-ijc-2020]]
-- [[sources/acm-european-tf-criteria-rcm-2024]]
 - [[sources/esc-cmp-2023]]

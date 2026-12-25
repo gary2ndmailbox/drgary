@@ -197,7 +197,7 @@ Guidelines · Anti-arrhythmic drugs · Cardiac magnetic resonance · Cardiomyopa
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — Class I indication formalized for LQTS
 - [[concepts/HCM-Risk-SCD]] — ICD thresholds refined
 - [[concepts/Late-Gadolinium-Enhancement]] — central risk stratification tool across diseases
-- [[concepts/ACM-Diagnostic-Criteria]] — referenced for ARVC diagnosis
+- [[concepts/Arrhythmogenic-Cardiomyopathy|ACM Diagnostic Criteria]] — referenced for ARVC diagnosis
 - [[concepts/Cascade-Family-Screening]] — systematic evaluation framework
 - [[concepts/LVOTO]] — management referenced for HCM
 

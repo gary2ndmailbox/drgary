@@ -103,7 +103,7 @@ Guidelines • Arrhythmia • Arrhythmogenic right ventricular cardiomyopathy �
 - Identification and management of comorbidities (hypertension, diabetes, obesity, sports, virus, pregnancy) is integral to cardiomyopathy management.
 
 ## Key Concepts Mentioned
-- [[concepts/Phenotypic-Approach-to-Cardiomyopathy]] — core diagnostic framework
+- [[entities/Cardiomyopathy|Cardiomyopathy]] — core diagnostic framework
 - [[concepts/Late-Gadolinium-Enhancement]] — tissue characterization for all phenotypes
 - [[concepts/HCM-Risk-SCD]] — validated SCD risk tool
 - [[concepts/LVOTO]] — management target in HCM

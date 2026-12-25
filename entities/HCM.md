@@ -1,205 +1,163 @@
 ---
 dg-publish: true
 title: "Hypertrophic Cardiomyopathy (HCM)"
-tags: [cardiomyopathy, sudden-cardiac-death, genetics, multimodality-imaging, guidelines]
-last_updated: 2026-12-20
-aliases: ["HOCM", "Hypertrophic Cardiomyopathy", "Hypertrophic Obstructive Cardiomyopathy"]
+tags: [hypertrophic-cardiomyopathy, cardiomyopathy, sudden-cardiac-death, genetics, multimodality-imaging, diagnosis, phenotype, artificial-intelligence, guidelines]
+last_updated: 2026-12-25
+aliases: ["HCM", "Hypertrophic Cardiomyopathy", "HOCM", "HCM Diagnosis and Phenotype", "HCM AI-ECG Scar"]
+summary: "Master hub for hypertrophic cardiomyopathy integrating phenotypic diagnosis, CMR and invasive hemodynamics, sarcomeric and polygenic genetics, phenocopies, SCD risk, myosin inhibition, XplainScar AI-ECG scar detection, and guideline comparison across ESC 2022/2023 and AHA/ACC 2024/2026."
 ---
 
 # Hypertrophic Cardiomyopathy (HCM)
 
-**Contents.** [[#Details]] · [[#Key Facts]] · [[#Diagnosis, Genetics and Phenotype]] · [[#Sudden Death Risk]] · [[#Mechanism]] · [[#Management]] · [[#Ventricular Tachycardia]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+## Introduction
 
-**Detailed pages.**
+Hypertrophic cardiomyopathy (HCM) is the most common inherited cardiomyopathy and monogenic cardiac disorder (1 in 500 adults), defined phenotypically by unexplained left ventricular (LV) hypertrophy with a small cavity, supranormal ejection fraction (70–75%), myocyte disarray, and interstitial fibrosis. Clinical expression spans asymptomatic longevity, dynamic obstruction (70%), atrial fibrillation, systolic failure, and sudden cardiac death (0.5–1% per year). This hub integrates diagnosis, genetics, phenocopies, imaging, and guideline synthesis, linking specialized management and mechanism spokes.
 
-| Detailed page | Covers |
-|---|---|
-| [[concepts/HCM-Diagnosis-and-Phenotype]] | Diagnostic thresholds, genetics and phenotype |
-| [[concepts/HCM-Risk-SCD]] | HCM Risk-SCD and device selection |
-| [[concepts/HCM-Mechanism]] | Sarcomere to hypertrophy, fibrosis and arrhythmia |
-| [[concepts/HCM-Management]] | Obstruction, symptoms and stage-based therapy |
-| [[concepts/VT-in-HCM]] | Ventricular tachycardia ablation |
+Dedicated subtopic spokes extend each clinical domain:
 
-| Spoke                                    | Covers                                                                                              | Detail pages                                                                                                                                                                                                                                                                                                                                               |
-| ---------------------------------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[concepts/HCM-Diagnosis-and-Phenotype]] | Diagnostic criteria, genetic architecture and testing, imaging, invasive haemodynamics, phenocopies | [[entities/MYBPC3]] (sub-hub, with [[concepts/Sarcomere-Biology]] and [[concepts/Haploinsufficiency]] beneath it), [[entities/MYH7]], [[concepts/Fabry-Cardiomyopathy]], [[entities/Anderson-Fabry-Disease]], [[concepts/Danon-Disease]], [[concepts/HCM-AI-ECG-Scar]], [[concepts/Late-Gadolinium-Enhancement]], [[concepts/ECG-Ventricular-Hypertrophy]] |
-| [[concepts/HCM-Risk-SCD]]                | SCD epidemiology, calculators, ICD thresholds and device selection                                  | Self-contained                                                                                                                                                                                                                                                                                                                                             |
-| [[concepts/HCM-Mechanism]]               | Sarcomere biology, ion channel remodelling, calcium homeostasis, arrhythmogenic substrate           | Self-contained                                                                                                                                                                                                                                                                                                                                             |
-| [[concepts/HCM-Management]]              | Drug ladder, myosin inhibition, septal reduction, AF, pregnancy, exercise                           | [[concepts/LVOTO]], [[concepts/Septal-Reduction-Therapy]], [[entities/Mavacamten]], [[entities/Aficamten]], [[concepts/Atrial-Cardiomyopathy\|HCM atrial myopathy]], [[concepts/HCM-Exercise]]                                                                                                                                                                                    |
-| [[concepts/VT-in-HCM]]                   | Scar-mediated VT, ablation by site, electrical storm                                                | Self-contained                                                                                                                                                                                                                                                                                                                                             |
+- **Therapy and physiology:** [[concepts/HCM-Management|HCM management]] covers drug sequencing, atrial fibrillation, pregnancy, exercise, and perioperative care.
+- **Obstruction and interventions:** [[concepts/LVOTO|LVOTO]] details dynamic gradients; [[entities/Mavacamten|mavacamten]] and [[entities/Aficamten|aficamten]] cover myosin inhibitors; [[concepts/Septal-Reduction-Therapy|septal reduction therapy]] compares myectomy and ablation; [[concepts/HCM-Exercise|HCM exercise]] summarizes sports participation.
+- **Risk and arrhythmia:** [[concepts/HCM-Risk-SCD|HCM Risk-SCD]] compares calculators and ICD thresholds; [[concepts/VT-in-HCM|VT in HCM]] covers scar-mediated circuits, ablation by site, and electrical storm.
+- **Biology and peer hubs:** [[concepts/HCM-Mechanism|HCM mechanism]] links sarcomere dysfunction to ion channel remodeling and calcium overload; [[entities/Cardiomyopathy|Cardiomyopathy]] anchors the broader phenotype-first framework, alongside [[concepts/Late-Gadolinium-Enhancement|late gadolinium enhancement]].
 
-## Details
+## Guideline Recommendations Summary
 
-### Definition
+Comparison integrates [[sources/esc-cmp-2023|ESC 2023 CMP]], [[sources/VA-SCD-ESC-2022|ESC 2022 VA-SCD]], [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]], and the verbatim December 2026 reaffirmation [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]].
 
-Hypertrophic cardiomyopathy is the most common inherited cardiomyopathy and the most common monogenic cardiac disorder, defined as hypertrophy of any LV segment unexplained by abnormal loading conditions or infiltration. The LV cavity is small and the ejection fraction supranormal, usually 70–75%. Histology shows myocyte disarray, interstitial fibrosis and thick-walled intramural arteries. ([[sources/HCM-NEJM-2025]], rating: very high; [[sources/esc-cmp-2023]], rating: very high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Diagnostic definition | • Phenotype-first: unexplained LV wall thickness >=15 mm in adults, >=13 mm in first-degree relatives, or z-score >2 in children<br>• Exclude loading conditions, infiltrative disease, and syndromic mimics | • Negative genetic test does not exclude HCM; positive genotype alone does not establish diagnosis<br>• Operational minimum workup to define unexplained varies across centers | Strong |
+| Baseline imaging and provocation | • Transthoracic echocardiography plus baseline cardiac MRI (CMR) are Class I to define hypertrophy, apical aneurysm, and fibrosis<br>• Provoke latent obstruction before labeling nonobstructive disease | • Cardiac CT and PET serve as problem-solving alternatives for MRI contraindications or microvascular ischemia<br>• Provocation sequence (Valsalva, post-extrasystolic potentiation, isoproterenol) lacks universal standardization | Strong |
+| Genetic testing and screening | • Offer targeted genetic testing in confirmed HCM with cascade testing of first-degree relatives<br>• Follow genotype-positive, phenotype-negative carriers longitudinally | • ESC 2023 quotes 40–60% sarcomeric yield; [[sources/HCM-NEJM-2025\|NEJM 2025]] quotes ~40% of tested patients<br>• Neither guideline incorporates polygenic risk scores or routine whole-genome sequencing for mitochondrial mimics | Strong |
+| SCD risk and primary ICD | • Assess major clinical risk markers periodically in all patients<br>• Prophylactic ICD reduces disease-related mortality over 10-fold in high-risk cohorts | • Five-year risk >=6%: [[sources/VA-SCD-ESC-2022\|ESC 2022]] Class I vs [[sources/esc-cmp-2023\|ESC 2023]] Class IIa vs AHA 2024/2026 shared decision aid (Class IIa)<br>• Apical aneurysm with transmural scar: AHA 2024/2026 Class IIa major risk marker vs ESC 2023 not a sole indication | Mixed |
+| Obstructive pharmacotherapy | • Non-vasodilating beta-blocker is Class I first-line for symptomatic LVOTO >=50 mmHg<br>• Avoid nitrates, PDE-5 inhibitors, and digoxin | • Cardiac myosin inhibitors: AHA 2024/2026 Class I at step 3 (equal to disopyramide and SRT; message #6 pluralized for additional class agents) vs ESC 2023 Class IIa at step 4 below disopyramide<br>• [[sources/aficamten-maplehcm-nejm-2025\|MAPLE-HCM]] favored aficamten over metoprolol monotherapy, not yet reflected in guidelines | Mixed |
+| Septal reduction therapy | • Offer surgical myectomy or alcohol septal ablation for drug-refractory LVOTO >=50 mmHg with NYHA III–IV symptoms (Class I)<br>• Perform at experienced comprehensive HCM centers | • SHaRe registry shows 0.4% 30-day and 0.6% annual mortality with higher repeat-procedure rates after ablation<br>• No randomized trial compares myectomy with alcohol septal ablation | Strong |
+| Nonobstructive disease | • Treat comorbidities and heart failure symptoms; evaluate LVEF <50% as end-stage systolic failure<br>• No guideline endorses myosin inhibition in nonobstructive HCM | • AHA 2024/2026 gives valsartan Class IIb in early sarcomeric disease (age <=45 y, 13–25 mm)<br>• [[sources/mavacamten-odysseyhcm-nejm-2025\|ODYSSEY-HCM]] was negative while [[sources/aficamten-acaciahcm-nejm-2026\|ACACIA-HCM]] met both endpoints below conventional MCIDs | Weak |
+| Atrial fibrillation and pregnancy | • Oral anticoagulation is mandatory for clinical AF regardless of CHA2DS2-VASc score (Class I)<br>• Mavacamten is contraindicated in pregnancy (Class III: Harm) | • Annual extended ambulatory AF screening is Class I in high-risk AHA 2024/2026 patients<br>• Severe LVOTO may prompt preconception myectomy to avoid teratogenic myosin inhibition ([[sources/cmp-pregnancy-jaccadv-2026\|JACC Adv 2026]]) | Strong |
+| Exercise and competitive sport | • Universal lifelong restriction from exercise is no longer endorsed<br>• Recreational activity supports longevity and health | • AHA 2024/2026: universal restriction Class III: No Benefit; competitive sport Class IIb after expert assessment ([[sources/competitive-sports-aha-2025\|AHA 2025 Sports]])<br>• ESC 2023 discourages high-intensity/competitive sport in high-risk clinical HCM | Mixed |
 
-Most patients are asymptomatic and have a normal lifespan; a minority develop symptomatic obstruction (hypertrophic obstructive cardiomyopathy, HOCM), atrial fibrillation, systolic heart failure or sudden death. The clinical course is heterogeneous and annual cardiovascular mortality is 1–2%. Two structural facts organise the whole of management: whether there is a gradient, and whether the ventricle is hypercontractile or fibrotic — because those two questions determine whether therapy relieves obstruction or treats systolic failure. ([[sources/esc-cmp-2023]]; [[sources/HCM-NEJM-2025]])
+## Detailed Discussion
 
-## Key Facts
+### Epidemiology, Phenotype, and Organizing Principles
 
-### Epidemiology and Phenotype
+HCM affects 1 in 500 adults (0.2%) with annual cardiovascular mortality of 1–2%; most patients are asymptomatic with normal lifespan ([[sources/HCM-NEJM-2025|NEJM 2025]], rating: very high).
 
-| Feature | Proportion | Note |
-|---|---|---|
-| Prevalence | 1 in 500 adults (0.2%) | Highest of the inherited cardiomyopathies |
-| Sarcomeric variant identified | 40–60% | MYBPC3 and MYH7 dominate; metabolic and syndromic phenocopies account for up to 25% of childhood cases |
-| LVOT obstruction | ~70% | Dynamic — varies inversely with LV volume |
-| Nonobstructive phenotype | ~30% of overt disease | 5–10% eventually progress to a dilated, burned-out phenotype |
-| Atrial fibrillation | ~25% of symptomatic patients | Anticoagulation indicated regardless of CHA₂DS₂-VASc score |
-| Sudden cardiac death | 0.5–1% per year | Concentrated in the young; prophylactic ICDs have cut disease-related mortality more than tenfold |
+| Feature | Proportion | Clinical Implication |
+| --- | --- | --- |
+| Sarcomeric variant identified | 40–60% | MYBPC3 and MYH7 dominate; phenocopies represent <5% of adult and up to 25% of childhood cases |
+| LVOT obstruction (LVOTO) | ~70% | Dynamic and inversely volume-dependent; dictates drug avoidance and gradient-relief therapy |
+| Nonobstructive phenotype | ~30% | Symptoms reflect diastolic dysfunction and ischemia; 5–10% progress to dilated burned-out phase |
+| Atrial fibrillation | ~25% of symptomatic | Anticoagulation mandatory regardless of CHA2DS2-VASc score |
+| Sudden cardiac death (SCD) | 0.5–1% per year | Up to 8–10% 5-year cumulative risk in childhood; ICDs reduce mortality >10-fold |
 
-(Table: [[sources/HCM-NEJM-2025]], rating: very high; [[sources/esc-cmp-2023]], rating: very high; [[sources/HCM-AHA-2024]], rating: very high; [[sources/HCM-VA-FCVMed-2022]], rating: high)
+(Sources: [[sources/HCM-NEJM-2025|NEJM 2025]]; [[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]]; [[sources/HCM-VA-FCVMed-2022|FCVMed 2022]])
 
-### Organising Principles
+Five organizing principles govern care:
+- **Phenotype defines diagnosis; physiology defines therapy.** Hypercontractile obstruction responds to contractility lowering and volume loading, whereas fibrotic or burned-out disease (LVEF <50%) requires systolic heart failure care ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/periop-aha-2024|AHA 2024 Periop]]).
+- **Genotype and phenotype dissociate bidirectionally.** Polygenic risk drives disease independent of rare variants, while mutation carriers display electrical remodeling before hypertrophy appears ([[sources/gwas-arrhythmias-cmp-genes-2025|GWAS 2025]]; [[sources/membrane-potential-physrev-2021|Physiol Rev 2021]]).
+- **Risk is continuous, not binary.** In the Maron registry, 15.6% of patients with a risk marker and primary-prevention ICD received device-terminated ventricular arrhythmia versus 0.3% SCD without markers or devices ([[sources/HCM-NEJM-2025|NEJM 2025]]).
+- **Myosin inhibition depends on obstruction.** Peak VO2 gains reach 1.7–2.3 ml/kg/min in obstructive disease ([[sources/aficamten-sequoiahcm-nejm-2024|SEQUOIA-HCM]]; [[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]]) versus 0.67 ml/kg/min and 3.0 KCCQ-CSS points with aficamten in nonobstructive disease ([[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM]]) and null primary endpoints with mavacamten ([[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]]).
+- **Comorbidity accelerates progression.** Obesity, hypertension, diabetes, and obstructive sleep apnea worsen prognosis and require intensive treatment ([[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]]).
 
-- **Diagnosis rests on phenotype, not genotype.** A negative genetic test does not exclude disease, and a positive one does not establish risk. ([[sources/esc-cmp-2023]], rating: very high)
-- **Genotype and phenotype dissociate in both directions.** Up to 60% of patients have a causal sarcomeric variant, yet a polygenic score independent of rare variants also predicts case status and outcome; conversely, carriers can remain phenotype-negative for decades while showing electrical remodelling before hypertrophy appears. ([[sources/gwas-arrhythmias-cmp-genes-2025]], rating: high; [[sources/membrane-potential-physrev-2021]], rating: very high)
-- **Risk is a continuous estimate, not a threshold.** HCM Risk-SCD and HCM Risk-Kids produce five-year probabilities, and the two major guidelines disagree about how binding that number should be — a disagreement that changes which patients receive an ICD. ([[sources/esc-cmp-2023]]; [[sources/HCM-AHA-2024]])
-- **Obstruction is volume-dependent, and every drug rule follows from that.** Preload-reducing and inotropic agents worsen the gradient; vasopressors and volume correct it. This governs anaesthesia, pregnancy, and the choice between medical and interventional therapy. ([[sources/periop-aha-2024]], rating: very high)
-- **Myosin inhibition works best where contractility is the problem, and only marginally where it is not.** In obstructive disease it relieves the gradient and raises exercise capacity by 1.7–2.3 ml/kg/min. In nonobstructive disease, where symptoms arise from diastolic dysfunction, ischaemia and microvascular disease, the effect shrinks to roughly a third of that — 0.67 ml/kg/min and 3 KCCQ points with aficamten in ACACIA-HCM, against no significant effect with mavacamten in ODYSSEY-HCM. ([[sources/aficamten-maplehcm-nejm-2025]], rating: very high; [[sources/aficamten-acaciahcm-nejm-2026]], rating: very high; [[sources/mavacamten-odysseyhcm-nejm-2025]], rating: very high)
-- **Comorbidity is not incidental.** Obesity, hypertension, diabetes and sleep apnoea are highly prevalent and worsen prognosis, making their treatment part of disease management rather than an adjunct to it. ([[sources/HCM-AHA-2024]])
+### Diagnostic Criteria, Initial Assessment, and Imaging
 
-### Diagnosis, Genetics and Phenotype
+| Population | Maximum LV Wall Thickness | Diagnostic Caveat |
+| --- | --- | --- |
+| Adult, index case | >=15 mm in any LV segment | Unexplained by abnormal loading conditions or infiltration |
+| Adult, first-degree relative | >=13 mm | Lower threshold reflects pre-test probability, not a separate entity |
+| Child | Wall-thickness z-score >2 | Indexed to body surface area |
 
-Full detail: [[concepts/HCM-Diagnosis-and-Phenotype]].
+(Source: [[sources/esc-cmp-2023|ESC 2023 CMP]], rating: very high)
 
-This spoke covers the phenotypic definition and thresholds, the initial work-up and genetic testing, CMR and ECG imaging, the invasive haemodynamic assessment of the gradient, the sarcomeric and polygenic architecture, and the phenocopies that must be excluded before the label applies. Its detail pages are [[entities/MYBPC3]] — itself a sub-hub for the molecular biology of the commonest gene — [[entities/MYH7]], the three phenocopies whose management diverges most ([[concepts/Fabry-Cardiomyopathy]], [[concepts/Danon-Disease]] and [[entities/Anderson-Fabry-Disease]]), and [[concepts/HCM-AI-ECG-Scar]] for the emerging ECG-based scar model.
+- **Initial workup:** Obtain focused history, three- to four-generation pedigree, 12-lead ECG, echocardiography, CMR, and first-line laboratory screening before confirming HCM and initiating cascade testing ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Because a normal resting gradient never excludes obstruction, provocative testing is mandatory before assigning a nonobstructive label ([[sources/HCM-NEJM-2025|NEJM 2025]]).
+- **Multimodality imaging:** Baseline CMR (Class I, Level B) is the noninvasive standard for wall thickness, detects apical and lateral hypertrophy missed by echocardiography, identifies apical aneurysms, and reveals [[concepts/Late-Gadolinium-Enhancement|late gadolinium enhancement]] (LGE) in ~65% of patients ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/HCM-NEJM-2025|NEJM 2025]]). Cardiac CT substitutes when MRI is contraindicated or for epicardial coronary/myocardial bridging assessment; PET evaluates ischemia and microvascular perfusion. See [[concepts/ECG-Ventricular-Hypertrophy|ECG ventricular hypertrophy]].
 
-The diagnosis is phenotypic: a maximum LV wall thickness of ≥15 mm in any segment, or ≥13 mm in a first-degree relative of an index case, unexplained by abnormal loading conditions — in a child, a wall-thickness z-score >2 (Class I). CMR at baseline is recommended to detect apical and lateral hypertrophy, apical aneurysm and fibrosis. ([[sources/esc-cmp-2023]], rating: very high)
+### Invasive Hemodynamic Assessment
 
-- Definitive HCM genes are MYBPC3, MYH7, TNNI3, TNNC1, TPM1, FHOD3, CSRP3, ACTC1 and ALPK3; seven genes long reported as HCM genes are now disputed by ClinGen. ([[sources/clingen-summary-2026-05-09]], rating: high)
-- A polygenic score confers an odds ratio of 2.34 per standard deviation, independent of rare-variant status. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- **A genotype-positive relative with normal wall thickness has no diagnosis,** only a follow-up obligation; electrical remodelling can precede hypertrophy by years. ([[sources/HCM-NEJM-2025]], rating: very high; [[sources/membrane-potential-physrev-2021]], rating: very high)
-- **Phenocopies produce the same hypertrophy and need different treatment** — Fabry disease, Danon disease, ATTR amyloidosis and mitochondrial disease each require their own therapy. ([[sources/HCM-NEJM-2025]]; [[sources/esc-cmp-2023]])
-- Mitochondrial HCM is the commonest cardiomyopathy phenotype in mitochondrial disease — and is invisible to standard gene panels. ([[sources/mitochondrial-cv-aha-2025]], rating: very high)
-- Invasive assessment is required when non-invasive data are inconclusive, with provocation by Valsalva, post-extrasystolic potentiation and then isoproterenol. ([[sources/hemodynamics-circ-2012]], rating: high)
+Cardiac catheterization is required when noninvasive data remain inconclusive to verify a resting or provoked gradient >=50 mmHg before septal reduction ([[sources/hemodynamics-circ-2012|Circulation 2012]], rating: high). Provocation follows a fixed sequence: **Valsalva maneuver**, then **post-extrasystolic potentiation**, then **isoproterenol** (most sensitive for labile obstruction). Post-procedurally, measure both resting and provoked gradients; a residual provoked gradient >=50 mmHg signals an incomplete result. Access choice, the Braunwald-Brockenbrough sign, and catheter entrapment are detailed on [[concepts/LVOTO|LVOTO]].
 
-### Sudden Death Risk
+### Genetic Architecture, Polygenic Risk, and Phenotype-Negative Carriers
 
-Full detail: [[concepts/HCM-Risk-SCD]].
+- **Core genes:** [[entities/MYBPC3|MYBPC3]] (~45% of gene-positive cases) and [[entities/MYH7|MYH7]] (~35%) predominate, alongside TNNT2, TNNI3, MYL2, MYL3, ACTC1, and TPM1 ([[sources/HCM-NEJM-2025|NEJM 2025]]).
+- **ClinGen validity (2026):** Per [[sources/clingen-summary-2026-05-09|ClinGen 2026]], **definitive** HCM genes are MYBPC3, MYH7, TNNI3, TNNC1, TPM1, FHOD3, CSRP3 (semidominant), ACTC1, and ALPK3 (autosomal recessive definitive; autosomal dominant strong), with PLN definitive across the hypertrophic-dilated spectrum.
+- **Disputed legacy-panel genes:** Seven genes must not be reported as pathogenic for isolated HCM: CALR3, MYH6, CASQ2, DSP (isolated HCM only; definitive for arrhythmogenic cardiomyopathy with cutaneous phenotype), VCL, KCNQ1, and ANKRD1; RYR2 carries limited evidence. See [[concepts/ClinGen-Gene-Disease-Validity|ClinGen gene-disease validity]] and [[concepts/Variant-Reclassification|variant reclassification]].
+- **MYBPC3 mutation burden:** Over 350 MYBPC3 variants are described (>60% truncating, acting via haploinsufficiency; [[sources/mybpc3-gene-2015|Gene 2015]], rating: medium). Most heterozygotes show late onset, whereas biallelic truncating mutations (homozygous or compound heterozygous) cause fatal neonatal cardiomyopathy requiring transplantation; compound variants account for 14% of childhood HCM.
+- **Founder mutations:** The South Asian 25-bp intron-32 deletion (4% population prevalence) confers a 6.99-fold heart failure risk. Regional founder rates include Iceland (58%), Veneto (19.5%), Netherlands/Finland/Japan (~16–17%), Tuscany (14%), and center-east France (8.4%).
+- **Polygenic architecture:** Common variants outside the sarcomere at FHOD3, ALPK3, PLN, ACTN2, and CSRP3 implicate calcium handling and actin cytoskeleton organization ([[sources/gwas-arrhythmias-cmp-genes-2025|GWAS 2025]], rating: high). A multi-ancestry polygenic risk score (PRS) confers an **odds ratio of 2.34 per standard deviation** independent of rare sarcomeric variants and predicts mortality and progression. Opposing-direction alleles at MYBPC3, ALPK3, and FHOD3 place HCM and [[entities/DCM|DCM]] on opposite ends of a shared contractility axis. See [[concepts/GWAS-Cardiac-Genetics|GWAS cardiac genetics]] and [[concepts/Polygenic-Risk-Score|polygenic risk score]].
+- **Phenotype-negative carriers:** Genetic testing guides cascade screening and longitudinal surveillance rather than diagnostic labeling ([[sources/HCM-NEJM-2025|NEJM 2025]]). Genotype-positive relatives with normal wall thickness have no overt diagnosis yet demonstrate increased late sodium current before hypertrophy develops ([[sources/membrane-potential-physrev-2021|Physiol Rev 2021]], rating: very high), requiring periodic follow-up rather than discharge.
 
-This spoke covers SCD epidemiology, the HCM Risk-SCD and HCM Risk-Kids calculators, the three competing threshold frameworks and the device-selection decisions that follow.
+### Phenocopies and Mimics
 
-- **SCD occurs at 0.5–1% per year,** approaching 8–10% cumulative at five years in childhood, and prophylactic ICDs have reduced disease-related mortality more than tenfold. ([[sources/HCM-VA-FCVMed-2022]], rating: high; [[sources/HCM-NEJM-2025]], rating: very high)
-- **ESC 2022 grades an ICD at five-year risk ≥6% as Class I; ESC 2023 grades the same threshold Class IIa,** while AHA 2024 uses the estimate as a shared-decision aid rather than a threshold. ([[sources/VA-SCD-ESC-2022]], rating: very high; [[sources/esc-cmp-2023]]; [[sources/HCM-AHA-2024]])
-- **The Maron registry quantifies the trade-off:** 15.6% of patients with a risk marker and a primary-prevention ICD received device-terminated ventricular arrhythmia, against 0.3% sudden death among those without markers and without devices. ([[sources/HCM-NEJM-2025]])
+Mimics require distinct therapies and represent <5% of adult cases but up to 25% of childhood cases ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/HCM-NEJM-2025|NEJM 2025]]):
+- **Storage, infiltrative, and syndromic genocopies:** [[entities/Anderson-Fabry-Disease|Anderson-Fabry disease]] (GLA; enzyme replacement or chaperone therapy), [[entities/ATTR-Amyloidosis|transthyretin amyloidosis]] (TTR; disease-modifying stabilizers and silencers), [[concepts/Danon-Disease|Danon disease]] (LAMP2; early transplant progression, investigational AAV gene therapy), Pompe (GAA), PRKAG2, RASopathies (PTPN11, RAF1), and Friedreich ataxia (FXN).
+- **Mitochondrial HCM:** Most common cardiomyopathy phenotype in mitochondrial disease; obstruction is rare, presentation may be antenatal, and progression to dilated systolic dysfunction occurs ([[sources/mitochondrial-cv-aha-2025|AHA 2025 Mito]], rating: very high). Key syndromes include MELAS and MIDD (m.3243A>G), MERRF (m.8344A>G), Leber hereditary optic neuropathy, Leigh syndrome, and Pearson syndrome.
+- **Mitochondrial testing:** Standard panels omit mitochondrial DNA and nuclear-encoded mitochondrial genes. Suspect mitochondrial etiology with maternal inheritance, multisystem signs (neurologic, ophthalmologic, hearing loss, diabetes), elevated lactate, or gene-elusive HCM; order **whole-genome sequencing** first-line with non-Mendelian counseling. See [[concepts/Mitochondrial-Cardiomyopathy|mitochondrial cardiomyopathy]] and [[concepts/Heteroplasmy|heteroplasmy]].
 
-### Mechanism
+### Therapy, Risk, and Ventricular Arrhythmia Overview
 
-Full detail: [[concepts/HCM-Mechanism]].
+Detailed drug ladders, trials, and procedural comparisons reside on dedicated spokes:
+- **Obstruction and myosin inhibition:** [[concepts/HCM-Management|HCM management]] covers stepwise therapy, [[sources/aficamten-sequoiahcm-nejm-2024|SEQUOIA-HCM]] (+1.7 ml/kg/min peak VO2; 10/10 secondary endpoints), [[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]] (superiority to metoprolol), [[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]], and [[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM]]. AF requires anticoagulation irrespective of CHA2DS2-VASc, and genotype-positive AF ablation shows higher atrial fibrosis (12.3% vs 5.7%) and repeat procedures (1.67 vs 1.20; P=0.03; [[sources/MYBPC3-MYH7-JACCEP-2024|JACCEP 2024]], rating: medium).
+- **Ventricular tachycardia (VT):** Young patients typically experience polymorphic VT/VF driven by disarray; older, dilated-phase, or apical-aneurysm patients develop scar-mediated monomorphic VT ([[sources/hcm-vt-ablation-jacep-2025|JACCEP 2025 VT]], rating: high; [[sources/hcm-vt-ablation-meta-jce-2023|JCE 2023]], rating: medium).
+- **Ablation by site and electrical storm:** Mapped circuits cluster in the lateral wall (46.9%), apical aneurysm (18.8%), and superior basal region (18.8%), with only 1 of 32 septal. Apical aneurysm and lateral-wall ablation succeed durably, whereas superior-basal and septal circuits fare poorly ([[sources/apical-hcm-vt-ablation-jacep-2018|JACCEP 2018]], rating: medium). Electrical storm responds to amiodarone and beta-blockers without proven ablation survival benefit ([[sources/hcm-electrical-storm-jacep-2025|JACCEP 2025 Storm]], rating: medium). An ICD remains necessary post-ablation; see [[concepts/VT-in-HCM|VT in HCM]] and [[concepts/HCM-Risk-SCD|HCM Risk-SCD]].
 
-This spoke explains how a sarcomeric variant becomes hypertrophy, fibrosis and ventricular arrhythmia, and why the two phenotypes respond differently to therapy. It carries the cellular electrophysiology itself — ion channel remodelling and calcium homeostasis — and the molecular layer beneath it runs through [[entities/MYBPC3]] to [[concepts/Sarcomere-Biology]] and [[concepts/Haploinsufficiency]].
+## Other Subtopics & Evidences
 
-- Increased myofilament calcium sensitivity is the final common pathway; truncating MYBPC3 variants act by haploinsufficiency rather than a toxic product. ([[sources/HCM-NEJM-2025]]; [[sources/mybpc3-gene-2015]], rating: medium)
-- Increased late sodium current is detectable in preclinical carriers before hypertrophy, so electrical remodelling precedes structural disease. ([[sources/membrane-potential-physrev-2021]], rating: very high)
-- Nonobstructive symptoms arise from diastolic dysfunction, ischaemia and microvascular disease, which myosin inhibition does not correct. ([[sources/mavacamten-odysseyhcm-nejm-2025]], rating: very high)
+### AI-ECG Detection of LV Scar (XplainScar)
 
-### Management
+Patchy mid-myocardial LV scar (>15% LV mass) drives SCD risk, yet LGE-MRI is costly, globally scarce, and artifact-prone in patients with pacemakers or ICDs ([[sources/lvh-scar-aiecg-naturesr-2025|Sci Rep 2025]], rating: high). Unlike ischemic scar, HCM fibrosis does not follow coronary territories, rendering classic Q waves unreliable. **XplainScar** is the first externally validated explainable machine-learning model detecting and localizing LV scar from a standard 10-second 12-lead ECG.
 
-Full detail: [[concepts/HCM-Management]].
+- **Pipeline (5 steps):** (1) Extracts 23 interpretable features per lead (QRS duration, amplitude, slope, energy, AUC; ST segment; T-wave amplitude/inversion/energy; TP slope) into a 276-dimensional vector without compound score bias; (2) adjusts for LV mass index, age, and sex via multiple linear regression during training only; (3) applies unsupervised **Dirichlet Process GMM clustering** (recursive merging to 2 groups per region; removing clustering drops F1 from 92% to 41%); (4) performs **SCARF self-supervised contrastive pretraining** per cluster (60% feature corruption, +~10% F1 over supervised-only); and (5) derives **SHAP** Shapley values for clinician-interpretable explanations.
+- **Performance:** Trained at Johns Hopkins (n=500, 1.5T MRI) and externally validated at UCSF (n=248, 3T MRI), including paced, RBBB, and LBBB ECGs. Global LV scar reached F1 92% (Se 95%, Sp 80%) internally and **F1 89% (Se 91%, Sp 78%, PPV 88%)** externally, outperforming five deep-learning comparators (F1 41–69%). External regional F1 was 87% basal, 85% mid, and 85% apical, with runtime <1 minute per 10 patients.
+- **SHAP regional ECG signatures:** **Basal scar** localizes to leads I, V1, and underutilized aVR (reflecting basal septum/RVOT) via deeper Q waves, prolonged non-terminal QRS duration, less negative QRS AUC, and smaller T-wave amplitude. **Apical scar** reflects T-wave inversion in V2–V6, positive QRS area, and TP-slope shifts. **Mid scar** tracks T-wave amplitude in V5, V6, aVL, and aVR. Burden >15% LV mass shows diffuse chest/limb T-wave inversion, 14% more frequent Q-amplitude selection, and higher V5 QRS energy; burden <15% favors non-terminal QRS duration (10%).
+- **Cross-modal validation and longitudinal tracking:** ECG-derived clusters were re-predicted from EHR/echo/MRI variables with F1 0.86 (top multivariate correlates: scar %, LVESV, NSVT history, maximal IVS and apical wall thickness, without univariate significance), confirming biological validity. On ECGs recorded >=4 years after baseline MRI, XplainScar detected persistent scar in 74/86 MRI-scar-positive patients and flagged 13/35 MRI-negative patients (lacking follow-up MRI).
 
-This spoke covers the treatment of obstruction — the drug ladder, cardiac myosin inhibitors and septal reduction — and then the management of the nonobstructive phenotype, systolic heart failure, atrial fibrillation, pregnancy, exercise, the perioperative period and cardiometabolic comorbidity.
+## Knowledge Gaps
 
-- Aficamten added to background therapy improved peak oxygen consumption by 1.7 ml/kg/min and met all ten secondary endpoints in SEQUOIA-HCM. ([[sources/aficamten-sequoiahcm-nejm-2024]], rating: very high)
-- Aficamten monotherapy outperformed metoprolol monotherapy on every objective endpoint in MAPLE-HCM, despite beta-blockade remaining Class I first-line. ([[sources/aficamten-maplehcm-nejm-2025]])
-- Mavacamten failed on both primary endpoints in nonobstructive HCM while lowering NT-proBNP by 59%; aficamten then met both in the same phenotype at a third of its obstructive effect size. Neither is guideline-endorsed for nonobstructive disease. ([[sources/mavacamten-odysseyhcm-nejm-2025]]; [[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
-- Anticoagulation for AF is mandatory irrespective of CHA₂DS₂-VASc, and mavacamten is absolutely contraindicated in pregnancy. ([[sources/HCM-AHA-2024]])
-- **Universal exercise restriction is no longer indicated;** competitive sport may be considered after expert shared decision-making. ([[sources/competitive-sports-aha-2025]], rating: very high)
-- **2026 US guideline reaffirmation:** The December 2026 Surveillance Committee update replaces the 2024 AHA/ACC guideline without altering any COR/LOE recommendations, updating only Top Take-Home Message #6 to reflect approval of additional agents in the cardiac myosin inhibitor class. ([[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]], rating: very high)
+1. **ICD threshold and apical aneurysm discordance:** [[sources/VA-SCD-ESC-2022|ESC 2022 VA-SCD]] grades 5-year risk >=6% as Class I, [[sources/esc-cmp-2023|ESC 2023 CMP]] as Class IIa, and AHA 2024/2026 treats the score as a shared-decision aid; apical aneurysms warrant Class IIa ICD in the US but not in Europe without reconciling trials.
+2. **Myosin inhibitor placement and nonobstructive split:** Guidelines disagree on step 3 (Class I) vs step 4 (Class IIa) and lack head-to-head disopyramide trials. In nonobstructive disease, [[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]] (NT-proBNP -59%, null primary) diverges from [[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM]] (NT-proBNP -57%, +3.0 KCCQ-CSS and +0.67 ml/kg/min, both below conventional 5-point and 1.0 ml/kg/min MCIDs); dosing strategy (maximum tolerated vs minimum effective) and symptom severity (KCCQ-CSS 65.7 vs 56.9) remain unseparated.
+3. **Phenotypic definition blind spots:** Preclinical carriers lack a diagnostic code despite early electrical remodeling ([[sources/membrane-potential-physrev-2021|Physiol Rev 2021]]); genetic yield quotes (40% vs 40–60%) lack uniform denominators; PRS is excluded from cascade screening; and mitochondrial HCM remains invisible on standard panels ([[sources/mitochondrial-cv-aha-2025|AHA 2025 Mito]]).
+4. **Unstandardized diagnostics and mimics:** Minimum testing to establish unexplained hypertrophy (T1 mapping, bone scintigraphy) and uniform provocation criteria for the 50 mmHg threshold are undefined ([[sources/hemodynamics-circ-2012|Circulation 2012]]). Seven disputed ClinGen genes still appear on legacy panels.
+5. **Prognostic and interventional gaps:** No baseline marker identifies the 5–10% of nonobstructive patients who progress to burned-out disease; no RCT compares exercise restriction policies or myectomy vs ablation; and electrical storm ablation remains unproven in dedicated cohorts ([[sources/hcm-electrical-storm-jacep-2025|JACCEP 2025 Storm]]).
+6. **XplainScar AI-ECG limitations:** Segment-level prediction cannot isolate walls (septal F1 ~68%, anterior F1 <30%), cannot quantify scar percentage (e.g., >15% LV mass), flagged 28% of excluded RV insertion-point LGE cases as positive, used 1.5T training vs 3T validation MRI, lacks prospective multicenter validation, and must distinguish apical scar from non-scar apical T-wave inversion ([[sources/lvh-scar-aiecg-naturesr-2025|Sci Rep 2025]]).
 
-### Ventricular Tachycardia
+## Related Topics & Sources
 
-Full detail: [[concepts/VT-in-HCM]].
+### Entities & Concepts
+- **Peer hubs & genes:** [[entities/Cardiomyopathy|Cardiomyopathy]], [[entities/DCM|DCM]], [[entities/MYBPC3|MYBPC3]], [[entities/MYH7|MYH7]], [[entities/Anderson-Fabry-Disease|Anderson-Fabry Disease]], [[entities/ATTR-Amyloidosis|ATTR Amyloidosis]]
+- **Drugs & interventions:** [[entities/Mavacamten|Mavacamten]], [[entities/Aficamten|Aficamten]], [[concepts/Septal-Reduction-Therapy|Septal Reduction Therapy]], [[concepts/LVOTO|LVOTO]]
+- **HCM spokes:** [[concepts/HCM-Management|HCM Management]], [[concepts/HCM-Mechanism|HCM Mechanism]], [[concepts/HCM-Risk-SCD|HCM Risk-SCD]], [[concepts/VT-in-HCM|VT in HCM]], [[concepts/HCM-Exercise|HCM Exercise]], [[concepts/Atrial-Cardiomyopathy|HCM Atrial Myopathy]]
+- **Genetics & mimics:** [[concepts/ClinGen-Gene-Disease-Validity|ClinGen Gene-Disease Validity]], [[concepts/GWAS-Cardiac-Genetics|GWAS Cardiac Genetics]], [[concepts/Polygenic-Risk-Score|Polygenic Risk Score]], [[concepts/Cascade-Family-Screening|Cascade Family Screening]], [[concepts/Genetic-Testing-in-Cardiomyopathy|Genetic Testing in Cardiomyopathy]], [[concepts/Danon-Disease|Danon Disease]], [[concepts/Mitochondrial-Cardiomyopathy|Mitochondrial Cardiomyopathy]], [[concepts/Heteroplasmy|Heteroplasmy]], [[concepts/Sarcomere-Biology|Sarcomere Biology]]
+- **Imaging, ECG & special populations:** [[concepts/Late-Gadolinium-Enhancement|Late Gadolinium Enhancement]], [[concepts/ECG-Ventricular-Hypertrophy|ECG Ventricular Hypertrophy]], [[concepts/ST-T-Changes|ST-T Changes]], [[concepts/Sudden-Cardiac-Death|Sudden Cardiac Death]], [[concepts/Sports-Cardiology-SDM|Sports Cardiology SDM]], [[concepts/Pregnancy-in-Genetic-Cardiomyopathy|Pregnancy in Genetic Cardiomyopathy]], [[concepts/mWHO-Classification|mWHO Classification]], [[concepts/Perioperative-Cardiovascular-Assessment|Perioperative Cardiovascular Assessment]]
 
-This spoke separates the two arrhythmic phenotypes: polymorphic VT and VF in the young with disarray and hypertrophy, which defibrillation and substrate-independent strategies address, from scar-mediated monomorphic VT in older, dilated-phase or apical-aneurysm patients, which is mappable and ablatable.
-
-- **The substrate is regionally biased.** In the largest mapped cohort, the lateral wall accounted for 46.9% of circuits and the apical aneurysm and superior basal region for 18.8% each; only one of 32 patients had a septal circuit. ([[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-- **Ablation outcomes follow the site.** Lateral-wall and apical-aneurysm circuits respond well, superior-basal and septal circuits poorly; repeat procedures are common and an ICD remains necessary afterwards. ([[sources/hcm-vt-ablation-jacep-2025]]; [[sources/apical-hcm-vt-ablation-jacep-2018]], rating: medium)
-- **Electrical storm is usually monomorphic VT** and often responds to amiodarone and beta-blockers; the only dedicated cohort found no association between ablation and recurrence or survival. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium)
-
-## Contradictions / Open Questions
-
-- **ESC 2022 and ESC 2023 grade the same ICD threshold differently.** The 2022 ventricular arrhythmia guideline makes an ICD at five-year SCD risk ≥6% Class I; the 2023 cardiomyopathy guideline makes the same threshold Class IIa. A European physician following the cardiomyopathy guideline will implant fewer devices than one following the arrhythmia guideline, with no reconciling trial. Both grades are recorded faithfully on the spokes, which means the conflict is visible but unresolved. ([[sources/VA-SCD-ESC-2022]], rating: very high; [[sources/esc-cmp-2023]], rating: very high)
-- **AHA 2024/2026 and ESC 2023 disagree on the LV apical aneurysm.** AHA 2024 (reaffirmed verbatim in 2026) treats apical aneurysm with transmural scar as a major SCD risk factor warranting an ICD (Class IIa). ESC 2023 explicitly declines to accept it as a sole indication for want of evidence. A patient whose only risk factor is an apical aneurysm receives an ICD in the United States and not in Europe. ([[sources/HCM-AHA-2024]], rating: very high; [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]], rating: very high; [[sources/esc-cmp-2023]])
-- **AHA 2024/2026 and ESC 2023 place cardiac myosin inhibitors on different rungs.** AHA 2024 (reaffirmed verbatim in 2026, with Top Take-Home Message #6 pluralized for additional approved agents in the class) makes myosin inhibition Class I at step 3, equal to disopyramide and septal reduction. ESC 2023 makes it Class IIa at step 4, below disopyramide. No head-to-head trial against disopyramide exists, and MAPLE-HCM's comparison was against metoprolol, so the ordering is contested by inference rather than settled by evidence. ([[sources/HCM-AHA-2024]]; [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]]; [[sources/esc-cmp-2023]])
-- **Exercise advice is opposite in the two guidelines.** AHA 2024 states that universal restriction from vigorous activity and competitive sport is not indicated (Class III: No Benefit) and allows competitive sport after expert assessment. ESC 2023 still discourages high-intensity and competitive sport in high-risk patients. LIVE-HCM supports the American position, but no randomised data support either. ([[sources/HCM-AHA-2024]]; [[sources/esc-cmp-2023]])
-- **The risk calculator is either a threshold or a conversation starter.** ESC 2023 mandates HCM Risk-SCD with a 6% threshold (Class I). AHA 2024 treats it as one element of shared decision-making (Class IIa) and states that prespecified thresholds should not be the sole arbiter. The two represent fundamentally different positions on whether a five-year probability can be acted on mechanically. ([[sources/esc-cmp-2023]]; [[sources/HCM-AHA-2024]])
-- **Nonobstructive disease is described as both benign and progressive.** Long-term mortality in nonobstructive HCM does not differ significantly from obstructive disease, yet 5–10% progress to cavity dilatation and loss of obstruction requiring transplantation or mechanical support. A phenotype that is prognostically equivalent at the group level contains a subgroup that reaches end-stage disease, and no marker currently identifies that subgroup at diagnosis. ([[sources/HCM-NEJM-2025]], rating: very high)
-- **Mitochondrial HCM is systematically missed by standard testing.** Standard cardiomyopathy and arrhythmia panels include neither mitochondrial DNA nor nuclear-encoded mitochondrial genes, so mitochondrial HCM returns a "gene-elusive" result that is indistinguishable from true negative. Whole-genome sequencing on clinical suspicion is the only route, and no guideline defines how hard to pursue it. ([[sources/mitochondrial-cv-aha-2025]], rating: very high)
-- **Two myosin inhibitors disagree about whether the nonobstructive phenotype responds at all.** ODYSSEY-HCM (mavacamten) missed both co-primary endpoints while cutting NT-proBNP by 59%; ACACIA-HCM (aficamten) met both while cutting NT-proBNP by 57%. Because the biomarker response was nearly identical, the divergence cannot be attributed to differential suppression of wall stress, and no head-to-head trial exists. The two candidate explanations — titration to maximum tolerated versus minimum effective dose, and a less symptomatic ACACIA population (KCCQ-CSS 65.7 vs 56.9) — imply very different things: the first makes the result a dosing artefact, the second a population effect. The class-level claim that myosin inhibition cannot work without obstruction is tenable in neither case. ([[sources/mavacamten-odysseyhcm-nejm-2025]], rating: very high; [[sources/aficamten-acaciahcm-nejm-2026]], rating: very high)
-- **Nonobstructive HCM has a positive trial, no threshold crossed, and no guideline.** ACACIA-HCM's 3.0-point KCCQ-CSS and 0.67 ml/kg/min gains sit below the conventional 5-point and 1.0 ml/kg/min thresholds, and the trial was powered for those larger effects — it succeeded by detecting about two-thirds of the difference it was designed to find. The principal 2025 review still describes the phase 3 nonobstructive trials as fully enrolled, so the state-of-the-art synthesis and the trials answer different questions. ([[sources/aficamten-acaciahcm-nejm-2026]], rating: very high; [[sources/HCM-NEJM-2025]], rating: very high)
-- **Ablation in HCM electrical storm is unproven.** The dedicated 23-patient cohort found no association between ablation and recurrence or survival, whereas HCM-VT ablation cohorts report high acute success and durable freedom in non-storm patients. The difference may reflect storm severity, substrate, epicardial access, single versus multiple procedures, and selection bias. ([[sources/hcm-electrical-storm-jacep-2025]], rating: medium; [[sources/hcm-vt-ablation-jacep-2025]], rating: high)
-
-## Connections
-
-- [[concepts/HCM-Diagnosis-and-Phenotype]] — diagnostic criteria, genetic architecture, imaging and phenocopies
-- [[concepts/HCM-Risk-SCD]] — calculators, ICD thresholds and device selection
-- [[concepts/HCM-Mechanism]] — sarcomere biology, ion channel remodelling and the arrhythmogenic substrate
-- [[concepts/HCM-Management]] — obstruction, myosin inhibition, septal reduction and comorbidity
-- [[concepts/VT-in-HCM]] — ventricular tachycardia substrate, ablation and electrical storm
-- [[concepts/HCM-Risk-SCD]] — calculator mechanics and validation
-- [[concepts/LVOTO]] — obstruction physiology and gradients
-- [[concepts/Septal-Reduction-Therapy]] — myectomy and alcohol ablation
-- [[entities/Mavacamten]] and [[entities/Aficamten]] — cardiac myosin inhibitors
-- [[entities/MYBPC3]] and [[entities/MYH7]] — the two dominant sarcomeric genes
-- [[concepts/ClinGen-Gene-Disease-Validity]] — gene curation and disputed genes
-- [[concepts/GWAS-Cardiac-Genetics]] and [[concepts/Polygenic-Risk-Score]] — common-variant architecture
-- [[concepts/Mitochondrial-Cardiomyopathy]] and [[concepts/Heteroplasmy]] — mitochondrial phenocopy
-- [[entities/Anderson-Fabry-Disease]] and [[entities/ATTR-Amyloidosis]] — other phenocopies
-- [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]] — atrial substrate in sarcomeric disease
-- [[concepts/HCM-Exercise]] and [[concepts/Sports-Cardiology-SDM]] — athletic participation
-- [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] and [[concepts/mWHO-Classification]] — pregnancy
-- [[concepts/Perioperative-Cardiovascular-Assessment]] — non-cardiac surgery
-- [[concepts/Sarcomere-Biology]] — myofilament physiology
-- [[concepts/Late-Gadolinium-Enhancement]] — fibrosis imaging
-- [[concepts/Sudden-Cardiac-Death]] and [[concepts/Phenotypic-Approach-to-Cardiomyopathy]] — wider context
-- [[concepts/Cascade-Family-Screening]] — family testing
-
-## Sources
+### Key Sources
 
 **Guidelines and consensus statements**
-
 - [[sources/2026-AHA-ACC-Circ-2026|AHA/ACC 2026 HCM]]
-- [[sources/esc-cmp-2023]]
-- [[sources/HCM-AHA-2024]]
-- [[sources/VA-SCD-ESC-2022]]
-- [[sources/competitive-sports-aha-2025]]
-- [[sources/periop-aha-2024]]
-- [[sources/mitochondrial-cv-aha-2025]]
+- [[sources/HCM-AHA-2024|AHA/ACC 2024 HCM]]
+- [[sources/esc-cmp-2023|ESC 2023 Cardiomyopathies]]
+- [[sources/VA-SCD-ESC-2022|ESC 2022 VA-SCD]]
+- [[sources/competitive-sports-aha-2025|AHA/ACC 2025 Competitive Sports]]
+- [[sources/periop-aha-2024|AHA/ACC 2024 Perioperative]]
+- [[sources/mitochondrial-cv-aha-2025|AHA 2025 Mitochondrial CVD]]
 
-**Reviews and synthesis**
+**Reviews, hemodynamics, genetics, and AI-ECG**
+- [[sources/HCM-NEJM-2025|NEJM 2025 HCM Review]]
+- [[sources/HCM-VA-FCVMed-2022|FCVMed 2022 HCM-VA]]
+- [[sources/membrane-potential-physrev-2021|Physiol Rev 2021 Membrane Potential]]
+- [[sources/hemodynamics-circ-2012|Circulation 2012 HCM Hemodynamics]]
+- [[sources/mybpc3-gene-2015|Gene 2015 MYBPC3]]
+- [[sources/clingen-summary-2026-05-09|ClinGen 2026 Summary]]
+- [[sources/gwas-arrhythmias-cmp-genes-2025|GWAS 2025 Arrhythmias & CMP]]
+- [[sources/MYBPC3-MYH7-JACCEP-2024|JACCEP 2024 MYBPC3/MYH7 AF Ablation]]
+- [[sources/lvh-scar-aiecg-naturesr-2025|Sci Rep 2025 XplainScar AI-ECG]]
 
-- [[sources/HCM-NEJM-2025]]
-- [[sources/HCM-VA-FCVMed-2022]]
-- [[sources/membrane-potential-physrev-2021]]
-- [[sources/hemodynamics-circ-2012]]
-
-**Genetics and genomics**
-
-- [[sources/mybpc3-gene-2015]]
-- [[sources/clingen-summary-2026-05-09]]
-- [[sources/gwas-arrhythmias-cmp-genes-2025]]
-- [[sources/MYBPC3-MYH7-JACCEP-2024]]
-
-**Diagnostic imaging and AI**
-
-- [[sources/lvh-scar-aiecg-naturesr-2025]]
-
-**Randomised trials**
-
-- [[sources/aficamten-sequoiahcm-nejm-2024]]
-- [[sources/aficamten-maplehcm-nejm-2025]]
-- [[sources/aficamten-acaciahcm-nejm-2026]]
-- [[sources/mavacamten-odysseyhcm-nejm-2025]]
-
-**Ventricular arrhythmia and ablation**
-
-- [[sources/hcm-vt-ablation-jacep-2025]]
-- [[sources/hcm-vt-ablation-meta-jce-2023]]
-- [[sources/apical-hcm-vt-ablation-jacep-2018]]
-- [[sources/hcm-electrical-storm-jacep-2025]]
-
-**Special populations**
-
-- [[sources/cmp-pregnancy-jaccadv-2026]]
+**Phase 3 trials, VT ablation, and pregnancy**
+- [[sources/aficamten-sequoiahcm-nejm-2024|SEQUOIA-HCM]]
+- [[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]]
+- [[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM]]
+- [[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]]
+- [[sources/hcm-vt-ablation-jacep-2025|JACCEP 2025 VT Ablation]]
+- [[sources/hcm-vt-ablation-meta-jce-2023|JCE 2023 VT Ablation Meta-Analysis]]
+- [[sources/apical-hcm-vt-ablation-jacep-2018|JACCEP 2018 Apical HCM VT]]
+- [[sources/hcm-electrical-storm-jacep-2025|JACCEP 2025 Electrical Storm]]
+- [[sources/cmp-pregnancy-jaccadv-2026|JACC Adv 2026 CMP Pregnancy]]

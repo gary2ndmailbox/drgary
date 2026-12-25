@@ -112,7 +112,7 @@ Dilated cardiomyopathy; next-generation sequencing; genotype–phenotype correla
 ## Key Concepts Mentioned
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]]
 - [[concepts/Cascade-Family-Screening]]
-- [[concepts/Phenotypic-Approach-to-Cardiomyopathy]]
+- [[entities/Cardiomyopathy|Cardiomyopathy]]
 - [[concepts/VA-Risk-Stratification-DCM]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - [[concepts/Sudden-Cardiac-Death]]

@@ -31,7 +31,7 @@ LMNA encodes lamins A and C, nuclear envelope proteins that form the structural 
 - **AF <40 without overt structural disease:** In a prospective cohort of AF before age 40 specifically excluding structural heart disease and major comorbidities, 2 of 8 P/LP variant carriers harbored LMNA variants. CMR was performed in 49% of the cohort and showed normal ventricular volumes without scar or fibrosis. This confirms that LMNA-related disease can present as isolated AF in young patients before cardiomyopathy becomes structurally detectable — consistent with the known LMNA sequence of AF preceding ventricular disease. ([[sources/eoaf-riskfactor-ehj-2026]], rating: medium)
 - **Combined cardiomyopathy + arrhythmia panel:** In a real-world cohort of 4,782 patients (combined 150-gene panel), LMNA is explicitly categorised as one of 10 genes associated with **heightened arrhythmia risk in cardiomyopathy** — alongside ABCC9, DES, DSP, FLNC, PLN, RBM20, RYR2, SCN5A, and TTN. Patients carrying P/LP variants in this gene group (300 patients, 31.4% of all positives) warranted more intensive cardiac monitoring and/or device intervention to address AF, VT, and/or heart block. ([[sources/genetic-yield-jama-card-2022]], rating: high)
 
-- **Hypertrabeculation is the rarest of any DCM genotype — 5.0% (1 of 20)** — against 38% in *TTN* and 71% in *MYH7*. The nuclear envelope is the group with the highest arrhythmic risk and the lowest prevalence of the trait, which is why an imaging diagnosis of noncompaction should not raise concern for laminopathy. ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[concepts/LV-Hypertrabeculation]].
+- **Hypertrabeculation is the rarest of any DCM genotype — 5.0% (1 of 20)** — against 38% in *TTN* and 71% in *MYH7*. The nuclear envelope is the group with the highest arrhythmic risk and the lowest prevalence of the trait, which is why an imaging diagnosis of noncompaction should not raise concern for laminopathy. ([[sources/trabeculation-dcm-circ-2026]], rating: high) See [[entities/DCM|LV Hypertrabeculation]].
 - **Penetrance 90–95% by age 60** — the highest of the common cardiomyopathy genes, against roughly 55% for *MYBPC3* over a lifetime. This is the figure that makes a normal echocardiogram and a normal pregnancy uninformative in an *LMNA* carrier, and the figure that mWHO and CARPREG II cannot see. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
 
 ## Pathophysiology
@@ -119,7 +119,7 @@ LMNA encodes lamins A and C, nuclear envelope proteins that form the structural 
 - Related to [[entities/EMD]] — same nuclear envelope, opposite cardiac phenotype
 - Related to [[concepts/Atrial-Cardiomyopathy]] — atrial fibrosis and thromboembolic risk
 - Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — high penetrance invisible to mWHO
-- Related to [[concepts/LV-Hypertrabeculation]] — lowest gene-level prevalence (5%)
+- Related to [[entities/DCM|LV Hypertrabeculation]] — lowest gene-level prevalence (5%)
 ## Sources
 - [[sources/DCM-Lancet-2023]]
 - [[sources/genetics-dcm-ccreports-2018]]

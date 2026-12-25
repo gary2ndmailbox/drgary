@@ -114,7 +114,7 @@ Alcohol consumption, atrial fibrillation, cardiovascular diseases, coronary arte
 
 ## Key Concepts Mentioned
 - [[concepts/Heart-Healthy-Dietary-Patterns]] — alcohol avoidance as component of heart-healthy diet
-- [[concepts/Alcoholic-Cardiomyopathy]] — dedicated concept for ACM mechanisms, dose-duration, genetics
+- [[entities/DCM|Alcoholic Cardiomyopathy]] — dedicated concept for ACM mechanisms, dose-duration, genetics
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — alcohol as modifiable causal risk factor; abstinence reduces AF burden

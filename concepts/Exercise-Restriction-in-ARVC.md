@@ -1,54 +1,47 @@
 ---
 dg-publish: true
 title: "Exercise Restriction in ARVC"
-tags: [ARVC, arrhythmogenic-cardiomyopathy, sudden-cardiac-death, lifestyle]
-last_updated: 2026-10-26
+tags: [ARVC, arrhythmogenic-cardiomyopathy, sudden-cardiac-death, sports-cardiology, lifestyle]
+last_updated: 2026-12-25
+aliases: ["Exercise Restriction in ARVC", "ARVC Exercise Restriction", "ACM Sports Participation"]
+summary: "Evidence-based exercise and competitive sport guidance for ARVC and ACM genotypes: dose-dependent arrhythmic risk, HRS 2019 vs ESC 2022 recommendations, gene-specific effects (Muller 2025: PKP2/TMEM43 vs PLN p.Arg14del and DSP), METs reference table, and AHA/ACC 2025 PKP2 vs non-PKP2 shared decision-making update."
 ---
 
 # Exercise Restriction in ARVC
 
-## Definition
-The evidence-based guideline recommendation limiting competitive and high-intensity endurance exercise in patients with ARVC and in genotype-positive, phenotype-negative relatives. Exercise is the most important modifiable environmental determinant of ARVC penetrance, arrhythmic risk, and structural progression.
+## Introduction
 
-## Key Concepts
+Exercise restriction in ARVC addresses the dose-dependent link between competitive or high-intensity endurance exercise and disease penetrance, ventricular structural progression, and sustained ventricular arrhythmias ([[sources/acm-hrs-2019]], rating: very high). Because exercise represents the most actionable modifiable risk factor in [[entities/ARVC]], modern guidance has evolved from blanket restriction toward genotype-stratified counseling separating *PKP2* from non-*PKP2* arrhythmogenic cardiomyopathy ([[sources/competitive-sports-aha-2025]], rating: very high; [[sources/ACM-Genotype-Mx-JCE-2024]], rating: high).
 
-### Dose-Dependent Relationship
-- There is a **dose-dependent relationship** between exercise exposure (intensity × duration) and: (1) likelihood of ARVC disease development; (2) severity of RV and LV structural dysfunction; (3) risk of sustained ventricular arrhythmias. ([[sources/acm-hrs-2019]])
-- Endurance athletes had significantly higher exercise doses (MET-min/week) across their lifetime than non-athletic relatives who did not develop ARVC; earlier onset of athletic training correlated with earlier ICD implantation (Saberniak et al.).
-- In 10 PKP2 families, family members who developed ARVC exercised at a higher dose across their lifespan than those who did not (Groeneweg et al.).
+## Guideline Recommendations Summary
 
-### Exercise Definitions Used in Guidelines
-- **Competitive exercise:** Organized team or individual sport requiring regular competition, systematic intense training, and premium on achievement.
-- **Endurance exercise:** Class B or C activities per AHA/ACC (moderate or high dynamic demand): e.g., running, cross-country skiing, rowing, basketball, soccer, competitive cycling (≥6 METs = vigorous intensity).
-- Intensity independently predicts arrhythmic outcomes after adjusting for duration (Lie et al.).
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Definite ARVC / clinical *PKP2* ACM | • Avoid competitive and frequent high-intensity endurance exercise (typically >=6 METs)<br>• Reducing exercise dose after presentation improves arrhythmic outcomes | • [[sources/acm-hrs-2019\|HRS 2019]]: COR III (Harm), LOE B-NR<br>• [[sources/VA-SCD-ESC-2022\|ESC 2022]]: Class I, Level B to avoid high-intensity exercise<br>• [[sources/competitive-sports-aha-2025\|AHA/ACC 2025]]: clinical *PKP2* ACM risks likely outweigh benefits | Strong |
+| Clinical non-*PKP2* ACM | • Recognize gene-specific heterogeneity rather than applying blanket *PKP2* data<br>• Individualize sport participation via expert shared decision-making (SDM) | • [[sources/acm-hrs-2019\|HRS 2019]] and [[sources/VA-SCD-ESC-2022\|ESC 2022]]: treated definite ACM uniformly<br>• [[sources/competitive-sports-aha-2025\|AHA/ACC 2025]]: competitive sport can be considered with expert SDM because accelerated risk is not established | Evolving / conditional |
+| Genotype-positive / phenotype-negative carriers | • Counsel carriers on potential exercise-related penetrance and arrhythmic risk<br>• Maintain serial imaging surveillance for phenotypic conversion | • [[sources/acm-hrs-2019\|HRS 2019]]: counseling COR I, LOE B-NR<br>• [[sources/VA-SCD-ESC-2022\|ESC 2022]]: avoidance Class IIb ("may be considered")<br>• [[sources/competitive-sports-aha-2025\|AHA/ACC 2025]]: any genotype reasonable to consider sport with SDM and 6 to 12 month imaging | Divergent (I vs IIb vs SDM) |
+| Gene-specific counseling (Muller 2025) | • Tailor restriction strength to underlying genotype rather than phenotype label alone<br>• Restrict when no gene-specific exercise safety data exist | • [[sources/ACM-Genotype-Mx-JCE-2024\|JCE 2024 / Muller 2025]]: restriction warranted for *PKP2*, *TMEM43*, and gene-elusive ARVC<br>• *PLN* p.Arg14del: exercise does not drive penetrance, VA, or HF; *DSP* uncertain; 2024 HRS athlete consensus endorses gene-specific SDM | Emerging gene-specific standard |
 
-### Recommendations
-- **COR III: Harm, LOE B-NR** — Individuals with ARVC should NOT participate in competitive or frequent high-intensity endurance exercise. This is associated with increased risk of ventricular arrhythmias and promotion of structural disease progression. ([[sources/acm-hrs-2019]])
-- **COR I, LOE B-NR** — Clinicians should counsel adolescent and adult individuals who are genotype-positive/phenotype-negative for ARVC that competitive or frequent high-intensity endurance exercise is associated with increased likelihood of developing ARVC and ventricular arrhythmias. ([[sources/acm-hrs-2019]])
-- **ESC 2022 Class I, Level B** — High-intensity exercise must be avoided in definite ARVC. ([[sources/VA-SCD-ESC-2022]], rating: very high)
-- **ESC 2022 Class IIb** — Avoidance of high-intensity exercise in phenotype-negative mutation carriers "may be considered." This is a softer stance than HRS 2019 COR I on the same evidence. ([[sources/VA-SCD-ESC-2022]])
-- Reducing exercise after presentation is associated with better arrhythmic outcomes — patients who continued competitive exercise had significantly worse arrhythmic course (North American ARVC Registry, n=108 probands).
-- Among 129 ARVC patients with ICDs, the largest reduction in exercise dose (MET-hours/year) predicted best survival from ICD therapy (Wang et al.).
+## Detailed Discussion
 
-### Gene-Specific Exercise Effects (Muller 2025)
-- The evidence that exercise is a modifiable penetrance/VA risk factor is **gene-specific** — not uniform across all ACM genotypes. ([[sources/ACM-Genotype-Mx-JCE-2024]], rating: high)
-- **PKP2-ARVC:** Strongest evidence base — exercise is clearly associated with penetrance and VA. Exercise restriction warranted. ([[sources/ACM-Genotype-Mx-JCE-2024]])
-- **TMEM43-ARVC:** Exercise associated with worse outcomes — restriction warranted. ([[sources/ACM-Genotype-Mx-JCE-2024]])
-- **Gene-elusive ARVC:** Exercise associated with VAs — restriction warranted. ([[sources/ACM-Genotype-Mx-JCE-2024]])
-- **PLN-p.Arg14del:** Exercise does **NOT** influence development of penetrant disease, VA, or HF events — restriction may not be necessary in carriers without known VA risk factors. This is a gene-specific departure from standard ACM exercise guidance. ([[sources/ACM-Genotype-Mx-JCE-2024]])
-- **DSP:** Impact of exercise on penetrance is uncertain — insufficient data. ([[sources/ACM-Genotype-Mx-JCE-2024]])
-- **Other genotypes:** For genotypes with no available exercise data, err on the side of caution and advise restriction. ([[sources/ACM-Genotype-Mx-JCE-2024]])
-- 2024 HRS athlete consensus recommends gene-specific shared decision-making for exercise recommendations. ([[sources/ACM-Genotype-Mx-JCE-2024]])
-- **Gene-elusive, athletic ARVC:** A subset of patients with very high athletic exposure, no identifiable pathogenic desmosomal variant, and no family history may have a largely exercise-induced form. Unaffected relatives have low risk; exercise restriction is not yet strongly evidence-based for these patients.
-- **Incidental genetic findings:** Penetrance of ARVC-associated variants identified through population sequencing (not familial cascade testing) may be lower; the benefit of exercise restriction is uncertain and requires further study.
-- **Other ACMs (PLN, LMNA, FLNC):** Exercise-related arrhythmias occur in PLN R14del carriers; however, athletic history does not appear to predict penetrance in this group. Exercise restriction data for non-ARVC ACMs are insufficient.
+### Dose-Dependent Relationship and Outcome Evidence
 
-### Quantitative Exercise Reference
+Lifetime exercise dose (intensity x duration) shows a dose-dependent relationship with three endpoints: (1) likelihood of developing ARVC, (2) severity of RV and LV structural dysfunction, and (3) risk of sustained ventricular arrhythmias ([[sources/acm-hrs-2019]]). Key cohort findings demonstrate this gradient:
+- **Endurance athletes vs non-athletic relatives:** Athletes accumulated significantly higher lifetime MET-min/week than unaffected relatives, and earlier training onset correlated with earlier ICD implantation (Saberniak et al.).
+- ***PKP2* families:** Across 10 *PKP2* families, relatives who manifested ARVC exercised at higher lifetime doses than unaffected carriers (Groeneweg et al.).
+- **Intensity independence:** Exercise intensity independently predicts arrhythmic outcomes after adjusting for duration (Lie et al.).
+- **Benefit of detraining:** In the North American ARVC Registry (n=108 probands), continuing competitive exercise predicted significantly worse arrhythmic courses. Among 129 ARVC patients with ICDs, the largest reduction in MET-hours/year predicted the best survival free from ICD therapy (Wang et al.).
+
+### Exercise Definitions and Quantitative METs Reference
+
+- **Competitive exercise:** Organized team or individual sport involving regular competition, systematic intense training, and high achievement emphasis.
+- **Endurance exercise:** AHA/ACC Class B or C activities (moderate or high dynamic demand), typically >=6 METs (vigorous intensity), which ARVC patients should generally avoid or perform very rarely.
+
 | METs | Activity |
-|------|----------|
+| --- | --- |
 | 16 | Competitive cycling |
 | 15 | Cross-country ski racing (>8 mph) |
-| 12 | Competitive rowing/crew |
+| 12 | Competitive rowing / crew |
 | 10 | Competitive soccer |
 | 9.8 | Running 6 mph |
 | 8 | Basketball game |
@@ -56,31 +49,50 @@ The evidence-based guideline recommendation limiting competitive and high-intens
 | 3.5 | Walking for pleasure |
 | 2.5 | Yoga |
 
-Activities ≥6 METs are vigorous-intensity and should be avoided or performed very rarely by ARVC patients.
+### Gene-Specific Exercise Effects (Muller 2025)
 
-### AHA/ACC 2025 Sports Statement — Key Update: PKP2 vs. Non-PKP2 ACM
-- The 2025 AHA/ACC statement codifies the PKP2 vs. non-PKP2 distinction for the first time in a major US guideline: ([[sources/competitive-sports-aha-2025]], rating: very high)
-  - **Clinical PKP2 ACM:** Risks of VA, structural disease progression, and SCD with endurance/high-intensity competitive sport **likely outweigh benefits**. Align with prior exercise restriction data.
-  - **Clinical non-PKP2 ACM:** Evidence for increased SCA risk or disease acceleration is not established. Competitive sports **can be considered** with SDM — individualize carefully given uncertainty.
-  - **Genotype+/phenotype- (any genotype):** Competitive sports **reasonable to consider** with SDM; 6–12 month imaging surveillance to detect phenotypic conversion.
-- This marks a shift from the HRS 2019/ESC 2022 approach of treating all definite ACM uniformly, toward genotype-guided nuance. The PKP2 restriction aligns with established exercise-penetrance data; the SDM approach for non-PKP2 reflects absence of equivalent evidence for those genotypes.
-- See [[concepts/Sports-Cardiology-SDM]] for the full SDM framework.
+Evidence that exercise modifies penetrance and ventricular arrhythmia risk is gene-specific rather than uniform across ACM genotypes ([[sources/ACM-Genotype-Mx-JCE-2024]], rating: high):
 
-## Contradictions / Open Questions
-- **PKP2-centric evidence — other genotypes extrapolated:** The dose-dependent exercise-penetrance data are predominantly from PKP2 carriers. Exercise restriction in PLN, LMNA, FLNC, DSP, and non-desmosomal ACMs is based on expert extrapolation rather than direct evidence. PLN R14del carriers have exercise-related arrhythmias but athletic history does not appear to predict penetrance, suggesting exercise restriction may not carry the same benefit across all genotypes. ([[sources/acm-hrs-2019]])
-- **ESC 2022 vs. HRS 2019 on genotype-positive/phenotype-negative individuals:** HRS 2019 (COR I, LOE B-NR) requires clinicians to counsel phenotype-negative individuals that competitive/high-intensity exercise increases likelihood of developing ARVC. ESC 2022 (Class IIb) takes a softer stance — exercise avoidance in phenotype-negative mutation carriers "may be considered." The same underlying evidence supports different recommendation strengths in two major guidelines published within 3 years of each other. ([[sources/acm-hrs-2019]], [[sources/VA-SCD-ESC-2022]])
-- **Gene-elusive athletic ARVC:** A subset of patients with very high athletic exposure and an ARVC phenotype carry no identifiable pathogenic variant. If exercise is the primary driver, their unaffected relatives have low risk and may not need restriction counseling — yet current guidelines do not formally differentiate management based on gene-elusive vs. gene-positive status. ([[sources/acm-hrs-2019]])
+| Genotype / Subset | Impact of Exercise | Practical Guidance |
+| --- | --- | --- |
+| ***PKP2*-ARVC** | Strongest evidence linking exercise dose to penetrance and VA | Exercise restriction warranted |
+| ***TMEM43*-ARVC** | Exercise associated with worse arrhythmic outcomes | Exercise restriction warranted |
+| **Gene-elusive ARVC** | Exercise associated with ventricular arrhythmias | Exercise restriction warranted |
+| ***PLN* p.Arg14del** | Exercise does **not** influence penetrance, VA, or HF events | Restriction may not be required without established VA risk factors |
+| ***DSP*** | Impact on penetrance uncertain (insufficient data) | Individualize carefully; consider caution |
+| **Other / unstudied genotypes** | No available gene-specific exercise data | Err on side of caution and advise restriction |
 
-## Connections
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy]]
-- Related to [[entities/ARVC]] — disease page; its Exercise and Sport section summarises this page
-- Related to [[entities/PKP2]]
-- Related to [[concepts/Sudden-Cardiac-Death]]
-- Related to [[concepts/Sports-Cardiology-SDM]]
-- Related to [[sources/competitive-sports-aha-2025]]
-- Related to [[sources/ACM-Genotype-Mx-JCE-2024]]
+The 2024 HRS athlete consensus further endorses gene-specific shared decision-making (SDM) for exercise counseling ([[sources/ACM-Genotype-Mx-JCE-2024]]).
 
-## Sources
+### AHA/ACC 2025 Sports Statement: *PKP2* vs Non-*PKP2* ACM
+
+For the first time in a major US scientific statement, [[sources/competitive-sports-aha-2025]] (rating: very high) codifies the distinction between *PKP2* and non-*PKP2* ACM, shifting away from the uniform approach of HRS 2019 and ESC 2022:
+- **Clinical *PKP2* ACM:** Risks of ventricular arrhythmias, structural progression, and SCD with endurance or high-intensity competitive sport **likely outweigh benefits**, reinforcing traditional restriction.
+- **Clinical non-*PKP2* ACM:** Evidence for heightened SCA risk or disease acceleration is not established; competitive sports **can be considered** via careful expert SDM ([[concepts/Sports-Cardiology-SDM]]).
+- **Genotype-positive / phenotype-negative (any genotype):** Competitive sports are **reasonable to consider** with SDM paired with **6 to 12 month imaging surveillance** to detect phenotypic conversion.
+
+## Other Subtopics & Evidences
+
+- **Gene-elusive athletic ARVC:** Patients with extreme endurance exposure, no identifiable pathogenic desmosomal variant, and no family history may represent a predominantly exercise-induced phenotype; unaffected relatives carry low baseline risk ([[sources/acm-hrs-2019]]).
+- **Incidental population-sequencing findings:** Variants detected via population screening rather than familial cascade testing likely carry lower penetrance, making the net benefit of strict exercise restriction uncertain.
+- **Non-ARVC ACM phenotypes (*PLN*, *LMNA*, *FLNC*):** Although exercise-related arrhythmias occur in *PLN* p.Arg14del carriers, prior athletic history does not appear to predict phenotypic penetrance, and dedicated longitudinal exercise data across non-ARVC ACMs remain scarce ([[sources/ACM-Genotype-Mx-JCE-2024]]).
+
+## Knowledge Gaps
+
+- **Extrapolation from *PKP2* cohorts:** Dose-dependent exercise-penetrance data derive predominantly from *PKP2* carriers; restriction advice for *DSP*, *LMNA*, *FLNC*, and other non-desmosomal ACMs relies on expert extrapolation rather than direct evidence ([[sources/acm-hrs-2019]]; [[sources/ACM-Genotype-Mx-JCE-2024]]).
+- **HRS 2019 vs ESC 2022 discrepancy for phenotype-negative carriers:** Interpreting the same evidence base, [[sources/acm-hrs-2019]] issued COR I (LOE B-NR) for counseling phenotype-negative carriers on exercise risk, whereas [[sources/VA-SCD-ESC-2022]] issued a softer Class IIb ("may be considered").
+- **Gene-elusive athletic ARVC management gap:** Guidelines do not formally distinguish gene-elusive, exercise-induced ARVC from familial genotype-positive disease when counseling probands or unaffected relatives ([[sources/acm-hrs-2019]]).
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Arrhythmogenic-Cardiomyopathy]]
+- [[entities/ARVC]]
+- [[entities/PKP2]]
+- [[concepts/Sudden-Cardiac-Death]]
+- [[concepts/Sports-Cardiology-SDM]]
+
+### Sources
 - [[sources/ACM-Genotype-Mx-JCE-2024]]
 - [[sources/VA-SCD-ESC-2022]]
 - [[sources/acm-hrs-2019]]

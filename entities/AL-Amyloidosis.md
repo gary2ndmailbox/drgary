@@ -2,67 +2,79 @@
 dg-publish: true
 title: "AL (Light Chain) Amyloidosis"
 tags: [al-amyloidosis, plasma-cell-dyscrasia, cardiac-amyloidosis, amyloidosis, amyloid-staging, hematology]
-last_updated: 2026-12-09
+last_updated: 2026-12-25
 aliases: ["Light Chain Amyloidosis", "Primary Amyloidosis", "AL Amyloidosis Staging"]
-summary: "Systemic plasma-cell dyscrasia causing misfolded light-chain amyloid fibrils; cardiac involvement (70–80%) drives mortality, requiring monoclonal protein testing, mass-spec typing, Mayo staging, and daratumumab-CyBorD."
+summary: "Systemic plasma-cell dyscrasia causing misfolded light-chain amyloid fibrils; cardiac involvement (70-80%) drives mortality, requiring monoclonal testing, mass-spectrometry fibril typing, Mayo staging, and urgent daratumumab-CyBorD therapy."
 ---
 
 # AL (Light Chain) Amyloidosis
 
-## Details
+## Introduction
 
-AL amyloidosis is a systemic disease caused by a clonal plasma-cell dyscrasia producing misfolded immunoglobulin light chains (lambda 75–80%, kappa 20–25%) that form extracellular amyloid fibrils and direct cytotoxic oligomers. Unlike [[entities/ATTR-Amyloidosis]], AL is a hematologic emergency requiring prompt clone-directed therapy. The heart (70–80%) and kidneys (60–70%) are most frequently affected, and cardiac severity dominates survival. Five-year survival has improved from 15% (mid-1980s) to 48% (mid-2010s) with modern regimens. ([[sources/lc-amyloidosis-nejm-2024]], rating: very high)
+AL amyloidosis is a systemic plasma-cell dyscrasia in which misfolded immunoglobulin light chains (lambda 75–80%, kappa 20–25%) form extracellular amyloid fibrils and cytotoxic oligomers ([[sources/lc-amyloidosis-nejm-2024|NEJM 2024 Review]]). Unlike transthyretin amyloidosis, AL is a hematologic emergency requiring immediate clone-directed therapy. Cardiac involvement (70–80%) drives mortality, alongside renal disease (60–70%), with 5-year survival improving from 15% (mid-1980s) to 48% (mid-2010s) on modern regimens.
 
-## Key Facts
+**Related amyloidosis spokes:**
+- **Differential & imaging:** [[entities/ATTR-Amyloidosis]] (distinct pathophysiology, staging, and therapy) · [[concepts/Cardiac-Amyloidosis-Imaging]] (scintigraphy pitfalls, CMR tissue mapping)
+- **Cardiac complications:** [[entities/Atrial-Fibrillation]] · [[entities/Heart-Failure]]
 
-- **Epidemiology:** Incidence ~10–12 cases/million person-years globally; US prevalence rose from 15.5 to 40.5/million (2007–2015) with improved recognition. ([[sources/lc-amyloidosis-nejm-2024]], rating: very high)
-- **Pathobiology & tropism:** t(11;14) occurs in ~50% (hyperdiploidy only ~10%). Germline variable-region genes predict organ tropism: *IGLV6-57* (kidney), *IGLV1-44* (heart), *IGKV1-33* (liver).
-- **Mandatory two-part diagnosis:** Requires both tissue amyloid (Congo red apple-green birefringence: abdominal fat-pad 70–75%, fat + bone marrow 85%) AND clonal light-chain proof (serum/urine immunofixation + serum free light chain assay + bone marrow biopsy). **Mass spectrometry** is the gold standard for fibril typing (sensitivity 88%, specificity 96%) to avoid misclassifying ATTR (especially V122I in Black patients with coexisting MGUS). ([[sources/lc-amyloidosis-nejm-2024]], rating: very high)
-- **Red-flag clinical presentation:** Low ECG voltage with concentric LV thickening, restrictive physiology, atrial thrombus even in sinus rhythm, nephrotic proteinuria, autonomic/small-fiber neuropathy, bilateral carpal tunnel, macroglossia (10–20%), periorbital purpura ("raccoon eyes"), and factor X deficiency bleeding.
-- **First-line therapy:** **Daratumumab + CyBorD** (ANDROMEDA: 78% ≥VGPR, 50–55% organ response at 18 months) is standard first-line; autologous stem-cell transplantation (10–20% eligible) yields 40% CR and 15-year median OS in CR responders. ([[sources/lc-amyloidosis-nejm-2024]], rating: very high)
+## Guideline Recommendations Summary
 
-## Staging and Risk Stratification
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Diagnosis & fibril typing | • Tissue Congo red birefringence plus clonal light-chain proof (serum/urine IFE, FLC, bone marrow)<br>• Confirm fibril subtype by mass spectrometry before therapy | • [[sources/lc-amyloidosis-nejm-2024\|NEJM 2024]]: mass spectrometry gold standard (sensitivity 88%, specificity 96%)<br>• [[sources/imaging-amyloidosis-aha-2021\|AHA 2021 Imaging]]: >20% of AL patients show Grade 2–3 scintigraphy; monoclonal screen mandatory | Strong consensus |
+| Risk stratification & staging | • Baseline cardiac biomarkers (NT-proBNP/BNP, troponin) and dFLC stage prognosis<br>• Monitor hematologic and organ responses monthly | • [[sources/lc-amyloidosis-nejm-2024\|NEJM 2024]]: Mayo 2004 + European IIIb predicts early death; Mayo 2012 predicts late survival<br>• No single universal staging system in daratumumab era | Moderate (multiple systems) |
+| First-line clone-directed therapy | • Daratumumab plus CyBorD is standard first-line regimen<br>• Autologous SCT reserved for eligible low-risk patients (10–20%) | • [[sources/lc-amyloidosis-nejm-2024\|NEJM 2024]]: ANDROMEDA yielded 78% ≥VGPR; BMDex or CyBorD alone if daratumumab unavailable<br>• SCT yields 40% CR and 15-year median OS in CR responders | Strong (ANDROMEDA standard) |
+| Supportive cardiac care | • Manage congestion with sodium restriction and diuretics<br>• Avoid non-DHP calcium channel blockers and routine digoxin | • [[sources/lc-amyloidosis-nejm-2024\|NEJM 2024]]: balance high sinus-rhythm atrial thrombus risk against factor X deficiency bleeding when anticoagulating<br>• Individualize amiodarone, ICD, and pacing | Strong cautionary practice |
+
+## Detailed Discussion
+
+### Epidemiology, Pathobiology, and Red-Flag Presentation
+
+Global incidence is ~10–12 cases per million person-years; US prevalence increased from 15.5 to 40.5 per million (2007–2015) with better recognition ([[sources/lc-amyloidosis-nejm-2024]], rating: very high). Translocation t(11;14) occurs in ~50% of patients (hyperdiploidy only ~10%). Germline variable-region genes predict organ tropism: *IGLV6-57* (kidney), *IGLV1-44* (heart), and *IGKV1-33* (liver).
+
+**Mandatory two-part diagnosis:** Confirmation requires (1) tissue amyloid with Congo red apple-green birefringence (abdominal fat pad sensitivity 70–75%; fat pad plus bone marrow 85%) and (2) clonal light-chain proof via serum and urine immunofixation, serum free light chain (FLC) assay, and bone marrow biopsy ([[sources/lc-amyloidosis-nejm-2024]]). **Mass spectrometry** is the typing gold standard (sensitivity 88%, specificity 96%) to prevent misclassifying [[entities/ATTR-Amyloidosis]] (particularly V122I in Black patients with coexisting MGUS). Because Grade 2–3 bone scintigraphy uptake occurs in >20% of AL patients, monoclonal exclusion is non-negotiable before noninvasive ATTR diagnosis ([[sources/imaging-amyloidosis-aha-2021]]).
+
+**Clinical red flags:** Low QRS voltage with concentric LV thickening, restrictive physiology, atrial thrombus even in sinus rhythm, nephrotic-range proteinuria, autonomic/small-fiber neuropathy, bilateral carpal tunnel syndrome, macroglossia (10–20%), periorbital purpura ("raccoon eyes"), and factor X deficiency bleeding.
+
+### Staging and Risk Stratification
 
 | System | Biomarkers / Cutoffs | Primary Prognostic Strength |
 |---|---|---|
-| **Mayo 2004** | NT-proBNP + cardiac troponin T/I (Stage I: neither; II: one; III: both elevated) | Most widely used; predicts **early death** |
-| **European Modification** | Adds **NT-proBNP >8,500 pg/mL** → **Stage IIIb** (very high risk, ~20% of presentations) | Best predictor of **early cardiac mortality** |
-| **Mayo 2012** | Mayo 2004 + **dFLC >180 mg/L** (very low dFLC <50 mg/L predicts superior survival regardless of stage) | Better for **late survival** (less prognostic in daratumumab era) |
-| **Boston University** | BNP + troponin I | Alternative survival staging where BNP is used |
-| **Renal Staging** | 24-hour urine protein + eGFR (Stages I–III) | Predicts 2-year progression to dialysis |
+| Mayo 2004 | NT-proBNP + cardiac troponin T/I (Stage I: neither; II: one; III: both elevated) | Most widely used; predicts early death |
+| European Modification | Adds NT-proBNP >8,500 pg/mL to define Stage IIIb (very high risk, ~20% of presentations) | Best predictor of early cardiac mortality |
+| Mayo 2012 | Mayo 2004 + dFLC >180 mg/L (dFLC <50 mg/L predicts superior survival regardless of stage) | Best for late survival (less prognostic post-daratumumab) |
+| Boston University | BNP + troponin I | Alternative survival staging where BNP is used |
+| Renal Staging | 24-hour urine protein + eGFR (Stages I–III) | Predicts 2-year progression to dialysis |
 
-- **Emerging markers:** Von Willebrand factor, D-dimer, GDF-15, and measurable residual disease (MRD by next-generation flow cytometry or blood mass spectrometry). ([[sources/lc-amyloidosis-nejm-2024]], rating: very high)
+Emerging biomarkers include von Willebrand factor, D-dimer, GDF-15, and measurable residual disease (MRD) by next-generation flow cytometry or blood mass spectrometry ([[sources/lc-amyloidosis-nejm-2024]]).
 
-## Management and Response Monitoring
+### Therapy, Response Criteria, and Supportive Care
 
-### Response Criteria (Monitored Monthly)
-- **Hematologic response:** **CR** = negative serum and urine immunofixation + normal FLC ratio; **VGPR** = dFLC <40 mg/L; **PR** = dFLC reduction >50%. Achieving iFLC <20 mg/L + dFLC <10 mg/L predicts longer survival.
-- **Graded organ response:** Median time to best response is slow — **cardiac 24 months**, **renal 29 months**, **hepatic 35 months** — requiring patience before declaring organ failure if hematologic response is deep. ([[sources/lc-amyloidosis-nejm-2024]], rating: very high)
+- **First-line therapy:** Daratumumab + CyBorD (ANDROMEDA: 78% ≥VGPR, 50–55% organ response at 18 months). CyBorD alone or bortezomib-melphalan-dexamethasone (BMDex, which overcomes t(11;14) and 1q21 gain) are alternatives if daratumumab is unavailable. Autologous stem-cell transplantation (SCT) suits 10–20% of low-risk patients ([[sources/lc-amyloidosis-nejm-2024]]).
+- **Relapsed/refractory disease:** Proteasome inhibitors, anti-CD38 agents, immunomodulatory drugs, venetoclax (especially t(11;14): 80% ≥VGPR), bendamustine, second SCT, bispecific antibodies (teclistamab: 88% ≥VGPR), and BCMA CAR-T (small series), without consensus sequencing.
+- **Monthly response criteria:** Complete response (CR) = negative serum and urine immunofixation + normal FLC ratio; very good partial response (VGPR) = dFLC <40 mg/L; partial response (PR) = dFLC reduction >50%. Reaching iFLC <20 mg/L plus dFLC <10 mg/L predicts longer survival. Median time to best organ response is slow: **cardiac 24 months**, **renal 29 months**, and **hepatic 35 months**, requiring patience when hematologic response is deep.
+- **Supportive care:** Sodium restriction and diuretics for heart failure; avoid nondihydropyridine calcium channel blockers and routine digoxin; weigh anticoagulation carefully given sinus-rhythm atrial thrombus risk versus bleeding/factor X deficiency (replacement or splenectomy if severe). Use diuretics/ACEi/ARB for proteinuria (SGLT2i under study) and gabapentin, duloxetine, or pregabalin for neuropathy ([[sources/lc-amyloidosis-nejm-2024]]).
 
-### Clone-Directed and Investigational Therapy
-- **First-line:** Daratumumab + CyBorD preferred (ANDROMEDA); CyBorD alone or bortezomib-melphalan-dexamethasone (BMDex, overcomes t(11;14) and 1q21 gain) if daratumumab is unavailable; SCT in eligible low-risk patients.
-- **Relapsed/refractory:** Proteasome inhibitors, anti-CD38, IMiDs, venetoclax (especially t(11;14): 80% ≥VGPR), bendamustine, second SCT, bispecific antibodies (teclistamab: 88% ≥VGPR), and BCMA CAR-T (small series). No consensus sequencing.
-- **Investigational antifibril antibodies:** Birtamimab (AFFIRM-AL phase 3 in Mayo IV) and anselamimab/CAEL-101 (phase 3 in stages IIIa/IIIb) lack confirmed clinical benefit to date. ([[sources/lc-amyloidosis-nejm-2024]], rating: very high)
+## Other Subtopics & Evidences
 
-### Supportive Care
-- **Cardiac:** Sodium restriction and diuretics; avoid nondihydropyridine calcium-channel blockers and routine digoxin (risk of toxicity); use amiodarone/ICD selectively for VT and pacemaker for syncope/conduction block; weigh anticoagulation carefully (high atrial thrombus risk even in sinus rhythm vs bleeding/factor X deficiency).
-- **Renal & systemic:** Diuretics/ACEi/ARB for proteinuria (SGLT2i under study), gabapentin/duloxetine/pregabalin for neuropathy, factor replacement or splenectomy for severe factor X deficiency. ([[sources/lc-amyloidosis-nejm-2024]], rating: very high)
+- **Investigational antifibril antibodies:** Birtamimab (AFFIRM-AL Phase 3 in Mayo Stage IV; prior VITAL trial halted for futility with post-hoc subgroup signal) and anselamimab/CAEL-101 (Phase 3 in Stages IIIa/IIIb) lack confirmed clinical benefit to date ([[sources/lc-amyloidosis-nejm-2024]]).
+- **Imaging overlap with ATTR:** Echocardiography (apical-sparing GLS) and CMR (diffuse LGE, elevated ECV) detect cardiac involvement accurately but cannot separate AL from ATTR without biopsy typing ([[concepts/Cardiac-Amyloidosis-Imaging]]).
 
-## Contradictions / Open Questions
+## Knowledge Gaps
 
-- **Diminishing prognostic value of dFLC:** All four staging systems predate daratumumab-CyBorD; rapid deep hematologic responses erode Mayo 2012 dFLC discrimination, and MRD is not yet incorporated into formal staging. ([[sources/lc-amyloidosis-nejm-2024]], rating: very high)
-- **No single universal staging standard:** Mayo 2004 + European IIIb best predicts early death whereas Mayo 2012 predicts late survival, causing center-to-center variation.
-- **Unproven antifibril antibodies:** Birtamimab's VITAL trial stopped early for futility (relying on post-hoc subgroup benefit); prospective phase 3 confirmation (AFFIRM-AL, CAEL-101) is pending.
-- **Mass spectrometry access & bone scintigraphy pitfall:** Over 20% of AL patients have Grade ≥2 cardiac uptake on bone scintigraphy, so monoclonal protein exclusion is mandatory before diagnosing ATTR non-invasively; limited mass spectrometry availability risks misclassification in Black V122I carriers. See [[concepts/Cardiac-Amyloidosis-Imaging]].
-- **Stage IIIb and relapse triggers:** ~20% present with advanced cardiac disease (Stage IIIb/NYHA III–IV) with persistently poor outcomes, and no consensus defines the exact trigger for switching to second-line therapy. ([[sources/lc-amyloidosis-nejm-2024]], rating: very high)
+- **Erosion of dFLC-based staging:** All four cardiac staging systems predate daratumumab-CyBorD; deep, rapid hematologic responses attenuate Mayo 2012 dFLC discrimination, and MRD is not yet incorporated ([[sources/lc-amyloidosis-nejm-2024]]).
+- **No single universal staging standard:** Centers vary between Mayo 2004 + European IIIb and Mayo 2012.
+- **Mass spectrometry access:** Restricted reference-laboratory availability leaves risk of misdiagnosing coexisting MGUS and ATTRv (especially V122I).
+- **Advanced Stage IIIb and relapse triggers:** Roughly 20% present with Stage IIIb/NYHA III–IV disease and poor prognosis, and no consensus defines exact thresholds for switching to second-line therapy.
+- **Unproven antifibril agents:** Prospective Phase 3 confirmation for birtamimab and anselamimab remains pending.
 
-## Connections
+## Related Topics & Sources
 
-- Related to [[entities/ATTR-Amyloidosis]] — key differential (distinct pathophysiology, staging, and therapy)
-- Related to [[concepts/Cardiac-Amyloidosis-Imaging]] — multimodality imaging and AL vs ATTR differentiation
-- Related to [[entities/Atrial-Fibrillation]] — atrial electromechanical dissociation and sinus-rhythm thrombus risk
-- Related to [[entities/Heart-Failure]] — restrictive cardiomyopathy management
+### Related Topics
 
-## Sources
+- [[entities/ATTR-Amyloidosis]] · [[concepts/Cardiac-Amyloidosis-Imaging]] · [[entities/Atrial-Fibrillation]] · [[entities/Heart-Failure]]
+
+### Sources
 
 - [[sources/lc-amyloidosis-nejm-2024]]
+- [[sources/imaging-amyloidosis-aha-2021]]

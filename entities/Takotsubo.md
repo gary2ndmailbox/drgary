@@ -2,95 +2,76 @@
 dg-publish: true
 title: "Takotsubo Cardiomyopathy"
 tags: [takotsubo-cardiomyopathy, heart-failure, cardiomyopathy, prognosis, brain-heart-axis]
-last_updated: 2026-12-13
+last_updated: 2026-12-25
 aliases: ["Takotsubo Syndrome", "Broken Heart Syndrome", "Stress Cardiomyopathy", "TTS", "Brain-Heart Axis", "Neurogenic Stunned Myocardium"]
-summary: "Acute reversible LV dysfunction syndrome (89.8% women; 21.8% in-hospital complications matching ACS; 55.8% neuropsychiatric comorbidity); ACEi/ARB improves 1-year survival whereas empirical beta-blockers show no benefit."
+summary: "Acute reversible LV dysfunction syndrome excluded from ESC 2023 cardiomyopathy classification; 89.8% women, 21.8% in-hospital complications matching ACS, 55.8% neuropsychiatric comorbidity, and observational 1-year survival benefit with ACEi/ARB but not beta-blockers."
 ---
 
 # Takotsubo Cardiomyopathy
 
-## Details
-Takotsubo cardiomyopathy (TTS; stress cardiomyopathy; apical ballooning syndrome) is an acute, transient LV dysfunction syndrome — classified by the International Takotsubo Registry authors as **an acute heart failure syndrome** with morbidity and mortality comparable to ACS. Named after the Japanese octopus-pot trap (_takotsubo_), the characteristic apical LV shape was first described in Japan in 1990. It predominantly affects postmenopausal women and is often — but not always — preceded by a stressor. The catecholamine-excess hypothesis has long been proposed but remains unproven, and empirical beta-blocker therapy has not demonstrated survival benefit.
+## Introduction
 
-## Key Facts
+Takotsubo syndrome (TTS; stress cardiomyopathy; apical ballooning syndrome) is an acute, transient left ventricular dysfunction syndrome characterized by morbidity and mortality matching acute coronary syndrome ([[sources/takotsubo-nejm-2015|InterTAK NEJM 2015]]). Although historically termed a cardiomyopathy, [[sources/esc-cmp-2023|ESC 2023 CMP]] explicitly excludes TTS from the cardiomyopathy classification because of its reversible, acute heart failure course.
 
-### Epidemiology and Demographics
-- n=1,750 International Takotsubo Registry (26 centres; 9 countries; 1998–2014; Mayo Clinic diagnostic criteria). ([[sources/takotsubo-nejm-2015]], rating: high)
-- **89.8% women**; mean age 66.8 years. ([[sources/takotsubo-nejm-2015]], rating: high)
-- Physical triggers (36.0%) **more common than emotional triggers** (27.7%); no evident trigger in **28.5%** — contradicts the common assumption that emotional stress is the primary precipitant. ([[sources/takotsubo-nejm-2015]], rating: high)
-- **Neuropsychiatric comorbidity: 55.8%** of TTS vs 25.7% of ACS (P<0.001) — the strongest differentiating feature from ACS in this registry. ([[sources/takotsubo-nejm-2015]], rating: high)
-- Coexisting CAD in 15.3% — does not exclude the diagnosis (Mayo Clinic criteria allow this exception). ([[sources/takotsubo-nejm-2015]], rating: high)
+## Guideline Recommendations Summary
 
-### Morphology
-- Apical (classic): 81.7%
-- Midventricular: 14.6%
-- Basal: 2.2%
-- Focal: 1.5% ([[sources/takotsubo-nejm-2015]], rating: high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Nosology & classification | • Classified as an acute transient HF syndrome<br>• Excluded from genetic/structural cardiomyopathy subtypes | • [[sources/esc-cmp-2023\|ESC 2023 CMP]]: explicitly excluded due to transient reversibility<br>• [[sources/takotsubo-nejm-2015\|InterTAK NEJM 2015]]: framed as an acute HF syndrome matching ACS risk | Consensus statement (no formal RCT grade) |
+| Pharmacotherapy | • ACEi/ARB associated with improved 1-year survival<br>• Beta-blockers lack survival or recurrence benefit | • Observational propensity-matched registry only ([[sources/takotsubo-nejm-2015\|InterTAK NEJM 2015]])<br>• Empirical beta-blocker use persists despite neutral outcome data | Low (observational only; no RCTs) |
 
-### ECG and Biomarkers (vs ACS)
-- Troponin elevated in 87% — but only **×1.8 ULN** (vs ×6 in ACS); troponin magnitude useful for differentiation
-- CK elevation absent — clinically useful negative marker
-- BNP/NT-proBNP ×5.9 ULN — disproportionate elevation vs troponin
-- QTc prolongation substantial in acute phase
-- ST depression only 8.3% vs 31.1% in ACS ([[sources/takotsubo-nejm-2015]], rating: high)
+## Detailed Discussion
 
-### Haemodynamics
-- Mean LVEF **40.7±11.2%** on admission vs 51.5±12.3% in ACS (P<0.001)
-- LVEDP >11 mmHg in 93% — universal acute diastolic dysfunction ([[sources/takotsubo-nejm-2015]], rating: high)
+### Epidemiology, Triggers, and Morphology
 
-### In-Hospital Complications
-- Serious in-hospital complications: **21.8%** — equal to ACS (P=0.93); TTS is not a benign condition
-- VT: 3.0%; LV thrombus: 1.3%; free wall rupture: 0.2%
+In the International Takotsubo Registry (n=1,750; 26 centers, 9 countries, 1998–2014; Mayo Clinic criteria; [[sources/takotsubo-nejm-2015|InterTAK NEJM 2015]], rating: high), **89.8% were women** (mean age 66.8 years). **Physical triggers (36.0%) outnumbered emotional triggers (27.7%)**, while **28.5% had no evident trigger**, contradicting the narrative that emotional stress dominates. **Neuropsychiatric comorbidity (55.8% vs 25.7% in ACS; P<0.001)** was the strongest differentiator from ACS. Coexisting CAD occurred in 15.3% and does not exclude the diagnosis.
 
-**Independent predictors of complications (multivariable):** ([[sources/takotsubo-nejm-2015]], rating: high)
-- ↑ Risk: physical trigger, acute neurological or psychiatric disease, troponin >10× ULN, LVEF <45% on admission
-- ↓ Risk: older age, emotional trigger
+Morphological variants were apical (classic) 81.7%, midventricular 14.6%, basal 2.2%, and focal 1.5%.
 
-### Short-Term Outcomes
-- 30-day MACCE: 7.1% overall; **men 13.7% vs women 6.3%** ([[sources/takotsubo-nejm-2015]], rating: high)
+### Diagnostics, Biomarkers, and Hemodynamics
 
-### Long-Term Outcomes
+**Mayo Clinic diagnostic criteria** require: (1) transient LV wall-motion abnormality beyond a single epicardial coronary territory; (2) absence of obstructive CAD or acute plaque rupture; (3) new ECG changes or troponin elevation; and (4) absence of pheochromocytoma and myocarditis. Registry exceptions permit coexisting CAD, single-territory wall motion if all other features match, or acute death before recovery.
 
-| Endpoint | Rate |
-|---|---|
-| **All-cause death** | **5.6%/year** |
-| MACCE | 9.9%/year |
-| Recurrence | 1.8%/year |
-| Stroke/TIA | 1.7%/year |
+Compared with ACS, TTS shows disproportionate natriuretic peptide rise and muted necrosis markers ([[sources/takotsubo-nejm-2015]]):
+- **Biomarkers:** Troponin elevated in 87% at only **×1.8 ULN** (vs ×6 in ACS); CK elevation absent; BNP/NT-proBNP ×5.9 ULN.
+- **ECG:** Substantial acute QTc prolongation; ST depression far less frequent (8.3% vs 31.1% in ACS).
+- **Hemodynamics:** Admission LVEF **40.7±11.2%** (vs 51.5±12.3% in ACS; P<0.001) and LVEDP >11 mm Hg in 93% (near-universal acute diastolic dysfunction).
 
-- **Sex disparity: Men 12.9%/yr vs women 5.0%/yr all-cause death** (P<0.001) — men represent only ~10% of cases but have markedly worse prognosis. ([[sources/takotsubo-nejm-2015]], rating: high)
+### Outcomes and Treatment Evidence
 
-### Treatment Evidence
-- **ACEi/ARB: improved 1-year survival** (P=0.001 after propensity matching) — the only medication class with a survival signal. ([[sources/takotsubo-nejm-2015]], rating: high)
-- **Beta-blockers: NO survival benefit** (P=0.72 after propensity matching):
-  - 32.5% of patients were already on beta-blockers when TTS occurred
-  - 29 of 57 recurrences occurred while on beta-blockers
-  - Empirical beta-blocker use is widespread based on the catecholamine hypothesis, but outcome data do not support it. ([[sources/takotsubo-nejm-2015]], rating: high)
-- **No randomised treatment trials:** All treatment evidence is observational/propensity-adjusted; no prospective RCT data exist for TTS pharmacotherapy.
+Serious **in-hospital complications reached 21.8%**, matching ACS (P=0.93): VT 3.0%, LV thrombus 1.3%, and free wall rupture 0.2%. Independent risk predictors were physical trigger, acute neurological or psychiatric disease, troponin >10× ULN, and admission LVEF <45%; older age and emotional triggers predicted lower risk. Short-term 30-day MACCE was 7.1% (**men 13.7% vs women 6.3%**).
 
-### Brain-Heart Axis and Pathophysiology
-- **Bidirectional neuro-cardiac link:** Neuropsychiatric disorders affect **55.8%** of TTS vs 25.7% of ACS patients (P<0.001), while 28.5% lack an identifiable trigger — indicating a baseline susceptibility modifier rather than solely an acute trigger. ([[sources/takotsubo-nejm-2015]], rating: high)
-- **Catecholamine hypothesis & neurogenic stunned myocardium:** Acute sympathetic/adrenal catecholamine surge may induce direct myocyte toxicity, microvascular dysfunction, or multivessel spasm, with apical predominance attributed to higher apical β-adrenergic receptor density. Analogous TTS-like LV stunning occurs after acute subarachnoid hemorrhage, ischemic stroke, seizure, or brain injury via sudden hypothalamic-sympathetic activation.
-- **Unproven mechanistic link:** Despite driving empirical beta-blocker prescribing, registry propensity-matched data show no survival or recurrence benefit from beta-blockers. ([[sources/takotsubo-nejm-2015]], rating: high)
+| Long-Term Endpoint | Rate | Key Subgroup |
+|---|---|---|
+| All-cause death | 5.6%/year | Men 12.9%/year vs women 5.0%/year (P<0.001) |
+| MACCE | 9.9%/year | Comparable to post-ACS risk |
+| Recurrence | 1.8%/year | 29 of 57 recurrences occurred on beta-blockers |
+| Stroke/TIA | 1.7%/year | Related to acute apical dyskinesis / thrombus |
 
-### Diagnostic Criteria (Mayo Clinic)
-Used as registry inclusion criteria (with exceptions):
-1. Transient LV wall-motion abnormality beyond a single epicardial coronary artery territory
-2. Absence of obstructive CAD or angiographic acute plaque rupture
-3. New ECG abnormalities or troponin elevation
-4. Absence of pheochromocytoma and myocarditis
+In propensity-matched registry analyses ([[sources/takotsubo-nejm-2015]]):
+- **ACEi/ARB:** associated with improved 1-year survival (P=0.001), the only medication class with a survival signal.
+- **Beta-blockers:** **no survival benefit** (P=0.72); 32.5% were already taking beta-blockers at index onset, and 29 of 57 recurrences occurred on therapy.
 
-*Exceptions allowed:* coexisting CAD; wall-motion abnormality congruent with a single coronary territory if all other criteria met; death in acute phase before wall-motion recovery.
+## Other Subtopics & Evidences
 
-## Contradictions / Open Questions
-- **Beta-blocker use without evidence:** Beta-blockers are widely prescribed empirically based on the catecholamine hypothesis, yet this registry found no survival benefit after propensity adjustment. 32.5% of patients were on BBs at TTS onset; 29/57 recurrences occurred on BBs. Until an RCT is conducted, empirical beta-blocker use lacks outcome support. ([[sources/takotsubo-nejm-2015]], rating: high)
-- **Physical triggers outnumber emotional — but disease is called "stress cardiomyopathy":** Physical triggers (36%) are more prevalent than emotional triggers (27.7%); nearly 29% have no trigger. The popular narrative of emotional stress as the dominant precipitant is a misconception driven by early case reports. ([[sources/takotsubo-nejm-2015]], rating: high)
-- **Pathophysiology unresolved:** Catecholamine excess, multivessel spasm, microvascular dysfunction, and direct neurogenic myocardial injury (brain–heart axis) have all been proposed, and whether neuropsychiatric disease is causal or shares an upstream chronic sympathetic substrate remains unknown. ([[sources/takotsubo-nejm-2015]], rating: high)
-- **Recurrence despite beta-blockers:** 29 of 57 recurrences occurred while patients were on beta-blockers — raising questions about whether beta-blockers have any recurrence-preventing effect. ([[sources/takotsubo-nejm-2015]], rating: high)
+- **Brain-heart axis and pathophysiology:** The 55.8% neuropsychiatric prevalence alongside 28.5% triggerless cases indicates baseline neuro-cardiac susceptibility rather than purely an acute trigger. Proposed mechanisms include catecholamine surge causing myocyte toxicity, microvascular dysfunction, or multivessel spasm, with apical predominance linked to higher apical β-adrenergic receptor density. Analogous neurogenic stunned myocardium follows subarachnoid hemorrhage, ischemic stroke, seizure, or acute brain injury via sudden hypothalamic-sympathetic activation ([[sources/takotsubo-nejm-2015]]).
+- **ESC 2023 cardiomyopathy exclusion:** Framing TTS outside chronic structural cardiomyopathies prevents erroneous long-term genetic panel ordering or inherited-disease labeling when ventricular function normalizes ([[sources/esc-cmp-2023|ESC 2023 CMP]], rating: very high).
 
-## Connections
-- Related to [[entities/Heart-Failure]] — TTS classified as an acute HF syndrome; in-hospital complications match ACS
-- Related to [[entities/Acute-Coronary-Syndrome]] — principal differential diagnosis; ECG/biomarker differences; matched comparison cohort
+## Knowledge Gaps
 
-## Sources
+- **No randomized pharmacotherapy trials:** All TTS treatment signals (ACEi/ARB benefit, beta-blocker neutrality) derive from observational propensity-matched registry data; prospective RCTs are absent ([[sources/takotsubo-nejm-2015]]).
+- **Empirical beta-blocker paradox:** Despite driving widespread beta-blocker prescribing, catecholamine excess remains unproven clinically, and beta-blockers neither improved survival nor prevented over half of observed recurrences ([[sources/takotsubo-nejm-2015]]).
+- **Physical trigger misnomer and unresolved mechanism:** Physical precipitants exceed emotional stress, and whether chronic neuropsychiatric disease is causal or reflects shared upstream sympathetic dysregulation remains undefined ([[sources/takotsubo-nejm-2015]]).
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[entities/Cardiomyopathy]] (master hub; notes ESC 2023 exclusion of TTS)
+- [[entities/Heart-Failure]] (acute HF syndrome classification and complication profile)
+- [[entities/Acute-Coronary-Syndrome]] (principal differential diagnosis and matched comparator cohort)
+
+### Sources
+
 - [[sources/takotsubo-nejm-2015]]
+- [[sources/esc-cmp-2023]]
