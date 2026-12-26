@@ -159,7 +159,7 @@ Ratings apply regardless of GDMT duration given disease-specific arrhythmic mech
 ## Key Entities Mentioned
 - [[entities/ICD]] — primary subject; all sections
 - [[entities/CRT-Devices]] — Section 9; evidence base and appropriateness ratings
-- [[entities/S-ICD]] — Section 8; PRAETORIAN/UNTOUCHED evidence
+- [[entities/S-ICD-and-EV-ICD]] — Section 8; PRAETORIAN/UNTOUCHED evidence
 - [[entities/HFrEF|Cardiac Contractility Modulation (CCM)]] — Section 12; all May Be Appropriate; FDA-approved for narrow-QRS HF
 - [[entities/HCM]] — ICD A(8) with ≥1 risk factor; S-ICD A(7)
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — secondary prevention A(9); primary prevention A(7) with risk factors

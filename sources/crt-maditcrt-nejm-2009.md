@@ -111,7 +111,7 @@ Cardiac resynchronization therapy, CRT-D, biventricular pacing, MADIT-CRT, QRS d
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Resynchronization-Therapy|Cardiac Dyssynchrony]] — mechanistic target; QRS duration as surrogate
-- [[concepts/CRT-Outcomes|LV Reverse Remodeling]] — primary mechanism of CRT benefit; echo endpoint
+- [[concepts/Cardiac-Resynchronization-Therapy|LV Reverse Remodeling]] — primary mechanism of CRT benefit; echo endpoint
 
 ## Key Entities Mentioned
 - [[entities/CRT-Devices]] — primary subject; NYHA I/II evidence; QRS threshold

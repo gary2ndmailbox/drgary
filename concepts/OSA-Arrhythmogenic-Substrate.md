@@ -38,6 +38,7 @@ The SDB arrhythmogenic substrate describes the complex, dynamic, and multilayere
 - AF risk increases cumulatively: the baseline rises with progressive structural remodeling while acute arrhythmogenic spikes occur with each apnea event.
 - The combined substrate is "complex and dynamic" — the absolute risk varies moment-to-moment (nocturnal peaks during apneic events) and year-to-year (progressive structural baseline). ([[sources/osa-af-jama-2018]])
 - **VARIOSA-AF:** Nights with highest SDB severity had **2× the likelihood of ≥1 hour of AF the following day** vs. nights with lowest SDB severity; that study did not find AF episodes predicting respiratory events, and read the asymmetry as SDB→AF directionality. **A later, larger device cohort found the reverse direction too, so the asymmetry was a property of that sample rather than of the biology** — see below. ([[sources/sdb-arrhythmia-aha-2022]]; [[sources/ddaf-ddsa-hrs-2026]], rating: medium)
+- **Arousal heart rate reactivity (SHHS):** In 2,543 AF-free adults (271 [10.7%] incident AF; [[sources/Mean-Rate-Response-IJC-2026|Wang et al. 2026]], rating: medium; observational historical cohort without continuous rhythm monitoring or event dates, single-night pooled arousals), each 5 bpm higher mean heart rate response to scored arousals (delta-HR) associated with incident AF after adjustment for AHI 3%, T90, arousal index, and clinical covariates (OR 1.52, 95% CI 1.25 to 1.86; P<0.001; Q4 vs Q1 OR 2.02, 95% CI 1.37 to 2.99) and after CHARGE-AF adjustment (OR 1.46, 95% CI 1.21 to 1.77), whereas continuous AHI 3% was null (OR 0.96 per 5 events/h, P=0.229).
 
 ### Bidirectional Day-Level Evidence (ACaSA)
 
@@ -135,3 +136,4 @@ The only dataset to test both directions at day resolution comes from continuous
 - [[sources/osa-af-jama-2018]]
 - [[sources/sdb-arrhythmia-aha-2022]]
 - [[sources/ddaf-ddsa-hrs-2026]]
+- [[sources/Mean-Rate-Response-IJC-2026]] (rating: medium, supplementary)

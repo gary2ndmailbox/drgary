@@ -32,7 +32,7 @@ Atherosclerosis begins when excess LDL-C, cigarette smoke toxins, hypertension, 
 
 - **Oxidation cascade:** Minimally oxidized LDL has low affinity for macrophage scavenger receptors but induces endothelial adhesion molecules, chemokines, cytokines, and tissue factor to drive immune cell extravasation. Extensively oxidized LDL promotes vascular smooth muscle cell (VSMC) proliferation and binds scavenger receptors to form foam cells ([[sources/pcsk9-jaha-2022]], rating: medium).
 - **Enzymatic oxidants and HDL impairment:** Macrophage lipoxygenase mediates direct enzymatic and radical-based LDL oxidation, while myeloperoxidase in activated neutrophils, monocytes, and macrophages generates hypochlorous acid and radical oxidants from H2O2 and Cl⁻. Myeloperoxidase-derived oxidants plus peroxyl/hydroxyl radicals oxidize HDL via malondialdehyde and 4-hydroxynonenal, while acrolein aldehydes inhibit cholesterol transport, impairing reverse cholesterol transport and amplifying atherogenesis ([[sources/pcsk9-jaha-2022]], rating: medium). Low-dose reactive species such as Nox4-generated H2O2 can paradoxically exert vasoprotective effects.
-- **Foam cells and plaque progression:** Recruited monocytes differentiate into resident macrophages, engulf Ox-LDL via CD36 and SR-A, and transform into lipid-laden foam cells. Foam cell death and sustained release of IL-1β, IL-6, TNF-α, and MCP-1 perpetuate monocyte recruitment and plaque expansion ([[sources/pcsk9-jaha-2022]], rating: medium). Medial VSMCs also migrate into the intima, transdifferentiate into macrophage-like cells, ingest oxidized lipids, and undergo apoptosis; progressive plaque instability and rupture precipitate thrombosis, MI, and ischemic stroke.
+- **Foam cells and plaque progression:** Recruited monocytes differentiate into resident macrophages, engulf Ox-LDL via CD36 and SR-A, and transform into lipid-laden foam cells. Foam cell death and sustained release of IL-1β, IL-6, TNF-α, and MCP-1 perpetuate monocyte recruitment and plaque expansion ([[sources/pcsk9-jaha-2022]], rating: medium). Medial VSMCs also migrate into the intima, transdifferentiate into macrophage-like cells, ingest oxidized lipids, and undergo apoptosis; progressive plaque instability and rupture precipitate thrombosis, MI, and ischemic stroke. In the primary-prevention UK Biobank cohort ([[sources/Interleukin-Cardiovascular-Prognosis-Atherosclerosis-2026|Kurt et al. 2026]], rating: medium; n=48,790, median 13.6–15.2 y), top- versus bottom-quartile IL-6 independently predicted MACE (crude HR 3.37, aHR 2.02 [1.80–2.27]) and CV death (crude HR 5.22, aHR 2.59 [2.00–3.35]), ranking third above LDL-C and SBP, although hsCRP remains the preferred clinical test until standardized IL-6 assays exist.
 
 ### PCSK9-Mediated Atherosclerotic Inflammation
 
@@ -99,6 +99,7 @@ For symptomatic or catheterized patients with non-flow-limiting (FFR >0.80) high
 
 ## Related Topics & Sources
 
+### Related Topics
 - [[concepts/ASCVD-Risk-Assessment]]: PREVENT-ASCVD, SCORE2, and CAC-based reclassification
 - [[concepts/PCSK9-Inhibitors]]: clinical outcomes, LDL-R degradation, and CRD inflammation hypothesis
 - [[concepts/Dyslipidemia-Management]]: primary and secondary prevention LDL-C/non-HDL-C targets
@@ -111,7 +112,10 @@ For symptomatic or catheterized patients with non-flow-limiting (FFR >0.80) high
 - [[entities/Chronic-Coronary-Disease]]: systemic medical therapy and revascularization context
 - [[entities/Obesity]]: cardiometabolic driver of accelerated atherosclerosis
 - [[entities/Type-2-Diabetes]]: accelerated plaque progression and risk-stratified statin thresholds
+
+### Sources
 - [[sources/Silent-Atherosclerosis-NEJM-2026]]
+- [[sources/Interleukin-Cardiovascular-Prognosis-Atherosclerosis-2026]]
 - [[sources/pcsk9-inhibitors-nrc-2018]]
 - [[sources/pcsk9-jaha-2022]]
 - [[sources/Preventive-Percutaneous-Coronary-Lancet-2024]]

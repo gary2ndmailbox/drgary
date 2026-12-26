@@ -2,79 +2,96 @@
 dg-publish: true
 title: "Electrical Resynchronization Metrics"
 tags: [cardiac-resynchronization-therapy, ventricular-dyssynchrony, qrs-area, body-surface-mapping, electrocardiography]
-last_updated: 2026-11-26
-summary: "Electrical resynchronization metrics are non-invasive measures of how dyssynchronous ventricular activation is, and how completely pacing corrects it."
+last_updated: 2026-12-26
+aliases: ["CRT Electrical Metrics", "QRS Area and SDAT"]
+summary: "Noninvasive electrical resynchronization metrics (QRS duration, QRS area, V6RWPT, V6-V1 interpeak, SDAT, LVAT, dispersion) and invasive LV dP/dtmax and AV/VV timing for assessing ventricular dyssynchrony, capture, and pacing optimization."
 ---
 
 # Electrical Resynchronization Metrics
 
-## Definition
+## Introduction
 
-Electrical resynchronization metrics are non-invasive measures of **how dyssynchronous ventricular activation is, and how completely pacing corrects it**. They fall into three families: **time-domain QRS measures** (QRS duration, paced QRS duration), **spatial/vectorcardiographic measures** (QRS area), and **body-surface mapping measures** (standard deviation of activation times, regional activation times and dispersion). Their purpose is to do what QRS duration alone cannot — separate the electrical substrate that responds to CRT from the conduction delay on the surface ECG, and choose or optimise a pacing configuration within the individual patient. ([[sources/qrs-area-crt-jcm-2021]], rating: medium) ([[sources/vcg-fronphysiol-2022]], rating: medium)
+Electrical resynchronization metrics noninvasively measure how dyssynchronous ventricular activation is and how completely pacing restores synchrony. They span time-domain QRS duration and peak-time markers, vectorcardiographic QRS area, and body-surface activation-time mapping (SDAT, LVAT, dispersion), complemented by invasive LV dP/dtmax and AV/VV timing. ([[sources/qrs-area-crt-jcm-2021|JCM 2021]]; [[sources/vcg-fronphysiol-2022|Front Physiol 2022]])
 
-## Key Concepts
+## Summary of Guidelines and Expert Consensus
 
-### QRS duration — the guideline metric and its limits
-- QRS duration is the only electrical criterion embedded in CRT guidelines, but it is a **time-domain summary that ignores the direction and morphology of activation**. QRS area combines both duration and morphology and detects delayed LV lateral wall activation better than either QRS duration or LBBB morphology. ([[sources/qrs-area-crt-jcm-2021]], rating: medium) ([[sources/vcg-fronphysiol-2022]], rating: medium)
-- **Measurement reproducibility is poor:** inter- and intra-observer variability for paced QRS duration is around **20 ms**, and the method used to measure it changes its association with CRT response. The variability of QRS area is **less than half** that of QRS duration. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
-- **Paced QRS duration does not discriminate pacing sites:** across five anatomical LV lead positions and between proximal and distal electrode pairs, ΔQRS duration was unchanged (**p = 0.23** and **p = 0.77**), while ΔQRS area and %ΔLVdP/dtmax both changed significantly. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
-- **QRS narrowing is evidence of resynchronisation, not of conduction-system capture.** Selective LBBP — the capture state with the strongest evidence of direct LBB engagement — produces a **longer** paced QRS than nonselective LBBP or LV septal pacing, because septal myocardial capture in the nonselective state partially fuses with and neutralises delayed RV activation. ([[sources/lbbp-vs-lvsp-criteria-jaccep-2021]], rating: medium)
-- **The number depends on who measured it as much as on what is measured.** In 48 LBBAP ECGs read twice by each of three experienced readers, paced QRS duration was the least reproducible of three criteria when measured manually with digital calipers — intra-observer ICC **0.27** [95% CI 0.09–0.43], inter-observer **0.29** [0.14–0.41] — and gained most from a semi-automated tool averaging ≥3 beats and auto-detecting spike, R peaks and QRS offset (**0.76** [0.54–0.93] and **0.73** [0.53–0.88]). ([[sources/AI-LBB-HRS-2026]], rating: low — single-centre research letter, precision only, no accuracy reference standard)
+No major guideline establishes QRS area, body-surface activation-time metrics, or semi-automated ECG measurement tools as formal CRT selection or optimization criteria. The table below summarizes the current evidentiary and regulatory status across metric families reported in the ingested literature.
 
-### QRS area — vectorcardiographic substrate measurement
-- **How it is obtained:** the 12-lead ECG is converted to orthogonal X-, Y-, Z-leads with the **Kors transformation matrix**, and QRS area is calculated as **√(Xarea² + Yarea² + Zarea²)**. It is a single number summarising the three-dimensional QRS loop, and it does not necessarily track QRS duration — a wide QRS can have a small area and vice versa. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
-- **Baseline QRS area predicts response and outcome** better than QRS duration or conventional LBBB morphology; it is strongly associated with mortality and major adverse cardiac events. ([[sources/qrs-area-crt-jcm-2021]], rating: medium) ([[sources/vcg-fronphysiol-2022]], rating: medium)
-- **ΔQRS area after CRT predicts outcome:** larger reductions are associated with echocardiographic response, survival and fewer ventricular arrhythmias, both in registries and in a 1,299-patient cohort. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
-- **ΔQRS area tracks acute haemodynamics within the patient:** across 188 pacing measurements, Spearman Rs = **0.47**; in patients with at least three pacing sites (n=21), median within-patient **R = 0.76 (IQR 0.35–0.89)**. In **36/43 patients (84%)**, the site with the largest QRS-area reduction was within **5% of that patient's maximal %ΔLVdP/dtmax**. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
-- **Site and electrode selection:** **lateral (−48 µVs)** and **anterolateral (−43 µVs)** LV pacing reduced QRS area most, versus anterior (−13 µVs) and posterior (**+9 µVs**, i.e. worsening); the **proximal** electrode pair reduced it more than the distal pair (**−39 vs −17 µVs**). These differences mirrored the haemodynamic results. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
-- **The signal is not transportable as a population constant:** the optimal anatomical site varied between patients — lateral in 48%, anterolateral in 24%, posterolateral in 19%, and occasionally anterior or posterior — which is the argument for individualised, not protocolised, lead placement. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| QRS duration & LBBB morphology | Only electrical criterion embedded in CRT guidelines for patient selection | Time-domain summary ignores activation direction/morphology; poor manual reproducibility (~20 ms variability; ICC 0.27 to 0.29) | Standard guideline entry criterion (no new grade in metric sources) |
+| QRS area (vectorcardiography) | Strongest noninvasive substrate and response predictor in observational cohorts; not embedded in guidelines | Needs Kors transformation software; lower variability (<50% of QRS duration) and tracks within-patient acute hemodynamics | No guideline recommendation (validation against surrogates/registries only) |
+| Body-surface mapping (SDAT, LVAT, dispersion) | Research tool for global and intra-chamber activation-time heterogeneity; not in guidelines | Requires proprietary multi-electrode torso belt; can diverge sharply from QRS duration (e.g., anodal capture) | No guideline recommendation (20-patient LBBAP study only) |
+| Physiology-based LBB capture markers (V6RWPT, V1-V6 interpeak) | Used procedurally to verify conduction-system engagement rather than chronic remodeling alone | Manual caliper agreement is poor (mean ICC 0.49); semi-automated median-beat tools raise ICC to 0.85 to 0.88 | No formal COR/LOE in metric sources (precision only, no invasive standard) |
+| Acute hemodynamics (LV dP/dtmax) & AV/VV timing | Research contractility surrogate and mechanistic timing benchmark | Electrical narrowing and LV dP/dtmax can diverge sharply; fixed AV programming forfeits ~30% of hemodynamic gain | No guideline mandate for routine invasive optimization |
 
-### Body-surface mapping — activation-time heterogeneity
-- **The metrics:** a multi-electrode ECG belt records unipolar ECGs around the torso and derives **SDAT** (standard deviation of activation times across all electrodes — global electrical heterogeneity), **LVAT** (mean activation time on left-sided electrodes), and **LV** and **RV dispersion** (SDAT of left- and right-sided electrodes — intra-chamber heterogeneity). ([[sources/crp-lbbap-jice-2023]], rating: low)
-- **What they add:** SDAT reduction had previously been shown to predict 6-month reverse remodelling better than QRS-duration reduction, baseline QRS morphology or echocardiographic radial strain — so the metrics are proposed as a more mechanistically direct measure of resynchronisation. ([[sources/crp-lbbap-jice-2023]], rating: low)
-- **The QRS-duration divergence is the headline:** optimised LBBAP reduced **SDAT by 47%** and **LV dispersion by 61%**, while reducing **QRS duration by only 16%** (157 → 133 ms). A metric can therefore register substantial electrical improvement that the surface QRS barely reflects. ([[sources/crp-lbbap-jice-2023]], rating: low)
-- **Metrics disagree about anodal capture:** adding anodal (ring) capture to nonselective LBBP **shortened QRS duration slightly** but significantly **worsened LVAT (51.9 vs 47.5 ms, p = 0.01)** and **LV dispersion (10.5 vs 8.7 ms, p = 0.01)**. If QRS duration were the target, anodal capture would look beneficial; by activation-time metrics it is not. ([[sources/crp-lbbap-jice-2023]], rating: low)
-- **LOT-CRT adds regional benefit:** adding coronary-venous LV pacing to LBBAP shortened **LVAT (22.7 vs 43.9 ms, p = 0.003)** significantly, with non-significant improvements in other metrics. ([[sources/crp-lbbap-jice-2023]], rating: low)
+(Sources: [[sources/qrs-area-crt-jcm-2021|JCM 2021]]; [[sources/vcg-fronphysiol-2022|Front Physiol 2022]]; [[sources/crp-lbbap-jice-2023|JICE 2023]]; [[sources/AI-LBB-HRS-2026|Garnier 2026]]; [[sources/lot-europace-2026|CSPOT Timing 2026]])
 
-### Acute haemodynamics — LV dP/dtmax and its relationship to QRS
-- **LV dP/dtmax** is the invasive contractility surrogate most often used to compare pacing configurations acutely. Unlike QRS duration it measures mechanical rather than electrical resynchronisation, and the two can diverge. ([[sources/lot-crt-circep-2024]], rating: high)
-- **The divergence is largest for LOT-CRT:** LOT-CRT produced the greatest QRS shortening (29.5 ms) but LV dP/dtmax improvement similar to BVP (25.8% vs 26.4%), both above LBBAP alone (19.3%). Acute electrical superiority therefore did not translate into acute contractile superiority in this cohort. ([[sources/lot-crt-circep-2024]], rating: high)
-- **Anodal capture is a second example:** bipolar LBBAP with anodal capture reduced LV dP/dtmax benefit (18.6% vs 23.7% with unipolar pacing; P < .001) despite a similar paced QRS. ([[sources/lot-crt-circep-2024]], rating: high)
-- **Acute metrics do not predict chronic remodelling equally well:** in the CSPOT cohort, acute ΔLV dP/dtmax did not correlate with 6-month LVEF change (r = 0.01), whereas acute QRS shortening showed a directional relationship (r = 0.65). ([[sources/lot-crt-hrs-2025]], rating: medium)
+## Detailed Discussion
 
-### AV and VV timing — a fourth determinant of resynchronisation
-- **AV delay is as important as pacing site:** a 60 ms deviation from the optimal paced AV delay reduced the LV dP/dtmax benefit of LBBAP, LOT-CRT and BVP by approximately 30%. ([[sources/lot-europace-2026]], rating: high)
-- **Optimal AV delay depends on the metric:** by LV dP/dtmax, LBBAP preferred a shorter delay (152 ms) than LOT-CRT (171 ms) or BVP (167 ms); by QRS duration the three were similar (164, 160 and 165 ms). ([[sources/lot-europace-2026]], rating: high)
-- **A patient-specific rule beats fixed programming:** for LOT-CRT, PAV ≈ 0.56 × (Ap–LBBs) + 7.7 ms; for LBBAP, 0.54 × (Ap–LBBs) + 3.8 ms; for BVP, 0.48 × (Ap–RVs) + 28.0 ms. Regression-based delays reduced the mean error by about 10 ms compared with the best fixed delay. ([[sources/lot-europace-2026]], rating: high)
-- **VV = 0 is the best default for LOT-CRT and BVP** in a predominantly IVCD cohort; pacing LBBAP first by 30 ms reduced LV dP/dtmax. The optimum is mechanism-dependent and may differ in pure conduction-system versus intramyocardial delay. ([[sources/lot-europace-2026]], rating: high)
+### Comparison of Noninvasive Metric Families
 
-### What the three families imply together
-- **No single metric is the target.** QRS duration is the guideline entry criterion, QRS area is the best-validated substrate measure, and SDAT/regional activation times are the most mechanistically direct — and they can rank pacing configurations differently, as the anodal-capture and LBB-capture examples show. ([[sources/qrs-area-crt-jcm-2021]], rating: medium) ([[sources/crp-lbbap-jice-2023]], rating: low) ([[sources/lbbp-vs-lvsp-criteria-jaccep-2021]], rating: medium)
-- **The metrics converge on the same physiological target** — delayed LV lateral wall activation — whether measured as a vector (QRS area) or as a surface activation-time dispersion (SDAT). ([[sources/qrs-area-crt-jcm-2021]], rating: medium) ([[sources/crp-lbbap-jice-2023]], rating: low)
-- **Practical availability is the limiting step:** QRS area currently needs custom VCG transformation software and SDAT needs a proprietary research belt, whereas QRS duration is on every ECG. Neither advanced metric is embedded in guidelines. ([[sources/qrs-area-crt-jcm-2021]], rating: medium) ([[sources/crp-lbbap-jice-2023]], rating: low)
+| Metric | How Measured | Key Diagnostic / Predictive Performance | Main Limitation | Sources |
+| --- | --- | --- | --- | --- |
+| Paced QRS duration | Surface 12-lead ECG (manual calipers or semi-automated) | • Guideline entry metric<br>• Manual variability ~20 ms; semi-automated tool raises intra/inter ICC **0.27 to 0.76** and **0.29 to 0.73**<br>• In CSPOT echo, acute QRS shortening tracked 6-mo LVEF (**r=0.65**)<br>• I-CLAS cohorts consistently show narrower QRS with LBBAP/CSP (~129 vs 143 to 144 ms BiVP) | • Ignores direction/morphology<br>• Fails to discriminate 5 LV lead sites (p=0.23) or electrode pairs (p=0.77)<br>• **Longer** in selective LBBP than nonselective LBBP or LVSP | [[sources/qrs-area-crt-jcm-2021\|JCM 2021]]; [[sources/lbbp-vs-lvsp-criteria-jaccep-2021\|Wu 2021]]; [[sources/AI-LBB-HRS-2026\|Garnier 2026]]; [[sources/iclas-lbbap-crt-hrs-2025\|I-CLAS 2025]]; [[sources/iclas-hfmref-hrs-2025\|I-CLAS HFmrEF 2025]] |
+| QRS area | Kors transform to X, Y, Z orthogonal leads: √(Xarea² + Yarea² + Zarea²) | • Detects delayed LV lateral wall activation better than QRS duration or LBBB<br>• Variability <50% of QRS duration<br>• Baseline & ΔQRS area predict echo response, survival, MACE, and fewer VAs (incl. n=1,299 cohort)<br>• Tracks acute LV dP/dtmax (188 sites, Rs=0.47; median within-patient **R=0.76**, IQR 0.35 to 0.89)<br>• In **36/43 (84%)**, best QRS-area site within 5% of max %ΔLVdP/dtmax | • Requires custom VCG software (not commercially automated)<br>• Single primary research group (Maastricht/CARIM)<br>• Wide within-patient IQR (0.35 to 0.89) | [[sources/qrs-area-crt-jcm-2021\|JCM 2021]]; [[sources/vcg-fronphysiol-2022\|Front Physiol 2022]] |
+| SDAT, LVAT & LV/RV dispersion | Multi-electrode torso ECG belt (unipolar activation times) | • SDAT reduction predicts 6-mo reverse remodeling better than QRS duration/morphology/radial strain<br>• Optimized LBBAP cut **SDAT 47%** and **LV dispersion 61%** vs only **16%** QRS reduction (157 to 133 ms)<br>• Adding CS pacing (LOT-CRT) shortened LVAT (**22.7 vs 43.9 ms**, P=0.003) | • Small (n=20), Medtronic-funded study<br>• Internal p-value discrepancy between abstract and results<br>• Proprietary belt unavailable routinely | [[sources/crp-lbbap-jice-2023\|JICE 2023]] |
+| V6RWPT / Stim-LVAT & V1-V6 interpeak | Unipolar 12-lead ECG, spike to R peak (manual vs NeuroKit2 median beat ≥3 beats) | • Direct invasive validation (n=30): Stim-LVAT fell from LVSP to LBB capture (non-LBBB **90.8 to 70.7 ms**, LBBB **97.4 to 81.7 ms**, both P<0.001)<br>• Abrupt Stim-LVAT drop **≥10 ms** and selective LBBP criteria: **100% specific** for direct LBB capture<br>• Semi-automated tool lifted mean ICC across V6RWPT, V1-V6 interpeak, and QRSd from **0.49 to 0.88** (intra) and **0.49 to 0.85** (inter) | • In **53.3%**, LBBP Stim-LVAT exceeded native PLBB-LVAT by ≥5 ms (cannot rule out capture)<br>• AI-LBB letter (n=48) proves precision, not diagnostic accuracy | [[sources/lbbp-vs-lvsp-criteria-jaccep-2021\|Wu 2021]]; [[sources/AI-LBB-HRS-2026\|Garnier 2026]] |
 
-## Contradictions / Open Questions
+### Individualized Lead Placement (QRS Area)
 
-- **Every advanced metric is validated against a surrogate, not an outcome.** QRS area is validated against acute %ΔLVdP/dtmax (itself of uncertain relationship to long-term outcome) and against registry outcomes; SDAT is validated against echocardiographic reverse remodelling in a **20-patient** study. **No trial has randomised patients to a metric-guided strategy and shown improved hard outcomes** — so the apparent superiority of QRS area over QRS duration is a prediction advantage, not a demonstrated clinical one. ([[sources/qrs-area-crt-jcm-2021]], rating: medium) ([[sources/crp-lbbap-jice-2023]], rating: low) ([[sources/vcg-fronphysiol-2022]], rating: medium)
-- **QRS area and QRS duration disagree, and the guidelines follow the weaker metric.** QRS area outperforms duration for identifying the CRT substrate in multiple cohorts, yet current indications remain built on duration thresholds and LBBB morphology. This is a genuine evidence-practice gap, but the absence of a randomised metric-guided trial means it cannot yet be closed. ([[sources/qrs-area-crt-jcm-2021]], rating: medium) ([[sources/vcg-fronphysiol-2022]], rating: medium)
-- **The within-patient relationship between QRS area and haemodynamics is highly variable.** Median R = 0.76 is often quoted as "strong", but the interquartile range runs from **0.35 to 0.89** — in a substantial minority, the best electrical site is not the best haemodynamic site, and the metric would misguide lead placement. The study does not characterise which patients fall into that group. ([[sources/qrs-area-crt-jcm-2021]], rating: medium)
-- **QRS duration and activation-time heterogeneity can move in opposite directions.** Optimised LBBAP cut SDAT by 47% but QRS duration by only 16%, and anodal capture narrowed the QRS while worsening LVAT and LV dispersion. **Which metric should define "success" is unresolved**, and the two could justify opposite programming choices. ([[sources/crp-lbbap-jice-2023]], rating: low) ([[sources/lbbp-vs-lvsp-criteria-jaccep-2021]], rating: medium)
-- **The strongest QRS-area data come from one research group and one methodology.** The QRS-area literature in this wiki draws on Maastricht/CARIM work using the Kors transform and custom Matlab analysis; the acute haemodynamic study pools two small cohorts (n=52) with different protocols. There is **no multicentre validation with commercial software**, and automatic QRS-area calculation is not commercially available. ([[sources/qrs-area-crt-jcm-2021]], rating: medium) ([[sources/vcg-fronphysiol-2022]], rating: medium)
-- **The ECG-belt evidence is small, industry-linked and internally inconsistent.** The 20-patient LBBAP study is funded by Medtronic, has a Medtronic employee author, is underpowered by the authors' own admission, and reports different p-values for the same LVAT comparison in the abstract and results. Its claim that all capture forms are electrically equivalent may reflect a 40-electrode resolution floor rather than true equivalence. ([[sources/crp-lbbap-jice-2023]], rating: low)
-- **Do these metrics identify the same patients?** QRS area, SDAT and QRS duration have never been compared head-to-head in one cohort with outcomes. A patient with a narrow QRS but large QRS area, or a wide QRS with low SDAT, would be classified differently by different metrics — and no source says which classification is correct. ([[sources/qrs-area-crt-jcm-2021]], rating: medium) ([[sources/crp-lbbap-jice-2023]], rating: low)
-- **Electrical and mechanical resynchronisation can diverge, and the best acute electrical metric may not be the best predictor of chronic response.** LOT-CRT achieved the greatest QRS shortening but did not improve acute LV dP/dtmax more than BVP, and acute ΔLV dP/dtmax did not correlate with 6-month LVEF change (r = 0.01), whereas acute QRS shortening did (r = 0.65). Which acute metric should guide intraprocedural decisions is unresolved. ([[sources/lot-crt-circep-2024]], rating: high) ([[sources/lot-crt-hrs-2025]], rating: medium)
-- **AV timing is a metric in its own right.** A 60 ms error in paced AV delay costs about 30% of the haemodynamic benefit, and the optimal delay differs by pacing modality and by the metric used to define it. Any comparison of pacing strategies that does not optimise AV delay is confounded. ([[sources/lot-europace-2026]], rating: high)
+| Anatomical Site / Electrode Pair | Mean ΔQRS Area (µVs) | Optimal Site Frequency (n=43) | Sources |
+| --- | --- | --- | --- |
+| Lateral LV | **-48 µVs** | **48%** | [[sources/qrs-area-crt-jcm-2021\|JCM 2021]] |
+| Anterolateral LV | **-43 µVs** | **24%** | [[sources/qrs-area-crt-jcm-2021\|JCM 2021]] |
+| Posterolateral / Anterior / Posterior | Anterior -13 µVs; Posterior **+9 µVs** (worsening) | Posterolateral **19%**; occasional anterior/posterior | [[sources/qrs-area-crt-jcm-2021\|JCM 2021]] |
+| Proximal vs distal electrode pair | **-39 vs -17 µVs** (mirrored hemodynamics) | Patient-specific | [[sources/qrs-area-crt-jcm-2021\|JCM 2021]] |
 
-## Connections
-- Part of [[concepts/Cardiac-Resynchronization-Therapy]] — the parent overview
-- Related to [[concepts/CRT-Indications]] — QRS area as a candidate selection measure beyond QRS duration
-- Related to [[entities/Vectorcardiography]] — the Kors transform and QRS-area derivation
-- Related to [[concepts/Left-Bundle-Branch-Area-Pacing]] — SDAT and regional activation times used to compare capture forms and LOT-CRT
-- Related to [[concepts/Conduction-System-Pacing]] — electrical resynchronisation as the rationale for physiological pacing
-- Related to [[concepts/LBBB-Criteria]] — true versus pseudo-LBBB, and the limits of morphology for identifying the CRT substrate
-- Related to [[entities/CRT-Devices]] — LV lead placement and device configuration
+### Acute Hemodynamics (LV dP/dtmax) and Divergence from Electrical Metrics
 
-## Sources
+| Comparison / Phenomenon | Electrical Change (QRS / Activation Time) | Hemodynamic Change (LV dP/dtmax) | Implication | Sources |
+| --- | --- | --- | --- | --- |
+| LOT-CRT vs BiVP vs LBBAP (CSPOT, n=48) | LOT-CRT **-29.5 ms** > BiVP -18.5 ms > unipolar -11.9 ms / bipolar -11.7 ms | BiVP **+26.4%** vs LOT-CRT **+25.8%** (P=0.45); both > unipolar +19.3% / bipolar +16.4% | Acute electrical superiority did not yield acute contractile superiority | [[sources/lot-crt-circep-2024\|CSPOT 2024]] |
+| Anodal (ring) capture in bipolar LBBAP | Slightly **narrower** QRS duration (ECG belt) / similar paced QRS (CSPOT) | • Worsened LVAT (**51.9 vs 47.5 ms**, P=0.01) and LV dispersion (**10.5 vs 8.7 ms**, P=0.01)<br>• Reduced LV dP/dtmax (**+18.6% vs +23.7%** unipolar, P<0.001) | Optimizing QRS width alone can favor a hemodynamically inferior polarity | [[sources/crp-lbbap-jice-2023\|JICE 2023]]; [[sources/lot-crt-circep-2024\|CSPOT 2024]] |
+| Acute surrogate vs 6-mo LVEF change (CSPOT echo) | Acute QRS shortening correlated with 6-mo LVEF change (**r=0.65**) | Acute ΔLV dP/dtmax did **not** correlate with 6-mo LVEF change (**r=0.01**) | Best acute intraprocedural target remains uncertain | [[sources/lot-crt-hrs-2025\|CSPOT Echo 2025]] |
+
+### AV and VV Timing Optimization
+
+| Modality | Optimal PAV (LV dP/dtmax) | Optimal PAV (QRS Duration) | Patient-Specific Regression Formula | VV Default (Predominantly IVCD) | Sources |
+| --- | --- | --- | --- | --- | --- |
+| LBBAP | **152 ms** | 164 ms | PAV ≈ 0.54 × (Ap-LBBs) + 3.8 ms | N/A | [[sources/lot-europace-2026\|CSPOT Timing 2026]] |
+| LOT-CRT | **171 ms** | 160 ms | PAV ≈ 0.56 × (Ap-LBBs) + 7.7 ms | **VV = 0** (LBBAP -30 ms reduced dP/dtmax) | [[sources/lot-europace-2026\|CSPOT Timing 2026]] |
+| BiVP | **167 ms** | 165 ms | PAV ≈ 0.48 × (Ap-RVs) + 28.0 ms | **VV = 0** | [[sources/lot-europace-2026\|CSPOT Timing 2026]] |
+
+- **Magnitude of AV sensitivity:** A 60 ms deviation from optimal paced AV delay cut LV dP/dtmax benefit by roughly **30%** across LBBAP, LOT-CRT, and BiVP; regression-based formulas cut mean error by ~10 ms versus the best fixed delay. ([[sources/lot-europace-2026|CSPOT Timing 2026]])
+
+## Other Subtopics & Evidences
+
+### Direct Electrophysiological Validation Reference Standard
+
+In the 30-patient invasive validation study (21 non-LBBB, 9 Strauss LBBB), retrograde His potentials matched intrinsic His-to-PLBB intervals (**21.8 ± 5.9 vs 21.8 ± 6.9 ms**), establishing direct LBB capture independent of surface ECG surrogates. Paced RBBB (R′ in V1) appeared in **100%** of LBB capture but also **23.4%** (non-LBBB) and **44.4%** (LBBB) of LVSP, proving morphology is necessary but insufficient; meanwhile, selective LBBP lengthened surface QRS relative to nonselective LBBP or LVSP because septal myocardial capture partially neutralizes delayed RV activation. ([[sources/lbbp-vs-lvsp-criteria-jaccep-2021|Wu 2021]])
+
+### Integration of the Three Metric Families
+
+Together, QRS duration (guideline gatekeeper), QRS area (best-validated substrate predictor), and SDAT/regional activation times (mechanistic dispersion readout) converge on the same physiological target: delayed LV lateral wall activation. Practical availability remains the barrier because only QRS duration is universally displayed on standard ECG reports. ([[sources/qrs-area-crt-jcm-2021|JCM 2021]]; [[sources/crp-lbbap-jice-2023|JICE 2023]])
+
+## Knowledge Gaps
+
+- **No metric-guided outcome RCT:** QRS area is validated against acute %ΔLVdP/dtmax and registries, and SDAT against 6-month remodeling in only 20 patients; no randomized trial has tested metric-guided CRT selection or programming against hard endpoints. ([[sources/qrs-area-crt-jcm-2021|JCM 2021]]; [[sources/crp-lbbap-jice-2023|JICE 2023]])
+- **Evidence-practice gap:** Guidelines rely on QRS duration despite weaker reproducibility and substrate prediction than QRS area. ([[sources/qrs-area-crt-jcm-2021|JCM 2021]]; [[sources/vcg-fronphysiol-2022|Front Physiol 2022]])
+- **Within-patient dispersion & cross-metric disagreement:** The IQR for QRS area vs LV dP/dtmax runs from **0.35 to 0.89**; QRS duration, QRS area, and SDAT have never been compared head-to-head with outcomes in one cohort; and anodal capture narrows QRS while worsening LVAT, LV dispersion, and LV dP/dtmax. ([[sources/qrs-area-crt-jcm-2021|JCM 2021]]; [[sources/crp-lbbap-jice-2023|JICE 2023]]; [[sources/lot-crt-circep-2024|CSPOT 2024]])
+- **Single-group VCG & proprietary ECG-belt limits:** Maastricht/CARIM generated the Kors-transform QRS-area datasets (n=52 pooled acute cohorts) without commercial automation; the 20-patient ECG-belt study is Medtronic-funded, underpowered, has inconsistent LVAT p-values, and may hit a 40-electrode resolution floor. ([[sources/qrs-area-crt-jcm-2021|JCM 2021]]; [[sources/crp-lbbap-jice-2023|JICE 2023]])
+- **Electrical vs mechanical decoupling:** Acute ΔLV dP/dtmax did not predict 6-month LVEF gain (r=0.01) while QRS shortening did (r=0.65), and unoptimized AV delay confounds pacing-modality comparisons. ([[sources/lot-crt-hrs-2025|CSPOT Echo 2025]]; [[sources/lot-europace-2026|CSPOT Timing 2026]])
+- **Semi-automated tool scope:** Garnier 2026 is a 484-word single-center research letter (LabSystem PRO, 14.7 s unipolar recordings, developer readers, no capture-classification endpoint or public code availability). ([[sources/AI-LBB-HRS-2026|Garnier 2026]])
+
+## Related Topics & Sources
+
+### Related Topics
+- Part of [[concepts/Cardiac-Resynchronization-Therapy]] (parent CRT hub including selection criteria)
+- Related to [[entities/Vectorcardiography]] · [[concepts/LBBB-Criteria]] · [[concepts/Left-Bundle-Branch-Area-Pacing]]
+- Related to [[concepts/Conduction-System-Pacing]] · [[concepts/LOT-CRT]] · [[entities/CRT-Devices]]
+
+### Sources
 - [[sources/qrs-area-crt-jcm-2021]]
 - [[sources/crp-lbbap-jice-2023]]
 - [[sources/vcg-fronphysiol-2022]]

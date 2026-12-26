@@ -46,7 +46,7 @@ Atherosclerotic cardiovascular disease (ASCVD) risk assessment estimates absolut
 | **PCE** (2013; legacy US) | **9 inputs:** age, sex, race (W/B), TC, HDL-C, SBP, BP tx, DM, smoking. | 40-79 y; includes DM (superseded by PREVENT) | Hard ASCVD; 10-y (Cox) | US n = 24,626; overestimates 40-50% vs PREVENT ([[sources/lipid-aha-2026\|ACC/AHA 2026]]) |
 | **QRISK3** (2017; NICE NG238) | **22 inputs:** ethnicity, Townsend, T1/T2 DM, CKD, AF, RA, SLE, SMI, ED, steroids, SBP SD, BMI. | 25-84 y; T1D & T2D; no prior CVD/statin | Broad CVD (CHD, stroke, TIA); 10-y | England n = 7.89M (0.7% Chinese); **no HK validation** ([[sources/Risk-Assessment-IMACE-2026\|IMACE 2026]]) |
 
-Specialized models: **SCORE2-OP** (70-89 y, Norway n = 28,503; no HK validation; [[sources/lipid-esc-2025|ESC/EAS 2025]]); **ESC 2026 CKD Add-On** (SCORE2/OP, Class I B, non-ESKD) and **SMART2** (recurrent ASCVD, Class I B; do not sum separate ASCVD/HF scores; [[sources/CVD-CKD-ESC-2026|ESC 2026 CKD]]); and **WHO CVD Charts** (2019, n = 376,177; discrimination similar to SCORE2-AP).
+Specialized models: **SCORE2-OP** (70-89 y, Norway n = 28,503; no HK validation; [[sources/lipid-esc-2025|ESC/EAS 2025]]); **ESC 2026 CKD Add-On** (SCORE2/OP, Class I B, non-ESKD) and **SMART2** (recurrent ASCVD, Class I B; do not sum separate ASCVD/HF scores; [[sources/CVD-CKD-ESC-2026|ESC 2026 CKD]]); and **WHO CVD Charts** (2019, n = 376,177; discrimination similar to SCORE2-AP). In China-PAR external validation (n=29,337 over mean 13.64 years; [[sources/Validating-World-Health-LancetReg-2021|Li et al. 2021]], rating: medium; older 1992 to 2001 baseline cohorts, China-PAR used as concordance reference), 2019 WHO East Asia charts discriminated well (C-index 0.752 to 0.762) but overestimated 10-year CVD events by 59% to 72% (lab) and 58% to 85% (non-lab); at a 10% threshold, lab charts captured 92% of China-PAR high-risk adults (98% in diabetes), whereas non-lab charts missed 17% of high-risk men and 31% of high-risk women with diabetes.
 
 ### PREVENT vs PCE Crosswalk and Harmonized Triggers
 
@@ -130,7 +130,7 @@ At 20% MACE RRR (typical SGLT2i/GLP-1, e.g., SOUL), baseline PREVENT-CVD drives 
 
 - **Scope:** Nov 2026 (57 pp, HKSAR-funded, 7 HK institutions); screened 3,618 records, appraised 30 CPGs (AGREE II), synthesized 16 CPGs plus Asian validation and Lp(a)/ApoB reviews ([[sources/Risk-Assessment-IMACE-2026|IMACE 2026]]).
 - **Grading:** Uses **SIGN 50 (2025)** without CoE badges beside R1-R4 (vs **GRADE** in [[sources/IMACE-CPG002-2026|IMACE CPG-002]]). Editorial note: p. 19 prints ">=75 nmol/L (>=50 mg/dL)" vs its 2.5x factor (125 nmol/L).
-- **Excluded HK model:** **1°P-CARDIAC** (Zhou 2025; n = 1.08M) lacked CPG endorsement, free access, and low input burden (8/103 predictors).
+- **Excluded HK model:** **1°P-CARDIAC** ([[sources/Primary-Cardiovascular-Disease-PLoSOne-2025|Zhou et al. 2025]], rating: medium; retrospective care-seeking HA EHR cohort without shared code/data; n=179,953 derivation, n=1,083,924 external validation) used a hybrid XGBoost Cox model (103 variables) achieving external validation C-statistic 0.82 (vs 0.71 to 0.72 basic 8-variable model and 0.68 to 0.72 for PREDICT/PCE/China-PAR/Framingham Asian), yet IMACE 2026 declined endorsement due to lack of CPG backing, proprietary/access limits, and input burden.
 
 ### Emerging Genetic and Hematologic Modifiers
 
@@ -195,3 +195,5 @@ In China Hypertension Survey (n = 33,685), 65.7% were Stages 2-4; China Kadoorie
 - [[sources/ch-aha-2026|AHA 2026 Clonal Hematopoiesis Scientific Statement]] (very high)
 - [[sources/consumer-genetictest-aha-2025|AHA 2025 Direct-to-Consumer Genetic Testing Statement]] (high)
 - [[sources/lpa-aha-2021|AHA 2021 Lp(a) Scientific Statement]] (high)
+- [[sources/Primary-Cardiovascular-Disease-PLoSOne-2025|Zhou et al., 1°P-CARDIAC Hong Kong EHR Model (PLOS One 2025)]] (medium, supplementary)
+- [[sources/Validating-World-Health-LancetReg-2021|Li et al., WHO CVD Risk Charts Validation in China (Lancet Reg Health West Pac 2021)]] (medium, supplementary)

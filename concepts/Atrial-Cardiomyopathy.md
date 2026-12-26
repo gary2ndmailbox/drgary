@@ -103,6 +103,7 @@ Because no dedicated AtCM RCT has tested whether early diagnosis alters hard out
 - **Right heart and comorbidity modifiers:** Right heart dysfunction may exacerbate LA myopathy through enhanced left-to-right atrial interaction and heightened pericardial constraint, contributing to "disproportionate LA myopathy" in [[entities/HFpEF|HFpEF]]. Tricuspid regurgitation producing RV volume overload can also drive HFpEF and atrial myopathy. Multiple comorbidities (hypertension, diabetes, obesity, CAD, moderate-to-severe MR, CKD, and age >65 years) cumulatively depress both LA and RA strain in paroxysmal AF, particularly when ≥3 are present ([[sources/atrial-cmp-esc-2025]], rating: high).
 - **Minimal versus maximal LA volume:** Standard echocardiography reports maximal LAVi at ventricular end-systole, yet minimal LA volume (measured at the end of active atrial contraction) may carry stronger prognostic value in HF patients ([[sources/atrial-cmp-esc-2025]], rating: high).
 - **CMR-LGE standardization caveats:** Limited spatial resolution relative to the thin atrial wall and heterogeneous acquisition and post-processing protocols prevent direct cross-center comparison of reported LA LGE percentages, restricting clinical adoption outside specialized centers ([[sources/atrial-cmp-esc-2025]], rating: high; [[sources/atrial-standstill-hrs-2026]], rating: medium).
+- **LA/LAA spontaneous echocardiographic contrast (SEC) prognosis:** Across 31 observational studies (n=21,176; mean follow-up 44.8 months; 77% AF-only; [[sources/Prognostic-Implications-Left-EurHeart-2026|Sim et al. 2026]], rating: medium; 15/31 retrospective, operator-dependent grading up to 26% variability, no IPD), TEE-detected LA/LAA SEC associated with higher all-cause mortality (RR 1.61, 95% CI 1.28 to 2.03), ischemic stroke (RR 2.16, 95% CI 1.57 to 2.97), and TIA (RR 3.02, 95% CI 1.45 to 6.30), driven by dense grades 3+/4+ (stroke RR 3.00 vs grades 1+/2+ and 3.93 vs no SEC) rather than mild grades 1+/2+. However, pooled adjusted hazard-ratio subsets were nonsignificant for ACM (HR 1.18, 95% CI 0.92 to 1.53) and stroke (HR 1.96, 95% CI 0.99 to 3.86), and qualitative antithrombotic comparisons were too heterogeneous to define SEC-specific therapy.
 
 ## Knowledge Gaps
 
@@ -152,3 +153,4 @@ Because no dedicated AtCM RCT has tested whether early diagnosis alters hard out
 - [[sources/AF-AHA-2023]]
 - [[sources/HCM-AHA-2024]]
 - [[sources/2026-AHA-ACC-Circ-2026]]
+- [[sources/Prognostic-Implications-Left-EurHeart-2026]] (rating: medium, supplementary)

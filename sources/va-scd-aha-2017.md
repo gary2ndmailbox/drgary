@@ -268,7 +268,7 @@ Ventricular tachycardia · Ventricular fibrillation · Sudden cardiac death · I
 - [[entities/Long-QT-Syndrome]] — beta-blockers; mexiletine; LCSD
 - [[entities/CPVT]] — flecainide + beta-blockers; LCSD
 - [[entities/Short-QT-Syndrome]] — ICD for SCA; quinidine
-- [[entities/S-ICD]] — subcutaneous ICD role and limitations
+- [[entities/S-ICD-and-EV-ICD]] — subcutaneous ICD role and limitations
 - [[entities/LMNA]] — specific ICD criteria: ≥2 of 4 risk factors (NSVT, LVEF <45%, nonmissense mutation, male sex)
 - [[entities/Amiodarone]] — pharmacological profile; toxicity spectrum; OPTIC trial findings
 

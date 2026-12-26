@@ -64,6 +64,7 @@ Both [[sources/2021-ACC-AHA-Circ-2022|2021 ACC/AHA/SCAI]] (COR 1/A) and [[source
 
 - **AGENT IDE:** In [[sources/Paclitaxel-Coated-Balloon-JAMA-2024|AGENT IDE]] (n=600; 2:1; 43.0% multilayer; 73.8% imaging), a paclitaxel-coated balloon lowered 1-year TLF versus plain balloon (17.9% vs 28.6%; HR 0.59, 95% CI 0.42–0.84; P=0.003), driven by TLR (13.0% vs 24.7%), TVMI (5.8% vs 11.1%), and stent thrombosis (0% vs 3.2%). Benefit peaked in multilayer ISR (23.8% vs 40.0%; HR 0.55; P=0.009), though no DES comparator arm was included.
 - **REC-CAGEFREE I:** In [[sources/Drug-Coated-Balloon-Lancet-2024|REC-CAGEFREE I]] (n=2,272 de novo non-complex lesions; 9.4% rescue DES), paclitaxel DCB failed noninferiority versus thin-strut sirolimus DES for 24-month DoCE (6.4% vs 3.4%; risk diff +3.04 pp; P noninferiority=0.65; HR 1.93, 95% CI 1.30–2.86; P=0.0008). Vessel size modified effect (P interaction=0.020): ≥3.0 mm favored DES (7.5% vs 2.5%; HR 3.04), whereas <3.0 mm rates were closer (5.1% vs 4.4%; HR 1.17).
+- **De novo DCB versus DES meta-analysis:** Across 9 RCTs (n=7,405; weighted follow-up 24.9 months; [[sources/Drug-Coated-Balloon-AmJ-2026|Gabr et al. 2026]], rating: medium; moderate heterogeneity I2=48%, unstandardized DAPT durations, low intracoronary imaging use), DCB with optional bailout stenting showed no statistically significant difference in DOCE versus second-generation DES (7.3% [266/3,660] vs 6.1% [220/3,635]; RR 1.12, 95% CI 0.84 to 1.50; P=0.44) or in mortality, MI, vessel thrombosis, or TLR/TVR, while reducing major bleeding (BARC 3 or 5: RR 0.65, 95% CI 0.43 to 0.98; P=0.04; likely confounded by shorter DAPT). Second-generation DES remains standard of care, with DCB considered an alternative in selected high-bleeding-risk or diffuse small-vessel lesions.
 
 ## Other Subtopics & Evidences
 
@@ -104,3 +105,4 @@ Both [[sources/2021-ACC-AHA-Circ-2022|2021 ACC/AHA/SCAI]] (COR 1/A) and [[source
 - [[sources/2022-Joint-ESC-EHJ-2023]] (2022 Joint ESC/EACTS Left Main Review, rating: very high)
 - [[sources/ivus-chip-nejm-2026]] (IVUS-CHIP, rating: high)
 - [[sources/ivus-optimal-nejm-2026]] (IVUS-OPTIMAL, rating: high)
+- [[sources/Drug-Coated-Balloon-AmJ-2026]] (Gabr et al. 2026 DCB vs DES meta-analysis, rating: medium, supplementary)

@@ -114,7 +114,7 @@ Right bundle branch pacing; His bundle pacing; Conduction system pacing; Capture
 - **Rating rationale:** rated **high**. This is the **first systematic description of RBBP**, with a large screened cohort, a clear electrophysiological mechanism, six tested criteria, and a long follow-up with a direct HBP comparison. It is not very high because it is **single-centre and retrospective**, the diagnostic standard is **an ECG inference without direct capture proof**, the criteria are **derived and tested in the same patients**, the cohort is **selected for HBP and excludes LBBB**, and the outcome comparison is **unadjusted and underpowered**
 
 ## Key Concepts Mentioned
-- [[concepts/Right-Bundle-Branch-Pacing]] — the modality this paper defines
+- [[concepts/Conduction-System-Pacing]] — the modality this paper defines
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - [[concepts/His-Bundle-Pacing]] — the proximal right-sided target and the comparator
 - **Potential-to-QRS interval** — <35 ms suggests RBBP, 35–55 ms HBP
@@ -127,7 +127,7 @@ Right bundle branch pacing; His bundle pacing; Conduction system pacing; Capture
 - **Dual-branch pacing** — combined RBBP and LBBP, proposed for full biventricular conduction-system restoration
 
 ## Key Entities Mentioned
-- [[concepts/Right-Bundle-Branch-Pacing]] — the concept page this source creates
+- [[concepts/Conduction-System-Pacing]] — the concept page this source creates
 - **Jagiellonian University Medical College and University Hospital, Kraków** — the investigating centre
 - **Marek Jastrzębski; Karol Curila; Haran Burri; Pugazhendhi Vijayaraman** — the investigators
 - **Boston Scientific LabSystem PRO** — the EP recording system

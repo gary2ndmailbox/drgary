@@ -91,6 +91,8 @@ Because cardiovascular risk, surveillance cadence, and drug interactions diverge
 
 ([[sources/Hormonal-Rx-AHA-2021]], rating: high)
 
+For BCMA-directed CAR-T therapy (ide-cel, cilta-cel), [[sources/Cardiovascular-Risk-Management-JACCCardioOncol-2026|JACC: CardioOncology 2026 BCMA CAR-T Review]] (rating: medium) stresses separating nonspecific CRS sinus tachycardia/hypotension from discrete CVAEs (11.7%–14.1% in dedicated cohorts; grade ≥3 CRS 25% vs 0.7% in Palfi et al), noting earlier CRS onset with ide-cel (~1–2 d) than cilta-cel (median ~7 d), and favoring clinically triggered rather than fixed-interval serial biomarker or TTE surveillance.
+
 ### ICI Myocarditis, Coronary, Pericardial, and Pulmonary Vascular Complications
 
 - **ICI myocarditis:** Interrupt ICI immediately for any suspicion; permanently discontinue if confirmed (Class I/C; NCCN/ASCO grade ≥2). Diagnosis requires endomyocardial biopsy or cTn rise + CMR diagnostic of myocarditis (or ≥2 minor criteria after excluding ACS). LVEF remains normal in up to half of cases. Non-cardiac markers (CPK, AST, ALT, LDH) rise ~20 days early (CPK 99% sensitive, 23% specific); cTnT >32× ULN carries 9× 100-day MACE risk. Treat with **methylprednisolone 1,000 mg IV daily ×3d** → oral prednisolone 1 mg/kg tapered ~10 mg/wk over 5 weeks. For steroid-refractory or fulminant disease, add early targeted immunosuppression (**abatacept + ruxolitinib** reduced mortality to 3.4% vs 60% historical controls; alternatives: MMF, tacrolimus, plasmapheresis, ATG, IVIG; **avoid infliximab**). Fits within [[concepts/Immune-Mediated-Myocardial-Inflammation]] (CMR T1/T2/LGE, GLS, investigational CCR2 PET). ([[sources/cancer-rx-cv-acc-2025]], rating: very high; [[sources/Immune-Mediated-Myocardial-Circ-2026]], rating: high)
@@ -156,6 +158,7 @@ More than 50% of cancer patients receive radiotherapy (RT), making radiation-ind
 
 ### Sources
 - [[sources/Cardio-Oncology-ESC-2022]]
+- [[sources/Cardiovascular-Risk-Management-JACCCardioOncol-2026]]
 - [[sources/Hormonal-Rx-AHA-2021]]
 - [[sources/Immune-Mediated-Myocardial-Circ-2026]]
 - [[sources/ai-cardiooncology-aha-2025]]

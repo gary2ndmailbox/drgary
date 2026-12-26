@@ -82,6 +82,7 @@ Sources: [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]], [[sources/svt-esc-2019|E
 - **Dyssynchrony-mediated LV dysfunction:** Asymptomatic pre-excitation causing electrical dyssynchrony and LV dysfunction warrants ablation (ESC 2019 Class IIa/C) [[sources/svt-esc-2019|ESC 2019 SVT]].
 - **Cryoablation for septal pathways:** Reduces AV block risk compared with radiofrequency ablation but incurs significantly higher recurrence rates [[sources/svt-esc-2019|ESC 2019 SVT]].
 - **Adenosine safety rule:** Cardioversion must remain immediately available when administering adenosine for orthodromic AVRT because precipitated AF can rapidly conduct across a manifest AP.
+- **Intranasal etripamil pre-excitation exclusion:** [[sources/Self-Administered-Intranasal-Lancet-2023|RAPID]] (rating: medium; phase 3 outpatient RCT, n=184 efficacy events, 64% vs 31% 30-minute conversion; HR 2.62, P<0.0001) explicitly excluded manifest ventricular pre-excitation on ECG, so self-administered etripamil is restricted to concealed-AP/non-pre-excited AV-nodal-dependent PSVT.
 
 ## Knowledge Gaps
 
@@ -104,3 +105,4 @@ Sources: [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]], [[sources/svt-esc-2019|E
 
 - [[sources/svt-aha-2015|2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia]] (very high)
 - [[sources/svt-esc-2019|2019 ESC Guidelines for the Management of Patients with Supraventricular Tachycardia]] (very high)
+- [[sources/Self-Administered-Intranasal-Lancet-2023|RAPID Trial: Self-Administered Intranasal Etripamil in PSVT (Lancet 2023)]] (medium, supplementary)

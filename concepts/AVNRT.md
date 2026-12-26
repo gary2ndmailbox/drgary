@@ -74,6 +74,7 @@ Sources: [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]], [[sources/svt-esc-2019|E
 - **Cryoablation role:** Cryoablation lowers complete AV block risk compared with radiofrequency energy but carries a significantly higher recurrence rate; it is preferred in children because of its favorable safety profile [[sources/svt-esc-2019|ESC 2019 SVT]].
 - **Pill-in-the-pocket Class IC therapy:** Flecainide for infrequent AVNRT episodes has been studied in small cohorts, though evidence remains limited [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]].
 - **Post-ablation transient IST:** Inappropriate sinus tachycardia occurring after slow-pathway ablation is usually transient [[sources/svt-esc-2019|ESC 2019 SVT]].
+- **Outpatient intranasal etripamil (post-guideline):** In [[sources/Self-Administered-Intranasal-Lancet-2023|RAPID]] (rating: medium; single-channel ECG adjudication, unpowered for ED utilization, 10-minute secondary missed at P=0.052), symptom-prompted 70 mg intranasal etripamil (optional repeat at 10 min) achieved 64% (63/99) versus 31% (26/85) conversion of AV-nodal-dependent PSVT within 30 minutes (HR 2.62, 95% CI 1.66 to 4.15; P<0.0001; NNT 3.0).
 
 ## Knowledge Gaps
 
@@ -94,3 +95,4 @@ Sources: [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]], [[sources/svt-esc-2019|E
 
 - [[sources/svt-aha-2015|2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia]] (very high)
 - [[sources/svt-esc-2019|2019 ESC Guidelines for the Management of Patients with Supraventricular Tachycardia]] (very high)
+- [[sources/Self-Administered-Intranasal-Lancet-2023|RAPID Trial: Self-Administered Intranasal Etripamil in PSVT (Lancet 2023)]] (medium, supplementary)

@@ -60,6 +60,7 @@ In **RATE-AF** (elderly AF with HFpEF), digoxin versus bisoprolol produced simil
 
 - **Observational vs RCT discordance:** Prior observational meta-analyses (e.g., Vamos 2015) linked digoxin to higher mortality due to confounding by indication, whereas RCT-only syntheses demonstrate neutral mortality (HR 0.98; [[sources/cardiac-glycosides-hfrEF-fcvm-2026|FCVM 2026 Cardiac Glycosides]]).
 - **Unique positive-inotrope profile:** Digoxin and digitoxin remain the only positive inotropes with RCT evidence for lowering HF hospitalization without increasing all-cause mortality.
+- **Competing-risk hypothesis (non-HF vs HF CV outcomes):** A 13-RCT fixed-effects meta-analysis (n=12,858; mean follow-up 32 months; [[sources/Different-Mortality-Morbidity-ESCHF-2026|Basile et al. 2026]], rating: medium; aggregate data without IPD, ~75% weight from pre-modern DIG) found higher non-HF cardiovascular death (13.6% vs 12.2%; RR 1.11, 95% CI 1.01 to 1.23) and non-WHF CV hospitalizations (22.2% vs 19.6%; RR 1.13, 95% CI 1.06 to 1.21) alongside lower HF mortality (9.5% vs 10.8%; RR 0.88, 95% CI 0.78 to 0.98) and first WHF events (24.2% vs 30.5%; RR 0.79, 95% CI 0.75 to 0.84), with neutral all-cause mortality (RR 0.98, 95% CI 0.93 to 1.04). These findings are hypothesis-generating because non-HF CV death aggregates ischemic, vascular, and arrhythmic causes and formal competing-risk testing requires individual-patient data.
 
 ## Knowledge Gaps
 
@@ -92,3 +93,4 @@ In **RATE-AF** (elderly AF with HFpEF), digoxin versus bisoprolol produced simil
 - [[sources/svt-aha-2015]]
 - [[sources/dronedarone-circ-2009]]
 - [[sources/HCM-AHA-2024]]
+- [[sources/Different-Mortality-Morbidity-ESCHF-2026]] (rating: medium, supplementary)

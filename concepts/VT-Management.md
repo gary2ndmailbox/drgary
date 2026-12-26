@@ -71,7 +71,7 @@ Class IC agents (flecainide, encainide, propafenone) are strictly contraindicate
 ### Device Therapy and Antitachycardia Pacing
 Secondary prevention ICDs carry a Class I indication after survived cardiac arrest or hemodynamically compromising sustained VT without reversible causes when meaningful survival >1 year is expected ([[sources/VA-SCD-ESC-2022|ESC 2022]]; [[sources/va-scd-aha-2017|AHA 2017]]). For primary prevention, LVEF <=35% remains the central ischemic criterion derived from [[sources/icd-hfref-scdheft-nejm-2005|SCD-HeFT]] (ICD HR 0.77). In nonischemic DCM, [[sources/icd-nicm-danish-nejm-2016|DANISH]] (rating: high) showed no all-cause mortality reduction (HR 0.87) despite halving SCD (HR 0.50), with benefit concentrated below age 70.
 
-Programming emphasizes high-rate detection, prolonged detection intervals (30/40 beats or >=6–12 s), and ATP first in VT zones, lowering mortality by 30% versus conventional programming in a meta-analysis ([[sources/icd-programming-hrs-2019|HRS 2019 ICD Programming]], rating: high; [[sources/vt-dcm-hrs-2018|HRS 2018 VT/DCM]], rating: high). Because appropriate shocks carried a five-fold mortality association in SCD-HeFT, painless ATP termination is the primary programmable lever; the [[entities/S-ICD|S-ICD]] cannot deliver ATP and is suboptimal when monomorphic VT pacing termination is anticipated.
+Programming emphasizes high-rate detection, prolonged detection intervals (30/40 beats or >=6–12 s), and ATP first in VT zones, lowering mortality by 30% versus conventional programming in a meta-analysis ([[sources/icd-programming-hrs-2019|HRS 2019 ICD Programming]], rating: high; [[sources/vt-dcm-hrs-2018|HRS 2018 VT/DCM]], rating: high). Because appropriate shocks carried a five-fold mortality association in SCD-HeFT, painless ATP termination is the primary programmable lever; the [[entities/S-ICD-and-EV-ICD|S-ICD]] cannot deliver ATP and is suboptimal when monomorphic VT pacing termination is anticipated.
 
 | ATP Parameter | Typical Prescription | Evidence / Clinical Note |
 |---|---|---|
@@ -165,7 +165,7 @@ In pregnancy, electrical cardioversion is safe using standard energy doses, whil
 - [[concepts/Drug-Induced-Arrhythmia]]
 - [[entities/ICD]]
 - [[concepts/ICD-Programming]]
-- [[entities/S-ICD]]
+- [[entities/S-ICD-and-EV-ICD]]
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]]
 - [[concepts/VA-Risk-Stratification-DCM]]
 - [[entities/DCM]]

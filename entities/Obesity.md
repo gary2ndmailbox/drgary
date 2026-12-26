@@ -114,6 +114,7 @@ The obesity paradox describes the observational finding that among patients with
 | **STEP-HFpEF (RCT)** ([[sources/semaglutide-stephfpef-nejm-2023\|STEP-HFpEF 2023]]) | • Semaglutide 2.4 mg vs placebo (n = 529, 52 wk): weight **-13.3%** vs -2.6%, KCCQ-CSS **+7.8**, 6MWT **+20.3 m**<br>• Serious adverse events **13.3%** vs 26.7%; NT-proBNP fell despite weight loss | • Directly contradicts the obesity paradox for intentional weight loss in HFpEF<br>• Prior observational "weight loss" harm reflected unintentional cardiac cachexia rather than therapy |
 
 - **Proposed mechanisms:** (1) **Lead-time bias** (earlier CVD diagnosis and treatment in obesity); (2) **Selection / collider bias** (conditioning on established CVD distorts risk-factor associations); (3) **Cardiorespiratory fitness confounding** (higher fitness rather than BMI explains survival); (4) **Reverse causation and "lean paradox"** (low BMI/body fat reflects occult illness, low lean mass, sarcopenia, or cardiac cachexia); (5) **Adipose metabolic reserve** (energy substrate during acute stress); and (6) **BMI vs adiposity limitations** (BMI conflates muscle and fat, masking central/visceral adiposity) ([[sources/obesity-cv-aha-2021|AHA 2021]]).
+- **2026 global HF consensus update:** [[sources/Failure-America-Failure-EJHF-2026|HFSA/HFA-ESC/JHFS 2026 Obesity-HF Position Statement]] (rating: high) reinforces that the BMI-based obesity paradox vanishes when waist-to-height ratio (WHtR ≥0.5; ASIAN-HF) replaces BMI, highlights 2026 oral incretins (oral semaglutide 25 mg, orforglipron; awaiting HF-specific trials), and endorses multidisciplinary metabolic HF clinics with weight-inclusive care.
 
 ### AHA/ACC/ADA/ASN 2026 Stage-Based Management and 2025 US Economic Value Statements
 
@@ -181,6 +182,7 @@ Economic value statements use 2025 US prices and inform **population-level polic
 - [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027 Standards of Care, Section 10: Cardiovascular Disease and Risk Management]]
 - [[sources/weight-mx-acc-2025|ACC 2025 Concise Clinical Guidance: Medical Weight Management]]
 - [[sources/obesity-cv-aha-2021|AHA 2021 Scientific Statement: Obesity and Cardiovascular Disease]]
+- [[sources/Failure-America-Failure-EJHF-2026|HFSA/HFA-ESC/JHFS 2026 Position Statement on Obesity and Heart Failure (EJHF 2026)]]
 - [[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF Trial (NEJM 2023)]]
 - [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT Trial (NEJM 2025)]]
 - [[sources/epi-adipose-arrhythmia-jacc-2021|JACC 2021 State-of-the-Art Review: Epicardial Adipose Tissue and Arrhythmogenesis]]

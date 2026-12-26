@@ -165,7 +165,7 @@ ICD programming; tachycardia detection; antitachycardia pacing; defibrillation t
 
 ## Key Entities Mentioned
 - [[entities/ICD]] — primary subject; programming recommendations
-- [[entities/S-ICD]] — detection programming; DT requirement
+- [[entities/S-ICD-and-EV-ICD]] — detection programming; DT requirement
 - [[entities/CRT-Devices]] — biventricular pacing percentage optimisation in CRT-D
 
 ## Wiki Pages Updated

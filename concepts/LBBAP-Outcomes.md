@@ -2,181 +2,157 @@
 dg-publish: true
 title: "LBBAP Outcomes"
 tags: [left-bundle-area-pacing, cardiac-resynchronization-therapy, heart-failure, conduction-system-pacing]
-last_updated: 2026-10-24
+last_updated: 2026-12-26
 aliases: ["LBBP Outcomes", "LBBAP CRT Trials"]
-summary: "This page covers the electrical, haemodynamic and clinical results of left bundle branch area pacing (LBBAP): how it compares with right ventricular pacing (RVP), biventricular pacing (BVP) and left..."
+summary: "Electrical, hemodynamic, and clinical outcomes of LBBAP versus RVP, BVP, and LVSP, integrating ESC/EHRA 2025 CSP consensus, MELOS, I-CLAS, LEFT-BUNDLE-CRT, MADURAI scar data, long-term safety, tricuspid regurgitation, LOT-CRT, defibrillation leads, and ATP."
 ---
 
 # LBBAP Outcomes
 
-## Definition
+## Introduction
 
-This page covers the electrical, haemodynamic and clinical results of left bundle branch area pacing (LBBAP): how it compares with right ventricular pacing (RVP), biventricular pacing (BVP) and left ventricular septal pacing (LVSP); how long the lead performs; and what complications and follow-up it requires. LBBAP was developed because RV apical pacing causes dyssynchrony and because His bundle pacing fails at the site of block. ([[sources/csp-jaccep-2023]], rating: very high) ([[sources/lbbap-jacc-2019]], rating: high)
+Left bundle branch area pacing (LBBAP) was developed because right ventricular apical pacing causes dyssynchrony and His bundle pacing often fails at the site of block ([[sources/lbbap-jacc-2019|JACC 2019]], rating: high). Across large registries, LBBAP yields lower heart failure hospitalization than biventricular pacing (BVP) with flat 2-year thresholds, though powered hard-outcome randomized trials remain pending ([[sources/csp-jaccep-2023|JACC EP 2023]], rating: very high; [[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]], rating: very high).
 
-## Key Concepts
+## Summary of Guidelines and Expert Consensus
 
-### Acute haemodynamics and resynchronisation
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Modality choice (LBBAP vs HBP) | • Prefer LBBAP over HBP in infra-nodal AV block, planned AVNA, and aortic valve disease (TAVI/surgery)<br>• Prefer HBP when tricuspid valve sparing is needed | • [[sources/Indications-Conduction-System-Europace-2025\|ESC/EHRA 2025 CSP]] Table 2 lists infra-nodal AVB under HBP, conflicting with its own text and Advice box favoring LBBAP<br>• Higher implant success (91.1% vs 80.9%) and fewer lead complications (1.1% vs 4.3%) favor LBBAP in meta-analysis (n=2,491) | Advice TO DO (ESC/EHRA 2025; XML omits icon) |
+| AV block and AVNA | • Use CSP as rescue if CS lead fails; avoid RVP when LVEF <40% and >20% VP<br>• CSP may replace RVP (LVEF >40%, >20% VP) or BiVP (LVEF <40%, >20% VP; AVNA) | • [[sources/Indications-Conduction-System-Europace-2025\|ESC/EHRA 2025 CSP]] recommends CSP + minimize VP when <20% VP<br>• LBBAP preferred over HBP for AVNA (avoids backup lead and threshold rises) | Advice TO DO / NOT TO DO / May be appropriate (XML omits icons) |
+| HF / CSP-CRT and non-LBBB | • CSP advised as rescue when CS lead fails<br>• May be appropriate as BiVP alternative in LVEF ≤35%, LBBB ≥130 ms, NYHA II–IV, or BiV non-responders | • [[sources/Indications-Conduction-System-Europace-2025\|ESC/EHRA 2025 CSP]] flags non-LBBB CRT and HF with LVEF >35% (no VP need) as areas of uncertainty<br>• No advice issued for sinus node dysfunction due to scant data | Advice TO DO / May be appropriate / Uncertainty (XML omits icons) |
+| PICM upgrade & LOT-CRT | • Upgrade to CSP for pacing-induced cardiomyopathy (PICM), especially intact His-Purkinje system<br>• Propose HOT/LOT-CRT for suboptimal CSP or BiVP ECG/clinical results (NIVCD, mixed disease) | • Incorporate all existing leads during upgrade (backup pacing, MRI conditionality)<br>• DF-1 ICD permits plugging LBBAP into IS-1; DF-4 requires DF-4/IS-1 generator or disabled shock ICD | May be appropriate TO DO (ESC/EHRA 2025; XML omits icon) |
+| Shared decision-making & follow-up | • Disclose procedural novelty, lack of large hard-outcome RCTs, and alternatives<br>• More spaced follow-up than HBP if thresholds reliable; check 12-lead ECG, V6RWPT, V1 R′ | • [[sources/csp-ehra-2023\|EHRA 2023]] accepts remote monitoring when capture is reliable<br>• [[sources/lbb-capture-criteria-hrs-2021\|HRS 2021]]: record potential-to-V6 interval at implant | Advice TO DO (ESC/EHRA 2025; XML omits icon) |
 
-- **LBBAP vs BVP (Liang et al.):** LBBAP produced greater QRS reduction (**−11 ms; P = .003**) and a **6% greater increase in LV dP/dtmax (P = .002)**. ([[sources/csp-jaccep-2023]], rating: very high)
-- **LBBP RESYNC RCT (n=40):** LBBP was superior to BVP for LVEF improvement, LVESV reduction and NT-proBNP reduction at 6 months.
-- **LEVEL-AT RCT (n=70):** conduction-system pacing (predominantly LBBAP) was non-inferior to BVP on LVAT, with greater LVAT reduction in per-protocol analysis; **23% crossed over** from CSP to BVP.
-- **HBP-CRT vs LBBAP-CRT (Ali et al., n=19):** His bundle pacing achieved faster total biventricular activation; LBBAP was non-inferior for LVAT reduction, and delayed RV activation did not adversely affect haemodynamic response.
-- **In LBBB with heart failure (n=88):** paced QRS fell **167 → 124 ms**, and LVEF in baseline QRS ≥120 ms rose **48.8 → 58.1%**. ([[sources/longterm-lbbap-circep-2021]], rating: high)
-- **No large powered RCT has reported clinical outcomes.** Left vs Left (NCT05650658, n=2,136) is the definitive test still awaited. ([[sources/csp-jaccep-2023]], rating: very high)
+*Note on grading:* [[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]] JATS XML (`PMC11957271`) omits graphical strength-of-evidence icons; only verbatim advice headers are shown.
 
-**Body-surface mapping shows a larger electrical effect than the QRS change suggests.** A 40-electrode belt in 20 patients (LVEF 33 ± 13%; CRT indication in 18) found:
+## Detailed Discussion
 
-- **Optimised LBBAP vs intrinsic:** QRS **157 → 133 ms (−16%)**, but **SDAT 38.6 → 20.5 ms (−47%)**, **LVAT 61.4 → 44.4 ms (−28%)**, **LV dispersion −61%** and **RV dispersion −50%**.
-- **Capture mechanism did not matter:** selective, nonselective, anodal and LV septal capture were not significantly different in any metric, though the study was probably underpowered.
-- **Anodal capture was worse, not better:** adding it to nonselective LBBP lengthened LVAT (**51.9 vs 47.5 ms**) and increased LV dispersion (**10.5 vs 8.7 ms**) despite a shorter QRS.
-- **LOT-CRT** shortened LVAT (**22.7 vs 43.9 ms, P = .003**) significantly.
-- **Response:** LVEF **32.6 → 45.8%**, NYHA **3.03 → 1.9**, echocardiographic response **83%**, clinical response **80%** at 8.2 ± 2 months; a **>10% SDAT reduction** occurred in **90%**.
+### Acute Hemodynamics and Body-Surface Mapping
 
-(All: [[sources/crp-lbbap-jice-2023]], rating: low)
+- **LBBAP vs BVP (Liang et al.):** Greater QRS narrowing (−11 ms; P = .003) and +6% greater LV dP/dtmax (P = .002); **HBP vs LBBAP (Ali et al., n=19):** HBP gave faster total biventricular activation, while LBBAP was noninferior for LVAT without hemodynamic penalty from RV delay ([[sources/csp-jaccep-2023|JACC EP 2023]], rating: very high).
+- **Early CRT RCTs:** **LBBP-RESYNC** (n=40 NICM + LBBB) improved 6-month LVEF (+5.6%, 95% CI 0.3–10.9, P = .039), LVESV, and NT-proBNP vs BVP; **LEVEL-AT** (n=70: 4 HBP, 31 LBBAP) was noninferior on LVAT (23% CSP→BVP crossover); **HOT-CRT** (n=100, LVEF <50%) improved 6-month LVEF (12.4 ± 7.3% vs 8.0 ± 10.1%, P = .02); **7-RCT meta-analysis** (200 CSP vs 208 BiV) improved NYHA/LVEF with no short-term mortality/HFH difference ([[sources/csp-jaccep-2023|JACC EP 2023]]; [[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]], rating: very high).
+- **LBBB with HF (n=88):** Paced QRS dropped **167 → 124 ms** and LVEF (baseline QRS ≥120 ms) rose **48.8 → 58.1%** ([[sources/longterm-lbbap-circep-2021|Long-Term 2021]], rating: high).
+- **40-electrode ECG belt (n=20; LVEF 33 ± 13%, 18 CRT):** Optimized LBBAP cut QRS **157 → 133 ms (−16%)**, **SDAT 38.6 → 20.5 ms (−47%)**, **LVAT 61.4 → 44.4 ms (−28%)**, LV dispersion −61%, and RV dispersion −50%. Capture type did not differ (underpowered), **anodal capture worsened LVAT (51.9 vs 47.5 ms) and LV dispersion (10.5 vs 8.7 ms)** despite shorter QRS, and LOT-CRT shortened LVAT (22.7 vs 43.9 ms, P = .003). At 8.2 ± 2 mo: LVEF 32.6 → 45.8%, NYHA 3.03 → 1.9, echo response 83%, clinical 80%, >10% SDAT drop in 90% ([[sources/crp-lbbap-jice-2023|JICE 2023]], rating: low).
 
-### Clinical outcome cohorts
+### Clinical Outcome Cohorts and RCTs (CSP-CRT)
 
-| Study | Design / n | Comparison | Composite outcome | HF hospitalisation | Mortality |
-|---|---|---|---|---|---|
-| LBBAP-CRT (JACC 2023) | Retrospective, n=1,778; LVEF ≤35% | LBBAP vs BVP | **21% vs 28%** (adjusted HR 1.495 for BVP) | **12% vs 19%** | Not significant |
-| I-CLAS LVEF ≤50% (HRS 2025) | n=2,579; propensity-matched 1,560 | LBBAP vs BVP | **22.2% vs 30.8%** (HR 0.81) | **13.6% vs 21.8%** (HR 0.63) | **12.4% vs 18.2%** (HR 0.82, P = .156) |
-| I-CLAS HFmrEF (HRS 2025) | n=1,004 | LBBAP vs BVP | **22% vs 34%** (HR 0.64) | **13% vs 23%** (HR 0.64) | Not significant |
-| LBBP vs LVSP vs BIVP (JACC EP 2024) | n=415 | Three-way | Freedom from HFH or death: **76.6% vs 48.4% vs 43.6%** | — | — |
-| LEFT-BUNDLE-CRT (EHJ 2026) | **RCT**, n=176, typical LBBB | LBBAP vs BVP | Response **94.6% vs 89.7%** (RR 0.95, 95% CI 0.88–1.02) — **non-inferiority not met** | — | — |
-| MADURAI (HRS 2025) | n=225, LBBB-associated NICM | Scar <10% vs ≥10% | **6.9% vs 26.1%** (HR 16.52) | — | — |
+| Study | Design / n | Comparison | Composite Outcome | HF Hospitalization | Mortality / Key Note |
+| --- | --- | --- | --- | --- | --- |
+| **LBBAP-CRT** ([[sources/lbbap-crt-jacc-2023\|JACC 2023]]) | Retrospective, n=1,778; LVEF ≤35% | LBBAP vs BVP | **21% vs 28%** (adj. HR 1.495 for BVP) | **12% vs 19%** | Mortality NS |
+| **I-CLAS LVEF ≤50%** ([[sources/iclas-lbbap-crt-hrs-2025\|HRS 2025]]) | n=2,579; PS-matched 1,560 | LBBAP vs BVP | **22.2% vs 30.8%** (HR 0.81) | **13.6% vs 21.8%** (HR 0.63) | • 12.4% vs 18.2% (HR 0.82, P = .156)<br>• LVEF +11.5% vs +8.9% |
+| **I-CLAS HFmrEF** ([[sources/iclas-hfmref-hrs-2025\|HRS 2025]]) | n=1,004 (incl. 168 no VP need) | LBBAP vs BVP | **22% vs 34%** (HR 0.64) | **13% vs 23%** (HR 0.64) | Mortality NS; no-VP subgroup HR 0.49 (P = .006) |
+| **LBBP vs LVSP vs BiVP** ([[sources/lbbp-lvsp-crt-jaccep-2024\|JACC EP 2024]]) | Observational, n=415 | 3-way | Event-free (HFH/death): **76.6% vs 48.4% vs 43.6%** | NR separately | LBBP outperformed both LVSP and BiVP |
+| **LEFT-BUNDLE-CRT** ([[sources/left-bundle-crt-ehj-2026\|EHJ 2026]]) | RCT, n=176, typical LBBB | LBBAP vs BVP | ITT response **94.6% vs 89.7%** (RR 0.95, 0.88–1.02) | NR separately | • **Noninferiority not met**<br>• On-tx 92.8% vs 91.3% (RR 0.98, 0.91–1.06); crossover 20.7% vs 9.8% |
+| **MADURAI** ([[sources/mri-lbbap-hrs-2025\|HRS 2025]]) | n=225, LBBB-NICM | Scar <10% vs ≥10% | **6.9% vs 26.1%** (HR 16.52; death/HFH/VT/VF) | NR separately | 2-yr LVEF normalization **82.2% vs 25%** |
 
-(All rows: [[sources/lbbap-crt-jacc-2023]], rating: high; [[sources/iclas-lbbap-crt-hrs-2025]], rating: high; [[sources/iclas-hfmref-hrs-2025]], rating: high; [[sources/lbbp-lvsp-crt-jaccep-2024]], rating: high; [[sources/left-bundle-crt-ehj-2026]], rating: high; [[sources/mri-lbbap-hrs-2025]], rating: high)
+*Additional ESC/EHRA 2025 benchmarks:* Multicenter LBBAP rescue in **44 BiV-CRT non-responders** improved QRS/NYHA/LVEF, though 30% had 1-year death/HFH; **PICM upgrade meta-analysis** (8 studies, n=217, LVEF 38.4% ± 8.8%) improved LVEF/NYHA/QoL; **Left vs Left** (NCT05650658, n=2,136) is the definitive powered RCT still awaited ([[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]], rating: very high; [[sources/csp-jaccep-2023|JACC EP 2023]]).
 
-The pattern is consistent: **heart failure hospitalisation falls, mortality does not differ after adjustment, and the effect is largest in patients with LBBB and less myocardial scar.** In the propensity-matched I-CLAS cohort, LVEF rose **+11.5% with LBBAP vs +8.9% with BVP**. In MADURAI, scar burden was the dominant modifier: patients with **<10% scar** had a **6.9% vs 26.1%** composite of death, HFH or VT/VF, and LVEF normalised in **82.2% vs 25%** at 2 years. ([[sources/mri-lbbap-hrs-2025]], rating: high)
+### LBBAP vs RVP and Bradycardia Indications
 
-The **first dedicated randomised trial** in typical LBBB did not confirm non-inferiority in its intention-to-treat analysis. On-treatment response (**92.8% vs 91.3%; RR 0.98, 95% CI 0.91–1.06**) suggested comparable efficacy but was exploratory; crossovers were **20.7% vs 9.8%**. ([[sources/left-bundle-crt-ehj-2026]], rating: high)
+| Evidence | Design / n | Comparison | Key Finding |
+| --- | --- | --- | --- |
+| **Direct cohort** ([[sources/lbbp-vs-rvp-europace-2020\|Europace 2020]]) | Non-randomized; 237 LBBP vs 317 RVP; LVEF ≥50% | LBBP vs RVP | • QRS **132 vs 178 ms**; threshold 0.58 vs 0.71 V (18 mo: 0.73 vs 0.76 V); R-wave 13.9 vs 11.6 mV; imp. ~402 Ω<br>• Day-1 troponin 0.13 vs 0.04 ng/mL; attempts 2.41 vs 1.49; fluoro 9.15 vs 3.92 min<br>• HFH 0 vs 1 (0.4%); CV death 0 vs 0 (underpowered) |
+| **ESC/EHRA 2025 AVB cohorts** ([[sources/Indications-Conduction-System-Europace-2025\|ESC/EHRA 2025 CSP]]) | STAY RCT (n=70); cohort (n=703); Medicare (n=23,186) | CSP/LBBAP vs RVP | • STAY (6 mo): LVEF diff −5.8% (P < .01), HF adm. 22.6% vs 5.1% (P = .03)<br>• >20% VP cohort (1.6 yr): mortality 7.8% vs 15% (HR 0.59), HFH 3.7% vs 10.5% (HR 0.38)<br>• Medicare 6-mo (4,738 LBBAP): mortality HR 0.66, HFH HR 0.70 |
+| **AVNA comparison** ([[sources/Indications-Conduction-System-Europace-2025\|ESC/EHRA 2025 CSP]]) | Multicenter: 263 BiVP, 68 HBP, 42 LBBAP | Three-way | • 12-mo complications 5.7% vs 4.4% vs 2.4% (P = .65); HFH 2.7% vs 1.5% vs 2.4% (P = .85)<br>• >1 V threshold rise: 0% LBBAP vs 11–14.5% HBP |
+| **OptimPacing** (NCT04624763) | Ongoing RCT; n=683 | LBBP vs RVP | Death + HFH + pacing-induced cardiomyopathy |
+| **PROTECT-HF / LEAP** (NCT04595487) | Ongoing RCTs; n=2,600 / n=470 | CSP or LVSP vs RVP | PROTECT-HF: 48-mo CV death/HFH/QoL/upgrade; LEAP tests LVSP necessity |
 
-### LBBAP vs RVP
+*Until these RCTs report, preventing pacing-induced cardiomyopathy (10–20% with RVP) remains an extrapolation from electrical surrogates ([[sources/csp-jaccep-2023|JACC EP 2023]], rating: very high).*
 
-| Evidence | Design / n | Comparison | Key finding |
-|---|---|---|---|
-| Direct cohort (Europace 2020) | Non-randomised; 237 LBBP vs 317 RVP; LVEF ≥50% | LBBP vs RVP | QRS **132 vs 178 ms**; better thresholds and sensing; HFH **0 vs 1 (0.4%)**; CV mortality **0 vs 0**; **no difference in cardiac outcomes** |
-| OptimPacing (NCT04624763) | Ongoing RCT; n=683 | LBBP vs RVP | Primary: death + HFH + pacing-induced cardiomyopathy |
-| PROTECT-HF | Ongoing RCT; n=2,600 | CSP vs RVP | Primary: CV death + HFH + QoL + upgrade; 48-month follow-up |
-| LEAP (NCT04595487) | Ongoing RCT; n=470 | LVSP vs RVP | Tests whether conduction-system capture is required |
+### Long-Term Lead Performance, Complications, and Tricuspid Regurgitation
 
-(Table: [[sources/lbbp-vs-rvp-europace-2020]], rating: medium; [[sources/csp-jaccep-2023]], rating: very high)
+- **Long-term cohort (n=618; 18.6 ± 6.7 mo; 231 >2 yr):** Unipolar threshold stayed flat (**0.65 ± 0.27 → 0.69 ± 0.24 V**), while **selective capture fell 74.4% → 30.9%** (lower myocardial threshold, not loss of LBB capture). Complications: 2 acute + 1 late perforation, 2 dislodgement revisions, 0 procedure deaths (permanent RBB injury inconsistently cited as 39%, 55%, and 20.4% inside the same paper) ([[sources/longterm-lbbap-circep-2021|Long-Term 2021]], rating: high).
+- **ESC/EHRA 2025 durability:** Multicenter n=870 (6 mo) showed LBBAP success **95% vs 88%** HBP (P = .002), lower thresholds (**0.79 vs 1.59 V**), serious AE 2.0% vs 4.2% (P = .11), and 6-mo >1 V rise **1.4% (3/208) vs 13.2% (55/418)**; LIFE-LBBAP showed **99.7% mid-term survival** (0.04–0.4% fracture) ([[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]], rating: very high).
+- **Tricuspid regurgitation (TR):** Long-term registry reported 11.1% worsening / 31.4% improvement ([[sources/longterm-lbbap-circep-2021|Long-Term 2021]]). A dedicated echo study (n=89, 19.0 ± 6.5 mo) found **≥1-grade worsening in 29/89 (32.6%; 23/29 none/trivial/mild baseline)**. In normal valves (n=58), TA distance was **19.0 ± 7.6 vs 23.9 ± 5.4 mm (P = .006)**; **≤16.1 mm independently predicted worsening (HR 0.20 for >16.1 mm, 95% CI 0.06–0.76, AUC 0.721)** ([[sources/tricuspid-regurgitation-lbbap-hrs-2023|TR 2023]], rating: medium).
+- **Follow-up:** **Loss of terminal R in V1 occurred in 4%** in MELOS ([[sources/melos-lbbap-ehj-2022|MELOS 2022]], rating: high).
 
-**The direct cohort** (237 LBBP vs 317 RVP; LVEF ≥50%) had lower thresholds at implant (**0.58 vs 0.71 V**) that converged by 18 months (**0.73 vs 0.76 V**), higher sensing (**13.9 vs 11.6 mV**) and lower impedance (**~402 Ω**). LBBP also caused a larger transient troponin rise (**0.13 vs 0.04 ng/mL at day 1**), required more attempts (**2.41 vs 1.49**) and longer fluoroscopy (**9.15 vs 3.92 min**). ([[sources/lbbp-vs-rvp-europace-2020]], rating: medium)
+| Complication | Reported Range | Source Context |
+| --- | --- | --- |
+| Septal perforation | 0–14.1% | Detection-dependent (3.7% acute HF MELOS; [[sources/septal-perforation-hrs-2022\|HRS 2022]]) |
+| Right bundle branch block | 19.9% (6.3% permanent) | [[sources/csp-ehra-2023\|EHRA 2023]] |
+| Complete heart block | 9.4% acute (2.6% permanent) | [[sources/csp-ehra-2023\|EHRA 2023]] |
+| TR worsening | 7.3–32.6% | Higher with proximal entry ≤16.1 mm ([[sources/tricuspid-regurgitation-lbbap-hrs-2023\|TR 2023]]) |
+| Lead dislodgement | 0.3–1.5% | [[sources/csp-ehra-2023\|EHRA 2023]] |
+| Loss of LBB capture | 0.3–11.5% (up to 13.5% ESC 2025) | Harder to assess than HBP; calipers needed |
+| Threshold rise >1 V | 0.3–1.8% | 1.4% at 6 mo (ESC/EHRA 2025) |
+| Coronary artery fistula | 1.4–2.0% | [[sources/csp-ehra-2023\|EHRA 2023]] |
+| Troponin rise >3× ULN | 49.4% | Mechanical septal trauma ([[sources/csp-ehra-2023\|EHRA 2023]]) |
 
-**Hard-outcome evidence is pending.** **OptimPacing** (NCT04624763, n=683) is testing LBBP vs RVP for death, HFH and pacing-induced cardiomyopathy; **PROTECT-HF** (n=2,600) tests CSP vs RVP; and **LEAP** (n=470) tests LVSP vs RVP. ([[sources/csp-jaccep-2023]], rating: very high)
+## Other Subtopics & Evidences
 
-**What it does and does not show.** The study establishes electrical superiority and procedural safety; it is underpowered and too short to show clinical benefit. **No completed randomised trial in this evidence base has compared LBBAP with RVP** for death, heart failure hospitalisation or pacing-induced cardiomyopathy. OptimPacing is designed to test this directly; PROTECT-HF and LEAP address related questions. Until they report, the claim that LBBAP prevents pacing-induced cardiomyopathy remains an extrapolation from electrical surrogates. ([[sources/csp-jaccep-2023]], rating: very high)
+### LOT-CRT Summary
 
-**The rationale** is that RV apical pacing causes electrical and mechanical dyssynchrony and increases heart failure and AF risk, and alternative RV sites are not superior. ([[sources/lbbap-jacc-2019]], rating: high)
+Full evidence: [[concepts/LOT-CRT|LOT-CRT]].
 
-### Long-term lead performance
+| Study | Population / n | Key Outcomes |
+| --- | --- | --- |
+| **Multicenter series** ([[sources/lot-crt-hrs-2021\|HRS 2021]]) | n=112 (81% success) | QRS **182 → 144 ms** (vs 7% BVP, 11% LBBAP); LVEF **28.5 → 37.2%**; NYHA 2.9 → 1.9 |
+| **IVCD 24-mo** ([[sources/lot-crt-circep-2023\|Circ EP 2023]]) | n=85 | QRS −42.7 vs −21.9 ms; LVEF 37% vs 30.5%; echo resp. 60% vs 31.6%; CV death/HFH **6.7% vs 25.5%** (HR 0.33) |
+| **CSPOT acute** ([[sources/lot-crt-circep-2024\|Circ EP 2024]]) | n=48 | QRS −29.5 ms; dP/dtmax 25.8% vs 26.4% BVP vs 19.3% LBBAP; peak gain if **QRS ≥171 ms + DSP** (+14.5% dP/dtmax, −20.8 ms) |
+| **CSPOT echo** ([[sources/lot-crt-hrs-2025\|HRS 2025]]) | n=34 vs PS-matched BVP | LVEF **+16.1% vs +6.1%**; LVESV **−43.5% vs −20.9%** |
+| **AV/VV timing** ([[sources/lot-europace-2026\|Europace 2026]]) | Acute optimization | 60 ms deviation ≈ 30% benefit loss; **PAV ≈ 0.56 × Ap-LBBs + 7.7 ms**; VV = 0 optimal |
 
-In **618 successful implants** followed **18.6 ± 6.7 months** (**231 beyond 2 years**), the unipolar LBB threshold was **0.65 ± 0.27 V at implant and 0.69 ± 0.24 V at 2 years** — flat. **Selective capture fell from 74.4% at implant to 30.9% at follow-up**, attributed to a fall in the local myocardial threshold rather than loss of LBB capture. Complications were few — **2 intraprocedural and 1 late perforation, 2 revisions for dislodgement, no procedure-related death** — but permanent RBB injury is reported as **39%, 55% and 20.4% in three different places in the same paper**. ([[sources/longterm-lbbap-circep-2021]], rating: high)
+### Defibrillation, Antitachycardia Pacing, Proarrhythmia, and Scar Modeling
 
-### Tricuspid regurgitation
+| Topic / Study | Key Quantitative Finding | Caveat / Context |
+| --- | --- | --- |
+| **LEADR LBBAP primary** ([[sources/leadr-lbbap-primary-hrs-2026\|HRS 2026]]) | • 4.7-F OmniaSecure: 307 attempts, **293 successes (95.4%)**<br>• **100% DFT success** (n=162, 95% CI 97.7–100); 3-mo freedom 97.9%, 6-mo 97.2% (n=42)<br>• Thr 0.6 V, R 8.9 → 10.9 mV, imp. 507 → 365 Ω (mean 2.6 mo); 0 fractures/oversensing | Earlier data cut; shorter follow-up than final report |
+| **LEADR LBBAP final** ([[sources/leadr-lbbap-hrs-2025\|HRS 2025]]) | • 316 attempts, **302 successes (95.6%)**; 6-mo **97.7%**, 12-mo **96.8%** freedom<br>• Approp. therapy 7.9%; inapprop. shocks 2.1%<br>• LOT-CRT subgroup: QRS 170.6 → 157.5 ms, LVEF 29.7 → 38.1%, LVESVi 53.8 → 40.5, KCCQ +14.2, CRT resp. 82% | Longest LBBA lead follow-up is 12 mo |
+| **LEADR RV 3-year** ([[sources/leadr-final-circep-2026\|Circ EP 2026]]) | • 643/657 (97.9%); **96.5% 3-yr complication freedom**; 1 fracture at 2.3 yr<br>• Approp. 22.3%; ATP efficacy 75.4%; inapprop. 2.7% (1 yr) / 5.9% (3 yr) | Standard RV position only; cannot extrapolate to septum |
+| **LBBA vs His ATP** ([[sources/lbbap-atp-jaccep-2026\|JACC EP 2026]]; [[sources/his-atp-vt-jce-2023\|JCE 2023]]) | • Canine LBBA ATP: **70.2% vs 47.3%** RV (RR 1.44, 1.03–2.01, P = .040; 79 VTs); earlier crossover (4.1 vs 5.1 beats) & Purkinje activation (18.8 vs 39.8 ms)<br>• His ATP: no termination gain (23 vs 25) but less acceleration (6 vs 14, P = .05) & VF (1 vs 7, P = .02) | Separate small canine models; no human data |
+| **Proarrhythmia & in-silico scar** ([[sources/lot-crt-vt-ane-2026\|ANE 2026]]; [[sources/scar-csp-jce-2023\|JCE 2023]]) | • Case (78yo PICM→LOT-CRT): QRS 185 → 132 ms, day-1 QT prolongation + PVC-triggered VF (propranolol, no ICD)<br>• 24-mesh model: **septal scar favors CRT; lateral scar favors CSP**; severe LV His-Purkinje slowing attenuates CSP | Case report (low rating); computational simulation |
 
-- **The long-term registry reported worsening in 11.1% and improvement in 31.4%.** ([[sources/longterm-lbbap-circep-2021]], rating: high)
-- **A dedicated echo study found worsening by ≥1 grade in 29/89 (32.6%)** over **19.0 ± 6.5 months**, with **23 of the 29 having none/trivial or mild TR at baseline**. ([[sources/tricuspid-regurgitation-lbbap-hrs-2023]], rating: medium)
-- **In the normal-valve subgroup (n=58), lead-to-tricuspid-annulus distance was 19.0 ± 7.6 vs 23.9 ± 5.4 mm (P = .006)** in those who deteriorated; lead depth and septal thickness did not differ.
-- **A distance ≤16.1 mm was an independent predictor (HR 0.20 for >16.1 mm, 95% CI 0.06–0.76), AUC 0.721** — suggesting the consensus **10–20 mm** entry zone should be kept in its upper half when the tricuspid valve is normal.
-- **The proposed mechanism is mechanical interference** with the annulus or subvalvular apparatus.
+## Knowledge Gaps
 
-### Complications
+- **HF hospitalization falls without adjusted mortality benefit:** Three large cohorts show lower HFH (12–14% vs 19–23%) but nonsignificant adjusted mortality (closest: I-CLAS LVEF ≤50% HR 0.82, P = .156), leaving confounding by indication unresolved ([[sources/lbbap-crt-jacc-2023|JACC 2023]]; [[sources/iclas-lbbap-crt-hrs-2025|HRS 2025]]).
+- **LEFT-BUNDLE-CRT missed ITT noninferiority:** ITT response 94.6% BiVP vs 89.7% LBBAP (RR 0.95, 0.88–1.02; 20.7% BiVP crossover); exploratory on-treatment met margin (RR 0.98, 0.91–1.06). Large trials (Left vs Left) are still required ([[sources/left-bundle-crt-ehj-2026|EHJ 2026]]).
+- **No completed RCT proves clinical superiority over RVP:** Preserved-LVEF comparative data remain underpowered with 0–1% event rates; OptimPacing, PROTECT-HF, and LEAP are pending ([[sources/lbbp-vs-rvp-europace-2020|Europace 2020]]; [[sources/csp-jaccep-2023|JACC EP 2023]]).
+- **Threefold TR disparity and unstandardized adjudication:** TR worsening ranges from 11.1% (registry) to 32.6% (echo cohort) with no core lab or non-LBBP control ([[sources/longterm-lbbap-circep-2021|Long-Term 2021]]; [[sources/tricuspid-regurgitation-lbbap-hrs-2023|TR 2023]]).
+- **Disagreement among electrical metrics and LOT-CRT endpoints:** Anodal capture narrows QRS while worsening LVAT/dispersion; selective LBBP widens QRS; CSPOT showed similar acute dP/dtmax (LOT-CRT vs BVP) despite a large echo advantage ([[sources/crp-lbbap-jice-2023|JICE 2023]]; [[sources/lot-crt-circep-2024|Circ EP 2024]]; [[sources/lot-crt-hrs-2025|HRS 2025]]).
+- **LEADR data cuts and unknown long-term septal durability:** Primary (n=307 attempts, 97.9% 3-mo / 97.2% 6-mo) vs final (n=316, 98.0% 3-mo / 97.7% 6-mo / 96.8% 12-mo) report slightly different figures; 3-year RV durability cannot be extrapolated to the LBBA septum ([[sources/leadr-lbbap-primary-hrs-2026|HRS 2026]]; [[sources/leadr-lbbap-hrs-2025|HRS 2025]]; [[sources/leadr-final-circep-2026|Circ EP 2026]]).
+- **Internal ESC/EHRA 2025 discrepancies & omitted populations:** Source Table 2 lists infra-nodal AVB under HBP-preferred whereas text/Advice box prefer LBBAP; scant data exist in children, CHD, genetic CMP, or cardiac sarcoidosis ([[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]]).
 
-| Complication | Reported range |
-|---|---|
-| Septal perforation | **0–14.1%**, depending on detection method |
-| Right bundle branch block | **19.9%** (6.3% permanent) |
-| Complete heart block | **9.4% acute** (2.6% permanent) |
-| Tricuspid regurgitation worsening | **7.3–32.6%**, higher with proximal lead position |
-| Lead dislodgement | **0.3–1.5%** |
-| Loss of LBB capture | **0.3–11.5%** |
-| Threshold rise >1 V | **0.3–1.8%** |
-| Coronary artery fistula | **1.4–2.0%** |
-| Troponin rise >3× ULN | **49.4%** from mechanical septal trauma |
+## Related Topics & Sources
 
-(Table: [[sources/csp-ehra-2023]], rating: high; [[sources/septal-perforation-hrs-2022]], rating: medium; [[sources/tricuspid-regurgitation-lbbap-hrs-2023]], rating: medium)
+### Related Topics
+- [[concepts/Left-Bundle-Branch-Area-Pacing|Left Bundle Branch Area Pacing]]
+- [[concepts/LBBAP-Capture-Criteria|LBBAP Capture Criteria]]
+- [[concepts/LBBAP-Implantation-Technique|LBBAP Implantation Technique]]
+- [[concepts/Cardiac-Resynchronization-Therapy|Cardiac Resynchronization Therapy]]
+- [[concepts/LOT-CRT|LOT-CRT]]
+- [[concepts/Conduction-System-Pacing|Conduction System Pacing]]
+- [[entities/Heart-Failure|Heart Failure]]
+- [[concepts/Electrical-Resynchronization-Metrics|Electrical Resynchronization Metrics]]
+- [[concepts/Pacing-Induced-Cardiomyopathy|Pacing-Induced Cardiomyopathy]]
 
-### Follow-up
-
-- **More spaced than HBP;** remote monitoring is acceptable if the device captures thresholds reliably. ([[sources/csp-ehra-2023]], rating: high)
-- **In person:** check the paced 12-lead ECG, verify V6RWPT, and assess the terminal R in V1 — its loss suggests micro-dislodgement.
-- **Loss of terminal R in V1 at follow-up was reported in 4%** in MELOS. ([[sources/melos-lbbap-ehj-2022]], rating: high)
-- **Register the potential-to-V6 interval in the implant report** for future follow-up monitoring. ([[sources/lbb-capture-criteria-hrs-2021]], rating: high)
-
-### LOT-CRT
-
-LOT-CRT combines an LBBAP lead with coronary-vein LV pacing. The full evidence base is on [[concepts/LOT-CRT]]. In brief:
-
-- **Multicentre series (n=112, 81% success):** QRS **182 → 144 ms**, versus **7%** reduction with BVP and **11%** with LBBAP alone; LVEF **28.5 → 37.2%**; NYHA **2.9 → 1.9**. ([[sources/lot-crt-hrs-2021]], rating: medium)
-- **In IVCD (n=85, 24 months):** QRS reduction **42.7 vs 21.9 ms**; LVEF **37% vs 30.5%**; echocardiographic response **60% vs 31.6%**; composite cardiovascular death or HFH **6.7% vs 25.5%** (HR 0.33). ([[sources/lot-crt-circep-2023]], rating: medium)
-- **CSPOT acute haemodynamics (n=48):** LOT-CRT gave the greatest QRS shortening (**29.5 ms**) but LV dP/dtmax similar to BVP (**25.8% vs 26.4%**), both above LBBAP alone (**19.3%**); the incremental benefit over LBBAP was concentrated in **QRS ≥171 ms with deep septal pacing** (**+14.5% dP/dtmax, 20.8 ms QRS**). ([[sources/lot-crt-circep-2024]], rating: high)
-- **CSPOT echocardiographic substudy (n=34 vs propensity-matched BVP):** LVEF **+16.1% vs +6.1%**, LVESV **−43.5% vs −20.9%**; adjusted differences remained significant. ([[sources/lot-crt-hrs-2025]], rating: medium)
-- **Timing:** AV optimisation matters as much as for BVP (a **60 ms deviation ≈ 30% loss** of haemodynamic benefit); PAV ≈ **0.56 × Ap–LBBs + 7.7 ms**; VV = 0 optimal on average. ([[sources/lot-europace-2026]], rating: high)
-- **Single-lead defibrillation option:** the 4.7-F OmniaSecure lead in the LBBA position had stable electrical performance and **96.8% freedom from lead-related major complications at 12 months**. ([[sources/leadr-lbbap-hrs-2025]], rating: high)
-
-### Defibrillation, antitachycardia pacing and substrate
-
-- **LBBA defibrillation lead — primary results:** 307 attempts with **293 successes (95.4%)**; **100% defibrillation success in 162 patients** (95% CI 97.7–100); **97.9% freedom from lead-related major complications at 3 months** (95% CI 95.8–100) and **97.2% at 6 months** (n = 42); no lead fractures or oversensing-related adverse events. Pacing threshold was **0.6 V**, R-wave **8.9 → 10.9 mV**, and pacing impedance **507 → 365 Ω** through a mean 2.6 months. ([[sources/leadr-lbbap-primary-hrs-2026]], rating: high)
-- **LBBA defibrillation lead — final results:** 316 attempts with **302 successes (95.6%)**, stable thresholds through 12 months, and **97.7% / 96.8% freedom from lead-related major complications at 6 / 12 months**. Appropriate therapy was delivered in **7.9%** and inappropriate shocks in **2.1%**. In the LOT-CRT subgroup, QRS fell **170.6 → 157.5 ms**, LVEF rose **29.7 → 38.1%**, LVESVi fell **53.8 → 40.5**, KCCQ improved by **14.2**, and CRT response was **82%**. ([[sources/leadr-lbbap-hrs-2025]], rating: high)
-- **Right-ventricular OmniaSecure lead — 3-year final results:** 643/657 patients (97.9%) implanted; **96.5% freedom from lead-related major complications at 3 years**; appropriate therapy in **22.3%**; ATP efficacy **75.4%**; inappropriate shocks **2.7% / 5.9% at 1 / 3 years**; one lead fracture at 2.3 years; stable pacing threshold, R-wave and impedance through 36 months. The trial allowed only standard right-ventricular positions, so these durability data cannot be extrapolated to the LBBA position. ([[sources/leadr-final-circep-2026]], rating: high)
-- **LBBA antitachycardia pacing (canine ischaemia-reperfusion model):** LBBA ATP terminated **70.2%** of 79 VT episodes versus **47.3%** for RV apical ATP (RR **1.44**, 95% CI 1.03–2.01, P = .040), without more acceleration or VF. Crossover to the paced activation sequence occurred one beat earlier (**4.1 vs 5.1 beats**), and Purkinje activation was earlier (**18.8 vs 39.8 ms**). ([[sources/lbbap-atp-jaccep-2026]], rating: medium)
-- **His-bundle ATP, the proximal comparator:** in the same canine model, His ATP did **not** improve termination over RV ATP (23 vs 25 successful trials) but reduced VT acceleration (6 vs 14, P = .05) and degeneration into VF (1 vs 7, P = .02). The efficacy signal therefore appears specific to left-sided Purkinje engagement rather than conduction-system pacing in general. ([[sources/his-atp-vt-jce-2023]], rating: medium)
-- **Proarrhythmia is possible despite acute resynchronisation.** A 78-year-old with pacing-induced cardiomyopathy upgraded to LOT-CRT had QRS narrowing from **185 to 132 ms**, but developed QT prolongation, T-wave inversion and PVC-triggered VF on day 1 without a reversible cause. She was treated with propranolol and had no recurrence over 10 days; no ICD was implanted. ([[sources/lot-crt-vt-ane-2026]], rating: low)
-- **Scar and conduction velocity determine which strategy works.** In an in-silico model of 24 ventricular meshes, severe slowing of the LV His–Purkinje system attenuated conduction-system pacing while CRT performed better and HOT/LOT-CRT added further benefit; slow myocardium favoured CSP. **Septal scar made CSP ineffective but CRT effective; lateral scar did the reverse.** ([[sources/scar-csp-jce-2023]], rating: medium)
-
-## Contradictions / Open Questions
-
-- **Heart failure hospitalisation falls, but mortality does not.** Three large cohorts agree on HFH (13–14% vs 19–23%) and none shows a significant mortality difference after adjustment. The I-CLAS LVEF ≤50% cohort came closest (**12.4% vs 18.2%, HR 0.82, P = .156**). A therapy that reduces hospitalisation without reducing death is useful but not disease-modifying, and the absence of a mortality signal may reflect confounding by indication rather than a true null. ([[sources/lbbap-crt-jacc-2023]], rating: high) ([[sources/iclas-lbbap-crt-hrs-2025]], rating: high)
-- **The first randomised trial did not meet its non-inferiority margin.** LEFT-BUNDLE-CRT reported ITT response **94.6% BiVP vs 89.7% LBBAP** (RR 0.95, 95% CI 0.88–1.02); the on-treatment analysis met the margin (RR 0.98, 0.91–1.06) but was exploratory, and **20.7% of the BiVP arm crossed over to LBBAP**. The trial therefore neither establishes LBBAP superiority nor excludes it; a large powered trial remains necessary. ([[sources/left-bundle-crt-ehj-2026]], rating: high)
-- **LBBAP is electrically superior to RVP, but clinical superiority has not been shown.** In the only completed direct comparison, LBBP produced a much narrower paced QRS, lower thresholds and higher sensing, yet complications and cardiac outcomes were statistically identical — in a cohort with preserved LVEF, no CRT indication, 18 months of follow-up and 0–1% event rates. The study could not have detected a difference. OptimPacing (n=683) is the dedicated hard-outcome test. ([[sources/lbbp-vs-rvp-europace-2020]], rating: medium) ([[sources/csp-jaccep-2023]], rating: very high)
-- **The tricuspid regurgitation rate differs threefold between studies, with no control arm.** The long-term registry reported worsening in **11.1%**; the dedicated echo study reported **32.6%**. The authors attribute the difference to longer follow-up and more baseline normal valves, but TR grading, case mix and adjudication also differ, and neither study used a core laboratory or a non-LBBP control. The positional signal (lead closer to the annulus → more TR) is the more robust finding. ([[sources/longterm-lbbap-circep-2021]], rating: high) ([[sources/tricuspid-regurgitation-lbbap-hrs-2023]], rating: medium)
-- **Which electrical metric defines a better configuration? The metrics disagree.** Anodal capture shortens the surface QRS while lengthening LVAT and increasing LV dispersion, and earlier work found no haemodynamic benefit from anodal capture despite the narrower QRS. Conversely, selective LBBP is the most convincing capture state but produces the longest paced QRS. QRS duration, activation-time dispersion and proof of capture rank the same configurations differently, and no study has tested which ranking predicts outcome. ([[sources/crp-lbbap-jice-2023]], rating: low) ([[sources/csp-jaccep-2023]], rating: very high) ([[sources/lbbp-vs-lvsp-criteria-jaccep-2021]], rating: medium)
-- **LOT-CRT gives the best QRS but not always the best acute haemodynamics.** In CSPOT, LOT-CRT shortened QRS more than BVP (29.5 vs 18.5 ms) yet produced nearly identical LV dP/dtmax (25.8% vs 26.4%); the incremental benefit over LBBAP appeared only in wide-QRS patients with deep septal pacing. The echocardiographic substudy, by contrast, showed a large LVEF and LVESV advantage. Acute and chronic endpoints therefore point in different directions. ([[sources/lot-crt-circep-2024]], rating: high) ([[sources/lot-crt-hrs-2025]], rating: medium)
-- **The two LEADR LBBAP reports give different cohort sizes and event rates.** The primary report describes 307 attempts, 293 successes (95.4%), 3-month freedom from lead-related major complications of 97.9%, and 6-month freedom of 97.2% (n = 42). The final report describes 316 attempts, 302 successes (95.6%), 3-month freedom of 98.0%, 6-month freedom of 97.7%, and 12-month freedom of 96.8%. The differences are small and reflect different data cuts and longer follow-up, but the success and complication rates cited depend on which report is used. ([[sources/leadr-lbbap-primary-hrs-2026]], rating: high) ([[sources/leadr-lbbap-hrs-2025]], rating: high)
-- **Long-term LBBA lead durability is unknown.** The right-ventricular LEADR trial followed the same lead platform for 3 years and reported 96.5% freedom from lead-related major complications, but the LBBA position involves septal fixation and a different mechanical environment; the LBBAP trial's longest follow-up is 12 months. The 3-year right-ventricular data cannot be extrapolated to the LBBA position. ([[sources/leadr-final-circep-2026]], rating: high) ([[sources/leadr-lbbap-hrs-2025]], rating: high)
-
-## Connections
-
-- Part of [[concepts/Left-Bundle-Branch-Area-Pacing]] — the parent overview
-- Related to [[concepts/LBBAP-Capture-Criteria]] — how capture was confirmed in these cohorts
-- Related to [[concepts/LBBAP-Implantation-Technique]] — procedural determinants of outcome
-- Related to [[concepts/Cardiac-Resynchronization-Therapy]] — the comparator strategy
-- Related to [[concepts/LOT-CRT]] — the hybrid alternative in wide QRS and IVCD
-- Related to [[concepts/Conduction-System-Pacing]] — the wider family
-- Related to [[entities/Heart-Failure]] — the clinical syndrome being treated
-- Related to [[concepts/Electrical-Resynchronization-Metrics]] — why QRS and activation metrics diverge
-- Related to [[concepts/Pacing-Induced-Cardiomyopathy]] — an important indication
-
-## Sources
-
-- [[sources/csp-ehra-2023]]
-- [[sources/csp-jaccep-2023]]
-- [[sources/lbbap-jacc-2019]]
-- [[sources/longterm-lbbap-circep-2021]]
-- [[sources/lbbp-vs-rvp-europace-2020]]
-- [[sources/tricuspid-regurgitation-lbbap-hrs-2023]]
-- [[sources/crp-lbbap-jice-2023]]
-- [[sources/lbbap-crt-jacc-2023]]
-- [[sources/iclas-lbbap-crt-hrs-2025]]
-- [[sources/iclas-hfmref-hrs-2025]]
-- [[sources/lbbp-lvsp-crt-jaccep-2024]]
-- [[sources/left-bundle-crt-ehj-2026]]
-- [[sources/mri-lbbap-hrs-2025]]
-- [[sources/leadr-lbbap-hrs-2025]]
-- [[sources/leadr-lbbap-primary-hrs-2026]]
-- [[sources/leadr-final-circep-2026]]
-- [[sources/lot-crt-hrs-2021]]
-- [[sources/lot-crt-circep-2023]]
-- [[sources/lot-crt-circep-2024]]
-- [[sources/lot-crt-hrs-2025]]
-- [[sources/lot-europace-2026]]
-- [[sources/lot-crt-vt-ane-2026]]
-- [[sources/lbbap-atp-jaccep-2026]]
-- [[sources/his-atp-vt-jce-2023]]
-- [[sources/scar-csp-jce-2023]]
-- [[sources/melos-lbbap-ehj-2022]]
-- [[sources/septal-perforation-hrs-2022]]
-- [[sources/lbb-capture-criteria-hrs-2021]]
-- [[sources/lbbp-vs-lvsp-criteria-jaccep-2021]]
+### Sources
+- [[sources/csp-ehra-2023|EHRA 2023 CSP Implantation]]
+- [[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]]
+- [[sources/csp-jaccep-2023|JACC EP 2023 CSP Review]]
+- [[sources/lbbap-jacc-2019|JACC 2019 LBBAP Review]]
+- [[sources/longterm-lbbap-circep-2021|Long-Term LBBAP (Circ EP 2021)]]
+- [[sources/lbbp-vs-rvp-europace-2020|LBBP vs RVP (Europace 2020)]]
+- [[sources/tricuspid-regurgitation-lbbap-hrs-2023|TR After LBBAP (HRS 2023)]]
+- [[sources/crp-lbbap-jice-2023|ECG-Belt CRP-LBBAP (JICE 2023)]]
+- [[sources/lbbap-crt-jacc-2023|LBBAP-CRT (JACC 2023)]]
+- [[sources/iclas-lbbap-crt-hrs-2025|I-CLAS LVEF ≤50% (HRS 2025)]]
+- [[sources/iclas-hfmref-hrs-2025|I-CLAS HFmrEF (HRS 2025)]]
+- [[sources/lbbp-lvsp-crt-jaccep-2024|LBBP vs LVSP vs BiVP (JACC EP 2024)]]
+- [[sources/left-bundle-crt-ehj-2026|LEFT-BUNDLE-CRT (EHJ 2026)]]
+- [[sources/mri-lbbap-hrs-2025|MADURAI Scar MRI (HRS 2025)]]
+- [[sources/leadr-lbbap-hrs-2025|LEADR LBBAP Final (HRS 2025)]]
+- [[sources/leadr-lbbap-primary-hrs-2026|LEADR LBBAP Primary (HRS 2026)]]
+- [[sources/leadr-final-circep-2026|LEADR RV 3-Yr Final (Circ EP 2026)]]
+- [[sources/lot-crt-hrs-2021|LOT-CRT Multicenter (HRS 2021)]]
+- [[sources/lot-crt-circep-2023|LOT-CRT IVCD (Circ EP 2023)]]
+- [[sources/lot-crt-circep-2024|CSPOT Acute (Circ EP 2024)]]
+- [[sources/lot-crt-hrs-2025|CSPOT Echo (HRS 2025)]]
+- [[sources/lot-europace-2026|LOT-CRT Timing (Europace 2026)]]
+- [[sources/lot-crt-vt-ane-2026|LOT-CRT VT Case (ANE 2026)]]
+- [[sources/lbbap-atp-jaccep-2026|LBBA ATP (JACC EP 2026)]]
+- [[sources/his-atp-vt-jce-2023|His ATP (JCE 2023)]]
+- [[sources/scar-csp-jce-2023|Scar In-Silico CSP (JCE 2023)]]
+- [[sources/melos-lbbap-ehj-2022|MELOS Registry (EHJ 2022)]]
+- [[sources/septal-perforation-hrs-2022|Septal Perforation (HRS 2022)]]
+- [[sources/lbb-capture-criteria-hrs-2021|Physiology-Based Criteria (HRS 2021)]]
+- [[sources/lbbp-vs-lvsp-criteria-jaccep-2021|Direct EP Validation (JACC EP 2021)]]

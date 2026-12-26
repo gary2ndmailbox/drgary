@@ -114,6 +114,7 @@ Sources: [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]], [[sources/svt-esc-2019|E
 - **Post-AF ablation flutter protocol:** Repeat ablation for post-AF ablation atrial flutter is generally deferred beyond a 3-month waiting period unless pharmacotherapy fails.
 - **Tachycardiomyopathy:** ESC 2019 adds a dedicated section recommending Class I/B catheter ablation when SVT causes reversible LV dysfunction [[sources/svt-esc-2019|ESC 2019 SVT]].
 - **Operational safety rule:** Cardioversion equipment must be immediately available whenever adenosine is administered to patients with suspected or known ventricular pre-excitation.
+- **Outpatient intranasal etripamil (post-guideline):** In [[sources/Self-Administered-Intranasal-Lancet-2023|RAPID]] (rating: medium; event-driven RCT, manifest pre-excitation and non-AV-nodal arrhythmias excluded, unpowered for ED visits), self-administered 70 mg intranasal etripamil with an optional 10-minute repeat dose increased 30-minute PSVT conversion versus placebo (64% [63/99] vs 31% [26/85]; absolute difference 33%, 95% CI 19% to 47%; NNT 3.0; HR 2.62, 95% CI 1.66 to 4.15; P<0.0001; median 17.2 vs 53.5 min). Adverse events were mostly mild, transient nasal symptoms without syncope or high-grade AV block, although the first hierarchical secondary endpoint (10-minute conversion, P=0.052) missed significance and real-world safety depends on strict exclusion screening.
 
 ## Knowledge Gaps
 
@@ -139,3 +140,4 @@ Sources: [[sources/svt-aha-2015|ACC/AHA/HRS 2015 SVT]], [[sources/svt-esc-2019|E
 
 - [[sources/svt-aha-2015|2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia]] (very high)
 - [[sources/svt-esc-2019|2019 ESC Guidelines for the Management of Patients with Supraventricular Tachycardia]] (very high)
+- [[sources/Self-Administered-Intranasal-Lancet-2023|RAPID Trial: Self-Administered Intranasal Etripamil in PSVT (Lancet 2023)]] (medium, supplementary)

@@ -38,6 +38,7 @@ Integration across cardiology, oncology, and hematology is the cardinal principl
 - **During treatment:** Match surveillance intensity to drug class, cumulative dose, and baseline risk; manage emerging CTR-CVT early without prematurely halting effective oncology regimens.
 - **First year post-treatment:** Complete an end-of-treatment CV risk assessment (Class I) to stratify long-term follow-up and cardioprotective drug duration.
 - **Long-term survivorship (>1 year):** Provide annual CV risk assessment and risk-factor optimization for high-risk survivors. Childhood cancer survivors treated with anthracyclines ≥250 mg/m² doxorubicin-equivalent or mediastinal RT are at highest long-term risk for cardiomyopathy, CAD, valvular disease, pericardial disease, and arrhythmias and require protocol-based echocardiographic surveillance. ([[sources/Cardio-Oncology-ESC-2022]])
+- **Cellular therapy pathways (BCMA CAR-T):** For multiple myeloma recipients of ide-cel or cilta-cel, [[sources/Cardiovascular-Risk-Management-JACCCardioOncol-2026|JACC: CardioOncology 2026 BCMA CAR-T Review]] (rating: medium) outlines a five-step cardio-oncology pathway (baseline risk-reserve assessment, inpatient/outpatient selection, clinically triggered CRS surveillance, ACS/arrhythmia care, and 2–4 week post-discharge review), emphasizing that baseline CV disease or selected cardiac AL amyloidosis guides monitoring rather than automatically excluding therapy and highlighting CHIP in 19.4% of pre-ASCT stem cell products (5-year CVD 21.1% vs 8.4%, aHR 2.72).
 
 ### HFA-ICOS Baseline Risk Stratification
 
@@ -121,6 +122,7 @@ Heterogeneous risk across malignancy, host susceptibility, and novel targeted/IC
 
 ### Sources
 - [[sources/Cardio-Oncology-ESC-2022]]
+- [[sources/Cardiovascular-Risk-Management-JACCCardioOncol-2026]]
 - [[sources/Hormonal-Rx-AHA-2021]]
 - [[sources/ai-cardiooncology-aha-2025]]
 - [[sources/arrhythmia-cardio-oncology-aha-2021]]

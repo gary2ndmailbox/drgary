@@ -1,100 +1,121 @@
 ---
 dg-publish: true
 title: "Periprocedural CIED Management"
-tags: [cied-management, perioperative-care, leadless-pacemaker, electromagnetic-interference, ICD]
-last_updated: 2026-04-25
+tags: [cied-management, perioperative-care, leadless-pacemaker, electromagnetic-interference, mri, radiotherapy, icd]
+last_updated: 2026-12-26
+aliases: ["Perioperative CIED Management", "CIED Perioperative Care", "CIED MRI Management"]
+summary: "Multidisciplinary three-phase framework for managing transvenous and leadless pacemakers, transvenous/S-ICD/EV-ICD systems, CRT devices, and ILRs around surgery, MRI, and radiotherapy, integrating AHA 2024 and ESC 2021 pacing guidelines."
 ---
 
 # Periprocedural CIED Management
 
-## Definition
-Structured multidisciplinary framework for managing cardiac implantable electronic devices (CIEDs) — including transvenous and leadless pacemakers, transvenous/subcutaneous/extravascular ICDs, CRT devices, and implantable loop recorders — in the periprocedural period. Encompasses preprocedural planning, intraprocedural monitoring and EMI management, and postprocedural device restoration to ensure patient safety and appropriate device function.
+## Introduction
+Periprocedural management of cardiac implantable electronic devices (CIEDs) protects patients with transvenous or [[concepts/Leadless-Pacemakers]], transvenous ICDs, [[entities/S-ICD-and-EV-ICD]], CRT systems, and implantable loop recorders (ILRs) during surgery, magnetic resonance imaging (MRI), and radiotherapy. Care centers on a structured three-phase workflow: preprocedural screening and planning, intraprocedural electromagnetic interference (EMI) mitigation and monitoring, and mandatory postprocedural device restoration.
 
-## Key Concepts
+## Summary of Guidelines and Expert Consensus
 
-### Preprocedural Screening
-- Identify: CIED type (transvenous/leadless PM; transvenous/S-ICD/EV-ICD; CRT; ILR), location, manufacturer, indication, pacing dependency, battery status, and EMI sources ([[sources/periop-cied-aha-2024]], rating: high)
-- Device interrogation within 3 months: pacing burden, battery life, thresholds, sensing parameters, magnet response ([[sources/periop-cied-aha-2024]], rating: high)
-- Manufacturer identified via patient card, chest X-ray, mobile app, or direct company contact ([[sources/periop-cied-aha-2024]], rating: high)
-- Chest X-ray: ICD identified by radiopaque coil on lead; RA + RV leadless devices = dual-chamber leadless PM ([[sources/periop-cied-aha-2024]], rating: high)
-- High arrhythmia burden or recent ICD therapy may warrant cardiac evaluation before elective surgery ([[sources/periop-cied-aha-2024]], rating: high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Preprocedural planning and EMI mitigation | • Screen device type, manufacturer, indication, pacing dependency, battery life, and EMI source within 3 mo<br>• Prefer true bipolar cautery; apply monopolar cautery in short <=5 s bursts with return pad away from device<br>• Reprogram pacing-dependent patients to asynchronous mode (VOO/DOO/AOO) if EMI occurs above umbilicus | • AHA 2024 details device-specific magnet rules (Micra has none; AVEIR magnet harder to activate; Biotronik ICD auto-reactivates at 8 h) and mandates physician-led planning (not industry reps)<br>• ESC 2021 notes bipolar cautery >5 cm from CIED rarely causes EMI and stresses tailored, often minimal intervention | • AHA 2024: scientific statement, no formal COR/LOE ([[sources/periop-cied-aha-2024\|AHA 2024 Peri-op CIED]])<br>• ESC 2021: narrative guidance in Section 11.4 ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021\|ESC 2021 Pacing]]) |
+| ICD deactivation and postprocedural restoration | • Suspend ICD tachytherapy detection/delivery for EMI above umbilicus via magnet or reprogramming<br>• Keep external defibrillation pads immediately available while therapies are off<br>• Re-enable ICD therapies before discharge from monitored care | AHA 2024 highlights reported patient deaths from failure to reactivate ICD therapies and clarifies that magnet application never alters pacing function on any ICD | AHA 2024: scientific statement, no formal COR/LOE |
+| Implantation infection prevention and anticoagulation | • Administer IV antibiotic prophylaxis within 1 h of incision; use chlorhexidine-alcohol skin prep and saline pocket rinse<br>• Prefer cephalic or axillary venous access; avoid heparin bridging<br>• Delay implantation during fever until afebrile >=24 h | ESC 2021 assigns formal Class I to III grades across implantation workflow, including TYRX antibacterial envelope for high-risk reinterventions (IIb/B) | ESC 2021: I/A (antibiotics), IIa/B (chlorhexidine; cephalic/axillary vein), IIa/C (saline rinse; multiple fluoro views; quadripolar CS), IIb/B (envelope), III/A (heparin bridging), III/B (fever) |
+| Magnetic resonance imaging (MRI) | • MRI-conditional systems are safe when entire system (generator plus all leads) meets labeling<br>• Non-MRI-conditional systems without abandoned, epicardial, or damaged leads can be scanned under institutional protocols<br>• Institutional MRI-CIED protocols are mandatory | ESC 2021 upgrades MRI-conditional scanning to I/A and non-conditional intact systems to IIa/B, and adds IIb/C for abandoned transvenous leads when no alternative exists | ESC 2021: I/A (conditional), IIa/B (non-conditional intact), IIb/C (abandoned transvenous leads) |
+| Radiotherapy and temporary pacing | • Avoid direct beam on generator, limit cumulative dose, and minimize neutron-producing photon energy (>6 to 10 MV)<br>• Relocate CIED rarely (only if blocking tumor therapy or selected high-risk cases)<br>• Minimize temporary transvenous pacing duration; use active-fixation externalized lead for prolonged bridging | • ESC 2021 details weekly comprehensive checks for >10 MV neutron-producing therapy and grades temporary pacing modalities formally<br>• AHA 2024 identifies therapeutic radiation as the EMI source most likely to cause device reset | ESC 2021: I/C (temporary TVP for refractory bradycardia), IIa/C (transcutaneous, reversible, bridge, active-fixation externalized lead) |
 
-### Electromagnetic Interference (EMI)
-- **Unipolar cautery** is the principal EMI source; **true bipolar cautery** is safe ([[sources/periop-cied-aha-2024]], rating: high)
-- EMI effects: oversensing → pacing inhibition in PM; false tachytherapy detection → inappropriate ICD shock or ATP ([[sources/periop-cied-aha-2024]], rating: high)
-- Surgery below umbilicus with return pad also below umbilicus → low EMI risk ([[sources/periop-cied-aha-2024]], rating: high)
-- Risk mitigation: bipolar cautery preferred; return electrode contralateral lower limb; monopolar bursts ≤5 s; avoid whole-body return electrodes ([[sources/periop-cied-aha-2024]], rating: high)
-- Low battery voltage → greater EMI susceptibility (protection circuitry is battery-current-dependent) ([[sources/periop-cied-aha-2024]], rating: high)
-- Additional high-risk EMI sources: RF ablation (risk of lead damage), therapeutic radiation (most common cause of reset), GI electrosurgery/argon plasma coagulation, LVAD (frequent cause of reset/inappropriate shocks), cardiac contractility management devices ([[sources/periop-cied-aha-2024]], rating: high)
+## Detailed Discussion
 
-### Magnet Application Principles
-- Transvenous pacemaker: magnet → asynchronous pacing (VOO/DOO) at manufacturer-specific rate ([[sources/periop-cied-aha-2024]], rating: high)
-- **Medtronic Micra VR/AV (leadless): NO magnet response** — must reprogram to VOO asynchronous mode if pacing-dependent with EMI anticipated ([[sources/periop-cied-aha-2024]], rating: high)
-- Abbott AVEIR (leadless): magnet → VOO/DOO, but intracardiac position makes activation difficult; test before OR entry ([[sources/periop-cied-aha-2024]], rating: high)
-- ICD (all types): magnet inhibits tachytherapy detection/delivery but does NOT affect pacing; oversensing and pacing inhibition still possible with magnet in place ([[sources/periop-cied-aha-2024]], rating: high)
-- Biotronik ICD: auto-reactivates tachytherapy after 8 hours of continuous magnet; no audible tone on magnet application (unlike other manufacturers) ([[sources/periop-cied-aha-2024]], rating: high)
-- S-ICD: magnet inhibits tachytherapy; best response with ring-shaped magnet placed directly over generator ([[sources/periop-cied-aha-2024]], rating: high)
-- EV-ICD: magnet inhibits tachytherapy; pause prevention pacing unaffected by magnet ([[sources/periop-cied-aha-2024]], rating: high)
-- Magnet mode may be disabled; test pre-procedurally; unpredictable at end-of-life battery ([[sources/periop-cied-aha-2024]], rating: high)
+### Three-Phase Multidisciplinary Workflow
 
-### Pacing Dependency
-- Pacing dependency increases under anesthesia and pharmacological agents ([[sources/periop-cied-aha-2024]], rating: high)
-- Non-pacemaker-dependent patients may still have inadequate intrinsic rate for procedural hemodynamic demands ([[sources/periop-cied-aha-2024]], rating: high)
-- If pacing-dependent + EMI above umbilicus: asynchronous mode (VOO/DOO/AOO) or stable magnet application ([[sources/periop-cied-aha-2024]], rating: high)
-- Magnet application to ICD has no effect on pacing function — ICD patients who are also pacing-dependent require reprogramming, not just magnet ([[sources/periop-cied-aha-2024]], rating: high)
+| Phase | Core Required Actions | Key Safety Checkpoints |
+| --- | --- | --- |
+| Phase 1: Advance preprocedural planning | • Identify CIED type, manufacturer, location, indication, pacing dependency, battery status, and EMI source<br>• Interrogate device within 3 mo (thresholds, sensing, pacing burden, magnet response)<br>• Identify unknown hardware via card, app, company records, or CXR (coil = ICD; RA + RV capsules = dual-chamber leadless) | • Physician leads recommendations (industry-employed allied professionals must NOT bear primary responsibility per HRS 2023)<br>• High VA burden or recent ICD therapy prompts cardiac evaluation pre-surgery |
+| Phase 2: Day of procedure and intraprocedural | • Review plan for interval changes and test magnet response in monitored setting<br>• Continuous telemetry plus plethysmography or arterial BP backup if EMI degrades ECG<br>• Apply bipolar cautery, contralateral lower-limb return pad, and monopolar bursts <=5 s; avoid whole-body return pads | • External defibrillator/transcutaneous pacing pads immediately ready if ICD deactivated<br>• Telemetry pacing spikes are algorithmic and may disappear at low output |
+| Phase 3: Postprocedural restoration | • Re-enable ICD therapies and restore baseline programming BEFORE leaving monitored care<br>• Document all reprogramming in the EHR<br>• Interrogate device after cardiac arrest, ICD therapy, external defibrillation, RF ablation, or suspected reset | Patient deaths reported after failure to reactivate ICD therapies post-elective procedures |
 
-### Transvenous Devices
-- Unipolar sensing more susceptible to EMI than bipolar sensing ([[sources/periop-cied-aha-2024]], rating: high)
-- Avoid ipsilateral central venous access (venous stenosis, infection, lead dislodgement risk) ([[sources/periop-cied-aha-2024]], rating: high)
-- Guide wires near dual-coil ICD leads → risk of VA induction or high-voltage shorting of ICD circuitry ([[sources/periop-cied-aha-2024]], rating: high)
-- Surgical intervention near CIED pocket → infection, device damage, lead dislodgement; consult CIED team ([[sources/periop-cied-aha-2024]], rating: high)
-- **Conduction system pacing (HBP/LBBP) leads**: HBP sites have higher risk of elevated thresholds or microdislodgement compared to RV apical or LBBP sites ([[sources/periop-cied-aha-2024]], rating: high)
+### Device-Specific Magnet Responses and Key Caveats
 
-### Leadless Devices
-- Not palpable; chest X-ray identifies position and number (RA + RV = dual-chamber leadless system) ([[sources/periop-cied-aha-2024]], rating: high)
-- Two US-approved systems: Medtronic Micra (VR/AV) and Abbott AVEIR (VR/DR) ([[sources/periop-cied-aha-2024]], rating: high)
-- Can be programmed "off" (unlike most transvenous pacemakers) ([[sources/periop-cied-aha-2024]], rating: high)
-- AVEIR DR: only commercially available dual-chamber leadless PM; two separate devices (RA + RV) communicating locally for dual-chamber sensing and pacing ([[sources/periop-cied-aha-2024]], rating: high)
-- Micra rate response: accelerometer-based; AVEIR rate response: blood temperature sensing ([[sources/periop-cied-aha-2024]], rating: high)
+| Device Class | Magnet Response | Critical Clinical Caveat |
+| --- | --- | --- |
+| Transvenous PM / CRT-P | Asynchronous pacing (VOO/DOO) at manufacturer/battery-specific rate | Abbott/Boston Scientific magnet mode can be programmed off; Biotronik gives 10 asynchronous beats then reverts; test pre-op |
+| Medtronic Micra VR/AV (leadless) | None | Must reprogram to VOO if pacing-dependent with EMI above umbilicus; cannot be palpated |
+| Abbott Aveir VR/DR (leadless) | VOO/DOO at 100 bpm x 5 s, then battery-based rate | Intracardiac depth and body habitus impede activation; verify before OR entry |
+| Transvenous ICD / CRT-D | Inhibits tachytherapy detection/delivery; NO effect on pacing | Oversensing and pacing inhibition still occur; Biotronik auto-reactivates after 8 h continuous magnet |
+| S-ICD (Boston Scientific) | Inhibits tachytherapy | No long-term or emergency bradycardia pacing; ring magnet placed directly over left midaxillary generator |
+| EV-ICD (Medtronic) | Inhibits tachytherapy | Pause-prevention pacing (40 bpm) unaffected; ATP and emergency bradycardia pacing available |
+| Implantable loop recorder (ILR) | Magnet may trigger data communication | Negligible surgical risk; download prior data, log procedure time, remove if inside incision |
 
-### Subcutaneous and Extravascular ICDs
-- S-ICD (Boston Scientific): generator in left midaxillary line; shock coil superficial to sternum; no long-term bradycardia pacing; emergency bradycardia pacing NOT possible ([[sources/periop-cied-aha-2024]], rating: high)
-- EV-ICD (Medtronic): shock coil substernal; no long-term bradycardia pacing; ATP + pause prevention pacing (40 bpm) possible; emergency bradycardia pacing IS possible ([[sources/periop-cied-aha-2024]], rating: high)
-- Both systems use widely spaced electrode recordings → more EMI-susceptible than transvenous bipolar ([[sources/periop-cied-aha-2024]], rating: high)
-- Keep pulse generator and defibrillation electrode out of cautery current path ([[sources/periop-cied-aha-2024]], rating: high)
+- **Pacing dependency under anesthesia:** Autonomic shifts and anesthetic agents can unmask or increase pacing dependency; even non-dependent patients may lack adequate intrinsic rate for surgical hemodynamics ([[sources/periop-cied-aha-2024|AHA 2024 Peri-op CIED]], rating: high).
+- **Magnet and battery limits:** Magnet responses become unpredictable near end-of-service battery voltage; low battery also heightens EMI susceptibility because protection circuitry depends on battery current.
 
-### Implantable Loop Recorders
-- EMI can cause inappropriate episode storage or suppression of episode storage ([[sources/periop-cied-aha-2024]], rating: high)
-- Extract pre-procedural data; record accurate procedure date/time; consider removal if within surgical incision area ([[sources/periop-cied-aha-2024]], rating: high)
-- MRI: minimal device risk; imaging artifacts near ILR ([[sources/periop-cied-aha-2024]], rating: high)
+### EMI Sources and Device-Specific Vulnerabilities
 
-### Multidisciplinary Workflow
-- **Advance planning**: CIED team → periprocedural plan → communicate to surgical/anaesthesia teams ([[sources/periop-cied-aha-2024]], rating: high)
-- **Day of procedure**: review plan for interval changes; test magnet response; external defibrillator/transcutaneous pacing immediately available if ICD deactivated ([[sources/periop-cied-aha-2024]], rating: high)
-- Programming responsibility: physician only — HRS 2023 states industry-employed allied professionals should NOT be primarily responsible for perioperative recommendations ([[sources/periop-cied-aha-2024]], rating: high)
-- **Intraprocedural**: continuous telemetry; plethysmography/arterial BP as alternative if telemetry compromised by EMI; pacing spikes on telemetry are algorithmically displayed and may be absent at low pacing output ([[sources/periop-cied-aha-2024]], rating: high)
-- **Postprocedural (critical)**: re-enable ICD therapies before discharge from monitored setting — **patient deaths reported after failure to reactivate** ([[sources/periop-cied-aha-2024]], rating: high)
-- All reprogramming documented in EHR; interrogate device if major intraprocedural events (cardiac arrest, ICD therapy, external defibrillation, suspected device reset) ([[sources/periop-cied-aha-2024]], rating: high)
+| Source or Hardware Scenario | Risk Mechanism and Level | Mitigation Strategy |
+| --- | --- | --- |
+| Unipolar cautery above umbilicus (or abdominal generator) | Oversensing, pacing inhibition, inappropriate ICD shock/ATP; reset uncommon | Bipolar cautery preferred; monopolar bursts <=5 s; contralateral lower-limb return pad |
+| Unipolar cautery below umbilicus (return pad below) | Low EMI risk; bipolar >5 cm from CIED rarely interferes | Usually no reprogramming needed |
+| RF catheter ablation | High risk with prolonged energy near leads; lead damage/threshold shift | Check sensing, impedance, and thresholds post-ablation |
+| Therapeutic radiation (photon >6 to 10 MV or >2 Gy) | Most common cause of soft-error reset (secondary neutrons) or hard error (direct beam) | Limit beam energy (<=6 to 10 MV), shield/avoid direct beam; weekly check if >10 MV (ESC 2021) |
+| GI electrosurgery, APC, lithotripsy, nerve stimulators, LVAD | Oversensing, reset, or inappropriate shocks (LVAD frequently interacts) | Advance EP consultation and tailored monitoring |
+| Ipsilateral central venous access / dual-coil ICD wires | Venous stenosis, infection, dislodgement, VA induction, or HV circuit shorting | Avoid ipsilateral access; keep guidewires clear of dual-coil leads |
+| Conduction system pacing (HBP vs LBBAP) | HBP carries higher risk of threshold rise or microdislodgement than RV or LBBP | Monitor thresholds closely after nearby instrumentation |
+| S-ICD / EV-ICD widely spaced sensing | Higher EMI susceptibility than transvenous bipolar sensing | Keep generator and defibrillation coil out of cautery current path |
 
-### MRI with CIEDs
-- Most contemporary CIEDs are MRI-conditional (FDA-labeled provided specific conditions met) ([[sources/periop-cied-aha-2024]], rating: high)
-- Entire system must be MRI-conditional: abandoned leads or non-conditional components invalidate conditional status ([[sources/periop-cied-aha-2024]], rating: high)
-- Institution-specific MRI-CIED protocols mandatory ([[sources/periop-cied-aha-2024]], rating: high)
+### ESC 2021 Implantation Workflow and Complication Rates
 
-## Contradictions / Open Questions
-- Remote CIED programming is not yet available for most devices — future capability could streamline periprocedural workflows ([[sources/periop-cied-aha-2024]], rating: high)
-- Evidence base is largely expert consensus; limited RCTs specifically addressing periprocedural CIED management outcomes ([[sources/periop-cied-aha-2024]], rating: high)
-- Optimal workflows are institution-specific; no single best model exists — anesthesia-based, EP-based, and hybrid models are all described ([[sources/periop-cied-aha-2024]], rating: high)
+| Perioperative / Procedural Element | ESC 2021 Grade | Reported Complication Rates (ESC 2021 Table 12) |
+| --- | --- | --- |
+| IV antibiotic prophylaxis within 1 h of incision | I/A | CIED infection <12 mo: 0.7% to 1.7% (>12 mo: 1.1% to 4.6%) |
+| Chlorhexidine-alcohol over povidone-iodine-alcohol | IIa/B | Any CIED complication: 5% to 15% |
+| Cephalic or axillary vein first choice (subclavian 7.8x higher complications) | IIa/B | Pneumothorax: 0.5% to 2.2%; DVT: 0.1% to 2.6% |
+| Normal saline pocket rinse; multiple fluoro views; quadripolar CS lead | IIa/C | Lead reintervention: 1.0% to 5.9% (LV 4.3%, RA 2.3%, RV 2.2%) |
+| Antibacterial envelope (reinterventions / high-risk) | IIb/B | WRAP-IT: 0.7% vs 1.2% (HR 0.60, P=0.04; see [[concepts/CIED-Infection-and-Lead-Extraction]]) |
+| Mid-ventricular septal pacing (high perforation risk) | IIb/C | Cardiac perforation: 0.3% to 0.7%; CS dissection/perforation: 0.7% to 2.1% |
+| Avoid heparin bridging | III/A | Pocket hematoma: 2.1% to 5.3% |
+| Delay implantation during fever until afebrile >=24 h | III/B | 30-day mortality: 0.8% to 1.4%; TR: 5% to 15%; PM syndrome: 1% to 20% |
 
-## Connections
-- Related to [[concepts/Perioperative-Cardiovascular-Assessment]] — broader AHA 2024 perioperative framework; CIED management is a specialized component
-- Related to [[concepts/Conduction-System-Pacing]] — HBP/LBBP periprocedural threshold and dislodgement risks
-- Related to [[concepts/His-Bundle-Pacing]] — elevated threshold and microdislodgement risk perioperatively
-- Related to [[concepts/Left-Bundle-Branch-Area-Pacing]] — safer perioperative threshold profile than HBP
-- Related to [[entities/Atrial-Fibrillation]] — AF and SVT as triggers for inappropriate ICD therapies perioperatively
-- Related to [[entities/Heart-Failure]] — CRT device management; ICD indications in HF
-- Related to [[entities/DCM]] — ICD/CRT as common implantation indication
-- Related to [[entities/HCM]] — ICD as common implantation indication
+- **Temporary pacing note:** Transvenous temporary pacing increases permanent CIED infection risk and carries perforation, delirium, and dislodgement risks. Prefer the shortest duration possible, use jugular access if ipsilateral permanent implant is planned, and deploy an active-fixation externalized lead for prolonged bridging (ESC 2021 IIa, C) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]], rating: very high).
 
-## Sources
+### MRI and Radiotherapy Protocols
+
+| Modality | Scenario | Recommendation and Monitoring |
+| --- | --- | --- |
+| MRI | Entire system MRI-conditional (generator + all leads) | Safe under labeled conditions and institutional protocol (ESC 2021 I/A) |
+| MRI | Non-MRI-conditional intact system (no abandoned/epicardial/damaged leads) | Scanning permissible under structured institutional protocol (ESC 2021 IIa/B) |
+| MRI | Abandoned transvenous leads | Consider only if no alternative imaging exists (ESC 2021 IIb/C) |
+| MRI | Implantable loop recorder (ILR) | Minimal device risk; local imaging artifact possible |
+| Radiotherapy | Photon energy <=6 to 10 MV, cumulative dose <=2 Gy | Low risk; comprehensive PM check before and after course; avoid direct beam |
+| Radiotherapy | Cumulative dose >2 Gy (moderate) or >10 Gy (high risk) | Estimate/measure dose to device and shield; rare relocation only if blocking tumor plan |
+| Radiotherapy | Neutron-producing beam >10 MV (or proton therapy) | Weekly comprehensive PM evaluation during treatment (ESC 2021 Figure 15); proton data limited |
+
+## Other Subtopics & Evidences
+
+### Remote Monitoring, Leadless Nuances, and Sports
+- **Remote monitoring:** Reduces in-office visits (ESC 2021 I, A) and monitors recalled/advisory hardware (I, C); stable single- and dual-chamber pacemakers with remote monitoring can extend in-office checks to 24 months (IIa, A), while CRT-P and HBP use remote checks every 6 months with annual in-office visits ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]).
+- **Leadless device nuances:** Both Medtronic Micra and Abbott Aveir can be programmed off (unlike most transvenous pacemakers); rate response uses an accelerometer in Micra and blood temperature in Aveir ([[sources/periop-cied-aha-2024|AHA 2024 Peri-op CIED]]). See [[concepts/Leadless-Pacemakers]].
+- **Sports participation:** Avoid contact sports (e.g., rugby, martial arts) to prevent pocket hematoma or lead damage; use protective shields for ball sports and consider lateral access or submuscular placement based on arm dominance ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]).
+
+## Knowledge Gaps
+- **Limited RCT evidence for workflows:** Most perioperative CIED recommendations rest on expert consensus rather than randomized trials comparing anesthesia-based, EP-based, or hybrid care models ([[sources/periop-cied-aha-2024|AHA 2024 Peri-op CIED]]).
+- **Remote programming absent:** Most devices lack remote reprogramming capability, keeping in-person staffing mandatory for surgical reprogramming.
+- **Proton radiotherapy uncertainty:** Secondary neutron production exceeds photon beams, yet clinical CIED data remain insufficient for formal guidance ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]).
+- **Abandoned leads in MRI:** Safety evidence remains limited (ESC 2021 IIb, C), and device-specific exceptions continue to evolve.
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Perioperative-Cardiovascular-Assessment]]: broader AHA 2024 perioperative evaluation framework
+- [[concepts/Leadless-Pacemakers]]: Micra and Aveir design, indications, and perioperative magnet differences
+- [[concepts/CIED-Infection-and-Lead-Extraction]]: infection prevention, WRAP-IT, diagnosis, and extraction
+- [[concepts/Permanent-Pacing-Indications]]: primary device selection and pacing indications
+- [[concepts/Conduction-System-Pacing]]: HBP and LBBAP threshold and dislodgement considerations
+- [[concepts/His-Bundle-Pacing]]: elevated perioperative threshold/microdislodgement risk
+- [[concepts/Left-Bundle-Branch-Area-Pacing]]: more stable perioperative threshold profile than HBP
+- [[entities/S-ICD-and-EV-ICD]]: subcutaneous and extravascular ICD perioperative precautions
+- [[entities/Atrial-Fibrillation]]: SVT triggers for inappropriate ICD shocks perioperatively
+- [[entities/Heart-Failure]]: CRT perioperative management and ICD indications
+- [[entities/DCM]]: common ICD/CRT indication
+- [[entities/HCM]]: common ICD indication
+
+### Sources
 - [[sources/periop-cied-aha-2024]]
+- [[sources/Cardiac-Pacing-Cardiac-EHJ-2021]]
