@@ -99,8 +99,7 @@ Moderate aortic stenosis, transcatheter aortic-valve replacement, clinical surve
 
 ## Key Concepts Mentioned
 
-- [[concepts/Moderate-Aortic-Stenosis]] — the population, at-risk features and trial result
-- [[concepts/Aortic-Stenosis]] — grading, staging and indications for intervention
+- [[concepts/Aortic-Stenosis]] — grading, staging, moderate AS at-risk features, PROGRESS result, and indications for intervention
 - [[concepts/Valvular-Heart-Disease]] — the parent disease framework
 - [[concepts/TAVI]] — procedural platform and trial context
 - [[entities/HFpEF]] — heart-failure events in a predominantly preserved-LVEF population

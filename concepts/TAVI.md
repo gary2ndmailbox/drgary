@@ -79,7 +79,7 @@ Why CEP fails clinically: it intercepts only embolism (missing hemorrhagic/hypop
 
 ### Related Topics
 
-- [[concepts/Aortic-Stenosis]] · [[concepts/Moderate-Aortic-Stenosis]] · [[concepts/PCI-Before-TAVI]] · [[concepts/Structural-Valve-Deterioration]] · [[concepts/Aortic-Regurgitation]] · [[entities/Bicuspid-Aortic-Valve]] · [[concepts/Valvular-Heart-Disease]]
+- [[concepts/Aortic-Stenosis]] · [[concepts/PCI-Before-TAVI]] · [[concepts/Structural-Valve-Deterioration]] · [[concepts/Aortic-Regurgitation]] · [[entities/Bicuspid-Aortic-Valve]] · [[concepts/Valvular-Heart-Disease]]
 - [[entities/Atrial-Fibrillation]] · [[entities/Chronic-Coronary-Disease]] · [[concepts/Perioperative-Cardiovascular-Assessment]] · [[entities/Ischemic-Stroke]]
 
 ### Sources

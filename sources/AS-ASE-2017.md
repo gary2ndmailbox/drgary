@@ -79,7 +79,6 @@ aortic stenosis, LVOT diameter, continuity equation, dimensionless index, veloci
 ## Key Concepts Mentioned
 
 - [[concepts/Aortic-Stenosis]]
-- [[concepts/Moderate-Aortic-Stenosis]]
 - [[concepts/Valvular-Heart-Disease]]
 - [[concepts/Valvular-and-Structural-Echocardiography]]
 

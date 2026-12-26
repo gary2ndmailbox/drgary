@@ -59,7 +59,6 @@ aortic stenosis, multimodality imaging, EACVI consensus 2023, CT calcium score, 
 ## Key Concepts Mentioned
 
 - [[concepts/Aortic-Stenosis]]
-- [[concepts/Moderate-Aortic-Stenosis]]
 - [[concepts/TAVI]]
 - [[concepts/Valvular-Heart-Disease]]
 - [[concepts/Valvular-and-Structural-Echocardiography]]

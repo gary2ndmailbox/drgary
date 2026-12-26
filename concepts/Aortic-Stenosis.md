@@ -3,7 +3,7 @@ dg-publish: true
 title: "Aortic Stenosis"
 tags: [valvular-heart-disease, aortic-stenosis, calcific-aortic-valve-disease, guidelines]
 last_updated: 2026-12-26
-aliases: ["AS", "Severe AS", "Calcific Aortic Stenosis", "CAVD", "CAVD Mechanisms"]
+aliases: ["AS", "Severe AS", "Calcific Aortic Stenosis", "CAVD", "CAVD Mechanisms", "Moderate Aortic Stenosis", "Moderate AS"]
 summary: "Disease hub for aortic stenosis covering grading, discordant workup, CAVD molecular pathogenesis (absorbed), asymptomatic timing (EARLY TAVR, RECOVERY), SAVR vs TAVI, and spoke navigation."
 ---
 
@@ -13,7 +13,6 @@ summary: "Disease hub for aortic stenosis covering grading, discordant workup, C
 
 Aortic stenosis (AS) is progressive obstruction of left ventricular (LV) outflow caused by fibrocalcific leaflet remodeling, bicuspid morphology, or rheumatic disease. Untreated severe symptomatic AS carries poor survival, whereas grading turns on mean gradient and transvalvular flow. This hub integrates diagnostic workup, calcific aortic valve disease (CAVD) molecular mechanisms, and intervention timing across its dedicated spokes.
 
-- [[concepts/Moderate-Aortic-Stenosis|Moderate Aortic Stenosis]]: At-risk moderate AS phenotypes, PROGRESS (2026), and TAVR UNLOAD (2025)
 - [[concepts/TAVI|TAVI]]: Platforms, access, 5–10-year durability, antithrombotics, and cerebral embolic protection
 - [[concepts/PCI-Before-TAVI|PCI Before TAVI]]: Pre-TAVI coronary screening, NOTION-3, FFR in AS, and DAPT trade-offs
 - [[concepts/Structural-Valve-Deterioration|Structural Valve Deterioration]]: Unified SVD definitions, HALT, thrombosis, and valve-in-valve durability
@@ -25,6 +24,7 @@ Aortic stenosis (AS) is progressive obstruction of left ventricular (LV) outflow
 | --- | --- | --- | --- |
 | Symptomatic Severe AS | Intervene in high-gradient severe AS and confirmed low-flow low-gradient (LFLG) severe AS with reduced LVEF; avoid intervention in pseudo-severe AS ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high) | Confirmed preserved-LVEF LFLG severe AS is Class IIa after multimodality calcium/workup | ESC: I (high-gradient & LFLG rLVEF); IIa (LFLG pLVEF) |
 | Asymptomatic Severe AS | • LVEF <50% without other cause mandates intervention<br>• Early intervention supported before symptom onset in low-risk severe AS ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high; [[sources/VHD-AHA-2020\|ACC/AHA 2020]], rating: very high) | • ESC 2025: single Class IIa if LVEF ≥50%, normal exercise test, and low risk (adverse features reinforce)<br>• AHA 2020: requires a named adverse feature (Vmax ≥5 m/s, ≥0.3 m/s/y, BNP >3×, abnormal ETT, or LVEF <60%) | Class I (LVEF <50%) / IIa (early low-risk) |
+| Moderate AS (Stage B) | • Clinical and echo surveillance every 1–2 years; defer AVR until severe AS or another surgical indication develops<br>• Optimize four-pillar GDMT first when HFrEF coexists ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high; [[sources/VHD-AHA-2020\|ACC/AHA 2020]], rating: very high) | • AHA 2020 lists SAVR as IIb during other open-heart surgery<br>• Post-guideline PROGRESS (2026) reduced death/HF events in at-risk moderate AS; TAVR UNLOAD (2025) was underpowered and neutral on win ratio | No routine AVR indication / No formal COR/LOE |
 | Mode of Intervention (SAVR vs TAVI) | Integrate anatomy, life expectancy, procedural risk, durability, and informed patient preference ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high; [[sources/VHD-AHA-2020\|ACC/AHA 2020]], rating: very high) | • ESC 2025: Heart Team judgment without rigid age bands<br>• AHA 2020: fixed age bands (<65 SAVR; 65–80 either; >80 transfemoral TAVI) | AHA: I/A (by age/risk); ESC: I (Heart Team SDM) |
 | Prosthesis Selection (MHV vs BHV) | Individualize by age, bleeding/OAC risk, and lifetime valve-in-valve planning | • ESC 2025: MHV <60 y, BHV ≥65 y<br>• AHA 2020: MHV <50 y, individualized 50–65 y, BHV >65 y | No single uniform cutoff |
 | Concomitant Disease & NCS | • Replace severe AS during other cardiac surgery (I); moderate AS during other valve surgery (IIa) or CABG/aorta (IIb)<br>• Defer elective NCS for severe symptomatic AS ([[sources/periop-aha-2024\|AHA/ACC 2024]], rating: very high) | Exercise testing is **contraindicated (Class III: Harm)** in symptomatic severe AS | I (severe AS at other surgery) / III: Harm (ETT if symptomatic) |
@@ -61,7 +61,11 @@ Accurate AS grading requires standardized acquisition because small errors in LV
 | --- | --- | --- | --- |
 | EARLY TAVR ([[sources/tavi-earlytavr-nejm-2025\|EARLY TAVR]], rating: very high) | n=901, mean age 75.8, STS 1.8%, LVEF ≥50%, neg ETT 90.6%, Vmax 4.3 m/s; SAPIEN 3/3 Ultra vs surveillance (median 3.8 y) | Death, stroke, or unplanned CV hosp: **26.8% vs 45.3% (HR 0.50, 0.40–0.63)** | • Death: 8.4% vs 9.2% (HR 0.93, NS)<br>• Stroke: 4.2% vs 6.7% (HR 0.62, NS)<br>• Driven by hosp (HR 0.43); 87.0% crossed over at median 11.1 mo; subclinical damage rose during waiting (NT-proBNP 298.6→462.2, KCCQ −14.8, 6MWT −46.4 m) |
 | RECOVERY ([[sources/as-recovery-nejm-2026\|RECOVERY]], rating: very high) | n=145, very severe AS (AVA ≤0.75 cm², Vmax ≥4.5 m/s), Korea; early SAVR vs conservative (median 12 y) | Operative or CV death: **3% vs 24% (HR 0.10, 0.02–0.43)** | • All-cause death: **15% vs 32% (HR 0.42, 0.21–0.86)**<br>• Small, single-country, excluded age >80 and major comorbidity |
-| PROGRESS ([[sources/TAVR-ModAS-NEJM-2026\|PROGRESS]], rating: very high) | n=744, moderate AS + ≥1 at-risk feature (96.4% symptomatic); TAVR vs surveillance (2 y) | Death or HF event: **16.7% vs 23.9% (HR 0.67, 0.48–0.93; P=0.02)** | • Death: 8.4% vs 7.3% (HR 1.14, NS)<br>• 57.4% crossed over; full detail on [[concepts/Moderate-Aortic-Stenosis\|Moderate AS]] |
+| PROGRESS ([[sources/TAVR-ModAS-NEJM-2026\|PROGRESS]], rating: very high) | n=744, moderate AS + ≥1 at-risk feature (96.4% symptomatic, preserved LVEF); TAVR vs surveillance (2 y) | Death or HF event: **16.7% vs 23.9% (HR 0.67, 0.48–0.93; P=0.02)** | • Death: 8.4% vs 7.3% (HR 1.14, NS)<br>• HF event: 10.8% vs 19.0% (HR 0.55); 57.4% crossed over<br>• Sustained KCCQ ≥10-pt gain: 39.0% vs 23.2%; 30-d death 0%, stroke 0.8%, PPM 13.0% |
+| TAVR UNLOAD ([[sources/Transcatheter-Aortic-Valve-JACC-2025\|TAVR UNLOAD]], rating: high) | n=178, HFrEF (LVEF 20–50%, mean 39%), moderate AS; TAVR vs CASS (median 23 mo; stopped early from n=600) | Hierarchical win ratio: **1.31 (0.91–1.88; P=0.14)** | • All-cause death: 39.3% vs 39.3% (HR 0.98)<br>• 1-y KCCQ: +12.8 vs +3.2 pts (P=0.018); 43% crossed over (median 12 mo)<br>• 30-d death 0%, stroke 1.1%, PPM 4.5% |
+
+- **Moderate AS grading & at-risk phenotypes:** Moderate AS spans **AVA 1.0–1.5 cm²**, **Vmax 3.0–3.9 m/s**, or **mean gradient 20–39 mmHg** (~16% of community referrals are misclassified; verify LVOT/BP/DSE/CT AVC before labeling). In PROGRESS, enrolled at-risk features clustered (72% ≥2 features): valve-related symptoms (96.4%), grade ≥2 diastolic dysfunction (43.8%), LVEF <60% (~25%), elevated AV calcium >1,200/2,000 AU (23–28%), NT-proBNP >3× ULN (21–22%), recent AF (18–21%), and SVi <35 mL/m² (8–14%); during waiting before delayed AVR, KCCQ fell 9.3 points ([[sources/TAVR-ModAS-NEJM-2026|PROGRESS]], rating: very high).
+- **HFrEF surveillance implication:** In TAVR UNLOAD, LVEF improved similarly on GDMT in both arms (TAVR 39.3%→44.2%, non-converted CASS 38.3%→43.5%), while 43% progressed/crossed over by 12 months, supporting ~6-month echo surveillance in HFrEF with moderate AS rather than universal preemptive TAVR ([[sources/Transcatheter-Aortic-Valve-JACC-2025|TAVR UNLOAD]], rating: high).
 
 ### Calcific Aortic Valve Disease (CAVD) Molecular Mechanisms
 
@@ -96,7 +100,7 @@ Across low- to high-risk symptomatic patients, TAVI matches SAVR for death/strok
 
 ### Related Topics
 
-- [[concepts/Valvular-Heart-Disease]] · [[concepts/Moderate-Aortic-Stenosis]] · [[concepts/TAVI]] · [[concepts/PCI-Before-TAVI]] · [[concepts/Structural-Valve-Deterioration]]
+- [[concepts/Valvular-Heart-Disease]] · [[concepts/TAVI]] · [[concepts/PCI-Before-TAVI]] · [[concepts/Structural-Valve-Deterioration]]
 - [[entities/Bicuspid-Aortic-Valve]] · [[concepts/Aortic-Regurgitation]] · [[entities/ATTR-Amyloidosis]] · [[concepts/Lipoprotein-a]] · [[concepts/Clonal-Hematopoiesis]]
 - [[concepts/Perioperative-Cardiovascular-Assessment]] · [[concepts/RHC-Technique-and-Measurement]] · [[entities/Heart-Failure]]
 
@@ -110,6 +114,7 @@ Across low- to high-risk symptomatic patients, TAVI matches SAVR for death/strok
 - [[sources/tavi-earlytavr-nejm-2025]]
 - [[sources/as-recovery-nejm-2026]]
 - [[sources/TAVR-ModAS-NEJM-2026]]
+- [[sources/Transcatheter-Aortic-Valve-JACC-2025]]
 - [[sources/tavr-dedicate-nejm-2024]]
 - [[sources/tavr-partner3-5yr-nejm-2023]]
 - [[sources/Transcatheter-Surgical-Aortic-NEJM-2026]]

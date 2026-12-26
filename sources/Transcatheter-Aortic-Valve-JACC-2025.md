@@ -54,7 +54,6 @@ TAVR UNLOAD, moderate aortic stenosis, HFrEF, TAVR, clinical surveillance, win r
 
 ## Key Concepts Mentioned
 
-- [[concepts/Moderate-Aortic-Stenosis]]
 - [[concepts/Aortic-Stenosis]]
 - [[concepts/TAVI]]
 - [[entities/HFrEF]]

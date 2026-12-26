@@ -13,7 +13,7 @@ summary: "Master hub for acquired aortic, mitral, tricuspid, infective endocardi
 
 Valvular heart disease (VHD) encompasses acquired stenosis, regurgitation, or mixed lesions of the aortic, mitral, tricuspid, and pulmonary valves, alongside infective endocarditis and structural interventions. Degenerative disease predominates in aging high-income populations, while [[entities/Rheumatic-Heart-Disease|rheumatic heart disease]] drives global VHD mortality. Care centers on multimodality staging and regional Heart Valve Centers.
 
-- **Aortic Valve Disease:** [[concepts/Aortic-Stenosis|Aortic Stenosis]] (with [[concepts/Moderate-Aortic-Stenosis|Moderate AS]], [[concepts/TAVI|TAVI]], and [[concepts/PCI-Before-TAVI|PCI Before TAVI]]), [[concepts/Aortic-Regurgitation|Aortic Regurgitation]], and [[entities/Bicuspid-Aortic-Valve|Bicuspid Aortic Valve]]
+- **Aortic Valve Disease:** [[concepts/Aortic-Stenosis|Aortic Stenosis]] (incl. moderate AS, with [[concepts/TAVI|TAVI]] and [[concepts/PCI-Before-TAVI|PCI Before TAVI]]), [[concepts/Aortic-Regurgitation|Aortic Regurgitation]], and [[entities/Bicuspid-Aortic-Valve|Bicuspid Aortic Valve]]
 - **Mitral Valve Disease:** [[concepts/Mitral-Regurgitation|Mitral Regurgitation]] (with [[concepts/Primary-Mitral-Regurgitation|Primary MR]], [[concepts/Secondary-Mitral-Regurgitation|Secondary MR]], and [[entities/Mitral-Valve-Prolapse|Mitral Valve Prolapse]]), [[concepts/Mitral-Stenosis|Mitral Stenosis]], and [[entities/Rheumatic-Heart-Disease|Rheumatic Heart Disease]]
 - **Tricuspid Valve Disease:** [[concepts/Tricuspid-Regurgitation|Tricuspid Regurgitation]] and [[concepts/Tricuspid-Transcatheter-Intervention|Tricuspid Transcatheter Intervention]]
 - **Prosthetic Durability & Infection:** [[concepts/Structural-Valve-Deterioration|Structural Valve Deterioration]], [[concepts/Infective-Endocarditis|Infective Endocarditis]], and [[concepts/Blood-Culture-Negative-Endocarditis|BCNE]]
@@ -62,7 +62,7 @@ Regional networks link community cardiologists, general hospitals (uncomplicated
 
 ### Landmark 2024–2026 Shifts Across Valve Domains
 
-- **Moderate AS with at-risk features (PROGRESS, n=744):** Early TAVR lowered 2-year death or HF events vs surveillance (16.7% vs 23.9%, HR 0.67), driven by HF hospitalizations; 57.4% crossed over ([[sources/TAVR-ModAS-NEJM-2026|PROGRESS]], rating: very high). See [[concepts/Moderate-Aortic-Stenosis]].
+- **Moderate AS with at-risk features (PROGRESS, n=744):** Early TAVR lowered 2-year death or HF events vs surveillance (16.7% vs 23.9%, HR 0.67), driven by HF hospitalizations; 57.4% crossed over ([[sources/TAVR-ModAS-NEJM-2026|PROGRESS]], rating: very high). See [[concepts/Aortic-Stenosis]].
 - **Severe TR + advanced HF (TRIC-I-HF, n=360):** First positive hard-outcome T-TEER RCT (win ratio 2.42; 3-year death/HFH HR 0.40), reinforcing ESC 2025 Class IIa/A (previously supported by TRILUMINATE Pivotal and [[sources/TR-TEER-JAMA-2025|Tri.Fr]]) ([[sources/TRIC-I-HF-NEJM-2026|TRIC-I-HF]], rating: very high). See [[concepts/Tricuspid-Transcatheter-Intervention]].
 - **Infective endocarditis modernization:** The [[sources/2023-ESC-Guidelines-EHJ-2023-2|2023 ESC Endocarditis Guidelines]] (rating: very high) and [[sources/Duke-IE-ClinInfect-2023|2023 Duke-ISCVID]] (rating: high) mandate Endocarditis Teams, integrate cardiac CTA and [18F]FDG-PET/CT, and endorse POET-informed oral/OPAT step-down (Class IIa/A). See [[concepts/Infective-Endocarditis]].
 
@@ -83,7 +83,7 @@ Regional networks link community cardiologists, general hospitals (uncomplicated
 
 ### Related Topics
 
-- [[concepts/Aortic-Stenosis]] · [[concepts/Moderate-Aortic-Stenosis]] · [[concepts/TAVI]] · [[concepts/PCI-Before-TAVI]] · [[concepts/Aortic-Regurgitation]] · [[entities/Bicuspid-Aortic-Valve]]
+- [[concepts/Aortic-Stenosis]] · [[concepts/TAVI]] · [[concepts/PCI-Before-TAVI]] · [[concepts/Aortic-Regurgitation]] · [[entities/Bicuspid-Aortic-Valve]]
 - [[concepts/Mitral-Regurgitation]] · [[concepts/Primary-Mitral-Regurgitation]] · [[concepts/Secondary-Mitral-Regurgitation]] · [[entities/Mitral-Valve-Prolapse]] · [[concepts/Mitral-Stenosis]] · [[entities/Rheumatic-Heart-Disease]]
 - [[concepts/Tricuspid-Regurgitation]] · [[concepts/Tricuspid-Transcatheter-Intervention]] · [[concepts/Structural-Valve-Deterioration]]
 - [[concepts/Infective-Endocarditis]] · [[concepts/Blood-Culture-Negative-Endocarditis]] · [[concepts/Patent-Foramen-Ovale]] · [[entities/LAAO]]
