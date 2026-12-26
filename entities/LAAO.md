@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Left Atrial Appendage Occlusion (LAAO)"
 tags: [atrial-fibrillation, stroke-prevention, devices, anticoagulation, interventional-cardiology, laao]
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 aliases: ["LAAC", "Left Atrial Appendage Occlusion", "Left Atrial Appendage Closure", "Watchman", "Amulet"]
 summary: "Percutaneous or surgical exclusion of the left atrial appendage to prevent cardioembolic stroke in atrial fibrillation."
 ---
@@ -77,7 +77,7 @@ Post-implant antithrombotic therapy prevents DRT during fabric endothelializatio
 Conditional imaging and DRT recommendations balance declining procedural hazard against thromboembolic signals from incomplete sealing and atrial-side thrombus:
 
 - **Temporal safety gains:** Contemporary Watchman FLX implant success reaches 98.3%–98.8% with 0.3%–0.7% effusion needing intervention ([[sources/Primary-Outcome-Evaluation-Circ-2021|PINNACLE FLX]]; [[sources/laao-option-nejm-2025|OPTION]]; [[sources/laao-championaf-nejm-2026|CHAMPION-AF]]), down sharply from PROTECT AF (7.7% 7-day SAE). Early hazard remains elevated in frail cohorts (5.7% 7-day complications in [[sources/laao-closureaf-nejm-2026|CLOSURE-AF]]) and Amulet versus Watchman ([[sources/Amulet-Watchman-Device-Circ-2022|SWISS-APERO]]).
-- **Preprocedural and intraprocedural imaging:** Preprocedural CCTA (diameters 1–3 mm larger than 2D TEE) or TEE excludes mobile LAA thrombus (treat ≥4 weeks before re-imaging) and guides sizing ([[sources/EHRA-EAPCI-Expert-Europace-2020|EHRA/EAPCI 2020]]; [[sources/SCAI-HRS-Expert-HR-2023|SCAI/HRS 2023 Consensus]]). Intraprocedurally, [[sources/2025-SCAI-HRS-HR-2025|SCAI/HRS 2025]] suggests TEE or ICE (Rec 4.1, low certainty; similar success RR 1.01), while [[sources/SCAI-HRS-Expert-HR-2023|SCAI/HRS 2023 Consensus]] discourages fluoroscopy alone and endorses predischarge 2D TTE (Rec 7).
+- **Preprocedural and intraprocedural imaging:** Preprocedural CCTA (diameters 1–3 mm larger than 2D TEE) or TEE excludes mobile LAA thrombus (treat ≥4 weeks before re-imaging; distinguish apical pectinate muscles from thrombus) and sizes the ostium, landing zone, and depth across 2D ME 0°, 45°, 90°, and 135° views plus **3D TEE zoom/MPR** (2D views frequently underestimate eccentric landing zones) ([[sources/EHRA-EAPCI-Expert-Europace-2020|EHRA/EAPCI 2020]]; [[sources/SCAI-HRS-Expert-HR-2023|SCAI/HRS 2023 Consensus]]; [[sources/Recommended-Standards-Performance-JAm-2022|ASE Structural TEE 2022]], rating: very high). Intraprocedurally, [[sources/2025-SCAI-HRS-HR-2025|SCAI/HRS 2025]] suggests TEE or ICE (Rec 4.1, low certainty; similar success RR 1.01), while [[sources/SCAI-HRS-Expert-HR-2023|SCAI/HRS 2023 Consensus]] discourages fluoroscopy alone and endorses predischarge 2D TTE (Rec 7).
 - **Surveillance imaging modality artifacts:** Follow-up TEE or CCTA at 45–90 days checks seal and DRT ([[sources/2025-SCAI-HRS-HR-2025|SCAI/HRS 2025]] Rec 6.1; [[sources/SCAI-HRS-Expert-HR-2023|SCAI/HRS 2023 Consensus]] Rec 12). CCTA reports far more contrast patency and benign hypoattenuation than TEE (~70% vs 13.7%–27.5% in [[sources/Amulet-Watchman-Device-Circ-2022|SWISS-APERO]]; 18.3% CT vs 1.8% clinically relevant DRT in [[sources/laao-championaf-nejm-2026|CHAMPION-AF]]; 79.7% 12-mo seal in [[sources/laao-option-nejm-2025|OPTION]] vs ~90% TEE in [[sources/Primary-Outcome-Evaluation-Circ-2021|PINNACLE FLX]]).
 - **PDL and DRT management:** Small TEE-detected PDLs (<5 mm) correlate with thromboembolism (NCDR n=51,333; adjusted HR 1.152, 95% CI 1.025–1.294), prompting implant optimization ([[sources/SCAI-HRS-Expert-HR-2023|SCAI/HRS 2023 Consensus]] Rec 10) while OAC or closure for PDL remains a knowledge gap ([[sources/2025-SCAI-HRS-HR-2025|SCAI/HRS 2025]] Rec 7.1). Atrial-side DRT (1.5%–5%, up to 4-fold stroke risk) warrants anticoagulation with repeat imaging every 45–90 days until resolution (~89.5%–100%), though duration remains ungraded (Recs 8.1–8.2; routine iatrogenic ASD closure not advised, Rec 9).
 
@@ -132,6 +132,7 @@ All societies give surgical closure Class I strictly as an adjunct to indicated 
 - [[sources/AF-AHA-2023|AHA/ACC/ACCP/HRS 2023 AF Guidelines (Circulation 2023)]] (rating: very high)
 - [[sources/Spontaneous-Intracerebral-Hemorrhage-Stroke-2026|AHA/ASA 2026 Spontaneous Intracerebral Hemorrhage Guideline (Stroke 2026)]] (rating: very high)
 - [[sources/EHRA-EAPCI-Expert-Europace-2020|EHRA/EAPCI 2020 LAAO Expert Consensus (Europace 2020)]] (rating: high)
+- [[sources/Recommended-Standards-Performance-JAm-2022|ASE 2022 Structural Heart TEE Standards (JASE 2022)]] (rating: very high)
 - [[sources/pfa-af-ehra-2026|EHRA 2026 PFA Consensus (Europace 2026)]] (rating: high)
 
 **Pivotal Percutaneous & Surgical LAAO Trials**

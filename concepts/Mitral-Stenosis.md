@@ -39,7 +39,21 @@ In [[sources/INVICTUS-NEJM-2022|INVICTUS]] (n=4,531 ITT; 81.9% MS ≤2.0 cm², 7
 
 ### Degenerative MS with MAC & Hemodynamic Assessment
 
-MAC independently predicts AF, stroke, and mortality; cardiac CT maps annular calcium before high-risk surgery or TMVI (risks: LVOT obstruction, embolization, stroke, hemolysis) ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high).
+MAC independently predicts AF, stroke, and mortality; cardiac CT maps annular calcium before high-risk surgery or TMVI (risks: LVOT obstruction, embolization, stroke, hemolysis) ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high). Standard rheumatic echo formulas fail frequently in MAC ([[sources/MV-MAC-JACC-2022|MAC JACC 2022]], rating: high; [[sources/Stenosis-ASE-2009|EAE/ASE Stenosis 2009]], rating: very high):
+
+| Echo Method | Rheumatic MS Rule | Failure Mode in MAC / Altered Compliance |
+| --- | --- | --- |
+| 2D Planimetry (Level 1) | Trace inner orifice at leaflet tips (PSAX) incl. open commissures | Nonplanar orifice distal to tips; severe acoustic shadowing |
+| 3D TEE Planimetry | Multiplanar reconstruction perpendicular to narrowest orifice | TTE often inadequate; technically demanding; calcium dropout |
+| Pressure Half-Time (`220 / T1/2`) | Easy bedside MVA estimate in sinus rhythm | **Overestimates MVA** in low LA/LV compliance (LVH, aging, AS, MAC) and **severe AR** |
+| Continuity Equation (Level 2) | Conserves flow across MV and LVOT | Invalid with ≥moderate MR or AR (frequent in mixed MAC disease) |
+| Mean Transmitral Gradient | Severe rheumatic >10 mmHg (HR 60–80 bpm); MAC severe >8–10 mmHg | Heavily load- and HR-dependent; BSA indexing of MVA **not validated** |
+
+**Rheumatic severity & Wilkins/Cormier scoring ([[sources/Stenosis-ASE-2009|EAE/ASE Stenosis 2009]], rating: very high):** Mild MVA >1.5 cm² (MG <5 mmHg, sPAP <30 mmHg), moderate 1.0–1.5 cm² (5–10 mmHg, 30–50 mmHg), severe <1.0 cm² (>10 mmHg, >50 mmHg; clinically significant threshold ≤1.5 cm²). Wilkins score grades mobility, thickening, calcification, and subvalvular thickening 1–4 each (total 4–16); Cormier complements with three-group anterior leaflet pliability classes.
+
+**MAC anatomical grading & severe dysfunction ([[sources/MV-MAC-JACC-2022|MAC JACC 2022]], rating: high):** Eleid grades circumference <180° (mild), <270° (moderate), and ≥270° or extending into anterior annulus/commissures (severe); Xu grades echo arc <90°/90–180°/180–270° and CT Agatston burden. Proposed severe MAC-related MV dysfunction = **MVA ≤1.5 cm²**, **TMG >8–10 mmHg**, or **>moderate MR**.
+
+**Stress echo in symptom-severity mismatch ([[sources/Use-Stress-Echocardiography-JAm-2017|EACVI/ASE Stress Echo 2017]], rating: very high):** Exercise echo diagnoses hemodynamically severe MS when mean gradient exceeds **15 mmHg** (**>18 mmHg** on DSE) or exposes exercise **sPAP ≥60 mmHg**.
 
 Catheterization resolves discordant echo data ([[sources/hemodynamics-circ-2012|AHA Hemodynamics 2012]], rating: high):
 - **PAWP pitfall:** Overestimates true transmitral gradient by 30–50% even with phase-shift correction; transseptal direct LA pressure is mandatory when PMC candidacy hinges on gradient.
@@ -73,3 +87,6 @@ Diuretics, beta-blockers, digoxin, non-DHP CCBs, or ivabradine relieve symptoms 
 - [[sources/INVICTUS-NEJM-2022]]
 - [[sources/hemodynamics-circ-2012]]
 - [[sources/periop-aha-2024]]
+- [[sources/Stenosis-ASE-2009]]
+- [[sources/MV-MAC-JACC-2022]]
+- [[sources/Use-Stress-Echocardiography-JAm-2017]]

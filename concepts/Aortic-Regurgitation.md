@@ -28,7 +28,7 @@ Aortic regurgitation (AR) is retrograde diastolic flow from the aorta into the l
 
 Chronic AR stems mainly from degenerative/root disease in high-income settings (>50% associated with [[entities/Bicuspid-Aortic-Valve|bicuspid aortic valve]] and aortic dilatation) or rheumatic disease in low- and middle-income countries; acute AR is usually [[concepts/Infective-Endocarditis|infective endocarditis]] or [[concepts/Acute-Aortic-Syndrome|aortic dissection]] ([[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high).
 
-- **Multimodality evaluation:** Integrative TTE grades severity under controlled blood pressure (hypertension overestimates regurgitant volume); CMR and 3D echo quantify LV volumes/LVEF more accurately than 2D; GLS detects subclinical dysfunction; assess annulus, sinuses of Valsalva, sinotubular junction, and ascending aorta to classify root vs ascending vs mixed phenotype.
+- **Multimodality evaluation:** Integrative TTE grades severity under controlled blood pressure (hypertension overestimates regurgitant volume) using VC, PISA, CW jet deceleration/PHT, descending-aorta holodiastolic flow reversal, and LV remodeling rather than color jet area alone ([[sources/Regurgitation-ASE-2017|ASE/SCMR 2017]], rating: very high; [[sources/Multi-Modality-Imaging-EurHeart-2022|EACVI 2022]], rating: very high). CMR and 3D echo quantify LV volumes/LVEF and regurgitant fraction directly when echo is discordant; exercise echo unmasks latent symptoms (symptom onset shifts mortality to 10–20%/yr) and contractile reserve ([[sources/Use-Stress-Echocardiography-JAm-2017|EACVI/ASE Stress Echo 2017]], rating: very high).
 - **Medical therapy:** ACE inhibitors or dihydropyridine CCBs provide symptomatic relief only when surgery is infeasible; **no medical therapy delays surgery** in asymptomatic AR. Beta-blockers prolong diastole and can increase regurgitant volume (use cautiously; acceptable post-op for HF or rate control).
 
 ### Surgical Techniques and Dedicated Transcatheter AR (ALIGN-AR)
@@ -63,3 +63,6 @@ Chronic AR stems mainly from degenerative/root disease in high-income settings (
 - [[sources/AR-TAVI-Lancet-2024]]
 - [[sources/AD-PAD-ESC-2024]]
 - [[sources/AD-AHA-2022]]
+- [[sources/Regurgitation-ASE-2017]]
+- [[sources/Multi-Modality-Imaging-EurHeart-2022]]
+- [[sources/Use-Stress-Echocardiography-JAm-2017]]

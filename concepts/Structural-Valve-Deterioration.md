@@ -37,11 +37,20 @@ Long-term follow-up across both self-expanding and balloon-expandable platforms 
 
 ### Dysfunction Subtypes, HALT, and Thrombosis
 
+The **2024 ASE/SCMR/SCCT prosthetic valve guideline** standardizes SAVR vs serial TAVI stenosis criteria (require ≥1 flow-dependent + ≥1 flow-independent metric), BMI-stratified PPM cutoffs, and PVL arc grading ([[sources/Prosthetic-Valve-Function-JAm-2024|ASE Prosthetic 2024]], rating: very high):
+
+| Prosthetic Aortic Metric | Normal | Possible Stenosis | Suggests Significant Stenosis |
+| --- | --- | --- | --- |
+| AT / AT:LVET Ratio (All) | <80 ms / <0.32 | 80–100 ms / 0.32–0.37 | **>100 ms / >0.37** |
+| SAVR Mean Gradient / DVI | <20 mmHg / >0.35 | 20–34 mmHg / 0.25–0.35 | **≥35 mmHg / <0.25** |
+| TAVI Δ vs Baseline (MG / DVI / EOA) | <10 mmHg / <0.1 / <0.3 cm² | +10–19 / −0.1–0.19 / −0.3–0.59 | **+≥20 mmHg / −≥0.2 / −≥0.6 cm²** |
+| Severe PVL Thresholds | <10% circ.; VC <0.3 cm | 10–29% circ.; VC 0.3–0.6 cm | **≥30% circ.; VC >0.6 cm; VCA ≥0.30 cm²** |
+
 | Entity | Mechanism / Definition | Clinical Implication & Management |
 | --- | --- | --- |
 | HALT (Subclinical Thrombosis) | Leaflet thickening on CCT; may reduce motion and raise gradients | Linked to stroke in observational series; treat with OAC (VKA or DOAC) if hemodynamically significant |
 | Clinical Valve Thrombosis | Acute/subacute leaflet thrombus causing symptoms or gradient jump | • In PARTNER 3 (5 y: 2.5% vs 0.2%; 7 y: 2.8% vs 0.5%), 10/13 TAVR cases had stage 2–3 HVD, 7/13 resolved with OAC, and 0 died ([[sources/tavr-partner3-5yr-nejm-2023\|PARTNER 3 5y]], rating: very high; [[sources/Transcatheter-Surgical-Aortic-NEJM-2026\|PARTNER 3 7y]], rating: high)<br>• Obstructive MHV thrombosis: thrombolysis or surgery |
-| Prosthesis-Patient Mismatch | Indexed EOA too small for BSA (severe: <0.65 cm²/m²; <0.55 if BMI ≥30) | Persistent post-implant gradient associated with adverse survival; avoided via supra-annular valves or surgical root enlargement |
+| Prosthesis-Patient Mismatch | • Indexed EOA too small immediately post-implant with **normal leaflets**<br>• Severe aortic: **≤0.65 cm²/m²** (BMI <30) or **≤0.55** (BMI ≥30); mitral **≤0.90 / ≤0.75** | Persistent post-implant gradient associated with adverse survival; avoided via supra-annular valves or surgical root enlargement ([[sources/Prosthetic-Valve-Function-JAm-2024\|ASE Prosthetic 2024]], rating: very high) |
 | Paravalvular Leak (PVL) | Incomplete annular seal; more frequent after TAVI than SAVR | Severe PVL causes HF or hemolysis; consider transcatheter closure (Class IIa) |
 
 ## Other Subtopics & Evidences
@@ -72,3 +81,4 @@ Long-term follow-up across both self-expanding and balloon-expandable platforms 
 - [[sources/TAVI-lowrisk-JACC-2025]]
 - [[sources/NOTION10year-TAVI-EHJ-2024]]
 - [[sources/tavr-smart-nejm-2024]]
+- [[sources/Prosthetic-Valve-Function-JAm-2024]]

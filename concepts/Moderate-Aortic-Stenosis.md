@@ -54,6 +54,7 @@ Moderate aortic stenosis (AS) is calcific or rheumatic obstruction below severe 
 - **Progression penalty during waiting:** In PROGRESS surveillance patients who progressed to AVR, KCCQ-OS fell 9.3 points, Vmax rose 0.5 m/s, mean gradient rose 10.5 mmHg, and AVA fell 0.3 cm²; 28 of 66 HF-event patients received delayed AVR during HF hospitalization (21 with Class I indications). Delayed AVR 30-day outcomes: death 0.5%, stroke 2.5%, PPM 10.4% ([[sources/TAVR-ModAS-NEJM-2026|PROGRESS]], rating: very high).
 - **Hierarchical secondary & structural null in PROGRESS:** Death/stroke/HFH narrowly missed significance (17.7% vs 23.3%, P=0.07), halting formal hierarchy; LV mass index (97.1 vs 101.1 g/m²) and grade ≥2 diastolic dysfunction (38.9% vs 36.5%) did not separate.
 - **TAVR UNLOAD LVEF recovery:** At 1 year, LVEF rose in both TAVR (39.3% → 44.2%, P=0.002) and non-converted CASS patients (38.3% → 43.5%, P=0.0008), reflecting GDMT benefit alongside AS progression speed supporting ~6-month echo follow-up in HFrEF ([[sources/Transcatheter-Aortic-Valve-JACC-2025|TAVR UNLOAD]], rating: high).
+- **Discordant moderate vs pseudo-severe AS:** Before labeling moderate AS or intervening, rule out LVOT diameter underestimation, suboptimal CW Doppler angle, and elevated BP; confirm flow (SVi <35 mL/m²) and apply low-dose DSE (reduced LVEF) or sex-specific MSCT AVC scoring (≥2,000 AU men / ≥1,200 AU women likely severe) so true-severe LFLG-AS is not misclassified as moderate ([[sources/AS-ASE-2017|EACVI/ASE AS 2017]], rating: very high; [[sources/Multi-Modality-Imaging-EurHeart-2023|EACVI AS 2023]], rating: very high).
 - **Relation to EARLY TAVR:** EARLY TAVR tested asymptomatic *severe* AS rather than moderate AS, though both trials were driven by hospitalization rather than mortality; see [[concepts/Aortic-Stenosis]].
 
 ## Knowledge Gaps
@@ -76,3 +77,5 @@ Moderate aortic stenosis (AS) is calcific or rheumatic obstruction below severe 
 - [[sources/Transcatheter-Aortic-Valve-JACC-2025]]
 - [[sources/vhd-esc-2025]]
 - [[sources/VHD-AHA-2020]]
+- [[sources/AS-ASE-2017]]
+- [[sources/Multi-Modality-Imaging-EurHeart-2023]]

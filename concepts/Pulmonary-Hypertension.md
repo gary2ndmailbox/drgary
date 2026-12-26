@@ -68,7 +68,7 @@ The right ventricle (RV) adapts initially with concentric hypertrophy before inf
 
 ### Diagnostic Pathway and High-Risk Screening
 
-The 2022 ESC/ERS diagnostic pathway proceeds in three steps: primary care suspicion (ECG, BNP/NT-proBNP, oxygen saturation), detection (echocardiography, pulmonary function tests, arterial blood gas), and confirmation at a PH center with RHC ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]). Warning signs requiring immediate hospitalization include rapid progression to WHO-FC III/IV, RV failure, syncope, low cardiac output, or hemodynamic compromise. Systemic sclerosis carries a 5–19% PAH prevalence, justifying annual evaluation using the DETECT algorithm when disease duration exceeds 3 years with FVC ≥40% and DLCO <60%. BMPR2 mutation carriers face a ~20% lifetime PAH risk (42% women, 14% men) and need annual multimodal screening with ECG, NT-proBNP, DLCO, echocardiography, and cardiopulmonary exercise testing.
+The 2022 ESC/ERS diagnostic pathway proceeds in three steps: primary care suspicion (ECG, BNP/NT-proBNP, oxygen saturation), detection (echocardiography, pulmonary function tests, arterial blood gas), and confirmation at a PH center with RHC ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]). The **2025 ASE right heart guideline** aligns noninvasive screening thresholds: resting peak TRV **≥2.8 or ≥2.9 m/s** with ≥2 adjunctive echo signs suggests PH, graded alongside RVOT AccT (>105 ms normal, <60 ms severe), RVSP (≤34 normal, ≥70 severe), 3D RVEF (>45%), RVFWS (>20%), and TAPSE/PASP (0.3–0.4 uncoupling) ([[sources/Echocardiographic-Assessment-Right-JAm-2025|ASE Right Heart 2025]], rating: very high). Warning signs requiring immediate hospitalization include rapid progression to WHO-FC III/IV, RV failure, syncope, low cardiac output, or hemodynamic compromise. Systemic sclerosis carries a 5–19% PAH prevalence, justifying annual evaluation using the DETECT algorithm when disease duration exceeds 3 years with FVC ≥40% and DLCO <60%. BMPR2 mutation carriers face a ~20% lifetime PAH risk (42% women, 14% men) and need annual multimodal screening with ECG, NT-proBNP, DLCO, echocardiography, and cardiopulmonary exercise testing.
 
 ### Genetics and ClinGen Validity
 
@@ -150,3 +150,4 @@ PH raises postoperative odds of death, MI, or stroke by 43%, while Group 1 PAH c
 - [[sources/rvfailure-nejm-2023]]
 - [[sources/sotatercept-hyperion-nejm-2025]]
 - [[sources/sotatercept-zenith-nejm-2025]]
+- [[sources/Echocardiographic-Assessment-Right-JAm-2025]]

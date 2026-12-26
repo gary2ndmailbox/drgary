@@ -36,7 +36,7 @@ Assessment must occur euvolemic and normotensive after GDMT optimization, becaus
 | Annulus & LA | Annular AP diameter >35 mm; variable LA | Annular AP diameter >35 mm; LAVI >34 mL/m² |
 | Typical Driver | Dilated or ischemic cardiomyopathy | AF or HFpEF |
 
-CMR evaluates myocardial fibrosis; exercise echo unmasks dynamic severity; and TEER benefits persist across CKD stages ([[sources/CVD-CKD-ESC-2026|ESC CVD-CKD 2026]], rating: very high). Four-pillar GDMT improves MR ≥1 grade in ~40% of patients within 1–3 months, and CRT reduces MR in 40–60% of eligible candidates ([[sources/HF-ESC-2026|ESC HF 2026]], rating: very high).
+CMR evaluates myocardial fibrosis; exercise echo unmasks dynamic SMR (**ΔEROA ≥10–13 mm²**, **sPAP ≥60 mmHg**) when resting values are inconclusive ([[sources/Use-Stress-Echocardiography-JAm-2017|EACVI/ASE Stress Echo 2017]], rating: very high); ischemic MR diastolic annulus ≥37 mm and systolic tenting area ≥1.6 cm² predict ~50% surgical repair recurrence ([[sources/Multi-Modality-Imaging-EurHeart-2022|EACVI 2022]], rating: very high). Preprocedural 2D/3D TEE (ME 4-chamber, bicommissural, LAX, TG SAX, en face surgical view) measures leaflet length, coaptation gap/depth, calcification, MVA, and neo-LVOT for M-TEER/TMVR candidacy ([[sources/Recommended-Standards-Performance-JAm-2022|ASE Structural TEE 2022]], rating: very high; [[sources/Regurgitation-ASE-2017|ASE/SCMR 2017]], rating: very high). TEER benefits persist across CKD stages ([[sources/CVD-CKD-ESC-2026|ESC CVD-CKD 2026]], rating: very high). Four-pillar GDMT improves MR ≥1 grade in ~40% of patients within 1–3 months, and CRT reduces MR in 40–60% of eligible candidates ([[sources/HF-ESC-2026|ESC HF 2026]], rating: very high).
 
 ### Landmark Randomized Trials & Emerging TMVR
 
@@ -92,3 +92,7 @@ For severe ventricular SMR needing CABG, concomitant mitral surgery is Class I/B
 - [[sources/mvteer-reshapehf2-nejm-2024]]
 - [[sources/mvteer-matterhorn-nejm-2024]]
 - [[sources/MR-TERR-Lancet-2025]]
+- [[sources/Regurgitation-ASE-2017]]
+- [[sources/Multi-Modality-Imaging-EurHeart-2022]]
+- [[sources/Use-Stress-Echocardiography-JAm-2017]]
+- [[sources/Recommended-Standards-Performance-JAm-2022]]

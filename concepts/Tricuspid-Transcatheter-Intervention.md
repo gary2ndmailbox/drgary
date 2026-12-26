@@ -41,7 +41,7 @@ Transcatheter tricuspid valve intervention encompasses edge-to-edge leaflet repa
 | Direct Annuloplasty (Cardioband) | Early feasibility (n=37): 83% success, 73% ≤moderate at 1y (CE mark) | Preserves future TEER or TTVR options |
 | Caval Implants (TricValve, TRICENTO) | Heterotopic venous-congestion relief when native annulus infeasible | Palliative; early feasibility only |
 
-In TRILUMINATE, QoL tracked TR reduction (+15.6 KCCQ for ≤moderate vs +3.8 for ≥severe), and Tri.Fr increased 6MWD (302 → 333 m vs 309 → 302 m) ([[sources/tvteer-triluminate-nejm-2023|TRILUMINATE Pivotal]], rating: very high; [[sources/TR-TEER-JAMA-2025|Tri.Fr]], rating: high). In TRIC-I-HF, KCCQ rose +6.89 pts and 6MWD +20 m (rating: very high). Some TEER clips preclude future orthotopic TTVR, so assess CIED leads and lifelong options upfront.
+In TRILUMINATE, QoL tracked TR reduction (+15.6 KCCQ for ≤moderate vs +3.8 for ≥severe), and Tri.Fr increased 6MWD (302 → 333 m vs 309 → 302 m) ([[sources/tvteer-triluminate-nejm-2023|TRILUMINATE Pivotal]], rating: very high; [[sources/TR-TEER-JAMA-2025|Tri.Fr]], rating: high). In TRIC-I-HF, KCCQ rose +6.89 pts and 6MWD +20 m (rating: very high). Standardized TEE screening spans ME 0°–150°, deep TG RV views, TG SAX en face, simultaneous biplane, and 3D zoom to count 3 vs 4 leaflets, measure coaptation gaps, check CIED lead impingement, and verify annular trajectory ([[sources/Recommended-Standards-Performance-JAm-2022|ASE Structural TEE 2022]], rating: very high). Some TEER clips preclude future orthotopic TTVR, so assess CIED leads and lifelong options upfront.
 
 ## Other Subtopics & Evidences
 
@@ -70,3 +70,5 @@ In TRILUMINATE, QoL tracked TR reduction (+15.6 KCCQ for ≤moderate vs +3.8 for
 - [[sources/TV-Mx-AHA-2024]]
 - [[sources/tr-nejm-2023]]
 - [[sources/VHD-AHA-2020]]
+- [[sources/Recommended-Standards-Performance-JAm-2022]]
+- [[sources/Echocardiographic-Assessment-Right-JAm-2025]]

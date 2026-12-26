@@ -46,7 +46,7 @@ Grade TR when euvolemic using the 5-grade ASE/AHA scale (supportive signs: dense
 
 ### Imaging, Mandatory RHC & Medical/Surgical Strategy
 
-TTE/3D TTE grades severity, TEE guides intraprocedural imaging (ICE adjunct in ~70% of TEER), cardiac CT sizes TTVR annuli/RCA proximity, and CMR quantifies RVEF (afterload mismatch risk). **Right heart catheterization is mandatory** before intervention to exclude precapillary PH, evaluate **TAPSE/sPAP** RV-PA coupling, and inform **TRI-SCORE** risk ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high).
+TTE/3D TTE grades severity (note EACVI 2022 formalizes **atrial secondary TR Type Ib**, VC >7 mm for severe TR, secondary tenting area >1 cm², and poor 2D-to-3D VC area correlation; [[sources/Multi-Modality-Imaging-EurHeart-2022|EACVI 2022]], rating: very high; [[sources/Regurgitation-ASE-2017|ASE/SCMR 2017]], rating: very high), TEE guides intraprocedural imaging (ICE adjunct in ~70% of TEER), cardiac CT sizes TTVR annuli/RCA proximity, and CMR quantifies RVEF (afterload mismatch risk). **ASE 2025 right heart norms** (RV-focused A4C view) define normal TAPSE >1.7 cm, TDI S′ >9.5 cm/s, FAC >35%, 3D RVEF >45%, RVFWS >20%, and **TAPSE/PASP 0.3–0.4 mm/mmHg** RV-PA uncoupling ([[sources/Echocardiographic-Assessment-Right-JAm-2025|ASE Right Heart 2025]], rating: very high). **Right heart catheterization is mandatory** before intervention to exclude precapillary PH, evaluate **TAPSE/sPAP** RV-PA coupling, and inform **TRI-SCORE** risk ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high).
 
 Stepwise diuretics (loop, MRA, SGLT2i) and underlying therapy (HFrEF GDMT, AF rhythm control, PH therapy) relieve congestion without delaying referral. Isolated TV surgery carries 8–10% national mortality (late organ failure) vs 1.7% without major organ dysfunction; undersized **ring annuloplasty** replaces abandoned DeVega repair ([[sources/TV-Mx-AHA-2024|AHA TV Management 2024]], rating: high).
 
@@ -91,3 +91,6 @@ Full details: [[concepts/Tricuspid-Transcatheter-Intervention]]. For severe tric
 - [[sources/TRIC-I-HF-NEJM-2026]]
 - [[sources/tricuspid-regurgitation-lbbap-hrs-2023]]
 - [[sources/longterm-lbbap-circep-2021]]
+- [[sources/Regurgitation-ASE-2017]]
+- [[sources/Multi-Modality-Imaging-EurHeart-2022]]
+- [[sources/Echocardiographic-Assessment-Right-JAm-2025]]

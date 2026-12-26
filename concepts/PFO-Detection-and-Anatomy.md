@@ -49,6 +49,7 @@ Adding a small blood aliquot (1 drop to 1 mL) to agitated saline raises sensitiv
 ## Other Subtopics & Evidences
 
 - **Residual shunt after closure:** Reported in 0–19% (falling with time: 19.5% at 4 mo to 8.4% at 11 mo; 87% closed at 2 y); one cohort linked residual shunt to higher stroke/TIA recurrence (2.32 vs 0.75/100 py), whereas another showed no excess ([[sources/pfo-eso-2024|ESO PFO 2024]], rating: very high). Pulmonary AVMs explain some apparent residual shunts.
+- **ASE/SCAI 2015 & ASE 2022 PFO TEE checklist:** Document PFO location, septum secundum thickness/extent, total atrial septal length, tunnel length, adjacent Chiari network/Eustachian valve, and ASA (≥10 mm single-side or ≥15 mm combined excursion) with Valsalva/provocation under agitated saline; consider 3D TEE before percutaneous closure even if ICE is planned ([[sources/ASD-PFO-ASE-2015|ASE/SCAI ASD/PFO 2015]], rating: very high; [[sources/Recommended-Standards-Performance-JAm-2022|ASE Structural TEE 2022]], rating: very high).
 
 ## Knowledge Gaps
 
@@ -68,3 +69,5 @@ Adding a small blood aliquot (1 drop to 1 mL) to agitated saline raises sensitiv
 - [[sources/pfo-eso-2024]]
 - [[sources/pfo-jama-2025]]
 - [[sources/pfo-jacc-2018]]
+- [[sources/ASD-PFO-ASE-2015]]
+- [[sources/Recommended-Standards-Performance-JAm-2022]]

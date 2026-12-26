@@ -36,7 +36,7 @@ In early PH, Ees rises to match increasing Ea and preserves stroke volume. Once 
 
 | Modality / Metric | Physiological Basis | Strengths | Limitations |
 |---|---|---|---|
-| TAPSE/sPAP (echo) | Ratio of longitudinal tricuspid annular excursion to systolic PA pressure | • Most widely used noninvasive index<br>• Moderately correlates with Ees/Ea<br>• Prognostic in precapillary PH, postcapillary PH, and HF | • Longitudinal shortening only<br>• Preload- and angle-dependent<br>• TAPSE may plateau early in advanced disease ([[sources/rv-failure-aha-2026\|AHA 2026]]) |
+| TAPSE/sPAP (echo) | Ratio of longitudinal tricuspid annular excursion to systolic PA pressure | • Most widely used noninvasive index<br>• Moderately correlates with Ees/Ea; **0.3–0.4 mm/mmHg** marks RV-PA uncoupling ([[sources/Echocardiographic-Assessment-Right-JAm-2025\|ASE Right Heart 2025]], rating: very high)<br>• Prognostic in precapillary PH, postcapillary PH, and HF | • Longitudinal shortening only<br>• Preload- and angle-dependent<br>• TAPSE may plateau early in advanced disease ([[sources/rv-failure-aha-2026\|AHA 2026]]) |
 | RV free-wall strain / sPAP (echo) | Global RV free-wall myocardial deformation indexed to sPAP | • Overcomes TAPSE geometric/angle limits<br>• Superior to TAPSE/sPAP for outcomes in PAH | Requires adequate acoustic windows and vendor standardization ([[sources/rvfailure-nejm-2023\|NEJM 2023]]) |
 | CMR SV/ESV ratio | Non-linearly linked volumetric ratio reflecting stroke output relative to end-systolic reserve | • Larger physiologic range than RVEF<br>• More sensitive when RVEF is mildly to moderately reduced | Requires CMR access and offline contouring ([[sources/rvfailure-nejm-2023\|NEJM 2023]]) |
 | 3D echo / CMR volumetry (RVEF) | Direct volumetric ejection fraction and serial ΔRVEF | Robust marker of progression and treatment efficacy with therapy | Less sensitive than SV/ESV in mild-to-moderate dysfunction ([[sources/rv-failure-aha-2026\|AHA 2026]]) |
@@ -82,3 +82,4 @@ In early PH, Ees rises to match increasing Ea and preserves stroke volume. Once 
 - [[sources/rvfailure-nejm-2023]]
 - [[sources/rv-failure-aha-2026]]
 - [[sources/padn-hf-ph-nejm-2026]]
+- [[sources/Echocardiographic-Assessment-Right-JAm-2025]]

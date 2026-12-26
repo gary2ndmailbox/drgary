@@ -29,7 +29,7 @@ Bicuspid aortic valve (BAV) is the most common congenital valve malformation (~1
 | Axis | Key Data ([[sources/vhd-mechanism-aha-2024\|AHA 2024 VHD Mechanisms]], rating: very high) |
 | --- | --- |
 | Epidemiology | Prevalence ~1.5% (male 7.1/1,000 vs female 1.9/1,000); unicuspid valve rarer/underdiagnosed; linked to Turner, Marfan, and Loeys-Dietz syndromes |
-| Morphology | Most commonly right-left coronary cusp fusion or right-noncoronary fusion; abnormal turbulent shear accelerates fibrocalcific degeneration vs trileaflet valves |
+| Morphology (2021 Consensus) | Replaces Sievers codes with **3 types:** **fused BAV (90–95%; ~70% raphe)** (R-L, R-N, L-N), **2-sinus BAV (5–7%; no raphe)**, and **partial-fusion (*forme fruste*, ~2%)**; excludes unicuspid valves (old Sievers 2) and requires symmetry grading for repair ([[sources/International-Nomenclature-Classification-AnnThorac-2021\|Michelena BAV 2021]], rating: high) |
 | Genetics | Up to 89% familial linkage (mostly polygenic/unidentified); monogenic loci include *NOTCH1*, *GATA4/5/6*, *SMAD6*, and primary cilia/EndMT genes |
 | Sex Dimorphism | Reduced dosage of X-chromosome-inactivation escape genes hypothesized to drive male predominance |
 
@@ -39,6 +39,7 @@ Aortic dilatation affects >50% of BAV patients in two distinct patterns ([[sourc
 
 - **Ascending phenotype (70–75%):** Tied to cusp-fusion hemodynamics; surgical threshold >52 mm (low-risk, ESC IIa/B) or ≥55 mm generally.
 - **Root phenotype (15–20%):** Aortopathy disproportionate to valve severity with stronger family history; lower ESC threshold (**≥50 mm, I/B**) and Class I family TTE screening.
+- **Extended aortopathy & reporting checklist:** Document (1) BAV type, specific phenotype, and valve function; (2) raphe characteristics plus cusp size/symmetry; and (3) aortopathy phenotype (ascending ~70%, root ~20%, or extended) and presence of coarctation ([[sources/International-Nomenclature-Classification-AnnThorac-2021|Michelena BAV 2021]], rating: high).
 - **Small-stature adjustment:** Cross-sectional area-to-height ratio ≥10 cm²/m (IIa/B) captures small-body patients who dissect below absolute diameter cutoffs.
 
 ### Valve Intervention and Trial Gaps
@@ -69,3 +70,4 @@ No medically targetable pathway modifies congenital BAV morphology; management r
 - [[sources/vhd-esc-2025]]
 - [[sources/vhd-mechanism-aha-2024]]
 - [[sources/tavr-smart-nejm-2024]]
+- [[sources/International-Nomenclature-Classification-AnnThorac-2021]]

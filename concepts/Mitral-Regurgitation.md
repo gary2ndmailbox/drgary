@@ -41,7 +41,7 @@ Mechanism determines prognosis and therapeutic target, because identical regurgi
 | Typical Setting | Myxomatous prolapse, rheumatic, endocarditis, radiation | Dilated or ischemic cardiomyopathy | AF or HFpEF |
 | Core Target | Valve apparatus | Valve plus GDMT and CRT | Valve plus rhythm and HFpEF therapy |
 
-Integrative echocardiography combines EROA, regurgitant volume, regurgitant fraction, and vena contracta; cardiac magnetic resonance (CMR) clarifies volumes and direct flow when echo is discordant, while natriuretic peptides inform asymptomatic risk ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high; [[sources/VHD-AHA-2020|ACC/AHA VHD 2020]], rating: very high). Chronic kidney disease alone should not exclude TEER, as clinical benefit persists across CKD stages ([[sources/CVD-CKD-ESC-2026|ESC CVD-CKD 2026]], rating: very high).
+Integrative echocardiography combines EROA, regurgitant volume, regurgitant fraction, and vena contracta (never color jet area alone; single-frame PISA overestimates non-holosystolic MVP jets); cardiac magnetic resonance (CMR) clarifies volumes and direct flow when echo is discordant, while natriuretic peptides inform asymptomatic risk ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high; [[sources/Regurgitation-ASE-2017|ASE/SCMR 2017]], rating: very high; [[sources/Multi-Modality-Imaging-EurHeart-2022|EACVI 2022]], rating: very high). Chronic kidney disease alone should not exclude TEER, as clinical benefit persists across CKD stages ([[sources/CVD-CKD-ESC-2026|ESC CVD-CKD 2026]], rating: very high).
 
 ### Primary MR Repair, Timing & MVP Substrate
 
@@ -68,6 +68,7 @@ In MR with AF, direct oral anticoagulants (DOACs) are preferred over vitamin K a
 
 - **COAPT vs MITRA-FR reconciliation:** Divergent outcomes reflect smaller ventricles, larger EROA, and stricter GDMT optimization in COAPT (disproportionate SMR), though the proportionality framework has not been prospectively randomized ([[sources/mvteer-coapt-nejm-2023|COAPT]], rating: very high; [[sources/VHD-AHA-2020|ACC/AHA VHD 2020]], rating: very high).
 - **Percutaneous TMVR safety profile:** Beyond 96% MR elimination in [[sources/MR-TERR-Lancet-2025|ENCIRCLE]] (rating: medium, single-arm), 1-year risks included valve thrombosis (6.7%), hemolysis requiring intervention (7.1%), MVARC major+ bleeding (18.5%), disabling stroke (3.9%), and reintervention (6.4%), requiring ≥6 months anticoagulation.
+- **MAC-related MR & exercise echo:** Severe MAC-related mitral dysfunction encompasses MVA ≤1.5 cm², TMG >8–10 mmHg, or >moderate MR ([[sources/MV-MAC-JACC-2022|MAC JACC 2022]], rating: high); exercise echo identifies dynamic MR worsening (**ΔEROA ≥10–13 mm²**) and sPAP ≥60 mmHg ([[sources/Use-Stress-Echocardiography-JAm-2017|EACVI/ASE Stress Echo 2017]], rating: very high).
 
 ## Knowledge Gaps
 
@@ -96,3 +97,7 @@ In MR with AF, direct oral anticoagulants (DOACs) are preferred over vitamin K a
 - [[sources/MR-TERR-Lancet-2025]]
 - [[sources/AF-ESC-2024]]
 - [[sources/CVD-CKD-ESC-2026]]
+- [[sources/Regurgitation-ASE-2017]]
+- [[sources/Multi-Modality-Imaging-EurHeart-2022]]
+- [[sources/MV-MAC-JACC-2022]]
+- [[sources/Use-Stress-Echocardiography-JAm-2017]]

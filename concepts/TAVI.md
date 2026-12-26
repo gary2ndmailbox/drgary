@@ -63,6 +63,7 @@ Why CEP fails clinically: it intercepts only embolism (missing hemorrhagic/hypop
 ## Other Subtopics & Evidences
 
 - **Asymptomatic severe AS & pre-TAVI PCI:** EARLY TAVR (n=901; HR 0.50 composite, HR 0.93 death, 87% crossover) and RECOVERY (n=145; 10-y death HR 0.42) are detailed on [[concepts/Aortic-Stenosis]]. NOTION-3 (n=455; MACE HR 0.71, bleeding HR 1.51) is detailed on [[concepts/PCI-Before-TAVI]].
+- **Echo/TEE screening & post-TAVI PVL standards:** When CT is contraindicated or supplemental, preprocedural TEE sizes the **virtual basal ring** (plane connecting the three cusp nadirs, not the non-planar ventriculo-arterial junction) via 3D zoom in ME SAX (40°–60°) and LAX (110°–140°) views ([[sources/Recommended-Standards-Performance-JAm-2022|ASE Structural TEE 2022]], rating: very high). Post-TAVI echo compares serial Δ-values against baseline (significant stenosis = MG +≥20 mmHg, DVI −≥0.2, or EOA −≥0.6 cm²; severe PVL ≥30% circumference) alongside CT for HALT/HAM (3.6–40%) ([[sources/Prosthetic-Valve-Function-JAm-2024|ASE Prosthetic 2024]], rating: very high; [[sources/Multi-Modality-Imaging-EurHeart-2023|EACVI AS 2023]], rating: very high).
 - **Anatomy favoring SAVR & valve-in-valve:** Narrow root, low coronary ostia, unfavorable commissural alignment, heavy LVOT calcification, or bicuspid morphology push toward surgery. Valve-in-valve treats failing surgical BHVs, though residual gradients and lifetime TAVI-in-TAVI coronary access remain challenges ([[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high).
 - **Noncardiac surgery after TAVI:** Time-sensitive noncardiac surgery may proceed even within 30 days after successful TAVI (COR 2a), continuing aspirin perioperatively (COR 2a) ([[sources/periop-aha-2024|AHA/ACC 2024]], rating: very high).
 - **Access & early complications:** Transfemoral access is default (97.3% in DEDICATE); major vascular complications, RBBB-driven pacemaker need, mild PVL (which improved over time without mortality penalty in Evolut LR 5y & PARTNER 3 7y), and coronary obstruction risk are key planning checks.
@@ -98,3 +99,6 @@ Why CEP fails clinically: it intercepts only embolism (missing hemorrhagic/hypop
 - [[sources/cep-tavi-bhfprotecttavi-nejm-2025]]
 - [[sources/Aspirin-TAVI-NEJM-2020]]
 - [[sources/AR-TAVI-Lancet-2024]]
+- [[sources/Prosthetic-Valve-Function-JAm-2024]]
+- [[sources/Recommended-Standards-Performance-JAm-2022]]
+- [[sources/Multi-Modality-Imaging-EurHeart-2023]]

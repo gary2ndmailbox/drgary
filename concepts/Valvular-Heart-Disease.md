@@ -18,6 +18,7 @@ Valvular heart disease (VHD) encompasses acquired stenosis, regurgitation, or mi
 - **Tricuspid Valve Disease:** [[concepts/Tricuspid-Regurgitation|Tricuspid Regurgitation]] and [[concepts/Tricuspid-Transcatheter-Intervention|Tricuspid Transcatheter Intervention]]
 - **Prosthetic Durability & Infection:** [[concepts/Structural-Valve-Deterioration|Structural Valve Deterioration]], [[concepts/Infective-Endocarditis|Infective Endocarditis]], and [[concepts/Blood-Culture-Negative-Endocarditis|BCNE]]
 - **Non-Valvular Structural:** [[concepts/Patent-Foramen-Ovale|Patent Foramen Ovale]] (3 spokes) and [[entities/LAAO|LAAO]]
+- **Cross-Lesion Imaging Reference:** [[concepts/Valvular-and-Structural-Echocardiography|Valvular & Structural Echocardiography]] — ASE/EACVI quantitative cutoffs, LFLG-AS, MS/MAC, prosthetic valves, ASD/PFO, and structural TEE screening
 
 ## Summary of Guidelines and Expert Consensus
 
@@ -98,3 +99,8 @@ Regional networks link community cardiologists, general hospitals (uncomplicated
 - [[sources/INVICTUS-NEJM-2022]]
 - [[sources/Aspirin-TAVI-NEJM-2020]]
 - [[sources/TR-TEER-JAMA-2025]]
+- [[sources/AS-ASE-2017]]
+- [[sources/Stenosis-ASE-2009]]
+- [[sources/Regurgitation-ASE-2017]]
+- [[sources/Multi-Modality-Imaging-EurHeart-2022]]
+- [[sources/Prosthetic-Valve-Function-JAm-2024]]

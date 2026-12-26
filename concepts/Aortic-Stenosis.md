@@ -17,6 +17,7 @@ Aortic stenosis (AS) is progressive obstruction of left ventricular (LV) outflow
 - [[concepts/TAVI|TAVI]]: Platforms, access, 5–10-year durability, antithrombotics, and cerebral embolic protection
 - [[concepts/PCI-Before-TAVI|PCI Before TAVI]]: Pre-TAVI coronary screening, NOTION-3, FFR in AS, and DAPT trade-offs
 - [[concepts/Structural-Valve-Deterioration|Structural Valve Deterioration]]: Unified SVD definitions, HALT, thrombosis, and valve-in-valve durability
+- [[concepts/Valvular-and-Structural-Echocardiography|Valvular & Structural Echocardiography]]: Cross-lesion echo pitfalls, stress echo, and multimodality standards
 
 ## Summary of Guidelines and Expert Consensus
 
@@ -30,19 +31,29 @@ Aortic stenosis (AS) is progressive obstruction of left ventricular (LV) outflow
 
 ## Detailed Discussion
 
-### Hemodynamic Grading, Discordance, and Invasive Assessment
+### Echocardiographic & Multimodality Grading (incl. Low-Flow Low-Gradient AS)
+
+Accurate AS grading requires standardized acquisition because small errors in LVOT diameter are squared in the continuity equation (`AVA = CSA_LVOT × VTI_LVOT / VTI_AV`) and elliptical LVOT geometry frequently causes 2D echo underestimation ([[sources/AS-ASE-2017|EACVI/ASE AS 2017]], rating: very high; [[sources/Multi-Modality-Imaging-EurHeart-2023|EACVI AS 2023]], rating: very high).
+
+| Measurement / Step | Standard Rule & Cutoff | Key Pitfall / Action |
+| --- | --- | --- |
+| LVOT Diameter | PLAX zoom, mid-systole, inner edge to inner edge | Squared error; cross-check with 3D TEE/CT or Doppler-only DVI if discordant |
+| AS Jet Velocity (CW) | Multi-window (apical, suprasternal, right parasternal) dedicated probe | Non-parallel angle underestimates Vmax; avoid MR jet contamination |
+| Velocity Ratio (DVI) | `V_LVOT / V_AV` (or VTI ratio) **<0.25** = severe | Eliminates LVOT diameter error; flow-independent screening check |
+| Alternate Load Metrics | % stroke work loss ≥25%; energy loss index ≤0.5 cm²/m²; Zva ≥5 mmHg/mL/m² | Useful in small ascending aorta (pressure recovery) or severe hypertension |
+| Blood Pressure & Flow | Normalize BP before grading; low flow = **SVi <35 mL/m²** | Confirm low flow via 3D TEE, CT, CMR, or invasive data when discordant |
 
 | Pattern | Criteria | ACC/AHA Stage | Core Workup / Meaning |
 | --- | --- | --- | --- |
-| High-gradient severe | Mean PG ≥40 mmHg, Vmax ≥4.0 m/s, AVA ≤1.0 cm² (AVAi ≤0.6 cm²/m²) | C1 / D1 | Severe regardless of flow or LVEF |
+| High-gradient severe | Mean PG ≥40 mmHg, Vmax ≥4.0 m/s, AVA ≤1.0 cm² (AVAi ≤0.6 cm²/m²) | C1 / D1 | Severe regardless of flow or LVEF (exclude high output & significant AR) |
 | Very severe | Vmax ≥5.0 m/s or mean PG ≥60 mmHg | Subset C1 / D1 | Favors early intervention in asymptomatic patients |
-| LFLG, reduced LVEF | AVA ≤1.0 cm², SVi ≤35 mL/m², mean PG <40 mmHg, LVEF <50% | D2 | Low-dose DSE separates true severe (AVA stays ≤0.7 cm², PG rises) from pseudo-severe (AVA ≥1.2 cm²) |
-| LFLG, preserved LVEF | AVA ≤1.0 cm², SVi ≤35 mL/m², mean PG <40 mmHg, LVEF ≥50% | D3 (paradoxical) | Often elderly women with small stiff ventricles; CCT calcium scoring confirms severity |
-| Normal-flow, low-gradient | AVA ≤1.0 cm², normal flow, mean PG <40 mmHg | Not staged | Usually moderate disease; surveillance unless multimodality confirms severe |
+| Classical LFLG (reduced LVEF) | AVA ≤1.0 cm², SVi <35 mL/m², mean PG <40 mmHg, LVEF <50% | D2 | Low-dose DSE (start **5 µg/kg/min**, +2.5–5 µg/kg/min q5 min): **ΔSV ≥20%** = flow reserve; separates true-severe from pseudo-severe AS; use **projected AVA** (at Q = 250 mL/s, ≤1.0 cm²) if flow rise is submaximal ([[sources/Use-Stress-Echocardiography-JAm-2017\|EACVI/ASE Stress Echo 2017]], rating: very high) |
+| Paradoxical LFLG (preserved LVEF) | AVA ≤1.0 cm², SVi <35 mL/m², mean PG <40 mmHg, LVEF ≥50% | D3 (paradoxical) | Small stiff remodeled LV; AVA ≤0.8 cm² and **MSCT AVC score** confirm true-severe AS |
+| Normal-flow, low-gradient | AVA ≤1.0 cm², SVi ≥35 mL/m², mean PG <40 mmHg | Not staged | Rule out measurement error, small BSA, or hypertension first; often moderate AS |
 
-- **CCT calcium cutoffs:** >2,000 AU in men or >1,200 AU in women (ESC 2025; ACC/AHA 2020 uses >1,300 AU in women) indicates severe AS (~85% sens/spec); <1,600 AU men or <800 AU women makes severe AS unlikely ([[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high).
+- **MSCT aortic valve calcium (AVC) cutoffs:** Likely severe **≥2,000 AU (men) / ≥1,200 AU (women)** (ACC/AHA 2020 uses >1,300 AU women); very likely severe **≥3,000 AU (men) / ≥1,600 AU (women)**; unlikely <1,600 AU men / <800 AU women ([[sources/AS-ASE-2017|EACVI/ASE AS 2017]], rating: very high; [[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high). DSE and CT AVC are **complementary, not competing** tests.
+- **Extra-valvular cardiac damage & CMR:** Echo staging evaluates downstream LV hypertrophy/diastolic dysfunction, LA dilatation/AF, pulmonary hypertension, and RV dysfunction/TR alongside GLS worse than −15%, BNP >3× normal, and [[entities/ATTR-Amyloidosis|ATTR amyloidosis]] screening. CMR adds multiplanar morphology, diffuse fibrosis (ECV), and LGE (note planimetered anatomic AVA exceeds continuity-equation EOA) ([[sources/Multi-Modality-Imaging-EurHeart-2023|EACVI AS 2023]], rating: very high).
 - **Invasive hemodynamics ([[sources/hemodynamics-circ-2012|AHA/SCAI 2012]], rating: high):** Reserved for clinical/Doppler discordance or CO >6.5 L/min. Measure simultaneous LV and central aortic pressures via side-hole catheters (never femoral pressure). Watch for **Carabello sign** (catheter obstruction across AVA ≤0.7 cm²), **parvus et tardus** contour + positive **Braunwald-Brockenbrough** pulse-pressure rise (vs dynamic HCM LVOTO), Gorlin caveats (assumed discharge coefficient = 1), Hakki bedside check (CO/√mean PG), and Fick VO₂ table error (up to 40%). Nitroprusside challenge unmasks fixed stenosis when high SVR depresses gradient.
-- **Adjuncts:** GLS worse than −15%, repeated BNP/NT-proBNP >3× normal, and bone scintigraphy/immunofixation screening for coexisting [[entities/ATTR-Amyloidosis|ATTR amyloidosis]] (intervention still benefits).
 
 ### Early Intervention in Asymptomatic Severe AS and Moderate AS
 
@@ -105,3 +116,7 @@ Across low- to high-risk symptomatic patients, TAVI matches SAVR for death/strok
 - [[sources/TAVI-lowrisk-JACC-2025]]
 - [[sources/NOTION10year-TAVI-EHJ-2024]]
 - [[sources/tavr-smart-nejm-2024]]
+- [[sources/AS-ASE-2017]]
+- [[sources/Multi-Modality-Imaging-EurHeart-2023]]
+- [[sources/Stenosis-ASE-2009]]
+- [[sources/Use-Stress-Echocardiography-JAm-2017]]

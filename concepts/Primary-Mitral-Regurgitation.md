@@ -37,7 +37,7 @@ Because PMR damages the valve apparatus directly, valve intervention cures the h
 | Infective Endocarditis | Leaflet perforation, destruction, or chordal rupture | Can cause acute severe decompensated MR |
 | Radiation | Leaflet thickening and retraction | Limits transcatheter leaflet-repair suitability |
 
-Severe PMR is defined integratively by EROA ≥40 mm², regurgitant volume ≥60 mL, or regurgitant fraction ≥50%; CMR resolves borderline echo volumes and quantifies regurgitation directly, while natriuretic peptides, genetic testing (e.g., Marfan syndrome), and concomitant TR assessment refine risk ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high).
+Severe PMR is defined integratively by EROA ≥40 mm², regurgitant volume ≥60 mL, or regurgitant fraction ≥50%, supported by systolic pulmonary vein flow reversal and mitral-to-aortic VTI ratio; avoid relying on color jet area alone or single-frame PISA in late-systolic MVP ([[sources/Regurgitation-ASE-2017|ASE/SCMR 2017]], rating: very high; [[sources/Multi-Modality-Imaging-EurHeart-2022|EACVI 2022]], rating: very high). Exercise stress echo exposes latent symptoms, sPAP ≥60 mmHg, and absent LV contractile reserve ([[sources/Use-Stress-Echocardiography-JAm-2017|EACVI/ASE Stress Echo 2017]], rating: very high). CMR resolves borderline echo volumes and quantifies regurgitation directly, while natriuretic peptides, genetic testing (e.g., Marfan syndrome), and concomitant TR assessment refine risk ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high).
 
 | ACC/AHA Stage | Definition in PMR | Clinical Action |
 | --- | --- | --- |
@@ -97,3 +97,6 @@ Vasodilators lack benefit and may worsen MR by reducing LV size and closing forc
 - [[sources/Surgical-Ablation-Atrial-NEJM-2015]]
 - [[sources/MR-TERR-Lancet-2025]]
 - [[sources/Arrhythmic-MVP-Europace-2022]]
+- [[sources/Regurgitation-ASE-2017]]
+- [[sources/Multi-Modality-Imaging-EurHeart-2022]]
+- [[sources/Use-Stress-Echocardiography-JAm-2017]]
