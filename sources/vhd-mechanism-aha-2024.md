@@ -127,7 +127,7 @@ AHA Scientific Statements; aortic valve stenosis; bicuspid aortic valve disease;
 - No current medical therapy; ongoing trials are phase 1/2 with surrogate imaging endpoints (CT calcium score, AV velocity)
 
 ## Key Concepts Mentioned
-- [[concepts/CAVD-Mechanisms]] — molecular mechanisms of calcific aortic valve disease; osteogenic transformation; EVs; Lp(a)
+- [[concepts/Aortic-Stenosis]] — molecular mechanisms of calcific aortic valve disease; osteogenic transformation; EVs; Lp(a) (merged into Aortic Stenosis)
 - [[concepts/Aortic-Stenosis]] — clinical AS management framework; grading, intervention thresholds
 - [[concepts/Valvular-Heart-Disease]] — overview of VHD types and general management principles
 

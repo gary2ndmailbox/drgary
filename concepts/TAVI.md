@@ -1,168 +1,100 @@
 ---
 dg-publish: true
 title: "TAVI (Transcatheter Aortic Valve Implantation)"
-tags: [valvular-heart-disease, TAVI, aortic-stenosis]
-last_updated: 2026-10-29
-aliases: ["TAVR", "Transcatheter Aortic Valve Replacement", "Transcatheter Aortic Valve Implantation"]
-summary: "Transcatheter aortic valve implantation (TAVI; TAVR in American usage) is catheter-based implantation of a bioprosthetic valve in the aortic position without sternotomy, most often by the transfemoral route."
+tags: [valvular-heart-disease, TAVI, aortic-stenosis, cerebral-embolic-protection]
+last_updated: 2026-12-26
+aliases: ["TAVR", "Transcatheter Aortic Valve Replacement", "Transcatheter Aortic Valve Implantation", "Cerebral Embolic Protection", "CEP"]
+summary: "Spoke of Aortic Stenosis covering TAVI indications, platforms, 1- to 10-year RCTs vs SAVR, antithrombotics, cerebral embolic protection (absorbed), pure AR, and perioperative care."
 ---
 
 # TAVI (Transcatheter Aortic Valve Implantation)
 
-## Definition
-Transcatheter aortic valve implantation (TAVI; TAVR in American usage) is catheter-based implantation of a bioprosthetic valve in the aortic position without sternotomy, most often by the transfemoral route. Randomised evidence has carried it from inoperable and high-risk patients to intermediate- and low-risk populations, and it now accounts for most aortic valve replacement in high-income countries. This page covers indications, device and access selection, the randomised evidence against surgery and between platforms, timing in asymptomatic disease, peri-procedural management, antithrombotic therapy and follow-up. Two adjuncts have their own pages: [[concepts/PCI-Before-TAVI]] and [[concepts/Cerebral-Embolic-Protection-TAVI]].
+## Introduction
 
-## Key Concepts
+Transcatheter aortic valve implantation (TAVI; TAVR in American usage) delivers a bioprosthetic aortic valve via catheter, predominantly by transfemoral access, and accounts for most aortic valve replacements in high-income countries. As a spoke of [[concepts/Aortic-Stenosis|aortic stenosis]], this page covers platform selection, 1–10-year randomized comparisons against surgery, antithrombotic therapy, cerebral embolic protection (CEP), and peri-procedural adjuncts including [[concepts/PCI-Before-TAVI|PCI before TAVI]] and [[concepts/Structural-Valve-Deterioration|structural valve deterioration]].
 
-### Indications and Guideline Position
+## Summary of Guidelines and Expert Consensus
 
-| Indication | ESC 2025 position | Detail |
-|---|---|---|
-| Symptomatic severe AS | Class I, any surgical risk | Heart Team decision on anatomy, life expectancy, procedural risk and patient preference |
-| Asymptomatic severe AS with LVEF ≥50%, normal exercise test, low procedural risk | **Class IIa (new 2025)** | Early intervention as an alternative to watchful waiting; supported by EARLY TAVR, RECOVERY, AVATAR and EVoLVeD |
-| Bicuspid AS at high surgical risk | Class IIb B | If anatomy suitable; historically excluded from major RCTs |
-| Severe AR in inoperable patients | Class IIb B | Off-label use of non-dedicated devices carries ~10% risk of a second valve or surgical conversion; dedicated devices carry a ~24% pacemaker rate |
-| Moderate AS with HFrEF | Not supported | Evidence insufficient for routine intervention |
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Symptomatic Severe AS | TAVI across surgical risk strata guided by Heart Team evaluation of anatomy, life expectancy, risk, and patient preference ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high) | • ESC 2025 avoids rigid age bands (SDM Class I)<br>• AHA 2020 assigns SAVR <65 y, either 65–80 y, transfemoral TAVI >80 y ([[sources/VHD-AHA-2020\|ACC/AHA 2020]], rating: very high) | ESC: I (Heart Team SDM); AHA: I/A |
+| Asymptomatic Severe AS | Consider early TAVI/AVR when LVEF ≥50%, normal exercise test, and low procedural risk ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high) | Supported by EARLY TAVR, RECOVERY, AVATAR, and EVoLVeD; AHA 2020 requires a named adverse feature | ESC: IIa (new 2025) |
+| Bicuspid AS & Pure Native AR | • High-risk bicuspid AS with suitable anatomy<br>• Inoperable/high-risk symptomatic severe native AR with dedicated devices ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high; [[sources/AR-TAVI-Lancet-2024\|ALIGN-AR]], rating: high) | Off-label AS devices in pure AR carry ~10% second-valve/conversion risk; dedicated Trilogy achieves 95% technical success with 24% PPM | ESC: IIb / B (both) |
+| Post-TAVI Antithrombosis | • No OAC indication: aspirin 75–100 mg monotherapy (avoid DAPT & routine OAC)<br>• OAC indication: OAC alone ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high; [[sources/Aspirin-TAVI-NEJM-2020\|POPular TAVI]], rating: high) | • ESC 2025: ASA I/A, DAPT III/B, routine OAC III/A, OAC alone I/B<br>• AHA 2020: ASA IIa, short DAPT IIb, GALILEO III: Harm | ESC: I/A (ASA), III/B (DAPT) |
+| Pre-TAVI Planning & CAD | Mandatory CCT (annulus, root, coronary height, LVOT, access); CCTA sufficient to rule out CAD; PCI for ≥90% stenosis ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high) | See [[concepts/PCI-Before-TAVI\|PCI Before TAVI]] for NOTION-3 bleeding vs MACE trade-off | IIa / B (≥90% PCI); IIb / B (≥70% proximal) |
 
-([[sources/vhd-esc-2025]], rating: very high)
+## Detailed Discussion
 
-- **The organising principle is a Heart Team decision, not a fixed age cut-off.** ESC 2025 integrates anatomy, life expectancy, procedural risk and an informed patient preference — the last a Class I consideration; ACC/AHA 2020 still used age bands (SAVR <65 years, either 65–80, transfemoral TAVI >80). ([[sources/vhd-esc-2025]]; [[sources/VHD-AHA-2020]])
-- **Anatomy pushes toward surgery** when the root is narrow, the coronary ostia are low, commissural alignment is unfavourable, the LVOT is heavily calcified, or the valve is bicuspid — each of these either makes TAVI deployment hazardous or compromises future coronary access. ([[sources/vhd-esc-2025]], rating: very high)
-- **Risk scores still arbitrate:** EuroSCORE II and STS-PROM, with high surgical risk favouring TAVI.
+### Randomized Trials: TAVI Versus SAVR (1 to 10 Years)
 
-### Device and Access Selection
+| Trial (Follow-Up & Valve) | Cohort | Primary Endpoint | Hard Outcomes & Key Trade-Offs |
+| --- | --- | --- | --- |
+| DEDICATE-DZHK6 (1 y; any CE-marked device; [[sources/tavr-dedicate-nejm-2024\|DEDICATE]], rating: very high) | n=1,414, mean age 74, STS 1.8%, 97.3% TF | Death or stroke: **5.4% vs 10.0%** (**HR 0.53**, 0.35–0.79; NI exceeded) | • New AF: 12.4% vs 30.8%<br>• New PPM: 11.8% vs 6.7% (HR 1.81)<br>• Vascular access: 7.9% vs 0.7% (HR 10.64)<br>• Industry-independent; 1-y SAVR mortality 6.2% (~3× PARTNER 3) |
+| Evolut Low Risk (5 y; CoreValve/Evolut; [[sources/TAVI-lowrisk-JACC-2025\|Evolut LR 5y]], rating: high) | n=1,414 as-treated, mean age 74, 35% women, STS 1.9–2.0% | Death or disabling stroke: **15.5% vs 16.4%** (HR 0.90, 0.69–1.18; P=0.47) | • Death (sweep): 14.7% vs 15.2% (P=0.74)<br>• New AF: 16.3% vs 41.2%; New PPM: **27.0% vs 11.3%**<br>• MG 10.7 vs 12.8 mmHg; EOA 2.1 vs 1.9 cm²; mild+ PVL 14.7% vs 0.5%; reintervention 3.3% vs 2.5% |
+| PARTNER 3 (5 y & 7 y; SAPIEN 3; [[sources/tavr-partner3-5yr-nejm-2023\|PARTNER 3 5y]], rating: very high; [[sources/Transcatheter-Surgical-Aortic-NEJM-2026\|PARTNER 3 7y]], rating: high) | n=1,000 (950 as-treated), mean age 73, 69.3% men, STS 1.9% | 7-y death/stroke/rehospitalization: **34.6% vs 37.2%** (HR 0.87, 0.70–1.08); win ratio 1.04 (0.84–1.30) | • 7-y death (sweep): 19.5% vs 16.8% (HR 1.17, 0.86–1.59); landmark 1–7 y death (no sweep) HR 1.52<br>• 7-y BVF: **6.9% vs 7.5%**; reintervention 6.7% vs 6.0%<br>• Valve thrombosis: **2.8% vs 0.5%** (HR 5.70); new AF 17.7% vs 43.5%; PPM 17.3% vs 12.8%; mild+ PVL 17.7% vs 2.0% |
+| NOTION (10 y; CoreValve; [[sources/NOTION10year-TAVI-EHJ-2024\|NOTION 10y]], rating: high) | n=280, mean age 79.1, 47% women, STS 3.0% (80%+ STS <4%) | 10-y death, stroke, or MI: **65.5% vs 65.5%** (HR 1.0, 0.7–1.3; P=0.9) | • Death: 62.7% vs 64.0%<br>• Severe SVD: **1.5% vs 10.0%** (P=0.02); BVF 9.7% vs 13.8% (P=0.4)<br>• New AF: 52.0% vs 74.1%; PPM: **44.7% vs 14.0%**<br>• Mod/severe PVL anytime: 25.4% vs 2.5% |
 
-**Small annulus (≤430 mm²).** SMART is the only randomised head-to-head comparison of the two dominant platforms in this group — a population that is about 87% women and at high risk of prosthesis–patient mismatch ([[sources/tavr-smart-nejm-2024]], rating: very high):
+High-risk (PARTNER 1, CoreValve High Risk) and intermediate-risk (PARTNER 2, SURTAVI) trials established noninferiority/superiority but are not individually ingested in this vault.
 
-| End point at 12 months | Self-expanding supraannular | Balloon-expandable |
-|---|---|---|
-| Death, disabling stroke or HF rehospitalisation | 9.4% | 10.6% (non-inferior; HR 0.90) |
-| Bioprosthetic-valve dysfunction composite | **9.4%** | **41.6%** |
-| Mean gradient | 7.7 mmHg | 15.7 mmHg |
-| Effective orifice area | 1.99 cm² | 1.50 cm² |
-| Moderate or severe prosthesis–patient mismatch (30 d) | 11.2% | 35.3% |
-| New permanent pacemaker | **12.1%** | **7.8%** (HR 1.61, 0.98–2.65) |
-| Mild or greater aortic regurgitation | 14.1% | 20.3% |
+### Platform Selection in Small Annuli (SMART) and Pure AR (ALIGN-AR)
 
-- **The dysfunction difference is haemodynamic, not clinical.** Haemodynamic structural valve dysfunction was 3.2% vs 32.2% and nonstructural dysfunction 5.9% vs 18.2%, but clinical valve thrombosis (0.3% vs 0.3%), endocarditis (0.6% vs 2.3%) and reintervention (0.9% vs 0.6%) were rare and similar. ([[sources/tavr-smart-nejm-2024]])
-- **Read it as a haemodynamic gain with a conduction cost,** not a mortality benefit: the clinical coprimary end point was equivalent, and the pacemaker interval crosses 1. Whether the lower gradient becomes a durability advantage is what the 5-year follow-up must show — see [[concepts/Structural-Valve-Deterioration]].
-- **Bicuspid valves:** Class IIb B at high surgical risk if anatomy permits. Most device RCTs excluded BAV, including PARTNER 3; SMART allowed it but reported no bicuspid subgroup, so the platform question in BAV remains untested. Observational data suggest more paravalvular leak, second valve implantation and pacemaker requirement. ([[sources/tavr-smart-nejm-2024]]; [[sources/vhd-esc-2025]])
-- **Access route:** transfemoral is the default — 97.3% of DEDICATE patients — and iliofemoral anatomy is assessed on the planning CT; non-transfemoral access is reserved for patients in whom the iliofemoral route is unsuitable. ([[sources/tavr-dedicate-nejm-2024]], rating: very high)
-- **Valve-in-valve** is established for a degenerating surgical bioprosthesis, but a valve deployed inside a surgical ring leaves a smaller orifice and higher residual gradients, and the durability of a TAVI valve beyond 8–10 years remains the unresolved question for valve-in-valve chains. ([[sources/vhd-esc-2025]])
+- **Small annulus ≤430 mm² (~87% women; [[sources/tavr-smart-nejm-2024|SMART]], rating: very high):** At 12 months, self-expanding supra-annular vs balloon-expandable TAVI showed noninferior death/disabling stroke/HF hospitalization (9.4% vs 10.6%, HR 0.90), markedly lower bioprosthetic-valve dysfunction (**9.4% vs 41.6%**; MG 7.7 vs 15.7 mmHg; EOA 1.99 vs 1.50 cm²; 30-d mod/severe PPM 11.2% vs 35.3%), less mild+ PVL (14.1% vs 20.3%), and numerically higher new PPM (**12.1% vs 7.8%**, HR 1.61, 0.98–2.65). Clinical thrombosis (0.3% each) and reintervention (0.9% vs 0.6%) were rare. See [[concepts/Structural-Valve-Deterioration]].
+- **Dedicated pure native AR ([[sources/AR-TAVI-Lancet-2024|ALIGN-AR]], rating: high):** Single-arm JenaValve Trilogy (n=180, mean STS 4.1%, 68% NYHA III–IV) achieved 95% technical success, 30-day safety composite 27% (vs 40.5% goal, P<0.0001), 1-year mortality 7.8% (vs 25% goal, P<0.0001), 0 moderate/severe PVL at 1 year, and new PPM 24% overall (declining 29.0% → 14.0% with reduced oversizing/shallower implant, P=0.043). See [[concepts/Aortic-Regurgitation]].
 
-### Evidence — TAVI versus SAVR
+### Antithrombotic Therapy After TAVI
 
-- **High surgical risk:** TAVI non-inferior or superior to surgery (PARTNER 1, CoreValve High Risk). **Intermediate risk:** non-inferior (PARTNER 2, SURTAVI). Neither trial is ingested in this wiki; this summary is the one carried by the guidelines. ([[sources/VHD-AHA-2020]], rating: very high; [[sources/vhd-esc-2025]])
-- **Low risk:** two ingested trials, which disagree in emphasis rather than in direction.
+POPular TAVI Cohort A (n=665 modified ITT, no OAC indication, recent DES <3 mo/BMS <1 mo excluded) established aspirin monotherapy ([[sources/Aspirin-TAVI-NEJM-2020|POPular TAVI]], rating: high):
 
-| Trial (follow-up) | Population | Primary outcome | Reading |
-|---|---|---|---|
-| PARTNER 3 (5 years) | n=1,000; STS-PROM 1.9%; mean age 73; transfemoral SAPIEN 3 | Death, stroke or rehospitalisation 22.8% vs 27.2%; HR 0.79 (P=0.07) | No significant difference; the early TAVI advantage is lost by 5 years |
-| DEDICATE-DZHK6 (1 year) | n=1,414; median STS-PROM 1.8%; mean age 74; any CE-marked device | Death or stroke 5.4% vs 10.0%; HR 0.53 (0.35–0.79) | Non-inferiority exceeded in an industry-independent trial with operator-chosen devices |
+- **Bleeding reduced:** All bleeding **15.1% vs 26.6%** (RR 0.57, 95% CI 0.42–0.77, P=0.001); non-procedure bleeding **15.1% vs 24.9%** (RR 0.61, P=0.005); VARC major/life-threatening bleeding 5.1% vs 10.8% (RR 0.48); BARC 4 severe procedural bleeding 0% vs 1.8%.
+- **Net & ischemic outcomes:** CV death/non-procedure bleeding/stroke/MI **23.0% vs 31.1%** (RR 0.74, P=0.04 superiority); CV death/ischemic stroke/MI **9.7% vs 9.9%** (diff −0.2 pp, P=0.004 noninferiority). Clinical valve thrombosis was 0.9% (3) vs 0.3% (1).
+- **Concomitant OAC:** OAC alone is Class I/B (ESC 2025); DOAC vs VKA remains unsettled across ATLANTIS and ENVISAGE-TAVI AF. Low-dose rivaroxaban + aspirin (GALILEO) is Class III: Harm.
 
-- **Temporal attenuation is the key difference.** PARTNER 3 favoured TAVR at 1–2 years but not at 5; landmark analysis for years 1–5 gives HR 1.17, and all-cause death was 10.0% vs 8.2% (NS). DEDICATE, by contrast, is a 1-year result. ([[sources/tavr-partner3-5yr-nejm-2023]], rating: very high; [[sources/tavr-dedicate-nejm-2024]])
-- **The trade-off profile is consistent across trials.** TAVI wins on new-onset AF (12.4% vs 30.8% in DEDICATE; 13.7% vs 42.4% in PARTNER 3), major bleeding, acute kidney injury and length of stay; surgery wins on pacemaker implantation, paravalvular leak and vascular access complications. ([[sources/tavr-dedicate-nejm-2024]])
-- **Cross-trial comparison is unreliable** because DEDICATE's 1-year SAVR mortality (6.2%) was roughly three times PARTNER 3's, for reasons discussed under Contradictions.
+### Cerebral Embolic Protection (CEP) — Routine Use Not Supported
 
-### Timing in Asymptomatic Severe AS
+TAVI-related stroke arises from embolism, hemorrhage, and hypoperfusion. Although Sentinel filters (right radial delivery, covering brachiocephalic and left common carotid arteries) reliably capture debris and DWI-MRI shows new cerebral lesions in >70% of patients, two large RCTs showed no clinical stroke reduction ([[sources/cep-tavi-bhfprotecttavi-nejm-2025|BHF PROTECT-TAVI]], rating: very high).
 
-- **EARLY TAVR** randomised 901 asymptomatic patients with severe AS (mean age 75.8; STS-PROM 1.8%; LVEF ≥50%; negative stress test in 90.6%) to transfemoral SAPIEN 3/3 Ultra or guideline-based surveillance. The primary composite of death, stroke or unplanned cardiovascular hospitalisation was **26.8% vs 45.3% (HR 0.50, 0.40–0.63)**, but all-cause death (8.4% vs 9.2%; HR 0.93) and stroke (4.2% vs 6.7%; HR 0.62) were not individually significant. ([[sources/tavi-earlytavr-nejm-2025]], rating: very high)
-- **The composite was driven by hospitalisation** (20.9% vs 41.7%; HR 0.43) and by 105 surveillance-arm conversions within 6 months counted as events; 87.0% of the surveillance arm eventually underwent AVR at a median 11.1 months, so the trial compares immediate with delayed TAVI rather than TAVI with indefinite observation.
-- **RECOVERY points the other way on mortality,** with a 10-year all-cause mortality HR of 0.42 for early surgery in very severe asymptomatic AS (Vmax ≥4.5 m/s). The difference is follow-up duration, disease severity and crossover, not a true contradiction — but it is the reason the mortality question in asymptomatic AS is still open. ([[sources/as-recovery-nejm-2026]], rating: very high)
-- This evidence base is what supports the ESC 2025 Class IIa for early intervention. Full trial detail is on [[concepts/Aortic-Stenosis]].
+| Trial | Population & Deployment | Primary Endpoint (Stroke ≤72 h) | Disabling Stroke & Safety |
+| --- | --- | --- | --- |
+| BHF PROTECT-TAVI (NEJM 2025) | n=7,635 (33 UK sites); both filters deployed 81.2%, ≥1 filter 87.5%; stopped for futility | **2.1% vs 2.2%** (diff −0.02 pp; 95% CI −0.68 to 0.63; P=0.94) | • Disabling stroke: 1.2% vs 1.4% (NS); severe stroke: 0.5% each<br>• Death 72 h: 0.8% vs 0.7% (8 wk: 2.1% vs 1.9%)<br>• Serious adverse events doubled: **0.6% vs 0.3%**<br>• Access-site complications: **0.8% vs 0.4%** (P<0.05) |
+| PROTECTED TAVR (NEJM 2022; comparator) | n=3,000 (51 sites); stricter eligibility criteria | Null for primary 72-h stroke endpoint (2.6% overall) | Numerically lower disabling stroke (not replicated in BHF PROTECT-TAVI; mRS definitions differed) |
 
-### Procedural Planning and Concomitant CAD
+Why CEP fails clinically: it intercepts only embolism (missing hemorrhagic/hypoperfusion strokes), leaves the vertebrobasilar territory unprotected, fails full deployment in 13–19%, and targets mostly clinically silent MRI lesions.
 
-- **CCT is mandatory:** annular dimensions, aortic root anatomy, coronary ostia height, LVOT calcification, fluoroscopic projections and iliofemoral access. TOE or CMR substitutes when CCT is compromised by renal failure or arrhythmia. Commissural alignment should be optimised for future coronary access. ([[sources/vhd-esc-2025]], rating: very high)
-- **CAD screening:** CCTA is sufficient to exclude significant CAD when the planning CT is of adequate quality (Class IIa).
-- **PCI before TAVI:** Class IIa B for ≥90% stenosis in vessels ≥2.5 mm, and Class IIb B for ≥70% stenosis in proximal segments of main vessels. Coronary access after TAVI is constrained by frame height, commissural alignment and a narrow root, so the decision is also a future-access decision. ([[sources/vhd-esc-2025]])
-- **NOTION-3** (n=455; FFR ≤0.80 or ≥90% stenosis; median age 82) tested that Class IIa recommendation: MACE at 2 years was 26% with PCI vs 36% conservative (**HR 0.71, 0.51–0.99**), driven by MI (HR 0.54) and urgent revascularisation (HR 0.20); all-cause death was neutral (HR 0.85) and bleeding higher (HR 1.51). Full synthesis on [[concepts/PCI-Before-TAVI]]. ([[sources/PCI-TAVI-NOTION3-NEJM-2024]], rating: very high)
+## Other Subtopics & Evidences
 
-### Cerebral Embolic Protection
+- **Asymptomatic severe AS & pre-TAVI PCI:** EARLY TAVR (n=901; HR 0.50 composite, HR 0.93 death, 87% crossover) and RECOVERY (n=145; 10-y death HR 0.42) are detailed on [[concepts/Aortic-Stenosis]]. NOTION-3 (n=455; MACE HR 0.71, bleeding HR 1.51) is detailed on [[concepts/PCI-Before-TAVI]].
+- **Anatomy favoring SAVR & valve-in-valve:** Narrow root, low coronary ostia, unfavorable commissural alignment, heavy LVOT calcification, or bicuspid morphology push toward surgery. Valve-in-valve treats failing surgical BHVs, though residual gradients and lifetime TAVI-in-TAVI coronary access remain challenges ([[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high).
+- **Noncardiac surgery after TAVI:** Time-sensitive noncardiac surgery may proceed even within 30 days after successful TAVI (COR 2a), continuing aspirin perioperatively (COR 2a) ([[sources/periop-aha-2024|AHA/ACC 2024]], rating: very high).
+- **Access & early complications:** Transfemoral access is default (97.3% in DEDICATE); major vascular complications, RBBB-driven pacemaker need, mild PVL (which improved over time without mortality penalty in Evolut LR 5y & PARTNER 3 7y), and coronary obstruction risk are key planning checks.
 
-- CEP filters (Sentinel) are deployed in the brachiocephalic and left common carotid arteries by right radial access to capture debris during valve crossing and deployment.
-- **Neither large RCT supports routine use.** BHF PROTECT-TAVI (n=7,635, 33 UK centres) was stopped for futility: stroke within 72 hours 2.1% vs 2.2% (P=0.94), with serious adverse events doubled (0.6% vs 0.3%). PROTECTED TAVR (n=3,000) was similarly null for its primary stroke end point. ([[sources/cep-tavi-bhfprotecttavi-nejm-2025]], rating: very high)
-- Full device mechanism and the mechanistic disconnect are on [[concepts/Cerebral-Embolic-Protection-TAVI]].
+## Knowledge Gaps
 
-### Antithrombotic Therapy
+- **10-year durability in younger low-risk cohorts:** PARTNER 3 (7 y) and Evolut Low Risk (5 y) are reassuring, but 10-year outcomes and TAVI-in-TAVI chains remain pending (NOTION enrolled older mean-age-79 patients with early-generation valves).
+- **Late PARTNER 3 mortality/MI attenuation & thrombosis:** Landmark 1–7-year death (no sweep, HR 1.52) and late spontaneous MI trend plus higher clinical thrombosis (2.8% vs 0.5%) warrant continued surveillance.
+- **Unresolved cross-trial & platform questions:** DEDICATE's high 1-year SAVR mortality (6.2%) limits comparison with PARTNER 3; SMART's pacemaker signal (12.1% vs 7.8%) vs hemodynamic gain awaits 5-year durability data; BAV TAVI platform selection remains untested (NOTION-2 and RHEIA are not yet ingested in this vault).
+- **Selective CEP & OAC choices:** No validated subgroup benefits from CEP, and DOAC vs VKA when OAC is indicated post-TAVI remains unresolved.
 
-| Situation | ESC 2025 | ACC/AHA 2020 |
-|---|---|---|
-| No OAC indication | ASA 75–100 mg daily for 12 months (**I A**); long-term ASA thereafter (IIa C); DAPT **not** recommended (III B); routine OAC not recommended (III A) | ASA (IIa B-R); DAPT for 3–6 months (IIb B-NR); VKA INR 2.5 for ≥3 months (IIb B-NR) |
-| OAC indication (e.g. AF) | OAC alone (**I B**); OAC plus clopidogrel not recommended | — |
-| Low-dose rivaroxaban + ASA | Not recommended — GALILEO halted for harm | **III: Harm** |
+## Related Topics & Sources
 
-([[sources/vhd-esc-2025]], rating: very high; [[sources/VHD-AHA-2020]])
+### Related Topics
 
-- The two guidelines diverge mainly in conviction: ESC 2025 upgraded aspirin to Class I A and made DAPT Class III, whereas ACC/AHA 2020, with less evidence, had aspirin at Class IIa and permitted short-course DAPT.
-- **DOAC versus VKA after TAVI when anticoagulation is indicated:** neither is definitively superior (ATLANTIS, ENVISAGE-TAVI AF). ([[sources/vhd-esc-2025]])
+- [[concepts/Aortic-Stenosis]] · [[concepts/Moderate-Aortic-Stenosis]] · [[concepts/PCI-Before-TAVI]] · [[concepts/Structural-Valve-Deterioration]] · [[concepts/Aortic-Regurgitation]] · [[entities/Bicuspid-Aortic-Valve]] · [[concepts/Valvular-Heart-Disease]]
+- [[entities/Atrial-Fibrillation]] · [[entities/Chronic-Coronary-Disease]] · [[concepts/Perioperative-Cardiovascular-Assessment]] · [[entities/Ischemic-Stroke]]
 
-### Follow-Up and Complications
+### Sources
 
-- **Imaging:** TTE within 3 months, at 1 year, then annually; right heart catheterisation is not routine, and CCT or PET is reserved for suspected prosthetic valve thrombosis or endocarditis. ([[sources/vhd-esc-2025]], rating: very high)
-- **Paravalvular leak:** 20.8% vs 3.2% (mild or greater) against surgery in PARTNER 3, though not associated with excess 5-year mortality there; the platform comparison reverses in small annuli, where the self-expanding valve had *less* regurgitation (14.1% vs 20.3%). ([[sources/tavr-partner3-5yr-nejm-2023]]; [[sources/tavr-smart-nejm-2024]])
-- **Conduction disturbance:** new pacemaker 13.5% vs 10.4% against surgery in PARTNER 3, 11.8% vs 6.7% in DEDICATE (HR 1.81), and 12.1% vs 7.8% between platforms in SMART. Right bundle branch block and pre-existing conduction disease are the practical predictors.
-- **Vascular access:** 7.9% vs 0.7% with surgery in DEDICATE (HR 10.64) — the dominant procedural complication of the transfemoral route. ([[sources/tavr-dedicate-nejm-2024]])
-- **Stroke and valve thrombosis:** stroke 5.8% vs 6.4% against surgery at 5 years (PARTNER 3) and 2.9% vs 4.7% at 1 year (DEDICATE); clinically significant valve thrombosis was 2.5% vs 0.2% with TAVI in PARTNER 3, and equal between platforms in SMART.
-- **Coronary obstruction** showed no difference between platforms in SMART; low ostia and a heavily calcified LVOT remain the anatomical risk markers, assessed at planning.
-- Structural deterioration, HALT and their definitions are on [[concepts/Structural-Valve-Deterioration]].
-
-### Noncardiac Surgery After TAVI
-
-- **Noncardiac surgery may proceed even within 30 days of a successful TAVI (COR 2a)** when the surgical condition is time-sensitive — the opposite of the post-DES rule, because relieving the fixed obstruction removes the valve-related haemodynamic risk, leaving general surgical and comorbidity risk. ([[sources/periop-aha-2024]], rating: very high)
-- **Continue aspirin perioperatively (COR 2a)** to avoid early leaflet thrombosis.
-- The same reasoning applies after mitral transcatheter edge-to-edge repair (COR 2a).
-
-## Contradictions / Open Questions
-
-- **Durability beyond 8–10 years is the deciding unknown** for younger and low-risk patients. PARTNER 3 shows similar bioprosthetic-valve failure at 5 years (3.3% vs 3.8%), but 10-year data are pending, valve-in-valve for a failed TAVI valve carries higher residual gradients, and SMART's haemodynamic advantage has not yet been shown to prevent failure. ([[sources/tavr-partner3-5yr-nejm-2023]], rating: very high; [[sources/tavr-smart-nejm-2024]])
-- **PARTNER 3 late mortality attenuation:** TAVI was superior at 1–2 years and equivalent at 5, with numerically more late deaths (10.0% vs 8.2%, HR 1.24, NS) and a landmark HR of 1.17 for years 1–5. Valve biology, patient selection, differential comorbidity and the pandemic have all been proposed; none has been tested. ([[sources/tavr-partner3-5yr-nejm-2023]])
-- **Valve thrombosis signal:** 2.5% vs 0.2% by VARC-3 criteria at 5 years in PARTNER 3, with no deaths and three strokes. The mechanism is speculative — possibly differential early anticoagulation — and the implications for durability and stroke prevention are unresolved.
-- **DEDICATE versus PARTNER 3 mortality discordance:** 1-year SAVR death was 6.2% in DEDICATE against roughly 2% in PARTNER 3 despite similar STS-PROM scores, attributed to pandemic-era enrolment and a higher proportion of women. This inflates DEDICATE's apparent TAVI benefit and makes cross-trial comparison unreliable. Separately, DEDICATE was a non-inferiority trial (margin HR 1.14); its HR of 0.53 is consistent with superiority but was not designed to claim it. ([[sources/tavr-dedicate-nejm-2024]], rating: very high)
-- **DEDICATE crossovers:** 70 SAVR-allocated patients underwent TAVI, mostly by preference. As-treated analysis agreed with intention-to-treat, but the crossover attenuates the SAVR mortality estimate.
-- **SMART's platform superiority is haemodynamic, not clinical.** The 41.6% balloon-expandable dysfunction rate is built from a gradient threshold, measured prosthesis–patient mismatch and moderate regurgitation; the components representing actual valve failure were rare and equal. The trial's structural dysfunction definition uses an absolute threshold (≥20 mmHg) without requiring a rise from baseline, unlike the 2025 unified definition — so part of the difference is the orifice achieved at implantation, not deterioration. ([[sources/tavr-smart-nejm-2024]], rating: very high)
-- **SMART leaves the pacemaker penalty unresolved:** 12.1% vs 7.8% (HR 1.61, 0.98–2.65) in exactly the population — small annulus, mostly women — where conduction risk is highest and where a pacemaker has real long-term consequences. The trial was not sized to weigh the haemodynamic gain against it. ([[sources/tavr-smart-nejm-2024]])
-- **EARLY TAVR's primary end point versus its hard outcomes:** the composite (HR 0.50) is driven by unplanned hospitalisation (HR 0.43), including 105 early conversions counted as events, while death (HR 0.93) and stroke (HR 0.62) were not individually significant. With 87% crossover at a median 11.1 months, the trial answers "immediate versus delayed TAVI", not "TAVI versus indefinite surveillance". ([[sources/tavi-earlytavr-nejm-2025]], rating: very high)
-- **EARLY TAVR versus RECOVERY on mortality:** RECOVERY (10 years, surgery, very severe AS) found HR 0.42 for all-cause mortality; EARLY TAVR (3.8 years, TAVI) found HR 0.93. Duration, disease severity and crossover plausibly explain the gap, but no trial has yet shown a mortality benefit for early TAVI. ([[sources/as-recovery-nejm-2026]], rating: very high)
-- **NOTION-3: MACE benefit without a mortality benefit, with excess bleeding.** MI and urgent revascularisation drive the result, all-cause death is neutral, and bleeding is nearly doubled. Urgent revascularisation (HR 0.20) may be inflated by open-label knowledge of untreated lesions. ACTIVATION, the earlier and smaller trial with anatomic rather than FFR-guided selection, was neutral — FFR guidance, sample size and follow-up are the likely explanations. ([[sources/PCI-TAVI-NOTION3-NEJM-2024]], rating: very high)
-- **Cerebral embolic protection captures debris yet prevents no strokes.** DWI-MRI shows new lesions in over 70% of TAVI patients and filters reliably capture material, but both large RCTs are null — most plausibly because haemorrhagic and hypoperfusion strokes are not filterable, the vertebrobasilar territory is unprotected, and most MRI lesions are clinically silent. ([[sources/cep-tavi-bhfprotecttavi-nejm-2025]])
-- **Bicuspid valve evidence gap:** excluded from most major RCTs, cleared only as Class IIb at high surgical risk, and not reported separately even in the one trial that allowed it. Whether TAVI's risk profile in BAV (paravalvular leak, second valve, pacemaker) has improved with current devices is unknown.
-- **Antithrombotic strategy in the first 12 months with a concomitant OAC indication** remains unsettled: OAC alone is Class I, but the VKA-versus-DOAC question has no definitive answer from ATLANTIS or ENVISAGE-TAVI AF. ([[sources/vhd-esc-2025]], rating: very high)
-
-## Connections
-
-**Valve disease**
-- [[concepts/Aortic-Stenosis]] — the parent condition; grading, natural history and the full trial detail
-- [[concepts/Aortic-Regurgitation]] — off-label TAVI territory
-- [[concepts/Valvular-Heart-Disease]] — guideline overview
-- [[concepts/Structural-Valve-Deterioration]] — how dysfunction is defined, and platform differences in gradient and mismatch
-- [[entities/Bicuspid-Aortic-Valve]] — the population most often excluded from TAVI trials
-
-**Adjunctive procedures**
-- [[concepts/PCI-Before-TAVI]] — concomitant CAD; NOTION-3 and ACTIVATION
-- [[concepts/Cerebral-Embolic-Protection-TAVI]] — routine CEP null result
-
-**Comorbidity and pathways**
-- [[entities/Atrial-Fibrillation]] — the commonest OAC indication after TAVI; new-onset AF is markedly less frequent than with surgery
-- [[entities/Chronic-Coronary-Disease]] — stable CAD in the TAVI population
-- [[concepts/Perioperative-Cardiovascular-Assessment]] — timing of noncardiac surgery after TAVI
-
-## Sources
-
-**Guidelines**
 - [[sources/vhd-esc-2025]]
 - [[sources/VHD-AHA-2020]]
 - [[sources/periop-aha-2024]]
-
-**TAVI versus SAVR**
 - [[sources/tavr-partner3-5yr-nejm-2023]]
+- [[sources/Transcatheter-Surgical-Aortic-NEJM-2026]]
+- [[sources/TAVI-lowrisk-JACC-2025]]
+- [[sources/NOTION10year-TAVI-EHJ-2024]]
 - [[sources/tavr-dedicate-nejm-2024]]
-
-**Platform and timing trials**
 - [[sources/tavr-smart-nejm-2024]]
 - [[sources/tavi-earlytavr-nejm-2025]]
 - [[sources/as-recovery-nejm-2026]]
-
-**Procedural adjuncts**
 - [[sources/PCI-TAVI-NOTION3-NEJM-2024]]
 - [[sources/cep-tavi-bhfprotecttavi-nejm-2025]]
+- [[sources/Aspirin-TAVI-NEJM-2020]]
+- [[sources/AR-TAVI-Lancet-2024]]

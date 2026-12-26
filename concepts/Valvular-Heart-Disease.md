@@ -2,97 +2,99 @@
 dg-publish: true
 title: "Valvular Heart Disease"
 tags: [valvular-heart-disease, guidelines, heart-team]
-last_updated: 2026-12-09
-aliases: ["VHD", "Heart Valve Disease", "Heart Valve Centre", "Heart Team"]
-summary: "Acquired aortic, mitral, tricuspid, and pulmonary valve disease hub covering ACC/AHA A–D staging, Heart Valve Centre networks, antithrombotic rules, and links to valve-specific spokes."
+last_updated: 2026-12-26
+aliases: ["VHD", "Heart Valve Disease", "Heart Valve Center", "Heart Team"]
+summary: "Master hub for acquired aortic, mitral, tricuspid, infective endocarditis, and non-valvular structural heart disease covering A–D staging, Heart Valve Centers, antithrombotic principles, and disease-first spoke navigation."
 ---
 
 # Valvular Heart Disease
 
-**Contents.** [[#Definition]] · [[#Key Concepts]] · [[#Disease Staging and Valve Overview]] · [[#Heart Team and Heart Valve Centre]] · [[#Antithrombotic Principles]] · [[#Associated Conditions]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+## Introduction
 
-**Detailed pages.**
+Valvular heart disease (VHD) encompasses acquired stenosis, regurgitation, or mixed lesions of the aortic, mitral, tricuspid, and pulmonary valves, alongside infective endocarditis and structural interventions. Degenerative disease predominates in aging high-income populations, while [[entities/Rheumatic-Heart-Disease|rheumatic heart disease]] drives global VHD mortality. Care centers on multimodality staging and regional Heart Valve Centers.
 
-| Detailed page | Covers |
-|---|---|
-| [[concepts/Aortic-Stenosis]] | Severe AS grading, low-flow low-gradient phenotypes, SAVR vs TAVI |
-| [[concepts/Moderate-Aortic-Stenosis]] | At-risk moderate AS and PROGRESS trial TAVR outcomes |
-| [[concepts/TAVI]] | Transcatheter aortic valve implantation sizing, outcomes, durability |
-| [[concepts/Aortic-Regurgitation]] | Chronic/acute AR severity thresholds and surgical timing |
-| [[concepts/Mitral-Regurgitation]] | Primary vs secondary MR hub, TEER, surgical repair |
-| [[concepts/Mitral-Stenosis]] | Rheumatic vs calcific MS, percutaneous mitral commissurotomy |
-| [[concepts/Tricuspid-Regurgitation]] | TR grading, RV remodeling, surgical and transcatheter repair/replacement |
-| [[concepts/Structural-Valve-Deterioration]] | Bioprosthetic durability, HALT, and valve-in-valve strategy |
-| [[concepts/Infective-Endocarditis]] | Duke criteria, antimicrobial therapy, surgical indications |
+- **Aortic Valve Disease:** [[concepts/Aortic-Stenosis|Aortic Stenosis]] (with [[concepts/Moderate-Aortic-Stenosis|Moderate AS]], [[concepts/TAVI|TAVI]], and [[concepts/PCI-Before-TAVI|PCI Before TAVI]]), [[concepts/Aortic-Regurgitation|Aortic Regurgitation]], and [[entities/Bicuspid-Aortic-Valve|Bicuspid Aortic Valve]]
+- **Mitral Valve Disease:** [[concepts/Mitral-Regurgitation|Mitral Regurgitation]] (with [[concepts/Primary-Mitral-Regurgitation|Primary MR]], [[concepts/Secondary-Mitral-Regurgitation|Secondary MR]], and [[entities/Mitral-Valve-Prolapse|Mitral Valve Prolapse]]), [[concepts/Mitral-Stenosis|Mitral Stenosis]], and [[entities/Rheumatic-Heart-Disease|Rheumatic Heart Disease]]
+- **Tricuspid Valve Disease:** [[concepts/Tricuspid-Regurgitation|Tricuspid Regurgitation]] and [[concepts/Tricuspid-Transcatheter-Intervention|Tricuspid Transcatheter Intervention]]
+- **Prosthetic Durability & Infection:** [[concepts/Structural-Valve-Deterioration|Structural Valve Deterioration]], [[concepts/Infective-Endocarditis|Infective Endocarditis]], and [[concepts/Blood-Culture-Negative-Endocarditis|BCNE]]
+- **Non-Valvular Structural:** [[concepts/Patent-Foramen-Ovale|Patent Foramen Ovale]] (3 spokes) and [[entities/LAAO|LAAO]]
 
-## Definition
+## Summary of Guidelines and Expert Consensus
 
-Valvular heart disease (VHD) encompasses acquired structural abnormalities of the aortic, mitral, tricuspid, and pulmonary valves producing stenosis, regurgitation, or mixed lesions. Degenerative valve disease predominates in high-income aging populations, while [[entities/Rheumatic-Heart-Disease]] remains the leading cause of VHD mortality worldwide. Underdiagnosis and delayed referral remain major gaps even in high-resource health systems. ([[sources/vhd-esc-2025]], rating: very high; [[sources/VHD-AHA-2020]], rating: very high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Heart Team & Valve Centers | Manage complex VHD at high-volume Heart Valve Centers with on-site surgery, multimodality imaging, and shared decision-making ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high) | Minimum volume benchmarks vary across jurisdictions; rural access remains a tension | Class I (SDM & Heart Valve Network) |
+| Mechanical Valve Antithrombosis | Lifelong VKA (INR 2.5 bileaflet AVR without risk factors; INR 3.0 MVR or AVR with risk factors); DOACs strictly contraindicated ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high; [[sources/VHD-AHA-2020\|ACC/AHA 2020]], rating: very high) | Both guidelines align fully against DOACs in mechanical prostheses | Class I (VKA) / Class III: Harm (DOAC) |
+| Post-TAVI Antithrombosis | Lifelong single antiplatelet (aspirin) when no OAC indication; avoid routine OAC and DAPT ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high; [[sources/Aspirin-TAVI-NEJM-2020\|POPular TAVI]], rating: high) | • ESC 2025 upgrades aspirin to Class I/A and DAPT to Class III/B<br>• AHA 2020 pre-dates POPular TAVI updates (aspirin IIa, short DAPT IIb) | ESC: I/A (ASA), III/A (routine OAC), III/B (DAPT) |
+| VHD With Atrial Fibrillation | • Prefer DOACs over VKA in non-rheumatic VHD (AS, AR, MR)<br>• Mandate VKA in rheumatic MS (MVA ≤2.0 cm²) ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high; [[sources/INVICTUS-NEJM-2022\|INVICTUS]], rating: very high) | • ESC 2024/2025 uses CHA₂DS₂-VA (sex removed)<br>• ACC/AHA 2020 uses CHA₂DS₂-VASc | Class I (DOAC non-rheumatic; VKA rheumatic MS) |
+| Concomitant CAD & Surgery | • CCTA sufficient if pre-test CAD likelihood ≤50%<br>• Concomitant CABG for ≥70% stenosis at valve surgery; PCI before TAVI for ≥90% stenosis in vessels ≥2.5 mm ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high) | • Surgical LAAO (I/B) and surgical AF ablation during MV surgery (I/A) are routine<br>• Pre-TAVI PCI thresholds still debated between NOTION-3 and ACTIVATION | I (CABG) / IIa (PCI before TAVI) |
 
-## Key Concepts
+## Detailed Discussion
 
-- **Multimodality imaging:** TTE/TOE is first-line for all VHD; **cardiac CT** is mandatory for TAVI planning (annulus sizing, coronary height, vascular access); **CMR** quantifies ventricular volumes, regurgitant fraction, and myocardial fibrosis; **GLS** detects subclinical systolic dysfunction before LVEF drops. ([[sources/vhd-esc-2025]], rating: very high)
-- **Sex-specific differences:** Women exhibit smaller aortic valve areas for equivalent hemodynamic severity (supporting sex-specific flow thresholds), higher prevalence of atrial secondary MR (HFpEF/AF), and underrepresentation in VHD trials. ([[sources/vhd-esc-2025]], rating: very high)
-- **2026 landmark shifts:**
-  - **Tricuspid TEER hard-outcome benefit (TRIC-I-HF, NEJM 2026, n=360):** First positive hard-outcome RCT in severe TR + advanced HF (win ratio 2.42; 3-year death/HFH **HR 0.40**), strengthening ESC 2025 Class IIa/A (which previously rested on QoL trials TRILUMINATE Pivotal and Tri.Fr). ([[sources/TRIC-I-HF-NEJM-2026]], rating: very high)
-  - **At-risk moderate AS (PROGRESS, NEJM 2026, n=744):** TAVR vs surveillance lowered 2-year death or HF events (**16.7% vs 23.9%**, HR 0.67), driven by HF hospitalizations; 57.4% of surveillance patients crossed over to AVR. See [[concepts/Moderate-Aortic-Stenosis]]. ([[sources/TAVR-ModAS-NEJM-2026]], rating: very high)
+### Disease Staging and Multimodality Imaging
 
-## Disease Staging and Valve Overview
+Both guidelines anchor longitudinal surveillance and intervention timing on the ACC/AHA A–D continuum ([[sources/VHD-AHA-2020|ACC/AHA 2020]], rating: very high; [[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high).
 
-| Stage (ACC/AHA) | Clinical & Structural Profile | General Management Principle |
-|---|---|---|
-| **Stage A** | At risk (e.g., BAV, rheumatic fever history, mild leaflet sclerosis) | Risk-factor modification and periodic clinical surveillance |
-| **Stage B** | Progressive mild–moderate VHD; asymptomatic | Serial TTE surveillance; consider trial-backed intervention in selected at-risk moderate AS |
-| **Stage C1** | Asymptomatic severe VHD with compensated LV/RV | Close monitoring; early intervention in selected high-risk AS, very severe MR with high repair probability, or declining GLS |
-| **Stage C2** | Asymptomatic severe VHD with LV/RV decompensation | **Intervention indicated** (prevent irreversible ventricular remodeling) |
-| **Stage D** | Symptomatic severe VHD | **Intervention indicated** via Heart Team (SAVR/TAVI, MV repair/TEER, TV intervention) |
+| Stage (ACC/AHA) | Clinical & Structural Profile | Core Management Principle |
+| --- | --- | --- |
+| Stage A | At risk (e.g., BAV, rheumatic fever history, mild leaflet sclerosis) | Risk-factor modification and periodic clinical surveillance |
+| Stage B | Progressive mild to moderate VHD; asymptomatic | Serial TTE surveillance; consider trial-backed intervention in selected at-risk moderate AS |
+| Stage C1 | Asymptomatic severe VHD with compensated LV/RV | Close monitoring; early intervention in selected high-risk AS, very severe MR with high repair probability, or declining GLS |
+| Stage C2 | Asymptomatic severe VHD with LV/RV decompensation | Intervention indicated to prevent irreversible ventricular remodeling |
+| Stage D | Symptomatic severe VHD | Intervention indicated via Heart Team (SAVR/TAVI, MV repair/TEER, TV intervention) |
 
-([[sources/VHD-AHA-2020]], rating: very high; [[sources/vhd-esc-2025]], rating: very high)
+TTE/TOE remain first-line across all lesions; cardiac CT is mandatory for TAVI sizing, coronary height, and iliofemoral access; CMR quantifies ventricular volumes, regurgitant fraction, and myocardial fibrosis; and GLS detects subclinical systolic dysfunction before LVEF declines ([[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high).
 
-## Heart Team and Heart Valve Centre
+### Heart Team and Heart Valve Center Network
 
-- **Regional Heart Valve Network:** Integrates community cardiologists, general hospitals (managing uncomplicated VHD with remote Heart Team advice), and high-volume **Heart Valve Centres** for complex interventions. Shared decision-making with the informed patient is a **Class I** mandate. ([[sources/vhd-esc-2025]], rating: very high)
-- **Heart Team composition:** Minimum core of cardiac surgeon, interventional cardiologist, and imaging cardiologist; extended team adds electrophysiologist, HF specialist, anesthesiologist, geriatrician, nurse specialist, and patient representative.
-- **Heart Valve Centre standards:** Minimum procedural volume benchmarks (TAVI, SAVR, surgical/transcatheter MV & TV interventions), on-site cardiac surgery and multimodality imaging (echo, CCT, CMR), documented Heart Team conferences, national/international outcome registry participation, and 24/7 acute VHD emergency coverage. ([[sources/vhd-esc-2025]], rating: very high)
-- **Procedures concentrated at high-volume centres:** Minimally invasive MV repair (repair rates for MVP vary widely by centre volume), valve-sparing aortic root replacement (VSARR) and AV repair, transcatheter MV/TV interventions (TEER, TMVI, TTVR), percutaneous mitral commissurotomy (low volume in high-income countries), combined multivalve surgery, redo prosthetic surgery, and anatomically complex TAVI (BAV, narrow root, low coronary ostia). ([[sources/vhd-esc-2025]], rating: very high)
+Regional networks link community cardiologists, general hospitals (uncomplicated VHD with remote Heart Team advice), and high-volume Heart Valve Centers staffed by a core triad (cardiac surgeon, interventional cardiologist, imaging cardiologist) plus extended specialists (EP, HF, anesthesia, geriatrics, nurse specialist, patient representative). Centers require minimum volume benchmarks, on-site cardiac surgery, multimodality imaging, outcome registries, and 24/7 acute VHD coverage to perform minimally invasive MV repair, VSARR/AV repair, transcatheter MV/TV interventions, percutaneous mitral commissurotomy, redo/multivalve surgery, and complex TAVI (BAV, narrow root, low coronary ostia) ([[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high).
 
-## Antithrombotic Principles
+### Antithrombotic and Rheumatic Rationale
 
-| Valve / Procedure Scenario | Antithrombotic Strategy | Guideline Class |
-|---|---|---|
-| **Mechanical heart valve (MHV)** | Lifelong VKA (**INR 2.5** bileaflet AVR without risk factors; **INR 3.0** MVR or AVR with AF/prior TE/LV dysfunction); **DOACs contraindicated** | Class I (VKA) / **Class III: Harm (DOAC)** |
-| **Post-TAVI (no OAC indication)** | Lifelong single antiplatelet (aspirin); avoid routine OAC | Class I/A (ASA) / Class III/A (routine OAC) |
-| **Surgical bioprosthesis or MV/TV repair** | Short-term VKA or aspirin for 3 months, then reassess | ESC 2025 / AHA 2020 |
-| **VHD + AF (AS, AR, MR, non-rheumatic)** | **DOACs preferred** over VKA (ESC 2024 uses CHA₂DS₂-VA; AHA 2020 uses CHA₂DS₂-VASc) | Class I |
-| **Rheumatic MS (MVA ≤2.0 cm²) + AF** | **VKA required** (DOACs contraindicated) | Class I (VKA) |
+| Scenario | Recommended Regimen | Supporting Rationale / Trial |
+| --- | --- | --- |
+| Mechanical heart valve | Lifelong VKA (INR 2.5 bileaflet AVR; INR 3.0 MVR or AVR with risk factors) | DOACs contraindicated (Class III: Harm) |
+| Post-TAVI (no OAC indication) | Aspirin 75–100 mg monotherapy | POPular TAVI Cohort A: bleeding 15.1% vs 26.6% with 3-month DAPT (RR 0.57, P=0.001) with noninferior ischemic events ([[sources/Aspirin-TAVI-NEJM-2020\|POPular TAVI]], rating: high) |
+| Surgical bioprosthesis or MV/TV repair | Short-term VKA or aspirin for 3 months, then reassess | Balanced early endothelialization vs bleeding risk |
+| Non-rheumatic VHD + AF | DOAC preferred over VKA | Consistent stroke/bleeding profile in AS, AR, MR |
+| Rheumatic MS (MVA ≤2.0 cm²) + AF | Dose-adjusted VKA (INR 2.0–3.0) | INVICTUS (n=4,531): VKA lowered primary events vs rivaroxaban (RMST diff −76 days, P<0.001; HR 1.25) and death (HR 1.23) without excess major bleeding ([[sources/INVICTUS-NEJM-2022\|INVICTUS]], rating: very high) |
 
-([[sources/vhd-esc-2025]], rating: very high; [[sources/VHD-AHA-2020]], rating: very high)
+### Landmark 2024–2026 Shifts Across Valve Domains
 
-## Associated Conditions
+- **Moderate AS with at-risk features (PROGRESS, n=744):** Early TAVR lowered 2-year death or HF events vs surveillance (16.7% vs 23.9%, HR 0.67), driven by HF hospitalizations; 57.4% crossed over ([[sources/TAVR-ModAS-NEJM-2026|PROGRESS]], rating: very high). See [[concepts/Moderate-Aortic-Stenosis]].
+- **Severe TR + advanced HF (TRIC-I-HF, n=360):** First positive hard-outcome T-TEER RCT (win ratio 2.42; 3-year death/HFH HR 0.40), reinforcing ESC 2025 Class IIa/A (previously supported by TRILUMINATE Pivotal and [[sources/TR-TEER-JAMA-2025|Tri.Fr]]) ([[sources/TRIC-I-HF-NEJM-2026|TRIC-I-HF]], rating: very high). See [[concepts/Tricuspid-Transcatheter-Intervention]].
+- **Infective endocarditis modernization:** The [[sources/2023-ESC-Guidelines-EHJ-2023-2|2023 ESC Endocarditis Guidelines]] (rating: very high) and [[sources/Duke-IE-ClinInfect-2023|2023 Duke-ISCVID]] (rating: high) mandate Endocarditis Teams, integrate cardiac CTA and [18F]FDG-PET/CT, and endorse POET-informed oral/OPAT step-down (Class IIa/A). See [[concepts/Infective-Endocarditis]].
 
-- **Coronary artery disease:** Use CCTA before valve intervention when pre-test CAD likelihood is ≤50%; concomitant CABG is Class I for ≥70% stenosis at valve surgery; PCI before TAVI is Class IIa for ≥90% stenosis in vessels ≥2.5 mm. See [[concepts/PCI-Before-TAVI]].
-- **Atrial fibrillation during surgery:** Surgical LAAO is Class I/B during valve surgery; surgical AF ablation is Class I/A during mitral valve surgery.
-- **Radiation-induced VHD:** Screen with TTE 10 years post-mediastinal radiotherapy and every 5 years thereafter; standard surgical risk scores underestimate operative risk.
-- **Cardiogenic shock:** Urgent TAVI largely replaces balloon aortic valvuloplasty in decompensated AS; M-TEER is supported for acute post-MI ventricular secondary MR. ([[sources/vhd-esc-2025]], rating: very high)
+## Other Subtopics & Evidences
 
-## Contradictions / Open Questions
+- **Sex-specific differences:** Women have smaller aortic valve areas for equivalent hemodynamic severity (supporting sex-specific flow/calcium thresholds), higher atrial secondary MR prevalence (HFpEF/AF), and historical underrepresentation in valve trials ([[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high).
+- **Radiation-induced VHD:** Screen with TTE 10 years after mediastinal radiotherapy and every 5 years thereafter; standard surgical risk scores underestimate operative risk.
+- **Cardiogenic shock & urgent intervention:** Urgent TAVI largely replaces balloon aortic valvuloplasty in decompensated severe AS; M-TEER supports acute post-MI ventricular secondary MR ([[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high).
 
-- **Long-term transcatheter durability:** Structural durability of TAVI/TMVI prostheses beyond 5–8 years and lifetime valve-in-valve sequencing in younger patients remain unestablished.
-- **Atrial secondary MR:** No RCT compares surgical vs transcatheter repair in atrial SMR; recommendations rely on observational series.
-- **Mixed and multivalve VHD:** Grading and intervention timing largely extrapolate from single-valve guidelines.
-- **Pre-TAVI CAD management:** NOTION-3 and ACTIVATION diverge on routine PCI before TAVI; optimal timing and physiological thresholds remain debated.
-- **AF scoring divergence:** ACC/AHA 2020 uses CHA₂DS₂-VASc (including female sex) whereas ESC 2024/2025 uses CHA₂DS₂-VA (sex removed).
-- **Heart Valve Centre volume cutoffs:** Minimum volume thresholds vary across jurisdictions, centralizing care may restrict rural access, and Heart Team impact has never been tested in an RCT. ([[sources/vhd-esc-2025]], rating: very high)
+## Knowledge Gaps
 
-## Connections
+- **Long-term transcatheter durability & sequencing:** Although NOTION (10 years), PARTNER 3 (7 years), and Evolut Low Risk (5 years) show reassuring durability, valve-in-valve chains beyond 10 years in younger patients remain unestablished.
+- **Atrial secondary MR & mixed/multivalve disease:** No RCT compares surgical vs transcatheter repair in atrial SMR; mixed and multivalve grading still extrapolates from single-valve criteria.
+- **Pre-TAVI CAD & AF score divergence:** NOTION-3 and ACTIVATION diverge on routine pre-TAVI PCI, and ACC/AHA 2020 (CHA₂DS₂-VASc) differs from ESC 2024/2025 (CHA₂DS₂-VA).
+- **Heart Valve Center centralization:** Minimum volume thresholds vary internationally, may restrict rural access, and Heart Team efficacy has never been tested in an RCT.
 
-- Valve spokes — [[concepts/Aortic-Stenosis]], [[concepts/Moderate-Aortic-Stenosis]], [[concepts/Aortic-Regurgitation]], [[concepts/Mitral-Regurgitation]], [[concepts/Primary-Mitral-Regurgitation]], [[concepts/Secondary-Mitral-Regurgitation]], [[entities/Mitral-Valve-Prolapse]], [[concepts/Mitral-Stenosis]], [[concepts/Tricuspid-Regurgitation]]
-- Procedures & durability — [[concepts/TAVI]], [[concepts/PCI-Before-TAVI]], [[concepts/Structural-Valve-Deterioration]], [[concepts/Infective-Endocarditis]]
-- Comorbidities & etiologies — [[entities/Bicuspid-Aortic-Valve]], [[entities/Rheumatic-Heart-Disease]], [[entities/Atrial-Fibrillation]], [[entities/Heart-Failure]], [[concepts/Pulmonary-Hypertension]], [[entities/ATTR-Amyloidosis]]
+## Related Topics & Sources
 
-## Sources
+### Related Topics
 
-- [[sources/VHD-AHA-2020]]
+- [[concepts/Aortic-Stenosis]] · [[concepts/Moderate-Aortic-Stenosis]] · [[concepts/TAVI]] · [[concepts/PCI-Before-TAVI]] · [[concepts/Aortic-Regurgitation]] · [[entities/Bicuspid-Aortic-Valve]]
+- [[concepts/Mitral-Regurgitation]] · [[concepts/Primary-Mitral-Regurgitation]] · [[concepts/Secondary-Mitral-Regurgitation]] · [[entities/Mitral-Valve-Prolapse]] · [[concepts/Mitral-Stenosis]] · [[entities/Rheumatic-Heart-Disease]]
+- [[concepts/Tricuspid-Regurgitation]] · [[concepts/Tricuspid-Transcatheter-Intervention]] · [[concepts/Structural-Valve-Deterioration]]
+- [[concepts/Infective-Endocarditis]] · [[concepts/Blood-Culture-Negative-Endocarditis]] · [[concepts/Patent-Foramen-Ovale]] · [[entities/LAAO]]
+- [[entities/Atrial-Fibrillation]] · [[entities/Heart-Failure]] · [[concepts/Pulmonary-Hypertension]] · [[entities/ATTR-Amyloidosis]]
+
+### Sources
+
 - [[sources/vhd-esc-2025]]
+- [[sources/VHD-AHA-2020]]
 - [[sources/TRIC-I-HF-NEJM-2026]]
 - [[sources/TAVR-ModAS-NEJM-2026]]
+- [[sources/2023-ESC-Guidelines-EHJ-2023-2]]
+- [[sources/INVICTUS-NEJM-2022]]
+- [[sources/Aspirin-TAVI-NEJM-2020]]
+- [[sources/TR-TEER-JAMA-2025]]

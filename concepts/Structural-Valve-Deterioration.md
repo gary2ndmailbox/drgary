@@ -1,81 +1,74 @@
 ---
 dg-publish: true
 title: "Structural Valve Deterioration"
-tags: [valvular-heart-disease, prosthetic-valves]
-last_updated: 2026-10-29
+tags: [valvular-heart-disease, prosthetic-valves, durability, TAVI]
+last_updated: 2026-12-26
+aliases: ["SVD", "Bioprosthetic Valve Failure", "HALT", "Prosthetic Valve Dysfunction"]
+summary: "Unified VARC-3 and ESC 2025 definitions, surveillance schedules, thrombosis/HALT, non-structural dysfunction, and 5- to 10-year randomized TAVI versus SAVR durability outcomes."
 ---
 
 # Structural Valve Deterioration
 
-## Definition
-Structural valve deterioration (SVD) refers to intrinsic permanent change in a prosthetic heart valve (surgical or transcatheter) causing haemodynamic impairment. The 2025 ESC/EACTS guidelines provide unified definitions distinguishing haemodynamic SVD from other prosthetic valve complications (thrombosis, pannus, patient-prosthesis mismatch, endocarditis, paravalvular leak).
+## Introduction
 
-## Key Concepts
+Structural valve deterioration (SVD) describes permanent intrinsic degeneration of a surgical or transcatheter bioprosthetic heart valve causing hemodynamic impairment. The 2025 ESC/EACTS guidelines and VARC-3 standardize definitions distinguishing true SVD from prosthesis-patient mismatch (PPM), paravalvular leak (PVL), thrombosis, and endocarditis. Long-term randomized data out to 5–10 years show comparable durability between transcatheter and surgical bioprostheses, informing lifetime valve selection under [[concepts/Valvular-Heart-Disease|valvular heart disease]] and [[concepts/Aortic-Stenosis|aortic stenosis]] care.
 
-### Unified SVD Definitions (2025)
-**Haemodynamic SVD for aortic prostheses:**
-- *Moderate SVD:* Mean PG increase ≥10 mmHg from baseline AND absolute mean PG ≥20 mmHg (in the absence of significant paravalvular regurgitation)
-- *Severe SVD:* Mean PG increase ≥20 mmHg from baseline AND absolute mean PG ≥40 mmHg
+## Summary of Guidelines and Expert Consensus
 
-**Mitral prostheses:** Parallel definitions using transmitral mean gradient thresholds [[sources/vhd-esc-2025]] `very high`
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Unified SVD Criteria | • Moderate aortic SVD: mean PG rise ≥10 mmHg **and** absolute ≥20 mmHg (no significant PVL)<br>• Severe aortic SVD: mean PG rise ≥20 mmHg **and** absolute ≥40 mmHg ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high) | • VARC-3 severe SVD uses mean PG ≥30 mmHg + rise ≥20 mmHg (or new severe intraprosthetic AR)<br>• Some trials (SMART) report absolute ≥20 mmHg without baseline rise | No formal COR/LOE |
+| Bioprosthetic Surveillance | • ESC 2025: TTE within 3 months, at 1 year, then annually for BHV<br>• AHA 2020: surgical BHV at 5 and 10 years then annually; TAVI annual TTE ([[sources/VHD-AHA-2020\|ACC/AHA 2020]], rating: very high) | ESC 2025 initiates annual TTE from year 1 for all BHVs, whereas AHA 2020 delays routine annual surgical BHV TTE until year 10 | AHA: IIa C-LD |
+| Prosthesis Selection (MHV vs BHV) | • MHV favored <60 y (aortic) or <65 y (mitral) if low bleeding risk and stable OAC<br>• BHV favored >65 y (aortic) or >70 y (mitral), high bleeding risk, or pregnancy planning ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high) | Both guidelines embed Heart Team and lifetime management planning rather than rigid cutoffs | Class IIa (MHV long life expectancy) |
+| PVL & Valve Thrombosis | • Transcatheter closure for suitable symptomatic PVL<br>• Thrombolysis (or surgery) for obstructive left-sided MHV thrombosis; OAC for non-obstructive thrombosis or symptomatic HALT ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high) | CCT and/or cinefluoroscopy differentiate thrombus from pannus; optimal management of asymptomatic HALT remains unsettled | ESC: IIa (PVL closure) |
 
-### Follow-up Protocol for Prosthetic Valves — ESC 2025
-- **BHV:** TTE within 3 months of implantation, at 1 year, then annually — or sooner if new symptoms
-- **MHV:** Cinefluoroscopy and/or CCT if valve thrombus or pannus is suspected; TOE for any suspected dysfunction or endocarditis
-- GLS and strain imaging can detect early LV dysfunction in prosthetic valve patients before thresholds are met
-- All patients with prosthetic valves require lifelong clinical and echo follow-up [[sources/vhd-esc-2025]] `very high`
+## Detailed Discussion
 
-### Follow-up Protocol for Prosthetic Valves — ACC/AHA 2020
-- **Surgical BHV (Class IIa C-LD):** TTE at 5 and 10 years after implantation, then **annually**, even without symptoms — ~30% develop haemodynamic dysfunction by 10 years
-- **Bioprosthetic TAVI (Class IIa C-LD):** Annual TTE is reasonable given emerging durability data
-- **Mechanical valves:** Routine annual TTE not needed if baseline study is normal and no clinical change
-- Risk factors for accelerated SVD (<5 years): age <60 years at implantation, smoking, diabetes mellitus, CKD, initial mean gradient ≥15 mmHg
-- Up to 13% of patients with surgical aortic BHV develop haemodynamic dysfunction at a median 6.7–9.9 years [[sources/VHD-AHA-2020]] `very high`
+### Randomized TAVI Versus SAVR Durability (5 to 10 Years)
 
-### Hypo-Attenuated Leaflet Thickening (HALT)
-- Detected by CCT as thickening of transcatheter valve leaflets; represents subclinical valve thrombosis
-- May reduce leaflet motion and increase gradients
-- Associated with higher risk of stroke in some observational series
-- Management: OAC (VKA or DOAC) if HALT detected and haemodynamically significant
+Long-term follow-up across both self-expanding and balloon-expandable platforms shows no durability penalty versus surgical bioprostheses through 5–10 years.
 
-### Clinically Significant Valve Thrombosis
-- Acute or subacute obstruction of mechanical or biological prosthesis
-- Management: thrombolysis for obstructive left-sided MHV thrombosis (if no contraindication); surgery for high-risk thrombolysis candidates; anticoagulation for non-obstructive thrombosis
-- Imaging critical: CCT and/or fluoroscopy to distinguish thrombosis from pannus
-- **TAVR vs SAVR thrombosis (PARTNER 3, low-risk, 5 years):** Clinically significant valve thrombosis by VARC-3 criteria occurred in 2.5% of TAVR patients vs 0.2% of SAVR patients; none of the 13 thrombosis patients died; 3 had strokes (1 disabling, 2 nondisabling); hemodynamic staging at thrombosis: 4 Stage 1 (no deterioration), 5 Stage 2 (moderate), 3 Stage 3 (severe); mechanism unknown — possibly differential anticoagulation patterns in early post-procedure period [[sources/tavr-partner3-5yr-nejm-2023]] `very high`
+| Trial (Horizon & Platform) | SVD / BVD / BVF | Reintervention & Thrombosis | Hemodynamics & PVL |
+| --- | --- | --- | --- |
+| NOTION 10-Year (n=280; CoreValve vs SAVR; [[sources/NOTION10year-TAVI-EHJ-2024\|NOTION 10y]], rating: high) | • Mod/severe SVD: 15.4% vs 20.8% (HR 0.7, P=0.3)<br>• Severe SVD: 1.5% vs 10.0% (HR 0.2, P=0.02)<br>• Severe BVD: 20.5% vs 43.0% (P<0.01)<br>• BVF: 9.7% vs 13.8% (HR 0.7, P=0.4) | • Reintervention: 4.3% vs 2.2% (P=0.3)<br>• Clinical thrombosis: 0% vs 0%<br>• Endocarditis: 7.2% vs 7.4% (P=1.0) | • Larger EOA & lower MG with TAVI<br>• Mod/severe PVL anytime: 25.4% vs 2.5% (P<0.01)<br>• Mild+ PVL at 10 y: 18.0% vs 5.2% (P<0.05) |
+| PARTNER 3 7-Year (n=1,000; SAPIEN 3 vs SAVR; [[sources/Transcatheter-Surgical-Aortic-NEJM-2026\|PARTNER 3 7y]], rating: high) | • VARC-3 BVF: 6.9% vs 7.5% (HR 0.90, 95% CI 0.55–1.49)<br>• Stage 3 HVD: 1.7% vs 2.8%<br>• Alive without BVF: 73.4% vs 74.8% | • Reintervention: 6.7% vs 6.0% (HR 1.11)<br>• Clinical thrombosis: 2.8% (13) vs 0.5% (2) (HR 5.70, 95% CI 1.29–25.25)<br>• Endocarditis: 2.9% vs 2.8% | • Mean gradient: 13.1 vs 12.1 mmHg<br>• AVA: 1.9 vs 1.8 cm²<br>• Mild+ PVL: 17.7% vs 2.0% |
+| Evolut Low Risk 5-Year (n=1,414; CoreValve/Evolut vs SAVR; [[sources/TAVI-lowrisk-JACC-2025\|Evolut LR 5y]], rating: high) | Durability & performance excellent in both arms; clinical & hemodynamic endpoints sustained | • Reintervention: 3.3% vs 2.5% (HR 1.30, P=0.44)<br>• Clinical thrombosis: 0.3% vs 0.2% (subclinical 0.6% vs 0.5%)<br>• Endocarditis: 1.4% vs 2.5% | • Mean gradient: 10.7 vs 12.8 mmHg (P<0.001)<br>• EOA: 2.1 vs 1.9 cm² (P<0.001)<br>• Mild+ PVL: 14.7% vs 0.5% (P<0.001) |
+| SMART 12-Month (annulus ≤430 mm²; SE vs BE TAVI; [[sources/tavr-smart-nejm-2024\|SMART]], rating: very high) | • Hemodynamic SVD (abs PG ≥20 mmHg): 3.2% vs 32.2%<br>• NSVD: 5.9% vs 18.2%<br>• BVD composite: 9.4% vs 41.6% | • Clinical thrombosis: 0.3% vs 0.3%<br>• Endocarditis: 0.6% vs 2.3%<br>• Reintervention: 0.9% vs 0.6% | • Mean gradient: 7.7 vs 15.7 mmHg<br>• EOA: 1.99 vs 1.50 cm²<br>• Mod/severe PPM (30 d): 11.2% vs 35.3% |
 
-### Non-Structural Dysfunction
-- **Prosthesis-patient mismatch (PPM):** Indexed EOA too small for patient BSA — may lead to persistently elevated gradients post-implantation; severe PPM (iEOA <0.65 cm²/m²) is independently associated with adverse outcomes
-- **Paravalvular leak (PVL):** More common after TAVI than SAVR; haemolysis and HF if severe; transcatheter closure should be considered for suitable PVLs (Class IIa) [[sources/vhd-esc-2025]] `very high`
+### Dysfunction Subtypes, HALT, and Thrombosis
 
-### Platform Differences in a Small Annulus — SMART
-- In patients with an annulus area ≤430 mm², the self-expanding supraannular valve produced far less haemodynamic dysfunction than the balloon-expandable valve at 12 months: **haemodynamic structural valve dysfunction 3.2% vs 32.2%** (mean gradient ≥20 mmHg), nonstructural valve dysfunction 5.9% vs 18.2%, and a **bioprosthetic-valve dysfunction composite of 9.4% vs 41.6%**. ([[sources/tavr-smart-nejm-2024]], rating: very high)
-- The mechanism is a sizing/design mismatch, not degeneration: mean gradient 7.7 vs 15.7 mmHg, effective orifice area 1.99 vs 1.50 cm², and **moderate or severe prosthesis–patient mismatch at 30 days in 11.2% vs 35.3%** (severe 1.8% vs 7.1%). In a small annulus, a balloon-expandable valve at the largest size that fits leaves a smaller indexed orifice.
-- The components that represent actual valve failure were rare and similar: clinical valve thrombosis 0.3% vs 0.3%, endocarditis 0.6% vs 2.3%, aortic-valve reintervention 0.9% vs 0.6%.
-- **Definitional caveat:** the trial's haemodynamic structural valve dysfunction is an absolute gradient threshold (≥20 mmHg) and does not require a rise from baseline, unlike the 2025 unified definition (increase ≥10 mmHg **and** absolute ≥20 mmHg). In a small annulus a balloon-expandable valve can sit above 20 mmHg from the implant procedure without any deterioration having occurred.
-- See [[concepts/TAVI]] for the full trial.
+| Entity | Mechanism / Definition | Clinical Implication & Management |
+| --- | --- | --- |
+| HALT (Subclinical Thrombosis) | Leaflet thickening on CCT; may reduce motion and raise gradients | Linked to stroke in observational series; treat with OAC (VKA or DOAC) if hemodynamically significant |
+| Clinical Valve Thrombosis | Acute/subacute leaflet thrombus causing symptoms or gradient jump | • In PARTNER 3 (5 y: 2.5% vs 0.2%; 7 y: 2.8% vs 0.5%), 10/13 TAVR cases had stage 2–3 HVD, 7/13 resolved with OAC, and 0 died ([[sources/tavr-partner3-5yr-nejm-2023\|PARTNER 3 5y]], rating: very high; [[sources/Transcatheter-Surgical-Aortic-NEJM-2026\|PARTNER 3 7y]], rating: high)<br>• Obstructive MHV thrombosis: thrombolysis or surgery |
+| Prosthesis-Patient Mismatch | Indexed EOA too small for BSA (severe: <0.65 cm²/m²; <0.55 if BMI ≥30) | Persistent post-implant gradient associated with adverse survival; avoided via supra-annular valves or surgical root enlargement |
+| Paravalvular Leak (PVL) | Incomplete annular seal; more frequent after TAVI than SAVR | Severe PVL causes HF or hemolysis; consider transcatheter closure (Class IIa) |
 
-### Prosthetic Valve Selection
-- **MHV:** Considered in patients <60 years (aortic) or <65 years (mitral) with long life expectancy and no contraindication to lifelong OAC; Class IIa for estimated long life expectancy
-- **BHV:** Preferred in patients >65 years (aortic) or >70 years (mitral); high bleeding risk, estimated short life expectancy, women planning pregnancy, or where stable INR is unlikely
-- Valve-in-valve TAVI is an established option for BHV degeneration — early SVD data for TAVI valves themselves are limited beyond 8–10 years [[sources/vhd-esc-2025]] `very high`
+## Other Subtopics & Evidences
 
-## Contradictions / Open Questions
-- Long-term durability of TAVI valves in younger patients is the critical unanswered question — PARTNER 3 shows similar bioprosthetic-valve failure at 5 years (TAVR 3.3% vs SAVR 3.8%) but 10+ year data are not yet available [[sources/tavr-partner3-5yr-nejm-2023]] `very high`
-- **TAVR valve thrombosis:** Significantly more frequent with TAVR (2.5%) vs SAVR (0.2%) in PARTNER 3 at 5 years; pathomechanism is speculative; clinical significance and optimal monitoring/prevention strategy are unresolved [[sources/tavr-partner3-5yr-nejm-2023]] `very high`
-- The optimal management of asymptomatic HALT detected on CCT surveillance is unclear — not all HALT progresses or causes adverse outcomes
-- Valve-in-valve TAVI for surgical BHV degeneration carries risk of high residual gradients (PPM within a ring) — optimal sizing and device selection require further study
-- SVD definitions remain heterogeneous in the literature; the 2025 unified definitions aim to standardise reporting but have not yet been prospectively validated across all valve types and positions
-- **Does a 1-year gradient difference predict later valve failure?** SMART shows a 32-percentage-point difference in a dysfunction composite at 12 months, almost entirely haemodynamic, between two TAVR platforms in small annuli. Two things are unresolved: whether the balloon-expandable absolute gradient threshold (≥20 mmHg, no required rise from baseline) is measuring deterioration or simply the orifice achieved at implantation; and whether patients who leave the procedure with a higher gradient go on to more reintervention and death. Until the 5-year SMART data or a comparable long-term comparison exist, the lower gradient is a valid reason to choose a platform and not yet a proven durability benefit. ([[sources/tavr-smart-nejm-2024]], rating: very high)
+- **Risk factors for accelerated SVD (<5 years):** Age <60 years at implant, smoking, diabetes, CKD, and initial mean gradient ≥15 mmHg ([[sources/VHD-AHA-2020|ACC/AHA 2020]], rating: very high). Up to 13% of surgical aortic BHVs develop hemodynamic dysfunction at median 6.7–9.9 years, and ~30% by 10 years.
+- **NOTION surgical comparator caveat:** NOTION used five different stented surgical valves including externally mounted leaflets (known lower durability), only 10% pericardial valves, and no annular enlargement, which contributed to severe NSVD/PPM in SAVR (31.9% vs 10.2% TAVI) ([[sources/NOTION10year-TAVI-EHJ-2024|NOTION 10y]], rating: high).
+- **Mitral SVD & imaging:** Parallel mean-gradient criteria apply to mitral prostheses; GLS/strain detects early subclinical LV dysfunction, and cinefluoroscopy/CCT distinguish thrombus from pannus ([[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high).
 
-## Connections
-- Related to [[concepts/Valvular-Heart-Disease]]
-- Related to [[concepts/TAVI]]
-- Related to [[concepts/Aortic-Stenosis]]
-- Related to [[concepts/Primary-Mitral-Regurgitation]]
+## Knowledge Gaps
 
-## Sources
-- [[sources/VHD-AHA-2020]]
+- **TAVI durability beyond 10 years in younger patients:** NOTION (mean age 79 y) covers 10 years in an older cohort; 10-year PARTNER 3 and Evolut Low Risk data (mean age 73–74 y) are still pending.
+- **Why balloon-expandable thrombosis exceeds SAVR/self-expanding:** PARTNER 3's 2.8% vs 0.5% clinical thrombosis signal stabilized after early years, but pathomechanism and prevention remain unproven.
+- **1-year hemodynamic difference vs true durability in small annuli:** SMART's 32-point BVD gap uses absolute gradient ≥20 mmHg without requiring a baseline rise; 5-year follow-up is needed to determine whether lower gradients reduce reintervention or mortality.
+- **Asymptomatic HALT & valve-in-valve gradients:** Optimal screening and anticoagulation for asymptomatic HALT and prevention of high residual gradients during valve-in-valve TAVI remain unresolved.
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[concepts/Valvular-Heart-Disease]] · [[concepts/Aortic-Stenosis]] · [[concepts/TAVI]] · [[concepts/Primary-Mitral-Regurgitation]] · [[concepts/Tricuspid-Regurgitation]] · [[concepts/Infective-Endocarditis]]
+
+### Sources
+
 - [[sources/vhd-esc-2025]]
+- [[sources/VHD-AHA-2020]]
 - [[sources/tavr-partner3-5yr-nejm-2023]]
+- [[sources/Transcatheter-Surgical-Aortic-NEJM-2026]]
+- [[sources/TAVI-lowrisk-JACC-2025]]
+- [[sources/NOTION10year-TAVI-EHJ-2024]]
 - [[sources/tavr-smart-nejm-2024]]

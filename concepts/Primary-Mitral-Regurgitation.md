@@ -2,128 +2,92 @@
 dg-publish: true
 title: "Primary Mitral Regurgitation"
 tags: [valvular-heart-disease, mitral-regurgitation]
-last_updated: 2026-12-20
+last_updated: 2026-12-26
 aliases: ["Primary MR", "Degenerative MR", "Organic MR"]
-summary: "Primary mitral regurgitation (PMR) is mitral regurgitation (MR) caused by intrinsic structural abnormality of one or more components of the mitral valve apparatus — leaflets, chordae tendineae, papillary..."
+summary: "Primary mitral regurgitation (PMR) reflects intrinsic leaflet, chordal, papillary, or annular pathology, managed primarily by timely surgical repair at experienced centers."
 ---
 
 # Primary Mitral Regurgitation
 
-## Definition
+## Introduction
 
-Primary mitral regurgitation (PMR) is mitral regurgitation (MR) caused by intrinsic structural abnormality of one or more components of the mitral valve apparatus — leaflets, chordae tendineae, papillary muscles or annulus. Myxomatous degeneration with prolapse is the commonest cause in high-income countries; rheumatic disease, infective endocarditis and radiation are the main alternatives. ([[sources/vhd-esc-2025]], rating: very high)
+Primary mitral regurgitation (PMR) results from intrinsic structural disease of the mitral leaflets, chordae tendineae, papillary muscles, or annulus. Myxomatous degeneration with [[entities/Mitral-Valve-Prolapse|mitral valve prolapse]] is the commonest high-income etiology, whereas rheumatic disease, infective endocarditis, and radiation remain key alternatives. Timely surgical repair at experienced centers is the cornerstone therapy before irreversible ventricular remodeling occurs.
 
-## Key Concepts
+## Summary of Guidelines and Expert Consensus
 
-### Aetiology and Mechanism
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Symptomatic & Stage C2 Surgery | • Operate for symptomatic severe PMR regardless of LVEF<br>• Operate for asymptomatic LVEF ≤60% or LVESD ≥40 mm (or ≥20 mm/m²) | • Broad transatlantic alignment on symptoms, LVEF, and LVESD triggers<br>• ESC 2025 explicitly incorporates indexed LVESD ≥20 mm/m² | ESC 2025: I; ACC/AHA 2020: I B-NR |
+| Asymptomatic Preserved-LV Repair | • Offer early repair in low-risk asymptomatic patients when durable repair is likely<br>• Prefer high-volume valve centers | • ESC 2025 Class I when ≥3 of 4 markers (AF, PASP >50 mmHg, LA ≥60 mL/m² or ≥55 mm, ≥moderate TR)<br>• ACC/AHA 2020 Class IIa if >95% repair likelihood and <1% mortality | ESC 2025: I (new); ACC/AHA 2020: IIa B-NR |
+| Repair vs Replacement | • Strongly prefer surgical repair over replacement in degenerative PMR<br>• Consider minimally invasive surgery at expert centers | • ESC 2025 adds Class IIb for minimally invasive surgery to speed recovery<br>• ACC/AHA 2020 emphasizes Primary/Comprehensive Valve Center referral | ESC 2025: I / IIb (minimally invasive); ACC/AHA 2020: I B-NR |
+| Transcatheter Options | • TEER for high or prohibitive surgical risk with favorable anatomy<br>• Yearly echo surveillance after TEER | • Post-guideline ENCIRCLE reports transseptal TMVR feasibility in patients unsuitable for surgery or TEER<br>• Vasodilators discouraged in normotensive asymptomatic PMR | ESC 2025: IIa (TEER); ACC/AHA 2020: IIa B-NR (TEER), III: No Benefit (vasodilators) |
+| Concomitant AF Surgery | • Perform surgical AF ablation during first-time nonemergent mitral surgery<br>• Perform surgical LAA obliteration concurrently | • STS 2023 rates surgical LAA obliteration Class I/A<br>• ESC 2024 AF rates surgical LAA obliteration Class I/B | STS 2023: I/A; ESC 2024 AF: I/A (ablation), I/B (LAAO) |
 
-| Cause | Mechanism | Clinical note |
-|---|---|---|
-| Myxomatous degeneration — Barlow disease | Thick, proteoglycan-rich leaflets; excess connective tissue; chordae also affected | Younger patients; diffuse disease; commonest cause of PMR |
-| Fibroelastic deficiency | Thin leaflets with reduced collagen, elastin and proteoglycans | Older patients; focal disease, often a single ruptured chorda |
-| Rheumatic disease | Leaflet thickening and restricted motion | Usually coexists with mitral stenosis; vitamin K antagonist if atrial fibrillation with valve area ≤2.0 cm² |
-| Infective endocarditis | Leaflet destruction, perforation or chordal rupture | Can produce acute severe MR |
-| Radiation | Leaflet thickening and retraction | Transcatheter repair limited by leaflet thickening |
+## Detailed Discussion
 
-(Table: [[sources/vhd-mechanism-aha-2024]], rating: very high) ([[sources/vhd-esc-2025]], rating: very high)
+### Etiology, Quantification & Staging Rationale
 
-### Severity Quantification
+Because PMR damages the valve apparatus directly, valve intervention cures the hemodynamic lesion if performed before myocardial scarring sets in ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high; [[sources/vhd-mechanism-aha-2024|AHA Valve Mechanisms 2024]], rating: very high).
 
-- **Echocardiography** is integrative: vena contracta, effective regurgitant orifice area (EROA) by proximal isovelocity surface area, regurgitant volume and regurgitant fraction. Severe PMR is EROA ≥40 mm², regurgitant volume ≥60 mL or regurgitant fraction ≥50%. ([[sources/vhd-esc-2025]], rating: very high)
-- **Cardiac magnetic resonance (CMR)** is more accurate than two-dimensional echocardiography for left ventricular (LV) volumes and ejection fraction, and quantifies regurgitant volume directly; it is important when echocardiography is borderline or technically limited.
-- **Natriuretic peptides** — B-type natriuretic peptide or N-terminal pro-B-type natriuretic peptide — aid risk stratification and follow-up in asymptomatic patients.
-- **Genetic evaluation** is recommended when a connective tissue disease or familial presentation is suspected, such as Marfan syndrome. ([[sources/vhd-esc-2025]], rating: very high)
-- **Concomitant tricuspid regurgitation** should be assessed: secondary tricuspid regurgitation is common in severe PMR because of left and right atrial dilatation.
+| Etiology | Structural Mechanism | Clinical Note |
+| --- | --- | --- |
+| Barlow Disease | Thick, proteoglycan-rich redundant leaflets and chordae | Younger patients; diffuse multi-segment myxomatous disease |
+| Fibroelastic Deficiency | Thin leaflets with depleted collagen, elastin, and proteoglycans | Older patients; focal disease, often single ruptured chorda |
+| Rheumatic Disease | Leaflet thickening and restricted motion | Usually coexists with MS; VKA required if AF with MVA ≤2.0 cm² |
+| Infective Endocarditis | Leaflet perforation, destruction, or chordal rupture | Can cause acute severe decompensated MR |
+| Radiation | Leaflet thickening and retraction | Limits transcatheter leaflet-repair suitability |
 
-### Staging
+Severe PMR is defined integratively by EROA ≥40 mm², regurgitant volume ≥60 mL, or regurgitant fraction ≥50%; CMR resolves borderline echo volumes and quantifies regurgitation directly, while natriuretic peptides, genetic testing (e.g., Marfan syndrome), and concomitant TR assessment refine risk ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high).
 
-The American College of Cardiology/American Heart Association (ACC/AHA) A–D framework separates compensated from decompensated severe disease and defines the point at which surgery is indicated ([[sources/VHD-AHA-2020]], rating: very high).
+| ACC/AHA Stage | Definition in PMR | Clinical Action |
+| --- | --- | --- |
+| B | Mild or moderate MR; asymptomatic | Periodic surveillance |
+| C1 | Severe, asymptomatic; LVEF >60%, LVESD <40 mm (<20 mm/m²) | Surveillance or early durable repair |
+| C2 | Severe, asymptomatic; LVEF ≤60% or LVESD ≥40 mm (≥20 mm/m²) | Surgical intervention |
+| D | Severe MR with symptoms | Surgical intervention |
 
-| Stage | Definition in PMR | Consequence |
-|---|---|---|
-| B | Mild or moderate MR; asymptomatic | Surveillance |
-| C1 | Severe MR; asymptomatic; ejection fraction >60%, LV end-systolic dimension (LVESD) <40 mm and indexed LVESD <20 mm/m² | Surveillance, or early repair when durable repair is likely |
-| C2 | Severe MR; asymptomatic; ejection fraction ≤60%, LVESD ≥40 mm or indexed LVESD ≥20 mm/m² | Surgery |
-| D | Severe MR with symptoms | Surgery |
+### Surgical Repair, Volume-Outcome & Concomitant AF Ablation
 
-### Indications for Intervention — ESC 2025
+Repair preserves ventricular geometry and avoids prosthetic complications, but durability depends heavily on anatomy and center volume ([[sources/VHD-AHA-2020|ACC/AHA VHD 2020]], rating: very high). Operative mortality is 50% lower in hospitals performing ≥50 mitral repairs annually; expert series achieve 87.5% freedom from moderate/severe MR at 20 years, versus ~60% at 15–20 years for complex multi-segment repairs ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high).
 
-| Class | Indication |
-|---|---|
-| I | Symptomatic severe PMR |
-| I | Asymptomatic severe PMR with LVESD ≥40 mm, indexed LVESD ≥20 mm/m² or ejection fraction ≤60% |
-| I (new) | Asymptomatic severe PMR, low surgical risk, durable repair likely, ejection fraction >60%, LVESD <40 mm and indexed LVESD <20 mm/m², plus at least three of: atrial fibrillation; systolic pulmonary artery pressure >50 mmHg; left atrial volume index ≥60 mL/m² or left atrial diameter ≥55 mm; at least moderate secondary tricuspid regurgitation |
-| IIa | Transcatheter edge-to-edge repair (TEER) in patients at high surgical risk who are unsuitable for surgery |
-| IIb (new) | Minimally invasive mitral valve surgery at experienced centres to reduce length of stay and accelerate recovery |
+During mitral surgery with persistent AF, [[sources/Surgical-Ablation-Atrial-NEJM-2015|CTSN Mitral]] (n=260; universal LAA closure) showed concomitant ablation increased 6- and 12-month AF freedom (63.2% vs 29.4%, P<0.001; PVI 61.0% vs biatrial Maze 66.0%, P=0.60) without excess 1-year mortality, at the cost of higher pacemaker implantation (21.5 vs 8.1/100 py; IRR 2.64, P=0.01) (rating: very high). See [[concepts/Surgical-and-Hybrid-AF-Ablation]].
 
-(Table: [[sources/vhd-esc-2025]], rating: very high)
+### Transcatheter Repair & Emerging TMVR
 
-### Indications for Intervention — ACC/AHA 2020
+TEER (MitraClip, PASCAL) offers symptom relief for high-risk patients with favorable coaptation geometry, though residual MR and transmitral gradients exceed surgical repair and failed TEER carries high surgical-salvage risk ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high).
 
-| Class | Indication |
-|---|---|
-| I B-NR | Symptomatic severe PMR (Stage D) — intervention regardless of ejection fraction |
-| I B-NR | Asymptomatic severe PMR with ejection fraction ≤60% or LVESD ≥40 mm (Stage C2) — surgery |
-| I B-NR | Repair over replacement when degenerative aetiology and durable repair are feasible |
-| IIa B-NR | Asymptomatic Stage C1 — repair reasonable when likelihood of successful durable repair exceeds 95% and expected operative mortality is below 1% at a Primary or Comprehensive Valve Center |
-| IIa B-NR | New York Heart Association (NYHA) class III or IV symptoms with high or prohibitive surgical risk — TEER reasonable if anatomy is favourable and life expectancy exceeds 1 year |
-| III: No Benefit | Vasodilators in asymptomatic PMR with normal LV function and normotension |
+Post-guideline update: In the single-arm [[sources/MR-TERR-Lancet-2025|ENCIRCLE]] trial (n=299; 35% primary MR) unsuitable for surgery or TEER, transseptal SAPIEN M3 TMVR met its 1-year death/HFH goal (25.2% vs 45%, P<0.0001) with 96% MR ≤1+ and 0% LVOT obstruction, but carried 6.7% valve thrombosis, 7.1% hemolysis, and 18.5% major+ bleeding (rating: medium, single-arm).
 
-(Table: [[sources/VHD-AHA-2020]], rating: very high)
+### Medical Therapy & Surveillance Intervals
 
-### Surgical Repair and Replacement
+Vasodilators lack benefit and may worsen MR by reducing LV size and closing force in normotensive asymptomatic PMR ([[sources/VHD-AHA-2020|ACC/AHA VHD 2020]], rating: very high). DOACs are preferred for PMR with AF ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high).
 
-- **Repair is strongly preferred to replacement** when anatomically feasible, particularly in degenerative disease with prolapse. ([[sources/VHD-AHA-2020]], rating: very high)
-- **Durability is centre- and case-dependent.** Expert centres report 87.5% freedom from moderate or severe MR at 20 years ([[sources/vhd-esc-2025]], rating: very high), whereas complex repairs show 60% freedom at 15–20 years ([[sources/VHD-AHA-2020]], rating: very high).
-- **Operative mortality is 50% lower** in hospitals performing at least 50 mitral repairs per year; referral to high-volume repair centres is strongly recommended. ([[sources/VHD-AHA-2020]], rating: very high)
-- **Minimally invasive approaches** reduce hospital stay but are reserved for experienced centres (ESC Class IIb). ([[sources/vhd-esc-2025]], rating: very high)
-- **Concomitant atrial fibrillation surgery:** surgical ablation is Class I/A during first-time nonemergent mitral valve surgery to restore sinus rhythm and improve long-term outcomes, and surgical left atrial appendage obliteration is Class I/A in [[sources/Society-Thoracic-Surgeons-AnnThorac-2024|STS 2023]] (Class I/B in [[sources/AF-ESC-2024|ESC 2024 AF]]). In the randomized [[sources/Surgical-Ablation-Atrial-NEJM-2015|CTSN Mitral]] trial (n=260; persistent or long-standing persistent AF; universal LAA closure), concomitant surgical ablation increased 6- and 12-month freedom from AF (63.2% vs 29.4%, P<0.001; PVI 61.0% vs biatrial Maze 66.0%, P=0.60, underpowered to compare lesion sets) without excess 1-year mortality, at the cost of higher permanent pacemaker implantation (21.5 vs 8.1 per 100 patient-years; IRR 2.64, 95% CI 1.20–6.41; P=0.01). See [[concepts/Surgical-and-Hybrid-AF-Ablation]]. ([[sources/AF-ESC-2024]], rating: very high) ([[sources/Society-Thoracic-Surgeons-AnnThorac-2024]], rating: very high) ([[sources/Surgical-Ablation-Atrial-NEJM-2015]], rating: very high)
+| Clinical Scenario | Recommended Follow-Up |
+| --- | --- |
+| Asymptomatic Severe PMR (No Trigger) | Clinical review and echo every 6 months |
+| Moderate PMR | Clinical review yearly; echo every 1–2 years |
+| Post-Surgical Repair | Echo at 3 months and 1 year, then every 2–3 years if stable |
+| Post-TEER | Yearly echo to monitor residual MR |
 
-### Transcatheter Edge-to-Edge Repair
+## Other Subtopics & Evidences
 
-- TEER with MitraClip or PASCAL is an option for high-risk patients unsuitable for surgery, provided mitral morphology, coaptation geometry, leaflet length and leaflet motion are suitable.
-- Residual MR and transmitral gradients are higher after TEER than after surgical repair; yearly follow-up is recommended.
-- Failed TEER requiring surgical salvage carries high peri-operative mortality and low repair rates. ([[sources/vhd-esc-2025]], rating: very high)
+- **Arrhythmic MVP cross-link:** Patients with PMR and prolapse who have frequent (≥5% PVC) or complex ventricular arrhythmias warrant structured SCD risk stratification per [[sources/Arrhythmic-MVP-Europace-2022|EHRA AMVP 2022]] (rating: very high); see [[entities/Mitral-Valve-Prolapse]].
+- **Sex-based disparities:** Women exhibit less posterior prolapse and flail but more leaflet thickening, higher mortality, and lower surgical referral rates, partly tied to unindexed LV dimensions ([[sources/vhd-mechanism-aha-2024|AHA Valve Mechanisms 2024]], rating: very high).
 
-### Medical Therapy and Antithrombotic Management
+## Knowledge Gaps
 
-- **Vasodilators are not indicated** in asymptomatic PMR with normal LV function and normotension; they may worsen MR by reducing LV size and mitral closing force (ACC/AHA Class III: No Benefit). ([[sources/VHD-AHA-2020]], rating: very high)
-- **Atrial fibrillation:** direct oral anticoagulants are preferred over vitamin K antagonists for MR with atrial fibrillation (Class I A). ([[sources/vhd-esc-2025]], rating: very high)
-- No medical therapy has been shown to delay progression of the valve lesion itself.
+- **Asymptomatic early surgery:** Neither ESC 2025's 3-of-4 marker rule nor ACC/AHA 2020's Stage C1 pathway has randomized trial validation against watchful waiting.
+- **Transcatheter expansion:** TEER has not been tested against surgical repair in lower-risk PMR, and SAPIEN M3 TMVR requires randomized comparison and longer durability data.
+- **Unexplained disparities & prevention:** Female referral/outcome gaps persist, and no medical therapy slows leaflet degeneration.
 
-### Follow-up
+## Related Topics & Sources
 
-| Scenario | Follow-up |
-|---|---|
-| Asymptomatic severe PMR not meeting intervention criteria | Clinical review and echocardiography every 6 months |
-| Moderate PMR | Clinical review yearly; echocardiography every 1–2 years |
-| After surgical repair | Echocardiography at 3 months and 1 year, then every 2–3 years if LV function and rhythm are stable |
-| After TEER | Yearly echocardiography because residual MR is more frequent than after surgery |
+### Related Topics
 
-## Contradictions / Open Questions
+- Parent & Siblings: [[concepts/Mitral-Regurgitation]], [[concepts/Secondary-Mitral-Regurgitation]], [[entities/Mitral-Valve-Prolapse]]
+- Related Valves & Arrhythmias: [[concepts/Valvular-Heart-Disease]], [[concepts/Mitral-Stenosis]], [[concepts/Tricuspid-Regurgitation]], [[concepts/Surgical-and-Hybrid-AF-Ablation]], [[entities/Atrial-Fibrillation]], [[entities/Heart-Failure]], [[entities/Marfan-Syndrome]]
 
-- **The ESC 3-of-4 rule has no randomised support.** ESC 2025 makes early surgery Class I in low-risk asymptomatic patients when durable repair is likely and at least three of atrial fibrillation, pulmonary hypertension, left atrial dilatation and at least moderate secondary tricuspid regurgitation are present. ACC/AHA 2020 uses a simpler ejection-fraction and dimension threshold with a Class IIa early-repair pathway instead. No trial has randomised asymptomatic patients to early surgery versus watchful waiting using either rule. ([[sources/vhd-esc-2025]], rating: very high) ([[sources/VHD-AHA-2020]], rating: very high)
-- **Durability figures are not directly comparable.** The 87.5% freedom from moderate or severe MR at 20 years comes from expert-centre experience with mostly degenerative disease; the 60% figure at 15–20 years refers to complex repairs. The gap reflects case mix and surgical skill rather than a genuine disagreement, but it means a single durability estimate cannot be applied to every patient. ([[sources/vhd-esc-2025]], rating: very high) ([[sources/VHD-AHA-2020]], rating: very high)
-- **TEER is not a surgical equivalent.** It is confined to high surgical risk, leaves more residual MR and higher gradients, and failed TEER salvage is high-risk. Whether outcomes in lower-risk patients would match repair is untested. ([[sources/vhd-esc-2025]], rating: very high)
-- **Sex differences in referral and outcome are unexplained.** Women have less posterior prolapse and less flail but more leaflet thickening than men, and they experience higher mortality and lower surgery rates for severe MR. Whether this reflects anatomy, LV-size indexing, referral bias or biology is unresolved. ([[sources/vhd-mechanism-aha-2024]], rating: very high)
-- **The optimal timing of surgery for progressive left atrial dilatation without symptoms** remains debated; the ESC criteria incorporate left atrial size, but the evidence is observational. ([[sources/vhd-esc-2025]], rating: very high)
-- **Minimally invasive surgery is centre-dependent.** The Class IIb recommendation reflects reduced length of stay at experienced centres, not proof of equivalent long-term durability outside them. ([[sources/vhd-esc-2025]], rating: very high)
-
-## Connections
-
-- Part of [[concepts/Mitral-Regurgitation]] — the parent overview
-- Related to [[concepts/Secondary-Mitral-Regurgitation]] — the functional counterpart and a different treatment pathway
-- Related to [[entities/Mitral-Valve-Prolapse]] — the commonest cause of primary MR
-- Related to [[concepts/Valvular-Heart-Disease]] — the acquired valve disease framework
-- Related to [[concepts/Mitral-Stenosis]] — the other mitral lesion, often coexisting in rheumatic disease
-- Related to [[concepts/Tricuspid-Regurgitation]] — concomitant tricuspid disease affects prognosis and surgical planning
-- Related to [[concepts/Valvular-Heart-Disease]] — volume–outcome relationships for complex repair
-- Related to [[entities/Atrial-Fibrillation]] — a marker for early surgery and a target for concomitant ablation
-- Related to [[concepts/Surgical-and-Hybrid-AF-Ablation]] — concomitant Class I/A ablation, Cox-Maze IV, and LAA obliteration during mitral surgery
-- Related to [[entities/Heart-Failure]] — the downstream consequence of chronic volume overload
-- Related to [[entities/Marfan-Syndrome]] — syndromic prolapse and aortopathy
-
-## Sources
+### Sources
 
 - [[sources/vhd-esc-2025]]
 - [[sources/VHD-AHA-2020]]
@@ -131,3 +95,5 @@ The American College of Cardiology/American Heart Association (ACC/AHA) A–D fr
 - [[sources/AF-ESC-2024]]
 - [[sources/Society-Thoracic-Surgeons-AnnThorac-2024]]
 - [[sources/Surgical-Ablation-Atrial-NEJM-2015]]
+- [[sources/MR-TERR-Lancet-2025]]
+- [[sources/Arrhythmic-MVP-Europace-2022]]

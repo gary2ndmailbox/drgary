@@ -2,91 +2,74 @@
 dg-publish: true
 title: "Mitral Stenosis"
 tags: [valvular-heart-disease, mitral-stenosis]
-last_updated: 2026-04-22
+last_updated: 2026-12-26
 aliases: ["MS", "Rheumatic MS"]
-summary: "Mitral stenosis (MS) is obstruction of diastolic flow from the LA to the LV due to structural abnormality of the mitral valve, leading to LA pressure overload, pulmonary congestion, and reduced cardiac output."
+summary: "Mitral stenosis (MS) obstructs diastolic LA-to-LV filling, split into rheumatic MS (PMC, surgery, mandatory VKA in AF) and degenerative calcific MAC-related MS."
 ---
 
 # Mitral Stenosis
 
-## Definition
-Mitral stenosis (MS) is obstruction of diastolic flow from the LA to the LV due to structural abnormality of the mitral valve, leading to LA pressure overload, pulmonary congestion, and reduced cardiac output. Rheumatic fever is the most common aetiology worldwide; degenerative MS with mitral annular calcification (MAC) is a distinct pathology increasingly encountered in elderly patients.
+## Introduction
 
-## Key Concepts
+Mitral stenosis (MS) is obstruction of diastolic left atrial-to-ventricular filling, driving atrial pressure overload, pulmonary congestion, and low cardiac output. Rheumatic fever remains the leading global cause, whereas degenerative mitral annular calcification (MAC) increasingly affects older adults. This hub links to its primary etiologic spoke:
 
-### Rheumatic Mitral Stenosis
-- Most common aetiology globally; mainly affects young patients and women in low-income countries; declining in high-income countries
-- MVA ≤1.5 cm² = clinically severe rheumatic MS
-- Evaluation: 2D planimetry (most common), 3D TTE/TOE for additional detail; mean gradient and pulmonary pressures have prognostic value
-- Subvalvular involvement (leaflet/chordal calcification, commissural fusion) is the key determinant of suitability for percutaneous mitral commissurotomy (PMC)
-- TOE mandatory in PMC candidates to exclude LA thrombus; and in those with recent embolism [[sources/vhd-esc-2025]] `very high`
+- **Rheumatic etiology & immunopathogenesis:** [[entities/Rheumatic-Heart-Disease|Rheumatic Heart Disease]] — global burden, molecular mimicry, genetic risk, and penicillin prophylaxis.
 
-### Anticoagulation in Rheumatic MS
-- VKA with INR target 2–3 mandatory if AF coexists with MVA ≤2.0 cm²
-- **DOACs are contraindicated (Class III B)** in patients with rheumatic MS and MVA ≤2.0 cm² — based on RCT subgroup analyses showing inferior outcomes vs VKA
-- In sinus rhythm: OAC indicated after systemic embolism, LA thrombus, or dense LA spontaneous contrast / enlarged LA (M-mode >50 mm or volume >60 mL/m²) [[sources/vhd-esc-2025]] `very high`
+## Summary of Guidelines and Expert Consensus
 
-### Indications for Intervention — Rheumatic MS
-- **Class I B:** PMC in symptomatic patients without unfavourable characteristics
-- **Class I C:** PMC in any symptomatic patient with contraindication or high risk for surgery
-- **Class I C:** MV surgery in symptomatic patients not suitable for PMC
-- **Class IIa C:** PMC as initial treatment in symptomatic patients with suboptimal anatomy but no unfavourable clinical characteristics
-- **Class IIa C:** PMC in asymptomatic patients without unfavourable characteristics and high thromboembolic risk (history of embolism, dense LA contrast, new-onset AF) or high haemodynamic decompensation risk (SPAP >50 mmHg, need for major NCS, pregnancy/desire for pregnancy)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Anticoagulation in Rheumatic MS | • Mandatory VKA (INR 2–3) for AF with MVA ≤2.0 cm²<br>• DOACs contraindicated in moderate-to-severe rheumatic MS | • Confirmed by INVICTUS showing lower stroke, death, and composite events with VKA vs rivaroxaban<br>• Sinus-rhythm OAC if embolism, thrombus, dense contrast, or LA >50 mm / >60 mL/m² | ESC 2025: I (VKA), III/B (DOAC) |
+| Rheumatic MS Intervention | • Severe MS = MVA ≤1.5 cm²<br>• PMC first-line for symptomatic MS with favorable anatomy (or high surgical risk) | • Surgery if unsuitable for PMC (Class I/C)<br>• PMC IIa/C for suboptimal anatomy (no adverse clinical traits) or high-risk asymptomatic patients | ESC 2025: I/B, I/C, IIa/C |
+| Degenerative MS with MAC | • Mandatory cardiac CT before intervention to map calcium<br>• Intervene only when symptomatic and refractory to medical therapy | • ESC 2025 introduces Class IIb/C TMVI at experienced Valve Centers<br>• PMC ineffective (no commissural fusion); 1y post-TMVI mortality 10–30% | ESC 2025: IIb/C (TMVI) |
+| Perioperative NCS Management | • Evaluate severe symptomatic MS for PMC or surgery before elevated-risk elective NCS<br>• Maintain strict HR control (<80 bpm rest, <100 bpm activity) | • AHA 2024 favors invasive LA/PA pressure monitoring (COR 2a) if valve intervention infeasible<br>• Avoid tachycardia and preserve preload/SVR | AHA Periop 2024: 2a (monitoring), 2b (HR control) |
 
-#### Contraindications to PMC
-- MVA >1.5 cm² (unless symptoms unexplained by another cause)
-- LA thrombus (PMC possible after 1–3 months OAC if appendage-only thrombus resolves)
-- MR more than mild
-- Severe or bi-commissural calcification
-- Absence of commissural fusion
-- Severe concomitant AV disease or severe combined tricuspid stenosis + regurgitation requiring surgery
-- Concomitant CAD requiring CABG [[sources/vhd-esc-2025]] `very high`
+## Detailed Discussion
 
-### Degenerative Mitral Stenosis with Mitral Annular Calcification (MAC)
-- Distinct age-dependent pathology; predominantly elderly women with significant comorbidities
-- MAC associated with increased risk of AF, stroke, and death independent of valve dysfunction
-- Most MAC does not cause significant MV dysfunction; when MS occurs, calcific extension into leaflets or subvalvular apparatus
-- Mean transmitral gradient associated with increased mortality irrespective of MR severity
-- Evaluation: CCT mandatory if intervention planned (degree and location of calcification); TOE important (acoustic shadowing limits TTE planimetry)
-- **Indications:** Intervention recommended when symptomatic and not responsive to medical therapy — but both PMC (no commissural fusion) and surgery are high-risk
-- **TMVI (Class IIb C, new 2025):** Transcatheter MV implantation may be considered in symptomatic patients with extensive MAC and severe MV dysfunction at experienced Heart Valve Centres — risk of LVOT obstruction, valve embolisation, stroke, and haemolysis; mortality remains 10–30% at 1 year even after successful treatment [[sources/vhd-esc-2025]] `very high`
+### Rheumatic MS Evaluation, INVICTUS & PMC Selection
 
-### Invasive Hemodynamic Assessment of MS
-- Catheterization is indicated when noninvasive gradient/valve area estimates are inconsistent, or when symptoms or pulmonary hypertension appear disproportionate to echo severity [[sources/hemodynamics-circ-2012]] `high`
-- **PAWP overestimates true transmitral gradient by 30–50%** even with phase-shift correction, due to pressure transmission delay through the pulmonary circulation; confirmed by simultaneous oximetry that the catheter is truly wedged [[sources/hemodynamics-circ-2012]] `high`
-- **Transseptal catheterization** for direct left atrial pressure is mandatory when therapeutic decisions (e.g., PMC candidacy) depend on accurate gradient data [[sources/hemodynamics-circ-2012]] `high`
-- Exercise hemodynamics (supine bicycle in cath lab): transmitral gradient and PAWP may rise dramatically at low workloads, unmasking haemodynamically significant MS that appears mild at rest [[sources/hemodynamics-circ-2012]] `high`
-- Absolute pulmonary pressure measurements at catheterization are important to distinguish pulmonary hypertension secondary to MS, LV diastolic dysfunction, pulmonary veno-occlusive disease, or intrinsic pulmonary vascular disease [[sources/hemodynamics-circ-2012]] `high`
+2D planimetry is standard for MVA (supplemented by 3D TTE/TEE), and TEE is mandatory before percutaneous mitral commissurotomy (PMC) to exclude LA thrombus ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high).
 
-### Medical Therapy
-- Diuretics, beta-blockers, digoxin, non-DHP calcium channel blockers, or ivabradine for symptomatic relief via heart rate control and volume management
-- Cardioversion unlikely to succeed if severe untreated MS; can be attempted for recent-onset AF after successful PMC or in moderate MS with amiodarone
+In [[sources/INVICTUS-NEJM-2022|INVICTUS]] (n=4,531 ITT; 81.9% MS ≤2.0 cm², 72.3% women, mean age 50.5 y; mean follow-up 3.1 y), VKA beat rivaroxaban for the primary composite (446 vs 560 events; RMST 1,675 vs 1,599 d, diff −76 d, P<0.001; HR 1.25, 1.10–1.41), all-cause death (HR 1.23, 1.09–1.40), and ischemic stroke (HR 1.53), with no excess major bleeding (HR 0.76, P=0.18) (rating: very high).
 
-### Follow-up
-- Asymptomatic severe rheumatic MS without intervention: yearly TTE
-- Moderate MS: follow-up every 2–3 years
-- After PMC: post-procedural MVA and mean gradient are key outcome predictors; watch for asymptomatic restenosis; monitor other valve involvement [[sources/vhd-esc-2025]] `very high`
+| Pathway | PMC Suitability / Contraindications (ESC 2025) |
+| --- | --- |
+| Indications for PMC | • Class I/B: symptomatic, favorable anatomy<br>• Class I/C: symptomatic, high surgical risk/contraindication<br>• Class IIa/C: asymptomatic with embolism history, dense LA contrast, new AF, sPAP >50 mmHg, major NCS, or pregnancy |
+| Contraindications to PMC | • MVA >1.5 cm² (unless unexplained symptoms) or >mild MR<br>• LA thrombus (re-evaluate after 1–3 mo OAC if appendage-only)<br>• Severe/bicommissural calcification, absent fusion, severe concomitant AV/TV disease, or CAD needing CABG |
 
-### Perioperative Management of MS and NCS
-- **Evaluate for MV intervention:** Severe symptomatic MS should be evaluated for PMC or MV surgery before elevated-risk elective NCS — if MS is the primary driver of symptoms, correction of the stenosis is preferable to proceeding with NCS under haemodynamic compromise. ([[sources/periop-aha-2024]], rating: very high)
-- **If MV intervention not feasible — invasive haemodynamic monitoring (COR 2a):** Direct LA pressure monitoring or PA catheter may be considered to optimise fluid management, guide vasopressor use, and detect pulmonary oedema perioperatively. ([[sources/periop-aha-2024]], rating: very high)
-- **Heart rate control (COR 2b):** Tachycardia severely worsens transmitral gradient by reducing diastolic filling time — maintain strict heart rate control (target <80 bpm resting, <100 bpm with activity) using beta-blockers or rate-limiting CCBs; avoid atrial pacing and any agent causing tachycardia. ([[sources/periop-aha-2024]], rating: very high)
-- **Haemodynamic goals:** Low-to-normal heart rate; high-normal SVR (to maintain CO via adequate diastolic filling); adequate but not excessive preload (LA pressure dependant on mitral gradient — volume overload causes pulmonary oedema); sinus rhythm strongly preferable. ([[sources/periop-aha-2024]], rating: very high)
+### Degenerative MS with MAC & Hemodynamic Assessment
 
-## Contradictions / Open Questions
-- TMVI for degenerative MS/MAC: very limited evidence; complications (LVOT obstruction, embolisation, haemolysis) remain frequent; should be considered only at the most experienced Heart Valve Centres; Heart Team must avoid futility
-- Low-gradient severe rheumatic MS (MVA <1.5 cm², mean gradient <10 mmHg): management challenging; often elderly with unfavourable anatomy; limited evidence
-- PMC in suboptimal anatomy: outcome heterogeneous; operator experience plays a large role in outcome
+MAC independently predicts AF, stroke, and mortality; cardiac CT maps annular calcium before high-risk surgery or TMVI (risks: LVOT obstruction, embolization, stroke, hemolysis) ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high).
 
-## Connections
-- Related to [[concepts/Valvular-Heart-Disease]]
-- Related to [[entities/Atrial-Fibrillation]]
-- Related to [[concepts/Pulmonary-Hypertension]]
-- Related to [[concepts/Tricuspid-Regurgitation]]
-- Related to [[concepts/Perioperative-Cardiovascular-Assessment]]
-- Related to [[sources/periop-aha-2024]]
+Catheterization resolves discordant echo data ([[sources/hemodynamics-circ-2012|AHA Hemodynamics 2012]], rating: high):
+- **PAWP pitfall:** Overestimates true transmitral gradient by 30–50% even with phase-shift correction; transseptal direct LA pressure is mandatory when PMC candidacy hinges on gradient.
+- **Exercise hemodynamics:** Supine bicycle exercise unmasks steep gradient and PAWP surges in apparently mild resting MS and differentiates pulmonary vascular disease from left-sided PH.
 
-## Sources
+### Medical Therapy, Perioperative Care & Follow-Up
+
+Diuretics, beta-blockers, digoxin, non-DHP CCBs, or ivabradine relieve symptoms via HR slowing and volume control; cardioversion is unlikely to hold before relieving severe MS ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high). Perioperatively, maintain low-normal HR, high-normal SVR, sinus rhythm, and euvolemic preload ([[sources/periop-aha-2024|ACC/AHA Periop 2024]], rating: very high). Follow asymptomatic severe rheumatic MS yearly by TTE, moderate MS every 2–3 years, and post-PMC patients for restenosis.
+
+## Other Subtopics & Evidences
+
+- **INVICTUS endpoint caveat:** The primary endpoint was expanded mid-trial (blinded) from stroke/SE to include vascular/unknown death; rivaroxaban was tested specifically (not other DOACs), and lower sudden cardiac/pump-failure death with VKA remains mechanistically unexplained ([[sources/INVICTUS-NEJM-2022|INVICTUS]], rating: very high).
+
+## Knowledge Gaps
+
+- **TMVI & MAC outcomes:** Evidence for TMVI in severe MAC remains limited with 10–30% 1-year mortality and frequent LVOT/hemolysis complications.
+- **Low-gradient severe rheumatic MS:** Optimal management of elderly patients with MVA <1.5 cm² and mean gradient <10 mmHg remains understudied.
+- **Other DOACs in RHD-AF:** No randomized trial has tested apixaban, edoxaban, or dabigatran in moderate-to-severe rheumatic MS.
+
+## Related Topics & Sources
+
+### Related Topics
+
+- Spoke: [[entities/Rheumatic-Heart-Disease]]
+- Valve & Hemodynamics: [[concepts/Valvular-Heart-Disease]], [[concepts/Mitral-Regurgitation]], [[concepts/Tricuspid-Regurgitation]], [[concepts/Pulmonary-Hypertension]], [[concepts/Perioperative-Cardiovascular-Assessment]]
+- Anticoagulation: [[entities/Atrial-Fibrillation]], [[concepts/NOAC-AF-Management]]
+
+### Sources
+
+- [[sources/vhd-esc-2025]]
+- [[sources/INVICTUS-NEJM-2022]]
 - [[sources/hemodynamics-circ-2012]]
 - [[sources/periop-aha-2024]]
-- [[sources/vhd-esc-2025]]

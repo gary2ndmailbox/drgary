@@ -1,106 +1,79 @@
 ---
 dg-publish: true
 title: "Mitral Valve Prolapse"
-tags: [valvular-heart-disease, mitral-valve-prolapse, molecular-mechanisms, genetics, TGF-beta]
-last_updated: 2026-11-23
-aliases: ["MVP"]
-summary: "Mitral valve prolapse (MVP) is characterised by redundant and thickened valve leaflets with abnormal sagging of one or both leaflets into the left atrium during systole."
+tags: [valvular-heart-disease, mitral-valve-prolapse, molecular-mechanisms, genetics, TGF-beta, arrhythmic-mvp]
+last_updated: 2026-12-26
+aliases: ["MVP", "AMVP", "Mitral Annular Disjunction", "MAD"]
+summary: "Mitral valve prolapse (MVP) affects ~2.5% of adults, drives most primary MR via Barlow disease or fibroelastic deficiency, and includes a rare arrhythmic MVP/MAD subset carrying SCD risk."
 ---
 
-# Mitral Valve Prolapse (MVP)
+# Mitral Valve Prolapse
 
-## Details
+## Introduction
 
-Mitral valve prolapse (MVP) is characterised by redundant and thickened valve leaflets with abnormal sagging of one or both leaflets into the left atrium during systole. It is the commonest cause of primary mitral regurgitation (MR) in high-income countries and one of the most prevalent valve conditions overall, affecting about 1 in 40 individuals. Most people with MVP never develop significant regurgitation, but the molecular mechanisms are only partly understood and no disease-modifying medical therapy exists. ([[sources/vhd-mechanism-aha-2024]], rating: very high)
+Mitral valve prolapse (MVP) is systolic displacement of thickened, redundant mitral leaflets into the left atrium, affecting ~2.5% (1 in 40) of adults. Most cases remain benign, ~25% progress to significant [[concepts/Primary-Mitral-Regurgitation|primary MR]], and a small subset develops arrhythmic MVP (AMVP) with mitral annular disjunction (MAD) and sudden cardiac death (SCD) risk. No disease-modifying medical therapy prevents progression.
 
-## Key Facts
+## Summary of Guidelines and Expert Consensus
 
-### Epidemiology
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| AMVP & MAD Diagnosis | • AMVP requires MVP (±MAD) + frequent (≥5% PVC) or complex VA + no other arrhythmic substrate<br>• Define MAD by sagittal TTE/CMR across the cardiac cycle | • EHRA 2022 establishes formal AMVP criteria and two phenotypes (severe degenerative MR vs myxomatous MVP independent of MR)<br>• AHA 2024 emphasizes molecular pathogenesis without arrhythmic grading | EHRA 2022: Consensus; No formal COR/LOE |
+| SCD Risk Stratification | • Screen all MVP patients with structured SCD risk stratification and 24-h Holter<br>• Detailed TTE for leaflet morphology, MAD, GLS, and MR grade; CMR for mitral-apparatus LGE | • High-risk features: sustained VT, NSVT, unexplained syncope<br>• Phenotypic features: inferior TWI, polymorphic PVCs, MAD, redundant leaflets, enlarged LA/LVEF ≤50%, mitral-apparatus LGE | EHRA 2022: Consensus; No formal COR/LOE |
+| ICD Implantation | • Secondary ICD for VF or hemodynamically unstable VT without reversible cause<br>• Primary ICD if HF with LVEF ≤35% despite ≥3 months OMT | • Primary ICD may be reasonable for unexplained syncope + NSVT, or 1 high-risk + ≥2 phenotypic features<br>• Reasonable for unexplained syncope + mitral-apparatus sustained VT | EHRA 2022: Consensus; No formal COR/LOE |
+| Ablation, Drugs & Surgery | • Ablate frequent PVCs causing symptoms/LV dysfunction or refractory PVC-triggered VF<br>• Use exercise testing to assess adrenergic arrhythmia | • No medical therapy alone proves SCD reduction (quinidine noted for short-coupled Purkinje VF)<br>• MV surgery may reduce malignant VA in severe MR (±cryoablation) | EHRA 2022: Consensus; No formal COR/LOE |
 
-- **Prevalence:** about 1 in 40 individuals (2.5%), equal between sexes on community-based echocardiography in the Framingham Heart Study. ([[sources/vhd-mechanism-aha-2024]], rating: very high)
-- **Natural history:** most patients never develop significant MR or require intervention; about 25% develop significant MR, sometimes requiring surgical repair.
-- **Sex differences:** women have less posterior prolapse, less flail and more leaflet thickening than men. Women also have higher mortality and lower surgery rates for severe MR, partly attributed to height and weight differences affecting the interpretation of left ventricular (LV) enlargement.
+## Detailed Discussion
 
-### Relationship to Primary Mitral Regurgitation
+### Epidemiology, Phenotypes & Pathobiology
 
-- MVP is the commonest cause of primary MR in high-income countries; progression to severe MR is usually gradual over years. ([[sources/vhd-mechanism-aha-2024]], rating: very high)
-- **Acute MR** can follow chordal rupture.
-- **Arrhythmic MVP:** a small subset has ventricular arrhythmias and sudden cardiac death risk; the anatomical and genetic predictors are an active research question.
-- Once severe MR develops, the surgical and transcatheter thresholds are those of [[concepts/Primary-Mitral-Regurgitation]].
+MVP is equally prevalent between sexes in Framingham community echoes, though women show less posterior prolapse/flail, more leaflet thickening, lower surgery rates, and higher mortality for severe MR ([[sources/vhd-mechanism-aha-2024|AHA Valve Mechanisms 2024]], rating: very high).
 
-### Two Distinct Forms
+| Feature | Barlow Disease | Fibroelastic Deficiency |
+| --- | --- | --- |
+| Leaflets & Matrix | • Thick, redundant, diffuse myxomatous change<br>• Proteoglycan-rich; fragmented elastin; collagen-poor | • Thin leaflets; focal disease<br>• Reduced proteoglycans, collagen, and elastin |
+| Age & Chordae | Younger patients; chordae affected | Older patients; often single ruptured chorda |
 
-| Feature | Barlow disease | Fibroelastic deficiency |
-|---|---|---|
-| Leaflets | Thick, redundant | Thin |
-| Matrix | Excess connective tissue; proteoglycan-rich; fragmented elastin; collagen-poor | Reduced proteoglycans, collagen and elastin |
-| Chordae | Also affected | Less clearly characterised |
-| Age | Younger patients | Older patients |
-| Distribution | Diffuse myxomatous change | Focal disease |
+Transforming growth factor-β (TGF-β) signaling is the central pathway converging across syndromic, familial, and sporadic MVP ([[sources/vhd-mechanism-aha-2024|AHA Valve Mechanisms 2024]], rating: very high).
 
-(Table: [[sources/vhd-mechanism-aha-2024]], rating: very high)
+| Gene / Locus | Inheritance / Context | Mechanism |
+| --- | --- | --- |
+| FBN1, TGFBR1/2/3, SMAD2/3, COL3A1 | Syndromic (Marfan, Loeys-Dietz, vascular EDS) | Fibrillin/collagen defects or TGF-β activation driving MMP remodeling and myofibroblasts |
+| FLNA, DCHS1, DZIP1 | Familial non-syndromic (X-linked or AD) | Cytoskeletal force-sensing, cell polarity, or primary cilia ECM dysregulation |
+| TNS1, LMCD1, TGFβ2, LTBP2, β-spectrin | Sporadic GWAS loci | Focal-adhesion mechanosensing, calcineurin/NFAT activation (LMCD1), or TGF-β scaffolding |
+| SLC6A4 | Modifier | Reduced serotonin transporter activity accelerating remodeling and earlier surgery |
+| ALPK3, BAG3, RBM20 | Candidate loci | Cardiomyopathy genes with undetermined valve mechanism |
 
-### Molecular Pathogenesis
+### Arrhythmic MVP (AMVP) & Mitral Annular Disjunction (MAD)
 
-**Genetic architecture.** MVP occurs in syndromic, familial non-syndromic and sporadic forms. Transforming growth factor-β (TGF-β) signalling is the central pathway across all three.
+MAD (anomalous posterior leaflet attachment to the atrial wall with systolic *curling*) occurs in ~6% of autopsies, 32.6% pooled MVP (50.8% myxomatous; 30% prospective isolated MVP), 34% Marfan, and 40% Loeys-Dietz ([[sources/Arrhythmic-MVP-Europace-2022|EHRA AMVP 2022]], rating: very high). In young MVP SCD autopsies, bileaflet MVP appeared in 70%, posterolateral endocardial plaques in >50%, papillary muscle fibrosis in 100%, and inferobasal fibrosis in 88%.
 
-| Gene or region | Form | Mechanism |
-|---|---|---|
-| FBN1 | Marfan syndrome | Fibrillin-1 defect → increased matrix metalloproteinase secretion → collagen and elastin fragmentation |
-| TGFBR1/2/3, SMAD2/3 | Loeys-Dietz syndrome | TGF-β pathway activation → cell proliferation and myofibroblast differentiation |
-| COL3A1 | Vascular Ehlers-Danlos syndrome | Collagen fragmentation → increased matrix metalloproteinases |
-| FLNA | X-linked familial | Filamin-A actin-binding defect → cytoskeletal failure |
-| DCHS1 | Familial non-syndromic | Loss of function → altered valvular interstitial cell migration and polarity |
-| DZIP1 | Familial non-syndromic | Primary cilia gene; loss → altered extracellular matrix deposition and progressive myxomatous degeneration |
-| TNS1 | Sporadic genome-wide association | Tensin-1 focal-adhesion protein; long-range regulatory element affecting cytoskeletal organisation |
-| LMCD1 | Sporadic genome-wide association | GATA6 repressor; reduced expression activates calcineurin/NFAT signalling |
-| TGFβ2, LTBP2, β-spectrin | Sporadic genome-wide association | TGF-β pathway scaffolding |
-| SLC6A4 | Modifier | Reduced serotonin transporter activity → accelerated valve remodelling and earlier surgery |
-| ALPK3, BAG3, RBM20 | Candidate loci | Cardiomyopathy genes; mechanistic link undetermined |
+| Risk Tier | Specific Consensus Features (Table 11) |
+| --- | --- |
+| High-Risk Features | • Hemodynamically tolerated sustained VT<br>• NSVT (≥3 beats, ≥100 bpm, ≤30 s)<br>• Unexplained syncope |
+| Phenotypic Risk Features | • Inferior T-wave inversion or repetitive polymorphic PVCs (≥3 morphologies)<br>• MAD phenotype or redundant mitral leaflets<br>• Enlarged LA, LVEF ≤50%, or **mitral-apparatus LGE** (papillary muscle/peri-annular) |
 
-(Table: [[sources/vhd-mechanism-aha-2024]], rating: very high)
+Severe VAs are rare (<10%) but confer ~3-fold higher mortality. Because catheter ablation targets papillary muscle triggers requiring stability, perform procedures at experienced centers using ICE, contact-force sensing, or cryoablation ([[sources/Arrhythmic-MVP-Europace-2022|EHRA AMVP 2022]], rating: very high). Surgical thresholds for severe MR follow [[concepts/Primary-Mitral-Regurgitation]].
 
-- **TGF-β is the central axis.** It promotes valvular interstitial cell activation, extracellular matrix remodelling and myofibroblast differentiation, and is amplified by mechanical stress. Syndromic genetics (Loeys-Dietz) and sporadic genome-wide association signals converge on the same pathway.
-- **Mechanosensing contributes.** FLNA and TNS1 link the cytoskeleton to membrane and focal-adhesion complexes, so inherited variation in force sensing can produce the same myxomatous phenotype as ligand-driven TGF-β activation.
-- **Serotonin accelerates remodelling.** Polymorphisms in the serotonin transporter gene SLC6A4 are associated with earlier mitral valve surgery, and decreased transporter activity accelerates remodelling and progression to MR.
+## Other Subtopics & Evidences
 
-### Clinical Manifestations
+- **Experimental targets & animal models:** Systemic TGF-β inhibition carries pleiotropic toxicity, calcineurin activators (for LMCD1) are unavailable clinically, and Cavalier King Charles Spaniels provide a spontaneous model not yet validated for sporadic human MVP ([[sources/vhd-mechanism-aha-2024|AHA Valve Mechanisms 2024]], rating: very high).
+- **AHA/EHRA table caveat:** Graphical heart-symbol badges in EHRA 2022 Tables 4–13 were stripped on PDF conversion, so statements express directional consensus wording rather than COR/LOE classes.
 
-- Most common presentation: an asymptomatic murmur discovered on examination.
-- Progressive MR over years; occasional acute MR from chordal rupture.
-- MVP-associated arrhythmias and sudden cardiac death occur in a small subset; the specific genetic and anatomical factors are still being defined.
+## Knowledge Gaps
 
-### Potential Therapeutic Targets
+- **No randomized AMVP trials:** Primary-prevention ICD thresholds, ablation vs antiarrhythmic therapy, and whether mitral surgery alone removes ICD need rest solely on observational cohorts and consensus.
+- **Unresolved MVP biology:** Molecular divergence between Barlow disease and fibroelastic deficiency, candidate cardiomyopathy loci (ALPK3, BAG3, RBM20), and unexplained female mortality excess remain unresolved.
+- **Absence of preventive therapy:** No pharmacologic agent arrests myxomatous leaflet degeneration.
 
-- **TGF-β pathway:** the most promising target but highly pleiotropic across cancer, fibrosis and development, so tissue-specific targeting is essential; inhibitors are in trials for systemic sclerosis and cancer.
-- **Calcineurin/NFAT via LMCD1:** calcineurin inhibitors are approved immunosuppressants, but calcineurin activators — the direction required here — are not in clinical use.
-- **Tensin-1 and GLIS1:** possible targets whose biology requires further characterisation.
-- The long latency between diagnosis and surgical need creates a window for disease-modifying therapy, but on-target toxicity is a major safety concern. ([[sources/vhd-mechanism-aha-2024]], rating: very high)
+## Related Topics & Sources
 
-### Animal Models
+### Related Topics
 
-- **Spontaneous MVP in Cavalier King Charles Spaniels** and other small dog breeds offers an accessible model for therapeutic development.
-- No validated animal model for sporadic MVP currently exists.
+- Parent & Siblings: [[concepts/Mitral-Regurgitation]], [[concepts/Primary-Mitral-Regurgitation]]
+- Arrhythmia & Devices: [[concepts/Sudden-Cardiac-Death]], [[concepts/PVC-Induced-Cardiomyopathy]], [[entities/ICD]], [[entities/Atrial-Fibrillation]]
+- Related Valve & Syndromes: [[concepts/Valvular-Heart-Disease]], [[concepts/Aortic-Stenosis]], [[entities/Marfan-Syndrome]], [[entities/Loeys-Dietz-Syndrome]], [[entities/Rheumatic-Heart-Disease]]
 
-## Contradictions / Open Questions
-
-- **Barlow disease and fibroelastic deficiency are clinically distinct but mechanistically unresolved.** Different valvular interstitial and endothelial pathways, gene programmes and therapeutic approaches may apply, yet no study has separated them at the molecular level. ([[sources/vhd-mechanism-aha-2024]], rating: very high)
-- **Malignant MVP cannot be predicted prospectively.** Arrhythmic MVP with sudden-death risk is recognised, but how to identify those patients and whether intervention changes outcomes is unresolved.
-- **Sex-specific outcomes are unexplained.** Higher female mortality and lower female surgery rates for severe MR are not fully explained by anatomy or LV-size indexing; referral bias and biology remain candidates. ([[sources/vhd-mechanism-aha-2024]], rating: very high)
-- **Cardiomyopathy gene loci lack a mechanism.** ALPK3, BAG3 and RBM20 sit at MVP-associated loci, but how they produce valve disease rather than myocardial disease is undetermined.
-- **No disease-modifying therapy is available.** TGF-β is too pleiotropic for systemic inhibition, and the calcineurin activators suggested by LMCD1 biology do not exist clinically.
-- **The sporadic MVP model gap limits translation.** The Cavalier King Charles Spaniel model is spontaneous but not validated for sporadic human disease, and no engineered model reproduces the common phenotype. ([[sources/vhd-mechanism-aha-2024]], rating: very high)
-
-## Connections
-
-- Related to [[concepts/Mitral-Regurgitation]] — the parent overview
-- Related to [[concepts/Primary-Mitral-Regurgitation]] — surgical thresholds and transcatheter indications once severe MR develops
-- Related to [[concepts/Valvular-Heart-Disease]] — the clinical valve disease framework
-- Related to [[concepts/CAVD-Mechanisms]] — parallel molecular mechanisms in calcific aortic valve disease
-- Related to [[entities/Marfan-Syndrome]] — syndromic MVP and aortopathy
-- Related to [[entities/Rheumatic-Heart-Disease]] — the alternative cause of mitral disease in low-income countries
-- Related to [[entities/Atrial-Fibrillation]] — a marker for early surgery in severe MR and a driver of atrial secondary MR
-
-## Sources
+### Sources
 
 - [[sources/vhd-mechanism-aha-2024]]
+- [[sources/Arrhythmic-MVP-Europace-2022]]

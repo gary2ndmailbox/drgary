@@ -122,7 +122,7 @@ Lipoprotein(a), apolipoprotein(a), oxidized phospholipids, calcific aortic valve
 
 ## Key Concepts Mentioned
 - [[concepts/Lipoprotein-a]] — central subject; structure, mechanisms, risk quantification, controversies
-- [[concepts/CAVD-Mechanisms]] — CAVS via OxPL and autotaxin pathway; ASTRONOMER data
+- [[concepts/Aortic-Stenosis]] — CAVS via OxPL and autotaxin pathway; ASTRONOMER data (CAVD mechanisms merged into Aortic Stenosis)
 - [[concepts/Dyslipidemia]] — Lp(a) management in the context of overall lipid strategy
 - [[concepts/ASCVD-Risk-Assessment]] — Lp(a) as independent residual risk factor
 

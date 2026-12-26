@@ -2,81 +2,70 @@
 dg-publish: true
 title: "Bicuspid Aortic Valve"
 tags: [valvular-heart-disease, bicuspid-aortic-valve, congenital-heart-disease, genetics, aortic-stenosis]
-last_updated: 2026-10-29
+last_updated: 2026-12-26
 aliases: ["BAV"]
-summary: "Bicuspid aortic valve is the most common congenital valve malformation (prevalence ~1.5%), resulting from fusion or absence of valve leaflet progenitors during cardiac development."
+summary: "Congenital bicuspid aortic valve epidemiology, genetics, accelerated CAVD/AR, aortopathy repair thresholds (ESC 2024 vs AHA 2022), family screening, and TAVI evidence gaps."
 ---
 
-# Bicuspid Aortic Valve (BAV)
+# Bicuspid Aortic Valve
 
-## Details of the Concept
-Bicuspid aortic valve is the most common congenital valve malformation (prevalence ~1.5%), resulting from fusion or absence of valve leaflet progenitors during cardiac development. Although BAV typically functions normally until adulthood, affected individuals develop calcific aortic stenosis or aortic regurgitation at a younger age than those with trileaflet aortic valves. Almost all BAV patients require valve intervention during their lifetime.
+## Introduction
 
-## Key Facts
+Bicuspid aortic valve (BAV) is the most common congenital valve malformation (~1.5% prevalence; 3–4× male predominance), arising from leaflet-progenitor fusion during cardiac development. Affected patients develop [[concepts/Aortic-Stenosis|aortic stenosis]] or [[concepts/Aortic-Regurgitation|aortic regurgitation]] decades earlier than trileaflet patients, representing ~50% of AVR candidates under age 60. Over half develop concomitant aortic dilatation requiring phenotype-specific surveillance and repair thresholds.
 
-### Epidemiology
-- Prevalence ~1.5% of the general population; unicuspid valve is rarer and likely underdiagnosed [[sources/vhd-mechanism-aha-2024]] (very high)
-- Male predominance at birth: 7.1/1000 male vs 1.9/1000 female (3–4× difference); persists to adulthood
-- ~50% of all patients undergoing aortic valve replacement (AVR) for AS have BAV; BAV disease predominant in patients <60 years [[sources/vhd-mechanism-aha-2024]] (very high)
-- Associated with aortic dilatation in >50%; see also [[concepts/Aortic-Stenosis]] for clinical management
-- Linked to Turner syndrome, Marfan syndrome, and Loeys-Dietz syndrome
+## Summary of Guidelines and Expert Consensus
 
-### Classification
-- Two leaflets result from fusion or absence of progenitor populations during development
-- Classified by orientation of leaflets (most commonly: right-left coronary cusp fusion; right-noncoronary fusion)
-- Structural abnormalities in leaflets sometimes associated with aortic root dilation
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Aortopathy Repair Thresholds | Operate for root/ascending aorta ≥55 mm generally, lower for root phenotype or concomitant valve surgery ([[sources/AD-PAD-ESC-2024\|ESC 2024 Aorta]], rating: very high; [[sources/AD-AHA-2022\|ACC/AHA 2022 Aorta]], rating: very high) | • ESC 2024: ≥55 mm any (I/B); **≥50 mm root phenotype (I/B)**; **>52 mm ascending low-risk (IIa/B)**; area/height ≥10 cm²/m (IIa/B)<br>• AHA 2022: ≥55 mm (I); 5.0–5.4 cm + risk factor (IIa); ≥4.5 cm concomitant AV surgery (IIa) | ESC: I/B & IIa/B; AHA: I & IIa |
+| Surveillance & Growth Trigger | Lifelong aortic surveillance starting at 4.0 cm, continuing even after isolated AV surgery ([[sources/AD-PAD-ESC-2024\|ESC 2024 Aorta]], rating: very high) | Growth **≥0.3 cm/year** triggers intervention in BAV (half the sporadic aortic threshold) | ESC: I |
+| Family & Genetic Screening | • TTE screening in first-degree relatives<br>• No routine genetic testing for isolated BAV ([[sources/AD-PAD-ESC-2024\|ESC 2024 Aorta]], rating: very high) | • TTE: Class I for root phenotype or isolated AR; IIa for all BAV<br>• Genetic testing reserved for syndromic features, family aortic disease, extra-aortic aneurysms, or root phenotype | ESC: I / IIa |
+| TAVI in BAV Stenosis | Reserve TAVI for high surgical risk with suitable anatomy per Heart Team ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high) | Historically excluded from major device RCTs (PARTNER 3, Evolut LR, ALIGN-AR); SMART allowed BAV without reporting subgroup data | ESC: IIb / B |
 
-### Genetic Basis
-- **Heritability:** up to 89% of cases show familial linkage; in most cases the specific genetic basis is unidentified — suggests complex (polygenic) pathology [[sources/vhd-mechanism-aha-2024]] (very high)
-- **Known monogenic variants:**
-  - *NOTCH1* — endocardial-mesenchymal transition, valve development regulator
-  - *GATA4*, *GATA5*, *GATA6* — transcription factors for cardiac development
-  - *SMAD6* — BMP/TGF-β signaling mediator
-  - Genes associated with primary cilia and endothelial-mesenchymal transition
-- **Sex difference mechanism:** reduced dosage of genes escaping X-chromosome inactivation proposed as contributing to male predominance; exact mechanism unknown
+## Detailed Discussion
 
-### Pathobiology
-- BAV leaflet structural abnormalities → abnormal flow patterns (turbulence, asymmetric shear stress) + abnormal stress-strain of leaflets
-- These alterations → accelerated leaflet degeneration and calcification vs trileaflet aortic valves [[sources/vhd-mechanism-aha-2024]] (very high)
-- BAV CAVD may follow a similar molecular cascade as trileaflet CAVD but at an accelerated rate due to abnormal biomechanical environment — whether the calcification pattern differs between BAV and trileaflet AS is a key knowledge gap
+### Epidemiology, Morphology, and Molecular Genetics
 
-### Therapeutic Targets
-- No medically accessible molecular targets for congenital valve malformations (the malformation is developmental and present from birth)
-- Gene-targeted therapies for developmental pathways (*NOTCH1*, *GATA4/5/6*, *SMAD6*) are not currently clinically applicable
-- Management remains surgical/transcatheter:
-  - TAVI for BAV stenosis at high surgical risk: Class IIb B (ESC 2025) if anatomy suitable per Heart Team [[sources/vhd-esc-2025]] (very high)
-  - See [[concepts/Aortic-Stenosis]] and [[concepts/TAVI]] for full clinical management
-  - **Device-trial evidence is thin in BAV.** SMART, the only head-to-head randomised comparison of TAVR platforms in small annuli, explicitly allowed bicuspid valves — unlike PARTNER 3 and most device RCTs — but did not report a bicuspid subgroup, so which platform performs better in BAV stenosis specifically remains untested. ([[sources/tavr-smart-nejm-2024]], rating: very high)
+| Axis | Key Data ([[sources/vhd-mechanism-aha-2024\|AHA 2024 VHD Mechanisms]], rating: very high) |
+| --- | --- |
+| Epidemiology | Prevalence ~1.5% (male 7.1/1,000 vs female 1.9/1,000); unicuspid valve rarer/underdiagnosed; linked to Turner, Marfan, and Loeys-Dietz syndromes |
+| Morphology | Most commonly right-left coronary cusp fusion or right-noncoronary fusion; abnormal turbulent shear accelerates fibrocalcific degeneration vs trileaflet valves |
+| Genetics | Up to 89% familial linkage (mostly polygenic/unidentified); monogenic loci include *NOTCH1*, *GATA4/5/6*, *SMAD6*, and primary cilia/EndMT genes |
+| Sex Dimorphism | Reduced dosage of X-chromosome-inactivation escape genes hypothesized to drive male predominance |
 
-### Knowledge Gaps
-- Are there preserved developmental pathways mediating congenital valve disease that could be targeted before birth or in infancy?
-- Does the pattern of calcification in BAV-related AS differ from trileaflet calcific AS?
-- Most cases have unidentified genetic basis — large-scale rare variant studies in diverse populations needed
+### Aortopathy Phenotypes and Intervention Decisions
 
-### Aortopathy — thresholds and surveillance
+Aortic dilatation affects >50% of BAV patients in two distinct patterns ([[sources/AD-PAD-ESC-2024|ESC 2024 Aorta]], rating: very high):
 
-- **Aortic dilatation affects >50% of BAV patients**, and the phenotype matters. Two distinct patterns: the **ascending phenotype (70–75%)**, associated with cusp fusion, and the **root phenotype (15–20%)**, associated with aortopathy out of proportion to valve disease and a stronger family history. ([[sources/AD-PAD-ESC-2024]], rating: very high)
-- **Repair thresholds differ by phenotype in the ESC guideline:** ≥55 mm at any level (I/B), **≥50 mm for the root phenotype (I/B)**, and **>52 mm for the ascending phenotype in low surgical risk (IIa/B)**. ACC/AHA sets ≥55 mm (I), 5.0–5.4 cm with an additional risk factor (IIa), and ≥4.5 cm at concomitant valve surgery (IIa). ([[sources/AD-AHA-2022]], rating: very high)
-- **An area-to-height ratio ≥10 cm²/m is an indication** (IIa/B) — important in small patients, who are over-represented among those dissecting below the diameter threshold.
-- **Surveillance begins at 4.0 cm and continues lifelong** (I), at an interval set by diameter and growth rate. After isolated aortic valve surgery, the ascending aorta still needs follow-up.
-- **Growth ≥0.3 cm in one year is an intervention trigger** in BAV, half the sporadic threshold.
-- **First-degree relatives:** TTE screening is recommended where there is root-phenotype aortopathy or isolated aortic regurgitation (I), and should be considered for all BAV patients (IIa) — BAV heritability is high even when no single gene is found.
-- **Genetic testing is not indicated for isolated BAV**; it is reserved for syndromic features, a family history of aortic disease, aneurysms elsewhere, and may be considered in the root phenotype.
+- **Ascending phenotype (70–75%):** Tied to cusp-fusion hemodynamics; surgical threshold >52 mm (low-risk, ESC IIa/B) or ≥55 mm generally.
+- **Root phenotype (15–20%):** Aortopathy disproportionate to valve severity with stronger family history; lower ESC threshold (**≥50 mm, I/B**) and Class I family TTE screening.
+- **Small-stature adjustment:** Cross-sectional area-to-height ratio ≥10 cm²/m (IIa/B) captures small-body patients who dissect below absolute diameter cutoffs.
 
-## Contradictions / Open Questions
-- The biological mechanism driving the 3–4× male predominance (beyond X-chromosome inactivation gene dosage hypothesis) is not established [[sources/vhd-mechanism-aha-2024]] (very high)
-- Whether BAV patients should be managed differently from trileaflet AS patients in the early asymptomatic phase remains debated
+### Valve Intervention and Trial Gaps
 
-## Connections
-- Related to [[concepts/Aortic-Stenosis]] — BAV is the dominant AS aetiology in patients <60 years; TAVI Class IIb for high surgical risk BAV
-- Related to [[concepts/TAVI]] — anatomical considerations for BAV in TAVI selection
-- Related to [[concepts/CAVD-Mechanisms]] — BAV accelerates the CAVD molecular cascade via abnormal shear stress
-- Related to [[concepts/Valvular-Heart-Disease]] — VHD clinical overview
-- Related to [[sources/vhd-mechanism-aha-2024]]
+No medically targetable pathway modifies congenital BAV morphology; management remains surgical or transcatheter ([[sources/vhd-esc-2025|ESC/EACTS 2025]], rating: very high). SMART permitted BAV enrollment but did not publish a BAV subgroup comparison ([[sources/tavr-smart-nejm-2024|SMART]], rating: very high), leaving optimal TAVI platform choice untested. See [[concepts/Aortic-Stenosis]], [[concepts/Aortic-Regurgitation]], and [[concepts/TAVI]].
 
-## Sources
-- [[sources/AD-AHA-2022]]
+## Other Subtopics & Evidences
+
+- **Unresolved genetics & pathobiology:** Most BAV cases lack a single monogenic driver, and whether BAV calcification geometry differs fundamentally from trileaflet CAVD remains under study ([[sources/vhd-mechanism-aha-2024|AHA 2024]], rating: very high).
+- **Concomitant surgery nuance:** Valve-sparing root replacement or AV repair in symmetric BAV phenotypes may be preferred at expert centers when durable repair is feasible; see [[concepts/Aortic-Regurgitation]].
+
+## Knowledge Gaps
+
+- **TAVI in younger low-risk BAV patients:** Dedicated randomized comparison data (e.g., NOTION-2) are not yet ingested in this vault; optimal selection between SAVR and TAVI platforms in BAV remains unsettled.
+- **Biological driver of 3–4× male predominance:** Hypothesis of X-inactivation gene dosage escape lacks definitive mechanistic confirmation.
+- **Early asymptomatic BAV management & developmental targets:** Whether asymptomatic BAV warrants distinct surveillance/triggers from trileaflet AS, and whether rare-variant genomics across diverse ancestries can define molecular risk, remain open.
+
+## Related Topics & Sources
+
+### Related Topics
+
+- [[concepts/Aortic-Stenosis]] · [[concepts/Aortic-Regurgitation]] · [[concepts/TAVI]] · [[concepts/Valvular-Heart-Disease]] · [[concepts/Heritable-Thoracic-Aortic-Disease]] · [[concepts/Thoracic-Aortic-Aneurysm]] · [[entities/Marfan-Syndrome]]
+
+### Sources
+
 - [[sources/AD-PAD-ESC-2024]]
+- [[sources/AD-AHA-2022]]
 - [[sources/vhd-esc-2025]]
 - [[sources/vhd-mechanism-aha-2024]]
 - [[sources/tavr-smart-nejm-2024]]

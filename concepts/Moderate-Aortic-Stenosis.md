@@ -2,111 +2,77 @@
 dg-publish: true
 title: "Moderate Aortic Stenosis"
 tags: [aortic-stenosis, moderate-aortic-stenosis, TAVR, heart-failure, valvular-heart-disease]
-last_updated: 2026-11-16
+last_updated: 2026-12-26
+summary: "Grading, at-risk phenotypes, and randomized evidence (PROGRESS 2026 vs TAVR UNLOAD 2025) for early TAVR versus surveillance in moderate aortic stenosis."
 ---
 
 # Moderate Aortic Stenosis
 
-## Definition
+## Introduction
 
-Moderate aortic stenosis is calcific or rheumatic valve obstruction that does not meet severe criteria: an aortic-valve area of about 1.0–1.5 cm², a peak velocity of 3.0–3.9 m/s, or a mean gradient of 20–39 mmHg. It is a heterogeneous label. Most patients follow an indolent course and are managed with echocardiographic surveillance every 1–2 years, but a subset with symptoms, adverse structural or functional features, or a high calcium score progresses rapidly and behaves like severe disease. The clinical problem is therefore not the average patient with moderate stenosis but the identification of the at-risk phenotype within it. ([[sources/TAVR-ModAS-NEJM-2026]], rating: very high; [[sources/vhd-esc-2025]], rating: very high)
+Moderate aortic stenosis (AS) is calcific or rheumatic obstruction below severe thresholds: aortic-valve area (AVA) 1.0–1.5 cm², peak velocity 3.0–3.9 m/s, or mean gradient 20–39 mmHg. While most patients follow an indolent course on 1–2-year surveillance, an at-risk subgroup with symptoms, ventricular remodeling, or high valve calcium progresses rapidly. As a spoke of [[concepts/Aortic-Stenosis|aortic stenosis]] and [[concepts/TAVI|TAVI]], this page compares PROGRESS and TAVR UNLOAD against current surveillance guidelines.
 
-## Key Concepts
+## Summary of Guidelines and Expert Consensus
 
-### Grading and the Limits of the Label
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Isolated Moderate AS | Clinical and echocardiographic surveillance every 1–2 years; defer AVR until severe AS or another surgical indication develops ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high; [[sources/VHD-AHA-2020\|ACC/AHA 2020]], rating: very high) | • Both guidelines predate PROGRESS (2026)<br>• AHA 2020 lists SAVR as Class IIb when undergoing other open-heart surgery | No routine AVR indication |
+| At-Risk / Preserved-LVEF Moderate AS | No formal guideline endorsement yet for routine TAVR despite positive PROGRESS trial ([[sources/TAVR-ModAS-NEJM-2026\|PROGRESS]], rating: very high) | At-risk criteria cluster (72% ≥2 features, 96.4% symptomatic) and were validated as a composite package rather than standalone triggers | No formal COR/LOE |
+| HFrEF + Moderate AS | Optimize four-pillar GDMT first; TAVR UNLOAD was underpowered and neutral on its primary win ratio ([[sources/Transcatheter-Aortic-Valve-JACC-2025\|TAVR UNLOAD]], rating: high) | Exploratory 1-year win ratio and KCCQ improved, supporting 6-month surveillance echo rather than universal preemptive TAVR | No formal COR/LOE |
 
-| Parameter | Moderate range | Caveat |
-|---|---|---|
-| Aortic-valve area | 1.0–1.5 cm² | Area is flow-dependent; low-flow states can make moderate disease look severe and vice versa |
-| Peak velocity | 3.0–3.9 m/s | Discordance between area and velocity is common and requires a full echocardiographic assessment |
-| Mean gradient | 20–39 mmHg | Gradient depends on transvalvular flow and ventricular function |
+## Detailed Discussion
 
-- **Concordance matters.** In PROGRESS, 91.6% of evaluable patients had concordant moderate disease, with both area and velocity or gradient in the moderate range; the remainder had discordant measurements. ([[sources/TAVR-ModAS-NEJM-2026]], rating: very high)
-- **Severity is frequently misclassified before referral.** Approximately 16% of patients who consented to PROGRESS after being thought to have moderate stenosis by referring physicians were ultimately found to have lesser or greater disease severity. ([[sources/TAVR-ModAS-NEJM-2026]])
-- **Calcium scoring helps arbitrate discordance.** An aortic-valve calcium score above 1200 Agatston units in women or 2000 in men was one of the at-risk features used for trial entry, and the same thresholds are used to confirm severe disease in discordant grading. ([[sources/TAVR-ModAS-NEJM-2026]]; [[sources/vhd-esc-2025]])
+### Grading, Misclassification, and At-Risk Features
 
-### At-Risk Features
-
-PROGRESS defined an at-risk feature as a symptom or structural or functional abnormality associated with faster progression or adverse cardiovascular outcomes. At least one was required for enrolment.
-
-| Feature | Threshold or definition | Prevalence in PROGRESS |
-|---|---|---|
-| Valve-related symptoms | NYHA class ≥II, chest pain or syncope | 96.4% |
-| Reduced LV ejection fraction | <60% | ~25% |
-| Diastolic dysfunction | Grade ≥2 by ASE criteria | 43.8% |
+| Parameter / Feature | Moderate AS Range or At-Risk Definition | PROGRESS Prevalence / Key Caveat |
+| --- | --- | --- |
+| Hemodynamic range | AVA 1.0–1.5 cm²; Vmax 3.0–3.9 m/s; mean gradient 20–39 mmHg | • 91.6% concordant in PROGRESS<br>• ~16% of community referrals were misclassified (milder or severe) |
+| Valve-related symptoms | NYHA ≥II, chest pain, or syncope | 96.4% (symptoms dominate the enrolled phenotype) |
+| Diastolic dysfunction | Grade ≥2 (ASE criteria) | 43.8% |
+| Reduced LVEF | <60% | ~25% |
+| Elevated AV calcium | >1,200 AU women / >2,000 AU men | 23.2–28.2% (same cutoffs arbitrate discordant severe AS) |
+| Elevated NT-proBNP | >3× upper limit of normal | 20.6–22.1% |
+| Recent AF | Persistent/paroxysmal within 6 months | 18.3–20.9% |
 | Low stroke volume index | <35 mL/m² | 8.4–14.2% |
-| Recent atrial fibrillation | Persistent or paroxysmal within 6 months | 18.3–20.9% |
-| Elevated natriuretic peptide | NT-proBNP >3× upper limit of normal | 20.6–22.1% |
-| Elevated aortic-valve calcium | >1200 Agatston units in women, >2000 in men | 23.2–28.2% |
 
-([[sources/TAVR-ModAS-NEJM-2026]], rating: very high)
+(Source: [[sources/TAVR-ModAS-NEJM-2026|PROGRESS]], rating: very high.) Overall, 72% had ≥2 at-risk features and 40% had ≥3.
 
-- **The features cluster.** 72% of trial participants had at least two at-risk features and 40% had at least three.
-- **Symptoms dominate the phenotype.** Most enrolled patients were symptomatic despite a preserved ejection fraction; the trial therefore tested earlier intervention in a population that was not truly asymptomatic.
-- **The features have not been prospectively validated as a treatment threshold.** They were selected from observational data associating them with progression and events; PROGRESS validates the composite phenotype, not each individual criterion.
+### Head-to-Head Randomized Trials: PROGRESS Versus TAVR UNLOAD
 
-### The PROGRESS Trial
+| Trial Element | PROGRESS (NEJM 2026; [[sources/TAVR-ModAS-NEJM-2026\|PROGRESS]], rating: very high) | TAVR UNLOAD (JACC 2025; [[sources/Transcatheter-Aortic-Valve-JACC-2025\|TAVR UNLOAD]], rating: high) |
+| --- | --- | --- |
+| Population | n=744, age ≥65 (mean 78.4), 39.1% women, STS 3.0%, ≥1 at-risk feature (predominantly preserved LVEF) | n=178, HFrEF (LVEF 20–50%, mean 39%), mean age 77.4, 20.8% women, STS 4.4%, 55.6% NYHA III–IV, 64–68.5% ischemic |
+| Comparison | Transfemoral SAPIEN 3 / Ultra / RESILIA vs surveillance | Transfemoral SAPIEN 3 vs CASS (AVR upon progression to severe AS) |
+| Primary Endpoint | 2-year death or HF event: **16.7% vs 23.9%** (diff −7.2 pp; **HR 0.67**, 0.48–0.93; P=0.02) | Longest-FU hierarchical win ratio (median 23 mo; death, disabling stroke, hosp/HF equiv, KCCQ): **1.31 (0.91–1.88; P=0.14)** |
+| Death & HF Breakdown | • All-cause death: 8.4% vs 7.3% (HR 1.14, 0.67–1.93)<br>• HF event: 10.8% vs 19.0% (HR 0.55, 0.37–0.81)<br>• HF hospitalization: 7.4% vs 14.9% | • All-cause death: 39.3% vs 39.3% (HR 0.98, 0.61–1.56)<br>• MACCE: 51.7% vs 57.3% (HR 0.83, 0.56–1.24)<br>• Events-only WR: 1.15 (P=0.51) |
+| Health Status (KCCQ) | Sustained ≥10-pt KCCQ-OS gain at 1 & 2 y: 39.0% vs 23.2%; NYHA III–IV at 2 y: 3.9% vs 10.9% | 1-year KCCQ-OSS: **+12.8 vs +3.2 pts** (diff +9.6, P=0.018); alive + ≥5-pt gain 60.0% vs 35.2% (P=0.003); 1-y exploratory WR 1.55 (P=0.032) |
+| Surveillance Crossover | 27.0% by 1 y; **57.4% by 2 y** (81.4% for progression to severe AS) | **43% (38/89)** at median 12 months (35/38 progressed to severe AS; 49% had HF event prior) |
+| 30-Day TAVR Safety | Death 0%, stroke 0.8%, PPM 13.0%, mod+ PVL 0%; 5.9% safety composite vs 13.7% goal (P<0.001) | Death 0%, disabling stroke 1.1%, PPM 4.5%, pericardial drainage 1.1%, AKI 1.1%, 0 major vascular/AF |
 
-| Element | Detail |
-|---|---|
-| Population | 744 patients aged ≥65 years with moderate AS and ≥1 at-risk feature; mean age 78.4; 39.1% women; STS-PROM 3.0%; 45.6% low surgical risk |
-| Intervention | Transfemoral TAVR with SAPIEN 3, SAPIEN 3 Ultra or SAPIEN 3 Ultra RESILIA versus clinical surveillance |
-| Primary endpoint | Death from any cause or heart-failure event, with or without hospitalization, at 2 years |
-| Primary result | 16.7% versus 23.9%; risk difference −7.2 percentage points (95% CI −13.1 to −1.3); HR 0.67 (0.48–0.93); P=0.02 |
-| Death | 8.4% versus 7.3%; HR 1.14 (0.67–1.93) |
-| Heart-failure event | 10.8% versus 19.0%; HR 0.55 (0.37–0.81) |
-| HF hospitalization | 7.4% versus 14.9%; difference −7.5 percentage points |
-| Primary safety endpoint | 5.9% at 30 days, below the 13.7% performance goal (P<0.001) |
-| Surveillance crossover | 27.0% underwent AVR by 1 year and 57.4% by 2 years; 81.4% for progression to severe AS |
+## Other Subtopics & Evidences
 
-([[sources/TAVR-ModAS-NEJM-2026]], rating: very high)
+- **Progression penalty during waiting:** In PROGRESS surveillance patients who progressed to AVR, KCCQ-OS fell 9.3 points, Vmax rose 0.5 m/s, mean gradient rose 10.5 mmHg, and AVA fell 0.3 cm²; 28 of 66 HF-event patients received delayed AVR during HF hospitalization (21 with Class I indications). Delayed AVR 30-day outcomes: death 0.5%, stroke 2.5%, PPM 10.4% ([[sources/TAVR-ModAS-NEJM-2026|PROGRESS]], rating: very high).
+- **Hierarchical secondary & structural null in PROGRESS:** Death/stroke/HFH narrowly missed significance (17.7% vs 23.3%, P=0.07), halting formal hierarchy; LV mass index (97.1 vs 101.1 g/m²) and grade ≥2 diastolic dysfunction (38.9% vs 36.5%) did not separate.
+- **TAVR UNLOAD LVEF recovery:** At 1 year, LVEF rose in both TAVR (39.3% → 44.2%, P=0.002) and non-converted CASS patients (38.3% → 43.5%, P=0.0008), reflecting GDMT benefit alongside AS progression speed supporting ~6-month echo follow-up in HFrEF ([[sources/Transcatheter-Aortic-Valve-JACC-2025|TAVR UNLOAD]], rating: high).
+- **Relation to EARLY TAVR:** EARLY TAVR tested asymptomatic *severe* AS rather than moderate AS, though both trials were driven by hospitalization rather than mortality; see [[concepts/Aortic-Stenosis]].
 
-### Secondary Outcomes and Health Status
+## Knowledge Gaps
 
-- **The hierarchical secondary endpoint narrowly missed significance.** Death, stroke or HF hospitalization occurred in 17.7% versus 23.3% (difference −5.6 percentage points, 95% CI −11.5 to 0.3; P=0.07), so formal hierarchical testing stopped there.
-- **Health status improved more with TAVR.** A sustained ≥10-point KCCQ-OS improvement at 1 and 2 years occurred in 39.0% versus 23.2%; NYHA class III–IV at 2 years was 3.9% versus 10.9%.
-- **LV mass and diastolic function did not separate.** LV mass index was 97.1 versus 101.1 g/m², and grade ≥2 diastolic dysfunction was 38.9% versus 36.5%.
-- **No difference in myocardial infarction or stroke** was apparent.
+- **Guidelines lag behind PROGRESS:** Neither ESC 2025 nor AHA 2020 incorporates PROGRESS; future updates must determine which individual at-risk features justify intervention.
+- **Mortality neutral or numerically higher:** Neither PROGRESS (all-cause death HR 1.14) nor TAVR UNLOAD (HR 0.98) demonstrated a survival advantage.
+- **Surveillance crossover & underpowering:** 57.4% crossover in PROGRESS and early termination of TAVR UNLOAD (planned n=600 → n=178, <70% power) blur comparisons against indefinite conservative care.
+- **Bicuspid valves & lifetime durability:** BAV comprised 7.4% of PROGRESS without subgroup power, and 2-year follow-up cannot settle the lifetime durability trade-off of earlier bioprosthesis exposure.
+- **Open-label QoL & indirect safety benchmarks:** Unblinded KCCQ outcomes (generic SF-36/EQ-5D and 6MWT neutral in TAVR UNLOAD) and PROGRESS's performance-goal safety comparison warrant cautious interpretation.
 
-### Progression during Surveillance
+## Related Topics & Sources
 
-- Patients in the surveillance arm who progressed to valve replacement lost ground while waiting: KCCQ-OS fell 9.3 points, peak velocity rose 0.5 m/s, mean gradient rose 10.5 mmHg and valve area fell 0.3 cm² from baseline to the time of replacement.
-- Of the 66 surveillance patients with a heart-failure event contributing to the primary endpoint, 28 underwent delayed AVR with hospitalization for heart failure as treatment; 21 of those 28 had a class 1 indication.
-- The trial therefore compares early TAVR with a surveillance strategy that eventually intervenes in most patients, not with indefinite medical management.
+### Related Topics
 
-### Procedural Safety
+- [[concepts/Aortic-Stenosis]] · [[concepts/TAVI]] · [[concepts/Valvular-Heart-Disease]] · [[concepts/Structural-Valve-Deterioration]] · [[entities/Bicuspid-Aortic-Valve]] · [[entities/HFpEF]] · [[entities/HFrEF]]
 
-- Thirty-day mortality after index TAVR was 0%; stroke 0.8%; new permanent pacemaker 13.0%; moderate or greater paravalvular regurgitation 0%.
-- After delayed AVR in the surveillance arm, thirty-day mortality was 0.5%, stroke 2.5% and new pacemaker 10.4%.
-- The primary safety endpoint was met against a prespecified performance goal rather than against the surveillance arm, so it should be read as a benchmark comparison.
-
-### Relation to Other Trials
-
-- **TAVR UNLOAD** enrolled patients with reduced LVEF (20–50%) and moderate AS and was not powered for its primary endpoint; PROGRESS enrolled a predominantly preserved-LVEF population selected by at-risk features. The discordance between the two trials is best explained by population and power, not by a contradiction in mechanism. ([[sources/TAVR-ModAS-NEJM-2026]])
-- **EARLY TAVR** tested asymptomatic severe AS, not moderate AS; its benefit was also driven by hospitalization rather than death. The two trials together shift the intervention threshold downward, but in different severity strata. See [[concepts/Aortic-Stenosis]].
-
-## Contradictions / Open Questions
-
-- **The guidelines have not yet incorporated PROGRESS.** Both ESC 2025 and ACC/AHA 2020 recommend surveillance for moderate AS, with valve replacement deferred until severe disease or another indication. PROGRESS now provides a positive randomized result in a selected at-risk subgroup, so the guideline position is expected to change but currently does not reflect the trial. ([[sources/TAVR-ModAS-NEJM-2026]], rating: very high; [[sources/vhd-esc-2025]], rating: very high; [[sources/VHD-AHA-2020]], rating: very high)
-- **The primary endpoint is driven by heart-failure events, not death.** The composite was positive (HR 0.67) while all-cause death was numerically higher with TAVR (HR 1.14). Whether earlier intervention changes survival is unanswered, and the mortality direction is a caution rather than a reassurance.
-- **The surveillance arm was not a true control.** 57.4% underwent AVR within two years, mostly for progression to severe disease. The trial therefore estimates the benefit of earlier versus later intervention, and the true effect versus indefinite surveillance may be larger or smaller depending on how many patients would never progress.
-- **The at-risk features are a package, not a validated rule.** The trial does not establish which single feature justifies intervention, whether combinations differ, or whether a patient with moderate AS and no at-risk feature benefits. Applying the result to every moderate-AS patient would treat a much larger and lower-risk population than was studied.
-- **The 16% misclassification rate is a systems problem.** Referral physicians frequently misjudge severity, which means some patients labelled "moderate" are actually severe and some are milder. The trial supports referral to a dedicated valve clinic, but does not define how community practice should implement that.
-- **Bicuspid valves were included but not analysed as a subgroup.** Bicuspid aortic valve was present in 7.4%, and the trial was not powered to determine whether the result applies equally to bicuspid and trileaflet anatomy.
-- **Durability and reintervention are unresolved.** Earlier TAVR exposes younger patients to a bioprosthesis for longer; PROGRESS followed patients for two years, and the trade-off between earlier symptom benefit and lifetime valve durability cannot be settled within that horizon.
-- **The safety comparison is against a performance goal, not the control arm.** The 5.9% thirty-day event rate was below the prespecified 13.7% goal, but the trial did not randomize safety outcomes against surveillance, so the comparison is indirect.
-
-## Connections
-
-- Part of [[concepts/Aortic-Stenosis]] — the parent overview of grading, staging and indications
-- Part of [[concepts/Valvular-Heart-Disease]] — the broader valve disease framework
-- [[concepts/TAVI]] — the procedure, platforms and trial landscape
-- [[entities/HFpEF]] — heart-failure events in a predominantly preserved-LVEF population
-- [[entities/Bicuspid-Aortic-Valve]] — the younger-patient morphology within the moderate-AS population
-- [[concepts/Structural-Valve-Deterioration]] — the durability trade-off of earlier intervention
-
-## Sources
+### Sources
 
 - [[sources/TAVR-ModAS-NEJM-2026]]
+- [[sources/Transcatheter-Aortic-Valve-JACC-2025]]
 - [[sources/vhd-esc-2025]]
 - [[sources/VHD-AHA-2020]]

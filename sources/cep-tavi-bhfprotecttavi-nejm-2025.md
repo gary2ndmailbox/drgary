@@ -93,7 +93,7 @@ Transcatheter aortic-valve implantation, cerebral embolic protection, Sentinel d
 - Aortogram-access site complications slightly higher with CEP at 6–8 weeks (0.8% vs 0.4%; p<0.05) — primarily minor; clinical significance uncertain
 
 ## Key Concepts Mentioned
-- [[concepts/Cerebral-Embolic-Protection-TAVI]] — primary subject of this trial
+- [[concepts/TAVI]] — primary subject of this trial (CEP merged into TAVI)
 - [[concepts/TAVI]] — the procedure in which CEP was tested
 - [[concepts/Aortic-Stenosis]] — primary indication
 - [[entities/Ischemic-Stroke|Stroke Prevention]] — clinical goal of CEP
@@ -101,7 +101,7 @@ Transcatheter aortic-valve implantation, cerebral embolic protection, Sentinel d
 ## Key Entities Mentioned
 - Boston Scientific — manufacturer of Sentinel CEP device (provided devices; no design/conduct role)
 - British Heart Foundation — primary funder
-- [[concepts/Cerebral-Embolic-Protection-TAVI]] — the Sentinel CEP device tested
+- [[concepts/TAVI]] — the Sentinel CEP device tested
 
 ## Wiki Pages Updated
 - Created: `wiki/sources/cep-tavi-bhfprotecttavi-nejm-2025.md`

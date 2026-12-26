@@ -2,172 +2,84 @@
 dg-publish: true
 title: "Secondary Mitral Regurgitation"
 tags: [valvular-heart-disease, mitral-regurgitation, heart-failure]
-last_updated: 2026-12-20
+last_updated: 2026-12-26
 aliases: ["Secondary MR", "Functional MR", "FMR", "M-TEER"]
-summary: "Secondary mitral regurgitation (SMR) is mitral regurgitation (MR) in which the valve apparatus is structurally near-normal but regurgitation results from left ventricular (LV) or left atrial (LA)..."
+summary: "Secondary mitral regurgitation (SMR) reflects structurally near-normal leaflets displaced by LV (ventricular SMR) or LA (atrial SMR) remodeling, treated with GDMT/CRT first and selective TEER, surgery, or TMVR."
 ---
 
 # Secondary Mitral Regurgitation
 
-## Definition
+## Introduction
 
-Secondary mitral regurgitation (SMR) is mitral regurgitation (MR) in which the valve apparatus is structurally near-normal but regurgitation results from left ventricular (LV) or left atrial (LA) remodelling, dyssynchrony and an imbalance between valve closing and tethering forces. Two phenotypes are formally recognised: **ventricular SMR** and **atrial SMR** ([[sources/vhd-esc-2025]], rating: very high).
+Secondary mitral regurgitation (SMR) occurs when structurally near-normal leaflets fail to coapt because of left ventricular (ventricular SMR) or left atrial (atrial SMR) remodeling. Treatment starts with euvolemic optimization of four-pillar guideline-directed medical therapy (GDMT), cardiac resynchronization, or rhythm control before valve intervention. Persistent severe SMR carries high morbidity and is managed via Heart Team selection for TEER, surgery, or emerging transcatheter replacement.
 
-## Key Concepts
+## Summary of Guidelines and Expert Consensus
 
-### Ventricular Versus Atrial Phenotype
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Medical & CRT Optimization | • Titrate four-pillar GDMT rapidly (~6 weeks) before reassessing severity<br>• Implement CRT first if LVEF ≤35% and wide QRS | • Broad agreement across ESC 2025, ESC HF 2026, and ACC/AHA 2020<br>• CKD alone should not exclude TEER | ESC 2025: I; ESC HF 2026: I; ACC/AHA 2020: I |
+| Ventricular SMR TEER | • Recommend TEER for stable NYHA II–IV severe ventricular SMR meeting Table 7/19 criteria despite GDMT/CRT<br>• Consider TEER (IIb) outside criteria after LVAD/transplant review | • ESC 2025 upgraded TEER to Class I/A; ESC HF 2026 assigns Class I/B1<br>• ACC/AHA 2020 assigned Class IIa B-NR | ESC 2025: I/A; ESC HF 2026: I/B1; ACC/AHA 2020: IIa B-NR |
+| Concomitant CAD & Surgery | • Perform mitral surgery at CABG for severe ventricular SMR<br>• Isolated surgery (IIb) only without advanced HF when TEER unsuitable | • Moderate SMR at CABG is Class IIb/B; PCI plus reassessment is IIb/C<br>• Replacement favored when tenting area >1.35 cm²/m² | ESC 2025: I/B (CABG), IIb/C (isolated); ACC/AHA 2020: I B-NR |
+| Atrial SMR Management | • Treat AF rhythm control and HFpEF first<br>• Surgery plus AF ablation and LAAO preferred over TEER when eligible | • ESC 2025 defines formal atrial SMR criteria (Class IIa surgery, IIb TEER)<br>• ACC/AHA 2020 predates formal atrial SMR separation | ESC 2025: IIa/B (surgery), IIb/B (TEER) |
+| Concomitant AF Surgery | • Surgical AF ablation during first-time nonemergent mitral surgery<br>• Surgical LAA obliteration concurrently | STS 2023 Class I/A vs ESC 2024 AF Class I/B for LAA obliteration | STS 2023: I/A; ESC 2024 AF: I/A (ablation), I/B (LAAO) |
+
+## Detailed Discussion
+
+### Ventricular vs Atrial Phenotyping & Quantification
+
+Assessment must occur euvolemic and normotensive after GDMT optimization, because dynamic loading alters orifice geometry ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high). Severe ventricular SMR uses lower thresholds (**EROA ≥30 mm²** or **RVol ≥45 mL**) than PMR due to elliptical orifices and low flow.
 
 | Feature | Ventricular SMR | Atrial SMR |
-|---|---|---|
-| Mechanism | LV dilatation, leaflet tethering, annular dilatation | Annular dilatation from LA enlargement, normal LV |
-| Ejection fraction | Reduced (<50%) | Preserved (≥50%) |
-| LV size | Dilated | Normal or mildly dilated |
-| Mitral annular anteroposterior diameter | >35 mm | >35 mm |
-| LA volume index | Variable | >34 mL/m² |
-| Primary driver | Dilated or ischaemic cardiomyopathy | Atrial fibrillation, heart failure with preserved ejection fraction |
-| Prognosis | Worse | Less studied |
+| --- | --- | --- |
+| Mechanism | LV dilatation, leaflet tethering, and annular enlargement | LA enlargement and annular dilatation; normal LV |
+| LVEF & LV Size | LVEF <50%; dilated LV | LVEF ≥50%; LVEDD <56 mm (F), <63 mm (M) |
+| Annulus & LA | Annular AP diameter >35 mm; variable LA | Annular AP diameter >35 mm; LAVI >34 mL/m² |
+| Typical Driver | Dilated or ischemic cardiomyopathy | AF or HFpEF |
 
-- **Atrial SMR diagnostic criteria:** ejection fraction ≥50%, no or mild LV dilatation (LV end-diastolic dimension <56 mm in women, <63 mm in men), mitral annular anteroposterior diameter >35 mm and LA volume index >34 mL/m².
-- At advanced stages the phenotypes may overlap, so early characterisation matters. ([[sources/vhd-esc-2025]], rating: very high)
+CMR evaluates myocardial fibrosis; exercise echo unmasks dynamic severity; and TEER benefits persist across CKD stages ([[sources/CVD-CKD-ESC-2026|ESC CVD-CKD 2026]], rating: very high). Four-pillar GDMT improves MR ≥1 grade in ~40% of patients within 1–3 months, and CRT reduces MR in 40–60% of eligible candidates ([[sources/HF-ESC-2026|ESC HF 2026]], rating: very high).
 
-### Severity Quantification
+### Landmark Randomized Trials & Emerging TMVR
 
-- Assessment should be performed in a euvolaemic, normotensive state after optimisation of guideline-directed medical therapy (GDMT). ([[sources/vhd-esc-2025]], rating: very high)
-- **Severe ventricular SMR thresholds:** effective regurgitant orifice area (EROA) ≥30 mm² and/or regurgitant volume ≥45 mL — lower than primary MR thresholds because the orifice is elliptical and flow is low.
-- **Cardiac magnetic resonance (CMR)** confirms severity and quantifies myocardial fibrosis, a predictor of poor prognosis.
-- **Exercise echocardiography** identifies severe dynamic SMR when resting values are inconclusive.
-- **Chronic kidney disease should not by itself exclude intervention:** the benefit of mitral transcatheter edge-to-edge repair (TEER) is preserved across chronic kidney disease stages. ([[sources/CVD-CKD-ESC-2026]], rating: very high)
+| Trial | Design & Cohort | Primary & Hard Outcomes | Safety & Durability |
+| --- | --- | --- | --- |
+| [[sources/mvteer-coapt-nejm-2023\|COAPT (5y)]] | • n=614; LVEF 20–50%; MR 3+/4+ despite GDMT<br>• TEER + GDMT vs GDMT | • HFH 33.1 vs 57.2/100 py (HR 0.53, 0.41–0.68)<br>• 5y death 57.3% vs 67.2% (HR 0.72); death/HFH 73.6% vs 91.5% | • Device events 1.4% (all ≤30d); 44.9% control crossover after 2y<br>• MVA <1.5 cm² in 7.6% (no surgery) |
+| [[sources/mvteer-reshapehf2-nejm-2024\|RESHAPE-HF2]] | • n=505; median EROA 0.23 cm²; MR 3+/4+<br>• TEER + GDMT vs GDMT | • HFH/CV death RR 0.64 (P=0.002); HFH RR 0.59 (NNT 5.1)<br>• KCCQ +10.9 pts; 1y mortality HR 0.90 (NS) | • Device safety 1.6% (4 events); MR ≤2+ 90.4% vs 36.1%<br>• NYHA I/II 74.5% vs 58.5% |
+| [[sources/mvteer-matterhorn-nejm-2024\|MATTERHORN]] | • n=210; LVEF ≥20%; STS 2.0%; TEER- or surgery-eligible<br>• TEER vs surgery | • 1y composite 16.7% vs 22.5% (NI P<0.001)<br>• Similar NYHA, 6MWD, and QoL at 1y | • 30d safety 14.9% vs 54.8% (bleeding 3.1% vs 24.4%; AF 3.1% vs 27.8%)<br>• 1y MR ≥3+ 8.9% vs 1.5% |
+| [[sources/MR-TERR-Lancet-2025\|ENCIRCLE (post-guideline)]] | • n=299 (58% SMR: 54% vSMR, 4% aSMR); unsuitable for surgery/TEER<br>• Single-arm SAPIEN M3 TMVR | • 1y death/HFH 25.2% vs 45% goal (P<0.0001)<br>• 1y death 13.9%; HFH 16.7%; KCCQ +18.4 pts | • 96% MR ≤1+; 0% LVOT obstruction; 6.7% valve thrombosis<br>• 7.1% hemolysis; 18.5% major+ bleeding; 6.4% reintervention |
 
-### Guideline-Directed Medical Therapy and Cardiac Resynchronisation
+COAPT demonstrated prolonged days alive out of hospital (1,123.5 vs 894.8), with divergence tapering after 2–3 years partly due to crossover (crossover HR 0.53) (rating: very high). RESHAPE-HF2 extended benefit below EROA 0.40 cm² (rating: very high). MATTERHORN confirmed superior 30-day safety with equivalent 1-year hard outcomes (rating: very high). [[sources/MR-TERR-Lancet-2025|ENCIRCLE]] (rating: medium, single-arm, industry-funded) showed high procedural success (96%) for percutaneous transseptal TMVR in non-surgical/non-TEER candidates, requiring ≥6 months anticoagulation.
 
-- **Four-pillar GDMT** — renin–angiotensin system inhibition (angiotensin-converting enzyme inhibitor, angiotensin receptor blocker or angiotensin receptor–neprilysin inhibitor), beta-blocker, mineralocorticoid receptor antagonist and sodium-glucose cotransporter-2 inhibitor — at maximum tolerated doses.
-- **Up-titration should be rapid**, within about 6 weeks, with close follow-up.
-- About 40% of patients improve MR by at least one grade after 1–3 months of GDMT. ([[sources/vhd-esc-2025]], rating: very high)
-- **Cardiac resynchronisation therapy (CRT)** is Class I when ejection fraction ≤35% and QRS is wide; it reduces MR in 40–60% of eligible patients and should be implemented before valve intervention.
-- The 2026 ESC heart-failure guideline places foundational medical therapy and CRT before TEER and grades TEER Class I/B1 in this setting. ([[sources/HF-ESC-2026]], rating: very high)
+### ESC 2025 Class I TEER Selection Criteria (Table 7)
 
-### Evidence from Randomised Trials
+| Criterion | Required Threshold |
+| --- | --- |
+| Symptoms & LVEF | NYHA II–IV; LVEF 20–50%; LVESD ≤70 mm |
+| HF Burden | ≥1 HFH in prior year, BNP ≥300 pg/mL, or NT-proBNP ≥1,000 pg/mL |
+| Right Heart & Exclusions | • sPAP ≤70 mmHg; no severe RV dysfunction or Stage D HF<br>• No CAD needing revascularization, severe AV/TV disease, or HCM/RCM/amyloid |
 
-| Trial | Population | Comparison | Primary result | Periprocedural safety |
-|---|---|---|---|---|
-| COAPT (5-year) | n=614; ejection fraction 20–50%; MR 3+/4+ despite GDMT | TEER plus GDMT versus GDMT | Heart-failure hospitalisation 33.1 versus 57.2 per 100 patient-years (HR 0.53); mortality HR 0.72 | Device-specific events 1.4% |
-| RESHAPE-HF2 | n=505; ejection fraction 20–50%; MR 3+/4+; median EROA 0.23 cm² | TEER plus GDMT versus GDMT | All three co-primary endpoints met; heart-failure hospitalisation RR 0.59 | Device safety events 1.6% |
-| MATTERHORN | n=210; ejection fraction ≥20%; suitable for both TEER and surgery | TEER versus surgery | 1-year composite 16.7% versus 22.5% (non-inferiority P<0.001) | 30-day composite 14.9% versus 54.8% |
+### Coronary Disease, Atrial SMR & Follow-Up
 
-(Tables: [[sources/mvteer-coapt-nejm-2023]], rating: very high) ([[sources/mvteer-reshapehf2-nejm-2024]], rating: very high) ([[sources/mvteer-matterhorn-nejm-2024]], rating: very high)
+For severe ventricular SMR needing CABG, concomitant mitral surgery is Class I/B (MR improves in ~1/3 after PCI alone) ([[sources/vhd-esc-2025|ESC VHD 2025]], rating: very high). Isolated undersized annuloplasty has high recurrence; replace when tenting area >1.35 cm²/m². In atrial SMR, [[sources/Surgical-Ablation-Atrial-NEJM-2015|CTSN Mitral]] (n=260; rating: very high) supports concomitant AF ablation during mitral surgery (12-month AF freedom 63.2% vs 29.4%, P<0.001; PPM IRR 2.64); see [[concepts/Surgical-and-Hybrid-AF-Ablation]]. Post-intervention follow-up is every 3–6 months for ventricular SMR (73.6% 5-year COAPT event burden persists), yearly for atrial SMR, and ≥twice yearly for asymptomatic moderate/dynamic SMR.
 
-### COAPT Five-Year Outcomes
+## Other Subtopics & Evidences
 
-- **Design:** n=614 (302 device, 312 control); 78 sites in the United States and Canada; ejection fraction 20–50%; MR 3+/4+ despite maximal GDMT; open-label randomised trial. ([[sources/mvteer-coapt-nejm-2023]], rating: very high)
-- **Primary endpoint:** annualised heart-failure hospitalisation 33.1% versus 57.2% per year; HR 0.53 (95% CI 0.41–0.68).
-- **All-cause mortality at 5 years:** 57.3% versus 67.2%; HR 0.72 (95% CI 0.58–0.89).
-- **Death or heart-failure hospitalisation at 5 years:** 73.6% versus 91.5%; HR 0.53 (95% CI 0.44–0.64).
-- **Days alive out of hospital:** 1,123.5 versus 894.8.
-- **Safety:** device-specific events 1.4%, all within 30 days; no late device complications. Severe mitral stenosis after TEER occurred in 7.6% by core-laboratory mitral valve orifice area <1.5 cm², and no patient required surgery for it.
-- **Landmark behaviour:** the hospitalisation benefit diverged until year 3 and the mortality benefit until year 2, after which the curves converged — largely because 44.9% of eligible control patients crossed over to TEER after 2 years. Control patients who crossed over subsequently had a death or hospitalisation HR of 0.53, matching the original device arm.
-- **Absolute burden persists:** 73.6% of device-arm patients died or were hospitalised by 5 years, because TEER reduces volume and pressure overload without treating the underlying cardiomyopathy.
+- **COAPT vs MITRA-FR:** MITRA-FR enrolled larger ventricles, smaller EROA, and less stringent GDMT, yielding null results; the disproportionate-MR hypothesis explains divergence retrospectively but remains unrandomized ([[sources/mvteer-coapt-nejm-2023|COAPT]], rating: very high; [[sources/VHD-AHA-2020|ACC/AHA VHD 2020]], rating: very high).
+- **TMVR anticoagulation signal:** In [[sources/MR-TERR-Lancet-2025|ENCIRCLE]], thrombosis occurred similarly on DOAC (7%, 15/223) vs VKA (6%, 3/54), with higher thrombosis and stroke during anticoagulation gaps or INR <2.5.
 
-### RESHAPE-HF2 Moderate-to-Severe MR
+## Knowledge Gaps
 
-- **Design:** n=505 (250 device, 255 control); 30 sites in 9 countries; ejection fraction 20–50%; MR 3+/4+; median EROA 0.23 cm² (versus 0.40 cm² in COAPT); median regurgitant volume 36 mL; heart-failure hospitalisation within 90 days or elevated natriuretic peptides. ([[sources/mvteer-reshapehf2-nejm-2024]], rating: very high)
-- **Three co-primary endpoints, all met:**
-  - Heart-failure hospitalisation or cardiovascular death: 37.0 versus 58.9 per 100 patient-years; RR 0.64 (95% CI 0.48–0.85; P=0.002).
-  - Heart-failure hospitalisation alone: 26.9 versus 46.6 per 100 patient-years; RR 0.59 (95% CI 0.42–0.82; P=0.002).
-  - Kansas City Cardiomyopathy Questionnaire overall summary at 12 months: +21.6 versus +8.0 points; mean difference +10.9 points (95% CI 6.8–15.0; P<0.001).
-- **Number needed to treat:** 5.1 to prevent one heart-failure hospitalisation per 100 patient-years.
-- **All-cause mortality:** HR 0.90 (95% CI 0.71–1.13), not significant; consistent with less advanced heart failure than COAPT, whose control 2-year mortality was 46.1% versus 29.6% here.
-- **Functional outcomes:** New York Heart Association (NYHA) class I or II at 12 months 74.5% versus 58.5% (P<0.001); MR ≤2+ 90.4% versus 36.1% (P<0.001).
-- **Device safety:** 1.6% (4 patients) — two haematomas, one pericardial effusion and one right atrial perforation requiring thoracotomy.
-- **Significance:** the first randomised trial to show TEER benefit below an EROA of 0.40 cm², extending evidence to about 44% of real-world candidates previously unrepresented in trials.
+- **Mortality & modern GDMT:** Only 3 COAPT patients received an SGLT2i; RESHAPE-HF2 enrolled less advanced HF (2-year control mortality 29.6% vs 46.1%) and did not reduce mortality (HR 0.90), leaving survival benefit uncertain on modern four-pillar therapy.
+- **Durability & open-label limits:** MATTERHORN's 8.9% vs 1.5% MR ≥3+ gap warrants longer follow-up (mean LVEF 43% vs 31% in COAPT/RESHAPE-HF2); RESHAPE-HF2's QoL endpoint was open-label.
+- **First-generation vs modern devices & atrial SMR:** COAPT used first-generation MitraClip (82.3% MR ≤1+ at discharge), and atrial SMR has zero randomized comparison of surgery, TEER, and medical therapy.
 
-### MATTERHORN TEER Versus Surgery
+## Related Topics & Sources
 
-- **Design:** n=210 (104 TEER, 104 surgery); Germany; investigator-initiated; non-inferiority margin 17.5 percentage points; ejection fraction ≥20%; median EROA 0.22 cm²; mean ejection fraction 43.0%; STS predicted risk of mortality 2.0% — patients suitable for both TEER and surgery by Heart Team assessment. ([[sources/mvteer-matterhorn-nejm-2024]], rating: very high)
-- **Primary efficacy at 1 year:** 16.7% TEER versus 22.5% surgery; difference −6 percentage points (95% CI −17 to 6); non-inferiority P<0.001; relative risk 0.74 (0.41–1.34); not superior (log-rank P=0.30).
-- **Primary safety at 30 days:** 14.9% TEER versus 54.8% surgery; difference −40 percentage points (95% CI −51 to −27); P<0.001. Major bleeding 3.1% versus 24.4%, new-onset atrial fibrillation 3.1% versus 27.8%, stroke or transient ischaemic attack 0% versus 4.4%, and death 2.0% versus 4.3%.
-- **Durability signal:** recurrent MR ≥3+ at 1 year 8.9% TEER versus 1.5% surgery — within the non-inferiority margin but directionally worse. MR ≤2+ at 1 year 96.1% versus 98.6%.
-- **Functional outcomes:** NYHA class, 6-minute walk distance and quality of life improved similarly in both groups at 1 year.
-- **Implication:** in patients eligible for either strategy, TEER and surgery are equivalent for 1-year hard outcomes, while TEER has a markedly better periprocedural safety profile. Durability over longer follow-up remains the open question.
+### Related Topics
 
-### Indications for Ventricular Secondary MR
+- Parent & Siblings: [[concepts/Mitral-Regurgitation]], [[concepts/Primary-Mitral-Regurgitation]]
+- Related: [[concepts/Valvular-Heart-Disease]], [[entities/HFrEF]], [[entities/Heart-Failure]], [[concepts/Tricuspid-Regurgitation]], [[entities/Atrial-Fibrillation]], [[concepts/Surgical-and-Hybrid-AF-Ablation]], [[entities/LAAO]], [[concepts/Atrial-Cardiomyopathy|atrial failure]]
 
-| Class | Indication |
-|---|---|
-| I A (upgraded 2025) | TEER to reduce heart-failure hospitalisation and improve quality of life in haemodynamically stable symptomatic patients (NYHA class II–IV) with ejection fraction <50% and persistent severe SMR despite GDMT and CRT, meeting all specific criteria below |
-| IIb B | TEER for symptom relief in patients not meeting the specific criteria, after evaluating eligibility for left ventricular assist device or transplantation |
-| IIb C | Mitral valve surgery in severe ventricular SMR without advanced heart failure when TEER is unsuitable |
-
-(Table: [[sources/vhd-esc-2025]], rating: very high)
-
-**Specific criteria for Class I TEER (ESC 2025 Table 7):**
-
-| Domain | Requirement |
-|---|---|
-| Symptoms | NYHA class II–IV |
-| Ejection fraction | 20–50% |
-| LV end-systolic dimension | ≤70 mm |
-| Heart-failure burden | At least one hospitalisation in the prior year, or B-type natriuretic peptide (BNP) ≥300 pg/mL, or N-terminal pro-BNP ≥1000 pg/mL |
-| Pulmonary artery pressure | Systolic ≤70 mmHg |
-| Right ventricular function | No severe dysfunction |
-| Heart-failure stage | No Stage D or advanced heart failure |
-| Coronary disease | No coronary disease requiring revascularisation |
-| Other valve disease | No severe aortic or tricuspid disease |
-| Cardiomyopathy | No hypertrophic, restrictive or amyloid cardiomyopathy |
-
-(Table: [[sources/vhd-esc-2025]], rating: very high)
-
-- **ACC/AHA 2020** rated TEER for secondary MR **Class IIa B-NR** when COAPT criteria are met, and it did not distinguish atrial from ventricular SMR. ([[sources/VHD-AHA-2020]], rating: very high)
-- **The 2026 ESC heart-failure guideline** grades TEER **Class I/B1** with the same Table 19 selection criteria, confirming the upgrade rather than reversing it. ([[sources/HF-ESC-2026]], rating: very high)
-
-### Ventricular Secondary MR with Coronary Disease
-
-- **Severe ventricular SMR with coronary artery disease:** mitral valve surgery is Class I B at the time of coronary artery bypass grafting. ([[sources/vhd-esc-2025]], rating: very high)
-- **Isolated undersized annuloplasty** has high recurrent MR rates; replacement is required when tenting area exceeds 1.35 cm²/m² body surface area.
-- **Moderate SMR at the time of bypass:** mitral valve surgery is Class IIb B.
-- **Percutaneous coronary intervention followed by re-evaluation of MR** is Class IIb C; MR improves in about one-third of patients after revascularisation.
-- **ACC/AHA 2020** likewise recommends mitral valve surgery at the time of bypass for severe secondary MR with coronary disease (Class I B-NR). ([[sources/VHD-AHA-2020]], rating: very high)
-
-### Atrial Secondary MR
-
-- Treat the underlying cause: atrial fibrillation with rhythm control, and heart failure with preserved ejection fraction with sodium-glucose cotransporter-2 inhibitors and diuretics. Rhythm control may reduce atrial SMR severity and reverse LA dilatation. ([[sources/vhd-esc-2025]], rating: very high)
-- **Class IIa B (new 2025):** mitral valve surgery plus surgical atrial fibrillation ablation plus left atrial appendage occlusion in symptomatic patients on optimal medical therapy.
-- **Class IIb B (new 2025):** TEER if ineligible for surgery after optimising medical therapy including rhythm control; the risk of increasing the transmitral gradient with planar coaptation must be assessed.
-- **Concomitant atrial fibrillation surgery:** surgical ablation is Class I/A during first-time nonemergent mitral valve surgery to restore sinus rhythm and improve long-term outcomes, and surgical left atrial appendage obliteration is Class I/A in [[sources/Society-Thoracic-Surgeons-AnnThorac-2024|STS 2023]] (Class I/B in [[sources/AF-ESC-2024|ESC 2024 AF]]). In the randomized [[sources/Surgical-Ablation-Atrial-NEJM-2015|CTSN Mitral]] trial (n=260; persistent or long-standing persistent AF; universal LAA closure), concomitant surgical ablation increased 6- and 12-month freedom from AF (63.2% vs 29.4%, P<0.001; PVI 61.0% vs biatrial Maze 66.0%, P=0.60, underpowered to compare lesion sets) without excess 1-year mortality, at the cost of higher permanent pacemaker implantation (21.5 vs 8.1 per 100 patient-years; IRR 2.64, 95% CI 1.20–6.41; P=0.01). See [[concepts/Surgical-and-Hybrid-AF-Ablation]]. ([[sources/AF-ESC-2024]], rating: very high) ([[sources/Society-Thoracic-Surgeons-AnnThorac-2024]], rating: very high) ([[sources/Surgical-Ablation-Atrial-NEJM-2015]], rating: very high)
-
-### Follow-up After Intervention
-
-- **Ventricular SMR:** clinical review, laboratory tests and echocardiography every 3–6 months, because the event rate remains high even after successful TEER — 73.6% cumulative 5-year death or heart-failure hospitalisation in the COAPT device arm.
-- **Atrial SMR:** yearly clinical and echocardiographic follow-up.
-- **Asymptomatic moderate or dynamic SMR:** at least twice-yearly review. ([[sources/vhd-esc-2025]], rating: very high)
-
-## Contradictions / Open Questions
-
-- **MATTERHORN leaves a durability gap.** TEER had 8.9% versus 1.5% recurrent MR ≥3+ at 1 year — within the 17.5-point non-inferiority margin but directionally worse. Over longer follow-up the gap may widen and compound into clinical events, so surgery may prove superior for patients with long life expectancy. ([[sources/mvteer-matterhorn-nejm-2024]], rating: very high)
-- **MATTERHORN does not represent the typical TEER population.** Mean ejection fraction was 43%, versus 31% in COAPT and RESHAPE-HF2. The trial therefore describes patients eligible for either strategy, not the usual heart-failure-with-reduced-ejection-fraction candidate, and its results should not be extrapolated to the most common indication. ([[sources/mvteer-matterhorn-nejm-2024]], rating: very high) ([[sources/mvteer-coapt-nejm-2023]], rating: very high)
-- **COAPT and RESHAPE-HF2 disagree on mortality.** COAPT showed a mortality benefit at 5 years (HR 0.72) but RESHAPE-HF2 did not (HR 0.90, not significant). Patients in RESHAPE-HF2 were less sick, with control 2-year mortality 29.6% versus 46.1%. Whether TEER confers mortality benefit only in advanced SMR, or RESHAPE-HF2 was underpowered, remains open. ([[sources/mvteer-reshapehf2-nejm-2024]], rating: very high) ([[sources/mvteer-coapt-nejm-2023]], rating: very high)
-- **The quality-of-life endpoint is open-label.** RESHAPE-HF2's 10.9-point Kansas City Cardiomyopathy Questionnaire difference could partly reflect expectation bias in an unblinded trial; the concordant reduction in heart-failure hospitalisation supports genuine benefit, but the subjective endpoint cannot be isolated from bias. ([[sources/mvteer-reshapehf2-nejm-2024]], rating: very high)
-- **Benefit diminishes after 2–3 years.** COAPT's landmark analysis shows hospitalisation benefit concentrated in years 1–3 and mortality benefit in years 1–2, after which event rates converge. Protocol-permitted crossover explains part of this, but whether LV disease progression eventually equalises outcomes despite successful MR correction is unresolved. ([[sources/mvteer-coapt-nejm-2023]], rating: very high)
-- **COAPT predates four-pillar therapy.** Only three COAPT patients received a sodium-glucose cotransporter-2 inhibitor, all in the final year. Modern GDMT may shrink the pool of patients with refractory SMR, but whether it eliminates the benefit of MR correction is unknown. ([[sources/mvteer-coapt-nejm-2023]], rating: very high)
-- **COAPT used a first-generation device.** MR ≤1+ was achieved in 82.3% at discharge with first-generation MitraClip; third-generation devices improve leaflet approximation, so modern TEER outcomes may exceed the trial's results. ([[sources/mvteer-coapt-nejm-2023]], rating: very high)
-- **COAPT and MITRA-FR diverge.** MITRA-FR enrolled more severely dilated LV with lower EROA and applied less rigorous GDMT, producing no benefit. The concept of disproportionate SMR — regurgitation out of proportion to LV dilatation — explains the divergence but is not fully validated. ([[sources/VHD-AHA-2020]], rating: very high) ([[sources/mvteer-coapt-nejm-2023]], rating: very high)
-- **Guideline grades have escalated across documents.** ACC/AHA 2020 rated TEER Class IIa; ESC 2025 upgraded it to Class I A; ESC 2026 gives Class I/B1 with the same selection criteria. The direction is consistent, but the grading systems and populations differ, and clinicians must reconcile them. ([[sources/VHD-AHA-2020]], rating: very high) ([[sources/HF-ESC-2026]], rating: very high)
-- **Atrial SMR has no randomised evidence.** No trial has compared surgery, TEER and medical therapy in the atrial phenotype; all recommendations rest on observational data, and the risk of increasing the transmitral gradient with planar coaptation is poorly quantified. ([[sources/vhd-esc-2025]], rating: very high)
-
-## Connections
-
-- Part of [[concepts/Mitral-Regurgitation]] — the parent overview
-- Related to [[concepts/Primary-Mitral-Regurgitation]] — the intrinsic-apparatus counterpart
-- Related to [[concepts/Valvular-Heart-Disease]] — the acquired valve disease framework
-- Related to [[entities/HFrEF]] — medical therapy before valve intervention
-- Related to [[concepts/Tricuspid-Regurgitation]] — concomitant right-sided disease is common and worsens prognosis
-- Related to [[concepts/Valvular-Heart-Disease]] — Heart Team assessment before TEER or surgery
-- Related to [[entities/Heart-Failure]] — the syndrome that ventricular SMR complicates
-- Related to [[entities/Atrial-Fibrillation]] — the driver of atrial SMR and a target for concomitant ablation
-- Related to [[concepts/Surgical-and-Hybrid-AF-Ablation]] — concomitant Class I/A ablation, Cox-Maze IV, and LAA obliteration during mitral surgery
-- Related to [[entities/LAAO]] — appendage occlusion during mitral surgery
-- Related to [[concepts/Atrial-Cardiomyopathy|atrial failure]] — the atrial cardiomyopathy substrate behind atrial SMR
-
-## Sources
+### Sources
 
 - [[sources/vhd-esc-2025]]
 - [[sources/VHD-AHA-2020]]
@@ -179,3 +91,4 @@ Secondary mitral regurgitation (SMR) is mitral regurgitation (MR) in which the v
 - [[sources/mvteer-coapt-nejm-2023]]
 - [[sources/mvteer-reshapehf2-nejm-2024]]
 - [[sources/mvteer-matterhorn-nejm-2024]]
+- [[sources/MR-TERR-Lancet-2025]]

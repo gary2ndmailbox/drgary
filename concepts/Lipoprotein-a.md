@@ -80,7 +80,7 @@ Major stances synthesize [[sources/lipid-aha-2026|ACC/AHA 2026]], [[sources/lipi
 
 - **Independent causal initiation:** Mendelian randomization links Lp(a) to CAVD onset (not established progression), driven by covalently bound **OxPL** activating osteogenic programs in valve interstitial cells (VICs) and **autotaxin (ATX)** converting lysophosphatidylcholine to calcific signals ([[sources/vhd-mechanism-aha-2024|AHA 2024 VHD Mechanisms]]).
 - **Key human evidence:** In GWAS (>2.5M SNPs), *LPA* SNP **rs10455872** was the sole monogenic risk factor for aortic valve calcification across ancestries. Autotaxin plus Lp(a) >50 mg/dL gave OR 3.46 for CAVS (with OxPL-apoB, OR 5.48). In **ASTRONOMER** (mild-moderate AS), Lp(a) >58.5 mg/dL plus OxPL-apoB >5.5 nM accelerated jet velocity (0.26 vs 0.17 m/s/y; AVR 20.4%; ~2x faster under age 57) while rosuvastatin raised Lp(a) +20% and OxPL-apoB +46% without slowing progression ([[sources/lpa-jacc-2017|Tsimikas 2017]]).
-- **Active valve trial:** **Pelacarsen** is in a phase 2/3 AS progression RCT (NCT05646381, n=502; calcium score and peak AV velocity) ([[sources/vhd-mechanism-aha-2024|AHA 2024 VHD Mechanisms]]). See [[concepts/CAVD-Mechanisms]].
+- **Active valve trial:** **Pelacarsen** is in a phase 2/3 AS progression RCT (NCT05646381, n=502; calcium score and peak AV velocity) ([[sources/vhd-mechanism-aha-2024|AHA 2024 VHD Mechanisms]]). See [[concepts/Aortic-Stenosis]].
 
 ## Knowledge Gaps
 
@@ -95,7 +95,7 @@ Major stances synthesize [[sources/lipid-aha-2026|ACC/AHA 2026]], [[sources/lipi
 - [[concepts/Dyslipidemia]] - Overall lipid management framework and screening
 - [[concepts/ASCVD-Risk-Assessment]] - Risk-enhancer integration (125 nmol/L / 50 mg/dL)
 - [[concepts/Familial-Hypercholesterolemia]] - Co-prevalence via ascertainment bias and multiplicative risk
-- [[concepts/CAVD-Mechanisms]] - OxPL, autotaxin, and valve interstitial cell calcification
+- [[concepts/Aortic-Stenosis]] - OxPL, autotaxin, and valve interstitial cell calcification (CAVD mechanisms)
 
 ### Key Sources
 - [[sources/lipid-aha-2026|2026 ACC/AHA Dyslipidemia Guideline]]
