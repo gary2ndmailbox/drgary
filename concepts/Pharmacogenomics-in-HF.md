@@ -2,67 +2,59 @@
 dg-publish: true
 title: "Pharmacogenomics in Heart Failure"
 tags: [pharmacogenomics, heart-failure, precision-medicine, beta-blockers, CYP450]
-last_updated: 2026-04-29
+last_updated: 2026-12-26
+aliases: ["HF Pharmacogenomics"]
+summary: "Inherited pharmacokinetic (CYP2D6, CYP3A5) and pharmacodynamic (ADRB1, GRK5, GNB3) variants modulating beta-blocker, H-ISDN, and tacrolimus efficacy and toxicity in heart failure and heart transplant."
 ---
 
 # Pharmacogenomics in Heart Failure
 
-## Definition
-Pharmacogenomics in HF evaluates how inherited genetic variation influences drug response — encompassing both pharmacokinetics (drug absorption, transport, metabolism, excretion) and pharmacodynamics (drug-target interactions). The goal is to identify patient subgroups who derive greater benefit, no benefit, or potential harm from standard HF therapies, enabling genotype-guided drug selection and dosing.
+## Introduction
 
-## Key Concepts
+Pharmacogenomics in heart failure (HF) evaluates how inherited pharmacokinetic and pharmacodynamic variants alter drug efficacy, dosing, and toxicity across guideline-directed therapies and post-transplant immunosuppression ([[sources/HF-Precision-Medicine-AHA-2019|AHA 2019 HF Precision Medicine]], rating: high). While preemptive panels and CPIC guidance exist for *CYP3A5*-tacrolimus and *CYP2D6*-metoprolol, most HF pharmacodynamic associations remain investigational rather than standard clinical practice ([[sources/consumer-genetictest-aha-2025|AHA 2025 DTC-GT]], rating: high).
 
-### Beta-Blocker Pharmacogenomics
+## Summary of Guidelines and Expert Consensus
 
-#### ADRB1 (β1-Adrenergic Receptor) — Arg389Gly Variant
-- **Mechanism:** Arg389Gly substitution in the intracytoplasmic carboxy terminus of the β1-adrenergic receptor alters stimulatory G-protein coupling activity. Arg389 receptor has greater G-protein coupling than Gly389.
-- **BEST Trial finding:** Patients with HFrEF homozygous for ADRB1 Arg389 had a **38% reduction in mortality** with bucindolol therapy vs. no significant benefit in Gly389 carriers. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
-- **Limitation:** This association has not been replicated in studies with other beta-blockers. Clinical implementation requires replication and an appropriately powered prospective trial. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| *CYP3A5* and tacrolimus (post-transplant) | CPIC recommends **1.5–2× higher initial tacrolimus doses** in *CYP3A5* extensive or intermediate metabolizers to reach therapeutic troughs faster and reduce rejection | Supported by RCT showing faster day-3 target attainment; meta-analysis OR 1.32 (P=0.04) for rejection with standard dosing | CPIC guideline recommendation (no ACC/AHA COR/LOE) |
+| *CYP2D6* and metoprolol | Royal Dutch Pharmacists Association advises switching poor/intermediate metabolizers to bisoprolol or reducing metoprolol 50–75% (ultrarapid: switch or up to 250%) | US FDA labeling only warns of interactions without genotype-based dose adjustments; no dedicated HK IMACE PGx guideline | DPWG guideline (no ACC/AHA COR/LOE) |
+| *ADRB1*, *GRK5*, *GNB3* in HF | Not currently recommended for routine clinical prescribing; prospective replication required | *ADRB1* Arg389 benefit seen only with bucindolol (BEST), not carvedilol/metoprolol/bisoprolol | AHA 2019: Scientific statement (no formal COR/LOE) |
 
-#### GRK5 (G-Protein Receptor Kinase 5) — Leu41 Variant
-- **Mechanism:** GRK5 desensitises cardiac β-adrenergic receptors; the Leu41 variant causes greater receptor desensitisation in vitro than the wild-type Gln41 — effectively providing an intrinsic "pharmacological beta-blockade."
-- **Clinical implication:** In a 2,460-patient HF cohort, GRK5 Leu41 allele carriers showed no mortality benefit from beta-blocker therapy, consistent with pre-existing receptor desensitisation. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
-- **Racial pharmacogenomics:** GRK5 Leu41 allele frequency is **10-fold higher** in Black patients (0.23) vs. white patients (0.02) — a major source of observed racial differences in beta-blocker efficacy that is genetically rather than racially determined. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
+Sources: [[sources/HF-Precision-Medicine-AHA-2019|AHA 2019 HF Precision Medicine]] (high), [[sources/consumer-genetictest-aha-2025|AHA 2025 DTC-GT]] (high).
 
-#### GNB3 (G-Protein β-3 Subunit) — Thr825/Cys825 Variant
-- **A-HeFT Trial (African American Heart Failure):** GNB3 Thr825 homozygotes had significantly greater event-free survival with fixed-dose hydralazine/isosorbide dinitrate (H-ISDN) therapy vs. GNB3 Cys825 variant carriers. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
-- H-ISDN is guideline-recommended (AHA COR 1A) for self-identified Black patients with HFrEF; GNB3 genotyping may further refine which patients derive the greatest benefit. Prospective replication study ongoing (GRAFFITI trial). ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
+## Detailed Discussion
 
----
+### Pharmacodynamic and Pharmacokinetic Variants
 
-### CYP450 Enzyme Pharmacogenomics
+| Gene / Variant | Class / Drug(s) | Key Cohort / Trial Evidence | Clinical / Dosing Note |
+| --- | --- | --- | --- |
+| *ADRB1* Arg389Gly | Pharmacodynamic / bucindolol | BEST trial: Arg389 homozygotes showed **38% mortality reduction** vs no benefit in Gly389 carriers | Not replicated with carvedilol, metoprolol, or bisoprolol |
+| *GRK5* Leu41 (vs Gln41) | Pharmacodynamic / beta-blockers | 2,460-patient HF cohort: Leu41 carriers showed no beta-blocker mortality benefit ("intrinsic beta-blockade") | Allele frequency **10× higher in Black (0.23) vs White (0.02)** patients |
+| *GNB3* Thr825/Cys825 | Pharmacodynamic / H-ISDN | A-HeFT: Thr825 homozygotes had superior event-free survival with H-ISDN | Prospective replication underway (GRAFFITI trial) |
+| *CYP2D6* (PM/IM/EM/UM) | Pharmacokinetic / metoprolol, carvedilol | Rotterdam Study: PMs had HR −8.5 bpm, BP −5 mmHg, and **4× higher bradycardia risk** | DPWG: switch to bisoprolol or adjust dose (50–75% reduction / up to 250% UM) |
+| *CYP3A5* (EM/IM) | Pharmacokinetic / tacrolimus | Meta-analysis: lower troughs and rejection OR 1.32 (P=0.04) with standard dosing | CPIC: 1.5–2× starting dose (RCT-supported faster target attainment) |
 
-#### CYP2D6 — Metoprolol and Carvedilol Metabolism
-- CYP2D6 metaboliser phenotypes: **Poor (PM)**, **Intermediate (IM)**, **Extensive (EM)**, **Ultrarapid (UM)** — determined by loss-of-function or gain-of-function alleles or gene duplication.
-- **Rotterdam Study:** Metoprolol-treated PMs had heart rates 8.5 bpm lower and BP 5 mmHg lower vs. EMs at equivalent doses; **4-fold increased bradycardia risk** in PMs. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
-- **Royal Dutch Pharmacists Association recommendations:**
-  - PMs and IMs: switch to bisoprolol (non-CYP2D6 substrate) OR reduce metoprolol dose by 50–75%
-  - Ultrarapid metabolisers: switch to alternative OR increase metoprolol dose up to 250% of typical
-- Note: US FDA drug labelling for metoprolol only cautions about interactions, does not reflect dose adjustment recommendations. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
+Source: [[sources/HF-Precision-Medicine-AHA-2019|AHA 2019 HF Precision Medicine]].
 
-#### CYP3A5 — Tacrolimus Post-Heart Transplant
-- Tacrolimus (most common post-heart transplant immunosuppressant) is primarily metabolised by CYP3A5; EMs/IMs achieve lower dose-adjusted troughs and have significantly increased rejection risk with standard dosing (OR 1.32; P=0.04 meta-analysis). ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
-- **Clinical Pharmacogenetics Implementation Consortium (CPIC) recommendation:** EMs or IMs of CYP3A5 should receive **1.5–2× higher initial tacrolimus dose** to achieve therapeutic concentrations rapidly. Supported by an RCT demonstrating significantly more patients achieving target range at day 3 with genotype-based dosing. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
+### Implementation Strategy
 
----
+- **Preemptive EHR-integrated genotyping:** Academic centers embed CLIA-validated multi-pharmacogene panels inside electronic health records to trigger point-of-order decision support, eliminating reactive testing delays ([[sources/HF-Precision-Medicine-AHA-2019|AHA 2019]]).
 
-### Clinical Implementation Strategy
-- **Preemptive genotyping:** Genetic testing performed before drug prescription; results embedded in EHR and triggered at the point of drug ordering with decision support for dose adjustment or drug selection — avoids time-lag limitation of reactive testing. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
-- Large academic medical centres are implementing CLIA-approved pharmacogenomic panels (multi-pharmacogene panels) into clinical workflows. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
+## Other Subtopics & Evidences
 
----
+- **DTC-GT overlap:** Although 99% of individuals carry ≥1 actionable PGx variant, AHA 2025 cautions against unregulated third-party raw-data apps (note FDA waived confirmation solely for 23andMe *CYP2C19* clopidogrel/citalopram) ([[sources/consumer-genetictest-aha-2025|AHA 2025]]).
 
-## Contradictions / Open Questions
-- **ADRB1 Arg389Gly not replicated beyond bucindolol:** The only significant pharmacogenomic-mortality association for beta-blockers is specific to bucindolol in the BEST trial; has not been replicated with carvedilol, metoprolol, or bisoprolol — limiting clinical generalisation. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
-- **GRK5 Leu41 and clinical practice:** If Black patients with HFrEF have intrinsic GRK5-mediated receptor desensitisation equivalent to beta-blockade, does standard beta-blocker therapy produce the same mortality benefit? This has not been resolved in a prospective genotype-stratified trial. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
-- **General pharmacogenomics barriers:** Lack of robust statistical associations, absent replication cohorts, small sample sizes, rare adverse drug events difficult to power for, and population stratification challenges. Most pharmacogenomic discoveries in HF remain research findings, not clinical practice standards. ([[sources/HF-Precision-Medicine-AHA-2019]], rating: high)
+## Knowledge Gaps
 
-## Connections
-- Related to [[entities/Heart-Failure]]
-- Related to [[entities/Heart-Failure|Gut Microbiome in HF]]
-- Related to [[sources/HF-Precision-Medicine-AHA-2019]]
-- Related to [[sources/consumer-genetictest-aha-2025]]
+- **Lack of class-wide beta-blocker replication:** *ADRB1* Arg389 associations remain restricted to bucindolol, and no genotype-stratified RCT clarifies whether standard beta-blockade retains mortality benefit in *GRK5* Leu41 carriers.
+- **Small sample sizes and rare ADEs:** Most HF PGx findings lack replication cohorts, power for rare adverse events, and ancestry-stratified calibration.
 
-## Sources
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Cardiogenetics]] · [[entities/Heart-Failure]] · [[concepts/Beta-Blockers]] · [[concepts/DTC-Genetic-Testing]] · [[concepts/Genetic-Testing-in-AF]]
+
+### Sources
 - [[sources/HF-Precision-Medicine-AHA-2019]]
 - [[sources/consumer-genetictest-aha-2025]]

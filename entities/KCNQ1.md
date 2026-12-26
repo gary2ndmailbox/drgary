@@ -2,56 +2,81 @@
 dg-publish: true
 title: "KCNQ1"
 tags: [genetics, ion-channels, channelopathies, potassium-channel]
-last_updated: 2026-05-17
-aliases: ["LQT1 Gene", "IKs Channel"]
-summary: "KCNQ1 is the gene encoding the Kv7.1 α-subunit of the slow delayed rectifier potassium channel (IKs)."
+last_updated: 2026-12-26
+aliases: ["LQT1 Gene", "IKs Channel", "Kv7.1"]
+summary: "Encodes the Kv7.1 alpha-subunit of the slow delayed rectifier potassium channel (IKs); loss-of-function causes LQT1 and recessive Jervell and Lange-Nielsen syndrome, whereas gain-of-function causes SQTS2 and familial AF."
 ---
 
 # KCNQ1
 
-## Details
-KCNQ1 is the gene encoding the Kv7.1 α-subunit of the slow delayed rectifier potassium channel (IKs). Located on chromosome 11p15.5, it is one of the three primary channelopathy genes and produces distinct syndromes depending on the type and zygosity of mutation.
+## Introduction
 
-## Key Facts
-- **LQT1 (loss-of-function, autosomal dominant):** Reduced IKs during phase 3 slows repolarization → prolonged QT interval. Accounts for 30–35% of LQTS per some sources; Krahn 2022 reports 40–45% of genotype-positive cases — the most common subtype. ([[sources/channelopathies-jaha-2025]], [[sources/lqts-jaccep-2022]])
-- **LQT1 annual event rates (up to age 40):** SAE 0.2–0.5%/year; CE 0.8–1.1%/year. Age-specific peak mortality: ages 1–19. ([[sources/lqts-jaccep-2022]], rating: high)
-- **Variant-specific LQT1 risk:** A341V variant → 80% CE risk by age 40 vs 30% for non-A341V LQT1 (n=438, Crotti cohort). Y111C founder variant (Swedish) → extremely low risk (0.05%/year SAE over 25 years, n=80, Winbo cohort). ([[sources/lqts-jaccep-2022]])
-- **Variant location hierarchy:** Transmembrane pore variants > other transmembrane domain variants > N/C terminus variants (greatest → lowest relative risk). Dominant-negative effect > haploinsufficiency. ([[sources/lqts-jaccep-2022]])
-- **Jervell and Lange-Nielsen syndrome (loss-of-function, autosomal recessive):** Homozygous or compound heterozygous KCNQ1 mutations → marked QTc prolongation + congenital sensorineural hearing loss. ([[sources/channelopathies-jaha-2025]])
-- **SQTS2 (gain-of-function):** Accelerated repolarization → shortened QT interval. ([[sources/channelopathies-jaha-2025]])
-- LQT1 patients have a characteristic trigger: arrhythmic events tend to occur during exercise or sudden auditory stimuli (due to adrenergic activation shortening the rate-adapted QT benefit from IKs). ([[sources/channelopathies-jaha-2025]])
-- KCNE1 encodes the Kv7.1 β-subunit and modulates KCNQ1 channel function; KCNE1 mutations cause LQT5 (loss-of-function) and are also implicated in Jervell and Lange-Nielsen syndrome and BrS (Ito channel overlap). ([[sources/channelopathies-jaha-2025]])
-- **SupRep gene therapy for LQT1:** AAV9-SupRep (shRNA suppression of endogenous KCNQ1 + shRNA-immune KCNQ1 cDNA) normalized QTi/APD90 in transgenic LQT1 rabbits, restored physiological β-adrenergic QT shortening, and reduced QT dispersion (Bains 2024; Dotzler 2023). No adverse events. ([[sources/gene-therapy-arrhythmia-2025]])
-- Allele-specific RNAi for KCNQ1 is limited by the hundreds of rare variants — SupRep's mutation-agnostic approach is clinically superior. ([[sources/gene-therapy-arrhythmia-2025]])
+*KCNQ1* (chromosome 11p15.5) encodes the K<sub>v</sub>7.1 alpha-subunit of the slow delayed rectifier potassium channel (I<sub>Ks</sub>) and is the most commonly mutated cardiac channelopathy gene ([[sources/channelopathies-jaha-2025|Channelopathies JAHA 2025]], rating: high). Opposite functional directions produce distinct disorders: loss-of-function causes LQT1 (autosomal dominant) and Jervell and Lange-Nielsen syndrome (recessive), whereas gain-of-function causes SQTS2 and rare familial atrial fibrillation ([[sources/Rhythm-Rhythm-Asia-Europace-2022|EHRA/HRS/APHRS/LAHRS 2022]], rating: very high).
 
-- **ACMG SF v3.0 listing — cause-of-death association (Iceland WGS):** KCNQ1 is listed in the ACMG SF v3.0 cardiovascular gene group (LQTS). In the Iceland population WGS study (n=57,933), KCNQ1 actionable genotype carriers were among the seven genes showing evidence of association between the genotype and a relevant disease listed as a cause, direct cause, or contributing factor on the Icelandic Death Registry death certificates (minimum n=6 deceased carriers with registry data). At group level, the overall cardiovascular ACMG gene group did not show a survival difference — but KCNQ1 emerged specifically in cause-of-death analysis, suggesting that LQTS-related arrhythmic death is recorded on death certificates in a proportion of carriers despite the overall neutral group survival signal. ([[sources/genotype-lifespan-nejm-2023]] — high)
+## Summary of Guidelines and Expert Consensus
 
-- **Association with early-onset AF:** KCNQ1 was the 5th most common gene harboring P/LP variants in 1293 patients with early-onset AF (diagnosed <66 years): 8 participants (6% of all disease-associated variants); median AF diagnosis age 43 years (IQR 29–57). KCNQ1 causes LQT1 (type 1 LQTS), and its presence in early-onset AF reflects the genetic overlap between LQTS and AF. ([[sources/eoaf-jama-2021]])
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Gene-disease validity and testing | EHRA/HRS/APHRS/LAHRS 2022 and ClinGen classify *KCNQ1* as Definitive for LQTS/JLNS and Strong for SQTS (moderate in some reviews); sequence *KCNQ1* (including CNVs) in high-probability LQTS (Schwartz ≥3.5) and SQTS (score >4) | • Also advised for acquired LQTS testing when age <40 y, baseline QTc >440 ms (M) / >450 ms (F), and TdP<br>• May analyze in familial/early-onset AF (<60 y; e.g., S140G)<br>• No dedicated HK IMACE guideline | EHRA/HRS/APHRS/LAHRS 2022: Should do (LQTS/SQTS), May do (AF; no formal COR/LOE); ESC 2022: Class I (suspected LQTS/SQTS) |
+| Clinical therapy and cascade screening | Nonselective beta-blockers (nadolol or propranolol) and trigger precautions anchor LQT1 therapy; offer variant-specific cascade testing to first-degree relatives from birth onward | • *KCNQ1* variants show the strongest beta-blocker and LCSD responsiveness among LQTS subtypes<br>• Included in ACMG secondary findings cardiovascular list | ESC 2022: Class I (beta-blockers, LCSD if refractory/ICD declined); APHRS/HRS 2020: COR 1, LOE C-LD (cascade) |
 
-### Modifier Genes and Founder Populations
-- **KCNQ1-A341V South African founder population:** A large LQT1 founder cohort (~500 members, ~200 KCNQ1-A341V mutation carriers; ancestor emigrated Netherlands to South Africa in 1690 AD) demonstrates high clinical penetrance but substantial phenotypic heterogeneity, enabling modifier gene discovery against a controlled single-mutation background. ([[sources/modifier-genes-scd-ehj-2018]], rating: high)
-- **AKAP9 as modifier:** Variants in AKAP9 (encoding yotiao, a PKA anchoring protein regulating IKs via cAMP-dependent adrenergic signalling) were associated with longer QTc and greater cardiac event risk in KCNQ1-A341V carriers. Mechanism likely involves dysregulation of adrenergic IKs upregulation. ([[sources/modifier-genes-scd-ehj-2018]])
-- **Adrenergic receptor modifiers in LQT1:** Variants ADRA2C-Del322-325 and ADRB1-R389, associated with exaggerated adrenergic responses, were linked to faster resting heart rates and a trend toward more cardiac events in the South African LQT1 cohort — suggesting genetically heightened catecholamine release amplifies arrhythmic risk. ([[sources/modifier-genes-scd-ehj-2018]])
-- **KCNQ1 3'-UTR variants:** Three common variants in the KCNQ1 3'-UTR affect mRNA stability; in LQT1 carriers, variants in trans with the wild-type allele reduce the WT:mutant protein ratio, leading to longer QTc and more events. Effect is mutation-context-specific and absent in the general population. Replication in three LQT1 founder populations failed; findings remain uncertain. ([[sources/modifier-genes-scd-ehj-2018]])
-- **KCNQ1-rs2074238 (protective intronic variant):** Minor T allele of intronic KCNQ1 variant rs2074238 was associated with lower arrhythmic risk and shorter QTc in 112 discordant symptomatic/asymptomatic LQTS duo pairs; validated in 336 LQT1 subjects from South African and Finnish cohorts. Represents the clearest evidence for a protective modifier in LQTS; effect in LQT2 cohort is shorter QTc nominally but no significant association with cardiac events. ([[sources/modifier-genes-scd-ehj-2018]])
+Sources: [[sources/Rhythm-Rhythm-Asia-Europace-2022|EHRA/HRS/APHRS/LAHRS 2022 Genetic Testing]] (very high), [[sources/VA-SCD-ESC-2022|ESC 2022 VA/SCD]] (very high), [[sources/Investigation-Decedents-Sudden-HR-2021|APHRS/HRS 2020 SUD/SCA Consensus]] (high).
 
-## Contradictions / Open Questions
-- **KCNQ1 in early-onset AF — causal vs. coincidental overlap:** KCNQ1 was identified in 8 of 1293 early-onset AF patients (6% of disease-associated variants) and is classified as an LQTS gene. It is unclear whether these patients have subclinical LQT1 driving AF, or whether IKs reduction promotes atrial remodeling independently. The management implication differs: if LQT1 is driving AF, beta-blockers and QT monitoring are required; if it is a primary atrial mechanism, anticoagulation and rhythm control take precedence. No guidelines currently address KCNQ1-AF management specifically. ([[sources/eoaf-jama-2021]])
-- **KCNQ1 bidirectional phenotype — loss-of-function vs. gain-of-function mutation confusion:** KCNQ1 loss-of-function causes LQT1 (most common LQTS subtype), while gain-of-function causes SQTS2. These opposite effects require opposite management strategies. A newly identified KCNQ1 variant of uncertain significance requires functional studies to distinguish direction of effect before treatment decisions can be made; this gap is particularly relevant in SQTS, a rare and undercharacterized syndrome. ([[sources/channelopathies-jaha-2025]])
-- **SupRep mutation-agnostic rationale — validates complexity of KCNQ1 variant landscape:** The clinical rationale for AAV9-SupRep over allele-specific RNAi in LQT1 is that hundreds of rare KCNQ1 variants exist with no single predominant mutation. This implies that genetic testing in KCNQ1-positive LQT1 will identify diverse rare variants — most with limited variant-specific outcome data — complicating genotype-based risk stratification for individual patients. ([[sources/gene-therapy-arrhythmia-2025]])
+## Detailed Discussion
 
-## Connections
-- Related to [[concepts/ACMG-Secondary-Findings]] — KCNQ1 in cardiovascular ACMG SF group; cause-of-death association in Iceland WGS
-- Related to [[concepts/Cardiac-Action-Potential]]
-- Related to [[concepts/Channelopathies]]
-- Related to [[entities/Long-QT-Syndrome]]
-- Related to [[entities/Short-QT-Syndrome]]
-- Related to [[concepts/Early-Onset-Atrial-Fibrillation]]
-- Related to [[concepts/Modifier-Genes]]
-- Related to [[entities/NOS1AP]]
-- Related to [[sources/modifier-genes-scd-ehj-2018]]
+### Bidirectional *KCNQ1* Phenotype Spectrum
 
-## Sources
+| Phenotype | Variant Direction / Inheritance | Key Clinical & Risk Characteristics | Share / ClinGen Tier |
+| --- | --- | --- | --- |
+| [[entities/Long-QT-Syndrome\|LQT1]] | LOF, AD | Exercise/swimming triggers; minimal resting QTc change; annual SAE 0.2–0.5%, CE 0.8–1.1% (peak ages 1–19 y) | 40–55% of genotype+ LQTS (Definitive) |
+| Jervell and Lange-Nielsen syndrome (JLNS) | LOF, AR (biallelic) | Marked QTc prolongation + congenital sensorineural deafness; 35% SCD risk by age 40 despite beta-blockade | Rare (Definitive) |
+| [[entities/Short-QT-Syndrome\|SQTS2]] | GOF, AD | Accelerated phase 3 repolarization and shortened QT interval | 5% of SQTS (Strong) |
+| [[concepts/Early-Onset-Atrial-Fibrillation\|Early-onset AF]] | Predominantly GOF (e.g., S140G) | 6% (n=8/1,293) of P/LP variants in EOAF <66 y; median AF onset 43 y ([[sources/eoaf-jama-2021\|JAMA 2021]], high) | No formal ClinGen AF curation |
+
+*KCNE1* encodes the K<sub>v</sub>7.1 β-subunit modulating I<sub>Ks</sub>; biallelic *KCNE1* also causes JLNS, while heterozygous variants contribute to LQT5 and acquired LQTS ([[sources/channelopathies-jaha-2025|JAHA 2025]]; [[sources/Rhythm-Rhythm-Asia-Europace-2022|EHRA/HRS/APHRS/LAHRS 2022]]).
+
+### Variant Risk Hierarchy, Modifiers, and Founder Cohorts
+
+Transmembrane pore variants carry greater arrhythmic risk than other transmembrane or N/C-terminal variants, and dominant-negative alleles exceed haploinsufficiency ([[sources/lqts-jaccep-2022|LQTS JACCEP 2022]], rating: high).
+
+| Variant / Modifier | Cohort / Origin | Clinical Impact |
+| --- | --- | --- |
+| *KCNQ1*-A341V | South African founder (~500 members, ~200 carriers; n=438 Crotti) | **80% cardiac-event risk by age 40** vs 30% in non-A341V LQT1 |
+| *KCNQ1*-Y111C | Swedish founder (n=80 Winbo) | Low risk: **0.05%/year SAE** over 25 years |
+| *AKAP9* (yotiao) | South African A341V modifier | Longer QTc and greater event risk via altered cAMP/PKA I<sub>Ks</sub> regulation |
+| *ADRA2C*-Del322-325 / *ADRB1*-R389 | South African A341V modifier | Faster resting HR and trend toward more cardiac events |
+| *KCNQ1*-rs2074238 (intronic T allele) | 112 discordant LQTS pairs; validated in 336 LQT1 | **Protective modifier:** shorter QTc and lower arrhythmic risk (nominal QTc effect only in LQT2) |
+| *KCNQ1* 3'-UTR variants | In trans with wild-type allele | Alters WT:mutant mRNA ratio; failed replication in 3 founder populations |
+
+Sources: [[sources/modifier-genes-scd-ehj-2018|Modifier Genes EHJ 2018]] (high) and [[sources/lqts-jaccep-2022|LQTS JACCEP 2022]].
+
+### Secondary Findings and Preclinical Gene Therapy
+
+- **Iceland WGS cause-of-death signal (n=57,933):** *KCNQ1* is part of the ACMG SF v3.0 cardiovascular list and was among 7 genes showing evidence of disease listed as a cause or contributing factor on death certificates despite a neutral group-level survival signal ([[sources/genotype-lifespan-nejm-2023|Iceland WGS NEJM 2023]], rating: high; see [[concepts/Incidental-and-Secondary-Cardiovascular-Variants|Incidental and Secondary CV Variants]]).
+- **AAV9-[[concepts/SupRep-Therapy|SupRep]] therapy:** Suppression of endogenous *KCNQ1* via shRNA plus shRNA-immune cDNA replacement normalized QTi/APD90, restored beta-adrenergic QT shortening, and reduced QT dispersion in transgenic LQT1 rabbits without adverse events, bypassing hundreds of rare variants that limit allele-specific RNAi ([[sources/gene-therapy-arrhythmia-2025|Gene Therapy 2025]], rating: high).
+
+## Other Subtopics & Evidences
+
+- **Founder heterogeneity confirms modifier burden:** Wide QTc dispersion among carriers of the identical *KCNQ1*-A341V mutation provides direct evidence for common and rare genetic modifiers ([[sources/modifier-genes-scd-ehj-2018|EHJ 2018]]).
+
+## Knowledge Gaps
+
+- ***KCNQ1* in early-onset AF:** Whether P/LP *KCNQ1* variants in EOAF represent subclinical LQT1 requiring beta-blockade and QT monitoring or independent atrial remodeling remains undefined, with no dedicated AF-LQTS guideline.
+- **Uncharacterized novel VUS direction:** Opposite phenotypes (LQT1 LOF vs SQTS2 GOF) demand functional characterization before prescribing.
+- **Variant-level prognostic data gaps:** Hundreds of unique *KCNQ1* alleles lack individual outcome cohorts, reinforcing the rationale for mutation-agnostic SupRep approaches.
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Channelopathies]] · [[concepts/Cardiogenetics]]
+- [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[concepts/Early-Onset-Atrial-Fibrillation]]
+- [[concepts/Cardiac-Action-Potential]] · [[concepts/Modifier-Genes]] · [[concepts/Incidental-and-Secondary-Cardiovascular-Variants]]
+- [[concepts/SupRep-Therapy]] · [[concepts/AAV-Gene-Delivery]]
+
+### Sources
+- [[sources/Rhythm-Rhythm-Asia-Europace-2022]]
+- [[sources/VA-SCD-ESC-2022]]
+- [[sources/Investigation-Decedents-Sudden-HR-2021]]
 - [[sources/channelopathies-jaha-2025]]
 - [[sources/eoaf-jama-2021]]
 - [[sources/gene-therapy-arrhythmia-2025]]

@@ -102,10 +102,10 @@ AHA Scientific Statements · aortic diseases · cardiomyopathies · cardiovascul
 - DTC-specific guidance is limited and non-prescriptive
 
 ## Key Concepts Mentioned
-- [[concepts/Incidental-Cardiovascular-Variants]] — primary framework described in this source
-- [[concepts/Variant-Reclassification]] — 1–8%/year reclassification rate; VUS follow-up
+- [[concepts/Incidental-and-Secondary-Cardiovascular-Variants|Incidental Cardiovascular Variants]] — primary framework described in this source
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — 1–8%/year reclassification rate; VUS follow-up
 - [[concepts/Cascade-Family-Screening]] — LP/P-only cascade testing rule; posttest-probability-driven
-- [[concepts/Cardiogenetic-Centers]] — multidisciplinary centre role in incidental variant evaluation
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Cardiogenetic Centers]] — multidisciplinary centre role in incidental variant evaluation
 - [[concepts/DTC-Genetic-Testing]] — DTC context and ACMG minimum requirements
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — cardiomyopathy gene evaluation framework
 - [[concepts/Genetic-Testing-in-AF]] — incidental AF gene findings

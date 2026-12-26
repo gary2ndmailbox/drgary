@@ -157,7 +157,7 @@ Chronic coronary syndrome, elective percutaneous coronary intervention, guidelin
 - [[entities/Chronic-Coronary-Disease]]
 - [[concepts/Coronary-Revascularization]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - Statins, antiplatelet therapy, calcium channel blockers, nitrates, antihypertensive therapy
 - SYNTAX score, SYNTAX score II
 - ISCHEMIA, ISCHEMIA-EXTEND, COURAGE, FAME 2, DEFINE-FLAIR, iFR-SWEDEHEART, FLAVOUR, FORZA, EXCEL, NOBLE, SYNTAX, PRECOMBAT, ORBITA-2, [[sources/ivus-chip-nejm-2026|IVUS-CHIP]], [[sources/ivus-optimal-nejm-2026|IVUS-OPTIMAL]]

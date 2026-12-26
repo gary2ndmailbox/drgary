@@ -77,9 +77,9 @@ ACMG secondary findings, actionable genotypes, whole-genome sequencing, life spa
 - **Confidence intervals not adjusted for multiplicity:** Authors explicitly state CIs for individual variant tests cannot be interpreted as hypothesis tests; exploratory in nature for individual variant associations
 
 ## Key Concepts Mentioned
-- [[concepts/ACMG-Secondary-Findings]] — 73-gene list framework; prevalence; lifespan impact by disease group
-- [[concepts/Incidental-Cardiovascular-Variants]] — population-level prevalence data; lifespan context
-- [[concepts/Variant-Reclassification]] — manual curation identifies 38% more actionable genotypes; VUS reclassification using local population data (BRCA1 example)
+- [[concepts/Incidental-and-Secondary-Cardiovascular-Variants|ACMG Secondary Findings]] — 73-gene list framework; prevalence; lifespan impact by disease group
+- [[concepts/Incidental-and-Secondary-Cardiovascular-Variants|Incidental Cardiovascular Variants]] — population-level prevalence data; lifespan context
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — manual curation identifies 38% more actionable genotypes; VUS reclassification using local population data (BRCA1 example)
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — MYBPC3 as key cardiovascular actionable gene; lifespan and cause-of-death data
 
 ## Key Entities Mentioned

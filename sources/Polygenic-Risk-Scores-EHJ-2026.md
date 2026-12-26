@@ -75,7 +75,7 @@ Genomics; Cardiology; Polygenic risk scores; Clinical trials
 - [[concepts/DTC-Genetic-Testing]] (consumer-facing PRS discordance and commercial data governance)
 - [[concepts/Familial-Hypercholesterolemia]] (monogenic-polygenic continuum and LDLR penetrance modulation)
 - [[concepts/Dyslipidemia-Management]] (2026 multi-society dyslipidemia guideline recognition and lipid-lowering stratification)
-- [[concepts/Incidental-Cardiovascular-Variants]] (rare-variant classification boundaries vs polygenic modifiers)
+- [[concepts/Incidental-and-Secondary-Cardiovascular-Variants|Incidental Cardiovascular Variants]] (rare-variant classification boundaries vs polygenic modifiers)
 - [[concepts/Abdominal-Aortic-Aneurysm]] (AAA-PRS screening cost-effectiveness modeling)
 - Ancestry transferability and multi-ancestry PRS construction
 - Genetic nondiscrimination legislation (GINA, European moratoria, Canadian GNDA)

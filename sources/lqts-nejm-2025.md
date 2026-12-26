@@ -122,7 +122,7 @@ Long QT syndrome, QT interval, torsades de pointes, beta-blockers, mexiletine, l
 - [[concepts/Gene-Silencing-Therapy]] — SupRep mutation-agnostic approach validated in LQT1/LQT2/calmodulinopathy
 - [[concepts/Calmodulinopathy]] — CALM1/2/3 LQTS; SupRep validated; extreme QTc >600 ms
 - [[concepts/Modifier-Genes]] — NOS1AP, KCNQ1 intronic modifiers; phenotypic modulation
-- [[concepts/Precision-Medicine-LQTS]] — genotype-specific therapy; triple therapy with yearly reassessment
+- [[entities/Long-QT-Syndrome|Precision Medicine LQTS]] — genotype-specific therapy; triple therapy with yearly reassessment
 - [[concepts/Drug-Induced-Arrhythmia]] — acquired LQTS mechanisms; IKr reserve depletion; three risk predictors
 
 ## Key Entities Mentioned

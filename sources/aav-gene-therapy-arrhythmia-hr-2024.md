@@ -114,7 +114,7 @@ AAV; Gene therapy; Arrhythmia; Genetic heart disease; Biotechnology
 
 ## Key Concepts Mentioned
 - [[concepts/AAV-Gene-Delivery]] — meta-analysis efficacy data; 22 targets; AAV9 dominance; novel vector AAV2i8; PKP2 clinical trial status
-- [[concepts/CRISPR-Cas9-in-Channelopathies]] — genome editing strategies for CPVT (RYR2), ACM (PLN-R14del), LQT3 (SCN5A ABE), PRKAG2 syndrome
+- [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — genome editing strategies for CPVT (RYR2), ACM (PLN-R14del), LQT3 (SCN5A ABE), PRKAG2 syndrome
 - [[concepts/Gene-Silencing-Therapy]] — allelic silencing of mutant RYR2 in CPVT; TASK-1 knockdown in AF
 
 ## Key Entities Mentioned

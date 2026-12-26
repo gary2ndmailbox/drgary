@@ -105,7 +105,7 @@ Cardiomyopathy, arrhythmia, genetic testing, diagnostic yield, hypertrophic card
 ## Key Concepts Mentioned
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — central concept; yield data by phenotype and combined vs. disease-specific panel comparison
 - [[concepts/Cascade-Family-Screening]] — 42% positive rate in family members; 46.5% negative clearance rate
-- [[concepts/Variant-Reclassification]] — VUS burden (51.2%); CPVT highest VUS rate (63.2%)
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — VUS burden (51.2%); CPVT highest VUS rate (63.2%)
 
 ## Key Entities Mentioned
 - [[entities/MYBPC3]] — most common gene in P/LP variants (16.7%)

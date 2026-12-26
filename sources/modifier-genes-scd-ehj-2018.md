@@ -86,7 +86,7 @@ Genetics, Long QT syndrome, Acute myocardial infarction, Genetic variants, Genet
 - [[concepts/Sudden-Cardiac-Death]] — overarching clinical endpoint
 
 ## Key Entities Mentioned
-- [[entities/NOS1AP]] — most validated LQTS modifier; also implicated in AMI-VF
+- [[concepts/Modifier-Genes|NOS1AP]] — most validated LQTS modifier; also implicated in AMI-VF
 - [[entities/KCNQ1]] — primary LQT1 gene; KCNQ1-A341V South African founder population; rs2074238 protective modifier; 3'-UTR variants; AKAP9 interaction
 - [[entities/KCNH2]] — primary LQT2 gene; K897T intragenic modifier of LQT1/LQT2/AMI-VF
 - [[entities/SCN5A]] — H558R intragenic modifier; rare SCN5A variants in AMI-VF

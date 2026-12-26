@@ -57,7 +57,7 @@ Beyond direct narrow-therapeutic-index toxicity (>2 ng/mL), digoxin illustrates 
 ## Knowledge Gaps
 - **Latent LQTS prevalence discrepancy in drug-induced TdP:** The AHA 2020 statement reports ~30% of drug-induced QT prolongation patients carry pathogenic variants in 1 of 5 major LQTS genes, whereas the 2025 arrhythmia genetics review cites 10% to 15% ([[sources/drug-arrhythmia-aha-2020|AHA 2020]]; [[sources/arrhythmia-genetics-mgenetik-2025|mgenetik 2025 Genetics]], rating: high). Methodological and panel differences leave this 2-fold gap unreconciled.
 - **Pre-prescription genetic screening:** Routine genetic testing prior to QT-prolonging drugs is not recommended; cost-effectiveness, turnaround time, and clinical utility remain unresolved ([[sources/drug-arrhythmia-aha-2020|AHA 2020]]).
-- **Drug-induced type 1 Brugada diagnostic weight:** No consensus defines how to weight an isolated drug-induced type 1 ECG in the [[concepts/Shanghai-Score-System|Shanghai Diagnostic Score]], even though ambulatory monitoring frequently uncovers spontaneous type 1 patterns ([[sources/drug-arrhythmia-aha-2020|AHA 2020]]; [[sources/brs-jaccep-2022|JACC EP 2022 BrS]], rating: high).
+- **Drug-induced type 1 Brugada diagnostic weight:** No consensus defines how to weight an isolated drug-induced type 1 ECG in the [[entities/Brugada-Syndrome|Shanghai Diagnostic Score]], even though ambulatory monitoring frequently uncovers spontaneous type 1 patterns ([[sources/drug-arrhythmia-aha-2020|AHA 2020]]; [[sources/brs-jaccep-2022|JACC EP 2022 BrS]], rating: high).
 - **Mechanisms behind CAST and PALLAS mortality:** In CAST, pre-modern background beta-blocker use (25% to 30%) and lack of routine follow-up testing leave the exact mix of reentry, acute ischemia interaction, negative inotropy, and elevated defibrillation threshold unresolved ([[sources/Flecainide-CAST-NEJM-1991|CAST]]). In PALLAS, early termination (median 3.5 months) widens CIs, the 2.3-fold excess stroke cannot be fully explained by the modest INR TTR gap (55.6% vs 58.6%), and digoxin confounding cannot be separated from direct proarrhythmia or negative inotropy ([[sources/Dronedarone-High-Risk-NEJM-2011|PALLAS]]).
 
 ## Related Topics & Sources
@@ -72,7 +72,7 @@ Beyond direct narrow-therapeutic-index toxicity (>2 ng/mL), digoxin illustrates 
 - [[concepts/Antiarrhythmic-Drugs|Antiarrhythmic Drugs]]
 - [[concepts/VT-Management|VT Management]]
 - [[concepts/Cardiac-Action-Potential|Cardiac Action Potential]]
-- [[concepts/Shanghai-Score-System|Shanghai Score System]]
+- [[entities/Brugada-Syndrome|Shanghai Score System]]
 - [[entities/KCNH2|KCNH2]]
 - [[entities/SCN5A|SCN5A]]
 

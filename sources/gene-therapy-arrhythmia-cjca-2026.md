@@ -109,7 +109,7 @@ Gene therapy · cardiac arrhythmias · channelopathies · cardiomyopathy · AAV 
 
 ### The therapeutic threshold to prevent arrhythmias
 
-This is the review's conceptual core and is treated on its own page: [[concepts/Gene-Therapy-Transduction-Threshold]].
+This is the review's conceptual core and is treated on its own page: [[concepts/AAV-Gene-Delivery|Gene Therapy Transduction Threshold]].
 
 - In a 1-D strand, **70–80 contiguous cardiomyocytes** must simultaneously reach a suprathreshold DAD or EAD to initiate a propagating action potential; in 2-D and 3-D the requirement rises to ~7,000–8,000 and ~700,000–800,000 cells. This source–sink buffering is why random triggered activity rarely propagates in healthy tissue.
 - *In silico*, suppressing ectopic action potentials in a DAD-prone cable required **30–50% of cells to be "stabilisers"**, falling to 30–40% in 2-D and 3-D — and rising again when stabilisers were clustered rather than dispersed, and when gap junction conductance was reduced or fibrosis simulated.
@@ -135,24 +135,24 @@ This is the review's conceptual core and is treated on its own page: [[concepts/
 
 ## Key Concepts Mentioned
 
-[[concepts/Gene-Therapy-Transduction-Threshold]] · [[concepts/SupRep-Therapy]] · [[concepts/Gene-Silencing-Therapy]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/CRISPR-Cas9-in-Channelopathies]] · [[concepts/Gene-Editing-Risk-Benefit-Framework]] · [[concepts/Calmodulinopathy]] · [[concepts/iPSC-Derived-Cardiomyocytes]] · [[concepts/Arrhythmia-Induced-Cardiomyopathy]]
+[[concepts/AAV-Gene-Delivery|Gene Therapy Transduction Threshold]] · [[concepts/SupRep-Therapy]] · [[concepts/Gene-Silencing-Therapy]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] · [[concepts/Cardiac-Gene-Editing|Gene Editing Risk Benefit Framework]] · [[concepts/Calmodulinopathy]] · [[concepts/iPSC-Derived-Cardiomyocytes]] · [[concepts/Arrhythmia-Induced-Cardiomyopathy]]
 
 ## Key Entities Mentioned
 
-[[entities/CPVT]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/SCN5A]] · [[entities/PKP2]] · [[entities/TMEM43]] · [[entities/PLN]] · [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] · [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/Atrial-Fibrillation]]
+[[entities/CPVT]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/SCN5A]] · [[entities/PKP2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|TMEM43]] · [[entities/PLN]] · [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] · [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/Atrial-Fibrillation]]
 
 Named but unlinked: DSC2 · DSP · FLNC · LMNA · RBM20 · GJA1 · GJA5 · SCN10A · MOG1 · DWORF · TECRL · TRDN · HEROIC-PKP2 · RIDGE-1 · RP-A601 · PULSE
 
 ## Wiki Pages Updated
 
-- [[concepts/Gene-Therapy-Transduction-Threshold]] — created
+- [[concepts/AAV-Gene-Delivery|Gene Therapy Transduction Threshold]] — created
 - [[concepts/SupRep-Therapy]] — universal *CALM* construct, LQT1 rabbit caveats, new contradictions
 - [[concepts/AAV-Gene-Delivery]] — 2025 AAV fatalities, cargo/modality table, transduction-threshold cross-link
 - [[concepts/Gene-Silencing-Therapy]] — palmitic-acid conjugation, the CALM ASO, tunability
 - [[concepts/Calmodulinopathy]] — CRISPRi, universal Sup-Rep, ASO
 - [[entities/PKP2]] — three named Phase I trials with designs
 - [[entities/PLN]] — PULSE trial, mechanism revision, ASO and DWORF
-- [[entities/TMEM43]] — gene replacement data and the haploinsufficiency-tolerance argument
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|TMEM43]] — gene replacement data and the haploinsufficiency-tolerance argument
 - [[entities/CPVT]] — CASQ2 Phase Ib trial, CRDS safety concern, CaMKII AIP
 - [[entities/CASQ2]] — autosomal dominant variants and the transduction threshold
 - [[entities/Brugada-Syndrome]] · [[entities/SCN5A]] — SCN10A-short as a second sodium-current route

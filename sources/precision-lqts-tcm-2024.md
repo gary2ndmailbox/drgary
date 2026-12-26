@@ -97,7 +97,7 @@ Genetic testing, Long QT syndrome, Precision therapy, Sudden cardiac death
 
 ## Key Concepts Mentioned
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — LCSD monotherapy outcomes for BB-intolerant low-risk patients
-- [[concepts/Precision-Medicine-LQTS]] — core thesis: 20+ distinct configurations required; no one-size-fits-all
+- [[entities/Long-QT-Syndrome|Precision Medicine LQTS]] — core thesis: 20+ distinct configurations required; no one-size-fits-all
 
 ## Key Entities Mentioned
 - [[entities/Long-QT-Syndrome]] — comprehensive precision treatment data for LQT1/2/3

@@ -141,8 +141,8 @@ Beyond the classic AS triad, rare atrial-predominant cardiomyopathy genes inform
 - [[concepts/Late-Gadolinium-Enhancement]]: biatrial fibrosis quantification and negative ventricular study value
 - [[concepts/Cascade-Family-Screening]]: autosomal dominant, recessive, and X-linked carrier surveillance
 - [[entities/SCN5A]]: ion channel exit-block pathway and overlap phenotypes
-- [[entities/EMD]]: X-linked emerinopathy driving classic atrial standstill
-- [[entities/NPPA]]: autosomal recessive natriuretic peptide atrial dilated cardiomyopathy
+- [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|EMD]]: X-linked emerinopathy driving classic atrial standstill
+- [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|NPPA]]: autosomal recessive natriuretic peptide atrial dilated cardiomyopathy
 - [[entities/LMNA]]: laminopathy dominated by ventricular arrhythmia and prothrombotic risk
 - [[entities/Brugada-Syndrome]]: allelic *SCN5A* overlap syndrome
 - [[entities/ATTR-Amyloidosis]]: acquired infiltrative mimic altering systemic therapy

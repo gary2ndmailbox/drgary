@@ -168,7 +168,7 @@ Novel pre-test probability tool for CPVT1 (RyR2-mediated CPVT). Integrates:
 - [[concepts/Sudden-Cardiac-Death]] — primary outcome; 30–50% by age 35 untreated
 - [[concepts/Electrical-Storm]] — ICD shock-triggered adrenergic cascade in CPVT
 - [[concepts/VT-Management]] — pathognomonic arrhythmia pattern
-- [[concepts/Gene-Editing-Risk-Benefit-Framework]] — CRISPR/Cas9 and AAV strategies reviewed
+- [[concepts/Cardiac-Gene-Editing|Gene Editing Risk Benefit Framework]] — CRISPR/Cas9 and AAV strategies reviewed
 - [[concepts/AAV-Gene-Delivery]] — CASQ2 replacement; CaMKII peptide strategies
 
 ## Key Entities Mentioned

@@ -306,7 +306,7 @@ For patients remaining on warfarin (targeting TTR >70%), adjust weekly dose rath
 - [[entities/Amiodarone]]
 - [[entities/Dronedarone]]
 - [[entities/Pulmonary-Embolism]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - Apixaban, dabigatran, edoxaban, rivaroxaban, warfarin, phenprocoumon, acenocoumarol, low-molecular-weight heparin, unfractionated heparin
 - Idarucizumab, andexanet alfa, prothrombin complex concentrate (4F-PCC), activated prothrombin complex concentrate (aPCC), recombinant factor VIIa, tranexamic acid, activated charcoal
 - Aspirin, clopidogrel, ticagrelor, prasugrel, verapamil, diltiazem, quinidine, digoxin, rifampicin, ketoconazole, itraconazole, voriconazole, posaconazole, fluconazole, clarithromycin, erythromycin, ritonavir, lopinavir, atazanavir, darunavir, cobicistat, cyclosporine, tacrolimus, carbamazepine, phenytoin, phenobarbital, valproic acid, levetiracetam, St. John's wort, proton pump inhibitors

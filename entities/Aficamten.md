@@ -79,7 +79,7 @@ ACACIA-HCM achieved statistical significance at magnitudes below conventional mi
 - [[entities/Mavacamten|Mavacamten]]
 - [[concepts/LVOTO|Left Ventricular Outflow Tract Obstruction (LVOTO)]]
 - [[concepts/HCM-Management|HCM Management]]
-- [[concepts/Sarcomere-Biology|Sarcomere Biology]]
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]]
 - [[concepts/Septal-Reduction-Therapy|Septal Reduction Therapy]]
 
 **Sources**

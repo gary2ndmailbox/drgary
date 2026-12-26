@@ -76,7 +76,7 @@ Although acute procedural success for sinus node modification ranges from 76% to
 - [[concepts/SVT-Management|Supraventricular Tachycardia (SVT) Management]]: broader SVT guideline context.
 - [[concepts/POTS|Postural Tachycardia Syndrome (POTS)]]: orthostatic sinus tachycardia differentiated by Holter and tilt testing.
 - [[concepts/Vasovagal-Syncope|Vasovagal Syncope]]: overlapping autonomic dysfunction context.
-- [[concepts/Biological-Pacemaker|Biological Pacemaker]]: sinus node If current (HCN channels) as a biological target.
+- [[concepts/Gene-Therapy-in-Arrhythmia|Biological Pacemaker]]: sinus node If current (HCN channels) as a biological target.
 
 ### Sources
 

@@ -96,7 +96,7 @@ Vulnerable plaque, preventive PCI, optimal medical therapy, fractional flow rese
 ## Key Entities Mentioned
 
 - PREVENT
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - Cobalt-chromium everolimus-eluting stent (Xience)
 - Bioresorbable vascular scaffold (Absorb)
 - Intravascular ultrasonography (IVUS)

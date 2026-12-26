@@ -150,7 +150,7 @@ Hypertrophic cardiomyopathy, nonobstructive HCM, aficamten, cardiac myosin inhib
 ## Key Concepts Mentioned
 - [[concepts/HCM-Management]] — supplies the first positive trial for the nonobstructive phenotype and changes the "no approved pharmacotherapy" position
 - [[concepts/LVOTO]] — the phenotype is defined by the *absence* of obstruction, making this the test of whether myosin inhibition works without a gradient to relieve
-- [[concepts/Sarcomere-Biology]] — actin–myosin cross-bridge formation as the therapeutic target
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]] — actin–myosin cross-bridge formation as the therapeutic target
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — peak oxygen uptake as an objective co-primary end point
 - [[concepts/LV-Diastolic-Function]] — diastolic dysfunction as the mechanism of symptoms in the absence of obstruction
 - [[concepts/Septal-Reduction-Therapy]] — of no use in nonobstructive disease, so a pharmacological option matters more here

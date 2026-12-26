@@ -93,7 +93,7 @@ FAME 2 demonstrated durable 5-year benefit for revascularizing ischemia-producin
 ## Key Concepts Mentioned
 - [[concepts/Coronary-Physiology-Guidance]]
 - [[entities/Chronic-Coronary-Disease]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - [[entities/Ischemic-Stroke]]
 - [[concepts/Coronary-Physiology-Guidance]]

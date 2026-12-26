@@ -81,10 +81,10 @@ Catecholaminergic polymorphic ventricular tachycardia; genetic testing; genomics
 - [[entities/CPVT]] — the disease
 - [[entities/RYR2]] — the major CPVT gene and hotspot topology
 - [[entities/CASQ2]] — the recessive CPVT2 gene
-- [[concepts/Incidental-Cardiovascular-Variants]] — the interpretation framework
-- [[concepts/ACMG-Secondary-Findings]] — reporting policy for incidental CPVT variants
-- [[concepts/Variant-Reclassification]] — why "VUS" labels are provisional
-- [[concepts/ClinGen-Gene-Disease-Validity]] — gene-disease validity context
+- [[concepts/Incidental-and-Secondary-Cardiovascular-Variants|Incidental Cardiovascular Variants]] — the interpretation framework
+- [[concepts/Incidental-and-Secondary-Cardiovascular-Variants|ACMG Secondary Findings]] — reporting policy for incidental CPVT variants
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — why "VUS" labels are provisional
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]] — gene-disease validity context
 
 ## Key Entities Mentioned
 - Baylor Miraca Genetics Laboratories — source of the clinical WES cohort

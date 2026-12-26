@@ -19,7 +19,7 @@ SCN5A encodes Nav1.5, the alpha-subunit of the primary cardiac voltage-gated sod
 | LQT3 therapy | • Beta-blockers recommended for LQT3<br>• Mexiletine (late INa blocker) recommended as targeted therapy (Class I, ESC 2022)<br>• ICD for symptomatic patients with QTc >500 ms, resuscitated VF, or hemodynamically compromised VT | • Early skepticism about beta-blockers reversed after later outcome studies showed clear benefit<br>• Variant-level mexiletine and ranolazine sensitivity varies by DIII voltage-sensor conformation | • High consensus (ESC 2022 Class I for mexiletine)<br>• Variant-specific therapy still evolving |
 | Brugada syndrome (LOF) | • Avoid sodium channel blockers (e.g., flecainide, procainamide)<br>• Aggressive fever control<br>• Quinidine or ICD as indicated by risk profile | • Only gene significantly over-represented in BrS (~20% of cases)<br>• Oligogenic architecture means SCN5A-negative relatives may still express BrS | Strong consensus ([[sources/scn5a-jaccep-2018\|JACC EP 2018 SCN5A]]) |
 | MEPPC and SCN5A-DCM | • Genetic testing indicated in IDCM with frequent ventricular ectopy or severe conduction defects<br>• Standard HF GDMT and amiodarone for SCN5A-DCM; avoid sodium channel blockers in LOF<br>• Hydroquinidine, flecainide, or amiodarone for MEPPC/R222Q high-burden Purkinje PVCs | • Direction of functional effect must be verified before prescribing sodium channel blockers<br>• Flecainide is contraindicated in BrS (LOF) but therapeutic in MEPPC (GOF) without conduction disease or CMR fibrosis | • High consensus for HF GDMT and avoiding Na+ blockers in LOF<br>• Expert/case-series guidance for MEPPC |
-| Genetic testing and reporting | • Class I genetic testing for LQTS and type 1 BrS; Class IIa for MEPPC; Class IIb for type 2/3 BrS, familial SND, and familial AF (EHRA/HRS/APHRS/LAHRS)<br>• Report under broad ClinGen "SCN5A-related cardiac rhythm disorder" umbrella when appropriate | • ClinGen classifies SCN5A as Definitive for cardiac rhythm disorder (10/08/2025) and separately Definitive for DCM (03/04/2026)<br>• Broad designation prevents under-recognition of overlap phenotypes | Strong consensus (ClinGen Definitive; EHRA/HRS/APHRS/LAHRS) |
+| Genetic testing and reporting | • Class I genetic testing for LQTS and type 1 BrS; Class IIa for MEPPC; Class IIb for type 2/3 BrS, familial SND, and familial AF (EHRA/HRS/APHRS/LAHRS 2022)<br>• Report under broad ClinGen "SCN5A-related cardiac rhythm disorder" umbrella when appropriate | • ClinGen classifies *SCN5A* as Definitive for cardiac rhythm disorder (10/08/2025) and separately Definitive for DCM (03/04/2026)<br>• 2022 consensus confirms 15–30% BrS yield, 5–10% LQTS yield, ~20% CCD yield, and routine inclusion of *SCN5A* on core arrhythmia/ACM/DCM panels | Strong consensus (ClinGen Definitive; [[sources/Rhythm-Rhythm-Asia-Europace-2022\|EHRA/HRS/APHRS/LAHRS 2022]], very high) |
 | Atrial standstill and cascade screening | • Evaluate full SCN5A phenotype spectrum (BrS, LQT3, conduction disease, DCM) in relatives<br>• Pacing for symptomatic conduction disease and sick sinus syndrome | • Relatives negative for atrial standstill may still carry the variant and face BrS, LQT3, or conduction disease<br>• Biallelic disease carries markedly higher childhood event risk | Moderate consensus ([[sources/atrial-standstill-hrs-2026\|HRS 2026 Atrial Standstill]]) |
 
 ## Detailed Discussion
@@ -117,16 +117,17 @@ The SCN5A coding sequence (~6,048 bp) exceeds standard AAV packaging capacity (~
 - [[concepts/Arrhythmogenic-Cardiomyopathy|Arrhythmogenic Cardiomyopathy]]
 - [[concepts/PVC-Induced-Cardiomyopathy|PVC-Induced Cardiomyopathy]]
 - [[concepts/Gene-Silencing-Therapy|Gene Silencing Therapy]]
-- [[concepts/Cardiogenetic-Centers|Cardiogenetic Centers]]
-- [[concepts/ClinGen-Gene-Disease-Validity|ClinGen Gene-Disease Validity]]
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Interpretation and Cardiogenetic Workflow]]
+- [[concepts/Cardiogenetics|Cardiogenetics]]
 - [[concepts/Atrial-Standstill|Atrial Standstill]]
 - [[concepts/Sinus-Node-Dysfunction|Sinus Node Dysfunction]]
-- [[entities/EMD|EMD]]
+- [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|Atrial and Nuclear Envelope Cardiomyopathy Genes]]
 - [[entities/LMNA|LMNA]]
 - [[entities/Flecainide|Flecainide]]
 
 ### Sources
 - [[sources/scn5a-jaccep-2018|JACC EP 2018 SCN5A]]
+- [[sources/Rhythm-Rhythm-Asia-Europace-2022|EHRA/HRS/APHRS/LAHRS 2022 Genetic Testing]]
 - [[sources/VA-SCD-ESC-2022|ESC 2022 VA/SCD]]
 - [[sources/channelopathies-jaha-2025|JAHA 2025 Channelopathies]]
 - [[sources/clingen-summary-2026-05-09|ClinGen 2026 Summary]]

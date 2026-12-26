@@ -175,7 +175,7 @@ In pregnancy, electrical cardioversion is safe using standard energy doses, whil
 - [[entities/CPVT]]
 - [[entities/RYR2]]
 - [[entities/Andersen-Tawil-Syndrome]]
-- [[entities/KCNJ2]]
+- [[entities/Andersen-Tawil-Syndrome|KCNJ2]]
 - [[entities/Long-QT-Syndrome]]
 - [[concepts/Torsades-de-Pointes]]
 - [[entities/Brugada-Syndrome]]

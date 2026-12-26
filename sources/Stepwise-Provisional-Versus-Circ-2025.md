@@ -101,7 +101,7 @@ left main coronary artery bifurcation, stepwise provisional stenting, systematic
 ## Key Entities Mentioned
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - EBC MAIN trial
 - DKCRUSH-V trial

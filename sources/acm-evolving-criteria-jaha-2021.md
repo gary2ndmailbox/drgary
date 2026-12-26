@@ -95,7 +95,7 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; Task Force criteria; Padua criteria; 
 - [[entities/NDLVC]]
 - [[entities/DSP]]
 - [[entities/FLNC]]
-- [[entities/DSG2]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSG2]]
 - [[entities/PKP2]]
 - [[entities/DCM]]
 

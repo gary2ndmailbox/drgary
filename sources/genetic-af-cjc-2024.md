@@ -130,7 +130,7 @@ Atrial fibrillation • Catheter ablation • Dilated cardiomyopathy • Genetic
 - [[concepts/Early-Onset-Atrial-Fibrillation]] — tier 1–3 framework; OAC considerations by genotype
 - [[concepts/Catheter-Ablation-AF]] — ablatogenomics; largest SNP-ablation study negative; LMNA dismal outcomes
 - [[concepts/Cascade-Family-Screening]] — cascade from proband with cardiogenetic variant; 50% transmission risk
-- [[concepts/Variant-Reclassification]] — ClinGen framework applied to AF candidate genes; most fail evidence threshold
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — ClinGen framework applied to AF candidate genes; most fail evidence threshold
 
 ## Key Entities Mentioned
 - [[entities/PKP2]] — Case 1: large exon 4–14 deletion presenting as isolated AF; SCD in sibling with same deletion; cascade testing revealed 3 living carriers

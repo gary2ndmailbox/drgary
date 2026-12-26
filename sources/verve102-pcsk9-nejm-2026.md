@@ -100,7 +100,7 @@ Base editing, PCSK9, LDL cholesterol, familial hypercholesterolaemia, lipid nano
 
 ## Key Concepts Mentioned
 - [[concepts/Lipid-Gene-Therapy]] — primary concept for PCSK9 base editing and VERVE-102
-- [[concepts/CRISPR-Cas9-in-Channelopathies]] — base editing platform (adenine base editor ABE8.8)
+- [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — base editing platform (adenine base editor ABE8.8)
 - [[concepts/AAV-Gene-Delivery]] — contrast: lipid-target gene therapy uses LNP not AAV
 - [[concepts/PCSK9-Inhibitors]] — pharmacological context; equivalent LDL-C lowering with ongoing therapy vs single-infusion permanent approach
 

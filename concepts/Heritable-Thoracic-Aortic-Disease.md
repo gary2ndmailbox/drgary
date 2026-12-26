@@ -91,7 +91,7 @@ Heritable thoracic aortic disease (HTAD) is aortic aneurysm or dissection attrib
 - Related to [[concepts/Thoracic-Aortic-Aneurysm]] — the sporadic counterpart, with the thresholds this page overrides
 - Related to [[concepts/Acute-Aortic-Syndrome]] — the event this page exists to prevent, and often the presentation that first identifies a family
 - Related to [[concepts/Adverse-Pregnancy-Outcomes]] — shared preconception counselling
-- Related to [[concepts/Cardiogenetic-Centers]] — where genetic testing and counselling are delivered
+- Related to [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Cardiogenetic Centers]] — where genetic testing and counselling are delivered
 
 ## Sources
 

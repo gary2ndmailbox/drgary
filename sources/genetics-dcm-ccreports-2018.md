@@ -123,7 +123,7 @@ Dilated cardiomyopathy; next-generation sequencing; genotype–phenotype correla
 - [[entities/FLNC]]
 - [[entities/DSP]]
 - [[entities/TTN]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/PLN]]
 - [[entities/SCN5A]]
 - [[entities/RBM20]]

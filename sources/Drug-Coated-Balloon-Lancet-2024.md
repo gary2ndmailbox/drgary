@@ -98,7 +98,7 @@ drug-coated balloon, paclitaxel-coated balloon, drug-eluting stent, de novo coro
 ## Key Entities Mentioned
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - REC-CAGEFREE I trial
 - REC-CAGEFREE II trial

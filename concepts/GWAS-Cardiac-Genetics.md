@@ -2,106 +2,73 @@
 dg-publish: true
 title: "GWAS in Cardiac Genetics"
 tags: [GWAS, polygenic-risk-score, cardiomyopathy, inherited-arrhythmias, genetics, coronary-artery-disease, mendelian-randomization]
-last_updated: 2026-05-16
+last_updated: 2026-12-26
+aliases: ["GWAS Cardiac Genetics", "Cardiac GWAS"]
+summary: "Hypothesis-free genome-wide association studies (P < 5×10^-8) revealing polygenic architecture in HCM, DCM, BrS, and LQTS, 346 CAD loci driving target validation, and Mendelian randomization separating causal drivers (LDL-C, Lp(a), alcohol) from markers (HDL-C, CRP)."
 ---
 
 # GWAS in Cardiac Genetics
 
-## Definition
-Genome-wide association studies (GWAS) systematically test hundreds of thousands to millions of common SNPs (minor allele frequency >1%) across the genome for association with a disease trait, without prior biological hypothesis. In cardiac genetics, GWAS has shifted understanding of traditionally "Mendelian" diseases (HCM, DCM, BrS, LQTS) toward a spectrum model in which common polygenic variants contribute alongside — and sometimes independently of — rare pathogenic variants.
+## Introduction
 
-## Key Concepts
+Genome-wide association studies (GWAS) test millions of common SNPs (genome-wide significance P < 5×10⁻⁸) without prior biological hypotheses, shifting traditionally "Mendelian" disorders (HCM, DCM, BrS, LQTS) toward a polygenic-plus-rare-variant spectrum ([[sources/gwas-arrhythmias-cmp-genes-2025|GWAS 2025]], rating: high). In coronary artery disease, 346 loci and Mendelian randomization directly validate lipid and inflammatory drug targets while deprioritizing non-causal biomarkers ([[sources/inherited-basis-cad-nejm-2026|CAD Genetics NEJM 2026]], rating: high).
 
-### GWAS Methodology in Rare Cardiac Diseases
-- **Design:** Large case-control cohorts (thousands to tens of thousands) genotyped on SNP arrays; imputation expands coverage to 10–15 million SNPs. Statistical threshold for genome-wide significance: p < 5×10⁻⁸ (Bonferroni correction for ~1 million independent tests). ([[sources/gwas-arrhythmias-cmp-genes-2025]], rating: high)
-- **Fine-mapping and colocalization:** Once a GWAS locus is identified, fine-mapping narrows the credible set of causal SNPs; colocalization with eQTL data identifies the gene through which the variant acts (e.g., MAPRE2 in BrS, NOS1AP in QT). ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- **Polygenic Risk Score (PRS) construction:** Effect sizes (log-OR or beta) from GWAS for each SNP are summed as a weighted score across individuals. PRS performance is reported as AUC (discrimination), C-statistic, or OR per SD increase in the continuous score. See [[concepts/Polygenic-Risk-Score]] for full methodology. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- **Multi-trait analysis (MTAG):** Combines GWAS summary statistics across related traits (e.g., multiple QT-related phenotypes or multi-ancestry DCM cohorts) to increase power — used in Jurgens 2024 DCM PRS. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
+## Summary of Guidelines and Expert Consensus
 
-### Polygenic Architecture of Mendelian Diseases
-- HCM, DCM, BrS, and LQTS were historically modelled as monogenic diseases with high-penetrance rare variants as causative. GWAS has established that common variants contribute substantially to susceptibility and expressivity in all four conditions — challenging the binary genotype-positive/genotype-negative clinical framework. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- In BrS, SCN5A is causative in only ~20% of patients; 21 independent GWAS loci explain the majority of remaining familial clustering. In LQTS, common SNPs explain ~15% of susceptibility variance. In HCM and DCM, PRS predicts case status with OR 2.34 and 1.73 per SD, respectively. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- Clinical implication: genotype-negative patients are not necessarily "non-genetic" — they may carry a high polygenic burden without a single dominant rare variant. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Rare cardiac disease GWAS & PRS | Research and modifier context only; genotype-negative probands may carry heavy polygenic burden rather than non-genetic disease | • BrS PRS predicts ECG/provocation but not VF/SCD<br>• Inverse HCM-DCM loci (*MYBPC3*, *ALPK3*, *FHOD3*) validate contractility axis | No formal COR/LOE ([[sources/gwas-arrhythmias-cmp-genes-2025\|GWAS 2025]], high) |
+| Drug-target validation & MR | Human genetic support strongly predicts drug-approval success; MR confirms LDL-C, Lp(a), TG, BP, BMI, T2D, height, and alcohol as causal CAD drivers, while refuting HDL-C, CRP, vitamin D, and uric acid | • Reverses observational J-curve alcohol cardioprotection hypothesis<br>• Explains failure of CETP/niacin HDL-raising trials | No formal COR/LOE ([[sources/inherited-basis-cad-nejm-2026\|CAD Genetics NEJM 2026]], high) |
 
-### Inverse HCM-DCM Loci — Shared Contractility Axis
-- **Tadros et al.** identified GWAS loci at MYBPC3, ALPK3, and FHOD3 where opposing SNP alleles increase HCM susceptibility on one side and DCM susceptibility on the other. This is genetic confirmation of the sarcomere hypercontractility (HCM) vs. hypocontractility (DCM) axis at the common variant level. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- **Therapeutic implication:** Mavacamten (reduces myosin cross-bridge engagement; approved for obstructive HCM) and omecamtiv mecarbil (increases myosin cross-bridge formation; in development for DCM) target pharmacologically opposing ends of this same biological axis. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- The inverse loci biology also raises the theoretical concern that drugs shifting sarcomere activity in one direction could unmask susceptibility to the opposing cardiomyopathy phenotype — not yet demonstrated clinically but a mechanistic consideration. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
+Sources: [[sources/gwas-arrhythmias-cmp-genes-2025|GWAS 2025]] (high), [[sources/inherited-basis-cad-nejm-2026|CAD Genetics NEJM 2026]] (high).
 
-### Novel Loci Beyond Classic Disease Genes
-- **HCM:** Novel GWAS loci outside sarcomere genes include FHOD3 (actin filament formation), ALPK3 (alpha-kinase/transcription), PLN (phospholamban/calcium handling), ACTN2, CSRP3. These implicate calcium handling and cytoskeletal assembly as polygenic contributors to HCM beyond myosin/actin direct variants. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- **DCM:** BAG3 p.C151R is a common low-frequency variant with an intermediate effect size — sitting between the typical GWAS SNP and classical rare pathogenic variant spectra. BAG3 is already known as a rare-variant DCM gene (BAG3 haploinsufficiency → Z-disc proteostasis disruption). ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- **BrS:** HEY2 (cardiac transcription factor regulating RVOT development) and MAPRE2 (microtubule-end-binding protein involved in myofilament organisation) are novel BrS loci validated beyond SCN5A — identifying structural and developmental pathways in BrS beyond ion channel biology. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- **LQTS/QT interval:** NOS1AP is the most validated QT-modifier locus; mechanistically confirmed via NOS1 activity regulation in hiPSC-CMs and mouse models. 176 independent QT-SNPs identified in a 2022 multiancestry GWAS (n=252,977). ([[sources/gwas-arrhythmias-cmp-genes-2025]])
+## Detailed Discussion
 
-### Ancestry Limitation and Multi-Ancestry PRS
-- The majority of cardiac GWAS have been conducted in European-ancestry cohorts. GWAS-derived PRS systematically lose predictive accuracy in non-European populations due to LD structure differences and allele frequency divergence. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- Notable exceptions where multi-ancestry validation has been achieved: DCM PRS (Jurgens 2024) performs across European (OR 1.73), African (OR 1.61), and Admixed-American (OR 1.34) cohorts. BrS PRS (Ishikawa 2024) shows similar performance in European and Japanese populations. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- HCM and LQTS PRS remain predominantly European-ancestry validated; clinical application in non-European patients should be approached with caution. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
+### Inherited Disease GWAS Discoveries and Inverse Axis
 
-### CAD GWAS — Scale and Therapeutic Translation
+Methods pair SNP-array genotyping (imputation to 10–15M SNPs), fine-mapping/eQTL colocalization, multi-trait analysis (MTAG), and weighted [[concepts/Polygenic-Risk-Score|PRS]] construction ([[sources/gwas-arrhythmias-cmp-genes-2025|GWAS 2025]]).
 
-#### Discovery Scale
-- CAD GWAS meta-analyses have reached >180,000 affected individuals and >1 million total participants, yielding **346 genome-wide significant loci** — by far the largest GWAS catalogue of any cardiac disease. ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
-- Associated variants affect genes expressed across a wide spectrum of tissues (liver, vasculature, platelets, smooth muscle, macrophages, endothelium) — confirming that CAD is a multiorgan polygenic trait. ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
-- Many more loci remain undiscovered; lower-frequency variants, smaller effect sizes, and ancestry-specific alleles require even larger and more diverse cohorts + sequencing studies. ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
+| Condition | Scale / Key Loci | Key Biological Insight |
+| --- | --- | --- |
+| HCM | Multi-ancestry GWAS (Zheng 2025; OR 2.34/SD) | Novel non-sarcomere loci: *FHOD3*, *ALPK3*, *PLN*, *ACTN2*, *CSRP3* |
+| DCM | Multi-ancestry + MTAG (Jurgens 2024; OR 1.73 EUR / 1.61 AFR / 1.34 AMR) | Intermediate-effect *BAG3* p.C151R bridges common-to-rare spectrum |
+| Inverse HCM-DCM | Tadros et al. (*MYBPC3*, *ALPK3*, *FHOD3*) | Opposing alleles drive hypercontractility (HCM / mavacamten) vs hypocontractility (DCM / omecamtiv mecarbil) |
+| Brugada syndrome | 21 loci, 12 regions (Ishikawa 2024; OR 2.12/SD) | *HEY2* (RVOT transcription) and *MAPRE2* (microtubule/myofilament); European PRS transfers to Japanese |
+| QT / LQTS | 176 QT-SNPs (n=252,977); ~15% LQTS variance | *NOS1AP* validated mechanistically via NOS1 in hiPSC-CMs/mice (see [[concepts/Modifier-Genes\|Modifier Genes]]) |
 
-#### Genetics → Therapeutics Pipeline (CAD)
-- A general principle: medicines with human genetic support are more likely to obtain regulatory approval than those without. CAD genetics has directly produced: ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
-  - **LDLR** → statins (up-regulate hepatic LDL receptor)
-  - **PCSK9** (rare LOF reduces LDL-C + CAD) → PCSK9 inhibitors (alirocumab, evolocumab, inclisiran)
-  - **NPC1L1** (ezetimibe target gene variants associate with reduced CAD) → ezetimibe validated
-  - **ACLY** (bempedoic acid target gene variants associate with reduced CAD) → bempedoic acid validated
-  - **LPA** (strongest non-LDL CAD locus; determines Lp(a)) → RNA agents in CVOTs: olpasiran, muvalaplin, lepodisiran
-  - **ANGPTL3** (rare LOF → lower TG + CAD) → evinacumab (HoFH); multiple ANGPTL3 inhibitors in development
-  - **ANGPTL4, APOC3** (genetic LOF → lower TG + CAD) → APOC3 inhibitors (volanesorsen, olezarsen, plozasiran)
-  - **NLRP3 inflammasome** (MR-validated inflammatory pathway) → colchicine (COLCOT, LoDoCo2)
-- Emerging/preclinical targets: SVEP1 (vascular smooth muscle inflammation), ADAMTS7 (plaque formation; antibody + vaccine approaches), SH2B3/LNK (NETosis + thrombosis), CCM2 and TLNRD1 (endothelial atheroprotection). ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
+### CAD Genetics-to-Therapeutics Pipeline (346 Loci, >1M Participants)
 
-### Mendelian Randomization — Causal Inference from Genetics
+| Genetic Locus / Pathway | Resulting / Validated Therapeutic | Evidence / Status |
+| --- | --- | --- |
+| *LDLR* / *PCSK9* | Statins / evolocumab, alirocumab, inclisiran | Approved, CVOT-proven |
+| *NPC1L1* / *ACLY* | Ezetimibe / bempedoic acid | Approved, CVOT-proven |
+| *LPA* | Olpasiran, muvalaplin, lepodisiran | Strongest non-LDL locus; RNA agents in CVOTs |
+| *ANGPTL3* / *APOC3* | Evinacumab / olezarsen, plozasiran, volanesorsen | HoFH / severe HTG |
+| *NLRP3* inflammasome | Colchicine (COLCOT, LoDoCo2) | MR-validated inflammatory pathway |
+| Emerging targets | *SVEP1*, *ADAMTS7* (Ab/vaccine), *SH2B3/LNK*, *CCM2*, *TLNRD1* | Preclinical / early translation |
 
-#### Methodology
-- MR uses genetic variants associated with a putative exposure (e.g., LDL-C) as instrumental variables. If the exposure is causal, the genetic variant should predict disease to the extent that it affects the exposure. Allele randomisation at conception provides natural randomisation avoiding confounding. ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
+### Mendelian Randomization: Causal Drivers Versus Non-Causal Markers
 
-#### Validated Causal CAD Risk Factors (MR positive)
-- LDL-C, triglycerides, hypertension, obesity/BMI, lipoprotein(a), type 2 diabetes. ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
-- Shorter height: causal for increased CAD risk (MR confirmed; mechanism likely mediated via coronary artery diameter and endothelial shear stress). ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
-- Habitual alcohol consumption: causal for increased CAD risk (MR confirmed; contradicts moderate drinking cardioprotection hypothesis from observational studies). ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
+| MR Classification | Factors | Clinical Implication |
+| --- | --- | --- |
+| Validated causal CAD drivers | LDL-C, triglycerides, hypertension, BMI/obesity, Lp(a), T2D, shorter height (coronary diameter/shear), habitual alcohol (*ADH1B*) | Actionable modification targets; refutes moderate-alcohol J-curve |
+| Non-causal biomarkers (MR null) | HDL-C, CRP, vitamin D, uric acid | Explains failed HDL-raising CETP/niacin CVOTs; risk markers rather than mediators |
 
-#### Biomarkers Deprioritised by MR — NOT Causal Despite Epidemiologic Correlation
-- **HDL-C**: Strong epidemiologic correlation; all HDL-raising trials failed (niacin, CETP inhibitors). MR confirms HDL-C genetic variants do not causally reduce CAD risk. ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
-- **C-reactive protein (CRP)**: Epidemiologically associated; but genetically elevated CRP does not cause CAD — CRP is a risk marker, not a mediator. ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
-- **Vitamin D**: MR studies do not support a causal role in CAD. ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
-- **Uric acid**: Causal association with cardiometabolic conditions not confirmed by MR for CAD. ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
+## Other Subtopics & Evidences
 
-### PRS as Complement to Rare Variant Testing
-- PRS and rare variant testing are complementary, not mutually exclusive, risk stratification tools. A high PRS in a genotype-negative patient provides risk information that rare variant testing cannot; a pathogenic rare variant confers risk independent of PRS. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- In HCM and DCM, PRS predicts adverse outcomes (death, clinical progression, hospitalization) independent of rare variant status — supporting the use of PRS in disease monitoring, not only diagnosis. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- In LQTS, 75% of individuals with marked QTc prolongation lack both a high PRS and a rare pathogenic variant — confirming that environmental factors (drugs, electrolytes, autonomic) dominate even "unexplained" QTc prolongation. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
+- **Rare-plus-common complementarity:** In HCM/DCM, PRS predicts progression independent of rare variants, whereas 75% of marked unexplained QTc prolongation lacks both high PRS and rare pathogenic variants ([[sources/gwas-arrhythmias-cmp-genes-2025|GWAS 2025]]).
 
-## Contradictions / Open Questions
-- **HDL-C epidemiologic correlation vs MR null — a major paradigm correction:** Observational studies and earlier trials strongly implicated low HDL-C as a causal CAD risk factor. MR definitively shows HDL-C is a non-causal marker — multiple genetic variants that raise HDL-C show no association with reduced CAD. This explains why CETP inhibitors (torcetrapib, dalcetrapib, evacetrapib) that raised HDL-C by >100% failed in CVOTs. The epidemiologic association is real (HDL-C tracks with other protective factors) but not mechanistically actionable. ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
-- **Alcohol consumption — MR reverses moderate-drinking cardioprotection hypothesis:** Observational studies suggested moderate alcohol intake was cardioprotective (J-shaped curve). MR analysis using alcohol-metabolising gene variants (ADH1B) as instruments shows habitual alcohol consumption causally increases CAD risk. The observational J-curve likely reflects confounding from lifestyle factors associated with moderate drinkers. ([[sources/inherited-basis-cad-nejm-2026]], rating: high)
-- **PRS predicts ECG phenotype, not arrhythmic events, in BrS:** The BrS PRS (Ishikawa 2024) predicts spontaneous type 1 ECG and positive SCB provocation test but NOT VF or SCD. This fundamental dissociation means GWAS can explain why most BrS is "genotype-negative" but cannot resolve who needs an ICD — which remains the most clinically urgent question. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- **Polygenic threshold for clinical action undefined:** Unlike rare pathogenic variants, there are no consensus thresholds for PRS score values that should trigger clinical intervention (ICD, prophylactic therapy, more intensive surveillance) in any inherited cardiac condition. The OR per SD metric is informative at the population level but not actionable for individual patients without prospective clinical trial validation. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- **PRS integration with monogenic architecture — no validated algorithm:** How to combine a patient's PRS (polygenic risk) with their rare variant carrier status into a single risk estimate for clinical decision-making has not been validated in any inherited cardiac condition. The spectrum model is proposed but lacks a clinical algorithm. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
-- **Sample size gap for rare cardiac diseases:** Achieving genome-wide significance in rare diseases (HCM prevalence ~0.2%, BrS ~0.05%) requires extremely large case cohorts that are difficult to assemble. Published HCM and BrS GWAS have been substantially underpowered compared to common disease GWAS (CAD, AF); many true loci remain undetected. ([[sources/gwas-arrhythmias-cmp-genes-2025]])
+## Knowledge Gaps
 
-## Connections
-- Related to [[concepts/Polygenic-Risk-Score]]
-- Related to [[concepts/Familial-Hypercholesterolemia]] — GWAS validated PCSK9/LDLR/NPC1L1/ACLY as drug targets; monogenic-polygenic CAD spectrum
-- Related to [[concepts/Dyslipidemia]] — LDL-C, Lp(a), TG as MR-validated causal targets; HDL-C deprioritised
-- Related to [[concepts/Lipoprotein-a]] — LPA locus; strongest non-LDL CAD GWAS signal
-- Related to [[entities/HCM]]
-- Related to [[entities/DCM]]
-- Related to [[entities/Brugada-Syndrome]]
-- Related to [[entities/Long-QT-Syndrome]]
-- Related to [[entities/NOS1AP]]
-- Related to [[entities/Chronic-Coronary-Disease]]
-- Related to [[concepts/Channelopathies]]
-- Related to [[concepts/Genetic-Testing-in-Cardiomyopathy]]
-- Related to [[concepts/CRISPR-Cas9-in-Channelopathies]]
+- **Underpowered rare-disease GWAS & ancestry bias:** HCM and BrS GWAS remain small compared with CAD (>1M); HCM and LQTS PRS remain mostly European-derived.
+- **No validated action thresholds:** Combining monogenic alleles with continuous PRS lacks prospective clinical algorithms; opposing HCM-DCM drug axes raise theoretical phenotype-shift questions.
 
-## Sources
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Cardiogenetics]] · [[concepts/Polygenic-Risk-Score]] · [[concepts/Modifier-Genes]] · [[concepts/Familial-Hypercholesterolemia]] · [[concepts/Dyslipidemia]] · [[concepts/Lipoprotein-a]]
+- [[entities/HCM]] · [[entities/DCM]] · [[entities/Brugada-Syndrome]] · [[entities/Long-QT-Syndrome]] · [[entities/Chronic-Coronary-Disease]] · [[concepts/Channelopathies]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Cardiac-Gene-Editing]]
+
+### Sources
 - [[sources/gwas-arrhythmias-cmp-genes-2025]]
 - [[sources/inherited-basis-cad-nejm-2026]]

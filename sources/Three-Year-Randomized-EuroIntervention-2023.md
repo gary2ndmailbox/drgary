@@ -84,7 +84,7 @@ chronic total occlusion, percutaneous coronary intervention, optimal medical the
 
 ## Key Entities Mentioned
 - [[entities/Chronic-Coronary-Disease]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - EuroCTO trial
 - DECISION-CTO trial

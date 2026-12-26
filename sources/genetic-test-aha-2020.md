@@ -128,10 +128,10 @@ AHA Scientific Statements, aneurysm, arrhythmia, cardiomyopathy, cardiovascular 
 ## Key Concepts Mentioned
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — comprehensive framework; gene panels by cardiomyopathy subtype
 - [[concepts/Cascade-Family-Screening]] — principles and implementation of cascade genetic and clinical testing
-- [[concepts/Variant-Reclassification]] — ACMG classification; VUS management; re-evaluation responsibility
-- [[concepts/Incidental-Cardiovascular-Variants]] — ACMG 59 CVD genes; management of secondary findings
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — ACMG classification; VUS management; re-evaluation responsibility
+- [[concepts/Incidental-and-Secondary-Cardiovascular-Variants|Incidental Cardiovascular Variants]] — ACMG 59 CVD genes; management of secondary findings
 - [[concepts/Familial-Hypercholesterolemia]] — FH genetic testing criteria; cascade screening
-- [[concepts/Cardiogenetic-Centers]] — expertise model for genetic testing and counselling
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Cardiogenetic Centers]] — expertise model for genetic testing and counselling
 
 ## Key Entities Mentioned
 - [[entities/HCM]] — definitive gene panel (8 genes); ClinGen curation; genotype-guided management

@@ -114,7 +114,7 @@ Inherited arrhythmias; inherited cardiomyopathies; GWAS; polygenic risk score; h
 - [[concepts/Modifier-Genes]] — NOS1AP and BAG3 common variants as GWAS-derived modifiers
 - [[concepts/Cascade-Family-Screening]] — PRS complements genetic cascade in gene-negative relatives
 - [[concepts/iPSC-Derived-Cardiomyocytes]] — functional validation of GWAS hits
-- [[concepts/CRISPR-Cas9-in-Channelopathies]] — mentioned for validation of GWAS loci
+- [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — mentioned for validation of GWAS loci
 - [[concepts/Pharmacological-Provocation-Testing]] — BrS PRS predicts ajmaline-induced Type I ECG
 
 ## Key Entities Mentioned
@@ -122,7 +122,7 @@ Inherited arrhythmias; inherited cardiomyopathies; GWAS; polygenic risk score; h
 - [[entities/DCM]] — GWAS loci (BAG3/HSPB7); inverse HCM-DCM loci; PRS validation across ancestries
 - [[entities/Brugada-Syndrome]] — oligogenic reframing; 21 loci; HEY2/MAPRE2; PRS predicts phenotype not lethal events
 - [[entities/Long-QT-Syndrome]] — NOS1AP as key modifier; diLQT PRS clinical utility
-- [[entities/NOS1AP]] — most validated QTc modifier; mechanistically confirmed in hiPSC-CMs
+- [[concepts/Modifier-Genes|NOS1AP]] — most validated QTc modifier; mechanistically confirmed in hiPSC-CMs
 - [[entities/MYBPC3]] — HCM GWAS-validated; inverse DCM risk locus
 - [[entities/MYH7]] — common variation confirmed by HCM GWAS
 - [[entities/SCN5A]] — BrS explains only 30%; SCN5A–SCN10A hotspot in GWAS

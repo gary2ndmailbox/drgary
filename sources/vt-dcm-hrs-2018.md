@@ -108,7 +108,7 @@ Catheter ablation; Dilated cardiomyopathy; Implantable cardioverter-defibrillato
 - [[entities/Amiodarone]] — first-line antiarrhythmic for recurrent VT
 - [[concepts/Sudden-Cardiac-Death]] — the outcome being prevented
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — testing indications in DCM
-- [[entities/LMNA]], [[entities/PLN]], [[entities/FLNC]], [[entities/DES]] — arrhythmic DCM genes
+- [[entities/LMNA]], [[entities/PLN]], [[entities/FLNC]], [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]] — arrhythmic DCM genes
 
 ## Key Entities Mentioned
 - HELIOS Heart Center – University of Leipzig — first author's institution

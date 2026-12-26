@@ -90,7 +90,7 @@ in-stent restenosis, paclitaxel-coated balloon, drug-coated balloon, target lesi
 ## Key Entities Mentioned
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - AGENT IDE trial
 - ISAR-DESIRE 3 trial

@@ -105,7 +105,7 @@ hypertrophic cardiomyopathy (HCM), sudden cardiac death (SCD), ion channel, reen
 - [[concepts/HCM-Mechanism]] — three-ion-channel mechanism (↑INaL, ↑ILTCC, ↓K⁺ currents) and calcium homeostasis (myofilament Ca²⁺ sensitivity, SR Ca²⁺ overload, EADs/DADs); CaMKII-mediated link to gene mutations
 - [[concepts/HCM-Risk-SCD]] — limitations of existing risk models for early-stage HCM
 - [[concepts/iPSC-Derived-Cardiomyocytes]] — HCM-specific applications including CRISPR Ca²⁺ reporter lines
-- [[concepts/CRISPR-Cas9-in-Channelopathies]] — CRISPR Ca²⁺ indicator knock-in; platform for HCM functional genomics
+- [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — CRISPR Ca²⁺ indicator knock-in; platform for HCM functional genomics
 - [[concepts/Sudden-Cardiac-Death]] — HCM-specific SCD epidemiology; young patients; first manifestation
 - [[concepts/Cardiac-Action-Potential]] — APD prolongation, EADs, DADs, triangular AP morphology
 

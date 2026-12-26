@@ -100,10 +100,10 @@ Gene editing therapy, CRISPR-Cas9, base editing, prime editing, epigenome editin
 - Almost no cardiovascular GET evidence beyond Phase 1; several programs (CTX320, CTX340, VERVE-301) are described from company announcements rather than peer-reviewed data
 
 ## Key Concepts Mentioned
-- [[concepts/CRISPR-Cas9-in-Channelopathies]] — central editing platform
+- [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — central editing platform
 - [[concepts/AAV-Gene-Delivery]] — cardiac delivery vehicle; key limitations
 - [[concepts/Gene-Silencing-Therapy]] — contrasted with GET (silencing = transient; editing = permanent)
-- [[concepts/Gene-Editing-Risk-Benefit-Framework]] — patient selection; clinical trial design
+- [[concepts/Cardiac-Gene-Editing|Gene Editing Risk Benefit Framework]] — patient selection; clinical trial design
 - [[concepts/Lipid-Gene-Therapy]] — PCSK9/ANGPTL3/LPA/APOC3 editing trials
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — access barriers; ~1% testing rate
 - [[concepts/Danon-Disease]] — clinical AAV9 trial context

@@ -95,7 +95,7 @@ orbital atherectomy, balloon angioplasty, severe coronary artery calcification, 
 ## Key Entities Mentioned
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - ECLIPSE trial
 - ROTAXUS trial

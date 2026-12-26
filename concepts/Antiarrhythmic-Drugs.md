@@ -112,7 +112,7 @@ AAD safety depends on underlying substrate: agents safe in structurally normal h
 - [[concepts/Torsades-de-Pointes]]
 - [[concepts/Amiodarone-Induced-Thyroid-Disorders]]
 - [[concepts/Amiodarone-Pulmonary-Toxicity]]
-- [[concepts/Precision-Medicine-LQTS]]
+- [[entities/Long-QT-Syndrome|Precision Medicine LQTS]]
 - [[concepts/Channelopathies]]
 
 ### Sources

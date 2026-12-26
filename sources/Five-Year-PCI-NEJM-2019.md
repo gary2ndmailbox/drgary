@@ -118,7 +118,7 @@ EXCEL trial, left main coronary artery disease, percutaneous coronary interventi
 - [[concepts/Complex-PCI-Lesions]]
 - [[concepts/DAPT-Strategies]]
 - [[entities/Chronic-Coronary-Disease]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - [[entities/Ischemic-Stroke]]
 

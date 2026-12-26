@@ -127,8 +127,8 @@ Cardiomyopathy, genetics, genetic analysis, practice guideline, secondary findin
 ## Key Concepts Mentioned
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — systematic framework established by this guideline
 - [[concepts/Cascade-Family-Screening]] — 3-generation pedigree, serial phenotypic screening intervals, cascade genetic testing rules
-- [[concepts/Variant-Reclassification]] — VUS cannot be used for predictive testing; downgrading P/LP to VUS has major clinical implications; segregation data essential for reclassification
-- [[concepts/Cardiogenetic-Centers]] — expert multidisciplinary centres recommended; telemedicine as alternative
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — VUS cannot be used for predictive testing; downgrading P/LP to VUS has major clinical implications; segregation data essential for reclassification
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Cardiogenetic Centers]] — expert multidisciplinary centres recommended; telemedicine as alternative
 - [[entities/Cardiomyopathy|Cardiomyopathy]] — phenotype-first classification drives gene panel selection and interpretation
 
 ## Key Entities Mentioned

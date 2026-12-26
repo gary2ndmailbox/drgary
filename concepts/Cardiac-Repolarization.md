@@ -111,14 +111,14 @@ Population QT interval heritability ranges from 25 to 50% ([[sources/repolarisat
 - [[concepts/Drug-Induced-Arrhythmia]]: *I*Kr blockade, repolarization reserve depletion, and TdP prevention
 - [[concepts/ST-T-Changes]]: primary versus secondary ECG waveforms and ischemic injury currents
 - [[concepts/Cardiac-Memory]]: persistent secondary T-wave changes mediated by epicardial phase 1 notch remodeling
-- [[concepts/Sex-Differences-in-Channelopathies]]: hormonal modulation of *I*Kr, *I*Ks, *I*to, and arrhythmia risk
+- [[concepts/Channelopathies|Sex Differences in Channelopathies]]: hormonal modulation of *I*Kr, *I*Ks, *I*to, and arrhythmia risk
 - [[entities/Long-QT-Syndrome]]: diagnostic criteria, Schwartz Score, and genotype-specific management
 - [[entities/Short-QT-Syndrome]]: abbreviated repolarization, ECG signatures, and risk stratification
 - [[entities/Brugada-Syndrome]]: *CACNA1C*/*CACNB2* overlap phenotype with short QTc
 - [[entities/SCN5A]]: *I*NaLate gain-of-function driving LQT3 delayed T-wave onset
 - [[entities/KCNQ1]]: *I*Ks loss-of-function driving exercise-triggered LQT1
 - [[entities/KCNH2]]: *I*Kr loss-of-function driving LQT2 bifid T-waves and drug-induced TdP
-- [[entities/KCNJ2]]: *I*K1 subunit linked to Andersen-Tawil syndrome (LQT7) and SQT3
+- [[entities/Andersen-Tawil-Syndrome|KCNJ2]]: *I*K1 subunit linked to Andersen-Tawil syndrome (LQT7) and SQT3
 
 ### Sources
 

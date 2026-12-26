@@ -148,7 +148,7 @@ First-degree relatives of DCM index patient should be screened with ECG + echoca
 - [[concepts/Cascade-Family-Screening]] — Pinto 2016 relative diagnostic criteria
 - [[concepts/VA-Risk-Stratification-DCM]] — gene-specific ICD thresholds
 - [[concepts/Late-Gadolinium-Enhancement]] — LGE as diagnostic and prognostic marker
-- [[concepts/ClinGen-Gene-Disease-Validity]] — gene-disease validity curation referenced
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]] — gene-disease validity curation referenced
 
 ## Key Entities Mentioned
 - [[entities/DCM]] — primary subject; Pinto criteria, LVRR data, gene table, exercise echo, sports criteria

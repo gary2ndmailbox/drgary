@@ -118,9 +118,9 @@ Genetic testing • Atrial fibrillation • Cardiomyopathy • Rare variants •
 - [[concepts/Early-Onset-Atrial-Fibrillation]] — primary clinical phenotype under review; yield and definition
 - [[concepts/Genetic-Testing-in-AF]] — framework for testing, gene selection, and clinical integration
 - [[concepts/Cascade-Family-Screening]] — enabled by identification of P/LP variant in proband
-- [[concepts/Variant-Reclassification]] — fluid pathogenicity of variants over time; 7.3% cardiomyopathy variants reclassified 2011–2021
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — fluid pathogenicity of variants over time; 7.3% cardiomyopathy variants reclassified 2011–2021
 - [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]] — primary atrial myopathy concept, MYL4/RBM20/sarcomere gene mechanisms
-- [[concepts/Cardiogenetic-Centers]] — interdisciplinary team model for implementation
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Cardiogenetic Centers]] — interdisciplinary team model for implementation
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — cardiomyopathy genetic testing as the comparator framework
 
 ## Key Entities Mentioned
@@ -135,7 +135,7 @@ Genetic testing • Atrial fibrillation • Cardiomyopathy • Rare variants •
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — PKP2 truncating variants enriched in EOAF; exercise restriction
 - [[entities/HCM]] — MYBPC3/MYH7 variants enriched in EOAF; sarcomere variants → AF and atrial myopathy
 - [[entities/Atrial-Fibrillation]] — primary disease; Class IIb recommendation for genetic testing ≤45 years (ACC/AHA 2023)
-- [[entities/MYH6]] — atrial-predominant myosin; enriched in EOAF
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH6]] — atrial-predominant myosin; enriched in EOAF
 
 ## Wiki Pages Updated
 - wiki/sources/genetic-eoaf-ehj-2024.md — created (this page)

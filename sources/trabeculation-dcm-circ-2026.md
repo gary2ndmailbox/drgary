@@ -109,7 +109,7 @@ Cardiomyopathy · dilated · embolism · genes · prognosis
 
 ## Key Entities Mentioned
 
-[[entities/DCM]] · [[entities/TTN]] · [[entities/MYH7]] · [[entities/MYBPC3]] · [[entities/LMNA]] · [[entities/FLNC]] · [[entities/DSP]] · [[entities/DES]] · [[entities/SCN5A]] · [[entities/PLN]]
+[[entities/DCM]] · [[entities/TTN]] · [[entities/MYH7]] · [[entities/MYBPC3]] · [[entities/LMNA]] · [[entities/FLNC]] · [[entities/DSP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]] · [[entities/SCN5A]] · [[entities/PLN]]
 
 Named but unlinked: *BAG3* · *RBM20* · *TNNC1* · *TNNT2* · fractal dimension · Petersen criteria · MESA
 

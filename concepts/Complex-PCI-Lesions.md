@@ -90,7 +90,7 @@ Both [[sources/2021-ACC-AHA-Circ-2022|2021 ACC/AHA/SCAI]] (COR 1/A) and [[source
 - [[concepts/DAPT-Strategies]]: antithrombotic intensity and duration after complex PCI
 - [[concepts/PCI-vs-CABG]]: CABG versus PCI selection and LMCA modality comparison
 - [[entities/Chronic-Coronary-Disease]]: background medical therapy and symptom-driven revascularization
-- [[entities/DES]]: stent platform context
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]: stent platform context
 
 ### Sources
 - [[sources/Stepwise-Provisional-Versus-Circ-2025]] (EBC MAIN 3-Year, primary LMCA bifurcation trial, rating: high)

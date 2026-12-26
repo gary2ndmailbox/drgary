@@ -135,7 +135,7 @@ Over a median of 3.2 years, an initial invasive strategy did not reduce the risk
 - Unstable angina
 - Resuscitated cardiac arrest
 - [[concepts/Coronary-Revascularization|Unprotected left main coronary artery disease]]
-- Drug-eluting stents ([[entities/DES]])
+- Drug-eluting stents ([[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]])
 - Percutaneous coronary intervention (PCI)
 - Coronary artery bypass grafting (CABG)
 - Coronary CT angiography

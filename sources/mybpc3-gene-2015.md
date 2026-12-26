@@ -90,10 +90,10 @@ MYBPC3; cardiac myosin-binding protein C; cardiomyopathies; hypertrophy; posttra
 - CRISPR iPSC experiments mentioned as "under investigation" — no data reported in this paper.
 
 ## Key Concepts Mentioned
-- [[concepts/Haploinsufficiency]] — central pathomechanism for truncating MYBPC3 mutations
-- [[concepts/Sarcomere-Biology]] — cMyBP-C structural role in cardiac sarcomere
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Haploinsufficiency]] — central pathomechanism for truncating MYBPC3 mutations
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]] — cMyBP-C structural role in cardiac sarcomere
 - [[concepts/AAV-Gene-Delivery]] — gene replacement and exon skipping vector platform
-- [[concepts/CRISPR-Cas9-in-Channelopathies]] — CRISPR genome editing discussed as emerging approach
+- [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — CRISPR genome editing discussed as emerging approach
 
 ## Key Entities Mentioned
 - [[entities/MYBPC3]] — primary subject of review

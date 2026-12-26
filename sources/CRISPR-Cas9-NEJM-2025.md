@@ -107,8 +107,8 @@ Percent change in ANGPTL3 was measured at 30 days; lipid biomarker changes are r
 ## Key Concepts Mentioned
 - [[concepts/ANGPTL3-Inhibition]] — the target; this is the first clinical ANGPTL3 gene-editing trial, providing primary data for a therapy the wiki previously knew only via review articles
 - [[concepts/Lipid-Gene-Therapy]] — in vivo CRISPR-Cas9 editing of a hepatic lipid gene via LNP; the ANGPTL3 arm of the clinical GET landscape
-- [[concepts/Gene-Editing-Risk-Benefit-Framework]] — a worked example of the irreversibility trade-off: one-time durable therapy against 15-year regulatory follow-up
-- [[concepts/CRISPR-Cas9-in-Channelopathies]] — same editing platform, different target organ and delivery route (LNP to liver, not AAV to myocardium)
+- [[concepts/Cardiac-Gene-Editing|Gene Editing Risk Benefit Framework]] — a worked example of the irreversibility trade-off: one-time durable therapy against 15-year regulatory follow-up
+- [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — same editing platform, different target organ and delivery route (LNP to liver, not AAV to myocardium)
 - [[concepts/Familial-Hypercholesterolemia]] — 40% of the enrolled population; the eventual target indication
 - [[concepts/Hypertriglyceridemia-Management]] — −55.2% triglycerides at the highest dose; addresses the limited effectiveness of existing oral TG therapies
 - [[concepts/Dyslipidemia]] — context for where durable gene editing might sit relative to statins, ezetimibe, PCSK9 inhibitors and siRNA

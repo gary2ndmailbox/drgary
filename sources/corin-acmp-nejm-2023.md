@@ -80,7 +80,7 @@ Corin, atrial natriuretic peptide, ANP, proANP, NT-proANP, BNP, ENaC, left atria
 - [[entities/Atrial-Fibrillation]] — AF as a sequela of atrial fibrosis in CORIN LOF
 
 ## Key Entities Mentioned
-- [[entities/CORIN]] — homozygous LOF variant; ANP-converting enzyme; cardiac natriuretic peptide system
+- [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|CORIN]] — homozygous LOF variant; ANP-converting enzyme; cardiac natriuretic peptide system
 - [[entities/Hypertension]] — primary presentation; ENaC-mediated sodium retention mechanism
 - [[entities/PKP2]] — heterozygous variant of uncertain significance in Patient 1
 

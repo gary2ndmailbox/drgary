@@ -105,7 +105,7 @@ exons, humans, incidence, phenotype, treatment outcome
 ## Key Concepts Mentioned
 - [[concepts/VT-Management]] — hallmark CPVT arrhythmia; 315/321 patients with stress testing had polymorphic VT
 - [[concepts/Sudden-Cardiac-Death]] — 30–50% CPVT mortality by age 40; positive family history in 349/492 patients
-- [[concepts/Variant-Reclassification]] — VUS "genetic purgatory" in RYR2; database foundation for ML pathogenicity predictor
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — VUS "genetic purgatory" in RYR2; database foundation for ML pathogenicity predictor
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — invasive therapy option for β-blocker-refractory CPVT
 - [[concepts/Cascade-Family-Screening]] — HRS/EHRA consensus recommendation for all CPVT probands
 - [[concepts/Sports-Cardiology-SDM]] — de novo variant SCA implications for family screening and exercise guidance

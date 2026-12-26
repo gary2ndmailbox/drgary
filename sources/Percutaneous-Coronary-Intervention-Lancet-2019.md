@@ -75,7 +75,7 @@ SYNTAXES, SYNTAX trial, three-vessel coronary artery disease, left main coronary
 
 ## Key Concepts Mentioned
 - [[entities/Chronic-Coronary-Disease]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/Ischemic-Stroke]]

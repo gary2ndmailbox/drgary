@@ -99,7 +99,7 @@ Hypertrophic cardiomyopathy, obstructive HCM, aficamten, metoprolol, beta-blocke
 
 ## Key Concepts Mentioned
 - [[concepts/LVOTO]] — primary pathophysiology addressed; aficamten reduces LVOTO, metoprolol does not despite HR reduction
-- [[concepts/Sarcomere-Biology]] — cardiac myosin inhibition as the mechanistic target; aficamten reduces cross-bridge cycling
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]] — cardiac myosin inhibition as the mechanistic target; aficamten reduces cross-bridge cycling
 - [[concepts/Septal-Reduction-Therapy]] — context: beta-blockers and myosin inhibitors are alternatives before considering SRT
 
 ## Key Entities Mentioned

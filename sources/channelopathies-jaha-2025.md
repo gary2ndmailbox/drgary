@@ -90,11 +90,11 @@ cardiac electrophysiology, channelopathies, heart rhythm disorders, inherited ar
 - [[concepts/Torsades-de-Pointes]] — polymorphic VT pattern characteristic of LQTS
 - [[concepts/VT-Management]] — hallmark arrhythmia of CPVT
 - [[entities/Long-QT-Syndrome]] — LQTS diagnostic criteria and Schwartz Score
-- [[concepts/Shanghai-Score-System]] — diagnostic scoring for BrS and ERS
+- [[entities/Brugada-Syndrome|Shanghai Score System]] — diagnostic scoring for BrS and ERS
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — surgical intervention for LQTS and CPVT; thoracoscopic lower 2/3 left stellate ganglion resection
 - [[concepts/iPSC-Derived-Cardiomyocytes]] — disease modeling and drug testing platform
-- [[concepts/CRISPR-Cas9-in-Channelopathies]] — gene editing application for LQTS and CPVT
-- [[concepts/Sex-Differences-in-Channelopathies]] — estrogen inhibits IKr (prolongs QT); testosterone reduces QT; postpartum is peak risk period for LQTS women; males aged 10–12 have 4× higher arrhythmic risk
+- [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — gene editing application for LQTS and CPVT
+- [[concepts/Channelopathies|Sex Differences in Channelopathies]] — estrogen inhibits IKr (prolongs QT); testosterone reduces QT; postpartum is peak risk period for LQTS women; males aged 10–12 have 4× higher arrhythmic risk
 
 ## Key Entities Mentioned
 - [[entities/Long-QT-Syndrome]] — most prevalent channelopathy; 17 subtypes; detailed treatment algorithm
@@ -108,7 +108,7 @@ cardiac electrophysiology, channelopathies, heart rhythm disorders, inherited ar
 - [[entities/CASQ2]] — second most common CPVT gene (2–5%); loss-of-function; autosomal recessive; regulates Ca²⁺ buffering and RYR2; target of active AAV gene therapy
 - [[entities/KCNQ1]] — LQT1 gene (loss-of-function, 30–35%); slow delayed rectifier IKs; also gain-of-function → SQTS2; homozygous → Jervell and Lange-Nielsen syndrome
 - [[entities/KCNH2]] — LQT2 gene (loss-of-function, 25–30%); IKr rapid delayed rectifier; pore-region variants carry highest event risk; gain-of-function → SQTS1
-- [[entities/KCNJ2]] — LQT7 (Andersen-Tawil syndrome, loss-of-function); also SQTS3 and minor CPVT gene; encodes Kir2.1 inward rectifier
+- [[entities/Andersen-Tawil-Syndrome|KCNJ2]] — LQT7 (Andersen-Tawil syndrome, loss-of-function); also SQTS3 and minor CPVT gene; encodes Kir2.1 inward rectifier
 - `CACNA1C` — LQT8 (Timothy syndrome, gain-of-function); loss-of-function in BrS (6.6%), ERS (4.1%), SQTS4; encodes Cav1.2 L-type calcium channel α-subunit
 - `CALM1` — LQT14 and CPVT; gain-of-function → abnormal calcium signalling; autosomal sporadic/dominant. See [[concepts/Calmodulinopathy]]
 

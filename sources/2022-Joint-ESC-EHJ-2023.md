@@ -90,7 +90,7 @@ ESC/EACTS, left main coronary artery disease, guideline review, percutaneous cor
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/Type-2-Diabetes]]
 - [[entities/HFrEF]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Ischemic-Stroke]]
 - [[concepts/Imaging-Guided-PCI]]
 - [[concepts/DAPT-Strategies]]

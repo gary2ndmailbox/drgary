@@ -73,15 +73,15 @@ Short QT syndrome, long QT syndrome, antiarrhythmic drugs, gene variants, genoty
 - [[concepts/Cardiac-Action-Potential]]
 - [[concepts/Cardiac-Repolarization]]
 - [[concepts/iPSC-Derived-Cardiomyocytes]]
-- [[concepts/ClinGen-Gene-Disease-Validity]]
-- [[concepts/Precision-Medicine-LQTS]]
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]]
+- [[entities/Long-QT-Syndrome|Precision Medicine LQTS]]
 
 ## Key Entities Mentioned
 - [[entities/Short-QT-Syndrome]]
 - [[entities/Long-QT-Syndrome]]
 - [[entities/KCNH2]]
 - [[entities/KCNQ1]]
-- [[entities/KCNJ2]]
+- [[entities/Andersen-Tawil-Syndrome|KCNJ2]]
 - [[entities/SCN5A]]
 - [[entities/Flecainide]]
 - [[entities/Brugada-Syndrome]]

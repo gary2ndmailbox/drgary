@@ -2,59 +2,59 @@
 dg-publish: true
 title: "Gene Silencing Therapy"
 tags: [gene-therapy, channelopathies, RNA-interference, precision-medicine, RNA-therapeutics]
-last_updated: 2026-10-29
-summary: "Gene silencing therapy (GST) is a class of gene therapy that attenuates expression of a target gene at the RNA level without altering the underlying DNA sequence."
+last_updated: 2026-12-26
+aliases: ["RNA Interference", "Antisense Oligonucleotide Therapy", "GST"]
+summary: "Reversible RNA-level attenuation (ASOs, siRNA, shRNA, CRISPRi, dominant-negative transfer) for gain-of-function and hepatic targets, spanning proven mortality benefit (vutrisiran ATTR-CM) to fatty-acid-conjugated cardiac programs (PLN PULSE Phase I)."
 ---
 
 # Gene Silencing Therapy
 
-## Definition
-Gene silencing therapy (GST) is a class of gene therapy that attenuates expression of a target gene at the RNA level without altering the underlying DNA sequence. It is primarily used to counteract gain-of-function or dominant-negative mutations. Key modalities include antisense oligonucleotides (ASOs), RNA interference (RNAi via siRNA/shRNA), and CRISPR interference (CRISPRi).
+## Introduction
 
-## Key Concepts
-- **Antisense oligonucleotides (ASOs):** Single-stranded DNA or RNA sequences that bind complementary mRNA, promoting RNase H-mediated degradation or blocking translation. Deliverable without viral vectors. ([[sources/gene-therapy-arrhythmia-2025]])
-- **PLN-R14del ASO (cardiomyopathy proof-of-concept):** In PLN-R14del mice, PLN-ASO prevented PLN protein aggregation, reduced cardiac dysfunction and improved survival — the leading RNA-level candidate for this treatment-resistant DCM subtype. ([[sources/DCM-Lancet-2023]], rating: very high)
-- **Small interfering RNA (siRNA):** Double-stranded RNA incorporated into the RISC complex that cleaves complementary target mRNA. Used to silence mutant CASQ2-R33Q in CPVT: siRNA reduced mutant mRNA/protein by ~60% and prevented arrhythmias after 3 injections every 2 weeks (Bongianino 2017). ([[sources/gene-therapy-arrhythmia-2025]])
-- **Short hairpin RNA (shRNA):** Viral-vector-encoded siRNA precursor enabling stable, long-term gene silencing. Core component of SupRep therapy — shRNA silences both WT and mutant endogenous transcripts, paired with shRNA-immune replacement cDNA. ([[sources/gene-therapy-arrhythmia-2025]])
-- **CRISPRi:** Uses a catalytically inactive Cas9 (dCas9) with a guide RNA to block transcription without cleaving DNA. Emerging tool for cardiac gene silencing. ([[sources/gene-therapy-arrhythmia-2025]])
-- **Allele-specific silencing:** Targets only the pathogenic allele by exploiting SNPs near the mutation site. Applied to RYR2 in CPVT1 — suppressed arrhythmias and restored junctional SR ultrastructure (Bongianino 2017). Limitation: variant-specific constructs needed for each mutation, impractical in highly heterogeneous diseases. ([[sources/gene-therapy-arrhythmia-2025]])
-- **Dominant-negative gene transfer** (a form of GST): Delivery of a non-functional dominant-negative protein that outcompetes the endogenous channel. Examples in AF: dominant-negative KCNH2-G628S prolonged atrial APD and reduced AF inducibility in porcine models. ([[sources/gene-therapy-arrhythmia-2025]])
-- GST is combined with replacement cDNA in SupRep therapy to achieve mutation-agnostic treatment of heterozygous channelopathies. ([[sources/gene-therapy-arrhythmia-2025]])
-- **Clinical-stage siRNA — inclisiran (PCSK9):** N-acetylgalactosamine (GalNAc)-conjugated siRNA targeting PCSK9 mRNA in hepatocytes; 2'-O-methyl modifications improve stability and reduce immunogenicity; phase II trial showed sustained LDL-C reduction at 240 days after only 2 doses; liver targeting via GalNAc limits cardiac use. ([[sources/noncoding-rna-aha-2020]] — high)
-- **Clinical-stage siRNA — patisiran (TTR):** Lipid nanoparticle–delivered siRNA targeting transthyretin; phase III trial demonstrated improvement across multiple clinical endpoints in ATTR amyloidosis; first approved RNA therapeutic for a cardiovascular-adjacent condition. ([[sources/noncoding-rna-aha-2020]] — high)
-- **Clinical-stage siRNA — vutrisiran (TTR; HELIOS-B, NEJM 2025):** Next-generation GalNAc-siRNA (subcutaneous 25 mg Q12W) targeting hepatic TTR mRNA. Differs from patisiran (lipid nanoparticle IV) in delivery route and chemistry: phosphonothioate linkages + triantennary GalNAc ligand binding asialoglycoprotein receptor + increased 2'-O-methyl content → quarterly SC dosing. Achieves 81% serum TTR knockdown. Phase 3 HELIOS-B RCT (n=655): HR 0.72 for all-cause death + recurrent CV events (P=0.01); HR 0.65 for all-cause mortality through 42 months (P=0.01); 6MWT +26.5 m; KCCQ-OS +5.8 pts — all vs placebo in ATTR-CM. First siRNA therapeutic with proven mortality benefit in cardiac disease. ([[sources/vutrisiran-attrcm-heliosb-nejm-2025]] — very high)
-- **Clinical-stage siRNA — zilebesiran (angiotensinogen):** the same GalNAc-hepatocyte logic as inclisiran, aimed at a haemodynamic rather than a metabolic target. A single subcutaneous dose of 800 mg suppressed serum angiotensinogen by >90% for 24 weeks and lowered 24-hour ambulatory pressure by −22.5/−10.8 mmHg at week 24 in eight patients with stage 1–2 hypertension; the effect was abolished by a high-salt diet and augmented by irbesartan. It is the clearest demonstration that RNAi can treat a chronic condition that is not itself genetic — the target is a normal gene being silenced for therapeutic effect, not a mutant one. ([[sources/zilebesiran-ht-nejm-2023]], rating: high)
-- **Anti-miR clinical trials:** Anti-miR-92a (phase I; NCT03603431, NCT03494712); CDR132L/anti-miR-132 for maladaptive cardiac remodeling (phase I; NCT04045405); LNA-anti-miR-155-5p approved in EU for cutaneous T-cell lymphoma. ([[sources/noncoding-rna-aha-2020]] — high)
-- **Key hurdles for cardiac RNA therapeutics:** (1) delivery to myocardium (hepatocyte targeting easy; cardiomyocyte targeting unresolved); (2) RNA chemistry optimisation for stability; (3) off-target suppression; (4) large RNA molecules (lncRNA) too large for current vectors. ([[sources/noncoding-rna-aha-2020]] — high)
-- **Fatty-acid conjugation is the current answer to the delivery problem.** Conjugating siRNAs or ASOs to long-chain fatty acids — docosanoic acid, palmitate — markedly improves muscle tropism, and this is what made the cardiac ASO and siRNA programmes possible rather than AAV-dependent. ([[sources/gene-therapy-arrhythmia-cjca-2026]], rating: high)
-- **Palmitate-conjugated CALM1 ASO: the clearest genotype-specific proof.** In hiPSC-CMs from a CALM1-p.F142L patient the ASO normalised action potentials; in CALM1-p.Asn98Ser knock-in mice, where caffeine and epinephrine provoked bidirectional VT, the ASO abolished it. Two numbers matter: it required **>85% silencing** of the mutant transcript, and the effect lasted only **4 weeks** — so this is a chronic-therapy model, not a cure. ([[sources/gene-therapy-arrhythmia-cjca-2026]])
-- **Palmitate-conjugated PLN ASO tripled survival** in homozygous p.R14del mice (median 7.5 → 24 weeks) on a 50% reduction in PLN protein — the strongest efficacy signal of any cardiac ASO to date. ([[sources/gene-therapy-arrhythmia-cjca-2026]])
-- **A subcutaneous siRNA against PLN p.R14del is in Phase I** (NCT07241104, PULSE): single- and multiple-ascending-dose cohorts in adults with LVEF ≤45%, with PLN mRNA measured in endomyocardial biopsy. It is the only non-viral programme among the five arrhythmia gene-therapy trials now running, and the first to test whether a cardiac RNA therapeutic can be dosed like a drug rather than like a procedure. ([[sources/gene-therapy-arrhythmia-cjca-2026]])
-- **Tunability is the strategic advantage, not just a convenience.** Where over-silencing is itself pathogenic — *RYR2* silencing risking calcium release deficiency syndrome, *CALM* silencing risking loss of calmodulin, *KCNH2* silencing risking long QT — a re-dosable agent that can be stopped is fundamentally different from a single-shot viral construct that cannot. ([[sources/gene-therapy-arrhythmia-cjca-2026]])
+Gene silencing therapy (GST) attenuates target gene expression at the RNA level without permanently altering DNA sequence, making it ideal for gain-of-function mutations and narrow therapeutic windows requiring titratability ([[sources/gene-therapy-arrhythmia-2025|Gene Therapy 2025]], rating: high). While hepatic GalNAc/LNP siRNAs (vutrisiran, patisiran, inclisiran, zilebesiran) are clinically established, fatty-acid conjugation now enables the first non-viral cardiac siRNA trial (`NCT07241104`, *PLN*) ([[sources/gene-therapy-arrhythmia-cjca-2026|Gene Therapy CJC 2026]], rating: high).
 
-## Contradictions / Open Questions
-- **Durability of siRNA vs. shRNA:** siRNA-mediated silencing (e.g., allele-specific siRNA for CASQ2-R33Q in CPVT) required 3 injections every 2 weeks to maintain effect in mice — it is not a single-dose durable therapy. shRNA delivered via AAV provides stable long-term silencing but inherits all AAV re-dosing and immune limitations. No head-to-head durability comparison exists, and neither approach has human data. ([[sources/gene-therapy-arrhythmia-2025]])
-- **Dominant-negative KCNH2 for AF — transient adenoviral expression:** Adenoviral delivery of KCNH2-G628S prolonged atrial APD and reduced AF inducibility in porcine models, but the effect was lost by day 21 when transgene expression was lost. Without a durable vector, this approach cannot transition to clinical use for a chronic disease like AF. The discrepancy between biological proof-of-concept and translational practicality is unresolved. ([[sources/gene-therapy-arrhythmia-2025]])
+## Summary of Guidelines and Expert Consensus
 
-## Connections
-- Part of [[concepts/Gene-Therapy-in-Arrhythmia]] — the parent overview
-- Related to [[concepts/SupRep-Therapy]]
-- Related to [[concepts/Gene-Therapy-Transduction-Threshold]] — why partial silencing is sufficient
-- Related to [[concepts/AAV-Gene-Delivery]]
-- Related to [[concepts/CRISPR-Cas9-in-Channelopathies]]
-- Related to [[concepts/Noncoding-RNA-in-CVD]]
-- Related to [[entities/CPVT]]
-- Related to [[entities/Long-QT-Syndrome]]
-- Related to [[entities/Atrial-Fibrillation]]
-- Related to [[entities/ATTR-Amyloidosis]]
-- Related to [[entities/Vutrisiran]]
-- Related to [[entities/Zilebesiran]] — angiotensinogen siRNA in hypertension; the same platform used on a non-genetic, haemodynamic target
-- Related to [[entities/RYR2]]
-- Related to [[entities/KCNH2]]
-- Related to [[entities/PLN]]
-- Related to [[entities/DCM]]
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Hepatic RNAi (ATTR-CM / lipids) | Approved, guideline-integrated therapies target hepatic mRNAs (vutrisiran mortality benefit in ATTR-CM; patisiran; inclisiran for *PCSK9*) | Reversible repeat dosing provides safety/stoppage flexibility over irreversible liver gene editing | Trial-backed approved therapies ([[sources/vutrisiran-attrcm-heliosb-nejm-2025\|HELIOS-B]], very high) |
+| Cardiac/arrhythmia silencing | Investigational only (*PLN* p.R14del siRNA Phase I `NCT07241104`); cardiomyocyte delivery and durability remain key barriers | Tunable non-viral ASO/siRNA preferred over one-shot AAV where over-silencing causes opposite disease (*RYR2*→CRDS, *KCNH2*→LQT2) | No formal COR/LOE ([[sources/gene-therapy-arrhythmia-cjca-2026\|CJC 2026]], high) |
 
-## Sources
+Sources: [[sources/vutrisiran-attrcm-heliosb-nejm-2025|HELIOS-B NEJM 2025]] (very high), [[sources/DCM-Lancet-2023|DCM Lancet 2023]] (very high), [[sources/gene-therapy-arrhythmia-cjca-2026|Gene Therapy CJC 2026]] (high), [[sources/noncoding-rna-aha-2020|AHA 2020 Noncoding RNA]] (high).
+
+## Detailed Discussion
+
+### Clinical-Stage and Preclinical Silencing Platforms
+
+| Drug / Target | Modality & Delivery | Headline Outcome / Stage | Key Strategic Note |
+| --- | --- | --- | --- |
+| **[[entities/Vutrisiran\|Vutrisiran]]** (*TTR*) | GalNAc-siRNA (SC 25 mg Q12W) | HELIOS-B (n=655): **TTR −81%**; **HR 0.72** death+CV events, **HR 0.65** mortality 42 mo (P=0.01); 6MWT +26.5 m, KCCQ +5.8 | First siRNA with proven cardiac mortality benefit |
+| **Patisiran** (*TTR*) | LNP-siRNA (IV) | Phase 3 ATTR benefit; first approved CV-adjacent RNAi | Superseded operationally by quarterly SC GalNAc-siRNA |
+| **Inclisiran** (*PCSK9*) | GalNAc-siRNA (SC) | Sustained LDL-C reduction at 240 d after 2 doses | Hepatic GalNAc limits use to liver-expressed targets |
+| **[[entities/Zilebesiran\|Zilebesiran]]** (*AGT*) | GalNAc-siRNA (SC 800 mg) | >90% AGT drop 24 wk; −22.5/−10.8 mmHg 24-h BP (n=8) | Non-genetic target; blunted by high salt, boosted by irbesartan |
+| ***PLN* p.R14del** | SC siRNA (**PULSE `NCT07241104`**) & palmitate-ASO | **Phase I** (LVEF ≤45%, EMB mRNA); mouse ASO **tripled survival** (7.5→24 wk, 50% PLN drop) | Only non-viral re-dosable arrhythmia gene-therapy trial |
+| ***CALM1*** / ***CASQ2*-R33Q** / ***RYR2*** | Palmitate-ASO / siRNA / shRNA | *CALM1* ASO >85% silencing abolished VT (4 wk); *CASQ2* siRNA ~60% drop (3 doses q2wk) | Allele-specific RNAi impractical across heterogeneous loci |
+| **Anti-miRs** (`CDR132L`, anti-miR-92a) | LNA-anti-miR | Phase I (`NCT04045405`, `NCT03603431`/`NCT03494712`) | EU-approved LNA-anti-miR-155 exists for CTCL |
+
+Sources: [[sources/vutrisiran-attrcm-heliosb-nejm-2025|HELIOS-B]], [[sources/zilebesiran-ht-nejm-2023|Zilebesiran NEJM 2023]] (high), [[sources/gene-therapy-arrhythmia-cjca-2026|CJC 2026]], [[sources/gene-therapy-arrhythmia-2025|Gene Therapy 2025]], [[sources/DCM-Lancet-2023|DCM Lancet 2023]], and [[sources/noncoding-rna-aha-2020|AHA 2020]].
+
+## Other Subtopics & Evidences
+
+- **Dominant-negative transfer & CRISPRi:** Adenoviral *KCNH2*-G628S prolonged porcine atrial APD but faded by day 21; dCas9-KRAB CRISPRi enables DNA-break-free transcriptional repression ([[sources/gene-therapy-arrhythmia-2025|Gene Therapy 2025]]).
+- **Fatty-acid conjugation breakthrough:** Palmitate and docosanoic acid linkers improve striated-muscle tropism, unlocking non-viral ASO/siRNA delivery outside the liver ([[sources/gene-therapy-arrhythmia-cjca-2026|CJC 2026]]).
+
+## Knowledge Gaps
+
+- **Myocardial delivery & durability trade-off:** Repeated siRNA dosing (q2–4 wk in mice) lacks head-to-head durability comparisons against AAV-shRNA, while cardiomyocyte uptake remains far below hepatic GalNAc efficiency.
+- **Transient viral expression & large RNAs:** Adenoviral AF constructs fail long-term durability; lncRNAs remain too large for current vectors.
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Cardiogenetics]] · [[concepts/Gene-Therapy-in-Arrhythmia]] · [[concepts/SupRep-Therapy]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Cardiac-Gene-Editing]] · [[concepts/Noncoding-RNA-in-CVD]]
+- [[entities/ATTR-Amyloidosis]] · [[entities/Vutrisiran]] · [[entities/Zilebesiran]] · [[entities/PLN]] · [[entities/RYR2]] · [[entities/KCNH2]] · [[entities/CPVT]] · [[entities/Long-QT-Syndrome]] · [[entities/DCM]]
+
+### Sources
 - [[sources/gene-therapy-arrhythmia-cjca-2026]]
 - [[sources/DCM-Lancet-2023]]
 - [[sources/gene-therapy-arrhythmia-2025]]

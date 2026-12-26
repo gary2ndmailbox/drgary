@@ -35,7 +35,7 @@ Gene-disease validity, ClinGen, dosage sensitivity, haploinsufficiency, triplose
 - **Refuting:** Multiple lines of evidence refute causation.
 - **No known disease relationship:** Insufficient evidence to support association.
 
-See [[concepts/ClinGen-Gene-Disease-Validity]].
+See [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]].
 
 ### Hereditary Cardiovascular Disease — Summary Evidence Map (as of 2026-05-09)
 
@@ -202,9 +202,9 @@ See [[concepts/ClinGen-Gene-Disease-Validity]].
 - Clinical actionability data are available only for a subset of gene-disease pairs.
 
 ## Key Concepts Mentioned
-- [[concepts/ClinGen-Gene-Disease-Validity]] — evidence framework
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]] — evidence framework
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — how ClinGen validity informs panel design
-- [[concepts/Variant-Reclassification]] — ClinGen as the authoritative reclassification body
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — ClinGen as the authoritative reclassification body
 
 ## Key Entities Mentioned
 - [[entities/HCM]] — definitive: MYBPC3/MYH7/TNNC1/TPM1/FHOD3/CSRP3/ALPK3/ACTC1; disputed: CALR3/MYH6/CASQ2/DSP/VCL/KCNQ1/ANKRD1
@@ -220,7 +220,7 @@ See [[concepts/ClinGen-Gene-Disease-Validity]].
 
 ## Wiki Pages Updated
 - `wiki/sources/clingen-summary-2026-05-09.md` — this page
-- [[wiki/concepts/ClinGen-Gene-Disease-Validity]] — new concept page
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]] — new concept page
 - [[wiki/entities/HCM]] — ClinGen section added
 - [[wiki/entities/DCM]] — ClinGen section added
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — ClinGen refuted genes added to Contradictions

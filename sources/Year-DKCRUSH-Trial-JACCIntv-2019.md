@@ -95,7 +95,7 @@ double kissing crush, provisional stenting, left main coronary artery, distal bi
 ## Key Entities Mentioned
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - DKCRUSH-V trial
 - DKCRUSH-III trial

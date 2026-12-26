@@ -86,7 +86,7 @@ Cardiac MRI and echocardiographic substudies from mavacamten trials suggest favo
 - [[concepts/LVOTO|Left Ventricular Outflow Tract Obstruction (LVOTO)]]
 - [[concepts/Septal-Reduction-Therapy|Septal Reduction Therapy]]
 - [[concepts/HCM-Mechanism|HCM Mechanism]]
-- [[concepts/Sarcomere-Biology|Sarcomere Biology]]
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]]
 
 **Sources**
 - [[sources/mavacamten-explorer-hcm-lancet-2020|EXPLORER-HCM (Lancet 2020)]]

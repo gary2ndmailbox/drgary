@@ -80,7 +80,7 @@ Cross-database evaluation across CircaDB (D:D/L:D), CircaAge (young/aged/old), C
 | *Cry2* | CRY2 | Negative limb | All databases, all conditions |
 | *Nr1d1* | REV-ERBα | Auxiliary loop | All databases, all conditions |
 
-*Kcnh2* rhythmicity declines with advanced age (young p=1.5e-3, aged p=1.0e-4, old p=0.056 [not significant]). Sex differences are prominent: *Kcnh2* is rhythmic in both sexes but stronger in females (p=1.4e-8 vs. p=1.81e-3); *Kcna4* and *Kcnk2* are rhythmic in females only, whereas *Kcnj3* is rhythmic in males only, and several sex differences are BMAL1-independent. Notably, the core desmosomal genes mutated in ARVC (*Pkp2* [[entities/PKP2|PKP2]], *Dsg2* [[entities/DSG2|DSG2]], and *Dsc2* [[entities/DSC2|DSC2]]) rank among the most robust cardiac REGs, suggesting an unexplored mechanism for time-of-day arrhythmia risk in [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
+*Kcnh2* rhythmicity declines with advanced age (young p=1.5e-3, aged p=1.0e-4, old p=0.056 [not significant]). Sex differences are prominent: *Kcnh2* is rhythmic in both sexes but stronger in females (p=1.4e-8 vs. p=1.81e-3); *Kcna4* and *Kcnk2* are rhythmic in females only, whereas *Kcnj3* is rhythmic in males only, and several sex differences are BMAL1-independent. Notably, the core desmosomal genes mutated in ARVC (*Pkp2* [[entities/PKP2|PKP2]], *Dsg2* [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSG2]], and *Dsc2* [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSC2]]) rank among the most robust cardiac REGs, suggesting an unexplored mechanism for time-of-day arrhythmia risk in [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] ([[sources/circadian-scd-jmcc-2025|Delisle 2025 JMCC]]).
 
 ### Direct and Indirect Clock Regulation of Ion Channels
 
@@ -133,8 +133,8 @@ Four publicly available databases underpin the cross-study REG synthesis ([[sour
 - [[concepts/Electrical-Remodeling]]
 - [[concepts/OSA-Arrhythmogenic-Substrate]]
 - [[entities/PKP2]]
-- [[entities/DSG2]]
-- [[entities/DSC2]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSG2]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSC2]]
 
 ### Sources
 

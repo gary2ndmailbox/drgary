@@ -132,7 +132,7 @@ Because chronic right ventricular (RV) pacing >20% triggers [[concepts/Pacing-In
 ## Other Subtopics & Evidences
 
 ### Atrial Standstill
-No guideline grades pacing in atrial standstill (case-series evidence only; [[sources/atrial-standstill-hrs-2026|HRS 2026 Atrial Standstill]], rating: medium). Symptomatic bradycardia mandates pacing: **complete standstill** receives VVI/VVIR (9 of 10 in the largest Emery-Dreifuss series), whereas **partial standstill** allows electroanatomic-mapping-guided atrial lead placement (cutting RV pacing from 100% to 4–19%; proximal CS pacing 93.7% stable >2 years). Expect progressive atrial lead sensing/capture failure within 3–8 years. LBBAP rests on a single case report; leadless VVI devices may fit 15–20%. Device choice is gene-specific (pacemaker in Emery-Dreifuss [ICD 3.3%]; ICD in laminopathy [60%]). See [[concepts/Atrial-Standstill]], [[entities/EMD]], and [[entities/LMNA]].
+No guideline grades pacing in atrial standstill (case-series evidence only; [[sources/atrial-standstill-hrs-2026|HRS 2026 Atrial Standstill]], rating: medium). Symptomatic bradycardia mandates pacing: **complete standstill** receives VVI/VVIR (9 of 10 in the largest Emery-Dreifuss series), whereas **partial standstill** allows electroanatomic-mapping-guided atrial lead placement (cutting RV pacing from 100% to 4–19%; proximal CS pacing 93.7% stable >2 years). Expect progressive atrial lead sensing/capture failure within 3–8 years. LBBAP rests on a single case report; leadless VVI devices may fit 15–20%. Device choice is gene-specific (pacemaker in Emery-Dreifuss [ICD 3.3%]; ICD in laminopathy [60%]). See [[concepts/Atrial-Standstill]], [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|EMD]], and [[entities/LMNA]].
 
 ### Shared Decision-Making, End of Life, and Device Safety Cross-Links
 - **Patient autonomy:** Shared decision-making is Class I, C in ESC 2021 and endorsed throughout ACC/AHA/HRS 2018 and ESC/EHRA 2025 (explicitly noting CSP novelty and lack of long-term RCTs). **A patient with capacity may refuse or withdraw pacing even if pacemaker-dependent**; this constitutes palliative care, not physician-assisted suicide.
@@ -165,7 +165,7 @@ No guideline grades pacing in atrial standstill (case-series evidence only; [[so
 - [[concepts/Cascade-Family-Screening]]: family screening in inherited conduction disease
 - [[entities/Atrial-Fibrillation]]: tachy-brady syndrome and AF with symptomatic bradycardia
 - [[entities/Anderson-Fabry-Disease]]: Class IIb pacing consideration
-- [[entities/EMD]]: pacemaker-first strategy in emerinopathy
+- [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|EMD]]: pacemaker-first strategy in emerinopathy
 - [[entities/LMNA]]: ICD with pacing capability
 
 ### Sources

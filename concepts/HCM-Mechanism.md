@@ -28,7 +28,7 @@ Mechanistic evidence informs diagnosis, counseling, and emerging therapeutics ra
 
 ### The Sarcomere to the Phenotype
 
-Histology reveals myocyte disarray, interstitial fibrosis, and thick-walled intramural arteries surrounding a small LV cavity with supranormal ejection fraction of 70–75% ([[sources/HCM-NEJM-2025|NEJM 2025]], rating: very high). Across distinct sarcomeric genes, mutations converge on **increased myofilament Ca2+ sensitivity**, generating higher tension per unit calcium and slowed relaxation (see [[concepts/Sarcomere-Biology|sarcomere biology]]). Truncating MYBPC3 variants (nonsense, frameshift, splice-site) undergo nonsense-mediated mRNA decay, ubiquitin-proteasome clearance, or autophagy, producing **haploinsufficiency** (~50% normal protein) rather than toxic fragments ([[sources/mybpc3-gene-2015|Gene 2015]], rating: medium; see [[concepts/Haploinsufficiency|haploinsufficiency]]). Because identical mutations produce asymmetric septal, apical, or absent hypertrophy across relatives, phenotype emerges through polygenic and environmental modifiers (see [[entities/HCM|HCM]]).
+Histology reveals myocyte disarray, interstitial fibrosis, and thick-walled intramural arteries surrounding a small LV cavity with supranormal ejection fraction of 70–75% ([[sources/HCM-NEJM-2025|NEJM 2025]], rating: very high). Across distinct sarcomeric genes, mutations converge on **increased myofilament Ca2+ sensitivity**, generating higher tension per unit calcium and slowed relaxation (see [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|sarcomere biology]]). Truncating MYBPC3 variants (nonsense, frameshift, splice-site) undergo nonsense-mediated mRNA decay, ubiquitin-proteasome clearance, or autophagy, producing **haploinsufficiency** (~50% normal protein) rather than toxic fragments ([[sources/mybpc3-gene-2015|Gene 2015]], rating: medium; see [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|haploinsufficiency]]). Because identical mutations produce asymmetric septal, apical, or absent hypertrophy across relatives, phenotype emerges through polygenic and environmental modifiers (see [[entities/HCM|HCM]]).
 
 ### The cMyBP-C Regulatory Layer
 
@@ -111,7 +111,7 @@ Arrhythmogenesis combines three interlocking mechanisms: directional ion channel
 
 ### Entities & Concepts
 - **Parent hub & siblings:** [[entities/HCM|Hypertrophic Cardiomyopathy (HCM)]], [[concepts/HCM-Management|HCM Management]], [[concepts/HCM-Risk-SCD|HCM Risk-SCD]]
-- **Genes & molecular biology:** [[entities/MYBPC3|MYBPC3]], [[entities/MYH7|MYH7]], [[entities/RYR2|RYR2]], [[concepts/Sarcomere-Biology|Sarcomere Biology]], [[concepts/Haploinsufficiency|Haploinsufficiency]]
+- **Genes & molecular biology:** [[entities/MYBPC3|MYBPC3]], [[entities/MYH7|MYH7]], [[entities/RYR2|RYR2]], [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]], [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Haploinsufficiency]]
 - **Electrophysiology & models:** [[concepts/Electrical-Remodeling|Electrical Remodeling]], [[concepts/Cardiac-Action-Potential|Cardiac Action Potential]], [[concepts/Channelopathies|Channelopathies]], [[concepts/Sudden-Cardiac-Death|Sudden Cardiac Death]], [[concepts/Late-Gadolinium-Enhancement|Late Gadolinium Enhancement]], [[concepts/iPSC-Derived-Cardiomyocytes|iPSC-Derived Cardiomyocytes]], [[entities/Mavacamten|Mavacamten]]
 
 ### Key Sources

@@ -115,11 +115,11 @@ A clinical decision framework comparing gene editing to existing standard of car
 - No specific clinical trial outcomes reported (most trials still preclinical or early phase)
 
 ## Key Concepts Mentioned
-- [[concepts/CRISPR-Cas9-in-Channelopathies]] — expanded with PRKAG2, calmodulinopathy, DMD applications; risk-benefit framework; base editing/prime editing
+- [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — expanded with PRKAG2, calmodulinopathy, DMD applications; risk-benefit framework; base editing/prime editing
 - [[concepts/AAV-Gene-Delivery]] — AAVMYO tropism; mosaicism >70% threshold; human translation constraints
 - [[concepts/Gene-Silencing-Therapy]] — epigenome editing; CRISPRi for CALM2 suppression
 - [[concepts/iPSC-Derived-Cardiomyocytes]] — Marfan, calmodulinopathy applications
-- [[concepts/Biological-Pacemaker]] — gene therapy context
+- [[concepts/Gene-Therapy-in-Arrhythmia|Biological Pacemaker]] — gene therapy context
 - [[concepts/Pharmacological-Provocation-Testing]] — PRKAG2/WPW distinction
 
 ## Key Entities Mentioned

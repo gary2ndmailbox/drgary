@@ -79,7 +79,7 @@ Hypertrophic cardiomyopathy, mavacamten, cardiac myosin inhibitor, LVOT gradient
 
 ## Key Concepts Mentioned
 - [[concepts/LVOTO]] — primary therapeutic target; post-exercise LVOT gradient reduced by 35.6 mmHg
-- [[concepts/Sarcomere-Biology]] — mavacamten acts via allosteric myosin ATPase inhibition, reducing crossbridge cycling
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]] — mavacamten acts via allosteric myosin ATPase inhibition, reducing crossbridge cycling
 - [[concepts/Septal-Reduction-Therapy]] — mavacamten achieved LVOT <50 mmHg in 74% (threshold for SRT); complete response in 27%
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — pVO2 and VE/VCO2 slope used as endpoints
 

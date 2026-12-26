@@ -110,7 +110,7 @@ AHA Scientific Statements, cardiovascular diseases, microRNAs, RNA long noncodin
 
 ## Key Concepts Mentioned
 - [[concepts/Noncoding-RNA-in-CVD]] — umbrella concept covering all ncRNA classes
-- [[concepts/Long-Noncoding-RNA]] — lncRNA classification, function, CVD roles, tools
+- [[concepts/Noncoding-RNA-in-CVD|Long Noncoding RNA]] — lncRNA classification, function, CVD roles, tools
 - [[concepts/Gene-Silencing-Therapy]] — siRNA, ASO, anti-miR modalities; inclisiran and patisiran clinical data added
 - [[concepts/AAV-Gene-Delivery]] — AAV-delivered miRNA overexpression in porcine MI model
 

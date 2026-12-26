@@ -131,7 +131,7 @@ Brugada syndrome; ventricular fibrillation; sodium channel; SCN5A; sudden cardia
 - PVS utility remains unresolved — studies have not consistently adjusted for all noninvasive ECG risk predictors simultaneously.
 
 ## Key Concepts Mentioned
-- [[concepts/Shanghai-Score-System]] — diagnostic scoring framework detailed in Table 2
+- [[entities/Brugada-Syndrome|Shanghai Score System]] — diagnostic scoring framework detailed in Table 2
 - [[concepts/Sudden-Cardiac-Death]] — BrS accounts for up to 28% of SCD in structurally normal hearts
 - [[concepts/Electrical-Storm]] — management of VF storm in BrS (isoproterenol, cilostazol)
 - [[concepts/Cardiac-Action-Potential]] — pathophysiological basis of BrS; sodium channel phases

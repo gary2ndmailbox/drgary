@@ -181,7 +181,7 @@ Acute coronary syndrome, ST-elevation myocardial infarction, non-ST-elevation ac
 - [[entities/Chronic-Coronary-Disease]]: downstream management for low-risk NSTE-ACS and >48 h occluded IRA
 - [[entities/Heart-Failure]]: acute post-ACS HF, HFrEF GDMT, and ICD timing
 - [[entities/Atrial-Fibrillation]]: acute rate/rhythm management and TAT-to-DAT antithrombotic pathway
-- [[entities/DES]]: new-generation drug-eluting stents (Class I/A over BMS)
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]: new-generation drug-eluting stents (Class I/A over BMS)
 - [[entities/ICD]]: primary and secondary prevention after MI
 - [[entities/Frailty-in-Cardiovascular-Disease]]: holistic assessment (Rockwood, Charlson) in older ACS patients
 - [[entities/Type-2-Diabetes]]: inpatient glycemic evaluation and SGLT2i/GLP-1 RA selection

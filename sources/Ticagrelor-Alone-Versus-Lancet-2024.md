@@ -92,7 +92,7 @@ ticagrelor monotherapy, dual antiplatelet therapy, acute coronary syndrome, perc
 
 ## Key Entities Mentioned
 - [[entities/Acute-Coronary-Syndrome]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Ischemic-Stroke]]
 - [[entities/Type-2-Diabetes]]
 - Ticagrelor

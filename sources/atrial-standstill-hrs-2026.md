@@ -232,15 +232,15 @@ No randomised controlled trial exists for **any** intervention. Strength categor
 
 ## Key Entities Mentioned
 
-[[entities/SCN5A]] · [[entities/LMNA]] · [[entities/EMD]] · [[entities/NPPA]] · [[entities/Brugada-Syndrome]] · [[entities/ATTR-Amyloidosis]] · [[entities/AL-Amyloidosis]] · [[entities/NDLVC]] · [[entities/DCM]] · [[entities/Atrial-Fibrillation]]
+[[entities/SCN5A]] · [[entities/LMNA]] · [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|EMD]] · [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|NPPA]] · [[entities/Brugada-Syndrome]] · [[entities/ATTR-Amyloidosis]] · [[entities/AL-Amyloidosis]] · [[entities/NDLVC]] · [[entities/DCM]] · [[entities/Atrial-Fibrillation]]
 
 Named but unlinked: GJA5 (connexin 40) · CAV3 · RYR2 · HCN4 · FHL1 · EHRAS classification · ARCADIA trial · BRUISE CONTROL · Marchel cohort · van Rijsingen cohort
 
 ## Wiki Pages Updated
 
 - [[concepts/Atrial-Standstill]] — created
-- [[entities/EMD]] — created
-- [[entities/NPPA]] — created
+- [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|EMD]] — created
+- [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|NPPA]] — created
 - [[entities/SCN5A]] — expanded with exit-block mechanism, digenic model, biallelic disease burden
 - [[entities/LMNA]] — corrected: AS is rare in LMNA and characteristic of EMD
 - [[concepts/Atrial-Cardiomyopathy]] — linked AS as the extreme end of the fibrotic spectrum

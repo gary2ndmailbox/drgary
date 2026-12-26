@@ -107,7 +107,7 @@ FREEDOM confirmed the earlier retrospective diabetic subgroup signal from BARI (
 ## Key Concepts Mentioned
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Type-2-Diabetes]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Ischemic-Stroke]]
 - [[concepts/Chronic-Kidney-Disease]]
 - [[concepts/DAPT-Strategies]]

@@ -106,7 +106,7 @@ AHA Scientific Statements; cardiovascular diseases; DNA, mitochondrial; genes, m
 
 ## Key Concepts Mentioned
 - [[concepts/Mitochondrial-Cardiomyopathy]] — primary concept page for cardiac manifestations of mitochondrial disease
-- [[concepts/Heteroplasmy]] — dynamic mtDNA variant state; biochemical threshold; age-related accumulation; CVD association
+- [[concepts/Mitochondrial-Cardiomyopathy|Heteroplasmy]] — dynamic mtDNA variant state; biochemical threshold; age-related accumulation; CVD association
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — WGS recommended over panels for suspected mitochondrial disease
 
 ## Key Entities Mentioned

@@ -61,7 +61,7 @@ Medicare RPM reimbursement requires data transmission on >50% of calendar days, 
 ### Related Topics
 - [[concepts/Subclinical-AF|Subclinical Atrial Fibrillation]]
 - [[concepts/Cuffless-BP-Monitoring|Cuffless Blood Pressure Monitoring]]
-- [[concepts/Brugada-Syndrome-Management|Brugada Syndrome Management]]
+- [[entities/Brugada-Syndrome|Brugada Syndrome Management]]
 - [[entities/Heart-Failure|Heart Failure]]
 - [[entities/Atrial-Fibrillation|Atrial Fibrillation]]
 - [[entities/Hypertension|Hypertension]]

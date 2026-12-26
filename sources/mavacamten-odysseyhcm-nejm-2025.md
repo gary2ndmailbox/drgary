@@ -88,7 +88,7 @@ Hypertrophic cardiomyopathy, nonobstructive HCM, mavacamten, cardiac myosin inhi
 ## Key Concepts Mentioned
 - [[concepts/LVOTO]] — primary mechanism of benefit in obstructive HCM; absent in nonobstructive HCM
 - [[concepts/Septal-Reduction-Therapy]] — context: mavacamten avoids SRT in obstructive HCM; no SRT role in nonobstructive HCM
-- [[concepts/Sarcomere-Biology]] — mavacamten mechanism as cardiac myosin inhibitor
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]] — mavacamten mechanism as cardiac myosin inhibitor
 
 ## Key Entities Mentioned
 - [[entities/Mavacamten]] — drug under study; established in obstructive HCM; now shown ineffective in nonobstructive HCM

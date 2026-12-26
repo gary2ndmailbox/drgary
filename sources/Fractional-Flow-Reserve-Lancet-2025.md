@@ -119,7 +119,7 @@ In SYNTAX (5-year hard composite difference 8% favoring CABG; death 5.4%, MI 7.3
 ## Key Concepts Mentioned
 - [[concepts/Coronary-Physiology-Guidance]]
 - [[entities/Chronic-Coronary-Disease]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/Ischemic-Stroke]]

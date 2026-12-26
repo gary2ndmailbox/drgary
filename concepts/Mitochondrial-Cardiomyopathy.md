@@ -1,87 +1,64 @@
 ---
 dg-publish: true
 title: "Mitochondrial Cardiomyopathy"
-tags: [mitochondrial-genetics, cardiomyopathy, arrhythmia, cardiovascular-disease]
-last_updated: 2026-10-25
+tags: [mitochondrial-genetics, cardiomyopathy, heteroplasmy, arrhythmia, cardiovascular-disease]
+last_updated: 2026-12-26
+aliases: ["Heteroplasmy", "mtDNA Cardiomyopathy", "Mitochondrial Heart Disease"]
+summary: "Cardiomyopathies caused by nuclear or mtDNA oxidative phosphorylation defects (~30% of mitochondrial disorders; leading adult death cause), governed by heteroplasmy thresholds and requiring WGS/WES rather than standard panels."
 ---
 
 # Mitochondrial Cardiomyopathy
 
-## Definition
-Cardiomyopathy arising from pathogenic variants in mitochondrial genes encoded by either the nuclear genome or the mitochondrial DNA (mtDNA), causing impaired oxidative phosphorylation (OXPHOS). Primary mitochondrial cardiomyopathies typically manifest with atrioventricular conduction defects and abnormal heart muscle structure or function, and may present as hypertrophic, dilated, or restrictive forms.
+## Introduction
 
-## Key Concepts
+Mitochondrial cardiomyopathy arises from nuclear or mitochondrial DNA (mtDNA) variants impairing oxidative phosphorylation (OXPHOS), affecting **~30%** of genetically confirmed mitochondrial disorders (cardiomyopathy 29–40%, ECG defects 39–68%) and representing the **leading cause of adult death** in these patients ([[sources/mitochondrial-cv-aha-2025|AHA 2025 Mitochondrial]], rating: very high). Because standard cardiomyopathy panels omit mitochondrial genes and **heteroplasmy** (varying mutant mtDNA fractions) dictates phenotype, whole-genome or whole-exome sequencing is required first-line.
 
-### Epidemiology
-- ~30% of patients with genetically confirmed mitochondrial disorders have cardiovascular involvement. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- CVD is the **most common cause of death** among adults with mitochondrial disorders. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- Cardiomyopathy present in 29–40% of patients; ECG abnormalities in 39–68%. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- Pediatric survival rate with cardiac involvement is only 18%; adults generally have better prognosis. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
+## Summary of Guidelines and Expert Consensus
 
-### Phenotypes
-- **HCM is the most common phenotype**, may present in the antenatal period; obstructive HCM is rare. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- HCM may progress to systolic dysfunction and DCM; DCM may arise primarily or secondarily. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- Restrictive cardiomyopathy is rare in mitochondrial disease. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- Histiocytoid cardiomyopathy has been reported but is extremely rare; causal link unconfirmed. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Diagnostic sequencing & screening | **Order WGS (or WES) first-line** (not standard CMP/arrhythmia panels, which omit mtDNA and nuclear mito genes); perform baseline exam, ECG, ambulatory ECG, and echo/CMR, repeating **every 3–5 years** in MERRF, MELAS, and MIDD | • WGS yields >500–1,000× mtDNA depth (detects VAF ≥3–10%); filter NuMTs before alignment<br>• No dedicated HK IMACE mitochondrial CMP guideline | AHA 2025: Scientific statement (no formal COR/LOE) |
+| Management & counseling | Conventional HF therapy, pacing/CRT/ICD, rare transplant, multidisciplinary care, and non-Mendelian maternal-inheritance/heteroplasmy counseling; **complete alcohol abstinence in *PPA2*** | No RCT supports targeted mitochondrial supplements/interventions over standard HF care | AHA 2025: Scientific statement (no formal COR/LOE) |
 
-### mtDNA Syndromes With Cardiac Manifestations
+Source: [[sources/mitochondrial-cv-aha-2025|AHA 2025 Mitochondrial]] (very high).
 
-| Syndrome | Variant(s) | Key Cardiac Features |
-|---|---|---|
-| MELAS | m.3243A>G (MT-TL1); heteroplasmy 50–80% | HCM most common; DCM, RCM, hypertrabeculation, WPW, SCD |
-| MIDD | m.3243A>G (MT-TL1); heteroplasmy 10–40% | HCM, DCM, WPW, AF, sinoatrial node dysfunction |
-| MERRF | m.8344A>G (MT-TK); 83–90% of MERRF | DCM, HCM, WPW, SVT, RBBB |
-| Kearns-Sayre | Large sporadic mtDNA deletion | Cardiac involvement up to 50%; SCD up to 20% from heart block; LBBB/RBBB, torsades de pointes |
-| LHON | m.11778G>A, m.3460G>A, m.14484T>C | HCM, WPW, VT, SCD; mortality doubled |
-| Leigh syndrome | >100 genes (mtDNA and nuclear) | HCM most common; DCM, WPW, heart block |
-| Pearson syndrome | Large mtDNA deletions (4.9–14 kb) | LVH, LQT, depolarization abnormalities; most deaths by age 3 |
+## Detailed Discussion
 
-### Nuclear-Encoded Mitochondrial Diseases With Cardiac Manifestations (Selected)
+### mtDNA and Nuclear-Encoded Syndromes
 
-| Disease | Gene | Key Cardiac Features |
-|---|---|---|
-| Barth syndrome | TAFAZZIN (X-linked) | DCM, hypertrabeculation, LQT, WPW, VT, SCD; often presents in infancy, may stabilise by age 5–6; mean life expectancy 40 y |
-| DCMA syndrome | DNAJC19 (AR) | DCM, LQT; most deaths by 15 months |
-| mtDNA depletion | TWNK/C10orf2 (AD) | DCM, SCD, PVCs |
-| mtDNA depletion | MGME1 (AR) | DCM |
-| Friedreich ataxia | FXN triplet repeat (AR) | HCM, DCM, HF, SVT, AF; mean life expectancy 40 y |
-| PPA2 | PPA2 (AR) | SCD/VF triggered by minimal alcohol at any age; extreme alcohol hypersensitivity |
-| Complex I deficiency | >30 nuclear genes (AR) | HCM, DCM, Leigh syndrome |
-| Complex III deficiency | Nuclear-encoded (AR) | DCM in the context of multisystem/Leigh-spectrum disease |
-| Complex IV deficiency | COX6B1, SURF1, SCO2 (AR) | DCM, HCM, histiocytoid cardiomyopathy |
-| mtDNA depletion (AGK/Sengers) | AGK (AR) | Hypertrophic obstructive cardiomyopathy, SCD |
-| NDUFB11 deficiency | NDUFB11 (X-linked) | VF, VT, histiocytoid CMP, DCM, SCD |
+HCM is the commonest phenotype (often nonobstructive; may present antenatally and burn out to DCM), with **18% pediatric survival** when cardiac involvement presents early versus better adult prognosis ([[sources/mitochondrial-cv-aha-2025|AHA 2025]]).
 
-### Diagnosis
-- Most cardiomyopathy and arrhythmia gene panels do **not** include mitochondrial genes (nuclear or mtDNA). [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- **WGS (or WES) is recommended as first-line** for suspected mitochondrial disease, not targeted panels. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- Genetic testing should include comprehensive pretest counselling (emotional, ethical, legal implications); genetic counsellor involvement recommended. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
+| Category / Syndrome | Variant / Gene (Inheritance) | Key Cardiac Features |
+| --- | --- | --- |
+| MELAS / MIDD (mtDNA) | `m.3243A>G` (`MT-TL1`, maternal) | Heteroplasmy 10–40% → MIDD (HCM/DCM, WPW, AF, SND); 50–80% → MELAS (HCM/DCM/RCM, hypertrabeculation, WPW, SCD); >90% lethal pediatric |
+| MERRF (mtDNA) | `m.8344A>G` (`MT-TK`) | DCM, HCM, WPW, SVT, RBBB |
+| Kearns-Sayre / Pearson | Large sporadic mtDNA deletion | KSS: 50% cardiac, **20% SCD from AV block**; Pearson (4.9–14 kb): LVH, LQT, death by age 3 |
+| LHON / Leigh | `m.11778G>A`/`3460`/`14484`; >100 genes | LHON: HCM, WPW, VT/SCD (2× mortality); Leigh: HCM, DCM, heart block |
+| **Barth syndrome** (nuclear) | `TAFAZZIN` (X-linked) | Infantile DCM, hypertrabeculation, LQT, WPW, VT/SCD; may stabilize age 5–6; mean survival 40 y |
+| **Friedreich ataxia** / ***PPA2*** | `FXN` repeat / *PPA2* (AR) | *FXN*: HCM/DCM, SVT/AF (mean survival 40 y); *PPA2*: **VF/SCD from minimal alcohol** |
+| DCMA / mtDNA depletion / Complex I–IV | `DNAJC19`, `TWNK`, `MGME1`, `AGK`, `COX6B1`/`SURF1`/`SCO2`, `NDUFB11` | Early DCM/LQT (`DNAJC19` death by 15 mo), HOCM (`AGK`/Sengers), histiocytoid CMP (`NDUFB11`) |
 
-### Cardiac Screening
-- Cardiac evaluation at diagnosis: physical exam, ECG, ambulatory ECG, echocardiography or CMR. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- **Periodic screening every 3–5 years** recommended for patients with MERRF, MELAS, or MIDD even without cardiac symptoms. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- CMR provides tissue characterisation and is underutilised; further research needed in this population. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
+### Heteroplasmy, Biochemical Thresholds, and Age Accumulation
 
-### Management
-- Coordinated multidisciplinary care: neurology, cardiology, arrhythmia management, pulmonology, genetics. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- Conventional HF therapies, pacing, CRT, ICD, and (rarely) heart transplantation are appropriate. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- No RCT evidence supports targeted mitochondrial interventions over conventional treatment. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- PPA2 patients must be counselled to abstain from all alcohol. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
+Absorbing prior Heteroplasmy content, each cell houses hundreds to thousands of mtDNA copies; **heteroplasmy** denotes coexistence of wild-type and mutant copies (0% < VAF < 100%, vs homoplasmy = 100%) ([[sources/mitochondrial-cv-aha-2025|AHA 2025]]):
 
-## Contradictions / Open Questions
-- The biochemical threshold VAF required for most pathogenic variants outside tRNA genes is unknown; tRNA variants typically require >60% VAF, but this varies with haplogroup, tissue, and age. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- Whether histiocytoid cardiomyopathy is causally linked to mitochondrial disease remains unresolved due to extreme rarity. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- Causal vs. secondary vs. bystander role of specific mtDNA deletions/variants in common CVD is unclear. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
-- Whether mtDNA copy number or variant level variation within an individual's own tissues or across individuals is more prognostically relevant is understudied. [[sources/mitochondrial-cv-aha-2025]] ★★★★★
+- **Dynamic shifts & thresholds:** Relaxed replication (cell-cycle-independent), random segregation, and tissue selection let pathogenic copies expand in non-dividing cardiomyocytes (accelerated by smoking). OXPHOS remains intact until a **biochemical threshold** is crossed (**>60% VAF** for most tRNAs; `m.3243A>G` downregulates mTOR at 30–40% and triggers glycolysis/Complex IV loss at 50–90%).
+- **Common `m.4977DEL` deletion & haplogroups:** Elevated **10–200×** in ischemic explanted hearts; predicts MACE/all-cause mortality (synergistic with short telomeres). Prehistoric homoplasmic **haplogroups** show mixed associations with AF, CAD, and CMP penetrance.
+- **NGS best practices & editing hurdles:** Filter **NuMTs** pre-alignment, use sample-specific consensus over rCRS, and use long-read WGS for phasing. Mitochondria lack guide-RNA import (blocking CRISPR-Cas9); TALE/ZF deaminases shift heteroplasmy with bystander edits, while `TFAM` overexpression dilutes mutant effects in `m.5024C>T` mice.
 
-## Connections
-- Related to [[concepts/Heteroplasmy]] — core mechanism governing penetrance of mitochondrial cardiomyopathy
-- Related to [[concepts/Genetic-Testing-in-Cardiomyopathy]] — WGS vs. panel testing recommendations
-- Related to [[entities/HCM]] — dominant phenotype in mtDNA disease
-- Related to [[entities/DCM]] — mitochondrial causes of DCM
-- Related to [[entities/Long-QT-Syndrome]] — LQT is present in multiple mitochondrial syndromes
-- Related to [[entities/Atrial-Fibrillation]] — m.3243A>G (MIDD) causes AF; haplogroup associations
-- Related to [[entities/Heart-Failure]] — leading cause of death in mitochondrial disease
+## Other Subtopics & Evidences
 
-## Sources
+- **Cross-system clues:** Suspect mitochondrial disease in CMP with maternal inheritance, neurologic/ocular/hearing/endocrine/renal disease, high lactate, antenatal onset, diabetes + deafness, or negative standard CMP panels ([[sources/mitochondrial-cv-aha-2025|AHA 2025]]).
+
+## Knowledge Gaps
+
+- **Unknown non-tRNA thresholds & blood-vs-heart discordance:** Biochemical VAF cutoffs outside tRNAs are unestablished, and adult blood cells may lose pathogenic mtDNA still abundant in myocardium.
+- **Causal vs bystander mtDNA deletions & histiocytoid CMP:** Unresolved whether somatic deletions drive common CVD or reflect aging; clinical VAF cutoffs lack standardization.
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Cardiogenetics]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[entities/HCM]] · [[entities/DCM]] · [[entities/Long-QT-Syndrome]] · [[entities/Atrial-Fibrillation]] · [[entities/Heart-Failure]]
+
+### Sources
 - [[sources/mitochondrial-cv-aha-2025]]

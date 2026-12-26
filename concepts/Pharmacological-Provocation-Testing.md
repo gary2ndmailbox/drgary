@@ -2,123 +2,79 @@
 dg-publish: true
 title: "Pharmacological Provocation Testing"
 tags: [arrhythmia-diagnosis, brugada-syndrome, channelopathies, sudden-cardiac-death, pharmacological-provocation]
-last_updated: 2026-04-30
+last_updated: 2026-12-26
+aliases: ["Sodium Channel Blocker Challenge", "Ajmaline Challenge", "Drug Provocation Testing"]
+summary: "Controlled in-hospital drug administration to unmask latent arrhythmia syndromes when baseline workup is nondiagnostic, encompassing sodium-channel blockers for Brugada syndrome, epinephrine/isoproterenol for CPVT/ARVC, adenosine for SVT/WPW, and acetylcholine/ergonovine for coronary vasospasm."
 ---
 
 # Pharmacological Provocation Testing
 
-## Definition
-Pharmacological provocation testing uses controlled drug administration to unmask latent arrhythmia syndromes and ECG patterns in patients with suspected arrhythmic conditions that cannot be confirmed by resting ECG or standard workup. Tests include sodium channel blocker (SCB) testing for Brugada syndrome, epinephrine/isoproterenol for CPVT/ARVC, adenosine for SVT/WPW, and acetylcholine/ergonovine for coronary artery spasm.
+## Introduction
 
-## Key Concepts
+Pharmacological provocation testing uses controlled in-hospital drug administration to unmask latent arrhythmia syndromes and ischemic triggers when resting ECG and baseline evaluation are nondiagnostic ([[sources/pharmacological-provocation-europace-2025|EHRA 2025 Provocation Consensus]], rating: high). Core protocols include sodium-channel blockers for [[entities/Brugada-Syndrome|Brugada syndrome]], epinephrine when exercise is impossible in [[entities/CPVT|CPVT]], adenosine for SVT/WPW, and acetylcholine or ergonovine for [[concepts/Coronary-Vasospasm|coronary vasospasm]], all requiring continuous 12-lead ECG, resuscitation equipment, and pre-test counseling.
 
-### General Principles
-- Provocation testing offers a controlled environment to diagnose causes of SCD, cardiac arrest, arrhythmias, symptoms, or ECG abnormalities when baseline testing is non-diagnostic ([[sources/pharmacological-provocation-europace-2025]] — high)
-- All provocation tests must be performed in-hospital; minimum requirements include 12-lead ECG, vital signs monitoring, defibrillator, advanced life support personnel, and resuscitation medications ([[sources/pharmacological-provocation-europace-2025]] — high)
-- Evaluation of contraindications and patient counselling (pros/cons, implications of positive/negative result) are required before every test ([[sources/pharmacological-provocation-europace-2025]] — high)
+## Summary of Guidelines and Expert Consensus
 
-### Sodium Channel Blocker (SCB) Testing for Brugada Syndrome
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Sodium-channel blocker (SCB) challenge for BrS | APHRS/HRS 2020 recommends SCB challenge (standard + high precordial leads) in undiagnosed SCA survivors with suggestive features (COR 1) or no other cause (COR 2a), and in select postpubertal SUD relatives (COR 2a); EHRA 2025 specifies ajmaline as most potent and restricts testing against asymptomatic isolated type 2/3 ECG or routine *SCN5A* P/LP carriers | • False-positive rates (3–4.5% healthy controls, 16% ARVC, 18% myotonic dystrophy, 27% AVNRT) mean drug-induced type 1 ECG alone is insufficient for definite BrS<br>• No dedicated HK IMACE provocation guideline | APHRS/HRS 2020: COR 1, LOE B-NR (suggestive SCA), COR 2a, LOE B-NR (unexplained SCA / SUD relatives); EHRA 2025: >90% consensus (no formal COR/LOE) |
+| Epinephrine challenge (CPVT vs LQTS) | ESC 2022 and EHRA 2025 allow epinephrine for CPVT only when exercise testing is infeasible (Class IIb), and advise against epinephrine in LQTS (Class III) due to ~20% false-positive rates | • APHRS/HRS 2020 grades epinephrine COR 2b, LOE B-NR for both CPVT and LQTS when exercise is impossible (and SUD relatives)<br>• Exercise stress testing (COR 1) supersedes epinephrine across all frameworks | ESC 2022: Class IIb (CPVT), Class III (LQTS); APHRS/HRS 2020: COR 2b, LOE B-NR (CPVT/LQTS if unable to exercise) |
+| Adenosine challenge | APHRS/HRS 2020 states adenosine may be useful to unmask pre-excitation in unexplained SCA survivors (COR 2b); EHRA 2025 endorses adenosine for stable regular WCT and latent WPW | Strictly contraindicated in pre-excited AF or irregular WCT (VF risk) | APHRS/HRS 2020: COR 2b, LOE C-LD; EHRA 2025: Consensus (no formal COR/LOE) |
+| Coronary vasospasm provocation | APHRS/HRS 2020 allows ergonovine, acetylcholine, or hyperventilation in experienced centers for unexplained SCA survivors (COR 2b); EHRA 2025 applies COVADIS criteria (pain + ischemic ECG + ≥90% vasoconstriction) | • Acetylcholine preferred in Europe/US; ergonovine more common in Asia (contraindicated in pregnancy)<br>• Beta-blockers contraindicated once CAS is confirmed | APHRS/HRS 2020: COR 2b, LOE B-NR; EHRA 2025: Consensus (no formal COR/LOE) |
 
-#### Agents
-| Agent | Class | Half-life | Max dose | Notes |
-|---|---|---|---|---|
-| Ajmaline | 1A | ~5 min | 1 mg/kg (max 100 mg) | Preferred — shortest t½, most potent |
-| Flecainide | 1C | 13–16 h | 2 mg/kg (max 150 mg) | Europe/USA alternative |
-| Pilsicainide | 1C | 3–6 h | 1 mg/kg | Japan |
-| Procainamide | 1A | 3–5 h | 15–18 mg/kg or 1000 mg | Least potent; North America |
+Sources: [[sources/pharmacological-provocation-europace-2025|EHRA 2025 Provocation Consensus]] (high), [[sources/Investigation-Decedents-Sudden-HR-2021|APHRS/HRS 2020 SUD/SCA Consensus]] (high), [[sources/VA-SCD-ESC-2022|ESC 2022 VA/SCD]] (very high).
 
-([[sources/pharmacological-provocation-europace-2025]] — high)
+## Detailed Discussion
 
-#### False-Positive Rates — Specificity Problem
-- ARVC patients: **16%** type 1 pattern with ajmaline
-- Myotonic dystrophy: **18%**
-- AVNRT patients: **27%**
-- Healthy Caucasian controls: **3–4.5%**
-- These false-positive rates mean a positive SCB test is not sufficient for definite BrS diagnosis in isolation; clinical, family history, and genetic evidence are required per Shanghai consensus ([[sources/pharmacological-provocation-europace-2025]] — high)
+### Sodium-Channel Blocker (SCB) Testing for Brugada Syndrome
 
-#### Sensitivity Comparison
-- Ajmaline vs procainamide in same mixed cohort: 26% vs 4% type 1 induction (P<0.001; Cheung et al.)
-- Ajmaline vs flecainide in obligate BrS carriers: 100% vs 77% sensitivity (Therasse et al.)
-- Only 68% of patients with prior ajmaline-induced type 1 reproduced with flecainide (Wolpert et al.) ([[sources/pharmacological-provocation-europace-2025]] — high)
+All provocation tests must occur in-hospital with continuous 12-lead ECG (standard and high precordial V1–V2 leads), vital signs, defibrillator, ALS personnel, resuscitation drugs, and pre-test counseling ([[sources/pharmacological-provocation-europace-2025|EHRA 2025]]).
 
-#### Stopping Criteria
-Any of: (1) maximum dose reached; (2) type 1 Brugada pattern achieved; (3) QRS widening ≥30% from baseline; (4) VT/VF beyond isolated PVCs; (5) profound bradycardia or sinus arrest; (6) second or third-degree AV block; (7) allergic reaction ([[sources/pharmacological-provocation-europace-2025]] — high)
+| Agent | Class | Half-Life | Maximum Dose | Potency and Regional Role |
+| --- | --- | --- | --- | --- |
+| Ajmaline | IA | ~5 min | 1 mg/kg (max 100 mg) | Preferred: shortest t½, highest sensitivity (100% vs 77% flecainide; 26% vs 4% procainamide, OR 8; P<0.001) |
+| Flecainide | IC | 13–16 h | 2 mg/kg (max 150 mg) | Europe/US alternative; reproduces only 68% of ajmaline-positive cases |
+| Pilsicainide | IC | 3–6 h | 1 mg/kg | Standard agent in Japan |
+| Procainamide | IA | 3–5 h | 15–18 mg/kg or 1,000 mg | Least potent; North America |
 
-#### Interpretation
-- Positive = type 1 Brugada ECG pattern: J-point ≥0.2 mV with coved ST elevation and T-wave inversion in ≥1 right precordial lead (V1/V2, standard or high precordial position)
-- J-point timing best identified in a limb lead; measure vertically from isoelectric line (PQ and TP segments) to J-point
-- At least 2 beats must fulfil criteria; coved ST must descend continuously without concavity into negative T wave ([[sources/pharmacological-provocation-europace-2025]] — high)
+- **Positive ECG criteria and stopping rules:** Positive = type 1 coved ST elevation ≥0.2 mV with continuous descent into negative T wave in ≥1 right precordial lead (standard or high V1/V2) across ≥2 beats (time J-point from a limb lead). Stop immediately for maximum dose, type 1 conversion, QRS widening ≥30%, VT/VF beyond isolated PVCs, profound bradycardia/sinus arrest, 2nd/3rd-degree AV block, or allergy ([[sources/pharmacological-provocation-europace-2025|EHRA 2025]]).
+- **Specificity problem and Shanghai context:** Ajmaline produces type 1 patterns in **3–4.5% of healthy Caucasian controls**, **16% of ARVC**, **18% of myotonic dystrophy**, and **27% of AVNRT** patients, confirming that drug-induced type 1 alone cannot diagnose definite BrS without clinical/family/genetic context (see [[entities/Brugada-Syndrome|Brugada Syndrome]]).
+- **When to test vs NOT test (>90% EHRA 2025 consensus):**
+  - *Test:* Unexplained VF/pVT after negative workup; first-degree relative of definite *SCN5A*-negative BrS; type 2/3 ECG + suspected cardiac syncope; SADS relative with BrS-suggestive death (sleep, fever, suspicious ECG); *SCN5A* VUS segregation with clinical/family clues.
+  - *Do NOT test:* Spontaneous type 1 already documented (except phenocopy check or ablation mapping); isolated asymptomatic type 2/3 ECG without clinical/family clues; routine *SCN5A* P/LP carriers (elevated procedural ventricular arrhythmia risk); active fever.
+- **Polygenic susceptibility caveat:** Because *SCN5A* accounts for only ~20% of BrS, genotype-negative relatives in *SCN5A* families can test ajmaline-positive via elevated polygenic risk score burden, with uncertain clinical risk ([[sources/pharmacological-provocation-europace-2025|EHRA 2025]]).
 
-#### Clinical Scenarios — When to Test (>90% agreement)
-- Unexplained VF/polymorphic VT after comprehensive evaluation excluding alternative causes
-- First-degree relative of definite SCN5A-negative BrS patient
-- Type 2/3 Brugada ECG pattern + cardiac/suspected cardiac syncope
-- SADS relative when circumstances of death suggestive of BrS (sleep, fever, suspicious ECG in decedent)
-- SCN5A variant of uncertain significance + symptoms/family history (segregation analysis) ([[sources/pharmacological-provocation-europace-2025]] — high)
+### Epinephrine, Isoproterenol, Adenosine, and Vasospasm Protocols
 
-#### When NOT to Test (>90% agreement)
-- Documented type 1 Brugada pattern already present (except phenocopy or ablation substrate mapping)
-- Asymptomatic type 2/3 pattern with no supporting clinical, family, or genetic features
-- SCN5A P/LP variant carriers — except in expert centres for specific indications (VUS assessment, complex phenotype)
-- Active fever ([[sources/pharmacological-provocation-europace-2025]] — high)
+| Protocol | Primary Indication | Dosing / Positive Criteria | Key Contraindications and Safety |
+| --- | --- | --- | --- |
+| Epinephrine (CPVT) | Suspected CPVT only when exercise testing is impossible (Class IIb) | Mayo (0.025 → 0.20 µg/kg/min) or Shimizu (0.10 µg/kg bolus + 0.10 µg/kg/min × 5 min); positive = >10 PVCs/min, 3 consecutive PVCs, recurrent couplets, sustained bigeminy, or bidirectional VT (most specific for *RYR2*) | Not recommended for LQTS (up to 20% control false-positives, poor reproducibility); misses up to 70% of *RYR2* carriers failing target HR |
+| High-dose isoproterenol (ARVC) | Investigational early ARVC unmasking | 45 µg/min × 3 min; positive = polymorphic PVCs (>3 morphologies) + ≥1 couplet, or non-RVOT LBBB VT | Uncertain incremental value beyond Task Force Criteria; not guideline-standard |
+| Adenosine | Stable regular WCT (SVT vs VT) or sinus rhythm to unmask WPW/pre-excitation | Bolus up to 24 mg (12 mg terminates 91% vs 62% for 6 mg); transient AV block terminating tachycardia or revealing delta wave | Absolute: pre-excited AF or irregular WCT (VF risk); also unstable hemodynamics, prolonged-QT LQTS, severe AS/LVOTO, severe bronchospasm |
+| Acetylcholine / ergonovine (CAS) | Unexplained SCA survivor with suspected coronary vasospasm | Intracoronary ACh 2 → 20 → 50 µg (up to 100 µg non-dominant LCA; max 50 µg RCA/dominant LCA); COVADIS = pain + ischemic ECG + ≥90% spasm | 0% mortality, <4% AF, <2% VT/VF, 0.1% SCA (higher on RCA); avoid in AMI, shock, AV block, LM >50%, severe 3VD; ergonovine contraindicated in pregnancy |
 
-#### SCN5A-Specific Guidance
-- Patients with SCN5A P/LP variants are at increased risk of ventricular arrhythmias during SCB testing (ventricular tachyarrhythmia risk)
-- Routine diagnostic SCB testing in SCN5A P/LP carriers is generally not recommended; SCN5A positivity alone is not an indication for SCB testing ([[sources/pharmacological-provocation-europace-2025]] — high)
+Source: [[sources/pharmacological-provocation-europace-2025|EHRA 2025 Provocation Consensus]] and [[sources/Investigation-Decedents-Sudden-HR-2021|APHRS/HRS 2020 SUD/SCA Consensus]]. Once CAS is confirmed, calcium-channel blockers are cornerstone therapy and beta-blockers are contraindicated (see [[concepts/Coronary-Vasospasm|Coronary Vasospasm]]).
 
-#### Polygenic Context
-- SCN5A P/LP variants identified in only ~20% of BrS cases; common SNPs (polygenic risk score) associate with ajmaline positivity independent of SCN5A status
-- Genotype-negative relatives in SCN5A families may have positive SCB tests — higher polygenic risk score burden explains the finding
-- Family members testing positive may carry polygenic susceptibility, not monogenic BrS — clinical implications are uncertain ([[sources/pharmacological-provocation-europace-2025]] — high)
+## Other Subtopics & Evidences
 
-### Epinephrine Testing
+- **AI-ECG pre-screening:** Emerging deep-learning ECG models predict sodium-channel blocker response from baseline tracings and may eventually reduce unnecessary provocation tests in low-probability relatives ([[sources/pharmacological-provocation-europace-2025|EHRA 2025]]).
 
-#### CPVT
-- Epinephrine challenge is appropriate **only when exercise stress test is not feasible** (Class IIb ESC 2022)
-- **Positive criteria:** >10 PVCs/min, 3 consecutive PVCs, recurrent couplets, sustained bigeminal rhythm, bidirectional VT; bidirectional VT is most specific for RYR2 P/LP variant
-- Protocols: Mayo (progressive 0.025 → 0.20 µg/kg/min) or Shimizu (bolus 0.10 µg/kg then 0.10 µg/kg/min × 5 min) ([[sources/pharmacological-provocation-europace-2025]] — high)
+## Knowledge Gaps
 
-#### LQTS
-- Epinephrine testing **not recommended** for LQTS by ESC 2022 or this consensus — high false-positive rate (up to 20% of controls), poor inter/intra-observer reproducibility; exercise test supersedes ([[sources/pharmacological-provocation-europace-2025]] — high)
+- **No gold standard for BrS provocation:** Without an independent diagnostic gold standard, true SCB sensitivity and specificity remain approximate across agents and cohorts.
+- **Genotype-negative relatives in *SCN5A* families:** Over 70% of EHRA 2025 panelists rated SCB testing in asymptomatic genotype-negative relatives of *SCN5A* probands as uncertain because polygenic positivity carries undefined arrhythmic risk.
+- **Routine CAS testing in all unexplained SCA:** Positivity rates of 30–75% make it difficult to separate causal vasospasm from bystander hyperreactivity in unselected arrest survivors.
+- **Isoproterenol in ARVC:** Incremental diagnostic utility over cardiac MRI and Task Force Criteria remains unproven.
 
-#### ARVC (Isoproterenol)
-- High-dose isoproterenol infusion (45 µg/min × 3 min) has been used to improve early ARVC identification
-- Positive = polymorphic PVCs (>3 morphologies) + ≥1 couplet, or sustained/non-sustained LBBB-morphology VT not typical for RVOT-VT
-- Uncertain whether this test adds substantially beyond 2010 Task Force Criteria; not yet incorporated into standard guidelines ([[sources/pharmacological-provocation-europace-2025]] — high)
+## Related Topics & Sources
 
-### Adenosine Testing
-- Mechanism: AV node blockade via A1 receptor (Gi-coupled) → negative chronotropy and dromotropy; rapid onset, short duration, dose-dependent
-- **Indications:** (1) Haemodynamically stable, regular wide QRS tachycardia — differential diagnosis of VT vs SVT with aberrancy; (2) Sinus rhythm with documented SVT or minimally pre-excited ECG — to unmask accessory pathway/WPW
-- **Interpretation:** AV block terminating narrow or wide QRS tachycardia → re-entrant mechanism involving AV node; transient AV block in sinus rhythm revealing pre-excitation → WPW
-- **Absolute contraindication:** AF in WPW or irregular wide QRS tachycardia (can cause VF via anterograde rapid accessory pathway conduction)
-- Also contraindicated in: haemodynamic instability, LQTS with QT prolongation, severe AS/LVOTO, severe bronchospasm
-- Max dose: up to 24 mg bolus; 12 mg superior to 6 mg (91% vs 62% SVT termination) ([[sources/pharmacological-provocation-europace-2025]] — high)
+### Related Topics
+- [[concepts/Channelopathies]] · [[concepts/Cardiogenetics]]
+- [[entities/Brugada-Syndrome]] · [[entities/CPVT]] · [[entities/Long-QT-Syndrome]] · [[entities/SCN5A]]
+- [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[concepts/Coronary-Vasospasm]] · [[concepts/Sudden-Cardiac-Death]]
+- [[concepts/Cascade-Family-Screening]]
 
-### Coronary Artery Spasm Testing (Acetylcholine/Ergonovine)
-- **Indication:** Cardiac arrest survivor with clinical suspicion of CAS after all other tests are normal
-- **Technique:** Intracoronary acetylcholine infusion (escalating: 2 → 20 → 50 µg; up to 100 µg for non-dominant left coronary artery; max 50 µg for right coronary artery/dominant left); ergonovine is alternative (more common in Asia)
-- **COVADIS diagnostic criteria for epicardial CAS:** Reproduction of chest pain AND ischaemic ECG changes AND ≥90% epicardial vasoconstriction with flow limitation
-- **Safety profile:** 0% mortality in recent series; <4% AF, <2% VT/VF, 0.1% SCA during procedure; events more common with right coronary testing
-- **Contraindications:** Haemodynamic instability, early AMI, AV block, NYHA III/IV HF/cardiogenic shock, left main >50%, severe three-vessel CAD
-- **Ergonovine-specific contraindications:** Pregnancy, severe hypertension, severe LV dysfunction, severe AS, high-grade left main stenosis
-- If CAS confirmed: calcium channel blockers cornerstone; β-blockers are contraindicated ([[sources/pharmacological-provocation-europace-2025]] — high)
-
-## Contradictions / Open Questions
-- **No gold standard for SCB testing validation:** Without a definitive gold standard for BrS diagnosis, the true sensitivity and specificity of each SCB agent cannot be rigorously calculated; yield estimates vary widely across cohorts, indication, and agent ([[sources/pharmacological-provocation-europace-2025]] — high)
-- **Routine CAS testing in all unexplained cardiac arrest survivors:** Whether all unexplained cardiac arrest survivors (not just those with CAS-suggestive features) benefit from systematic CAS testing remains uncertain; 30–75% positivity rate suggests high prevalence but causal attribution is difficult ([[sources/pharmacological-provocation-europace-2025]] — high)
-- **Isoproterenol in ARVC:** Utility over 2010 Task Force Criteria is unclear; no formal recommendation for or against in ARVC guidelines; distinction from RVOT-VT may require larger data ([[sources/pharmacological-provocation-europace-2025]] — high)
-- **Asymptomatic genotype-negative relatives in SCN5A families:** Whether SCB testing is appropriate in these relatives is uncertain (>70% agree on uncertainty) — positive results may reflect polygenic susceptibility and the clinical implications are unclear ([[sources/pharmacological-provocation-europace-2025]] — high)
-- **AI algorithms may reduce need for provocation testing:** Novel AI-ECG algorithms may predict test outcome or select higher-probability patients, potentially rendering provocation unnecessary in some individuals in the future ([[sources/pharmacological-provocation-europace-2025]] — high)
-
-## Connections
-- Related to [[entities/Brugada-Syndrome]] — primary clinical application of SCB testing
-- Related to [[entities/CPVT]] — epinephrine testing when EST not feasible
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — isoproterenol testing; false-positive SCB rate
-- Related to [[entities/Long-QT-Syndrome]] — epinephrine testing no longer recommended
-- Related to [[concepts/Shanghai-Score-System]] — drug-induced type 1 non-diagnostic in isolation
-- Related to [[concepts/Coronary-Vasospasm]] — acetylcholine/ergonovine protocol and COVADIS criteria
-- Related to [[entities/SCN5A]] — carriers generally not tested with SCB
-- Related to [[concepts/Sudden-Cardiac-Death]] — provocation testing for SCA survivors
-
-## Sources
+### Sources
 - [[sources/pharmacological-provocation-europace-2025]]
+- [[sources/Investigation-Decedents-Sudden-HR-2021]]
+- [[sources/VA-SCD-ESC-2022]]

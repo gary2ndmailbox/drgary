@@ -101,7 +101,7 @@ drug-coated balloon, drug-eluting stent, de novo coronary artery disease, percut
 - [[concepts/Imaging-Guided-PCI]]: under-reported intracoronary imaging across included DCB RCTs
 
 ## Key Entities Mentioned
-- [[entities/DES]]: second-generation drug-eluting stent standard-of-care comparator
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]: second-generation drug-eluting stent standard-of-care comparator
 - [[entities/Chronic-Coronary-Disease]]: stable de novo CAD subgroup
 - [[entities/Acute-Coronary-Syndrome]]: ACS subgroup (30% to 100% across included trials)
 - Drug-coated balloons (paclitaxel-coated SeQuent Please, Restore, Elutax SV, Swide SCB, Dissolve; sirolimus-coated Selution SLR)

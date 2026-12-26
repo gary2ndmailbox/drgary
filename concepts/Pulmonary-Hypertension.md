@@ -72,7 +72,7 @@ The 2022 ESC/ERS diagnostic pathway proceeds in three steps: primary care suspic
 
 ### Genetics and ClinGen Validity
 
-Genetic counseling and testing are recommended for all PAH patients (Class I/C), though clinical variant reporting must align with curated gene-disease validity ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]; [[sources/clingen-summary-2026-05-09|ClinGen 2026]], rating: high). See [[concepts/ClinGen-Gene-Disease-Validity|ClinGen Gene-Disease Validity]].
+Genetic counseling and testing are recommended for all PAH patients (Class I/C), though clinical variant reporting must align with curated gene-disease validity ([[sources/PHT-ESC-2022|ESC/ERS 2022 PH]]; [[sources/clingen-summary-2026-05-09|ClinGen 2026]], rating: high). See [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene-Disease Validity]].
 
 | Gene | Inheritance | ClinGen Validity | Clinical Note |
 |---|---|---|---|
@@ -132,7 +132,7 @@ PH raises postoperative odds of death, MI, or stroke by 43%, while Group 1 PAH c
 - **Classification & phenotypes:** [[entities/CTEPH|CTEPH]] · [[concepts/Atrial-Septal-Defect|Atrial Septal Defect]] · [[entities/HFpEF|HFpEF]] · [[entities/Heart-Failure|Heart Failure]] · [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]]
 - **Hemodynamics & diagnostics:** [[concepts/Right-Heart-Catheterization|Right Heart Catheterization]] · [[concepts/RHC-Haemodynamic-Interpretation|RHC Hemodynamic Interpretation]] · [[concepts/RV-PA-Coupling|RV-PA Coupling]]
 - **Risk & therapy:** [[concepts/PAH-Risk-Stratification|PAH Risk Stratification]] · [[concepts/PAH-Treatment|PAH Treatment]] · [[entities/Sotatercept|Sotatercept]] · [[concepts/Pulmonary-Artery-Denervation|Pulmonary Artery Denervation]] · [[concepts/Balloon-Pulmonary-Angioplasty|Balloon Pulmonary Angioplasty]]
-- **Context & evidence:** [[concepts/Perioperative-Cardiovascular-Assessment|Perioperative Cardiovascular Assessment]] · [[concepts/Cancer-Therapy-Related-CV-Toxicity|Cancer Therapy-Related CV Toxicity]] · [[concepts/ClinGen-Gene-Disease-Validity|ClinGen Gene-Disease Validity]] · [[concepts/Renal-Denervation|Renal Denervation]]
+- **Context & evidence:** [[concepts/Perioperative-Cardiovascular-Assessment|Perioperative Cardiovascular Assessment]] · [[concepts/Cancer-Therapy-Related-CV-Toxicity|Cancer Therapy-Related CV Toxicity]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene-Disease Validity]] · [[concepts/Renal-Denervation|Renal Denervation]]
 
 ### Sources
 

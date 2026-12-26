@@ -86,10 +86,10 @@ Inherited cardiac arrhythmias; Cardiac ion channel disorders; Cardiogenetics; Lo
 
 ## Key Concepts Mentioned
 - [[concepts/Cascade-Family-Screening]] — arrhythmia-specific cascade genetic screening, role in cardiogenetic centres
-- [[concepts/Cardiogenetic-Centers]] — interdisciplinary care model introduced
-- [[concepts/Variant-Reclassification]] — >36% reclassification rate across channelopathies
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Cardiogenetic Centers]] — interdisciplinary care model introduced
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — >36% reclassification rate across channelopathies
 - [[entities/Long-QT-Syndrome]] — LQTS diagnostic criteria and Schwartz Score
-- [[concepts/Shanghai-Score-System]] — diagnostic scoring in BrS
+- [[entities/Brugada-Syndrome|Shanghai Score System]] — diagnostic scoring in BrS
 - [[concepts/Sudden-Cardiac-Death]] — cross-syndrome risk context
 - [[concepts/iPSC-Derived-Cardiomyocytes]] — mentioned as disease model platform
 
@@ -102,7 +102,7 @@ Inherited cardiac arrhythmias; Cardiac ion channel disorders; Cardiogenetics; Lo
 - [[entities/RYR2]] — CPVT1 and CRDS (new loss-of-function spectrum)
 - [[entities/KCNQ1]] — LQT1 (LOF), SQTS2 (GOF), Jervell-Lange-Nielsen syndrome
 - [[entities/KCNH2]] — LQT2 (LOF), SQTS1 (GOF)
-- [[entities/KCNJ2]] — ATS/LQT7 (LOF), SQTS3 (GOF)
+- [[entities/Andersen-Tawil-Syndrome|KCNJ2]] — ATS/LQT7 (LOF), SQTS3 (GOF)
 
 ## Wiki Pages Updated
 - wiki/sources/arrhythmia-genetics-mgenetik-2025.md (created)

@@ -82,7 +82,7 @@ NOBLE trial, unprotected left main coronary artery stenosis, percutaneous corona
 ## Key Concepts Mentioned
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - [[entities/Ischemic-Stroke]]
 - [[concepts/Imaging-Guided-PCI]]

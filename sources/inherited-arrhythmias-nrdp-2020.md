@@ -113,7 +113,7 @@ Long QT syndrome; short QT syndrome; catecholaminergic polymorphic ventricular t
 
 ## Key Concepts Mentioned
 - [[concepts/Channelopathies]]
-- [[concepts/LQTS-Genetics-and-Pathophysiology]]
+- [[entities/Long-QT-Syndrome|LQTS Genetics and Pathophysiology]]
 - [[concepts/Calmodulinopathy]]
 - [[concepts/Modifier-Genes]]
 - [[concepts/Cardiac-Action-Potential]]
@@ -125,9 +125,9 @@ Long QT syndrome; short QT syndrome; catecholaminergic polymorphic ventricular t
 - [[concepts/Arrhythmia-in-Pregnancy]]
 - [[concepts/Sudden-Cardiac-Death]]
 - [[concepts/Electrical-Storm]]
-- [[concepts/ClinGen-Gene-Disease-Validity]]
+- [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]]
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]]
-- [[concepts/Shanghai-Score-System]]
+- [[entities/Brugada-Syndrome|Shanghai Score System]]
 - [[concepts/Sports-Cardiology-SDM]]
 - [[concepts/Drug-Induced-Arrhythmia]]
 - [[concepts/iPSC-Derived-Cardiomyocytes]]
@@ -141,7 +141,7 @@ Long QT syndrome; short QT syndrome; catecholaminergic polymorphic ventricular t
 - [[entities/Andersen-Tawil-Syndrome]]
 - [[entities/Early-Repolarization-Syndrome]]
 - [[entities/Idiopathic-Ventricular-Fibrillation]]
-- [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/SCN5A]] · [[entities/KCNJ2]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[entities/PKP2]]
+- [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/SCN5A]] · [[entities/Andersen-Tawil-Syndrome|KCNJ2]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[entities/PKP2]]
 - [[entities/ICD]]
 - [[entities/Flecainide]]
 - [[entities/Amiodarone]]
@@ -149,7 +149,7 @@ Long QT syndrome; short QT syndrome; catecholaminergic polymorphic ventricular t
 ## Wiki Pages Updated
 - [[concepts/Channelopathies]]
 - [[entities/Long-QT-Syndrome]]
-- [[concepts/LQTS-Genetics-and-Pathophysiology]]
+- [[entities/Long-QT-Syndrome|LQTS Genetics and Pathophysiology]]
 - [[entities/Brugada-Syndrome]]
 - [[entities/CPVT]]
 - [[entities/Short-QT-Syndrome]]

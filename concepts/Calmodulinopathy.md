@@ -2,102 +2,78 @@
 dg-publish: true
 title: "Calmodulinopathy"
 tags: [calmodulinopathy, calcium-handling, long-qt-syndrome, CPVT, channelopathies]
-last_updated: 2026-10-26
-summary: "Calmodulinopathy is a rare, severe, predominantly de novo inherited cardiac channelopathy caused by heterozygous mutations in any of the three CALM genes (CALM1, CALM2, CALM3), all encoding identical..."
+last_updated: 2026-12-26
+aliases: ["CALM1", "CALM2", "CALM3", "Calmodulinopathy"]
+summary: "Severe, predominantly de novo (93%) pediatric channelopathy caused by heterozygous CALM1, CALM2, or CALM3 variants that disrupt Cav1.2 calcium-dependent inactivation (extreme LQTS) or RyR2 stabilization (CPVT), with emerging gene-silencing and SupRep therapies."
 ---
 
 # Calmodulinopathy
 
-## Definition
-Calmodulinopathy is a rare, severe, predominantly de novo inherited cardiac channelopathy caused by heterozygous mutations in any of the three CALM genes (CALM1, CALM2, CALM3), all encoding identical calmodulin (CaM) protein. Despite heterozygosity (1 mutant allele per 6 encoding the same protein), penetrance is near-complete — explained by the dominance of mutant CaM within the pre-bound pool at cardiac ion channel targets. Clinical presentation is severe electrical instability in children and young adults, with high SCD risk. ClinGen classifies CALM1/2/3 as Definitive for LQTS and Moderate for CPVT (2026).
+## Introduction
 
-## Key Concepts
+Calmodulinopathy is a rare, severe, predominantly de novo (93%) cardiac channelopathy caused by heterozygous variants in *CALM1*, *CALM2*, or *CALM3*, three distinct genes encoding an identical 149-amino-acid calmodulin (CaM) protein ([[sources/inherited-arrhythmias-nrdp-2020|NRDP 2020]], rating: very high). Because 99% of cardiomyocyte CaM is pre-bound to target channels, one mutant allele among six causes near-complete penetrance, manifesting in infancy or childhood as extreme LQTS (QTc ~600 ms), CPVT, or idiopathic VF ([[sources/calm-fcvm-2018|CALM FCVM 2018]], rating: high).
 
-### CaM Structure and the Pre-Bound Pool
-- CaM: 149 amino acids, 17 kDa; 100% vertebrate sequence conservation; encoded by CALM1/2/3 — all producing identical protein (redundancy by design)
-- Two lobes (N and C), each with 2 EF-hand Ca²⁺ binding domains; C-lobe has 10× higher Ca²⁺ affinity and is the primary Ca²⁺-sensing lobe for channel modulation
-- At least 3 of 4 Ca²⁺ sites must be occupied ("holo-CaM") for downstream activation
-- In cardiomyocytes, **99% of CaM is pre-bound** to cellular proteins; only ~50–100 nM is free — most CaM exists as pre-bound apo-CaM at diastolic Ca²⁺ levels
-- Pre-bound apo-CaM at channel IQ/preIQ motifs positions the C-lobe to sense local Ca²⁺ during channel opening — bulk cytosolic CaM diffusion is too slow for CDI kinetics
-- [[sources/calm-fcvm-2018]], rating: high
+## Summary of Guidelines and Expert Consensus
 
-### Mechanism of High Penetrance
-- A 1:7 mutant:WT CaM ratio (heterozygous) is sufficient to impair CDI at Cav1.2 because mutant CaMs occupy the pre-bound pool equally with WT CaM — and even a minority of Ca²⁺-affinity-compromised CaMs prevent adequate C-lobe signalling during CDI
-- Targets requiring holo-CaM (e.g., CaMKII) are relatively spared — mutant CaM with reduced Ca²⁺ affinity forms fewer holo-CaM molecules, leaving WT holo-CaM to dominate
-- RyR2 inhibition by apo-CaM is Ca²⁺-independent → LQTS mutations spare RyR2 (Ca²⁺ affinity reduction does not disrupt apo-CaM–RyR2 binding); CPVT mutations disrupt RyR2 via a distinct conformational mechanism
-- [[sources/calm-fcvm-2018]], rating: high
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Gene-disease validity and testing | EHRA/HRS/APHRS/LAHRS 2022 and ClinGen classify *CALM1/2/3* as Definitive for LQTS and Strong (2022 consensus) or Moderate (ClinGen 2026) for CPVT; sequence *CALM1/2/3* in high-probability LQTS (especially neonatal QTc >600 ms) and CPVT | • Negative family history never excludes calmodulinopathy (93% de novo; 7% parental germline mosaicism carrying recurrence risk)<br>• No dedicated HK IMACE guideline | EHRA/HRS/APHRS/LAHRS 2022: Should do (LQTS/CPVT core panels; no formal COR/LOE) |
+| Clinical management | No calmodulinopathy-specific guideline exists; therapy follows phenotype-matched LQTS (nonselective beta-blockers, drug avoidance, LCSD, ICD; empirical verapamil) or CPVT (nonselective beta-blockers + flecainide, LCSD, ICD) escalation | • Selective sustained I<sub>Ca,L</sub> blockade is mechanistically targeted for LQTS calmodulinopathy but lacks clinical trial data<br>• High early-childhood arrest rate (78% LAE in registry) drives aggressive multimodal care | No formal COR/LOE (extrapolated from ESC 2022 LQTS/CPVT frameworks) |
 
-### LQTS Phenotype — CDI Loss Mechanism
-- **Core mechanism:** Mutations reduce C-lobe Ca²⁺ affinity (EF III/IV residues) → pre-bound mutant CaM cannot sense Ca²⁺ at Cav1.2 cytoplasmic mouth → CDI abolished → ICaL gain of function → APD prolongation → QT prolongation → EADs → TdP/VF
-- **Key mutations:** CALM1-p.D130G (also CALM3), CALM2-p.D96V, CALM1-p.F142L, CALM2-p.D130V, CALM1-p.E141G, CALM2-p.D132H, CALM1-p.D132V
-- **hiPSC-CM data (CALM1-p.F142L):** CDI severely impaired; APD prolonged and non-rate-adaptive; Ca²⁺ transient amplitude increased but SR Ca²⁺ content normal; no spontaneous Ca²⁺ release events (RyR2 intact); IKs unaffected; CaMKII preserved/enhanced. Confirms CDI loss — not SR instability — as the sole arrhythmogenic mechanism in LQTS calmodulinopathy
-- **IKs (Kv7.1) sparing:** IKs modulation also requires C-lobe Ca²⁺ sensing — yet IKs appears unaffected in LQTS calmodulinopathy; PIP2-dependent IKs activation likely compensates for lost CaM–IKs signalling
-- **Verapamil** (ICaL blocker) shortens QT in CALM1-p.F142L hiPSC-CMs; selective sustained ICaL blockade (analogous to mexiletine for INaL in LQT3) is the theoretical ideal but not yet clinically available
-- [[sources/calm-fcvm-2018]], rating: high; [[sources/arrhythmia-genetics-mgenetik-2025]], rating: high
+Sources: [[sources/Rhythm-Rhythm-Asia-Europace-2022|EHRA/HRS/APHRS/LAHRS 2022 Genetic Testing]] (very high), [[sources/clingen-summary-2026-05-09|ClinGen Summary 2026]] (high), [[sources/calm-fcvm-2018|CALM FCVM 2018]] (high).
 
-### CPVT Phenotype — RyR2 Destabilisation Mechanism
-- **Mutations:** CALM1-p.N98S, CALM1-p.N54I, CALM3-p.A103V — smaller C-lobe Ca²⁺ affinity reduction vs. LQTS mutations; CDI relatively preserved
-- **Mechanism:** Mutant CaM alters the CaM–RyR2 3D binding interface → disrupts apo-CaM–dependent stabilisation of RyR2 closed state ("unzipping") → spontaneous diastolic Ca²⁺ waves → NCX-mediated transient inward current (ITI) → DADs → bidirectional VT
-- **Mechanism elusive:** CALM1-p.N98S shows inconsistent affinity changes (decreased vs. increased) across studies; CALM3-p.A103V strongly increases Ca²⁺ release events with normal RyR2 affinity → conformational binding interface changes (not affinity) are likely the true determinant
-- **Treatment:** Beta-blockers + flecainide/carvedilol by analogy to RYR2-CPVT; no calmodulinopathy-specific CPVT trial data as of 2018
-- [[sources/calm-fcvm-2018]], rating: high
+## Detailed Discussion
 
-### Mixed Phenotype and IVF
-- Some mutations (CALM2-p.D132E, CALM2-p.Q136P) produce combined QT prolongation + CPVT-type Ca²⁺ instability — likely impaired CDI with secondary SR instability when homeostatic compensation fails
-- CALM2-p.N98S (LQTS) vs. CALM1-p.N98S (CPVT) — identical protein product → same mutation can produce different phenotypes; modifier factors unknown, confirming calmodulinopathy is not gene-determined
-- CALM1-p.F90L → IVF only (mild QTc prolongation during exercise recovery only); impairs C-lobe conformational stability + CaM–RyR2 interface + SK channels
-- [[sources/calm-fcvm-2018]], rating: high
+### Calmodulin Biology and Dominance of a Single Mutant Allele
 
-### ClinGen Gene-Disease Validity (2026)
-- CALM1/2/3 **Definitive for LQTS** (classified 09/25/2018)
-- CALM1/2/3 **Moderate for CPVT** — supported but not yet Definitive
-- Neonatal LQTS with QTc >600 ms without identifiable cause → CALM1/2/3 sequencing mandatory
-- [[sources/clingen-summary-2026-05-09]], rating: high
+CaM (149 amino acids, 17 kDa, 100% vertebrate sequence conservation) contains N- and C-terminal lobes with two EF-hand Ca²⁺-binding motifs each; the C-lobe has 10× higher Ca²⁺ affinity and serves as the primary sensor for ion-channel modulation ([[sources/calm-fcvm-2018|CALM FCVM 2018]]). *CALM1*, *CALM2*, and *CALM3* sit on different chromosomes (14q32.11, 2p21, 19q13.32) with 85% nucleotide homology yet produce identical protein. Because **99% of cardiomyocyte CaM is pre-bound** as apo-CaM at channel IQ/preIQ motifs (only ~50–100 nM free), even a 1:7 mutant-to-wild-type ratio populates the pre-bound Ca<sub>v</sub>1.2 pool sufficiently to abolish Ca²⁺-dependent inactivation (CDI), while targets requiring holo-CaM (such as CaMKII) are relatively spared ([[sources/calm-fcvm-2018|CALM FCVM 2018]]; [[sources/inherited-arrhythmias-nrdp-2020|NRDP 2020]]).
 
-### Clinical Presentation and Management
-- Onset: infancy to early childhood; neonatal presentation with recurrent cardiac arrest possible; high SCD risk in the young
-- Extreme QTc (>600 ms) in LQTS phenotype; bidirectional VT in CPVT phenotype
-- Predominantly de novo mutations — negative family history does not exclude diagnosis. **The International Calmodulinopathy Registry (74 patients) found the culprit variant de novo in 93% of screened families**; the remainder had germline mosaicism in one parent, which carries recurrence risk for future pregnancies. ([[sources/inherited-arrhythmias-nrdp-2020]], rating: very high)
-- **One mutant allele out of six is sufficient.** CALM1/2/3 sit on different chromosomes and share 85% nucleotide homology while encoding an identical 149-amino-acid protein, so heterozygosity still places a substantial mutant fraction in the pre-bound calmodulin pool — the structural reason penetrance is near-complete. ([[sources/inherited-arrhythmias-nrdp-2020]])
-- **LQTS management:** Beta-blockers (non-selective); verapamil empirically; avoid QT-prolonging drugs; LCSD and ICD per standard LQTS escalation
-- **CPVT management:** Beta-blockers (non-selective) + flecainide; LCSD and ICD per standard CPVT protocol
-- No calmodulinopathy-specific treatment guidelines; management extrapolated from standard channelopathy algorithms
-- [[sources/calm-fcvm-2018]], rating: high; [[sources/arrhythmia-genetics-mgenetik-2025]], rating: high
+### Phenotype-Mechanism Mapping
 
-### Gene Therapy
+In the International Calmodulinopathy Registry (n=74), life-threatening arrhythmias occurred in **78%**, mean QTc approached **600 ms**, perinatal presentation occurred in **58%**, and **93%** of screened families carried de novo variants (the remaining **7%** reflected parental germline mosaicism with pregnancy recurrence risk) ([[sources/inherited-arrhythmias-nrdp-2020|NRDP 2020]]; [[sources/Rhythm-Rhythm-Asia-Europace-2022|EHRA/HRS/APHRS/LAHRS 2022]]).
 
-Calmodulinopathies are unusually tractable for gene silencing, for one structural reason: all three *CALM* genes encode an **identical 149-amino-acid protein** while differing in nucleotide sequence. Knocking down one gene is therefore tolerable, and the redundancy that makes calmodulin essential also makes it selectively suppressible. ([[sources/gene-therapy-arrhythmia-cjca-2026]], rating: high)
+| Phenotype | Representative Variants | Primary Cellular Mechanism | Clinical / Translational Notes |
+| --- | --- | --- | --- |
+| LQTS (most frequent) | *CALM1*-D130G/F142L/E141G/D132V, *CALM2*-D96V/D130V/D132H, *CALM3*-D130G | C-lobe EF III/IV Ca²⁺-affinity loss abolishes Ca<sub>v</sub>1.2 CDI → I<sub>Ca,L</sub> GOF → APD prolongation and EADs; RyR2 and I<sub>Ks</sub> spared | Extreme QTc (>600 ms); verapamil reverses QT prolongation in *CALM1*-F142L hiPSC-CMs |
+| CPVT | *CALM1*-N98S/N54I, *CALM3*-A103V | Conformational disruption of apo-CaM–RyR2 closed-state stabilization → diastolic Ca²⁺ waves → NCX I<sub>TI</sub> → DADs | Smaller C-lobe affinity drop; CDI relatively preserved; neonatal/early bidirectional VT |
+| Mixed LQTS / CPVT | *CALM2*-D132E, *CALM2*-Q136P | Combined CDI impairment and secondary SR Ca²⁺ instability | Overlapping QT prolongation and adrenergic ectopy |
+| Idiopathic VF | *CALM1*-F90L | C-lobe instability + impaired RyR2 and SK channel interfaces | Mild recovery QTc prolongation with primary VF |
 
-- **CRISPR interference against one promoter.** A catalytically inactive Cas9 fused to a KRAB suppressor domain, with a gRNA targeting the *CALM2* promoter, dramatically reduced *CALM2* expression while preserving *CALM1* and *CALM3*, and normalised action potentials and Ca²⁺/CaM-dependent L-type channel inactivation in hiPSC-CMs from a CALM2-p.D130G patient. ([[sources/gene-therapy-arrhythmia-cjca-2026]])
-- **A universal suppression-replacement construct.** Three shRNAs knockdown all endogenous *CALM* genes while a shIMM *CALM1* cDNA restores protein — normalising action potential duration in hiPSC-CMs carrying CALM1-p.F142L, CALM2-p.D130G **and** CALM3-p.D130G. This is the only genotype-universal strategy in inherited arrhythmia, covering a whole gene family with one therapeutic. ([[sources/gene-therapy-arrhythmia-cjca-2026]]; see [[concepts/SupRep-Therapy]])
-- **ASO knockdown — the most tunable option.** A *CALM1*-selective ASO conjugated to palmitic acid normalised action potentials in CALM1-p.F142L hiPSC-CMs, and abolished caffeine/epinephrine-induced bidirectional VT in CALM1-p.Asn98Ser knock-in mice. It required **>85% silencing** of the mutant transcript, worked for up to 4 weeks, produced compensatory up-regulation of *CALM2* and *CALM3*, and showed no toxicity despite >95% *CALM1* silencing in skeletal muscle. ([[sources/gene-therapy-arrhythmia-cjca-2026]])
-- **Why ASO is attractive here specifically:** it is re-dosable, avoids AAV immunogenicity, and — critically for a gene family where over-silencing could be lethal — its dose can be adjusted, unlike a single-shot viral construct.
-- All calmodulinopathy gene therapy is **preclinical**; no trial exists.
+Source: [[sources/calm-fcvm-2018|CALM FCVM 2018]] and [[sources/arrhythmia-genetics-mgenetik-2025|MedGenetik 2025]] (high). Notably, *CALM2*-p.N98S causes LQTS while *CALM1*-p.N98S causes CPVT despite identical protein products, demonstrating that modifiers rather than gene locus dictate phenotype.
 
-## Contradictions / Open Questions
-- **Same mutation → different phenotype (p.N98S across CALM1/2):** CALM2-p.N98S reported as LQTS; CALM1-p.N98S as CPVT — identical protein product. Modifier genes, environmental factors, or ascertainment bias could all contribute, but mechanism is unknown. [[sources/calm-fcvm-2018]]
-- **Mechanism of RyR2 destabilisation unresolved:** CaM–RyR2 affinity changes are contradicted across labs; CALM3-p.A103V destabilises without affinity change. The nature of the 3D binding interface disruption has not been structurally characterised. [[sources/calm-fcvm-2018]]
-- **IKs sparing by PIP2 — theoretical:** PIP2-dependent IKs activation may compensate for lost CaM-mediated IKs enhancement in LQTS calmodulinopathy, but direct testing under PIP2 depletion conditions has not been reported. [[sources/calm-fcvm-2018]]
-- **No clinical outcome data for any treatment (2018):** Verapamil efficacy is hiPSC-CM–based only; no systematic clinical series for beta-blockers, ICaL blockers, or CPVT regimens in calmodulinopathy. [[sources/calm-fcvm-2018]]
-- **Is suppressing one of three identical genes actually harmless over decades?** The whole gene-therapy premise rests on calmodulin redundancy: *CALM1*, *CALM2* and *CALM3* encode the same protein, so silencing one should leave CaM levels adequate. But the compensation observed in mice (up-regulation of the other two genes) may be a young animal's response, and no study has followed long-term depletion of a single *CALM* gene, particularly outside the heart. The ASO evidence that silencing >95% of *CALM1* in skeletal muscle left CaM protein unchanged is reassuring but short-term. ([[sources/gene-therapy-arrhythmia-cjca-2026]], rating: high)
-- **The universal construct assumes the mutant and wild-type alleles are silenced equally.** Sup-Rep knocks down all three endogenous genes and replaces the protein wholesale, so it corrects the *stoichiometry* rather than removing the mutant. Whether that is sufficient when the mutant acts by a gain-of-function or dominant-negative mechanism at a specific binding interface — rather than by haploinsufficiency — has not been established for calmodulin. ([[sources/gene-therapy-arrhythmia-cjca-2026]])
+### Emerging Gene-Silencing and SupRep Strategies
 
-## Connections
-- Related to [[entities/Long-QT-Syndrome]]
-- Related to [[entities/CPVT]]
-- Related to [[entities/RYR2]]
-- Related to [[entities/KCNQ1]]
-- Related to [[concepts/Cardiac-Action-Potential]]
-- Related to [[concepts/HCM-Mechanism]]
-- Related to [[concepts/iPSC-Derived-Cardiomyocytes]]
-- Related to [[concepts/Left-Cardiac-Sympathetic-Denervation]]
-- Related to [[concepts/ClinGen-Gene-Disease-Validity]]
-- Related to [[concepts/Sudden-Cardiac-Death]]
-- Related to [[concepts/Channelopathies]]
-- Related to [[concepts/SupRep-Therapy]] — the three-shRNA universal construct
-- Related to [[concepts/Gene-Silencing-Therapy]] — ASO knockdown of a single *CALM* gene
+Because all three *CALM* genes encode identical protein with distinct nucleotide sequences, selective silencing of the mutant gene is uniquely tractable (all preclinical, no human trials yet) ([[sources/gene-therapy-arrhythmia-cjca-2026|Gene Therapy CJC 2026]], rating: high):
 
-## Sources
+| Modality | Construct / Target | Preclinical Proof of Concept | Key Advantage / Trade-off |
+| --- | --- | --- | --- |
+| CRISPR interference (CRISPRi) | dCas9-KRAB targeting *CALM2* promoter | Normalized APD and Ca<sub>v</sub>1.2 CDI in *CALM2*-D130G hiPSC-CMs while sparing *CALM1*/*CALM3* | Gene-selective without DNA double-strand breaks |
+| Universal [[concepts/SupRep-Therapy\|SupRep]] | 3 shRNAs silencing *CALM1/2/3* + shRNA-immune *CALM1* cDNA | Normalized APD across *CALM1*-F142L, *CALM2*-D130G, and *CALM3*-D130G hiPSC-CMs | Single mutation-agnostic construct covering the entire gene family |
+| Palmitic-acid-conjugated ASO | *CALM1*-selective antisense oligonucleotide | Normalized *CALM1*-F142L hiPSC-CMs; abolished bidirectional VT in *CALM1*-N98S mice (>85% silencing, lasted 4 wk, compensatory *CALM2*/*CALM3* upregulation, 0 toxicity at >95% skeletal muscle knockdown) | Re-dosable, titratable, and avoids AAV immunogenicity |
+
+## Other Subtopics & Evidences
+
+- **I<sub>Ks</sub> sparing hypothesis:** Although K<sub>v</sub>7.1 modulation also requires C-lobe Ca²⁺ sensing, I<sub>Ks</sub> remains preserved in LQTS calmodulinopathy hiPSC-CMs, potentially buffered by PIP2-dependent I<sub>Ks</sub> activation ([[sources/calm-fcvm-2018|CALM FCVM 2018]]).
+- **Parental mosaicism counseling:** Identifying parental germline mosaicism (7% of families) is essential for reproductive counseling even when parental blood DNA appears negative ([[sources/inherited-arrhythmias-nrdp-2020|NRDP 2020]]).
+
+## Knowledge Gaps
+
+- **Same-variant phenotypic divergence:** Why p.N98S produces LQTS in *CALM2* and CPVT in *CALM1* despite identical protein remains unexplained.
+- **Unresolved CaM–RyR2 structural defect:** Reported RyR2 binding-affinity changes conflict across laboratories, and *CALM3*-A103V destabilizes RyR2 despite normal binding affinity, pointing to unmapped 3D interface disruption.
+- **Lack of clinical therapy trials:** Verapamil rescue rests on hiPSC-CM models only, and no systematic clinical outcome series compares beta-blockers, verapamil, flecainide, or LCSD specifically in calmodulinopathy.
+- **Long-term gene-silencing safety:** Whether decades-long single-*CALM* depletion remains safely compensated outside young mouse hearts, and whether SupRep stoichiometry reliably overcomes dominant-negative/GOF binding-interface mutants, remain untested clinically.
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Channelopathies]] · [[concepts/Cardiogenetics]]
+- [[entities/Long-QT-Syndrome]] · [[entities/CPVT]] · [[entities/RYR2]] · [[entities/KCNQ1]]
+- [[concepts/Cardiac-Action-Potential]] · [[concepts/HCM-Mechanism]] · [[concepts/iPSC-Derived-Cardiomyocytes]]
+- [[concepts/Left-Cardiac-Sympathetic-Denervation]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow]] · [[concepts/Sudden-Cardiac-Death]]
+- [[concepts/SupRep-Therapy]] · [[concepts/Gene-Silencing-Therapy]]
+
+### Sources
+- [[sources/Rhythm-Rhythm-Asia-Europace-2022]]
 - [[sources/gene-therapy-arrhythmia-cjca-2026]]
 - [[sources/calm-fcvm-2018]]
 - [[sources/arrhythmia-genetics-mgenetik-2025]]

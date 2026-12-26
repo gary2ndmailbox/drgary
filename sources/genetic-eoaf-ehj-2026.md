@@ -124,11 +124,11 @@ Penetrance was assessed in the 52 genotype-positive participants by AF genetic s
 
 ## Key Concepts Mentioned
 
-[[concepts/Early-Onset-Atrial-Fibrillation]] · [[concepts/Genetic-Testing-in-AF]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[concepts/CHA2DS2-VA]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Cardiogenetic-Centers]] · [[concepts/Variant-Reclassification]]
+[[concepts/Early-Onset-Atrial-Fibrillation]] · [[concepts/Genetic-Testing-in-AF]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[concepts/CHA2DS2-VA]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Cardiogenetic Centers]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]]
 
 ## Key Entities Mentioned
 
-[[entities/TTN]] · [[entities/LMNA]] · [[entities/SCN5A]] · [[entities/PKP2]] · [[entities/FLNC]] · [[entities/DSP]] · [[entities/EMD]] · [[entities/MYH7]] · [[entities/MYH6]] · [[entities/KCNQ1]] · [[entities/ATTR-Amyloidosis]] · [[entities/HCM]] · [[entities/DCM]] · [[entities/Atrial-Fibrillation]]
+[[entities/TTN]] · [[entities/LMNA]] · [[entities/SCN5A]] · [[entities/PKP2]] · [[entities/FLNC]] · [[entities/DSP]] · [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|EMD]] · [[entities/MYH7]] · [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH6]] · [[entities/KCNQ1]] · [[entities/ATTR-Amyloidosis]] · [[entities/HCM]] · [[entities/DCM]] · [[entities/Atrial-Fibrillation]]
 
 Named but unlinked: HFE · CPT2 · LZTR1 · TRPM4 · MYBPC3 · GJA5 · HARMS2-AF
 

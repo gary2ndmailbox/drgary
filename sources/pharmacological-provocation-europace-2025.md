@@ -113,7 +113,7 @@ drug challenge, provocation testing, sodium channel blocker test, ajmaline, flec
 
 ## Key Concepts Mentioned
 - [[concepts/Pharmacological-Provocation-Testing]] — primary concept; detailed guidance on all provocation tests
-- [[concepts/Shanghai-Score-System]] — drug-induced type 1 downgraded; definite BrS requires additional evidence
+- [[entities/Brugada-Syndrome|Shanghai Score System]] — drug-induced type 1 downgraded; definite BrS requires additional evidence
 - [[concepts/Coronary-Vasospasm]] — COVADIS criteria; acetylcholine protocol
 
 ## Key Entities Mentioned

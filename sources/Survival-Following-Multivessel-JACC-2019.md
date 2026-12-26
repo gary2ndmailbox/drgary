@@ -94,7 +94,7 @@ Note: Figure 3 reports HRs of 2.70 (95% CI 0.58-12.50) for LVEF <40%, 1.88 (95% 
 ## Key Concepts Mentioned
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Type-2-Diabetes]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Ischemic-Stroke]]
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/HFrEF]]

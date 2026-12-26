@@ -80,7 +80,7 @@ ATTR cardiomyopathy, CRISPR-Cas9, nexiguran ziclumeran, NTLA-2001, transthyretin
 - Interim, unplanned analysis; all patients had ≥12 months but not all ≥24 months
 
 ## Key Concepts Mentioned
-- [[concepts/CRISPR-Cas9-in-Channelopathies]] — CRISPR-Cas9 gene editing technology; this paper represents first clinical application in ATTR-CM
+- [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — CRISPR-Cas9 gene editing technology; this paper represents first clinical application in ATTR-CM
 - [[entities/ATTR-Amyloidosis]] — disease entity and indication
 - [[entities/Nexiguran-Ziclumeran]] — the investigational therapy described in this paper
 - [[concepts/TTR-Stabilizer-Therapy]] — comparator drug class requiring lifelong dosing vs single-dose gene editing

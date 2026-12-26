@@ -241,7 +241,7 @@ Risk factors here are a root of 40–45 mm with a family history of dissection b
 - **Aortopathy differential:** [[entities/Loeys-Dietz-Syndrome]] · [[entities/Loeys-Dietz-Syndrome]] · [[entities/Bicuspid-Aortic-Valve]]
 - **Aortic disease:** [[concepts/Thoracic-Aortic-Aneurysm]] · [[concepts/Acute-Aortic-Syndrome]] · [[concepts/Abdominal-Aortic-Aneurysm]]
 - **Cardiac and valvular:** [[entities/Mitral-Valve-Prolapse]] · [[concepts/Aortic-Regurgitation]] · [[concepts/Aortic-Stenosis]]
-- **Diagnosis and genetics:** [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/ClinGen-Gene-Disease-Validity]]
+- **Diagnosis and genetics:** [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]]
 - **Therapy, pregnancy and activity:** [[concepts/Beta-Blockers]] · [[concepts/Adverse-Pregnancy-Outcomes]]
 
 ## Sources

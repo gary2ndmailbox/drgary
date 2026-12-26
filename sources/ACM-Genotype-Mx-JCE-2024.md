@@ -142,12 +142,12 @@ ACM, ARVC, cardiac arrest/sudden death, clinical electrophysiology, gene specifi
 ## Key Entities Mentioned
 - [[entities/PKP2]] — most common ARVC gene; flecainide efficacy in mouse model; 3 Phase I/II gene therapy trials
 - [[entities/DSP]] — DSP-cardiomyopathy: left-dominant, female sex risk, hot phases, ring-like LGE, dedicated risk calculator
-- [[entities/DSG2]] — desmoglein-2; classical ARVC, earlier onset than PKP2, AD, biventricular
-- [[entities/DSC2]] — desmocollin-2; classical ARVC, often AR, limited data
-- [[entities/JUP]] — plakoglobin; Naxos disease (AR), 97% penetrance by adolescence, woolly hair+PPK+ARVC
-- [[entities/TMEM43]] — p.Ser358Leu founder; near-fully penetrant males, highly malignant, exercise harm
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSG2]] — desmoglein-2; classical ARVC, earlier onset than PKP2, AD, biventricular
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSC2]] — desmocollin-2; classical ARVC, often AR, limited data
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|JUP]] — plakoglobin; Naxos disease (AR), 97% penetrance by adolescence, woolly hair+PPK+ARVC
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|TMEM43]] — p.Ser358Leu founder; near-fully penetrant males, highly malignant, exercise harm
 - [[entities/PLN]] — p.Arg14del founder; exercise NOT risk factor (unique), sex NOT risk factor, dedicated calculator
-- [[entities/DES]] — desmin; wide phenotype spectrum, 80% cardiac, high conduction disease burden
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]] — desmin; wide phenotype spectrum, 80% cardiac, high conduction disease burden
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — best-characterized ACM subtype; risk calculator overpredicts in gene-elusive, poor in DSP
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]] — left-dominant ACM; DSP-cardiomyopathy is archetype
 - [[entities/Flecainide]] — PKP2cKO mouse efficacy; RCT NCT03685149 pending
@@ -156,11 +156,11 @@ ACM, ARVC, cardiac arrest/sudden death, clinical electrophysiology, gene specifi
 
 ## Wiki Pages Updated
 - `wiki/sources/ACM-Genotype-Mx-JCE-2024.md` — created
-- [[entities/DSG2]] — created
-- [[entities/DSC2]] — created
-- [[entities/JUP]] — created
-- [[entities/TMEM43]] — created
-- [[entities/DES]] — created
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSG2]] — created
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSC2]] — created
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|JUP]] — created
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|TMEM43]] — created
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]] — created
 - [[entities/PKP2]] — updated
 - [[entities/DSP]] — updated
 - [[entities/PLN]] — updated

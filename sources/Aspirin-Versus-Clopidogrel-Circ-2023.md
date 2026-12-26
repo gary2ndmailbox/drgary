@@ -83,7 +83,7 @@ clopidogrel monotherapy, aspirin monotherapy, percutaneous coronary intervention
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/Ischemic-Stroke]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Type-2-Diabetes]]
 - Clopidogrel
 - Aspirin

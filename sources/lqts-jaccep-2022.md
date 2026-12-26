@@ -195,9 +195,9 @@ Long QT syndrome, LQTS, LQT1, LQT2, LQT3, KCNQ1, KCNH2, SCN5A, torsades de point
 - [[entities/Long-QT-Syndrome]] — diagnostic criteria and Schwartz Score, including the exercise QTc threshold
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] — management escalation option
 - [[concepts/Drug-Induced-Arrhythmia]] — acquired LQTS often unmasking congenital disease
-- [[concepts/Sex-Differences-in-Channelopathies]] — sex-age risk interaction
+- [[concepts/Channelopathies|Sex Differences in Channelopathies]] — sex-age risk interaction
 - [[concepts/LQTS-Pregnancy-Management]] — postpartum risk and beta-blocker continuation
-- [[concepts/Precision-Medicine-LQTS]] — genotype-specific and phenotype-guided therapy
+- [[entities/Long-QT-Syndrome|Precision Medicine LQTS]] — genotype-specific and phenotype-guided therapy
 - [[concepts/Sports-Cardiology-SDM]] — sports participation shared decision-making
 
 ## Key Entities Mentioned

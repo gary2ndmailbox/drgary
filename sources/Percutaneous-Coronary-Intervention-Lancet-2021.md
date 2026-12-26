@@ -114,7 +114,7 @@ No statistically significant treatment-by-subgroup interactions were detected fo
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/Type-2-Diabetes]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Ischemic-Stroke]]
 - [[entities/Peripheral-Artery-Disease]]
 - [[entities/COPD]]

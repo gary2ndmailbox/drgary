@@ -192,7 +192,7 @@ Dilated cardiomyopathy, genetic cardiomyopathy, myocarditis, titin, lamin A/C, e
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] — all DCM patients regardless of family history
 - [[concepts/Gene-Silencing-Therapy]] — ASO/siRNA for PLN-R14del
 - [[concepts/AAV-Gene-Delivery]] — AAV9 LAMP2B Danon disease phase 1
-- [[concepts/CRISPR-Cas9-in-Channelopathies]] — CRISPR for frameshifts in genetic CMP
+- [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — CRISPR for frameshifts in genetic CMP
 - [[concepts/iPSC-Derived-Cardiomyocytes]] — PLN-R14del hiPSC-CMs; TTNtv models
 - [[entities/HFpEF]] — TRED-HF; SGLT2i; HFrEF four-pillar therapy
 

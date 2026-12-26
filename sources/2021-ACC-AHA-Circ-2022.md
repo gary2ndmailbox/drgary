@@ -153,7 +153,7 @@ ACC/AHA/SCAI guideline, coronary artery revascularization, percutaneous coronary
 - [[entities/Acute-Coronary-Syndrome]]
 - [[entities/Type-2-Diabetes]]
 - [[entities/HFrEF]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Ischemic-Stroke]]
 - [[entities/Atrial-Fibrillation]]
 - [[concepts/Cardiogenic-Shock]]

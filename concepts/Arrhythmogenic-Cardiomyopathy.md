@@ -25,7 +25,7 @@ Arrhythmogenic cardiomyopathy (ACM) is a structural heart muscle disease affecti
 **Core ACM spokes and peer hub:**
 - **Phenotypic overlap:** [[entities/NDLVC]] (ESC 2023 non-dilated left ventricular cardiomyopathy category) · [[entities/Cardiomyopathy]] (master phenotype hub)
 - **Lifestyle & imaging:** [[concepts/Exercise-Restriction-in-ARVC]] (dose-dependent risk, *PKP2* vs non-*PKP2* sport guidance) · [[concepts/Late-Gadolinium-Enhancement]] (ring-like subepicardial/mid-myocardial scar patterns)
-- **Genetics & screening:** [[concepts/ClinGen-Gene-Disease-Validity]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Sudden-Cardiac-Death]]
+- **Genetics & screening:** [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Sudden-Cardiac-Death]]
 
 ## Summary of Guidelines and Expert Consensus
 
@@ -63,16 +63,16 @@ Autosomal dominant inheritance predominates across desmosomal (*PKP2*, *DSP*, *D
 
 Under the **final common pathway hypothesis (1998)**, ARVC/ACM converges on the **intercalated disc and desmosome**. Desmosomes, adherens junctions (N-cadherin/*CDH2*, alpha-T-catenin/*CTNNA3*), gap junctions (connexin-43), and voltage-gated Na+ channels (Nav1.5/*SCN5A*) assemble into an electromechanically coupled **area composita** ([[sources/acm-hrs-2019]]). Extracellular cadherins **DSG2** and **DSC2** bridge adjacent cells; intracellular armadillo proteins **PKP2** and **JUP** tether them to **DSP**, anchoring desmin (**DES**) filaments. Loss of PKP2 lowers surface Nav1.5 and connexin-43 (slowing conduction before overt scar) and releases beta-catenin to activate **Wnt/beta-catenin signaling**, driving myocyte apoptosis and fibrofatty replacement ([[sources/gene-therapy-arrhythmia-2025]], rating: high). Non-desmosomal area-composita and Z-disc proteins (*TMEM43* p.S358L, *CDH2*, *CTNNA3*, *LDB3*/ZASP) converge on similar electromechanical failure. Exercise accelerates penetrance and arrhythmias dose-dependently, especially in *PKP2* carriers ([[concepts/Exercise-Restriction-in-ARVC]]).
 
-Per ClinGen expert curation ([[sources/clingen-summary-2026-05-09]], rating: high; [[concepts/ClinGen-Gene-Disease-Validity]]): **definitive** for *PKP2*, *DSG2*, *DSC2*, *TMEM43*, and *DSP* (with woolly hair/keratoderma); **moderate** for *PLN* and *DES*; **limited** for *CDH2*, *CTNNA3*, *SCN5A*, *MYBPC3*, *MYH7*, and *LMNA*. ***RYR2*** is refuted, ***TTN*** is disputed, and sarcomeric genes (*TNNC1*, *TNNI3*, *TNNT2*, *TPM1*) should be removed from ARVC-specific panels.
+Per ClinGen expert curation ([[sources/clingen-summary-2026-05-09]], rating: high; [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]]): **definitive** for *PKP2*, *DSG2*, *DSC2*, *TMEM43*, and *DSP* (with woolly hair/keratoderma); **moderate** for *PLN* and *DES*; **limited** for *CDH2*, *CTNNA3*, *SCN5A*, *MYBPC3*, *MYH7*, and *LMNA*. ***RYR2*** is refuted, ***TTN*** is disputed, and sarcomeric genes (*TNNC1*, *TNNI3*, *TNNT2*, *TPM1*) should be removed from ARVC-specific panels.
 
 | Gene | Class / Mechanism | Hallmark Phenotype and Clinical Profile |
 | --- | --- | --- |
 | [[entities/PKP2]] | Desmosomal (definitive) | Most common ARVC gene (truncating predominate; 1% to 2% large deletions); strongest exercise risk |
 | [[entities/DSP]] | Desmosomal (definitive) | ARVC and ALVC; Carvajal syndrome (recessive); subepicardial/mid-wall LGE precedes LV dysfunction; myocarditis-like hot phases; low limb-lead voltage |
-| [[entities/DSG2]] / [[entities/DSC2]] | Desmosomal (definitive) | Less common ARVC/ACM; rarely recessive |
-| [[entities/JUP]] | Desmosomal (rare) | Naxos disease (recessive cardiocutaneous syndrome) |
+| [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes\|DSG2]] / [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes\|DSC2]] | Desmosomal (definitive) | Less common ARVC/ACM; rarely recessive |
+| [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes\|JUP]] | Desmosomal (rare) | Naxos disease (recessive cardiocutaneous syndrome) |
 | [[entities/FLNC]] | Cytoskeletal | Ring-like subepicardial/mid-myocardial LV LGE and VA; minor repolarization changes only (ECG insensitive) |
-| [[entities/DES]] | Intermediate filament (moderate) | Non-desmosomal ALVC/myopathy overlap; minor repolarization changes only |
+| [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes\|DES]] | Intermediate filament (moderate) | Non-desmosomal ALVC/myopathy overlap; minor repolarization changes only |
 | [[entities/PLN]] | Calcium handling (moderate) | Inferolateral LGE, VA, generalized low limb-lead voltage (e.g., p.Arg14del) |
 | [[entities/LMNA]] / [[entities/SCN5A]] / *RBM20* | Nuclear / Na+ channel / splicing | *LMNA*: AV block, AF, VA; *SCN5A*: conduction disease, VA; *RBM20*: LV-dominant arrhythmic phenotype |
 
@@ -137,7 +137,7 @@ Suspect ARVC in exercise-induced palpitations or syncope, cardiac arrest survivo
 
 ### Related Topics
 - **Phenotypes and hubs:** [[entities/NDLVC]] · [[entities/Cardiomyopathy]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Pharmacological-Provocation-Testing]]
-- **Genetics and screening:** [[entities/PKP2]] · [[entities/DSP]] · [[entities/DSG2]] · [[entities/DSC2]] · [[entities/JUP]] · [[entities/TMEM43]] · [[entities/FLNC]] · [[entities/DES]] · [[entities/PLN]] · [[entities/LMNA]] · [[entities/SCN5A]] · [[concepts/ClinGen-Gene-Disease-Validity]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Cascade-Family-Screening]]
+- **Genetics and screening:** [[entities/PKP2]] · [[entities/DSP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSG2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSC2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|JUP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|TMEM43]] · [[entities/FLNC]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]] · [[entities/PLN]] · [[entities/LMNA]] · [[entities/SCN5A]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Cascade-Family-Screening]]
 - **Arrhythmia and outcomes:** [[concepts/Sudden-Cardiac-Death]] · [[concepts/Electrical-Storm]] · [[concepts/Circadian-Rhythm-Cardiac-Electrophysiology]] · [[concepts/Early-Onset-Atrial-Fibrillation]]
 - **Therapy and lifestyle:** [[concepts/Exercise-Restriction-in-ARVC]] · [[concepts/Sports-Cardiology-SDM]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Gene-Silencing-Therapy]] · [[concepts/SupRep-Therapy]]
 

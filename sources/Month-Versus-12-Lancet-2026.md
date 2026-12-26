@@ -80,7 +80,7 @@ atrial fibrillation, percutaneous coronary intervention, dual antithrombotic the
 - [[entities/Atrial-Fibrillation]]
 - [[entities/Chronic-Coronary-Disease]]
 - [[entities/Acute-Coronary-Syndrome]]
-- [[entities/DES]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
 - [[entities/Ischemic-Stroke]]
 - [[entities/Hypertension]]
 - [[entities/Type-2-Diabetes]]
