@@ -108,9 +108,9 @@ left bundle branch pacing, programmed stimulation, refractoriness
 - **Rating rationale:** a **single-case teaching article** with no cohort, no control, no systematic protocol comparison, and whose key practical claim is stated as personal experience. Its value is **mechanistic and hypothesis-generating** — it supplies a concrete, testable explanation for the companion study's nondiagnostic rate and a specific protocol to test. But it sits below the *medium* floor that every other LBBAP source in this wiki occupies, including the 30-patient feasibility study and the 45-patient partition study — hence **low**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper addresses how to confirm LBB capture within it
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper addresses how to confirm LBB capture within it
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
-- [[concepts/His-Bundle-Pacing]] — the initially intended modality, abandoned when the His bundle could not be localised with a C315His sheath
+- [[concepts/Conduction-System-Pacing]] — the initially intended modality, abandoned when the His bundle could not be localised with a C315His sheath
 - **Effective refractory period (ERP) differential** — myocardium vs LBB; **the maneuver's entire basis**, and here shown to be protocol-dependent (55 ms at a 600 ms drive train; 150 ms or reversed with Denker protocols)
 - **Denker protocols** — programmed stimulation exploiting divergent cycle-length dependence of myocardial (cumulative) versus conduction-system (immediately preceding) refractoriness; the paper's proposed fix for the nondiagnostic rate
 - **Programmed extrastimulus technique** — the maneuver; an extrastimulus encroaching on one tissue's ERP produces a sudden QRS morphology change identifying which tissue was captured
@@ -119,7 +119,7 @@ left bundle branch pacing, programmed stimulation, refractoriness
 - **Relative refractory period / latency interval** — the proposed explanation for why the selectively captured QRS differs from the selective component of the drive-train QRS
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Medtronic SelectSecure 3830** — the pacing lead used (lumenless, 4.1 Fr); the same lead as in the companion study
 - **Medtronic C315His** — the fixed-curve delivery sheath used; the stated reason His bundle localisation failed, and the reason the same setup was retained for LBBP
 - **Medtronic and Abbott** — disclosed consultant and lecture fees to the author

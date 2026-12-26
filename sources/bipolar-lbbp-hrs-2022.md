@@ -95,7 +95,7 @@ Physiological pacing; Left bundle branch pacing; Bipolar pacing; Intracardiac el
 - **Rating rationale:** rated **medium**. It is a carefully performed, well-illustrated mechanistic study that explains a real phenomenon — the second transition in bipolar LBBP — and provides a coherent account of anodal capture. But it is **small, single-centre, hypothesis-generating**, its mechanism is **not directly demonstrated**, and its therapeutic proposal (high-output bipolar as an "ideal" CRT mode) is **unsupported by any outcome or haemodynamic data**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper describes its bipolar capture physiology
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper describes its bipolar capture physiology
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **Anodal capture** — the anode's capture of right ventricular septal myocardium, the defining feature of NS-bipolar-LB
 - **NS-bipolar-LB / NS-cathodal-LB / S-cathodal-LB / LVS-cathodal** — the four bipolar capture states
@@ -106,7 +106,7 @@ Physiological pacing; Left bundle branch pacing; Bipolar pacing; Intracardiac el
 - **Interventricular dyssynchrony** — the problem the anodal-capture state is proposed to solve
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **HwaMei Hospital, University of Chinese Academy of Sciences, Ningbo** — the investigating centre and the origin of the continuous-pacing technique
 - **Hao Wu; Longfu Jiang; Jiabo Shen** — the investigators
 - **Abbott Laboratories** — the digital EP recording system used for measurement

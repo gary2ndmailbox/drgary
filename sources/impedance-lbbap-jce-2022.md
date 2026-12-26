@@ -100,7 +100,7 @@ His bundle pacing; left bundle branch area pacing; physiologic pacing
 - **Rating rationale:** single-centre, non-randomised, small, technical feasibility with no outcome endpoint and no inferential testing of its central practical claim — hence **medium**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique this monitoring method is designed to guide
+- [[concepts/Conduction-System-Pacing]] — the technique this monitoring method is designed to guide
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **Lead stylet (LS) vs connector-pin (CP) pacing** — the distinction that makes continuous monitoring possible; validated here as equivalent for impedance
 - **Unipolar pacing impedance** — the continuously observable signal; trajectory across the septum described as initial rise → progressive fall (mean difference 143 ± 87 Ω) → discrete pre-final increase
@@ -109,7 +109,7 @@ His bundle pacing; left bundle branch area pacing; physiologic pacing
 - **Septal perforation** — the complication the technique is intended to help prevent; none occurred here
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Biotronik Solia S60** — the only pacing lead studied; a stylet-driven lead, and the basis of the limitation on generalisability
 - Sint-Jan Hospital, Brugge — the investigating centre; Ghent University; Centre Hospitalier de Wallonie picarde
 - Wiley Periodicals — publisher (*J Cardiovasc Electrophysiol*)

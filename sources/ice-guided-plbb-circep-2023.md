@@ -81,7 +81,7 @@ Bradycardia ◼ cardiac conduction system ◼ catheters ◼ endocardium ◼ fluo
 - **Rating rationale:** rated **high** — the **only randomized evidence among the eight LBBAP sources in this wiki**, with large and consistent significant effects on objective procedural measures, published in *Circ Arrhythm Electrophysiol* with an accompanying editorial. Not *very high*: single-centre, small, procedural surrogate endpoints only, expert operators, and a disclosed device-industry author
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique whose implantation this improves
+- [[concepts/Conduction-System-Pacing]] — the technique whose implantation this improves
 - [[concepts/Conduction-System-Pacing]] — umbrella category
 - **Intracardiac echocardiography (ICE) guidance** — direct visualisation of the basal LV septum instead of fluoroscopic inference
 - **Proximal left bundle branch (PLBB)** — the target, **10–20 mm from the tricuspid annulus toward the apex**, area **4.5 ± 1.1 cm²**
@@ -90,7 +90,7 @@ Bradycardia ◼ cardiac conduction system ◼ catheters ◼ endocardium ◼ fluo
 - **Fluoroscopy time and radiation** — 7.4 vs 10.7 minutes for the implantation itself
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Weijian Huang** — co-author; the group behind the first reported LBBP (Huang et al., cited as the origin in [[sources/lbbap-jacc-2019]])
 - **Medtronic PLC** — employer of a co-author
 - Yunnan Arrhythmia Research Center / First People's Hospital of Yunnan Province, Kunming — the investigating centre

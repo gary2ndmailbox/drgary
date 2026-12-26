@@ -289,9 +289,9 @@ The preparation steps are the practical core of the paper, because an extendable
 - **Rating rationale:** a prospective, consecutively enrolled, multicentre registry with a genuinely new and clinically useful finding (volume-independence) and detailed complication reporting — but **uncontrolled, single-device, self-adjudicated, with a composite endpoint that overstates conduction-system capture and 12-month data on 19% of the cohort**. Stronger than a small single-centre feasibility study, weaker than MELOS's 2,533-patient multicentre registry — hence **medium**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique under study; this paper is the largest multicentre evidence for the stylet-driven-lead route to it
+- [[concepts/Conduction-System-Pacing]] — the technique under study; this paper is the largest multicentre evidence for the stylet-driven-lead route to it
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
-- [[concepts/His-Bundle-Pacing]] — the comparator modality whose limitations (high thresholds, low sensing, low success in infranodal disease) motivated the shift to LBBAP
+- [[concepts/Conduction-System-Pacing]] — the comparator modality whose limitations (high thresholds, low sensing, low success in infranodal disease) motivated the shift to LBBAP
 - **Stylet-driven pacing leads (SDL) vs lumenless leads (LLL)** — the paper's organising contrast: SDL 5.5–6 Fr with an inner stylet lumen and an extendable helix, versus the 4.1 Fr iso-diametric fixed-helix SelectSecure 3830
 - **Left bundle branch pacing (LBBP) vs left ventricular septal pacing (LVSP)** — the capture distinction; 73% vs 27% here, and the reason the 94.6% success figure is not comparable with capture-only series
 - **Stimulus to LVAT (left ventricular activation time)** — the interval from pacing stimulus to R-wave peak in V4–V6; **74 ± 17 ms** here, and the capture criterion with the <80 ms / <100 ms output-dependent cut-offs
@@ -300,7 +300,7 @@ The preparation steps are the practical core of the paper, because an extendable
 - **Helix entanglement and retraction** — the SDL-specific failure mode (entrapment in subendocardial tissue rather than septal advancement), and the pretensioning preparation designed to prevent it
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Biotronik Solia S60** — the stylet-driven lead studied (5.6 Fr, extendable helix); also the lead in [[sources/impedance-lbbap-jce-2022]]
 - **Biotronik Selectra3D** — the dedicated delivery sheath used; the same sheath as in the Zanon case reports
 - **Medtronic SelectSecure 3830** — the lumenless lead that dominates the comparator literature (4.1 Fr, fixed helix), with C315His/C304 sheaths

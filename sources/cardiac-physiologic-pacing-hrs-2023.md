@@ -284,8 +284,8 @@ Applies to patients with a bradycardia pacing indication, not those with a pre-e
 - [[concepts/Conduction-System-Pacing]] — the guideline's definition and taxonomy of CSP
 - [[concepts/Cardiac-Resynchronization-Therapy]] — CRT indications and evidence hierarchy
 - [[concepts/Pacing-Induced-Cardiomyopathy]] — detection, the 20%–40% definition, and upgrade
-- [[concepts/His-Bundle-Pacing]] — COR 2a/2b status, thresholds, backup lead
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — COR 2b for normal LVEF; COR 2a for failed CRT
+- [[concepts/Conduction-System-Pacing]] — COR 2a/2b status, thresholds, backup lead
+- [[concepts/Conduction-System-Pacing]] — COR 2b for normal LVEF; COR 2a for failed CRT
 - [[concepts/Permanent-Pacing-Indications]] — pacing-mode selection when ventricular pacing is anticipated
 - [[concepts/LOT-CRT]] — combination LV lead plus LBBAP, left without a recommendation
 

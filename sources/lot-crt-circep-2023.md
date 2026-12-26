@@ -77,7 +77,7 @@ Cardiac resynchronization therapy; Heart failure; Intraventricular conduction de
 
 ## Key Concepts Mentioned
 - [[concepts/LOT-CRT]] — left bundle branch pacing–optimized CRT
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the pacing lead
+- [[concepts/Conduction-System-Pacing]] — the pacing lead
 - [[concepts/ECG-Conduction-Disturbances]] — the study population
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the clinical context
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the comparator

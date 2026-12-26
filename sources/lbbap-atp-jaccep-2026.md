@@ -73,7 +73,7 @@ Antitachycardia pacing; Ischemia-reperfusion injury; Left anterior descending ar
 
 ## Key Concepts Mentioned
 - [[entities/ICD]] — the therapy being tested
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the pacing site
+- [[concepts/Conduction-System-Pacing]] — the pacing site
 - [[concepts/Wide-Complex-Tachycardia]] — the arrhythmia
 - [[entities/ICD]] — the device platform
 - [[concepts/Conduction-System-Pacing]] — the conduction network engaged by LBBA ATP

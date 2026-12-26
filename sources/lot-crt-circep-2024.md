@@ -82,11 +82,11 @@ Bundle-branch block; Cardiac resynchronization therapy; Electrocardiography; Hem
 
 ## Key Concepts Mentioned
 - [[concepts/LOT-CRT]] — the hybrid strategy
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the pacing lead
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the failed-capture category
+- [[concepts/Conduction-System-Pacing]] — the pacing lead
+- [[concepts/Conduction-System-Pacing]] — the failed-capture category
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the clinical context
 - [[concepts/Electrical-Resynchronization-Metrics]] — QRS duration and LV dP/dtmax
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the pacing-polarity effect
+- [[concepts/Conduction-System-Pacing]] — the pacing-polarity effect
 
 ## Key Entities Mentioned
 - CSPOT (Conduction System Pacing Optimized Therapy) study — the trial

@@ -44,9 +44,11 @@ LBBAP implantation places a pacing lead transvenously across the interventricula
 | Body and helix | 4.1 Fr, cable conductor, no lumen; fixed isodiametric exposed helix | 5.6–6.0 Fr, hollow stylet lumen; extendable/retractable helix |
 | Delivery sheaths | C315 His (fixed double curve) or C304 (deflectable) | Selectra 3D; CPS Locator 3D / Direct; SSPC 2/3 |
 | Support and pacing | Less support ("floppy"), requires perpendicularity; separate rotational adapter for pacing | Stiffer sheath + stylet give torque/push (can penetrate off-axis, though selectivity drops); crocodile clamp on stylet allows continuous unipolar pacing/impedance |
-| Failure mode & durability | • Extraction: no locking stylet; fixed helix can avulse myocardium<br>• Bench 10-yr fracture 0.02% | • Helix retraction, entanglement, deformation/fracture (higher early observational fracture; stiffer, arguably higher perforation)<br>• LIFE-LBBAP overall mid-term survival 99.7% (0.04–0.4% fracture) |
+| Failure mode & durability | • Extraction: no locking stylet; fixed helix can avulse myocardium<br>• Bench 10-yr fracture 0.02%; LIFE-LBBAP **2/5,609 (0.04%)** fracture, all proximal to ring (3-yr KM 99.9%) | • Helix retraction, entanglement, deformation/fracture; stiffer, arguably higher perforation<br>• LIFE-LBBAP **10/2,646 (0.4%; all Solia S)** fracture in distal interelectrode segment (3-yr KM 98.6%; **aHR 21.6**, 3.4 to 133; P<0.001) |
 
-*Sources: [[sources/lumenless-vs-stylet-leads-jcm-2024|JCM 2024]], [[sources/csp-ehra-2023|EHRA 2023]], [[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]].*
+*Sources: [[sources/lumenless-vs-stylet-leads-jcm-2024|JCM 2024]], [[sources/csp-ehra-2023|EHRA 2023]], [[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]], [[sources/Lead-Integrity-Failure-JACCEP-2025|LIFE-LBBAP 2025]].*
+
+- **LIFE-LBBAP lead-handling safeguards (n=8,255; 99.7% overall survival, 12 fractures [0.15%]):** No fractured lead had its ring electrode fully embedded (depth 7 to 14 mm). Maintain maximal delivery-sheath coverage up to the septal entrance with coaxial force to avoid kinking flexible SDL interelectrode segments; screen continuously in LAO during screwing; inspect multi-view final slack to prevent interlead contact (especially ICD coils); and keep femoral snare tools ready for extraction of fragmented distal segments. ([[sources/Lead-Integrity-Failure-JACCEP-2025|LIFE-LBBAP 2025]], rating: medium)
 
 - **SDL helix-retraction countermeasures:** (1) **Pretension** (extend helix, turn stylet tool 10–15 turns clockwise, push over silicone seal to store torque; Solia S); (2) **integrated locking tools** (Abbott co-rotates inner/outer coils); (3) **home-made silicone-cut lead cap** bridging stylet guide and outer body (Ingevity+). No universal locking system exists; **counter-torque during rotation signals failed penetration/entanglement**, risking unretrievable helix fracture ([[sources/lumenless-vs-stylet-leads-jcm-2024|JCM 2024]], rating: medium).
 - **Multicenter SDL registry (8 Belgian hospitals, n=353):** Solia S60/Selectra 3D achieved **334/353 (94.6%)** success across experienced EPs (>5 yrs), independent of volume (median 25, range 5–162; 97 ± 3%, P = .75): threshold 0.6 ± 0.4 V at 0.4 ms (12-mo 0.7 ± 0.3 V, P = .291, n=67 [19%]), R-wave 10 ± 5 mV, QRS 126 ± 21 ms, Stim-LVAT 74 ± 17 ms, depth 13 ± 2 mm, 2.2 ± 1.9 attempts; capture was 57% nsLBBP, 16% sLBBP (73% LBB), 27% LVSP, and LBB potential in **14%** ([[sources/stylet-lbbap-jce-2022|SDL 2022]], rating: medium).
@@ -127,11 +129,10 @@ LBBAP implantation places a pacing lead transvenously across the interventricula
 ## Related Topics & Sources
 
 ### Related Topics
-- [[concepts/Left-Bundle-Branch-Area-Pacing|Left Bundle Branch Area Pacing]]
+- [[concepts/Conduction-System-Pacing|Conduction System Pacing (LBBAP & CSP)]]
 - [[concepts/LBBAP-Capture-Criteria|LBBAP Capture Criteria]]
-- [[concepts/Conduction-System-Pacing|Conduction System Pacing]]
-- [[concepts/His-Bundle-Pacing|His Bundle Pacing]]
-- [[concepts/LBBAP-Outcomes|LBBAP Outcomes]]
+- [[concepts/CSP-vs-Right-Ventricular-Pacing|CSP vs Right Ventricular Pacing]]
+- [[concepts/CSP-vs-Biventricular-Pacing|CSP vs Biventricular Pacing]]
 - [[concepts/Pacing-Induced-Cardiomyopathy|Pacing-Induced Cardiomyopathy]]
 
 ### Sources
@@ -147,6 +148,7 @@ LBBAP implantation places a pacing lead transvenously across the interventricula
 - [[sources/ice-guided-plbb-circep-2023|ICE-Guided pLBB (Circ EP 2023)]]
 - [[sources/lumenless-vs-stylet-leads-jcm-2024|Lumenless vs Stylet Leads (JCM 2024)]]
 - [[sources/stylet-lbbap-jce-2022|Belgian SDL Registry (JCE 2022)]]
+- [[sources/Lead-Integrity-Failure-JACCEP-2025|LIFE-LBBAP (JACC EP 2025)]]
 - [[sources/melos-lbbap-ehj-2022|MELOS Registry (EHJ 2022)]]
 - [[sources/fixation-beats-hrs-2020|Fixation Beats (HRS 2020)]]
 - [[sources/m-beat-jce-2022|M-Beat (JCE 2022)]]

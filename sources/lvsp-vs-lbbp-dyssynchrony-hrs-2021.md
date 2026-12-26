@@ -94,9 +94,9 @@ Depolarization duration; Dyssynchrony; His-bundle pacing; Left bundle branch pac
 - **Rating rationale:** rated **high**. It is a prospective, mechanistically clean study with a novel measurement that resolves a real confusion — why LVSP can look fast on V5 RWPT while conducting slowly — and it directly underpins the wiki's LVSP-versus-LBBP trade-off section. It is not very high because the capture classification is surrogate-based, the technique is proprietary and unvalidated against outcomes, the groups are not randomised, and the cohort is small, bradycardic and acute
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper supplies the mechanistic LVSP comparison
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper supplies the mechanistic LVSP comparison
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
-- [[concepts/His-Bundle-Pacing]] — the physiological reference (nsHBp)
+- [[concepts/Conduction-System-Pacing]] — the physiological reference (nsHBp)
 - **Ultra-high-frequency ECG (UHF-ECG)** — 5-kHz, 14-lead recording of myocyte action-potential high-frequency components
 - **e-DYS** — interventricular electrical dyssynchrony; first-to-last activation difference; negative = delayed RV
 - **Vd** — local depolarisation duration at 50% UHF-QRS amplitude; shorter = faster local conduction
@@ -108,7 +108,7 @@ Depolarization duration; Dyssynchrony; His-bundle pacing; Left bundle branch pac
 - **Cancellation / wavefront overlap** — the mechanism by which LVSP produces less interventricular dyssynchrony
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Charles University and University Hospital Královské Vinohrady, Prague** — coordinating centre
 - **Institute of Scientific Instruments, Czech Academy of Sciences, Brno** — UHF-ECG development
 - **Maastricht University (CARIM)** — Prinzen and Vernooy

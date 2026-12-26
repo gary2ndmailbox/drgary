@@ -90,7 +90,7 @@ Cardiac resynchronization therapy; Catheters; Defibrillator; Freedom; Hospitaliz
 - [[entities/ICD]] — the device platform and lead technology
 - [[concepts/ICD-Programming]] — antitachycardia pacing and detection
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the CRT-D subgroup
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the separate trial of the same lead in the LBBA position
+- [[concepts/Conduction-System-Pacing]] — the separate trial of the same lead in the LBBA position
 - [[concepts/Conduction-System-Pacing]] — the broader physiological pacing context
 
 ## Key Entities Mentioned

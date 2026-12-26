@@ -191,9 +191,9 @@ Figures 1–8 span eight images, all of which are real figures (this file was co
 - **Rating rationale:** rated **medium**. In its favour: it is the **canonical procedural reference from a group that originated the approach**, published in a peer-reviewed technique section, illustrated with eight figures, and unusually specific about the manoeuvre (landmarks, turn counts, stopping rules, and the sign of the impedance change that indicates perforation). Its claims are **descriptive and technical rather than statistical**, so there is comparatively little for it to be *wrong* about. Against: **no cohort, no outcomes, no comparator, single centre**, and its two strongest recommendations are unquantified expert opinion. It is a better source than a single-case teaching piece, and a lesser one than any of the registry studies in this wiki — hence **medium**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique this paper describes end to end
+- [[concepts/Conduction-System-Pacing]] — the technique this paper describes end to end
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
-- [[concepts/His-Bundle-Pacing]] — the alternative the introduction frames itself against, and the *marker* used in two of the site-identification approaches
+- [[concepts/Conduction-System-Pacing]] — the alternative the introduction frames itself against, and the *marker* used in two of the site-identification approaches
 - **Single lead method (SLM) / Dual lead method (DLM)** — the two site-identification strategies, each with two approaches; DLM reserved for enlarged RA/RV or a failed first attempt
 - **His bundle region vs tricuspid valve annulus as fluoroscopic markers** — the fallback relationship between them (TV annulus when the His cannot be localised)
 - **The "W" notch in V1** — the ideal entry-point signature: notch at the QRS nadir in V1, positive in II, biphasic in III, QRSd <150 ms
@@ -206,7 +206,7 @@ Figures 1–8 span eight images, all of which are real figures (this file was co
 - **Lead extraction** — flagged as unresolved because a significant distal portion of the lead is buried in the septum
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Medtronic SelectSecure 3830** (69 cm, 1.8 mm exposed helix) and **Medtronic Select Site C315 HIS** sheath — the specific tools the technique is bound to; the same lead as in [[sources/lbbap-jacc-2019]] and others, but a different sheath and lead than the Biotronik SDL sources
 - **Fuwai Hospital / Chinese Academy of Medical Sciences, Peking Union Medical College, Beijing** — the single investigating centre; the group that developed the transventricular-septal approach (refs 11–12 are their own)
 - **Keping Chen** — corresponding author, ORCID 0000-0002-3848-179X

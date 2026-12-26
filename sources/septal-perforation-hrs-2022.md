@@ -104,7 +104,7 @@ Current of injury; Left bundle branch pacing; Pacing impedance; Septal perforati
 - **Rating rationale:** rated **medium**. It is the **largest dedicated perforation series** and provides the practical electrical signature — <450 Ω, COI collapse, and the QS versus RS distinction — that the wiki now uses. It is not high because it is **retrospective, single-centre, without an imaging gold standard**, its diagnostic criteria are **circular**, its **14.1% rate is a striking outlier**, its pattern classification is **hypothesis-generating**, and its safety conclusion rests on a small short-follow-up cohort
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper characterises its principal mechanical complication
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper characterises its principal mechanical complication
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **Septal perforation** — complete (helix in LV cavity) or partial (part of helix in septal contact)
 - **Unipolar pacing impedance** — falls to ~405 Ω at perforation; **<450 Ω** is the proposed diagnostic cut-off
@@ -116,7 +116,7 @@ Current of injury; Left bundle branch pacing; Pacing impedance; Septal perforati
 - **Partial perforation** — residual contact allowing high-threshold capture
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Velammal Medical College, Madurai, India** — the investigating centre
 - **Shunmuga Sundaram Ponnusamy; Pugazhendhi Vijayaraman** — the investigators
 - **Medtronic** — 3830 lead and C315 sheath; disclosed relationships of all three authors

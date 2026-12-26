@@ -92,7 +92,7 @@ Electrocardiographic criteria; Left bundle branch pacing; Left ventricular activ
 - **Rating rationale:** rated **high** — deliberately above the three sibling LBBAP sources ingested alongside it. It is two-centre, the largest cohort in the set (124 patients, 357 ECGs), and uniquely provides **formal diagnostic performance metrics and ROC-derived cut-offs** rather than descriptive feasibility. The reference-standard limitation above is why it is not *very high*
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique whose capture this defines
+- [[concepts/Conduction-System-Pacing]] — the technique whose capture this defines
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **V6 R-wave peak time (V6 RWPT)** — the central index; measured either from QRS onset or from the stimulus, and the two measurements serve different criteria
 - **Native QRS as its own reference** — the paper's core principle: physiological pacing should reproduce the patient's own activation time
@@ -102,7 +102,7 @@ Electrocardiographic criteria; Left bundle branch pacing; Left ventricular activ
 - **LV septal pacing (LVSP) vs nonselective vs selective LBB capture** — the three entities the criteria must separate
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Jastrzębski et al.** — the group whose work the COI-LBBAP source explicitly contrasts itself against ("2 distinct transseptal ECG transition patterns"); **this is that paper**, closing the loop between the two sources
 - Jagiellonian University Medical College, Kraków — lead centre; Charles University, Prague; Geisinger Heart Institute
 - **Medtronic** — disclosed support to one co-author

@@ -111,7 +111,7 @@ Electrocardiographic-based criteria; Left bundle branch capture; Left ventricula
 - **Rating rationale:** rated **high**. It provides the **first independent reproduction of the two dominant ECG criteria**, adds a physiologically motivated frontal-plane measure, and delivers a practical combined score that materially improves the sensitivity/specificity trade-off. It is not very high because the **score itself is derived and tested in the same small cohort, the validation population is selected by the reference standard, no confidence intervals or external score validation are provided, and there are no outcomes**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper supplies and validates its ECG capture criteria
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper supplies and validates its ECG capture criteria
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **V6-RWPT** — stimulus-to-R-peak in V6; ≤83 ms optimal, <80 ms 100% specific here
 - **V6–V1 interpeak interval** — RV-to-LV R-peak difference; ≥33 ms optimal, >44 ms 100% specific
@@ -124,7 +124,7 @@ Electrocardiographic-based criteria; Left bundle branch capture; Left ventricula
 - **Stimulus latency** — the confounder shared by all absolute RWPT measures
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Infanta Leonor Hospital, Madrid; Complutense University** — the investigating institutions
 - **Sem Briongos-Figuero; Álvaro Estévez-Paniagua** — the investigators
 - **Medtronic 3830 lead and C315His sheath** — the implant system used in every case

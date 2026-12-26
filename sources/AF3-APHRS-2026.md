@@ -433,7 +433,7 @@ New-onset AF incidence is 59.3 per 100,000 pregnancies (1.3% of pregnancies with
 - [[concepts/CSP-vs-Biventricular-Pacing]]: ALTERNATIVE-AF comparison of His-bundle pacing vs BVP
 - [[concepts/Early-Onset-Atrial-Fibrillation]]: inherited cardiomyopathy overlap and age <45 evaluation
 - [[concepts/Genetic-Testing-in-AF]]: rare pathogenic variant yield and cardiomyopathy surveillance
-- [[concepts/His-Bundle-Pacing]]: ALTERNATIVE-AF crossover trial post-AVNA
+- [[concepts/Conduction-System-Pacing]]: ALTERNATIVE-AF crossover trial post-AVNA
 - [[concepts/NOAC-AF-Management]]: cardioversion, periprocedural, and post-ablation OAC decisions
 - [[concepts/Pacing-Induced-Cardiomyopathy]]: RV pacing minimization post-AVNA and in SND
 - [[concepts/Permanent-Pacing-Indications]]: pacing dependency after AVNA and sinus pause avoidance

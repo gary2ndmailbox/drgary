@@ -86,7 +86,7 @@ Conduction system pacing; Left bundle branch area pacing; Defibrillation lead; C
 - **Limited generalisability to hypertrophic cardiomyopathy with apical aneurysm** — only 7.2% of the population had hypertrophic cardiomyopathy, and patients with apical thrombus or recent ventricular tachycardia storm were not specifically studied.
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the pacing strategy and lead position
+- [[concepts/Conduction-System-Pacing]] — the pacing strategy and lead position
 - [[concepts/LOT-CRT]] — LBBAP plus coronary sinus left ventricular pacing
 - [[concepts/Conduction-System-Pacing]] — the wider family of physiological pacing
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the CRT-D indication

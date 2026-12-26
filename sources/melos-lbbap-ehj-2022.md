@@ -90,7 +90,7 @@ Not provided as an author list in the extracted text; the article's indexing ter
 - **Rating rationale:** rated **high** — the largest LBBAP cohort in the wiki by two orders of magnitude (2,533 vs 30–143 in the single-centre studies), 14 centres, published in *EHJ*. Not *very high*: registry-based, observational, no adjudication, no comparator, no clinical outcomes, and the authors themselves call for randomised trials
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the umbrella concept this study characterises
+- [[concepts/Conduction-System-Pacing]] — the umbrella concept this study characterises
 - [[concepts/Conduction-System-Pacing]] — parent category
 - **LBBAP capture types** — left bundle fascicular (69.5%), LV septal (21.5%), proximal LBB (9%); the study's central contribution and the primary-source resolution of the "how often is the LBB actually captured" question
 - **Left bundle fascicular pacing (LBFP)** — the predominant capture type and a third entity beyond LVSP and LBBP
@@ -99,7 +99,7 @@ Not provided as an author list in the extracted text; the article's indexing ter
 - **Implant success rate by indication** — 92.4% bradyarrhythmia vs 82.2% heart failure
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Mafi-Rad et al. (2016)** — first-in-human transseptal LVSP; **Huang et al.** — modified it to achieve proximal LBBP; the two landmark papers MELOS builds on
 - Jagiellonian University, Kraków — lead centre; Hospital Universitari i Politècnic La Fe, Valencia; 14 European centres total
 - European Society of Cardiology / Oxford University Press — society and publisher

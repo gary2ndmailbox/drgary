@@ -96,7 +96,7 @@ Echocardiographic evaluation; Lead-implanted location; Left bundle branch pacing
 
 ## Key Concepts Mentioned
 - [[concepts/Tricuspid-Regurgitation]] — the complication being studied
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique
+- [[concepts/Conduction-System-Pacing]] — the technique
 - **Lead-TA-dist** — distance from the lead entry site on the right septal surface to the septal leaflet of the tricuspid annulus; **≤16.1 mm** associated with TR deterioration
 - **Lead depth in the IVS** — entry site to lead tip; deeper placement was associated with TR deterioration in the whole cohort
 - **IVS thickness at the entry site**
@@ -106,7 +106,7 @@ Echocardiographic evaluation; Lead-implanted location; Left bundle branch pacing
 - **The 10–20 mm consensus entry zone** — Chinese expert consensus; this study suggests the lower bound should be above ~16 mm in normal valves
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - [[concepts/Tricuspid-Regurgitation]] — the entity page
 - **Fuwai Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing** — the investigating centre
 - **Keping Chen; Yan Dai; Shu Zhang; Qingyun Hu; Hongzhao You** — the investigators

@@ -156,7 +156,7 @@ This paper's method is its argument: by pacing **continuously and uninterrupted 
 - **Rating rationale:** rated **medium**. In its favour: **n=97**, a genuinely **intrapatient-controlled** design that no other source here achieves, six clearly operationally-defined modalities, and a candid conclusion that challenges its own field's terminology. Against: **retrospective, single-centre, operator-dependent, no physiological confirmation**, no independent adjudication, a sample that shifts between analyses, an abandonment rule that defines the comparator group, and a **patented device** at the centre of the method. It is more informative than a small feasibility series and less rigorous than a blinded validation study — hence medium
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique, and the umbrella term this paper argues against
+- [[concepts/Conduction-System-Pacing]] — the technique, and the umbrella term this paper argues against
 - [[concepts/Conduction-System-Pacing]] — the wider category
 - **The six pacing modalities** — RVSP, IVSP1, IVSP2, LVS(e)P, NSLBBP, SLBBP — the paper's taxonomy for the whole traversal of the septum, unique in this corpus
 - **Stim-V6RWPT** — stimulus to V6 R-wave peak; falls stepwise across modalities and drops abruptly at LBB capture
@@ -167,7 +167,7 @@ This paper's method is its argument: by pacing **continuously and uninterrupted 
 - **Interventricular vs intraventricular synchrony** — the two metrics that point in opposite directions here
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **"John Jiang connecting cable"** (Xinwell Medical Technology Co, Ningbo) — the rotatable connector enabling continuous pacing; **patented by the senior author**
 - **Medtronic C315 His sheath** and **lumenless 3830 lead** — the standard lumenless setup
 - **Hwa Mei Hospital, University of Chinese Academy of Sciences, Ningbo** — the single investigating centre

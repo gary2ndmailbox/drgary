@@ -99,7 +99,7 @@ Left bundle branch pacing; M-beat; Premature ventricular complexes; Selective LB
 - **Rating rationale:** rated **medium**. It is a reasonably sized single-centre cohort with a simple, mechanistically motivated observation and a striking PPV, and it adds a marker that may help in baseline LBBB. But it is a **brief retrospective report**, with a **subjective definition and no reproducibility data**, **low sensitivity**, a **circular validation strategy**, **confounded follow-up comparisons**, and **no clinical outcomes**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper adds an implantation marker
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper adds an implantation marker
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **M-beat** — a template beat with M-pattern in V1, slurred S in V6, rounded aVR terminal deflection; predicts selective LBB capture
 - **Template beat / fixation beat** — a mechanically induced PVC with RBBB-delay pattern, marking the LBB area
@@ -110,7 +110,7 @@ Left bundle branch pacing; M-beat; Premature ventricular complexes; Selective LB
 - **Lead deployment attempts and fluoroscopy time** — the procedural variables associated with M-beat presence
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Velammal Medical College, Madurai, India** — the investigating centre
 - **Shunmuga Sundaram Ponnusamy; Pugazhendhi Vijayaraman** — the investigators
 - **Medtronic** — the 3830 lead and C315 sheath used, the affiliation of co-author William Basil, and the disclosed relationship of the authors

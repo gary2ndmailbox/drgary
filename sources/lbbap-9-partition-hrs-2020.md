@@ -99,8 +99,8 @@ Computed tomography; Fluoroscopy; His bundle pacing; Left bundle branch pacing; 
 - **Rating rationale:** single-centre, small, observational, no comparator, no outcome endpoint, and validated on its own derivation cohort — hence **medium**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique this method is designed to guide
-- [[concepts/His-Bundle-Pacing]] — the comparator target; all its leads fell in partition 2
+- [[concepts/Conduction-System-Pacing]] — the technique this method is designed to guide
+- [[concepts/Conduction-System-Pacing]] — the comparator target; all its leads fell in partition 2
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **Ventricular contraction ring** — the CT-validated fluoroscopic landmark; composed of cardiac valves
 - **9-partition method** — division of the septum between contraction ring and apex into high/medium/low segments crossed with three further divisions
@@ -108,7 +108,7 @@ Computed tomography; Fluoroscopy; His bundle pacing; Left bundle branch pacing; 
 - **LBB potential** — adopted as a necessary condition for defining LBB pacing in the absence of consensus
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - The First and Second Affiliated Hospitals of Nanjing Medical University — the investigating centre
 - Heart Rhythm Society — publishing society
 - **Jiang H, Hou X, Qian Z** — co-first authors

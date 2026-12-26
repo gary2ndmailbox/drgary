@@ -72,7 +72,7 @@ left bundle-branch pacing, conduction system pacing, biventricular pacing, cardi
 - **The comparator arm's high event rate** magnifies the relative risk reduction; the absolute difference (20 percentage points) is large but rests on 28 events
 
 ## Key Concepts Mentioned
-- **Left bundle-branch pacing** — the CSP technique tested; see [[concepts/Left-Bundle-Branch-Area-Pacing]]
+- **Left bundle-branch pacing** — the CSP technique tested; see [[concepts/Conduction-System-Pacing]]
 - **Conduction system pacing** — see [[concepts/Conduction-System-Pacing]]
 - **Biventricular pacing** — the comparator; see [[concepts/CSP-vs-Biventricular-Pacing]]
 - **Super-response** — LVEF rise ≥15% or normalisation to ≥50%

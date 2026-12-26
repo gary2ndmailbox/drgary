@@ -99,15 +99,15 @@ Conduction system pacing, His bundle pacing, left bundle branch area pacing, lef
 
 ## Key Concepts Mentioned
 - [[concepts/Conduction-System-Pacing]]
-- [[concepts/Left-Bundle-Branch-Area-Pacing]]
-- [[concepts/His-Bundle-Pacing]]
+- [[concepts/Conduction-System-Pacing]]
+- [[concepts/Conduction-System-Pacing]]
 - [[concepts/Conduction-System-Pacing]]
 - [[concepts/CSP-vs-Biventricular-Pacing]]
 - [[concepts/Cardiac-Resynchronization-Therapy]]
 - [[concepts/LOT-CRT]]
 - [[concepts/LBBAP-Capture-Criteria]]
 - [[concepts/LBBAP-Implantation-Technique]]
-- [[concepts/LBBAP-Outcomes]]
+- [[concepts/Conduction-System-Pacing]]
 - [[concepts/Permanent-Pacing-Indications]]
 - [[concepts/Pacing-Induced-Cardiomyopathy]]
 - [[concepts/Atrioventricular-Block]]

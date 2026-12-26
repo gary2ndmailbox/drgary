@@ -168,7 +168,7 @@ Note on [[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]
 ### Related Topics
 - [[entities/CRT-Devices]]: hardware, CRT-P vs CRT-D, LV lead implant, programming, follow-up, and MRI
 - [[concepts/Conduction-System-Pacing]]: conduction system pacing overview
-- [[concepts/Left-Bundle-Branch-Area-Pacing]]: dominant lead platform for CSP-CRT
+- [[concepts/Conduction-System-Pacing]]: dominant lead platform for CSP-CRT
 - [[concepts/CSP-vs-Biventricular-Pacing]]: head-to-head CSP vs BiV evidence synthesis
 - [[concepts/LOT-CRT]]: hybrid LBBAP plus coronary sinus pacing
 - [[concepts/LBBB-Criteria]]: true vs pseudo-LBBB and Strauss criteria

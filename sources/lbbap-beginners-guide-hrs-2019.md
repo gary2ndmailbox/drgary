@@ -134,9 +134,9 @@ Direct left bundle capture; Left bundle branch pacing; Proximal left conduction 
 - **Conflict of interest:** one author reports speaker, consultant, research and fellowship support from Medtronic, and consultancy for Boston Scientific, Abbott, Biotronik and Merrit Medical — the manufacturer of the lead and sheath described.
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique this guide defines and operationalises
+- [[concepts/Conduction-System-Pacing]] — the technique this guide defines and operationalises
 - [[concepts/Conduction-System-Pacing]] — the broader family of physiological pacing
-- [[concepts/His-Bundle-Pacing]] — the preceding technique and the anatomical reference point for the LBBP entry site
+- [[concepts/Conduction-System-Pacing]] — the preceding technique and the anatomical reference point for the LBBP entry site
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the indication for most LBBP in this guide, and the device programming context
 - [[concepts/Atrioventricular-Block]] — infranodal block is a principal indication
 - [[concepts/LBBB-Criteria]] — the conduction disease LBBP is intended to correct

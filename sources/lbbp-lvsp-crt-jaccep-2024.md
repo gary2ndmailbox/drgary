@@ -71,12 +71,12 @@ Cardiac resynchronization therapy, conduction system pacing, left bundle branch 
 - **No core-laboratory echocardiography** and no blinded outcome adjudication.
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the umbrella technique
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the sub-type without LBB capture
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — true conduction-system capture
+- [[concepts/Conduction-System-Pacing]] — the umbrella technique
+- [[concepts/Conduction-System-Pacing]] — the sub-type without LBB capture
+- [[concepts/Conduction-System-Pacing]] — true conduction-system capture
 - [[concepts/Cardiac-Resynchronization-Therapy]] — conventional CRT
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the clinical context
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the capture category used in later CSPOT analyses
+- [[concepts/Conduction-System-Pacing]] — the capture category used in later CSPOT analyses
 
 ## Key Entities Mentioned
 - Clínica Las Vegas / Universidad CES — lead site

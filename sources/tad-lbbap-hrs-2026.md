@@ -115,7 +115,7 @@ Left bundle branch pacing, conduction system capture, transseptal activation del
 
 ## Key Concepts Mentioned
 - [[concepts/LBBAP-Capture-Criteria]] — where this criterion sits against the established ones, and the page that owns the comparison table
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the parent procedure
+- [[concepts/Conduction-System-Pacing]] — the parent procedure
 - [[concepts/LBBAP-Implantation-Technique]] — the intraprocedural context in which a ring-versus-tip measurement is even possible
 - [[concepts/ECG-Conduction-Disturbances]] — the baseline QRS patterns that determine which criteria are interpretable
 - [[concepts/Electrical-Resynchronization-Metrics]] — activation time as a resynchronisation measure

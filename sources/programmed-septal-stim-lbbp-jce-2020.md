@@ -92,7 +92,7 @@ Effective refractory period, electrocardiogram, left bundle branch pacing, nonse
 - **Rating rationale:** single-centre, unblinded assessment, no control group, no gold standard, and a 20.3% irreducible nondiagnostic rate — hence **medium**. Its contribution is a genuinely novel maneuver with a physiological basis, not a validated diagnostic standard
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique whose capture this maneuver is designed to confirm
+- [[concepts/Conduction-System-Pacing]] — the technique whose capture this maneuver is designed to confirm
 - [[concepts/Conduction-System-Pacing]] — umbrella category
 - **Effective refractory period (ERP) differential** — myocardium 263.0 ± 34.4 ms vs LBB 318.0 ± 37.4 ms; the physiological basis of the whole maneuver
 - **Programmed extrastimulus technique** — the maneuver; an extrastimulus encroaching on one tissue's ERP produces a sudden QRS morphology change that identifies which tissue was captured
@@ -101,7 +101,7 @@ Effective refractory period, electrocardiogram, left bundle branch pacing, nonse
 - **Differential pacing output maneuver** — the comparator used where capture thresholds were apparently non-equal
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Jastrzębski et al.** — the Kraków group; this paper and [[sources/lbb-capture-criteria-hrs-2021]] are complementary contributions from the same team, one refractoriness-based and one using the native QRS as reference
 - Jagiellonian University Medical College, Kraków; Geisinger Heart Institute
 - Wiley Periodicals — publisher

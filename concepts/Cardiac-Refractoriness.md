@@ -94,7 +94,7 @@ Pharmacologic agents and acute pathophysiologic states modulate refractoriness t
 
 ### Related Topics
 
-- [[concepts/Left-Bundle-Branch-Area-Pacing]]: clinical capture confirmation using programmed deep septal stimulation
+- [[concepts/Conduction-System-Pacing]]: clinical capture confirmation using programmed deep septal stimulation
 - [[concepts/Conduction-System-Pacing]]: umbrella pacing strategy encompassing His-bundle and LBBAP
 - [[concepts/Cardiac-Action-Potential]]: ionic basis of phase 0 to 4 recovery and *I*Na inactivation kinetics
 - [[concepts/Cardiac-Repolarization]]: coupled yet distinct electrical recovery and post-repolarization refractoriness

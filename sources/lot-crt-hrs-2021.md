@@ -89,10 +89,10 @@ Biventricular pacing; Cardiac resynchronization therapy; Left bundle branch area
 
 ## Key Concepts Mentioned
 - [[concepts/LOT-CRT]] — the technique defined by this study
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the pacing lead replacing the RV lead
+- [[concepts/Conduction-System-Pacing]] — the pacing lead replacing the RV lead
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the clinical context
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the comparator
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the capture pattern associated with inferior outcomes
+- [[concepts/Conduction-System-Pacing]] — the capture pattern associated with inferior outcomes
 - [[concepts/Electrical-Resynchronization-Metrics]] — QRS duration and V6 R-wave peak time
 
 ## Key Entities Mentioned

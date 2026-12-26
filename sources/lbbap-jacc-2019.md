@@ -105,8 +105,8 @@ The article provides an **abbreviations and acronyms** list rather than author k
 - **Publication date.** 2019. The field has moved substantially since — later consensus criteria for defining and confirming LBB capture, larger comparative series, and randomised comparisons against biventricular CRT all postdate this review. This source is the **foundational framing**, not current technique standards
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique this review introduced to the wider literature; supplies its foundational 2019 evidence
-- [[concepts/His-Bundle-Pacing]] — the physiological predecessor whose specific failure in LBBB motivated LBBP
+- [[concepts/Conduction-System-Pacing]] — the technique this review introduced to the wider literature; supplies its foundational 2019 evidence
+- [[concepts/Conduction-System-Pacing]] — the physiological predecessor whose specific failure in LBBB motivated LBBP
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the established comparator; LBBP is positioned as a potential alternative in typical LBBB and possibly preferable where CRT is deleterious (narrow QRS)
 - **LBB potential** — the most specific marker of LBB capture, recordable in 50–80% of implants, 15–30 ms before QRS onset
@@ -117,7 +117,7 @@ The article provides an **abbreviations and acronyms** list rather than author k
 - **Virtual stimulation** — proposed mechanism for incomplete RBBB during LBBP
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - Medtronic — employer of one author and manufacturer of the leads and delivery systems discussed
 - Fuwai Hospital / Chinese Academy of Medical Sciences — the group behind the first reported LBBP and the Chinese registry
 - Medical University of South Carolina — corresponding author's institution (Michael R. Gold)

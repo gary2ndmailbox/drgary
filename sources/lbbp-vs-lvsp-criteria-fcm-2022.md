@@ -144,7 +144,7 @@ left bundle branch pacing; left ventricular septal pacing; QRS complex; electroc
 - **Rating rationale:** rated **high**. This is the most complete synthesis of the LBBP/LVSP discrimination literature available, its table is directly usable, and its central argument — that fixed Stim-LVAT cut-offs do not transport across populations — is well supported by the spread it documents. It is not rated very high because it is a secondary source with **no quality appraisal, no meta-analysis, no confidence intervals, a duplicated cohort, an internal contradiction about the "all studies" claim, and no outcome data**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique and its capture-confirmation algorithm; this review is the map of that literature
+- [[concepts/Conduction-System-Pacing]] — the technique and its capture-confirmation algorithm; this review is the map of that literature
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **Stim-LVAT** — stimulus artefact to LV activation time in V5/V6; the review's central discriminating measurement
 - **LVSP (left ventricular septal pacing)** — myocardial-only capture on the left side of the septum; the "look-alike" that 10–40% of LBBP cohorts actually represent
@@ -158,7 +158,7 @@ left bundle branch pacing; left ventricular septal pacing; QRS complex; electroc
 - **Interventricular dyssynchrony** — the cost of LBBP's rapid LV activation, and LVSP's apparent advantage
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Xiamen Cardiovascular Hospital of Xiamen University** — the investigating and corresponding institution
 - **Durrer, Little, Peschar, Mafi-Rad** — the physiological lineage establishing LVSP's plausibility
 - **Narula; El-Sherif; Upadhyay** — longitudinal dissociation and the localisation of LBBB block

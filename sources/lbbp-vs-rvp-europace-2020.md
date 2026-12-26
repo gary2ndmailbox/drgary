@@ -119,7 +119,7 @@ Left bundle branch pacing; Right ventricular pacing; Feasibility; Follow-up
 - **Rating rationale:** rated **medium**. It is a reasonably large, consecutive, prospective comparison and one of the few direct LBBP-versus-RVP datasets, with a clear electrical result and honest reporting of the null clinical outcome. It is not high because it is **non-randomised and confounded by indication**, **underpowered for outcomes by design**, **internally inconsistent on the primary ECG endpoint**, and **single-centre**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique under comparison
+- [[concepts/Conduction-System-Pacing]] — the technique under comparison
 - [[entities/CRT-Devices]] — excluded by design, which limits generalisability
 - **Right ventricular pacing** — the conventional comparator and the source of pacing-induced dyssynchrony
 - **Paced QRS duration** — 132 vs 178 ms (text) or 122 vs 158 ms (table); the primary electrical endpoint
@@ -131,7 +131,7 @@ Left bundle branch pacing; Right ventricular pacing; Feasibility; Follow-up
 - **Pacing threshold, sensing and impedance trajectories** — LBBP thresholds converge with RVP by 18 months while sensing remains higher and impedance falls
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Zhongshan Hospital, Fudan University, Shanghai** — the investigating centre
 - **Xueying Chen; Yangang Su; Junbo Ge** — the investigators
 - **Medtronic 3830 lead and C315 His sheath; Medtronic 2290 programmer** — the LBBP system

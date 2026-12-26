@@ -92,7 +92,7 @@ Capture threshold; Current of injury; Lead stability; Left bundle branch pacing;
 - **Rating rationale:** rated **medium**. It is the **primary description of LBB COI**, with a reasonable sample (115 patients), a clear morphological classification and 6–12-month electrical follow-up, and its perforation observation is clinically important. But it is **retrospective, single-centre, narrow-QRS-selected, uncontrolled, without a limitations section**, its COI definition is **not the one later studies use**, and its management recommendations rest on illustrative cases rather than comparative data
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper defines LBB current of injury
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper defines LBB current of injury
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **LBB current of injury (COI)** — >25% PV-segment elevation or depression after fixation; evidence that the helix is in contact with the conduction system
 - **PV segment** — the LBB potential-to-ventricle interval; the segment on which the COI is measured here
@@ -104,7 +104,7 @@ Capture threshold; Current of injury; Lead stability; Left bundle branch pacing;
 - **Impedance trajectory** — 586 Ω at implant, 476 Ω at day 1, 361 Ω at 6 months
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **The First Affiliated Hospital of Wenzhou Medical University** and the **Key Lab of Cardiovascular Disease of Wenzhou** — the investigating centre and one of the originators of LBBP
 - **Geisinger Heart Institute** (Vijayaraman) and **Rush University** (Sharma) — co-authoring centres
 - **Weijian Huang; Shengjie Wu; Lan Su** — the Wenzhou group

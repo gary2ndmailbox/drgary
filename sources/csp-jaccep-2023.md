@@ -163,8 +163,8 @@ Seven small RCTs (29–167 patients) with short follow-up (6–18 months):
 
 ## Key Concepts Mentioned
 - [[concepts/Conduction-System-Pacing]] — central topic; hemodynamics, ventricular synchrony, RCT evidence
-- [[concepts/His-Bundle-Pacing]] — hemodynamic data vs RVP and BVP; HOPE-HF; fluoroless techniques
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — LBB capture criteria; lead-position-dependent QRS transition; anodal capture; LOT-CRT
+- [[concepts/Conduction-System-Pacing]] — hemodynamic data vs RVP and BVP; HOPE-HF; fluoroless techniques
+- [[concepts/Conduction-System-Pacing]] — LBB capture criteria; lead-position-dependent QRS transition; anodal capture; LOT-CRT
 
 ## Key Entities Mentioned
 - [[entities/Heart-Failure]] — HOT-CRT/LOT-CRT for LBBB + HF; multiple RCTs; ongoing PROTECT-HF/Left vs Left

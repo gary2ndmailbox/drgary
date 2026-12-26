@@ -99,7 +99,8 @@ Because chronic right ventricular (RV) pacing >20% triggers [[concepts/Pacing-In
 
 - **BLOCK HF (n=691, mean follow-up 37 mo):** In NYHA I–III HF with LVEF <=50% and high-burden AV block (69.9% LVEF >35%; 97–98.6% median VP), biventricular pacing reduced the primary composite (death, urgent IV HF visit, or >=15% LVESVI increase) vs RV pacing (45.8% vs 55.6%; HR 0.74, 95% CrI 0.60–0.90; derived NNT ~10) and death/urgent HF visit (HR 0.73, 95% CrI 0.57–0.92), at the cost of 6.4% LV lead complications ([[sources/Biventricular-Pacing-Atrioventricular-NEJM-2013|BLOCK HF]], rating: high).
 - **APAF-CRT (n=102/133):** In permanent AF with narrow QRS (<=110 ms) and prior HF hospitalization, AVJ ablation + CRT cut HF death/hospitalization/worsening by 62% and reduced 4-year mortality from 29% to 11% (HR 0.26, 95% CI 0.10–0.65) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]; [[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]]).
-- **ESC/EHRA 2025 HBP vs LBBAP selection:** LBBAP outperformed HBP in meta-analysis (15 studies, n=2,491: success 91.1% vs 80.9%, P<0.001; lead complications 1.1% vs 4.3%, P=0.003) and showed lower 6-month >1 V threshold rises (1.4% vs 13.2%). Centers should offer HBP, LBBAP, and BiVP; prefer **LBBAP** for infranodal AVB, AVNA, and aortic valve disease (note minor source discrepancy: Table 2 lists infranodal AVB under HBP-preferred, whereas text and verbatim Advice box prefer LBBAP), and prefer **HBP** when tricuspid valve sparing is required ([[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]]). See [[concepts/Conduction-System-Pacing]] and [[concepts/Cardiac-Resynchronization-Therapy]].
+- **ESC/EHRA 2025 HBP vs LBBAP selection:** LBBAP outperformed HBP in meta-analysis (15 studies, n=2,491: success 91.1% vs 80.9%, P<0.001; lead complications 1.1% vs 4.3%, P=0.003) and showed lower 6-month >1 V threshold rises (1.4% vs 13.2%). Centers should offer HBP, LBBAP, and BiVP; prefer **LBBAP** for infranodal AVB, AVNA, and aortic valve disease (note minor source discrepancy: Table 2 lists infranodal AVB under HBP-preferred, whereas text and verbatim Advice box prefer LBBAP), and prefer **HBP** when tricuspid valve sparing is required ([[sources/Indications-Conduction-System-Europace-2025|ESC/EHRA 2025 CSP]]). See [[concepts/Conduction-System-Pacing]], [[concepts/CSP-vs-Right-Ventricular-Pacing]], and [[concepts/Cardiac-Resynchronization-Therapy]].
+- **Post-guideline CSP vs RVP RCT update (2025 to 2026):** Two randomized trials now support upfront LBBAP/CSP over conventional RVP in AV block with predominantly preserved LVEF and high expected VP burden: [[sources/OPTIMPACING-NEJM-2026|OptimPacing]] (n=685 mITT, median 35.1 mo, mean LVEF ~63%; 4-yr death/HFH/PICM 8.5% vs 19.2%; HR 0.41, 95% CI 0.23 to 0.75, P=0.003; PICM 0% vs 11.7%) and [[sources/CSPACE-JACC-2025|CSPACE]] (n=202, mean 25.2 mo, mean LVEF 60.9%; composite 7.17 vs 20.69/100 PY; HR 0.35, 95% CI 0.19 to 0.64, P<0.001; lead revisions 7.9% vs 1.0% with 0 LBBP revisions). See [[concepts/CSP-vs-Right-Ventricular-Pacing]] for full comparison and patient selection.
 
 ### Special Populations: TAVR, Acute MI, Surgery, and Disease-Specific Indications
 
@@ -151,6 +152,7 @@ No guideline grades pacing in atrial standstill (case-series evidence only; [[so
 - [[concepts/Sinus-Node-Dysfunction]]: SND phenotype, evaluation, and trial base
 - [[concepts/Atrioventricular-Block]]: classification, site localization, PAVB, and acute therapy
 - [[concepts/Conduction-System-Pacing]]: HBP and LBBAP technique, outcomes, and selection
+- [[concepts/CSP-vs-Right-Ventricular-Pacing]]: randomized CSP vs RVP outcomes (OptimPacing, CSPACE, BLOCK HF) and patient selection
 - [[concepts/Cardiac-Resynchronization-Therapy]]: CRT indications, upgrades, and outcomes in HF and AV block
 - [[concepts/Leadless-Pacemakers]]: single- and dual-chamber leadless systems and indications
 - [[concepts/CIED-Infection-and-Lead-Extraction]]: infection prevention, diagnosis, and extraction standards
@@ -171,6 +173,8 @@ No guideline grades pacing in atrial standstill (case-series evidence only; [[so
 - [[sources/Cardiac-Pacing-Cardiac-EHJ-2021]]
 - [[sources/cardiac-physiologic-pacing-hrs-2023]]
 - [[sources/Indications-Conduction-System-Europace-2025]]
+- [[sources/OPTIMPACING-NEJM-2026]]
+- [[sources/CSPACE-JACC-2025]]
 - [[sources/Biventricular-Pacing-Atrioventricular-NEJM-2013]]
 - [[sources/Validation-Prespecified-Algorithm-HR-2026]]
 - [[sources/pacing-induced-cmp-hrs-2014]]

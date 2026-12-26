@@ -88,7 +88,7 @@ Together, QRS duration (guideline gatekeeper), QRS area (best-validated substrat
 
 ### Related Topics
 - Part of [[concepts/Cardiac-Resynchronization-Therapy]] (parent CRT hub including selection criteria)
-- Related to [[entities/Vectorcardiography]] · [[concepts/LBBB-Criteria]] · [[concepts/Left-Bundle-Branch-Area-Pacing]]
+- Related to [[entities/Vectorcardiography]] · [[concepts/LBBB-Criteria]] · [[concepts/Conduction-System-Pacing]]
 - Related to [[concepts/Conduction-System-Pacing]] · [[concepts/LOT-CRT]] · [[entities/CRT-Devices]]
 
 ### Sources

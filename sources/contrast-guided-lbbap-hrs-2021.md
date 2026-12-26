@@ -100,7 +100,7 @@ Left bundle branch area; Left bundle branch pacing; Symptomatic bradycardia; Tri
 - **Rating rationale:** rated **medium**. It is a **randomised trial** with a clear procedural benefit (shorter procedure and fluoroscopy, fewer attempts, more frequent LBB potential) and identical pacing parameters, which is a genuine contribution. But it is **small, single-centre, unblinded, underpowered for safety or success**, derived and validated in the same institution, and its benefits are **procedural rather than clinical**; the anatomical interpretation of the target area is inferential
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper supplies a fluoroscopic entry-site method
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper supplies a fluoroscopic entry-site method
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **Tricuspid valve annulus (TVA) visualization** — contrast right ventriculography in RAO 30° to mark the annulus summit
 - **TVA summit** — the reference point from which the LBB target fan is drawn
@@ -112,7 +112,7 @@ Left bundle branch area; Left bundle branch pacing; Symptomatic bradycardia; Tri
 - **LBB potential** — a proximity marker whose recording rate rose from 46.4% to 79.3%
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Fuwai Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing** — the investigating centre
 - **Wei Hua; Shu Zhang; Xi Liu; Hong-xia Niu; Min Gu** — the investigators
 - **Medtronic** — the 3830 lead and C315 His sheaths used, and the affiliation of co-author Xiaohong Zhou

@@ -116,7 +116,7 @@ Bland-Altman statistics assessed interobserver agreement of the Stim-V6RWPT and 
 - **Rating rationale:** single-centre observational study, no comparator, no clinical endpoint, principal claim not statistically significant — hence **medium** rather than high. Its value is technical and descriptive
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this study addresses how capture is *confirmed* during implantation
+- [[concepts/Conduction-System-Pacing]] — the technique; this study addresses how capture is *confirmed* during implantation
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **Current of injury (COI)** — the unfiltered unipolar injury signal at the lead tip; its amplitude tracks radial septal depth and peaks in the interventricular septum, and its morphology is proposed as an SLBBP marker
 - **Stim-V6RWPT** — stimulus to V6 R-wave peak time; the ≥10 ms abrupt shortening is the criterion for LVSP→NSLBBP transition
@@ -126,7 +126,7 @@ Bland-Altman statistics assessed interobserver agreement of the Stim-V6RWPT and 
 - **Septal perforation** — 3.4% in this series; the target of the technique's safety claim
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Jastrzebski et al.** — prior work delineating 2 transseptal ECG transition patterns to distinguish LVSP from LBBP; the study contrasts its findings with theirs
 - Shen J, Jiang L, Pan L et al. — the investigating group (single centre)
 - Heart Rhythm Society — publishing society; 2024 copyright

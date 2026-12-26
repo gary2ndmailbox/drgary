@@ -118,9 +118,9 @@ Atrioventricular block; Bundle branch block; Bundle of His; Cardiac pacing; Card
 - **Rating rationale:** rated **high**. It is the **largest prospective long-term LBBP cohort**, with a clear, clinically important finding — flat thresholds to 2 years, normalisation of LBBB activation, and a low serious-complication rate — and it is the primary source for several claims the wiki carries. It is not very high because it is **single-centre, uncontrolled, substantially incomplete at 2 years, ECG-defined for capture, and internally inconsistent on two of its headline safety numbers**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this is the largest long-term safety and feasibility cohort
+- [[concepts/Conduction-System-Pacing]] — the technique; this is the largest long-term safety and feasibility cohort
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
-- [[concepts/His-Bundle-Pacing]] — the comparator whose threshold instability LBBP is claimed to overcome
+- [[concepts/Conduction-System-Pacing]] — the comparator whose threshold instability LBBP is claimed to overcome
 - [[entities/CRT-Devices]] — the LBBB-with-HF subgroup and the QRS-reduction comparison with biventricular pacing
 - **LBB capture threshold stability** — 0.65 V at implant to 0.69 V at 2 years
 - **Selective vs nonselective capture** — 74.4% selective at implant, 30.9% at follow-up, attributed to a fall in the local myocardial threshold
@@ -131,7 +131,7 @@ Atrioventricular block; Bundle branch block; Bundle of His; Cardiac pacing; Card
 - **Sti-LVAT** — 73.87 ms overall, longer in LBBB (79.40 ms)
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **The First Affiliated Hospital of Wenzhou Medical University** — the single investigating centre
 - **Weijian Huang; Lan Su; Shengjie Wu** — the Wenzhou group
 - **Kenneth A. Ellenbogen (VCU); Zachary I. Whinnett (Imperial College London)** — co-authors

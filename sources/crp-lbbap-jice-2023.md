@@ -109,7 +109,7 @@ Cardiac resynchronization therapy; ECG belt; Left bundle branch pacing; LV septa
 - **The quantitative claims in the text and figures do not always agree** — e.g. the abstract reports p < 0.0001 for LVAT while the results text reports p = 0.008, and the abstract's LVEF result is given as 46 ± 11% against 45.8 ± 10.3% in the results.
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the intervention being optimised
+- [[concepts/Conduction-System-Pacing]] — the intervention being optimised
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the clinical context and comparison standard
 - [[concepts/Electrical-Resynchronization-Metrics]] — SDAT, LVAT and dispersion as measures of electrical dyssynchrony
 - [[concepts/Conduction-System-Pacing]] — LBBAP as a form of physiological pacing

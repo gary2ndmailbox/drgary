@@ -78,7 +78,7 @@ Biventricular pacing, cardiac resynchronization therapy, heart failure hospitali
 - **Industry conflicts are extensive**, including Medtronic honoraria, consultancy and research support for multiple authors; one author holds a His-bundle pacing delivery-tool patent.
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the intervention
+- [[concepts/Conduction-System-Pacing]] — the intervention
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the clinical context
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the comparator
 - [[entities/Heart-Failure]] — the population

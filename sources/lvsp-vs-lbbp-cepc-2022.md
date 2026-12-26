@@ -84,7 +84,7 @@ Left ventricular septal pacing · Left bundle branch pacing · Bradycardia pacin
 - **Conflict of interest:** the review carries a dedicated Conflict of Interest section (not reproduced here); Frits Prinzen's department has long-standing research links with device manufacturers in this field
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — one of the two modalities reviewed
+- [[concepts/Conduction-System-Pacing]] — one of the two modalities reviewed
 - [[concepts/Conduction-System-Pacing]] — the umbrella category; LVSP is a distinct entity within it
 - **Left ventricular septal pacing (LVSP)** — lead on the left side of the IVS capturing working myocardium near the Purkinje exit sites
 - **The capture-mechanism distinction** — LVSP captures myocardium only; LBBP captures the LBB. The review's organising idea
@@ -95,7 +95,7 @@ Left ventricular septal pacing · Left bundle branch pacing · Bradycardia pacin
 - **QRS area (vectorcardiography) and SDAT (ECG belt)** — electrical synchrony measures used in the figure comparisons
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - Maastricht University Medical Centre / CARIM — the authors' institution; **Frits Prinzen** is a long-standing contributor to ventricular activation and pacing physiology
 - **Little et al. (1982)** — the founding canine LVSP experiments
 - **Huang et al.** — LBBP in 63 patients with non-ischemic cardiomyopathy

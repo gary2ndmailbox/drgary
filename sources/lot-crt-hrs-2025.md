@@ -83,11 +83,11 @@ CRT; LOT-CRT; Echocardiography; Chronic response; LBBAP; Deep septal pacing; Cli
 
 ## Key Concepts Mentioned
 - [[concepts/LOT-CRT]] — the intervention
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the DOT-CRT category
+- [[concepts/Conduction-System-Pacing]] — the DOT-CRT category
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the clinical context
 - [[concepts/ECG-Conduction-Disturbances]] — a key subgroup
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the outcome
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the pacing lead
+- [[concepts/Conduction-System-Pacing]] — the pacing lead
 
 ## Key Entities Mentioned
 - CSPOT study — the source cohort

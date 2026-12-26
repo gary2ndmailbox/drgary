@@ -166,8 +166,8 @@ Conduction system pacing • His bundle pacing • Left bundle branch area pacin
 
 ## Key Concepts Mentioned
 - [[concepts/Conduction-System-Pacing]] — core topic of this document
-- [[concepts/His-Bundle-Pacing]] — detailed technique and capture criteria
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — detailed technique, sub-types, and capture criteria
+- [[concepts/Conduction-System-Pacing]] — detailed technique and capture criteria
+- [[concepts/Conduction-System-Pacing]] — detailed technique, sub-types, and capture criteria
 
 ## Key Entities Mentioned
 - [[entities/Heart-Failure]] — CSP used as CRT alternative; HOT-CRT and LOT-CRT configurations

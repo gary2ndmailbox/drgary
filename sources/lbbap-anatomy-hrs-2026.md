@@ -92,7 +92,7 @@ Left bundle branch area pacing, conduction system pacing, cardiac anatomy, histo
 
 ## Key Concepts Mentioned
 - [[concepts/LBBAP-Implantation-Technique]] — the page this review most directly informs; its anatomy, entry-site and complication sections now carry this material
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the parent procedure and its classification into LBBP/LFP/LVSP
+- [[concepts/Conduction-System-Pacing]] — the parent procedure and its classification into LBBP/LFP/LVSP
 - [[concepts/LBBAP-Capture-Criteria]] — capture confirmation, which the review summarises only briefly
 - [[concepts/Tricuspid-Regurgitation]] — septal leaflet entrapment and the >16.1 mm rule
 - [[concepts/Coronary-Microvascular-Dysfunction]] — not addressed; the septal perforator injury here is mechanical, not microvascular

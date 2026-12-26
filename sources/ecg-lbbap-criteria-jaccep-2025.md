@@ -241,7 +241,7 @@ Identifying left bundle branch capture during LBBAP is the field's persistent bo
 - **Rating rationale:** rated **medium**. Strengths: **n=115** — comparable to the largest capture-criteria cohort in this wiki — with a **blinded two-observer qualitative validation**, a **measured kappa (0.70)**, a prespecified four-category rule, and an unusually candid head-to-head table that reports the *established* criteria's weakness rather than only its own strength. Weaknesses: **single-centre, retrospective, no external or prospective validation**, a **cohort selected by the reference standard it seeks to replace**, observers trained on the evaluation set, and a headline metric stated three different ways. It is a genuinely useful clinical contribution whose evidence base is one internal validation — hence medium, not high
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper addresses how to identify its capture pattern
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper addresses how to identify its capture pattern
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - [[concepts/Cardiac-Refractoriness]] — not addressed here, but the QRS-transition gold standard this paper works around is the output-dependent capture transition the LBBAP page describes
 - **Paced V6 upstroke/downstroke pattern** — the new criterion; **fast/slow or fast/fast = LBBc**, **slow/fast or slow/slow = LVSc**
@@ -254,7 +254,7 @@ Identifying left bundle branch capture during LBBAP is the field's persistent bo
 - **Interobserver kappa 0.70** — the reported reproducibility of the purely qualitative assessment
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Medtronic SelectSecure 3830** — the lumenless lead used for every implant; the standard lead of the lumenless literature in this wiki
 - **Hospital Universitari i Politècnic La Fe, Valencia** — the single investigating centre
 - **Geisinger Heart Institute** — Vijayaraman's institution; the same author appears across [[sources/lbbap-jacc-2019]] and the wider capture-criteria literature

@@ -86,8 +86,8 @@ Biventricular pacing; Cardiac resynchronization therapy; Conduction system pacin
 
 ## Key Concepts Mentioned
 - [[concepts/Conduction-System-Pacing]] — the intervention being compared with BVP
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the dominant CSP modality (672/826)
-- [[concepts/His-Bundle-Pacing]] — the other CSP modality (154 patients)
+- [[concepts/Conduction-System-Pacing]] — the dominant CSP modality (672/826)
+- [[concepts/Conduction-System-Pacing]] — the other CSP modality (154 patients)
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the clinical context
 - [[entities/Heart-Failure]] — the study population
 - [[concepts/LBBB-Criteria]] — the subgroup with the largest treatment effect

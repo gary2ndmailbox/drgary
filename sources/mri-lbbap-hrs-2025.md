@@ -89,7 +89,7 @@ Left bundle branch pacing; Left bundle branch block; LOT-DDD; LOT-ICD; LOT CRT-D
 - **Industry relationships:** two authors report Medtronic consultancy and research support; one holds a His-bundle pacing delivery-tool patent.
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the pacing strategy
+- [[concepts/Conduction-System-Pacing]] — the pacing strategy
 - [[entities/Heart-Failure]] — the study population
 - [[concepts/Late-Gadolinium-Enhancement]] — the risk-stratification tool
 - [[concepts/LOT-CRT]] — LBBP plus coronary sinus pacing, used in a subset

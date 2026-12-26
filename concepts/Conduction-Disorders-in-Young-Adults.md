@@ -64,7 +64,7 @@ CCDs in adults under 50 years account for ~13% of all conduction disorders, thou
 - **Genetic testing:** [[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]] recommends genetic testing in all patients <50 years with progressive CCD and cascade testing in relatives of mutation-positive probands (Class IIa, C). Because isolated CCD and cardiomyopathy-associated CCD overlap phenotypically, use a **comprehensive panel covering both ion channel and structural genes**; [[entities/SCN5A]], [[entities/DES]], and [[entities/LMNA]] confer the highest SCD risk ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]). Asymptomatic children may defer testing given incomplete penetrance, while asymptomatic adult carriers require longitudinal surveillance. See [[concepts/Genetic-Testing-in-Cardiomyopathy]] and [[concepts/Cascade-Family-Screening]].
 
 ### Device Selection and Long-Term Outcomes
-- **Physiologic pacing priority:** In young adults facing decades of pacing, [[concepts/Conduction-System-Pacing]] ([[concepts/His-Bundle-Pacing]] or [[concepts/Left-Bundle-Branch-Area-Pacing]]) is preferred to preserve physiologic LV activation and prevent [[concepts/Pacing-Induced-Cardiomyopathy]] (12.3% incidence with >20% RV pacing; HR 6.76, P=0.002) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]; [[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]). Program AV hysteresis and AAI-DDD mode switching to minimize unnecessary ventricular pacing.
+- **Physiologic pacing priority:** In young adults facing decades of pacing, [[concepts/Conduction-System-Pacing]] ([[concepts/Conduction-System-Pacing]] or [[concepts/Conduction-System-Pacing]]) is preferred to preserve physiologic LV activation and prevent [[concepts/Pacing-Induced-Cardiomyopathy]] (12.3% incidence with >20% RV pacing; HR 6.76, P=0.002) ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]; [[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]). Program AV hysteresis and AAI-DDD mode switching to minimize unnecessary ventricular pacing.
 - **Gene-specific and disease-specific devices:** Use ICD over pacemaker in [[entities/LMNA]] (ESC 2021 IIa/C) and ICD/CRT-D in Fabry or Danon disease with LVEF ≤35% or SCD criteria; use permanent pacemaker (not ICD) in Kearns-Sayre syndrome; tailor HCM/ACM devices to disease-specific SCD risk scores; and consider permanent pacing even for transient cardiac sarcoidosis AVB (ESC 2021 IIa/C; CRT-D if LVEF <50%). In Lyme carditis, antibiotics alone usually suffice.
 - **Adverse long-term prognosis:** Patients receiving their first pacemaker **before age 50** experience a **3- to 4-fold increased risk** of death, heart failure hospitalization, ventricular tachyarrhythmia, or cardiac arrest, highest within the **first 5 years** post-implant (particularly for persistent AVB)—unlike older patients with structurally normal hearts, whose survival parallels the general population ([[sources/conduction-disorders-jaha-2025|JAHA 2025 Review]]).
 
@@ -86,8 +86,8 @@ Cardioinhibitory reflex accounts for 5.0% of AVB pacemakers implanted before age
 ### Related Topics
 - [[concepts/Atrioventricular-Block]]: classification, acute management, PAVB, and adult pacing thresholds
 - [[concepts/Conduction-System-Pacing]]: preferred physiologic pacing modality in young recipients
-- [[concepts/His-Bundle-Pacing]]: ESC 2021 graded physiologic pacing option
-- [[concepts/Left-Bundle-Branch-Area-Pacing]]: distal-to-His alternative lacking 2021 COR/LOE
+- [[concepts/Conduction-System-Pacing]]: ESC 2021 graded physiologic pacing option
+- [[concepts/Conduction-System-Pacing]]: distal-to-His alternative lacking 2021 COR/LOE
 - [[concepts/Pacing-Induced-Cardiomyopathy]]: long-term RV pacing hazard driving CSP selection
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]]: comprehensive panel design and variant interpretation
 - [[concepts/Cascade-Family-Screening]]: first-degree relative evaluation in familial CCD

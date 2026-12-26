@@ -81,7 +81,7 @@ In the HOT-CRT trial referenced by ESC/EHRA 2025, **10%** of CSP-CRT candidates 
 ## Related Topics & Sources
 
 ### Related Topics
-- Related to [[concepts/Left-Bundle-Branch-Area-Pacing]] · [[concepts/Conduction-System-Pacing]] (including HOT-CRT)
+- Related to [[concepts/Conduction-System-Pacing]] · [[concepts/Conduction-System-Pacing]] (including HOT-CRT)
 - Related to [[concepts/CSP-vs-Biventricular-Pacing]] · [[concepts/Cardiac-Resynchronization-Therapy]]
 - Related to [[concepts/Electrical-Resynchronization-Metrics]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Pacing-Induced-Cardiomyopathy]]
 - Related to [[entities/CRT-Devices]] · [[entities/ICD]]

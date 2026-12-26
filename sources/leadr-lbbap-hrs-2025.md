@@ -87,7 +87,7 @@ Conduction system pacing; Left bundle branch area pacing; Defibrillation lead; C
 - **The primary-results report and this final report use different cohorts and follow-up** — 307 attempts with 293 successes versus 316 attempts with 302 successes, and 3-month/6-month versus 12-month event rates. The differences are small, but the success and complication rates cited depend on which report is used ([[sources/leadr-lbbap-primary-hrs-2026]]).
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the pacing strategy
+- [[concepts/Conduction-System-Pacing]] — the pacing strategy
 - [[concepts/LOT-CRT]] — LBBAP plus coronary sinus LV pacing
 - [[entities/ICD]] — the device platform
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the CRT-D indication

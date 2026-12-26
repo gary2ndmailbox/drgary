@@ -92,7 +92,7 @@ Left bundle branch pacing, conduction system capture, left septal pacing, R-wave
 
 ## Key Concepts Mentioned
 - [[concepts/LBBAP-Capture-Criteria]] — the page that owns the criterion comparison, where lead I now sits beside V6-RWPT, V6–V1 and the transseptal activation delta
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the parent procedure
+- [[concepts/Conduction-System-Pacing]] — the parent procedure
 - [[concepts/LBBAP-Implantation-Technique]] — the intraprocedural point at which activation time is measured
 - [[concepts/Electrical-Resynchronization-Metrics]] — activation time as a surrogate for resynchronisation
 - [[concepts/ECG-Conduction-Disturbances]] — the baseline QRS patterns that determine which lead is interpretable

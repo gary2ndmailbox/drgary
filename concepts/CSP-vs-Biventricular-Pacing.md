@@ -99,8 +99,8 @@ The 2025 consensus notes earlier pilot RCTs (His-SYNC, His-Alternative, LEVEL-AT
 
 ### Related Topics
 - Part of [[concepts/Cardiac-Resynchronization-Therapy]] (parent CRT hub covering indications, biventricular outcomes, and selection)
-- Related to [[concepts/Conduction-System-Pacing]] · [[concepts/Left-Bundle-Branch-Area-Pacing]] · [[concepts/LBBAP-Outcomes]]
-- Related to [[concepts/LOT-CRT]] · [[concepts/His-Bundle-Pacing]] · [[entities/CRT-Devices]]
+- Related to [[concepts/Conduction-System-Pacing]] · [[concepts/Conduction-System-Pacing]] · [[concepts/Conduction-System-Pacing]]
+- Related to [[concepts/LOT-CRT]] · [[concepts/Conduction-System-Pacing]] · [[entities/CRT-Devices]]
 
 ### Sources
 - [[sources/CSP-CRT-Chen-JAMA-2026]]

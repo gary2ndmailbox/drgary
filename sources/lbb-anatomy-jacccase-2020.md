@@ -83,9 +83,9 @@ anatomy; cardiac electrophysiology; pacing
 - **Rating rationale:** rated **medium**. The anatomy is authoritative and directly useful — it supplies the variability data that explain why a fixed fluoroscopic target fails, and the tissue-layer account that underpins perforation risk. But it is a **narrative editorial built on a cadaveric series with no denominators or outcomes**, and its clinical recommendation is inherited from another paper. It informs technique; it does not test it
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the procedure whose anatomy this paper describes
+- [[concepts/Conduction-System-Pacing]] — the procedure whose anatomy this paper describes
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
-- [[concepts/His-Bundle-Pacing]] — the proximal alternative and the anatomical reference point
+- [[concepts/Conduction-System-Pacing]] — the proximal alternative and the anatomical reference point
 - **Painful LBBB syndrome** — rate-related LBBB causing disabling chest pain; the indication in the index case
 - **Triangle of Koch / central fibrous body** — the landmarks that define where the AV node becomes the His bundle
 - **Membranous septum** — 4.6 ± 1.5 mm (1–9 mm); its interventricular component is minimal or absent in ~60%

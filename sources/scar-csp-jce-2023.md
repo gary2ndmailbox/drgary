@@ -81,8 +81,8 @@ Cardiac resynchronization therapy; Heart failure; His bundle pacing; Left bundle
 
 ## Key Concepts Mentioned
 - [[concepts/Conduction-System-Pacing]] — the umbrella technique
-- [[concepts/His-Bundle-Pacing]] — one CSP modality
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the other CSP modality
+- [[concepts/Conduction-System-Pacing]] — one CSP modality
+- [[concepts/Conduction-System-Pacing]] — the other CSP modality
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the comparator
 - [[concepts/Late-Gadolinium-Enhancement]] — the key effect modifier
 - [[concepts/Conduction-System-Pacing]] — the conduction network

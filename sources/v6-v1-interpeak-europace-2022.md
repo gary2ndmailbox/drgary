@@ -121,7 +121,7 @@ Left bundle branch pacing; Left bundle branch capture; Left ventricular septal c
 - **Rating rationale:** rated **high**. It is a two-centre study with an unusually strict capture definition, a clean physiological mechanism, formal diagnostic metrics, and a criterion that has since been adopted into consensus practice. It is not very high because **the cut-offs are internally derived without external validation, the criterion is validated only in the 26% with a diagnostic transition, the >44 ms rule is insensitive, interobserver agreement is modest at the decision boundary, and there are no outcomes**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper supplies its relative ECG criterion
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper supplies its relative ECG criterion
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **V6–V1 interpeak interval** — RV-to-LV R-wave peak difference; longest in selective LBB, intermediate in non-selective LBB, shortest in LV septal capture
 - **V6RWPT / V1RWPT** — absolute R-wave peak times measured from the pacing stimulus; both contaminated by latency and conduction disease
@@ -133,7 +133,7 @@ Left bundle branch pacing; Left bundle branch capture; Left ventricular septal c
 - **Cancellation effect in V1** — how LVS capture produces a narrow QRS without a pronounced RBBB pattern
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Jagiellonian University Medical College, Kraków** — coordinating centre
 - **University Hospital of Geneva; Charles University, Prague; Geisinger Heart Institute** — collaborating centres
 - **Marek Jastrzębski; Haran Burri; Karol Curila; Pugazhendhi Vijayaraman** — the investigators who developed the physiology-based ECG criteria for LBB capture

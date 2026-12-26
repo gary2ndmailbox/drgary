@@ -77,7 +77,7 @@ semi-automated tool, left bundle branch area pacing, electrocardiographic criter
 
 ## Key Concepts Mentioned
 - [[concepts/LBBAP-Capture-Criteria]] — the criteria being quantified; the paper addresses measurement reliability rather than criterion validity
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the procedure whose acute assessment depends on these ECG measurements
+- [[concepts/Conduction-System-Pacing]] — the procedure whose acute assessment depends on these ECG measurements
 - [[concepts/Electrical-Resynchronization-Metrics]] — paced QRS duration as a resynchronisation metric, and the recurring problem of its measurement variability
 - **V6 R-wave peak time (V6RWPT)** — stimulus-to-V6-R-peak interval, measured here from the pacing spike
 - **V1–V6 interpeak interval** — difference between the R-wave peaks in V1 and V6

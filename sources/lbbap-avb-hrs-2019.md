@@ -24,7 +24,7 @@ raw_path: raw/LBBAP-HRS-2019.md
 - **Type:** **Retrospective, single-centre observational cohort** — 33 consecutive patients with AV block undergoing attempted LBBAP, with **3-month** follow-up. The authors state it is "the first to describe the feasibility and safety of LBBAP for patients with AVB"
 - **DOI:** 10.1016/j.hrthm.2019.04.043
 - **Disclosures:** "The authors declare no conflict of interest"
-- **Why it matters here:** the earliest source in this wiki dedicated to **LBBAP as a bradycardia strategy** rather than CRT, and the first to report LBBAP outcomes specifically in **AV block** — including a 90.9% success rate, a stable threshold to 3 months, the first LBBAP **perforation** report in this corpus, and an LBB-potential rate (**26.7%**) that adds to the contradiction documented on [[concepts/Left-Bundle-Branch-Area-Pacing]]
+- **Why it matters here:** the earliest source in this wiki dedicated to **LBBAP as a bradycardia strategy** rather than CRT, and the first to report LBBAP outcomes specifically in **AV block** — including a 90.9% success rate, a stable threshold to 3 months, the first LBBAP **perforation** report in this corpus, and an LBB-potential rate (**26.7%**) that adds to the contradiction documented on [[concepts/Conduction-System-Pacing]]
 
 ## Overview
 This is the Fuwai group's early case series of permanent LBBAP in **33 patients with atrioventricular block** — an indication-specific extension of a technique that had until then been reported mainly as case reports and small mixed series. LBBAP succeeded in **30 (90.9%)**, with the other 3 falling back to **LV septal pacing**, and produced a **low, stable threshold** (0.76 ± 0.26 V at 0.4 ms at implant, **0.64 ± 0.20 V at 3 months**) with a **narrow paced QRS** (112.8 ± 10.9 ms at implant, 116.8 ± 10.4 ms at 3 months). In the **16 patients with baseline LBBB or RBBB**, bundle branch block was corrected in **11 (68.7%)**. The paper's value is that it reports the unglamorous parts plainly: **an LBB potential was recorded in only 26.7%** of successful implants, **anodal capture occurred in 96.7%**, lead positioning took **31.4 ± 14.1 minutes**, and there was **one ventricular septal perforation** requiring revision. Its core limitation is stated by the authors: retrospective, single-centre, small, and only three months of follow-up.
@@ -155,7 +155,7 @@ Atrioventricular block; Left bundle branch area pacing; Left ventricular septal 
 ### Additional limitations evident in the study
 - **The cohort is small enough that several key results rest on single-digit denominators.** Bundle branch correction is **11/16**; the perforation is **1 patient**; the echocardiographic substudy covers only **13 LBBAP + 3 LVSP** patients. The mechanical-dispersion improvement (**56.8 ± 21.5 → 49.8 ± 12.3 ms**) is a within-group change with **no control and no statistical test reported**, and the claim that dispersion **worsened** with LVSP rests on **3 patients**
 - **"Successful LBBAP" is defined by the ECG surrogate the later literature rejects as insufficient.** The definition here is a **paced RBBB pattern with QRSd <130 ms** — while this wiki's direct-evidence study shows a **paced RBBB pattern is present in 23.4–44.4% of LVSP cases** and is "necessary but not sufficient" ([[sources/lbbp-vs-lvsp-criteria-jaccep-2021]]). **The 90.9% "success" rate therefore describes an ECG pattern, not proven conduction-system capture**, and some of these 30 patients may have had LV septal capture instead
-- **The LBB potential was recorded in only 26.7%**, and where absent the lead was still accepted on the RBBB-pattern/QRSd definition — so capture confirmation was partly inferential in nearly three-quarters of the cohort. (For context, this figure joins a now-documented spread from 14% to 98.3%; see [[concepts/Left-Bundle-Branch-Area-Pacing]])
+- **The LBB potential was recorded in only 26.7%**, and where absent the lead was still accepted on the RBBB-pattern/QRSd definition — so capture confirmation was partly inferential in nearly three-quarters of the cohort. (For context, this figure joins a now-documented spread from 14% to 98.3%; see [[concepts/Conduction-System-Pacing]])
 - **The LV septal pacing fallback is a design decision, not a measured outcome.** Failure was declared after **5 attempts or 20 minutes of fluoroscopy**, so the 3 patients labelled LVSP may include cases that another operator — or a longer attempt — would have converted. This is directly relevant to the live controversy over whether to keep repositioning (see Contradictions on the concept page)
 - **Anodal capture in 96.7% is striking and unexplained.** Almost every patient had anodal capture at 1 V, and the paper does not analyse whether this contributed to the narrow QRS — despite the wiki recording elsewhere that anodal capture shortens QRS **without** haemodynamic benefit. The paced QRSd reported here may therefore be partly an anodal artefact
 - **No adjustment for the structural and valvular disease in 39.4%**, including 7 patients with prosthetic valves — and 2 of the 3 failures had mitral valve replacement, which is reported as an observation but not analysed as a predictor
@@ -163,9 +163,9 @@ Atrioventricular block; Left bundle branch area pacing; Left ventricular septal 
 - **Rating rationale:** rated **medium**. It is an early, genuinely informative indication-specific series — the first for AV block — with honest reporting of thresholds, attempts, anodal capture, and a perforation, from a group that went on to become a major contributor to the field. But it is **retrospective, single-centre, n=33, with a 3-month horizon**, defines success by an ECG surrogate now known to be non-specific, and rests several claims on fewer than 10 patients. Consistent with how this wiki rates the other 30–45-patient observational LBBAP studies
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique under study
+- [[concepts/Conduction-System-Pacing]] — the technique under study
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
-- [[concepts/His-Bundle-Pacing]] — the alternative the introduction measures LBBAP against, and the source of the "three limitations" motivating LBBAP
+- [[concepts/Conduction-System-Pacing]] — the alternative the introduction measures LBBAP against, and the source of the "three limitations" motivating LBBAP
 - **Atrioventricular block as an indication** — the population here, distinct from the CRT populations in most other LBBAP sources
 - **S-PLVAT / Stim-LVAT** — stimulus to peak LV activation, measured here at 2 V and 5 V at 0.4 ms; mean **82.6 ± 15.3 ms**
 - **Anodal capture** — present in **96.7%** at 1 V/0.4 ms; can shorten QRS without haemodynamic benefit
@@ -174,7 +174,7 @@ Atrioventricular block; Left bundle branch area pacing; Left ventricular septal 
 - **Longitudinal dissociation** — the theory invoked to explain why LBBAP can produce rather than correct an RBBB pattern
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Medtronic SelectSecure 3830** (69 cm) and **C315His sheath** — the lead and sheath used for every implant, the standard lumenless setup in this wiki
 - **Fuwai Hospital, Beijing** — the single investigating centre; one of the originators of LBBP
 - **Huang et al.** and **Chen et al.** — the two founding reports cited as the technique's origin

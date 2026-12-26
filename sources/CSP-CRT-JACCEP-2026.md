@@ -78,7 +78,7 @@ conduction system pacing, left bundle branch area pacing, LOT-CRT, CRT-D, defibr
 ## Key Concepts Mentioned
 - **LOT-CRT** — left bundle branch–optimized CRT; the configuration tested here; see [[concepts/LOT-CRT]]
 - **Conduction system pacing** — see [[concepts/Conduction-System-Pacing]]
-- **Left bundle branch area pacing** — see [[concepts/Left-Bundle-Branch-Area-Pacing]]
+- **Left bundle branch area pacing** — see [[concepts/Conduction-System-Pacing]]
 - **CRT-D** — the device indication all patients met; see [[entities/CRT-Devices]]
 - **Propensity-matched comparison** — the method used for the biventricular comparator
 - **Super-response** — ≥14.5-point LVEF increase, an arbitrary but widely used threshold

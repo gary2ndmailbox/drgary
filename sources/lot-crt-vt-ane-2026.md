@@ -62,7 +62,7 @@ Arrhythmias; Cardiac resynchronization therapy; Case report; Left bundle branch 
 
 ## Key Concepts Mentioned
 - [[concepts/Conduction-System-Pacing]] — the broader technique
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the pacing strategy
+- [[concepts/Conduction-System-Pacing]] — the pacing strategy
 - [[concepts/LOT-CRT]] — the hybrid configuration used
 - [[concepts/Pacing-Induced-Cardiomyopathy]] — the indication for upgrade
 - [[concepts/Sudden-Cardiac-Death]] — the adverse event

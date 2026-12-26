@@ -72,11 +72,11 @@ His bundle pacing; antitachycardia pacing; ventricular tachycardia; VT accelerat
 - **Industry and intellectual-property ties.** Medtronic donated the 3830 SelectSecure leads; two authors are inventors on a University of Utah patent related to the technology and have filed further intellectual property; one author consults for Abbott, Medtronic and Biosense Webster.
 
 ## Key Concepts Mentioned
-- [[concepts/His-Bundle-Pacing]] — the ATP delivery site
+- [[concepts/Conduction-System-Pacing]] — the ATP delivery site
 - [[concepts/Conduction-System-Pacing]] — the broader pacing strategy
 - [[concepts/ICD-Programming]] — ATP is the therapy being reprogrammed here
 - [[entities/ICD]] — the device platform
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the distal conduction-system site tested in the companion study
+- [[concepts/Conduction-System-Pacing]] — the distal conduction-system site tested in the companion study
 
 ## Key Entities Mentioned
 - University of Utah — coordinating institution

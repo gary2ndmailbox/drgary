@@ -116,7 +116,7 @@ Right bundle branch pacing; His bundle pacing; Conduction system pacing; Capture
 ## Key Concepts Mentioned
 - [[concepts/Conduction-System-Pacing]] — the modality this paper defines
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
-- [[concepts/His-Bundle-Pacing]] — the proximal right-sided target and the comparator
+- [[concepts/Conduction-System-Pacing]] — the proximal right-sided target and the comparator
 - **Potential-to-QRS interval** — <35 ms suggests RBBP, 35–55 ms HBP
 - **Stimulus–V6RWPT > potential–V6RWPT (Δ ≥10 ms)** — the diagnostic standard for RBBP
 - **Double QRS transition** — successive transitions across HB, RBB and myocardium during threshold testing

@@ -166,7 +166,7 @@ The textbook model of cardiac refractoriness held that the His-Purkinje system a
 
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Refractoriness]] — the concept this paper is the primary source for
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the clinical application that now depends on this dissociation (programmed-stimulation capture diagnosis)
+- [[concepts/Conduction-System-Pacing]] — the clinical application that now depends on this dissociation (programmed-stimulation capture diagnosis)
 - [[concepts/Conduction-System-Pacing]] — the umbrella category for that application
 - **Effective refractory period (ERP)** and **relative refractory period (RRP)** — the two measured quantities; note the HPS values here are **retrograde** measures, with "ERP of the HPS" defined as conduction block below the His recording site rather than tissue inexcitability
 - **Reference cycle length (CLR)** and **preceding cycle length (CLp)** — the design's key terms; CLR held constant across methods is what isolates the effect of CLp

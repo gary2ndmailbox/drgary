@@ -139,7 +139,7 @@ The original clinical checklist ([[sources/lbbap-beginners-guide-hrs-2019|HRS Gu
 ## Related Topics & Sources
 
 ### Related Topics
-- [[concepts/Left-Bundle-Branch-Area-Pacing|Left Bundle Branch Area Pacing]]
+- [[concepts/Conduction-System-Pacing|Left Bundle Branch Area Pacing]]
 - [[concepts/Conduction-System-Pacing|Conduction System Pacing]]
 - [[concepts/Cardiac-Refractoriness|Cardiac Refractoriness]]
 - [[concepts/ECG-Conduction-Disturbances|ECG Conduction Disturbances]]

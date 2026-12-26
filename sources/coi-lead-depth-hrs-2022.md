@@ -101,7 +101,7 @@ Lead perforation; Left bundle branch pacing; Current of injury; Capture threshol
 - **Rating rationale:** rated **medium**. It is a large prospective series (212 patients, 513 attempts) with a clinically useful, mechanistically grounded signal and a clear decision algorithm, and its rule-out performance for perforation is strong. It is not high because it is **single-centre, single-operator, unblinded and uncontrolled**, the predictive rules were **derived and tested in the same cohort**, the **PPVs are low**, the abstract and results **disagree on a key specificity**, and no external validation or real-time implementation exists
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper supplies its COI safety rules
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper supplies its COI safety rules
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **Current of injury (COI)** — ST elevation ≥25% of the intrinsic R wave on the unipolar EGM, reflecting tissue trauma at the electrode
 - **Tip COI vs ring COI** — tip reflects the helix's contact; ring reflects the more proximal electrode
@@ -112,7 +112,7 @@ Lead perforation; Left bundle branch pacing; Current of injury; Capture threshol
 - **Injury-current persistence** — the general principle from conventional active-fixation leads that COI predicts acute stability
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Zhongshan Hospital, Fudan University, Shanghai** — the investigating centre
 - **Shalaimaiti Shali; Xueying Chen; Junbo Ge; Yangang Su** — the investigators
 - **GE CardioLab 2000** — the EP recording system

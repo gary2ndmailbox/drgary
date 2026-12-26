@@ -91,12 +91,12 @@ Conduction system pacing; Biventricular pacing; Left bundle branch area pacing; 
 - **Funding and conflicts:** Medtronic provided an external research programme; the Spanish Society of Cardiology sponsored the trial. Multiple authors report consultancy fees from Medtronic, Abbott, Biotronik, Boston Scientific and MicroPort.
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the randomised intervention
+- [[concepts/Conduction-System-Pacing]] — the randomised intervention
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the indication
 - [[concepts/Cardiac-Resynchronization-Therapy]] — the comparator
 - [[concepts/LBBB-Criteria]] — the inclusion criterion
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the most common capture pattern in the LBBAP arm
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the failed-capture category
+- [[concepts/Conduction-System-Pacing]] — the most common capture pattern in the LBBAP arm
+- [[concepts/Conduction-System-Pacing]] — the failed-capture category
 
 ## Key Entities Mentioned
 - Hospital Universitari i Politècnic La Fe (Valencia) — coordinating centre

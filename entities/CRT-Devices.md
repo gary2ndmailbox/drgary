@@ -108,7 +108,7 @@ A CRT device is a pacemaker or defibrillator generator with an added left ventri
 - [[concepts/Pacing-Induced-Cardiomyopathy]]: dysfunction driving upgrade
 - [[concepts/Electrical-Resynchronization-Metrics]]: QRS area and activation timing for lead placement
 - [[concepts/LOT-CRT]]: hybrid CSP plus CS lead configuration
-- [[concepts/Left-Bundle-Branch-Area-Pacing]]: lead position used in CSP-CRT
+- [[concepts/Conduction-System-Pacing]]: lead position used in CSP-CRT
 - [[concepts/Periprocedural-CIED-Management]]: infection prophylaxis, anticoagulation, and extraction
 - [[entities/ICD]]: defibrillator component of CRT-D
 - [[entities/HFrEF]]: CRT within the HFrEF pathway

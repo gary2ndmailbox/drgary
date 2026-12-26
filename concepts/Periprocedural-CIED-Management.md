@@ -108,8 +108,8 @@ Periprocedural management of cardiac implantable electronic devices (CIEDs) prot
 - [[concepts/CIED-Infection-and-Lead-Extraction]]: infection prevention, WRAP-IT, diagnosis, and extraction
 - [[concepts/Permanent-Pacing-Indications]]: primary device selection and pacing indications
 - [[concepts/Conduction-System-Pacing]]: HBP and LBBAP threshold and dislodgement considerations
-- [[concepts/His-Bundle-Pacing]]: elevated perioperative threshold/microdislodgement risk
-- [[concepts/Left-Bundle-Branch-Area-Pacing]]: more stable perioperative threshold profile than HBP
+- [[concepts/Conduction-System-Pacing]]: elevated perioperative threshold/microdislodgement risk
+- [[concepts/Conduction-System-Pacing]]: more stable perioperative threshold profile than HBP
 - [[entities/S-ICD-and-EV-ICD]]: subcutaneous and extravascular ICD perioperative precautions
 - [[entities/Atrial-Fibrillation]]: SVT triggers for inappropriate ICD shocks perioperatively
 - [[entities/Heart-Failure]]: CRT perioperative management and ICD indications

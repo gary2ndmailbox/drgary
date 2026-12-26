@@ -85,7 +85,7 @@ Cardiac resynchronization therapy; Left bundle branch area pacing; Left bundle b
 - **Industry sponsorship:** Medtronic funded the study and employs several authors; multiple investigators report device-industry honoraria.
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the pacing modality
+- [[concepts/Conduction-System-Pacing]] — the pacing modality
 - [[concepts/LOT-CRT]] — LBBAP plus coronary venous pacing
 - [[concepts/Electrical-Resynchronization-Metrics]] — the main subject
 - [[concepts/Electrical-Resynchronization-Metrics]] — VV timing

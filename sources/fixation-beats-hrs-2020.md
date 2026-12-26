@@ -114,7 +114,7 @@ Conduction system pacing; Deep septal lead implantation; Fixation ventricular pr
 - **Rating rationale:** rated **high**. It is a large, carefully characterised cohort with a simple, mechanistically grounded marker, a prospective confirmation, and a clinically decisive application (when to stop rotating). It is not very high because the **evidence is predominantly retrospective and unblinded, single-centre, the specificity is defined per patient, the prospective improvement is confounded by chronology, and the safety benefit is inferred from a handful of historical perforations**
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique; this paper supplies an implantation-time marker
+- [[concepts/Conduction-System-Pacing]] — the technique; this paper supplies an implantation-time marker
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **Fixation beats** — mechanically induced ectopic beats during lead rotation; their morphology reflects helix position
 - **LBB area fixation beats** — Qr/qR/rsR′ in V1 and/or QRS ≤130 ms; the marker of having reached the target
@@ -126,7 +126,7 @@ Conduction system pacing; Deep septal lead implantation; Fixation ventricular pr
 - **Marriott's sign** — the notched descending R in V1 that suggests LV perforation
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Jagiellonian University Medical College, Kraków** — the single investigating centre
 - **Geisinger Heart Institute** — co-authoring centre
 - **Medtronic SelectSecure 3830 lead and SelectSite sheaths** — the only system used

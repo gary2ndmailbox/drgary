@@ -174,7 +174,7 @@ left bundle branch area pacing; lumenless leads; stylet-driven leads; pacemaker 
 - **Rating rationale:** rated **medium**. The technical content is detailed, accurate and genuinely useful — this is the best description in the wiki of how each lead–sheath system is actually prepared and screwed, and of the helix-retraction problem and its three solutions. But it is a **narrative, manufacturer-assisted product review with no methodology, no own data, no head-to-head evidence, unreconciled complication figures, uncritical repetition of the ECG criteria, and no clinical outcomes** — so it should inform technique, not evidence judgements
 
 ## Key Concepts Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — the technique this review equips
+- [[concepts/Conduction-System-Pacing]] — the technique this review equips
 - [[concepts/Conduction-System-Pacing]] — the umbrella category
 - **Lumenless lead (LLL)** — fixed-helix, cable-conductor lead (Medtronic 3830); isodiametric, no locking stylet, cannot retract its helix
 - **Stylet-driven lead (SDL)** — hollow lead stiffened by a stylet; extendable helix; supports the septum and permits pacing from the stylet during insertion
@@ -188,7 +188,7 @@ left bundle branch area pacing; lumenless leads; stylet-driven leads; pacemaker 
 - **Lead extraction** — the principal LLL limitation, because a lumenless lead accepts no locking stylet
 
 ## Key Entities Mentioned
-- [[concepts/Left-Bundle-Branch-Area-Pacing]] — primary concept page
+- [[concepts/Conduction-System-Pacing]] — primary concept page
 - **Medtronic** — SelectSecure 3830 lead; C315 His and C304 delivery sheaths
 - **Biotronik** — Solia S lead; Selectra 3D sheath; Amvia DR/SR/HF generators
 - **Abbott** — Tendril STS 2088TC lead; CPS Locator 3D and CPS Direct Universal 3D sheaths; helix locking tool
