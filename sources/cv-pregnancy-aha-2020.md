@@ -135,7 +135,7 @@ Cardiovascular disease, maternal mortality, obstetrics, pregnancy, cardio-obstet
 
 ## Key Entities Mentioned
 - [[entities/Peripartum-Cardiomyopathy]] — definition, IPAC study, bromocriptine, prognosis by EF
-- [[entities/Maternal-Health-Disparities]] — racial/ethnic maternal mortality ratios (Black 42.8, AIAN 32.5, White 13.0 per 100k)
+- [[concepts/Adverse-Pregnancy-Outcomes|Maternal Health Disparities]] — racial/ethnic maternal mortality ratios (Black 42.8, AIAN 32.5, White 13.0 per 100k)
 - [[entities/Hypertension]] — antihypertensive management during and after pregnancy
 
 ## Wiki Pages Updated

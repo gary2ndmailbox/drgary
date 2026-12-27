@@ -163,7 +163,7 @@ AHA Scientific Statements, cardiovascular diseases, diagnosis, hypertension, pre
 - [[concepts/Adverse-Pregnancy-Outcomes]] — preconception health as upstream modifiable risk
 
 ## Key Entities Mentioned
-- [[entities/Maternal-Health-Disparities]] — maternal mortality ratios; HDP racial burden; implicit bias
+- [[concepts/Adverse-Pregnancy-Outcomes|Maternal Health Disparities]] — maternal mortality ratios; HDP racial burden; implicit bias
 - [[entities/Hypertension]] — BP thresholds, treatment targets, pharmacotherapy in pregnancy
 
 ## Wiki Pages Updated

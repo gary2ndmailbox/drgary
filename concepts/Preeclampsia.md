@@ -1,141 +1,100 @@
 ---
 dg-publish: true
 title: "Preeclampsia"
-tags: [preeclampsia, hypertensive-disorders-of-pregnancy, maternal-health, placenta, angiogenesis]
-last_updated: 2026-04-28
+tags: [preeclampsia, hypertensive-disorders-of-pregnancy, maternal-health, placenta, angiogenesis, sflt-1]
+last_updated: 2026-12-27
+aliases: ["Pre-eclampsia", "Eclampsia", "HELLP Syndrome"]
+summary: "Placental and maternal phenotypes of preeclampsia (>=140/90 mmHg >=20 wks with proteinuria or organ dysfunction), sFlt-1/PlGF biomarkers, aspirin prevention, fullPIERS, MgSO4, and cerebrovascular complications."
 ---
 
 # Preeclampsia
 
-## Definition
-Preeclampsia is a hypertensive disorder of pregnancy defined by new-onset hypertension (≥140/90 mmHg) after 20 weeks' gestation accompanied by proteinuria and/or organ damage (hepatic, renal, haematological, neurological, or utero-placental). It is increasingly recognised as a **heterogeneous disease** with distinct clinical phenotypes (early vs late onset; placental vs maternal) likely reflecting different underlying pathological mechanisms. Preeclampsia is among the most severe immediate complications of pregnancy and one of the strongest independent risk factors for lifetime CVD in the affected individual.
+## Introduction
 
-## Key Concepts
+Preeclampsia is new-onset hypertension (`≥140/90 mmHg`) at or after 20 weeks' gestation accompanied by proteinuria or maternal/uteroplacental organ dysfunction, including eclampsia and HELLP syndrome. Driven by defective spiral artery remodeling and **sFlt-1/PlGF** angiogenic imbalance, it spans heterogeneous early-onset (placental) and late-onset (maternal) phenotypes. This spoke focuses on pathogenesis, risk stratification, prevention, acute seizure/organ management, and cerebrovascular complications; see [[concepts/Hypertensive-Disorders-of-Pregnancy]] for overarching BP targets and pharmacotherapy.
 
-### Pathophysiology
+## Summary of Guidelines and Expert Consensus
 
-**Spiral Artery Failure (Core Mechanism):**
-- Normal pregnancy: uterine spiral arteries undergo profound remodeling (dilation) by endovascular trophoblast and uterine natural killer cells, creating a high-flow, low-resistance utero-placental bed
-- Preeclampsia: failed spiral artery remodeling — smooth muscle is retained → turbulent high-velocity jets (1–2 m/s, 10–20× normal) enter intervillous space → villous architectural damage, echogenic cystic lesions, ischemia-reperfusion injury, oxidative stress [[sources/ht-pregnancy-aha-2022]] (rating: high)
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Diagnostic criteria & biomarkers | • BP `≥140/90` mmHg `≥20` wks + proteinuria (`uPCR ≥30 mg/mmol` or `>0.3 g/d`) or maternal/uteroplacental dysfunction<br>• `sFlt-1/PlGF <38` excludes preeclampsia for 7 days | • ESC 2025 Figure 12B flags `sFlt-1/PlGF ≥85` or `PlGF <12 pg/mL` as positive when inconclusive<br>• Routine US clinical adoption of sFlt-1/PlGF remains limited | • ESC 2025: diagnostic framework (no standalone COR/LOE)<br>• AHA 2022: Scientific statement |
+| Prevention (aspirin & calcium) | • Low-dose aspirin **`75–150 mg/day`** at bedtime from week 12 to **36/37** for `≥1` high-risk or `≥2` moderate-risk factors<br>• Calcium supplementation for low dietary intake (`<600 mg/day`) | • ESC stops at 36/37 wks; ACOG/NICE continue to delivery<br>• Dedicated ASPRE RCT (`PMID 28657417`) awaits full PDF ingestion in this vault | ESC 2025: I, A (aspirin) |
+| Acute severe features & eclampsia | • Admit inpatient for `BP ≥160/110` mmHg or severe features<br>• i.v. **magnesium sulfate** for eclampsia prevention; **i.v. nitroglycerine** for pulmonary edema | • Stop MgSO₄ and give `30 mL` i.v. `10%` calcium gluconate for toxicity<br>• Postpartum MgSO₄ duration lacks consensus | ESC 2025: I, C (admission, i.v. NTG) |
+| Delivery timing | • Deliver at **37 weeks** without severe features<br>• Expedite delivery for adverse markers (e.g., hemostatic disorders) | Late preterm PE (34–37 wks): delivery within 48 h lowers maternal morbidity but increases NICU admissions | ESC 2025: I, B (37 wks); I, C (expedite) |
 
-**Angiogenic Imbalance:**
-- Placental ischemia → ↑soluble fms-like tyrosine kinase 1 (sFlt-1) — antiangiogenic factor
-- sFlt-1 neutralizes proangiogenic placental growth factor (PlGF) and vascular endothelial growth factor (VEGF)
-- → systemic endothelial dysfunction → hypertension, glomerulopathy, proteinuria
-- sFlt-1/PlGF ratio: elevated particularly in early/severe preeclampsia; useful for risk stratification (incorporated into therapeutic trials but not yet standard of care in the US) [[sources/ht-pregnancy-aha-2022]] (rating: high)
+## Detailed Discussion
 
-**Glomerular Pathology:**
-- Podocyturia: urinary loss of glomerular podocytes documented *before* clinical preeclampsia diagnosis
-- Endotheliosis: characteristic glomerular capillary swelling; underlies decreased GFR (~30% lower than in normal pregnancy)
-- Glomerular filtration is further reduced by both decreased renal blood flow and the ultrafiltration coefficient
+### Pathophysiology & Angiogenic Imbalance
 
-**Haemodynamic and Metabolic Changes:**
-- Preeclampsia: overfilled, vasoconstricted circulation (not true hypovolemia) — suppressed plasma renin, high BP, decreased GFR, edema
-- ↑insulin resistance, ↑TG, ↑cholesterol, ↑LDL-C — all more pronounced than in normal pregnancy
-- Exaggerated hypercoagulability: ↑thrombin, fibrinogen; ↓protein S; ↓fibrinolysis
+Failed endovascular trophoblast remodeling leaves spiral artery smooth muscle intact, driving turbulent high-velocity jets (`1–2 m/s`, `10–20×` normal), villous ischemia-reperfusion injury, and oxidative stress ([[sources/ht-pregnancy-aha-2022|AHA 2022]], rating: high). Placental ischemia floods maternal plasma with **sFlt-1**, neutralizing **PlGF** and **VEGF** to cause systemic endothelial dysfunction, glomerular endotheliosis (`~30%` lower GFR), podocyturia, exaggerated hypercoagulability, and vasoconstricted overfilling (suppressed renin, edema).
 
-**Senescence:**
-- Senescence-associated secretory phenotype (SASP) may impair placental angiogenesis and contribute to sFlt-1 excess; metformin shown to have senomorphic (anti-senescence) effects in experimental models
+| Feature | Placental Preeclampsia (Early-Onset) | Maternal Preeclampsia (Late-Onset) |
+| --- | --- | --- |
+| Gestational onset | `<34` weeks | `≥34` weeks |
+| Dominant mechanism | Failed spiral artery remodeling & placental ischemia | Pregnancy unmasks preexisting endothelial/metabolic disease |
+| sFlt-1 elevation | Marked (`sFlt-1/PlGF` strongly elevated) | Less pronounced |
+| Fetal involvement | Prominent FGR/SGA (`25%` IUGR overall in ESC 2025) | Fewer fetal growth complications |
+| Maternal vascular substrate | Less prominent | Chronic HTN, obesity, diabetes prominent |
+| Subsequent CVD risk | Highest: **`aHR 4.9`** (`3.0–7.8`) ([[sources/ht-pregnancy-aha-2022\|AHA 2022]]) | Elevated (see [[concepts/Adverse-Pregnancy-Outcomes]]) |
 
-### Clinical Phenotypes — Heterogeneity
-| Feature | Placental Preeclampsia | Maternal Preeclampsia |
-|---|---|---|
-| Onset | Early (<34 weeks) | Late (≥34 weeks) |
-| sFlt-1 elevation | Marked | Less pronounced |
-| Fetal complications | Fetal growth restriction, SGA | Fewer |
-| Maternal vascular disease | Less prominent | Preexisting HT/DM/obesity prominent |
-| Mechanism | Placental ischemia dominant | Pregnancy unmasks preexisting endothelial dysfunction |
+*Note:* Both pathways coexist along a spectrum; strict binary bedside separation is artificial.
 
-- Both mechanisms coexist with varying contributions in individual patients; strict separation is artificial
-- Early-onset preeclampsia: CVD risk is highest — aHR 4.9 (3.0–7.8) for subsequent CVD events [[sources/ht-pregnancy-aha-2022]] (rating: high)
+### Risk Factors & Prevention
 
-### Risk Factors (Table 3 from Source)
+| Risk Tier (ESC 2025 / AHA 2022) | Factors (with Representative Estimates) | Prevention Strategy |
+| --- | --- | --- |
+| High-risk (`≥1` factor → aspirin) | • Prior preeclampsia (`RR 8.4`), CKD (`OR 10.4`), chronic HTN (`RR 5.1`)<br>• Preexisting diabetes (`RR 3.7`), APS (`RR 2.8`), SLE (`RR 2.5`)<br>• ART (`RR 1.8`; oocyte donation `OR 4.3`), multifetal pregnancy (`RR 2.9`) | • Low-dose aspirin `75–150 mg` nightly from wk 12–36/37 (ESC 2025 I, A)<br>• Early BP control `<140/90` mmHg ([[sources/Mild-Chronic-Hypertension-NEJM-2022\|CHAP]], rating: high: any PE `24.4%` vs `31.1%`, RR `0.79`) |
+| Moderate-risk (`≥2` factors → aspirin) | • Nulliparity (`RR 2.1`), age `≥40` (AHA `>35`), BMI `≥35` (AHA `>30`, `aOR 3.7`)<br>• First-degree family history (`RR 2.9`), interval `>10` yrs, multifetal pregnancy<br>• Black race (`aHR 1.6`; early-onset `HR 2.2`), low SES (`aOR 4.91`) | • Low-dose aspirin; exercise (`~30%` ↓ gHTN, `~40%` ↓ PE in meta-analysis)<br>• Dietary counseling; calcium if intake `<600 mg/day` |
+| Other / emerging factors | • White-coat HTN (`RR 2.4`), GDM (`aOR 1.6`), recovered AKI (`aOR 2.9`), migraine (`OR 2.1`)<br>• Protective: cohabitation `>12` mo; inverse smoking association | Pravastatin & metformin: promising biological/pilot data, not routine outside trials ([[sources/prepregnancy-aha-2023\|AHA 2023]], rating: high) |
 
-**High-risk (aspirin COR 1 if ≥1 factor):**
-- Prior preeclampsia: RR 8.4
-- Chronic stage 2 hypertension (≥140/90): RR 5.1
-- Pregestational diabetes: RR 3.7
-- Multifetal pregnancy: RR 2.9
-- Antiphospholipid syndrome: RR 2.8
-- SLE: RR 2.5
-- Chronic kidney disease: OR 10.4
+### Diagnosis, Organ Dysfunction & fullPIERS
 
-**Moderate-risk (aspirin if ≥2 factors):**
-- Age >35: RR 1.2; prepregnancy BMI >30: aOR 3.7
-- First-degree family history: RR 2.9
-- Black race: aHR 1.6 (early-onset HR 2.2)
-- Low socioeconomic status: aOR 4.91; nulliparity: RR 2.1; prior adverse pregnancy outcome
-
-**Other:** white coat HT RR 2.4; gestational DM aOR 1.6; recovered AKI aOR 2.9; ART RR 1.8; oocyte donation OR 4.3; migraine OR 2.1
-**Protective:** cohabitation >12 months; smoking (inverse, mechanism unclear)
-
-### Prevention
-- **Low-dose aspirin (81–150 mg/day from 12–16 weeks):** reduces preeclampsia and related adverse outcomes by 10–20% in high-risk women [[sources/ht-pregnancy-aha-2022]] (rating: high); optimal dose not formally established
-- **Exercise:** reduces gestational HT by ~30%, preeclampsia by ~40% (meta-analysis)
-- **Dietary interventions:** 44-RCT meta-analysis — reduce gestational weight gain and improve pregnancy outcomes
-- **Pravastatin:** experimental evidence promising (pilot trial); fetal safety concern; growing consensus that hydrophilic statins may be safe but unproven [[sources/prepregnancy-aha-2023]] (rating: high)
-- **Metformin:** reduces sFlt-1/soluble endoglin in endothelial tissue; senomorphic mechanism; clinical studies suggest reduction in gestational HT in GDM and possible preeclampsia prevention
-- **Prepregnancy CVH optimization:** preconception health as upstream prevention — see [[concepts/Adverse-Pregnancy-Outcomes]]
-
-### Diagnosis and BP Management
-- Two BP readings ≥140/90 mmHg ≥4 hours apart after 20 weeks + proteinuria and/or organ damage
-- Severe features include: uncontrollable BP ≥160/110 mmHg; severe headache; visual disturbances; pulmonary edema; thrombocytopenia <100k; elevated creatinine; markedly elevated liver enzymes
-- Neurological manifestations (headache, visual disturbances, seizures) share pathophysiology with posterior reversible encephalopathy syndrome (PRES) — women with preeclampsia may develop intracerebral hemorrhage at lower SBP (150–170 mmHg) than nonpregnant patients
-- **Magnesium sulfate** — mainstay of seizure prevention (eclampsia); ongoing role in postpartum preeclampsia
-- **Antihypertensive treatment** — see [[concepts/Hypertensive-Disorders-of-Pregnancy]] for pharmacotherapy; timing/target BP under active debate (ACOG ≥160/110 vs international ≥140/90 mmHg)
-- **fullPIERS model (Preeclampsia Integrated Estimate of Risk):** predicts adverse maternal outcomes in admitted preeclampsia patients; variables: gestational age, chest pain/dyspnea, O2 saturation, platelet count, creatinine, AST; **BP does not independently predict adverse maternal outcomes** in this multivariate model — BP is the only element for which an easy intervention is possible [[sources/cv-pregnancy-aha-2020]] (rating: high)
+- **Organ dysfunction criteria (ESC 2025 Table 14):** Creatinine `≥90 µmol/L` (`1 mg/dL`), ALT/AST `>40 IU/L`, platelets `<150,000/µL` (AHA severe `<100,000/µL`), hemolysis/DIC, neurological features (severe headache, scotomata, clonus, eclampsia), or uteroplacental dysfunction (IUGR, abnormal umbilical Doppler, stillbirth).
+- **fullPIERS model:** Predicts adverse maternal outcomes in admitted preeclampsia patients using gestational age, chest pain/dyspnea, SpO₂, platelets, creatinine, and AST; **BP alone does not independently predict outcomes** in multivariable modelling, yet remains the most actionable bedside intervention ([[sources/cv-pregnancy-aha-2020|AHA 2020]], rating: high).
+- **Magnesium sulfate toxicity:** ECG PR/QRS/QT prolongation at `2.5–5 mmol/L`, progressing to AV block, hypotension, and arrest at `6–10 mmol/L` — stop infusion and administer **`30 mL` i.v. `10%` calcium gluconate** ([[sources/CV-Disease-Pregnancy-EHJ-2025|ESC 2025]], rating: very high).
 
 ### Cerebrovascular Complications
-- Cerebrovascular risk is highest in third trimester and first 6 weeks postpartum (puerperium); combined stroke rate 30 per 100,000 pregnancies; ischemic stroke 12.2/100k; ICH 12.2/100k; CVT 9.1/100k [[sources/cv-pregnancy-aha-2020]] (rating: high)
-- **ICH:** risk factors in preeclampsia include preeclampsia/eclampsia itself, age >35, Black race, preexisting or gestational hypertension, coagulopathy, tobacco use; women with preeclampsia may develop ICH at lower SBP (150–170 mmHg) than nonpregnant patients
-- **CVT (cerebral venous thrombosis):** predominantly puerperium-associated (not pregnancy itself); anticoagulant choice guided by stage of pregnancy and breastfeeding status
-- **RCVS (reversible cerebral vasoconstriction syndrome):** thunderclap headache reaching peak intensity within ≤1 minute; associated with preeclampsia/eclampsia; treatment: calcium channel blockade (nifedipine) and magnesium sulfate
-- **PRES (posterior reversible encephalopathy syndrome):** secondary to dysfunctional cerebral autoregulation; presents with headache (less encephalopathy than in nonpregnant patients); treatment: BP management
-- RCVS and PRES can co-occur and manifest with convexity subarachnoid hemorrhage
-- Thrombolysis for AIS: relative contraindication in pregnancy but should be considered when stroke is disabling [[sources/cv-pregnancy-aha-2020]] (rating: high)
 
-### Biomarkers
-- sFlt-1/PlGF ratio: elevated early in placental preeclampsia; not yet routine clinical practice in US
-- Podocyturia: detectable before clinical diagnosis; research context
-- Angiogenesis markers (PlGF alone): incorporated into risk prediction algorithms in several European trials
+Risk peaks in trimester 3 and the first 6 weeks postpartum (combined stroke rate **`30/100,000`** pregnancies: ischemic `12.2`, ICH `12.2`, CVT `9.1`) ([[sources/cv-pregnancy-aha-2020|AHA 2020]]).
 
-### Postpartum Preeclampsia
-- De novo postpartum preeclampsia (delayed-onset): can occur without antepartum diagnosis
-- Prevalence of postpartum HT: up to 50% in women with prior preeclampsia at 6–12 weeks
-- sFlt-1/PlGF ratio rate of rise predicts persistent postpartum hypertension independently
-- Role of magnesium sulfate in postpartum seizure prevention: undefined
+| Complication | Typical Presentation & Risk | Core Management |
+| --- | --- | --- |
+| Intracerebral hemorrhage (ICH) | • Occurs at **lower SBP (`150–170 mmHg`)** in preeclampsia than non-pregnant patients<br>• Risk: eclampsia, age `>35`, Black race, coagulopathy, tobacco | • Emergency BP reduction `<160/110` mmHg<br>• Reversal/neurocritical care |
+| Cerebral venous thrombosis (CVT) | Predominantly **puerperium** (postpartum) | Anticoagulation tailored to gestation and lactation (LMWH/VKA; no DOACs) |
+| PRES | Headache, visual changes, seizures (dysfunctional autoregulation; less encephalopathy than non-pregnant) | Urgent BP control + MgSO₄ |
+| RCVS | Thunderclap headache peaking `≤1 min`; may co-occur with PRES and convexity SAH | Calcium channel blocker (nifedipine) + MgSO₄ |
+| Acute ischemic stroke (AIS) | Relative contraindication to thrombolysis in pregnancy | Consider thrombolysis when disabling ([[sources/cv-pregnancy-aha-2020\|AHA 2020]]) |
 
-### Long-Term Sequelae
-Preeclampsia survivors carry markedly elevated lifetime CVD risk independently of traditional risk factors:
-- Hypertension: OR 11.6; aHR 4.5; onset 10 years earlier
-- Heart failure: aHR 2.1; RR 4.2
-- Coronary heart disease: aHR 2.1; RR 2.5
-- Stroke: aHR 1.9
-- Vascular dementia: aHR 2.4
-- ESKD: RR 6.6
-- Early-onset preeclampsia (<34 wks): CVD aHR 4.9 [[sources/ht-pregnancy-aha-2022]] (rating: high)
+## Other Subtopics & Evidences
 
-## Contradictions / Open Questions
-- **Causality of HDP → CVD:** Whether preeclampsia causes accelerated CVD or reveals preexisting susceptibility remains unresolved. ~1/3 of the HDP-CVD association persists beyond traditional risk factors, suggesting a disease-specific pathogenic mechanism [[sources/ht-pregnancy-aha-2022]] (rating: high)
-- **Placental vs maternal preeclampsia boundary:** The distinction is clinically useful but mechanistically oversimplistic — both processes contribute in most cases; no validated bedside tool to classify individual cases
-- **sFlt-1/PlGF ratio in clinical practice:** Predictive but not yet standard of care in the US; optimal threshold and clinical integration undefined
-- **Aspirin dose:** 81–150 mg/day tested across trials; optimal dose not determined; some evidence that 150 mg more effective (ASPRE trial) but not yet reflected in US guidelines
-- **Pravastatin and metformin safety:** Growing biological rationale and pilot data, but fetal safety unproven; no recommendation yet outside of clinical trials
-- **Postpartum magnesium:** Duration and criteria for magnesium sulfate continuation postpartum undefined
-- **fullPIERS vs BP as outcome predictor:** fullPIERS found BP does not independently predict adverse maternal outcomes in multivariate analysis — yet BP control remains the primary actionable intervention; this apparent paradox reflects that BP may be a mediator rather than an independent predictor in a model that captures the multisystem disease state more holistically [[sources/cv-pregnancy-aha-2020]] (rating: high)
+- **Biomarker & senescence biology:** Podocyturia precedes clinical preeclampsia; **senescence-associated secretory phenotype (SASP)** may impair placental angiogenesis, and metformin lowers sFlt-1/soluble endoglin in experimental endothelial models ([[sources/ht-pregnancy-aha-2022|AHA 2022]]).
+- **Postpartum preeclampsia:** Can arise *de novo* without antepartum disease; up to 50% of survivors remain hypertensive at 6–12 weeks, and rising `sFlt-1/PlGF` predicts persistent postpartum HTN.
+- **Monitoring cadence (ESC 2025 Fig 12C):** Non-severe PE (`140–159/90–109`): BP `≥q48h`, labs (CBC/LFT/renal) twice weekly. Severe PE (`≥160/110`): BP `q15–30 min`, labs 3×/week.
+- **Pending trial PDF:** The landmark **ASPRE** trial (aspirin 150 mg nightly, `PMID 28657417`) is queued in `pubmed.db` (`awaiting_pdf`); exact ASPRE trial figures will be added once the PDF is staged and ingested.
 
-## Connections
-- Related to [[concepts/Hypertensive-Disorders-of-Pregnancy]] — preeclampsia is the most severe HDP subtype
-- Related to [[concepts/Adverse-Pregnancy-Outcomes]] — preeclampsia is associated with all other APOs (preterm birth, SGA, GDM)
-- Related to [[concepts/Adverse-Pregnancy-Outcomes]] — prepregnancy CVH directly influences preeclampsia risk
-- Related to [[entities/Maternal-Health-Disparities]] — Black race aHR 1.6 for preeclampsia; higher severity and mortality
-- Related to [[entities/Heart-Failure]] — peripartum cardiomyopathy aOR 3.3; long-term HF risk aHR 2.1
-- Related to [[entities/Hypertension]] — preeclampsia as strongest predictor of future hypertension (OR 11.6)
-- Related to [[concepts/LQTS-Pregnancy-Management]] — overlapping maternal CVH and arrhythmia risk context
-- Related to [[concepts/Cardio-Obstetrics]] — immediate cardio-obstetrics team involvement required for severe preeclampsia; fullPIERS for admission risk stratification
-- Related to [[entities/Peripartum-Cardiomyopathy]] — preeclampsia aOR 3.3 for PPCM; shared placental vascular dysfunction pathway
+## Knowledge Gaps
 
-## Sources
-- [[sources/cv-pregnancy-aha-2020]]
+- **Optimal aspirin dose & stop date:** `75–150 mg/day` tested across trials; ESC stops at 36/37 weeks vs US continuing to delivery.
+- **Causality of PE → CVD:** Roughly one-third of lifetime CVD risk persists after traditional risk-factor adjustment; direct endothelial injury vs shared susceptibility remains unresolved.
+- **Biomarker integration:** Optimal US clinical workflows and cutoffs for routine `sFlt-1/PlGF` and PlGF-only screening remain unsettled.
+- **Pravastatin, metformin & postpartum MgSO₄:** No phase 3 trial proves fetal safety or defines postpartum MgSO₄ duration.
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/Hypertensive-Disorders-of-Pregnancy]]: HDP hub: classification, CHAP/ESC BP targets, and pharmacotherapy
+- [[concepts/Adverse-Pregnancy-Outcomes]]: Lifelong CVD risk, GDM/PTB/SGA, and maternal health disparities
+- [[concepts/Cardio-Obstetrics]]: Master Pregnancy Heart Team hub
+- [[entities/Peripartum-Cardiomyopathy]]: Preeclampsia `aOR 3.3` for PPCM via sFlt-1
+- [[concepts/Intracerebral-Hemorrhage]]: Non-obstetric ICH management
+- [[entities/Ischemic-Stroke]]: General AIS management
+- [[entities/Hypertension]]: Long-term HTN risk (`OR 11.6`)
+- [[concepts/LQTS-Pregnancy-Management]]: Overlapping maternal CV risk
+
+### Sources
+- [[sources/CV-Disease-Pregnancy-EHJ-2025]]
+- [[sources/Mild-Chronic-Hypertension-NEJM-2022]]
 - [[sources/ht-pregnancy-aha-2022]]
+- [[sources/cv-pregnancy-aha-2020]]
 - [[sources/prepregnancy-aha-2023]]
+- [[sources/ht-esc-2024]]

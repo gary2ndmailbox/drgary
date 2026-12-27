@@ -77,7 +77,7 @@ Primordial prevention seeks to preserve ideal CVH across the life course to prev
 - [[concepts/GLP-1-Receptor-Agonists|GLP-1 Receptor Agonists]]
 - [[entities/Obstructive-Sleep-Apnea|Obstructive Sleep Apnea]]
 - [[entities/Obesity|Obesity]]
-- [[entities/Maternal-Health-Disparities|Maternal Health Disparities]]
+- [[concepts/Adverse-Pregnancy-Outcomes|Maternal Health Disparities]]
 
 ### Sources
 - [[sources/2026-ACC-AHA-Circ-2026]]

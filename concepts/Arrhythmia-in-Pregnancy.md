@@ -1,162 +1,97 @@
 ---
 dg-publish: true
 title: "Arrhythmia in Pregnancy"
-tags: [pregnancy, arrhythmia, antiarrhythmic-drugs, maternal-arrhythmia, cardio-obstetrics]
-last_updated: 2026-05-22
+tags: [pregnancy, arrhythmia, fetal-arrhythmia, antiarrhythmic-drugs, maternal-arrhythmia, cardio-obstetrics]
+last_updated: 2026-12-27
+aliases: ["Arrhythmias in Pregnancy", "Fetal Arrhythmia", "Fetal SVT"]
+summary: "Dual-patient management of maternal and fetal arrhythmias (SVT, AF/AFL, VT, bradycardia, cardiac arrest, zero-fluoroscopy ablation, devices, and transplacental fetal therapy) per ESC 2025 and HRS 2023."
 ---
 
 # Arrhythmia in Pregnancy
 
-## Definition
-Cardiac arrhythmias occurring during gestation and the immediate postpartum period encompass a wide spectrum from benign ectopy (the most common) to life-threatening ventricular arrhythmias. Management is governed by the dual-patient physiology: treatment decisions must simultaneously optimise maternal hemodynamics and minimise fetal harm. The 2023 HRS Expert Consensus Statement provides the first comprehensive dedicated international guidance for this field.
+## Introduction
 
-## Key Concepts
+Arrhythmias complicate **68–166 per 100,000** pregnancy hospitalizations, ranging from benign ectopy to life-threatening ventricular tachycardia (VT) and fetal tachyarrhythmias. Management balances maternal hemodynamic stability against fetal drug and radiation exposure through electrophysiologist, MFM, pediatric cardiology, and anesthesia coordination. This page covers maternal and **fetal arrhythmias** (merged) alongside devices, ablation, and maternal cardiac arrest.
 
-### Epidemiology
-- Overall prevalence in pregnancy-related hospitalisations: 68–166 per 100,000 admissions [[sources/arrhythmia-pregnancy-hrs-2023]] (rating: very high)
-- Most common arrhythmias: premature atrial/ventricular ectopy (50–60% of those with palpitations; usually benign) [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Sustained arrhythmias (68/100,000): AF 27/100,000, SVT 22/100,000, VT 16/100,000, VF 2/100,000 [[sources/arrhythmia-pregnancy-hrs-2023]]
-- In-hospital mortality with arrhythmia: 5.9% vs 0% without; perinatal complications 36.5% vs 21.8% [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Arrhythmias more frequent in older mothers, Black women (116 vs 73/100,000), and those with structural heart disease or congenital heart disease [[sources/arrhythmia-pregnancy-hrs-2023]]
-- AF increasingly the most common newly diagnosed sustained arrhythmia, driven by rising maternal age, obesity, hypertension, and CHD survival [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Only 10% of palpitation episodes during pregnancy have an arrhythmia documented on 24-hour Holter; most are benign [[sources/arrhythmia-pregnancy-hrs-2023]]
+## Summary of Guidelines and Expert Consensus
 
-### Pathophysiology of Arrhythmogenesis
-- **Hemodynamic:** Blood volume ↑50% (up to 100% in twin pregnancies) → chamber dilation → stretch-activated ion channels → spatial dispersion of refractoriness and shortened refractoriness [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Hormonal:** Estradiol and progesterone increase adrenergic receptor number/responsiveness; chamber enlargement lengthens reentrant pathways [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Autonomic:** Progressive shift from vagal to sympathetic dominance → HR ↑10–20 bpm → predisposes to new or worsened arrhythmias [[sources/arrhythmia-pregnancy-hrs-2023]]
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Acute SVT & unstable arrhythmias | • Immediate synchronized DC cardioversion for unstable SVT, AF/AFL, or VT (and stable VT per ESC 2025)<br>• Vagal maneuvers → i.v. adenosine (`6–18 mg`) for stable narrow-QRS SVT | • Same shock energies as non-pregnant patients<br>• Monitor fetal heart rate post-cardioversion | • ESC 2025: I, C<br>• HRS 2023: COR 1 |
+| AF/AFL rate, rhythm & anticoagulation | • Acute rate: i.v. beta-1-selective blocker first-line; i.v. digoxin/verapamil second-line<br>• Long-term AF rhythm: flecainide + beta-blocker<br>• Therapeutic LMWH for persistent/permanent AF at elevated risk; **DOACs contraindicated** | • ESC 2025 notes CHA₂DS₂-VA `≥2` is unvalidated in pregnancy<br>• Ibutilide/flecainide IV for stable conversion without SHD (IIb, C) | ESC 2025: I, C (BB, LMWH); IIa, C (digoxin/verapamil, flecainide); IIb, C (ibutilide/sotalol); III, C (DOAC) |
+| VT, ablation & devices | • Beta-blockers or verapamil for idiopathic sustained VT; flecainide if refractory RVOT-VT<br>• Implant indicated ICD/PM/CRT with minimal/zero radiation<br>• Non-fluoroscopic mapping for ablation | • ESC 2025 adjusts catheter ablation for recurrent symptomatic SVT from IIa, C (2018) to **IIb, C**<br>• Avoid pelvic lead apron dogma (only ~3% scatter reduction) | ESC 2025: I, C (VT prev/devices); IIa, C (flecainide/non-fluoro mapping); IIb, C (ablation) |
+| Maternal cardiac arrest | • Manual left uterine displacement (`≥20 wks`), i.v. access above diaphragm, lateral pad under breast<br>• Standard drugs (do not withhold for teratogenicity)<br>• Resuscitative cesarean if no ROSC after **4 min** (ESC) / **5 min** (HRS) | • ESC 2025 emphasizes 4-min trigger at site of arrest; HRS 2023 cites 5-min goal<br>• Stop MgSO₄ and give calcium gluconate if preeclamptic | ESC 2025: I, C (LUD, IV, drugs); IIa, C (4-min CS) |
+| Congenital AV block | Avoid prophylactic temporary pacemaker during delivery if asymptomatic, normal anatomy/function, narrow QRS, rate `≥50 bpm` | New Class III, C recommendation in ESC 2025 | ESC 2025: III, C |
+| Fetal tachyarrhythmias | • Intermittent without hydrops: monitor<br>• Incessant SVT: transplacental **flecainide** first-line; AFL: sotalol or digoxin<br>• Avoid **verapamil** in fetus | • No RCT compares flecainide vs digoxin vs sotalol<br>• Deliver near-term hydrops rather than escalating drugs | HRS 2023: Expert consensus (predominantly LOE C) |
 
-### Overarching Principles of Management
-- **Multidisciplinary care (cardio-obstetrics team)** is essential: cardiac electrophysiologist, MFM subspecialist, anesthesiologist, neonatologist, pediatric cardiologist (for fetal arrhythmias) [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Hemodynamically significant arrhythmias should receive prompt, effective therapy (cardioversion, antiarrhythmic drug, or ablation) — care should not be compromised out of fear of fetal harm [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Shared decision-making** must account for risks/benefits to both mother and fetus [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Genetic testing and counselling recommended for patients with suspected or known IAS [[sources/arrhythmia-pregnancy-hrs-2023]]
+## Detailed Discussion
 
-### Procedural Considerations
+### Epidemiology, Substrates, and Procedures
 
-#### Cardioversion
-- Safe and effective at all stages of pregnancy; same energy levels as non-pregnant patients [[sources/arrhythmia-pregnancy-hrs-2023]]
-- No modification of technique required; transthoracic impedance unchanged by pregnancy [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Avoid electrode placement on breast tissue; sterno-apical for VT, antero-posterior for atrial arrhythmias [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Fetal heart rate monitoring advised once fetal viability reached [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Should never be withheld due to pregnancy when hemodynamic compromise is present [[sources/arrhythmia-pregnancy-hrs-2023]]
+In pregnancy hospitalizations, sustained arrhythmias occur at `68/100,000` (AF `27`, SVT `22`, VT `16`, VF `2`); in-hospital mortality is **`5.9%` vs `0%`** without arrhythmia ([[sources/arrhythmia-pregnancy-hrs-2023|HRS 2023]], rating: very high). Volume expansion (`+50%`), estrogen/progesterone adrenergic sensitization, and sympathetic shift trigger ectopy (50%–60% of palpitations; only 10% have documented arrhythmia on 24-h Holter). Maternal VT/VF occurs in `18/100,000` hospitalizations — always rule out **PPCM** when VT arises in the last 6 weeks or first postpartum month ([[sources/CV-Disease-Pregnancy-EHJ-2025|ESC 2025]], rating: very high).
 
-#### Catheter Ablation
-- Feasible during pregnancy; ideally deferred to after first trimester [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Modern 3D mapping systems allow zero-fluoroscopy procedures [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Typical SVT ablation: fetal radiation well below 50 mGy negligible-risk threshold for lifetime malignancy [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Lead apron over pelvis: only 3% reduction in fetal radiation — most dose is scatter from maternal thorax, not direct beam; no meaningful protection [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Complex ablation (e.g., refractory VT): requires cardio-obstetrics team prepared for urgent delivery
+| Procedural Aspect | Key Safety & Operational Protocol |
+| --- | --- |
+| Cardioversion | • Safe all trimesters; unchanged transthoracic impedance<br>• Sterno-apical/AP pads avoiding breast tissue; monitor FHR if viable |
+| Catheter ablation | • Prefer after trimester 1 using 3D zero-fluoroscopy mapping<br>• Typical SVT fetal dose far below `50 mGy` threshold; pelvic lead apron gives only `3%` reduction |
+| Pacemaker / ICD | • Safe after 8 wks if indicated; interrogate pre-delivery<br>• During delivery: reprogram VT zone off (single VF zone `250 bpm`, `30/40` beats) or magnet; bipolar cautery (avoid DOO/VOO) |
+| Aortocaval compression | Left lateral tilt `≥30°` or manual uterine displacement from 20 wks onward |
+| Anesthesia | • Regional preferred; rapid-sequence induction if GA (ETT `≤7.0 mm`)<br>• Watch QT-prolonging perioperative agents (ondansetron, ketamine, sevoflurane, succinylcholine) |
 
-#### Device Implantation
-- ICD implantation: follows standard non-pregnant indications; safe with negligible fetal radiation; ideally post-first trimester but maternal safety takes priority [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Pacemakers: implantable during pregnancy with zero/minimal fluoroscopy when indicated [[sources/arrhythmia-pregnancy-hrs-2023]]
+### Maternal Arrhythmia & Antiarrhythmic Matrix
 
-#### Aortocaval Compression
-- IVC compression by gravid uterus begins at 20 weeks; severe at term; causes supine hypotensive syndrome [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Left lateral tilt ≥30° or manual uterine displacement restores hemodynamics [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Prolonged supine positioning is contraindicated from second trimester onwards [[sources/arrhythmia-pregnancy-hrs-2023]]
+| Arrhythmia / Class | First-Line Therapy | Alternatives / Contraindications |
+| --- | --- | --- |
+| AVNRT / AVRT (no WPW) | • Acute: vagal → adenosine `6–18 mg` i.v.<br>• Prevention: metoprolol, propranolol, or verapamil | • Avoid **atenolol** (IUGR/SGA)<br>• Catheter ablation (IIb, C) if drug-refractory |
+| WPW (pre-excitation) | Flecainide or propafenone (ESC 2025 I, C) | Avoid AV nodal blockers if AF risk |
+| AF / AFL | • Acute rate: i.v. metoprolol (`2.5–15 mg`)<br>• Long-term rhythm: flecainide + beta-blocker | • Conversion: i.v. flecainide (`2 mg/kg`) or ibutilide (`0.01 mg/kg <60 kg`, `1 mg ≥60 kg`)<br>• LMWH for elevated risk; **no DOACs** |
+| Idiopathic VT (RVOT / fascicular) | • Beta-blockers (RVOT) or verapamil (fascicular)<br>• Acute: cardioversion, adenosine (RVOT), verapamil (fascicular) | • Refractory RVOT-VT: flecainide (IIa, C)<br>• **Amiodarone** only as last resort / VT storm |
+| Inherited arrhythmias & ACM | • LQTS/CPVT: nadolol or propranolol (see [[concepts/LQTS-Pregnancy-Management]])<br>• ACM: beta-blocker ± flecainide (`postpartum VA HR 13.74`) | • BrS: treat fever, avoid BrugadaDrugs, quinidine if events<br>• Secondary-prevention ICD ideally pre-conception ([[sources/cmp-pregnancy-jaccadv-2026\|JACC Adv 2026]], rating: medium) |
+| Bradycardia / AV block | Conservative if asymptomatic narrow QRS `≥50 bpm` | Standard pacing if symptomatic/high-grade; isoproterenol bridge |
 
-#### Anesthesia
-- Regional anesthesia preferred; general anesthesia for hemodynamic instability or cardiac procedures [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Many perioperative drugs prolong QT interval (ondansetron, ketamine, sevoflurane, succinylcholine, epinephrine) — critical awareness in LQTS patients [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Rapid sequence induction for general anaesthesia; smaller endotracheal tube (≤7.0 mm); difficult airway management [[sources/arrhythmia-pregnancy-hrs-2023]]
+### Fetal Arrhythmia (Merged from Fetal-Arrhythmia)
 
-### Antiarrhythmic Drug Principles in Pregnancy
-- Pharmacokinetic changes: increased volume of distribution, altered clearance — may require dose increases (especially in third trimester) [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Select drugs with the longest record of safe use; use lowest effective dose; reevaluate periodically [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **DOACs: contraindicated** in pregnancy and breastfeeding [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Atenolol: best avoided** (FDA former category D; fetal growth restriction risk higher than other beta-blockers) [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Nadolol: highest breast milk concentration** among beta-blockers; if breastfeeding, prefer propranolol or metoprolol (unless LQTS stability requires nadolol) [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Amiodarone:** reserve for refractory life-threatening cases; fetal thyroid dysfunction, growth restriction, neonatal adverse effects [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Verapamil IV:** causes significant maternal hypotension; last resort after adenosine and beta-blockers; avoid for fetal arrhythmias [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Resources: MotherToBaby (mothertobaby.org), Reprotox, Teris; LactMed for lactation safety [[sources/arrhythmia-pregnancy-hrs-2023]]
+Fetal arrhythmias (HR outside `110–160 bpm` or irregular) occur in `~1%` of fetuses (`49%` of fetal echo referrals) and are evaluated with **fetal echocardiography** and **fetal magnetocardiography (fMCG)** ([[sources/arrhythmia-pregnancy-hrs-2023|HRS 2023]]). Benign PACs need weekly Doppler for 1–2 weeks (`1%–3%` progress to SVT). Incessant tachycardia (`>50%` of time / `>12 h/day`) risks hydrops and mortality (`5%–30%` in incessant AFL with hydrops).
 
-### Specific Arrhythmia Management
+| Fetal Rhythm | Key Mechanism / Features | Drug Hierarchy / Management |
+| --- | --- | --- |
+| Fetal SVT | • Commonest sustained tachyarrhythmia (mostly AVRT)<br>• Intermittent (no hydrops): observe | • **1st:** Maternal **flecainide** (superior in hydrops; meta-analysis 10 studies, `n=537`)<br>• **2nd:** Digoxin (reduced transfer in hydrops); **3rd:** Sotalol<br>• **Last resort:** Amiodarone (`14/15` converted in series) or direct fetal injection<br>• **Avoid verapamil** (unexpected fetal death) |
+| Fetal AFL | • `~30%` of fetal tachyarrhythmias; often structural CHD<br>• Low postnatal recurrence post-cardioversion | • **1st:** **Sotalol or digoxin** (conflicting superiority data)<br>• **2nd:** Flecainide or combinations; deliver if near-term + hydrops |
+| Fetal VT | • Most commonly inherited (**LQTS**); also myocarditis, tumours, cardiomyopathy<br>• Benign accelerated idioventricular rhythm: observe | • **1st:** Maternal i.v. **magnesium (`<48 h`) + lidocaine**<br>• **2nd:** Propranolol/mexiletine; **avoid QT-prolonging drugs** if LQTS suspected<br>• Near-term sustained VT: deliver for direct treatment |
+| Congenital heart block (CHB) | • Transplacental maternal **anti-Ro/SSA & anti-La/SSB** (neonatal lupus)<br>• Hydrops/death risk in 3rd-degree CHB | • Serial fetal echo/Doppler<br>• Dexamethasone may slow 2nd→3rd degree (controversial for established 3rd degree); IVIG limited<br>• Postnatal pacing if symptomatic |
+| Fetal IAS / LQTS | • `50%` AD transmission; `LQT1/2/3` = `75%–85%` of fetal IAS<br>• Bradycardia, 2nd-degree block, TdP (`>27 wks`) | Maternal i.v. MgSO₄ first-line; post-mortem genetic test in unexplained stillbirth (`5%–10%` IAS) |
 
-#### SVT
-- Acute: vagal manoeuvres → adenosine IV → beta-blockers IV → verapamil IV (last resort) → DC cardioversion if unstable [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Prevention: digoxin, metoprolol, propranolol (robust safety records); atenolol avoided [[sources/arrhythmia-pregnancy-hrs-2023]]
-- WPW: flecainide or propafenone (block accessory pathway); avoid AV nodal blockers [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Ablation: ideally pre-pregnancy; during pregnancy use zero-fluoroscopy after first trimester [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Tachycardia-induced cardiomyopathy from focal AT: EF normalises with treatment; ablation if refractory [[sources/arrhythmia-pregnancy-hrs-2023]]
+## Other Subtopics & Evidences
 
-#### Atrial Fibrillation and Flutter
-- DC cardioversion first-line for hemodynamic compromise [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Rate control: beta-blockers, digoxin, calcium channel blockers [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Rhythm control: cardioversion ± antiarrhythmic; ibutilide (+ IV magnesium) safe; flecainide oral bolus an option [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Anticoagulation: CHA₂DS₂-VASc applies; **DOACs absolutely contraindicated**; use LMWH or warfarin (Table 7 anticoagulation protocol as per mechanical valve management) [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Catheter ablation: lower threshold for typical AFL; AF ablation generally deferred in pregnancy [[sources/arrhythmia-pregnancy-hrs-2023]]
+- **Drug safety databases:** Consult MotherToBaby, Reprotox, Teris, and LactMed; nadolol has higher breast milk transfer (`RID 4%–7%`) than propranolol/metoprolol (`<1%`) ([[sources/arrhythmia-pregnancy-hrs-2023|HRS 2023]]; [[sources/CV-Disease-Pregnancy-EHJ-2025|ESC 2025]]).
+- **ACM postpartum arrhythmia:** NORDIC ARVC Register (`n=199`) reported postpartum VA `HR 13.74` (95% CI `2.9–63`, `P=0.001`), while Johns Hopkins/Dutch registry reported `13%` VA and `5%` HF ([[sources/cmp-pregnancy-jaccadv-2026|JACC Adv 2026]]).
+- **Delivery of IAS:** 3-tier framework — **Low** (no events, `QTc ≤470 ms`): standard consult; **Medium** (remote events or `QTc ≥470 ms`): tertiary center, IV, defibrillator; **High** (event within 1 yr on therapy): cardiac theater, arterial line, telemetry, IV antiarrhythmics.
 
-#### Ventricular Tachycardia
-- Hemodynamically unstable: immediate DC cardioversion [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Idiopathic (RVOT, fascicular): beta-blockers or verapamil; ablation if refractory [[sources/arrhythmia-pregnancy-hrs-2023]]
-- New VT in pregnancy: always evaluate for SHD, channelopathy, ACM as underlying cause [[sources/arrhythmia-pregnancy-hrs-2023]]
+## Knowledge Gaps
 
-#### Bradycardia / Heart Block
-- Pacemaker implantation: standard indications; feasible with minimal/zero fluoroscopy [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Congenital complete heart block (anti-Ro/SSB antibodies): serial fetal monitoring; dexamethasone controversial [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Haemodynamically stable AV block with narrow QRS: conservative management at delivery [[sources/arrhythmia-pregnancy-hrs-2023]]
+- **Absence of RCTs:** Drug safety and fetal tachyarrhythmia hierarchies rely on observational series and meta-analyses (predominantly LOE C).
+- **AF anticoagulation:** Optimal dosing/thresholds in pregnancy are extrapolated from mechanical valves because CHA₂DS₂-VA is unvalidated in pregnancy.
+- **Dexamethasone & AFL:** Neither established 3rd-degree CHB reversal nor clear sotalol vs digoxin superiority in fetal AFL is proven.
+- **ACM hazard ratio instability:** `HR 13.74` (`2.9–63`) rests on a single cohort and wide confidence interval; undefined "single-dose" amiodarone thresholds persist.
+- **Perimortem CS window:** 4–5 min target is rarely achieved in real life; prioritize initiating as rapidly as feasible.
 
-### Cardiac Arrest in Pregnancy (ACLS)
-- Standard BLS/ACLS algorithms apply; coordinated multi-team response critical [[sources/arrhythmia-pregnancy-hrs-2023]]
-- From ~20 weeks: manual left uterine displacement during CPR (maintains supine position, facilitates airway/defibrillation) [[sources/arrhythmia-pregnancy-hrs-2023]]
-- No modification of chest compression hand position; standard defibrillation energy [[sources/arrhythmia-pregnancy-hrs-2023]]
-- IV access preferred above the diaphragm; interosseous humerus as alternative [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Do not delay maternal defibrillation for fetal monitoring [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Perimortem/resuscitative hysterotomy:** initiate within 5 minutes for viable fetus; perform at site of arrest (no operating room needed); uterine evacuation often improves maternal hemodynamics independently [[sources/arrhythmia-pregnancy-hrs-2023]]
+## Related Topics & Sources
 
-### Inherited Arrhythmia Syndromes (IAS) — Overview
-- **Risk:** Pregnancies with maternal IAS have 8× higher fetal stillbirth rate and 2× higher miscarriage rate than normal population [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Genetic counselling: essential preconception; trained genetic counsellors preferred [[sources/arrhythmia-pregnancy-hrs-2023]]
-- Delivery planning: three-tier risk-stratified framework (low/medium/high) based on recent events, QTc, arrhythmia type [[sources/arrhythmia-pregnancy-hrs-2023]]
-- See [[concepts/LQTS-Pregnancy-Management]] for LQTS-specific management
-- BrS: no clear increase in arrhythmic risk during pregnancy or postpartum in women; treat fever aggressively; avoid www.brugadadrugs.org contraindicated drugs [[sources/arrhythmia-pregnancy-hrs-2023]]
-- CPVT: maintain beta-blockers; add flecainide if recurrent; management follows non-pregnant recommendations [[sources/arrhythmia-pregnancy-hrs-2023]]
+### Related Topics
+- [[concepts/LQTS-Pregnancy-Management]]: Detailed LQTS beta-blocker, oxytocin, and postpartum protocols
+- [[concepts/Cardio-Obstetrics]]: Master Pregnancy Heart Team hub
+- [[concepts/Valvular-Heart-Disease-and-Anticoagulation-in-Pregnancy]]: AF/MHV anticoagulation and bridging
+- [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]]: Arrhythmic risk in DCM, HCM, and ACM
+- [[entities/Peripartum-Cardiomyopathy]]: Exclude PPCM in late-pregnancy/postpartum VT
+- [[entities/Long-QT-Syndrome]]: Core LQTS channelopathy page
+- [[entities/Brugada-Syndrome]]: Core Brugada page
+- [[entities/CPVT]]: Core CPVT page
+- [[entities/Flecainide]]: First-line for fetal SVT, WPW, and CPVT add-on
+- [[entities/Amiodarone]]: Fetal thyroid/growth toxicity; last resort only
+- [[concepts/Torsades-de-Pointes]]: Drug-induced and congenital TdP
 
-### Inherited Cardiomyopathies in Pregnancy — the Arrhythmic Side
-
-An inherited cardiomyopathy is an arrhythmic diagnosis as much as a structural one, and pregnancy moves the arrhythmic risk in a direction the structural assessment does not predict ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium):
-
-- **ACM:** the third trimester and puerperium are the highest-risk periods. Women who gave birth with previously diagnosed ACM had elevated postpartum ventricular arrhythmia risk — HR 13.74 (95% CI 2.9–63; P=0.001) in the NORDIC ARVC Register — though pregnancy was uneventful for the majority, and the number of prior pregnancies was not associated with arrhythmia risk. 13% of pregnancies in the Johns Hopkins/Dutch registry were complicated by ventricular arrhythmia and 5% by heart failure.
-- **Secondary-prevention ICD should be implanted before conception**, not during pregnancy — HRS 2023 gives this a Class 1 recommendation for ACM with prior ventricular arrhythmia or aborted SCD, and device placement in pregnancy adds procedural and fetal risk. Primary prevention follows the usual thresholds (LVEF ≤35% with NYHA II–III on optimal therapy).
-- **Antiarrhythmic hierarchy in ACM:** beta-blockers first-line; flecainide, sotalol or mexiletine where beta-blockers are contraindicated; **amiodarone only for life-threatening arrhythmia, as a single dose**; catheter ablation 2a if arrhythmia persists despite drugs.
-- **HCM:** pregnancy is well tolerated (maternal mortality 0.2%), but **cardiac myosin inhibitors are absolutely contraindicated for teratogenicity** — which pushes LVOTO management toward myectomy before conception rather than a drug during pregnancy.
-- **DCM:** arrhythmic risk tracks ejection fraction, and the medication conversion that pregnancy demands removes most of the therapy that was controlling it.
-- **Monitoring:** ECG, 24-hour ambulatory ECG and NT-proBNP every 3 months, moving to monthly with reduced LVEF, NYHA III–IV or any change in symptoms; telemetry intrapartum and through the immediate postpartum period, with intrapartum electrolyte optimisation.
-
-See [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] for the structural and reproductive-genetics side.
-
-## Contradictions / Open Questions
-- **RCT evidence is almost entirely absent** in this field; all drug safety and efficacy data are from registries, retrospective series, and case reports — LOE is predominantly C for most recommendations [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Optimal anticoagulation strategy for AF in pregnancy is unresolved:** current approach extrapolated from mechanical valve protocols; DOAC superiority in non-pregnant AF cannot be applied [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Lead apron utility:** Dogma of pelvic lead shielding is refuted by radiation physics data (only 3% dose reduction) — contrast with widespread clinical practice [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Perimortem C-section timing:** 5-minute goal is rarely achieved in practice; survival reported well beyond this window — suggests goal should be "as soon as possible" rather than a strict cutoff [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Beta-blocker choice in LQTS breastfeeding:** Nadolol is preferred for rhythm stability but concentrates in breast milk; no RCT comparing nadolol vs propranolol in this specific scenario [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **Fetal arrhythmia pharmacotherapy:** No prospective randomised trial comparing flecainide vs digoxin vs sotalol has been conducted; all data from retrospective non-randomised studies [[sources/arrhythmia-pregnancy-hrs-2023]]
-- **The ACM postpartum hazard ratio is the largest number in the pregnancy literature and the least stable.** HR 13.74 (95% CI 2.9–63) comes from 199 women in a single registry that simultaneously reports pregnancy as uneventful for most — the interval spans an order of magnitude, and no other cohort has reproduced a figure of that size. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
-- **"Amiodarone only as a single dose in life-threatening arrhythmia" has no defined dose, duration or threshold**, in a population where every alternative is also imperfect and the fetal thyroid is at risk throughout.
-
-## Connections
-- Related to [[concepts/Fetal-Arrhythmia]] — fetal arrhythmia management
-- Related to [[concepts/LQTS-Pregnancy-Management]] — LQTS-specific risk and management
-- Related to [[concepts/Cardio-Obstetrics]] — multidisciplinary team framework
-- Related to [[concepts/Antiarrhythmic-Drugs]] — drug safety profiles in pregnancy
-- Related to [[concepts/Torsades-de-Pointes]] — LQTS/drug-induced TdP in pregnancy
-- Related to [[concepts/Vasovagal-Syncope]] — most common syncope type in pregnancy
-- Related to [[concepts/Inappropriate-Sinus-Tachycardia]] — IST in pregnancy
-- Related to [[concepts/Arrhythmia-Induced-Cardiomyopathy]] — from sustained focal AT
-- Related to [[entities/Long-QT-Syndrome]] — highest-risk IAS
-- Related to [[entities/Brugada-Syndrome]] — pregnancy management
-- Related to [[entities/CPVT]] — pregnancy management
-- Related to [[entities/Atrial-Fibrillation]] — most common sustained arrhythmia in pregnancy
-- Related to [[entities/Amiodarone]] — last resort; significant fetal toxicity
-- Related to [[entities/Flecainide]] — preferred for fetal SVT
-- Related to [[concepts/Adverse-Pregnancy-Outcomes]] — arrhythmias increase perinatal complications
-- Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — genetic cardiomyopathy as an arrhythmic diagnosis
-- Related to [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — postpartum ventricular arrhythmia risk
-
-## Sources
+### Sources
+- [[sources/CV-Disease-Pregnancy-EHJ-2025]]
 - [[sources/arrhythmia-pregnancy-hrs-2023]]
 - [[sources/cv-pregnancy-aha-2020]]
 - [[sources/cv-pregnancy-esc-2018]]

@@ -169,7 +169,7 @@ The **Calculate-Personalize-Reclassify (CPR)** workflow starts with PREVENT 10-y
 - [[entities/Obstructive-Sleep-Apnea]]
 - [[entities/Frailty-in-Cardiovascular-Disease]]
 - [[entities/MASLD]]
-- [[entities/Maternal-Health-Disparities]]
+- [[concepts/Adverse-Pregnancy-Outcomes|Maternal Health Disparities]]
 - PREVENT-ASCVD, PREVENT-CVD, PREVENT-HF equations
 - Aspirin (75-100 mg daily), pitavastatin, statins, PCSK9 inhibitors, SGLT2 inhibitors, GLP-1 receptor agonists, varenicline, bupropion sustained release, nicotine replacement therapy, fezolinetant, elinzanetant
 - PREDIMED, DASH-Sodium, REPRIEVE, ASPREE, ASCEND, CAUGHT-CAD, EISNER, CorCal, NOTIFY-1, MESA, CARDIA, BioImage, PESA, WHI, SPRINT, HYVET, SHEP, Look AHEAD, STRIP, DISC, COSMOS, NA-ACCORD

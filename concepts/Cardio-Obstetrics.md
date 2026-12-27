@@ -1,142 +1,133 @@
 ---
 dg-publish: true
 title: "Cardio-Obstetrics"
-tags: [cardio-obstetrics, cardiovascular-disease-in-pregnancy, maternal-health, multidisciplinary-team, peripartum-cardiomyopathy]
-last_updated: 2026-12-13
+tags: [cardio-obstetrics, cardiovascular-disease-in-pregnancy, maternal-health, multidisciplinary-team, pregnancy-heart-team]
+last_updated: 2026-12-27
 aliases: ["Pregnancy Heart Team", "CVD in Pregnancy"]
-summary: "Multidisciplinary pregnancy heart team model managing preexisting and acquired CVD from preconception through 1 year postpartum, guided by mWHO risk stratification."
+summary: "Multidisciplinary Pregnancy Heart Team model managing preexisting and acquired CVD from preconception through 1 year postpartum, anchored by mWHO 2.0 risk stratification."
 ---
 
 # Cardio-Obstetrics
 
-**Detailed pages.**
+## Introduction
 
-| Detailed page | Covers |
-|---|---|
-| [[concepts/mWHO-Classification]] | Validated maternal cardiovascular risk classes I–IV and event rates |
-| [[concepts/Hypertensive-Disorders-of-Pregnancy]] | Chronic HTN, gestational HTN, preeclampsia, BP targets, and lifelong sequelae |
-| [[concepts/Preeclampsia]] | Placental vs maternal phenotypes, sFlt-1/PlGF, aspirin prevention, acute care |
-| [[concepts/Adverse-Pregnancy-Outcomes]] | Prepregnancy CVH (LE8), preterm birth, SGA, GDM, and fourth-trimester follow-up |
-| [[entities/Peripartum-Cardiomyopathy]] | Late-pregnancy/postpartum HFrEF, genetics (*TTN*), bromocriptine, subsequent pregnancy |
-| [[concepts/Arrhythmia-in-Pregnancy]] | Pregnancy-safe antiarrhythmics, cardioversion, and zero-fluoroscopy ablation |
-| [[concepts/LQTS-Pregnancy-Management]] | Beta-blocker continuation and postpartum LQT2 risk window |
-| [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] | Maternal risk in HCM, DCM, and ACM genotypes |
+Cardio-obstetrics integrates cardiology, obstetrics, maternal-fetal medicine, and anesthesia to manage cardiovascular disease (CVD) from preconception through 1 year postpartum. CVD complicates up to 4% of pregnancies globally (10% with hypertensive disorders) and causes 33% of pregnancy-related deaths, of which 68% are preventable. Care centers on individualized **mWHO 2.0** risk stratification, medication safety, planned delivery, and shared decision-making.
 
-## Definition
-Cardio-obstetrics (also called the "pregnancy heart team") is a multidisciplinary clinical model integrating cardiology with obstetric specialties to manage cardiovascular disease (CVD) during pregnancy, delivery, and up to 1 year postpartum. CVD is the leading cause of pregnancy-related mortality in the United States, rising from 7.2 to 17.2 deaths per 100,000 live births between 1987 and 2015. Preconception counseling, antepartum monitoring, peripartum management, and postpartum cardiovascular follow-up are all within the scope of the cardio-obstetrics team.
+**Risk Assessment & Structural Disease**
+- [[concepts/mWHO-Classification|mWHO 2.0 Classification]]: Updated maternal risk classes I–IV, CARPREG II modifiers, NT-proBNP, and genotype limits.
+- [[concepts/Valvular-Heart-Disease-and-Anticoagulation-in-Pregnancy|Valvular Heart Disease & Anticoagulation]]: Mechanical valve regimens, ROPAC III outcomes, native MS/AS, and DOAC contraindications.
+- [[concepts/Adverse-Pregnancy-Outcomes|Adverse Pregnancy Outcomes]]: Prepregnancy CVH, lifelong CVD risk, fourth-trimester care, and maternal health disparities.
 
-## Key Concepts
+**Hypertensive Disorders of Pregnancy**
+- [[concepts/Hypertensive-Disorders-of-Pregnancy|Hypertensive Disorders of Pregnancy]]: Classification, CHAP/ESC BP targets (`<140/90`), pharmacotherapy, and postpartum care.
+- [[concepts/Preeclampsia|Preeclampsia]]: Placental vs maternal phenotypes, sFlt-1/PlGF, aspirin prevention, fullPIERS, and cerebrovascular risk.
 
-### Team Composition and Scope of Care
-- The cardio-obstetrics team typically includes: obstetricians, cardiologists, anesthesiologists, maternal-fetal medicine (MFM) specialists, geneticists, neurologists, nurses, and pharmacists [[sources/cv-pregnancy-aha-2020]] (rating: high)
-- Scope spans the full reproductive care continuum: preconception → antepartum → peripartum → postpartum → up to 1 year postpartum
-- Team jointly develops a comprehensive management strategy including expected events, shared decision-making, medication safety review, and delivery planning
+**Arrhythmia & Cardiomyopathy in Pregnancy**
+- [[concepts/Arrhythmia-in-Pregnancy|Arrhythmia in Pregnancy]]: SVT/AF/VT management, zero-fluoroscopy ablation, ACLS, and fetal arrhythmia.
+- [[concepts/LQTS-Pregnancy-Management|LQTS Pregnancy Management]]: Beta-blocker continuation, LQT2 postpartum risk window, and neonatal evaluation.
+- [[entities/Peripartum-Cardiomyopathy|Peripartum Cardiomyopathy]]: Postpartum HFrEF, genetics, EORP outcomes, bromocriptine, and subsequent pregnancy.
+- [[concepts/Pregnancy-in-Genetic-Cardiomyopathy|Pregnancy in Genetic Cardiomyopathy]]: Genotype-informed care across DCM, ACM, HCM, and PGT-M.
 
-### Preconception Counseling
-- Essential for all women with preexisting CVD or history of preeclampsia prior to subsequent pregnancy
-- Core elements: individual maternal CV risk estimation, medication review (ACEi/ARBs are teratogenic — must be replaced before pregnancy), folic acid assessment, nutritional status, contraception counseling [[sources/cv-pregnancy-aha-2020]] (rating: high)
-- Early identification of prohibitive-risk conditions allows informed shared decision-making
+## Summary of Guidelines and Expert Consensus
 
-### Maternal Risk Stratification — Modified WHO Classification
-- The **modified WHO classification** is the only prospectively validated method for estimating individual maternal cardiovascular risk in women with CVD contemplating pregnancy [[sources/cv-pregnancy-aha-2020]] (rating: high); [[sources/cv-pregnancy-esc-2018]] (rating: very high)
-- Other risk models have been developed but none are prospectively validated
-- All validated models include: prior CVD event, history of arrhythmia, prior heart failure, poor functional class, resting cyanosis, anticoagulant use, mechanical valve
-- NT-proBNP >128 pg/mL at 20 weeks gestation is an independent predictor of later cardiac events [[sources/cv-pregnancy-esc-2018]]
-- **Prohibitive/highest-risk conditions (mWHO Class IV — pregnancy contraindicated, 40–100% event rate):**
-  - Pulmonary arterial hypertension (PAH) of any cause
-  - Severe systemic ventricular dysfunction (LVEF <30% or NYHA III–IV)
-  - **Prior PPCM with any residual LV impairment** (even mild dysfunction)
-  - Severe mitral stenosis (valve area <1.0 cm²) or severe symptomatic aortic stenosis
-  - Systemic right ventricle with moderate/severe dysfunction (Mustard/Senning TGA or congenitally corrected TGA)
-  - Severe aortic dilatation (>45 mm Marfan/Loeys-Dietz; >50 mm BAV)
-  - Vascular Ehlers-Danlos syndrome; severe re-coarctation
-  - Fontan circulation with any complication (SaO₂ <85%, depressed ventricular function, moderate-severe AV regurgitation, refractory arrhythmia, protein-losing enteropathy)
-- See [[concepts/mWHO-Classification]] for full class definitions and event rates
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Risk stratification | • Assess all women of childbearing age with CVD using mWHO 2.0<br>• Measure baseline BNP/NT-proBNP in HF, PPCM, cardiomyopathy, ACHD, or PAH | • 2025 ESC expands mWHO to 2.0 with CARPREG II modifiers<br>• 2020 AHA emphasizes legacy mWHO as primary validated framework | • ESC 2025: I, C (mWHO 2.0); IIa, B (NT-proBNP)<br>• AHA 2020: Scientific statement (no formal COR/LOE) |
+| Pregnancy Heart Team | • Mandatory evaluation from preconception through postpartum for mWHO 2.0 II–III and above<br>• Shared decision-making for mWHO 2.0 IV including termination counseling with psychological support | • 2025 ESC replaces blanket Class III pregnancy contraindication in mWHO IV with Class I counseling to respect patient autonomy<br>• 2018 ESC discouraged pregnancy outright | ESC 2025: I, C |
+| Delivery timing and mode | • Vaginal delivery preferred for most women with CVD<br>• Avoid routine induction before 39 weeks in stable CVD<br>• Cesarean reserved for obstetric indications, labor on VKAs, severe HF, high-risk aortopathy, or severe HCM LVOTO | • ACOG recommends elective induction at 39–40 weeks<br>• ESC 2025 adds Class IIb, C endocarditis prophylaxis in high-risk deliveries (revised from III, C in 2018) | • ESC 2025: I, B (vaginal); III, C (routine <39 wks)<br>• ESC 2025: IIb, C (IE prophylaxis) |
+| Contraception | • Individualized contraception advice for mWHO 2.0 II and above<br>• Prefer progestin-only, implants, or levonorgestrel IUDs when thromboembolic risk exists | • Combined hormonal contraception avoided in MHV, Fontan, cyanosis, PPCM, uncontrolled HTN, or ACS risk<br>• Caution for vasovagal response during IUD insertion in PAH/Fontan | ESC 2025: I, C (counseling); IIa, B (LARC/progestin) |
+| Drug safety & lactation | • Stop ACEi, ARB, ARNI, MRA, SGLT2i, ivabradine, DOACs, and myosin inhibitors before pregnancy<br>• Use relative infant dose (`<5%–10%`) to guide lactation safety | • ESC 2025 permits statin continuation in established ASCVD (IIb, C) after 2021 FDA label update<br>• AHA 2020 reflects earlier conservative statin language | • ESC 2025: III, C (RAAS/SGLT2i/DOAC/myosin inhibitors)<br>• ESC 2025: IIb, C (statins in ASCVD) |
+| Long-term APO & Women's Heart Clinics | • Document APOs during CVD risk evaluation and transition to primary care/Women's Heart Clinics<br>• Assess CV risk at 3 months, 6–12 months, and long term | • ESC 2025 adds a dedicated Section 13 on APOs<br>• AHA 2020/2021/2023 highlight fourth-trimester care gaps and equity | ESC 2025: I, B (APO risk assessment); IIa, C (3-mo/12-mo review) |
 
-### Antepartum Monitoring
-- Frequency of monitoring and team composition determined by modified WHO risk class [[sources/cv-pregnancy-aha-2020]] (rating: high)
-- Echo assessment of aortic dimensions in aortopathy: every 12 weeks (low risk) or monthly (high risk)
-- Hemodynamic and structural changes in pregnancy must be accounted for when interpreting imaging results (e.g., physiological increases in valve velocities)
+## Detailed Discussion
 
-### Delivery Planning
-- Vaginal delivery preferred for most women with heart disease; cesarean reserved for obstetric indications or specific cardiovascular circumstances (e.g., fully anticoagulated with VKA at labor) [[sources/cv-pregnancy-aha-2020]] (rating: high)
-- ACOG recommends elective induction 39–40 weeks for cardiac disease patients without spontaneous onset
-- WHO Class IV decisions made on a case-by-case basis by the high-risk team
+### Team Structure and Continuum of Care
 
-### Postpartum Care and Contraception
-- Peripartum admission is the ideal time for: future pregnancy discussion, contraception planning, late CVD risk counseling [[sources/cv-pregnancy-aha-2020]] (rating: high)
-- IUD (copper or hormonal) and progestin-only subdermal implants can be placed immediately postpartum
-- **Combined hormonal contraception (CHC) unreasonable (risk outweighs benefit) in:** DVT/PE history, hypertension with vascular disease, PPCM (including mild systolic dysfunction), complicated valvular disease, ischemic heart disease
-- Patients with APOs warrant fourth-trimester follow-up with aggressive risk factor modification; APOs are CVD risk-enhancing conditions per the 2018 multisociety cholesterol guideline
+The **Pregnancy Heart Team** integrates core specialists across five sequential phases (preconception, pregnancy, delivery, postpartum, and long-term Women's Heart Clinic follow-up) to reduce preventable maternal deaths ([[sources/CV-Disease-Pregnancy-EHJ-2025|ESC 2025]], rating: very high; [[sources/cv-pregnancy-aha-2020|AHA 2020]], rating: high). Because 68% of CVD-related maternal deaths are preventable, early referral before conception allows medication switching, indicated interventions, and genetic counseling while options remain open.
 
-### Specific Conditions Requiring Cardio-Obstetrics Team
-| Condition | Key Consideration |
-|---|---|
-| PPCM | Bromocriptine adjunctive; prognosis by EF; contraception before discharge |
-| HCM | 23% HF/arrhythmia risk; avoid diuretics aggressively (need preload); **myosin inhibitors contraindicated** — myectomy before conception if LVOTO indicated |
-| Mechanical valves | Warfarin ≤5 mg/d or LMWH (anti-Xa 0.8–1.2); DOACs avoided |
-| Aortopathy | WHO III–IV; echo every 12 weeks to monthly; β-blockers |
-| LQTS | β-blockade throughout pregnancy; high postpartum risk |
-| PAH | WHO Class IV; pregnancy often discouraged |
-| Ischemic heart disease | SCAD: conservative management; atherosclerotic STEMI: PCI |
+| Core & Extended Team Role | Primary Responsibility |
+| --- | --- |
+| Core: cardiologist, obstetrician, MFM, anesthesiologist, midwife/nurse | • mWHO 2.0 risk stratification and longitudinal surveillance<br>• Documented delivery plan accessible in the electronic record |
+| Electrophysiologist & pediatric cardiologist | Sustained maternal arrhythmias, ICD/PM programming, and fetal tachy/bradyarrhythmia care ([[sources/arrhythmia-pregnancy-hrs-2023\|HRS 2023]], rating: very high) |
+| Clinical geneticist & counsellor | Preconception variant interpretation, 50% transmission counseling, and PGT-M referral |
+| Cardiac surgeon, vascular specialist, hematologist | Acute aortic dissection, high-risk prosthetic valve thrombosis, and complex VTE/anticoagulation bridging |
+| Pharmacist & psychologist | Teratogenicity/RID lactation review and psychosocial support around high-risk or terminated pregnancies |
 
-### Arrhythmia-Specific Cardio-Obstetrics Framework (HRS 2023)
-The 2023 HRS Consensus defines the "cardio-obstetrics team" as including — for arrhythmia management — a cardiac electrophysiologist, MFM subspecialist, anesthesiologist, neonatologist, and pediatric cardiologist/electrophysiologist (for fetal arrhythmias) [[sources/arrhythmia-pregnancy-hrs-2023]] (rating: very high)
+### Preconception Counseling, Imaging, and Hemodynamics
 
-**Arrhythmia triage requiring immediate cardio-obstetrics involvement:**
-- Hemodynamically significant sustained tachyarrhythmia (SVT, AF/AFL, VT) requiring cardioversion or antiarrhythmic infusion
-- Maternal cardiac arrest (perimortem C-section within 5 minutes if viable fetus, at site of arrest)
-- Fetal incessant tachyarrhythmia (SVT >50% of time; AFL with hydrops)
-- Any inherited arrhythmia syndrome (IAS) in pregnancy — delivery planning, risk stratification
-- Complex catheter ablation during pregnancy (preparation for urgent delivery) [[sources/arrhythmia-pregnancy-hrs-2023]]
+From week 6 of gestation, cardiac output and stroke volume rise 30%–50%, heart rate rises 10–20 bpm, and peripheral vascular resistance falls 20%–50%, normalizing ~6 weeks postpartum ([[sources/CV-Disease-Pregnancy-EHJ-2025|ESC 2025]]). Women with preexisting CVD experience cardiac complications in up to 16% of pregnancies ([[sources/Pregnancy-Outcome-JACC-2018|CARPREG II]], rating: high), making preconception optimization decisive.
 
-**IAS-specific delivery planning (three-tier framework):**
-| Risk Level | Criteria | Management |
-|---|---|---|
-| Low | No prior events; QTc ≤470 ms | Standard cardiology consultation |
-| Medium | Remote events or QTc ≥470 ms | Tertiary centre; IV line; external defibrillator |
-| High | Arrhythmic syncope/CA/sustained VA within 1 year on therapy | Cardiac theatre; arterial line; IV antiarrhythmics; telemetry |
+| Preconception Action | Target Population | Rationale |
+| --- | --- | --- |
+| mWHO 2.0 + CARPREG II scoring | • All women with known CVD<br>• Adolescents transitioning from pediatric care (up to 45% unintended pregnancy) | • Guides Pregnancy Heart Team referral and delivery venue<br>• Identifies late pregnancy assessment (>20 wks) as a modifiable risk factor |
+| BNP/NT-proBNP & stress/CPET | Prior PPCM, DCM/HCM, ACHD, PAH | • Establishes baseline reserve before stopping teratogenic HF drugs<br>• Detects subclinical decompensation early |
+| Medication conversion | HFrEF, HTN, anticoagulated, or HCM patients | • Stops teratogens (ACEi/ARB/ARNI/MRA/SGLT2i, DOACs, myosin inhibitors) before conception<br>• Prevents abrupt decompensation during switching |
+| Single-embryo transfer IVF | Assisted reproduction in CVD | • Avoids twin gestation hemodynamic overload (ESC 2025 I, C)<br>• Reduces ovarian hyperstimulation VTE risk |
 
-### Genetic Cardiomyopathy — the Preconception Pathway
+### Condition-Specific Overview
 
-Carrying a cardiomyopathy variant changes the shape of cardio-obstetric care in three ways that a mWHO class alone does not capture ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium):
+| Condition | Core Cardio-Obstetric Focus | Dedicated Spoke |
+| --- | --- | --- |
+| Mechanical & bioprosthetic valves | • Bioprosthesis preferred (I, B); event-free live birth 79% vs 54% ([[sources/Pregnancy-Prosthetic-Valve-EHJ-2026\|ROPAC III]], rating: high)<br>• VKA/LMWH shared decision; stop VKA 2 wks pre-delivery | [[concepts/Valvular-Heart-Disease-and-Anticoagulation-in-Pregnancy]] |
+| Hypertensive disorders & preeclampsia | • Target BP `<140/90` mmHg ([[sources/Mild-Chronic-Hypertension-NEJM-2022\|CHAP]], rating: high)<br>• Aspirin 75–150 mg for high/moderate risk; stop methyldopa postpartum | [[concepts/Hypertensive-Disorders-of-Pregnancy]] · [[concepts/Preeclampsia]] |
+| PPCM & genetic cardiomyopathy | • Genetic testing recommended (IIa, C); 12-mo GDMT post-recovery<br>• Stop myosin inhibitors ≥6 mo pre-conception | [[entities/Peripartum-Cardiomyopathy]] · [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] |
+| Maternal/fetal arrhythmia & LQTS | • Zero-fluoroscopy ablation; propranolol/nadolol in LQTS & CPVT<br>• 4–5 min resuscitative cesarean if arrest refractory | [[concepts/Arrhythmia-in-Pregnancy]] · [[concepts/LQTS-Pregnancy-Management]] |
+| Aortopathy & HTAD | • Beta-blockers throughout pregnancy and postpartum (I, C)<br>• Echo q4–12 wks; 62% of dissections occur postpartum | [[concepts/Heritable-Thoracic-Aortic-Disease]] |
+| CAD & SCAD | • Manage ACS same as non-pregnant (I, C); accounts for 20% of CV maternal deaths<br>• Exclude PE, SCAD, and aortic syndrome in chest pain | [[entities/Acute-Coronary-Syndrome]] |
+| ACHD & PAH | • Mandatory MDT counseling in PAH, Fontan, and impaired systemic RV (I, C)<br>• Stop ERAs (teratogenic) | [[concepts/Adult-Congenital-Heart-Disease]] · [[concepts/Pulmonary-Hypertension]] |
+| Heart transplant & cardio-oncology | • Wait ≥1 yr post-transplant; monitor immunosuppressants q4w→q2w→weekly<br>• Joint cardio-oncology team for cancer therapy in pregnancy (I, C) | [[concepts/Cardio-Oncology]] |
 
-- **The decision moves earlier.** Reproductive options — PGT-M with IVF, prenatal diagnosis, or accepting the 50% transmission risk — are only available before conception. A referral at 20 weeks has already closed most of them.
-- **The medication conversion is a procedure, not a prescription.** ACE inhibitors, ARBs, MRAs, SGLT2 inhibitors, ivabradine and vericiguat must all be stopped and replaced with beta-blockers, hydralazine and nitrates — and the switch itself can cause reflex hypertension or decompensation. Symptomatic or severely affected patients may need admission to do it safely.
-- **Device decisions are made before pregnancy or not at all.** An ICD indicated for secondary prevention in ACM should be implanted preconception; the same decision made at 24 weeks carries additional procedural and fetal risk.
-- **The postpartum window is a separate risk period**, not the tail of the pregnancy. Most PPCM presents in the first postpartum month; ACM shows its highest ventricular arrhythmia risk there (HR 13.74 in the NORDIC ARVC Register); and it is the point at which GDMT is restarted around lactation goals.
+### Cardiovascular Drugs in Pregnancy and Lactation
 
-| Genetic phenotype | Preconception action | mWHO |
-|---|---|---|
-| ACM | Assess for secondary-prevention ICD; stop nothing, continue beta-blockade | II–III |
-| HCM | Myectomy if LVOTO indicated; stop myosin inhibitor | II–III |
-| DCM | Convert GDMT; document pre-pregnancy LVEF (the strongest single predictor) | III (LVEF 30–45%), IV (<30%) |
-| PPCM | Genetic counselling and testing for all; define recovery before another pregnancy | IV if any residual dysfunction |
-| GP/PN | Baseline ECG, Holter, echo; plan by phenotype, not genotype | Not assigned |
+The **relative infant dose (RID)** estimates infant milk exposure; values `<5%–10%` are generally compatible with breastfeeding ([[sources/CV-Disease-Pregnancy-EHJ-2025|ESC 2025]]).
 
-See [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] for the full account, including PGT-M eligibility and the surveillance schedule.
+| Drug Class | Safer in Pregnancy | Avoid / Contraindicated in Pregnancy | Lactation Highlights |
+| --- | --- | --- | --- |
+| Beta-blockers | • Labetalol (lowest SGA odds, OR 0.2)<br>• Metoprolol, propranolol, bisoprolol, nadolol | Atenolol (IUGR/SGA, OR 2.3, hypoglycemia) | • Propranolol, metoprolol, labetalol `<1%` RID<br>• Nadolol RID 4%–7% (monitor infant bradycardia) |
+| Antihypertensives | • Nifedipine, amlodipine, methyldopa<br>• Hydralazine (second-line acute) | • ACEi, ARB, ARNI, DRI, MRA<br>• Diltiazem (teratogenic) | • Enalapril, captopril, benazepril, spironolactone safe<br>• Stop methyldopa within 2 days (depression) |
+| Anticoagulants | • LMWH (preferred non-MHV)<br>• VKA in high-risk MHV (trimesters 2–3) | • DOACs (III, C)<br>• Subcutaneous UFH for MHV | • Warfarin and LMWH safe<br>• Rivaroxaban/dabigatran cautious; avoid apixaban (RID 14%–20%) |
+| Antiplatelets & lipids | • Aspirin `≤300 mg/day`; clopidogrel<br>• Bile acid sequestrants; statin IIb, C in ASCVD | • Ticagrelor (embryotoxicity)<br>• Ezetimibe, PCSK9i, bempedoic acid | • Low-dose aspirin safe<br>• Statins remain contraindicated in lactation |
+| Heart failure & HCM | • Hydralazine/nitrates; diuretics for congestion<br>• Levosimendan, dobutamine, milrinone (shock) | • SGLT2i, ivabradine, ARNI, MRA<br>• Mavacamten (stop ≥6 mo prior) | • Postpartum GDMT prioritizing enalapril/spironolactone<br>• Avoid SGLT2i and ARBs (except candesartan) |
+| PAH & immunosuppressants | • PDE5i, parenteral prostacyclins, CCBs<br>• Tacrolimus, cyclosporine, azathioprine, mTORi | • ERAs (bosentan, ambrisentan, macitentan)<br>• Mycophenolate (stop ≥6 wks prior) | • Limited ERA/PDE5i data (case reports)<br>• Calcineurin/mTOR inhibitors compatible |
 
-## Contradictions / Open Questions
-- Whether referral to dedicated cardio-obstetrics centres improves hard maternal/fetal outcomes over general obstetric care is not established — most evidence is observational [[sources/cv-pregnancy-aha-2020]] (rating: high)
-- Optimal timing and frequency of antepartum monitoring for lower-risk (WHO Class I–II) conditions is not defined by RCT data
-- Postpartum follow-up duration (beyond 6 weeks) is not standardized; fourth-trimester (12-week) protocols vary by institution
-- **The team model is recommended for a group whose risk no score can measure.** Genotype-positive/phenotype-negative women are assigned no mWHO class at all, yet are the fastest-growing referral group — guidance for them is extrapolated from variant-specific cohorts of 10–30 patients, and the recommendation to convene a Pregnancy Heart Team is made precisely because the risk tools cannot rank them. ([[sources/cmp-pregnancy-jaccadv-2026]], rating: medium)
-- **Aspirin for preeclampsia prevention is recommended across cardiomyopathy and explicitly unstudied in the group that now makes up most preconception referrals** — genotype-positive women without a phenotype. ([[sources/cmp-pregnancy-jaccadv-2026]])
+### Delivery, Contraception, and Arrhythmia Triage
 
-## Connections
-- Related to [[entities/Peripartum-Cardiomyopathy]] — PPCM is the cardiomyopathy most specifically managed by the cardio-obstetrics team
-- Related to [[concepts/Hypertensive-Disorders-of-Pregnancy]] — HDP team management; postpartum BP surveillance
-- Related to [[concepts/Preeclampsia]] — preeclampsia requires immediate cardio-obstetrics involvement
-- Related to [[concepts/Adverse-Pregnancy-Outcomes]] — APOs mandate fourth-trimester CVD risk follow-up
-- Related to [[concepts/LQTS-Pregnancy-Management]] — LQTS-specific arrhythmia risk in pregnancy and postpartum
-- Related to [[entities/Maternal-Health-Disparities]] — racial/ethnic mortality disparities in maternal CVD
-- Related to [[entities/Hypertension]] — antihypertensive management in pregnancy and postpartum
-- Related to [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] — the genetic cardiomyopathy pathway
-- Related to [[concepts/Arrhythmia-in-Pregnancy]] — comprehensive arrhythmia management framework (HRS 2023)
-- Related to [[concepts/Fetal-Arrhythmia]] — fetal arrhythmia team coordination
+Vaginal delivery with neuraxial analgesia (slow-titrated epidural) minimizes blood loss, infection, and VTE risk ([[sources/CV-Disease-Pregnancy-EHJ-2025|ESC 2025]]). For **urgent delivery on VKAs** (or `<2` weeks post-cessation), cesarean section protects the fetus from intracranial hemorrhage, using 4F-PCC (`25 U/kg`) plus vitamin K for maternal reversal; heparin-to-VKA transition is postponed **7–14 days postpartum**. Arrhythmia emergencies (sustained SVT/AF/VT, maternal cardiac arrest, incessant fetal tachyarrhythmia, or inherited arrhythmia syndromes) require immediate EP integration using the 3-tier delivery risk framework ([[sources/arrhythmia-pregnancy-hrs-2023|HRS 2023]]).
 
-## Sources
+## Other Subtopics & Evidences
+
+- **2025 ESC structural shift:** Moving mWHO 2.0 IV from blanket Class III ("pregnancy not recommended") to Class I ("comprehensive Pregnancy Heart Team counseling and shared decision-making") reflects growing recognition of reproductive autonomy alongside clear mortality disclosure ([[sources/CV-Disease-Pregnancy-EHJ-2025|ESC 2025]]).
+- **Genetic cardiomyopathy pathway:** Carrying a pathogenic variant shifts counseling earlier than conventional obstetric referral (because PGT-M/IVF requires preconception linkage), turns GDMT switching into a monitored transition, and highlights the first postpartum month as a distinct high-risk window ([[sources/cmp-pregnancy-jaccadv-2026|JACC Adv 2026]], rating: medium).
+- **Cardiovascular deaths in the US:** Mortality rose from 7.2 to 17.2 per 100,000 live births between 1987 and 2015, disproportionately affecting non-Hispanic Black and American Indian/Alaska Native women ([[sources/cv-pregnancy-aha-2020|AHA 2020]]).
+- **Neuroactive postpartum drugs:** Sertraline is safe in pregnancy and lactation; zuranolone (postpartum depression) lacks CVD safety data and lactation should be avoided ([[sources/CV-Disease-Pregnancy-EHJ-2025|ESC 2025]]).
+
+## Knowledge Gaps
+
+- **Outcome impact of dedicated teams:** Whether centralized Pregnancy Heart Teams causally reduce maternal/fetal mortality compared with general obstetric care remains largely observational, though specialty consolidation reduced pulmonary edema from 8% to 4% in [[sources/Pregnancy-Outcome-JACC-2018|CARPREG II]].
+- **Surveillance intervals for low-risk CVD:** Optimal visit and imaging cadence in mWHO 2.0 I–II patients lacks randomized evidence.
+- **Genotype-positive/phenotype-negative patients:** Fastest-growing referral group yet excluded from formal mWHO classes and unstudied for aspirin prophylaxis ([[sources/cmp-pregnancy-jaccadv-2026|JACC Adv 2026]]).
+- **Postpartum care duration:** Transition protocols beyond 6–12 weeks vary widely across health systems and insurance frameworks.
+
+## Related Topics & Sources
+
+### Related Topics
+- [[concepts/mWHO-Classification]]: mWHO 2.0 and CARPREG II risk stratification
+- [[concepts/Valvular-Heart-Disease-and-Anticoagulation-in-Pregnancy]]: Prosthetic valves, native VHD, and anticoagulation
+- [[concepts/Hypertensive-Disorders-of-Pregnancy]]: HDP classification, BP targets, and pharmacotherapy
+- [[concepts/Preeclampsia]]: Pathogenesis, sFlt-1/PlGF, fullPIERS, and cerebrovascular risk
+- [[concepts/Adverse-Pregnancy-Outcomes]]: Prepregnancy CVH, lifelong CVD risk, and health disparities
+- [[entities/Peripartum-Cardiomyopathy]]: Acute PPCM, genetics, bromocriptine, and subsequent pregnancy
+- [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]]: DCM, ACM, HCM, and PGT-M
+- [[concepts/Arrhythmia-in-Pregnancy]]: Maternal and fetal arrhythmias, devices, and ACLS
+- [[concepts/LQTS-Pregnancy-Management]]: LQTS beta-blocker therapy and postpartum window
+- [[entities/Hypertension]]: Antihypertensive therapy across life stages
+
+### Sources
+- [[sources/CV-Disease-Pregnancy-EHJ-2025]]
 - [[sources/cv-pregnancy-aha-2020]]
 - [[sources/cv-pregnancy-esc-2018]]
 - [[sources/arrhythmia-pregnancy-hrs-2023]]
 - [[sources/cmp-pregnancy-jaccadv-2026]]
+- [[sources/Pregnancy-Outcome-JACC-2018]]
+- [[sources/Pregnancy-Prosthetic-Valve-EHJ-2026]]
+- [[sources/Peripartum-CMP-EHJ-2020]]

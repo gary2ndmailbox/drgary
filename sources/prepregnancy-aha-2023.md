@@ -94,7 +94,7 @@ AHA Scientific Statements, cardiovascular diseases, pregnancy, pregnancy complic
 - [[concepts/ASCVD-Risk-Assessment]] — life-course framework for primordial prevention
 
 ## Key Entities Mentioned
-- [[entities/Maternal-Health-Disparities]] — non-Hispanic Black females bear disproportionate burden of poor CVH and APOs; structural racism as root cause
+- [[concepts/Adverse-Pregnancy-Outcomes|Maternal Health Disparities]] — non-Hispanic Black females bear disproportionate burden of poor CVH and APOs; structural racism as root cause
 
 ## Wiki Pages Updated
 - wiki/sources/prepregnancy-aha-2023.md (created)

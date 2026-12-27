@@ -144,7 +144,7 @@ Antiarrhythmic; Atrial fibrillation; Bradyarrhythmia; Fetal arrhythmia; Inherite
 - ACM: avoid exercise; risk of sustained VA; maintain appropriate medications; genetic counselling for offspring
 - HCM: beta-blockers for rate/arrhythmia control; maintain preload; ICD per standard indications
 
-### Section 11: Fetal Arrhythmias (See [[concepts/Fetal-Arrhythmia]])
+### Section 11: Fetal Arrhythmias (See [[concepts/Arrhythmia-in-Pregnancy|Fetal Arrhythmia]])
 
 #### Fetal Atrial Tachyarrhythmias
 - Normal fetal HR: 110–160 bpm
@@ -208,7 +208,7 @@ Antiarrhythmic; Atrial fibrillation; Bradyarrhythmia; Fetal arrhythmia; Inherite
 
 ## Key Concepts Mentioned
 - [[concepts/Arrhythmia-in-Pregnancy]] — primary concept page for this source
-- [[concepts/Fetal-Arrhythmia]] — comprehensive fetal arrhythmia management
+- [[concepts/Arrhythmia-in-Pregnancy|Fetal Arrhythmia]] — comprehensive fetal arrhythmia management
 - [[concepts/LQTS-Pregnancy-Management]] — LQTS-specific management during pregnancy
 - [[concepts/Antiarrhythmic-Drugs]] — drug safety in pregnancy and lactation
 - [[concepts/Cardio-Obstetrics]] — multidisciplinary team framework
