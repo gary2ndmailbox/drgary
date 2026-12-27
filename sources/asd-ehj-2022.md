@@ -153,7 +153,7 @@ Atrial septal defect, congenital heart disease, pulmonary arterial hypertension,
 
 ## Key Concepts Mentioned
 - [[concepts/Atrial-Septal-Defect]] — primary subject of review
-- [[concepts/ACHD-AP-Classification]] — ASD classification (Class I Simple anatomically)
+- [[concepts/Adult-Congenital-Heart-Disease]] — ASD classification (Class I Simple anatomically)
 - [[concepts/Pulmonary-Hypertension]] — PVR thresholds for ASD closure
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] — contrast with ASD-related remodelling
 - [[concepts/PAH-Risk-Stratification]] — PAH assessment in ASD

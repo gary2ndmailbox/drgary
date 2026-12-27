@@ -1,104 +1,74 @@
 ---
 dg-publish: true
 title: "Eisenmenger Syndrome"
-tags: [congenital-heart-disease, Eisenmenger-syndrome, pulmonary-arterial-hypertension, right-heart-failure]
-last_updated: 2026-04-21
+tags: [eisenmenger-syndrome, adult-congenital-heart-disease, congenital-heart-disease, pulmonary-arterial-hypertension, right-heart-failure]
+last_updated: 2026-12-27
+summary: "Eisenmenger syndrome (ACHD Stage D): mandatory invasive confirmation, AHA 2025 COR 1 ERA/PDE5i monotherapy and dual therapy vs ESC 2020 bosentan IIa/B, COR 3 harms (pregnancy, closure, endocardial leads), selective anticoagulation, and rhythm control."
 ---
 
 # Eisenmenger Syndrome
 
-## Definition
+## Introduction
 
-Eisenmenger syndrome is the consequence of large, unrepaired intra- or extracardiac left-to-right shunts causing severe pulmonary vascular disease (extremely elevated PVR), resulting in **bidirectional or right-to-left shunting**, cyanosis, and multiorgan dysfunction. It represents the most severe form of PAH associated with CHD. By definition, all patients with Eisenmenger syndrome are in **ACHD physiological Stage D**.
+Eisenmenger syndrome is the extreme end of **PAH associated with congenital heart disease (Group 1 PAH)**, wherein large unrepaired intra- or extracardiac left-to-right shunts (VSD, ASD, AVSD, PDA, truncus arteriosus) trigger irreversible pulmonary vascular disease, severe PVR elevation, and **bidirectional or right-to-left shunting** with chronic cyanosis. By definition, every patient is classified as **ACHD Class III, physiological Stage D**. Management prioritizes PAH-targeted therapy, arrhythmia stability, and strict avoidance of harmful interventions.
 
-## Key Concepts
+## Summary of Guidelines and Expert Consensus
 
-### Pathophysiology
-- Prolonged left-to-right shunting → pulmonary vascular remodelling → irreversible elevation of PVR → reversal of shunt direction
-- Any large unrepaired shunt (VSD, ASD, AVSD, PDA, aortopulmonary window, truncus arteriosus) can cause Eisenmenger syndrome; risk influenced by anatomy, concomitant syndromes (especially Down syndrome), genetics, and environment
-- Chronic cyanosis, abnormal cardiac loading, systemic and pulmonary perfusion abnormalities → multiorgan dysfunction, arrhythmias, diastolic and systolic cardiac dysfunction, SCD risk
-- Patients with Down syndrome: more comorbidities (OSA, thyroid dysfunction); standard risk tools (6MWT) less accurate in reflecting disease severity
-[[sources/ACHD-AHA-2025]] — very high
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Diagnosis & Subspecialty Care | • **Invasive RHC** mandatory to confirm PAH, shunt run, and exclude contributors (postcapillary PH, RVOTO, streaming)<br>• Joint **ACHD + PAH** subspecialty care | • Routine repeat RHC not needed unless worsening or evaluating MCS/transplant<br>• Counsel against pregnancy (**maternal mortality 30%–50%**, **mWHO IV**) | ACC/AHA: COR 1 (B-NR); ESC: I/C |
+| Initial & Dual PAH-Directed Therapy | • Targeted **ERA or PDE5i monotherapy** for symptomatic/reduced-exercise patients (LVEF >40%)<br>• Escalate to **dual ERA + PDE5i** if persistent symptoms | • **AHA 2025 upgrades** both monotherapy (**COR 1, B-R**) and dual ERA + PDE5i (**COR 1, B-NR**) across **all** ERAs and PDE5i<br>• **ESC 2020** gives **IIa/B** for initial **ERA monotherapy** (6MWD <450 m) then sequential combination ([[sources/ACHD-AHA-2025\|ACC/AHA 2025]], rating: very high; [[sources/ACHD-ESC-2021\|ESC 2020]], rating: very high) | ACC/AHA: COR 1 (B-R/B-NR); ESC: IIa/B |
+| Prostacyclin & Exercise | • Inhaled/subcutaneous **prostacyclin** for high-risk or rapidly progressive disease<br>• Supervised **exercise program + PAH therapy** improves capacity | • AHA 2025 rates prostacyclin **COR 2b (C-LD)** (WHO FC 3–4, 6MWD <165 m, TAPSE <16 mm, NT-proBNP >1400 pg/mL)<br>• Exercise + PAH therapy is new (**COR 2a, C-LD**) | ACC/AHA: COR 2a–2b (C-LD) |
+| Contraindications & Harms | • **Pregnancy:** advise against (**COR 3: Harm**)<br>• **Shunt closure:** strictly contraindicated (**COR 3: Harm**)<br>• **Endocardial leads:** avoid w/ intracardiac shunts (**COR 3: Harm**) | • **Routine oral anticoagulation:** **COR 3: No Benefit** (bleeding risk, no survival gain)<br>• **Primary-prevention ICD:** generally **NOT** indicated ([[sources/ACHD-Arrhythmia-HR-2014\|PACES/HRS 2014]], rating: very high) | ACC/AHA: COR 3 (B-NR); ESC: I/C & III/C; PACES: III/B |
 
-### Diagnosis
-- **Invasive haemodynamic assessment mandatory** to confirm diagnosis, quantify PAH, perform detailed shunt run, and exclude contributors to bidirectional shunting (COR 1, B-NR)
-  - Exclude postcapillary PH, streaming from valvular regurgitation, RV pressure overload from RVOT obstruction
-- Joint management by ACHD + PAH subspecialists (COR 1, B-NR)
-- After diagnosis confirmed, routine repeat invasive haemodynamics not needed unless clinical worsening or planning MCS/transplantation
-[[sources/ACHD-AHA-2025]] — very high
+## Detailed Discussion
 
-### PAH-Directed Therapy (Major 2025 Upgrade)
+### Evidence Base for PAH-Directed Therapy
 
-**Monotherapy — COR 1 (B-R) [upgraded from COR 2a]:**
-- Initial **ERA** (bosentan, macitentan, ambrisentan) **or PDE5 inhibitor** (sildenafil, tadalafil) for symptomatic patients or those with reduced exercise capacity (LVEF >40%)
-- Both drug classes recommended equally as initial therapy — all ERAs and all PDE5i are COR 1 (differs from ESC 2022 where bosentan is COR 1 but other ERAs are COR 2a)
+| Agent Class / Trial | Key Evidence & Role ([[sources/ACHD-AHA-2025\|ACC/AHA 2025]], rating: very high) | Key Caveats |
+| --- | --- | --- |
+| **Bosentan (`BREATHE-5`, n=54)** | Improved hemodynamics and WHO functional class vs placebo | Flagship RCT supporting ERA therapy in Eisenmenger |
+| **Macitentan (`MAESTRO`, n=226)** | Primary endpoint (6MWD) **neutral**; benefit seen in hemodynamic subgroup without Down syndrome | Dual ET-1 inhibition; monitor for **anemia** |
+| **PDE5 Inhibitors (sildenafil / tadalafil)** | Small RCT (n=28) + observational cohorts show improved 6MWD, FC, and hemodynamics without major SVR drop | AHA 2025 places PDE5i equal to ERAs (**COR 1, B-R**) |
+| **Inhaled / SC Prostacyclin** | Add-on or high-risk rescue (**COR 2b, C-LD**) | Limited Eisenmenger-specific RCT data; parenteral line risk w/ R→L shunt |
 
-**Dual combination ERA + PDE5i — COR 1 (B-NR) [upgraded from COR 2a]:**
-- For patients who remain symptomatic or have worsening exercise capacity on single agent
+### Contraindications & Selective Anticoagulation Rationale
 
-**Inhaled/subcutaneous prostacyclin — COR 2b (C-LD):**
-- Consider as initial or add-on therapy in high-risk patients (WHO FC 3–4, 6MWT <165 m, TAPSE <16 mm, NT-proBNP >1400 pg/mL) or rapidly progressive disease
+| Intervention | Recommendation | Clinical Rationale |
+| --- | --- | --- |
+| **Pregnancy** | **COR 3: Harm (B-NR)** | Maternal mortality **30%–50%**, HF exacerbation **50%**, perinatal loss ~**30%** |
+| **Shunt Closure** | **COR 3: Harm (B-NR)** | Eliminates right-heart "pop-off" valve → acute RV failure and catastrophic perioperative death |
+| **Endocardial Leads** | **COR 3: Harm (B-NR)** | Paradoxical systemic thromboembolism via intracardiac shunt (use epicardial/S-ICD if needed) |
+| **Routine Oral Anticoagulation** | **COR 3: No Benefit (B-NR)** | High hemoptysis/epistaxis risk without survival benefit; **5%** stroke rate in Eisenmenger requires balancing ([[sources/Arrhythmias-ACHD-Europace-2018\|EHRA 2018]], rating: very high) |
+| **Selective Anticoagulation** | **COR 2b (C-EO)** | Consider **only** with low bleeding risk **plus** atrial arrhythmia, enlarging PA thrombosis, or prior thromboembolism |
 
-**Evidence base:**
-- BREATHE-5 (bosentan, n=54): improved haemodynamics and functional class
-- MAESTRO (macitentan, n=226): primary endpoint (6MWT) neutral; benefit in subgroup without Down syndrome with haemodynamic follow-up; macitentan offers dual ET-1 receptor inhibition and excellent pharmacokinetics but risk of new anaemia
-- PDE5i: small RCT (n=28) + observational data showing improved 6MWT, functional status, haemodynamics without significant SVR reduction
-[[sources/ACHD-AHA-2025]] — very high
+### Supportive Care, Arrhythmias & Transplantation
 
-### Contraindications and Harms
-| Intervention | Recommendation | Rationale |
-|---|---|---|
-| **Pregnancy** | **COR 3: Harm (B-NR)** | Maternal mortality 30–50%; HF exacerbation 50%; perinatal fetal loss/morbidity ~30%; WHO class 4 risk |
-| **Shunt closure** | **COR 3: Harm (B-NR)** | Closure removes pressure relief valve; perioperative risk extremely high; short- and long-term morbidity/mortality |
-| **Endocardial leads (intracardiac shunts)** | **COR 3: Harm (B-NR)** | Systemic thromboembolism risk from paradoxical embolism via shunt |
-| **Routine oral anticoagulation** | **COR 3: No Benefit (B-NR)** | High bleeding risk (haemoptysis, epistaxis); no long-term survival benefit demonstrated |
+- **Prompt rhythm control (COR 1, C-LD):** Atrial arrhythmias precipitate acute hemodynamic collapse in Eisenmenger physiology; restore and maintain sinus rhythm promptly ([[sources/ACHD-AHA-2025|ACC/AHA 2025]], rating: very high).
+- **Iron deficiency & hyperviscosity:** Annual iron screening/repletion (avoid prophylactic phlebotomy — **COR 3: No Benefit**). Treat hyperviscosity with rehydration first; phlebotomy only if Hct >65% with persistent refractory symptoms.
+- **Avoid:** Prolonged high altitude (consider high-altitude simulation testing before flying), nephrotoxins, extreme exertion, large fluid shifts, and hot/humid environments. Supplemental O₂ is individualized (do not target "normal" SpO₂).
+- **Prognosis & transplant:** Adverse markers include Down syndrome (6MWD less reliable; frequent OSA/thyroid disease), pre-tricuspid shunt, older age, worse hypoxemia, low eGFR, and RV dysfunction. Consider lung transplant + repair or heart–lung transplant in refractory disease; engage palliative care early.
 
-[[sources/ACHD-AHA-2025]] — very high
+## Other Subtopics & Evidences
 
-### Anticoagulation — Selective Use
-- **Anticoagulation NOT routinely indicated** (COR 3: No Benefit)
-- Anticoagulation **may be considered** (COR 2b, C-EO) for patients with **high-risk features AND low bleeding risk:**
-  - Atrial arrhythmia
-  - New or enlarging pulmonary arterial thrombosis
-  - Prior thromboembolic event
-[[sources/ACHD-AHA-2025]] — very high
+- **Risk models:** Standard PAH 3-/4-strata risk scores can be adapted with Eisenmenger-specific cutoffs but validate poorly in **Down syndrome** ([[sources/ACHD-AHA-2025|ACC/AHA 2025]], rating: very high).
+- **Primary-prevention ICD caution:** [[sources/ACHD-Arrhythmia-HR-2014|PACES/HRS 2014]] designates Eisenmenger syndrome as generally **not** a candidate for ICD therapy (**Class III, LOE B**) because endocardial leads pose paradoxical embolism risk and defibrillation efficacy in end-stage cyanotic PVD is poor.
 
-### Arrhythmia Management
-- Atrial arrhythmias → **prompt restoration and maintenance of sinus rhythm** (COR 1, C-LD) — haemodynamic deterioration risk if AF/AFL persists
-- Regular exercise programme + PAH therapy improves exercise capacity (COR 2a, C-LD) — new
-[[sources/ACHD-AHA-2025]] — very high
+## Knowledge Gaps
 
-### Supportive Measures and Monitoring
-- Iron supplementation for iron deficiency (secondary erythrocytosis depletes iron stores) — annual screening
-- Hyperviscosity → rehydration first; phlebotomy only if refractory symptoms with haematocrit >65%
-- **Avoid:** Prolonged high altitude, pregnancy, nephrotoxins, extreme exertion, large fluid volume shifts, hot/humid environments
-- High-altitude simulation testing before air travel for risk stratification
-- Supplemental O₂ individualised (not to "normalise" saturations)
-- Palliative care and advance care planning for refractory cases — survival in ICU setting is poor
+- **Riociguat, selexipag & sotatercept:** Direct Eisenmenger RCT evidence is absent for riociguat (no specific AHA 2025 rec; ESC 2022 PH guidance differs), selexipag, and activin-signaling inhibitors (**sotatercept**).
+- **Upfront vs sequential dual therapy:** Whether upfront ERA + PDE5i outperforms sequential escalation in Eisenmenger remains undefined.
+- **Optimal Down syndrome management:** Dedicated risk stratification and longitudinal outcome tools are lacking.
 
-**Risk Stratification:**
-- Adverse prognostic factors: Down syndrome, pretricuspid shunt, older age, worse hypoxemia, reduced eGFR, RV dysfunction on echo
-- 4-strata PAH risk model applicable if cutoffs adjusted for Eisenmenger population (less applicable in Down syndrome)
-[[sources/ACHD-AHA-2025]] — very high
+## Related Topics & Sources
 
-### Transplantation
-- Patients with refractory symptoms despite optimal medical management → consider lung transplantation with repair, or heart–lung transplantation
-- Optimal timing and eligibility remain controversial
+### Related Topics
 
-## Contradictions / Open Questions
-- Riociguat: approved for persistent/recurrent PAH after CHD repair (PATENT 1+2 subgroup analysis); **no specific recommendation** in Eisenmenger syndrome due to lack of direct data — contrasts with ESC 2022 where it is COR 2a
-- Selexipag (oral prostacyclin receptor agonist): no data in Eisenmenger syndrome
-- Sotatercept (activin signalling inhibitor): no data in Eisenmenger syndrome; rapidly advancing in idiopathic PAH
-- Down syndrome with Eisenmenger: routine risk tools unreliable; disease trajectory poorly characterised; specific management guidance lacking
-- Whether combination initial therapy (ERA + PDE5i from the outset) is superior to sequential therapy remains undefined
-[[sources/ACHD-AHA-2025]] — very high
+- [[concepts/Adult-Congenital-Heart-Disease]] · [[concepts/Pulmonary-Hypertension]] · [[concepts/PAH-Treatment]] · [[concepts/PAH-Risk-Stratification]] · [[concepts/Right-Heart-Catheterization]] · [[concepts/Ventricular-Septal-Defect]] · [[concepts/Atrial-Septal-Defect]] · [[concepts/Patent-Ductus-Arteriosus]] · [[entities/Atrial-Fibrillation]] · [[concepts/mWHO-Classification]]
 
-## Connections
-- Related to [[concepts/Pulmonary-Hypertension]] — Eisenmenger is a subset of Group 1 PAH (PAH associated with CHD)
-- Related to [[concepts/ACHD-AP-Classification]] — Eisenmenger = Stage D by definition
-- Related to [[entities/Atrial-Fibrillation]] — rhythm control critically important in Eisenmenger
-- Related to [[concepts/Right-Heart-Catheterization]] — essential for diagnosis; quantifies PVR and shunt
-- Related to [[concepts/PAH-Risk-Stratification]] — 4-strata risk model adapted for Eisenmenger
+### Sources
 
-## Sources
 - [[sources/ACHD-AHA-2025]]
+- [[sources/ACHD-ESC-2021]]
+- [[sources/ACHD-Arrhythmia-HR-2014]]
+- [[sources/Arrhythmias-ACHD-Europace-2018]]

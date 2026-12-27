@@ -37,7 +37,7 @@ Adult congenital heart disease, aortic coarctation, aortic valve stenosis, cardi
 - **Stage C** now explicitly includes BNP/NT-proBNP ≥2× ULN as a criterion
 - Patients with Fontan, systemic RV, or truncus arteriosus **cannot** be in physiological stage A
 - Higher AP classification correlates with greater short- and long-term mortality; the physiological stage adds prognostic value beyond anatomy alone
-- [[concepts/ACHD-AP-Classification]]
+- [[concepts/Adult-Congenital-Heart-Disease]]
 
 ### Care Delivery and General Principles
 
@@ -174,7 +174,7 @@ Adult congenital heart disease, aortic coarctation, aortic valve stenosis, cardi
 - SCD risk scores (PREVENTION-ACHD, Brompton, PACES) for TOF have relatively small event numbers and have not been externally validated prospectively
 
 ## Key Concepts Mentioned
-- [[concepts/ACHD-AP-Classification]] — refined classification system with new Stage C/D criteria
+- [[concepts/Adult-Congenital-Heart-Disease]] — refined classification system with new Stage C/D criteria
 - [[concepts/Tetralogy-of-Fallot]] — new PVR criteria (RVESVi), SCD risk stratification, ablation role
 - [[concepts/Fontan-Circulation]] — annual liver surveillance, antithrombotic upgrade, exercise, transplantation
 - [[concepts/Eisenmenger-Syndrome]] — PAH monotherapy COR 1, dual ERA+PDE5i COR 1, shunt closure COR 3:Harm

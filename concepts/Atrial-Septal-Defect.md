@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Atrial Septal Defect"
 tags: [atrial-septal-defect, adult-congenital-heart-disease, congenital-heart-disease, pulmonary-arterial-hypertension, echocardiography, arrhythmia-management]
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 aliases: ["ASD"]
 summary: "Atrial septal defect (ASD) is a true interatrial communication causing left-to-right volume overload; covers embryologic subtypes, ASE/SCAI 2015 six-rim echo assessment, Qp/Qs pitfalls, closure PVR thresholds, erosion risks, and AF timing."
 ---
@@ -18,8 +18,8 @@ Atrial septal defect (ASD) is a direct interatrial communication (~56–100/100,
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |
 | Echocardiographic Subtype & Rims | • Classify secundum, primum, sinus venosus, and unroofed coronary sinus defects<br>• Map all **6 secundum rims** (aortic, AV valve, SVC, IVC, posterior, RUPV) with 2D/3D TEE even if ICE planned | • Rim **<5 mm** is deficient for transcatheter closure (not absolute contraindication, except IVC <5 mm added to ASO IFU)<br>• ICE lacks a true 4-chamber view ([[sources/ASD-PFO-ASE-2015\|ASE/SCAI 2015]], rating: very high; [[sources/Recommended-Standards-Performance-JAm-2022\|ASE Structural TEE 2022]], rating: very high) | ASE/SCAI 2015 / ASE 2022: Consensus |
-| Closure Indication & PVR Gate | • Close for RV volume overload (typically Qp/Qs ≥1.5:1) irrespective of age, ideally <25 y<br>• Mandatory RHC if PH suspected (sPAP >40 mmHg) | • ESC/EHJ 2022: **PVR <5 WU** safe; **≥5 WU** treat-and-reassess (contraindicated if persistent ≥5 WU)<br>• Older Lancet 2014 cites >8 WU; Akagi 2015 cites indexed <5 WU/m² | EHJ 2022 / ESC 2020: Standard |
-| Device vs Surgical Closure | • Percutaneous closure first-line for eligible secundum ASDs (>80%)<br>• Surgery for primum, sinus venosus, unroofed CS, and unsuitable secundum defects | • Covered-stent catheter closure emerging for superior sinus venosus ASD with surgical backup<br>• No RCT compares device vs surgical closure | EHJ 2022: Consensus |
+| Closure Indication & PVR Gate | • Close for RV volume overload (typically Qp/Qs ≥1.5:1) irrespective of age, ideally <25 y<br>• Mandatory RHC if PH suspected (sPAP >40 mmHg) | • **AHA 2025:** **PVR ≤2 WU (COR 1, B-R)**; **>2 to <5 WU (COR 2a)**; **5–8 WU** dropping <5 WU on PAH therapy (**COR 2a, B-NR**); Eisenmenger (**COR 3: Harm**)<br>• **ESC 2020:** **PVR <3 WU (I/B)**; **3–5 WU (IIa/C)**; **≥5 WU** fenestrated if <5 after therapy (**IIb/C**); persistent ≥5 (**III/C**) ([[sources/ACHD-AHA-2025\|ACC/AHA 2025]], rating: very high; [[sources/ACHD-ESC-2021\|ESC 2020]], rating: very high) | ACC/AHA: COR 1–2b / 3: Harm; ESC: I–III |
+| Device vs Surgical Closure | • **Transcatheter closure** preferred first-line for eligible secundum ASDs (>80%)<br>• Surgery for primum, sinus venosus, unroofed CS, and unsuitable secundum defects | • **AHA 2025 upgrades** secundum transcatheter preference to **COR 1 (B-NR)** (shorter LOS/recovery)<br>• Superior sinus venosus covered-stent closure emerging (**AHA 2025 COR 2b, B-NR**); aspirin ≥6 mo post-device (ESC 2020) | ACC/AHA: COR 1 / 2b; ESC: I/C |
 | Arrhythmia Sequencing | • Do **not** close an ASD solely to cure AF<br>• Consider PVI before ASD closure in symptomatic AF (79% vs 37% freedom) | Reverse sequence (ablation post-closure) is feasible at ≥6 mo in small series, but harder transseptal access | EHJ 2022: Consensus |
 
 ## Detailed Discussion
@@ -74,7 +74,7 @@ Uncomplicated ASD tolerates pregnancy (prefer pre-conception closure; repaired =
 ### Related Topics
 
 - [[concepts/Valvular-and-Structural-Echocardiography]] · [[concepts/Patent-Foramen-Ovale]] · [[concepts/PFO-Detection-and-Anatomy]] · [[concepts/Intracardiac-Shunts]]
-- [[concepts/ACHD-AP-Classification]] · [[concepts/Pulmonary-Hypertension]] · [[concepts/PAH-Risk-Stratification]] · [[entities/Atrial-Fibrillation]] · [[concepts/Catheter-Ablation-AF]] · [[concepts/SVT-Management]]
+- [[concepts/Adult-Congenital-Heart-Disease]] · [[concepts/Ventricular-Septal-Defect]] · [[concepts/Patent-Ductus-Arteriosus]] · [[concepts/Pulmonary-Hypertension]] · [[concepts/PAH-Risk-Stratification]] · [[entities/Atrial-Fibrillation]] · [[concepts/Catheter-Ablation-AF]] · [[concepts/SVT-Management]]
 
 ### Sources
 
@@ -88,3 +88,5 @@ Uncomplicated ASD tolerates pregnancy (prefer pre-conception closure; repaired =
 - [[sources/shunt-nature-sr-2020]]
 - [[sources/asd-japc-2025]]
 - [[sources/af-ablation-asd-device-jce-2020]]
+- [[sources/ACHD-AHA-2025]]
+- [[sources/ACHD-ESC-2021]]

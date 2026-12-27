@@ -165,7 +165,7 @@ Atrial septal defect, congenital heart disease, secundum, primum, sinus venosus,
 
 ## Key Concepts Mentioned
 - [[concepts/Atrial-Septal-Defect]] — primary subject; spontaneous closure rates, PVR thresholds, surgical survival, device complication data added
-- [[concepts/ACHD-AP-Classification]] — ASD classification context
+- [[concepts/Adult-Congenital-Heart-Disease]] — ASD classification context
 - [[concepts/Pulmonary-Hypertension]] — PVR threshold for closure (different from Brida 2022)
 
 ## Key Entities Mentioned

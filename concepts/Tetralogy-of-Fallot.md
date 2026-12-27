@@ -1,100 +1,74 @@
 ---
 dg-publish: true
 title: "Tetralogy of Fallot (Repaired) — Adult Management"
-tags: [congenital-heart-disease, tetralogy-of-fallot, pulmonary-valve, sudden-cardiac-death, arrhythmia]
-last_updated: 2026-04-21
+tags: [tetralogy-of-fallot, adult-congenital-heart-disease, congenital-heart-disease, pulmonary-valve, sudden-cardiac-death, arrhythmia]
+last_updated: 2026-12-27
+aliases: ["TOF", "rTOF"]
+summary: "Repaired tetralogy of Fallot (rTOF): chronic PR and RVOT dysfunction, AHA 2025 (RVESVi >80) vs ESC 2020 (RVEDVi ≥160 / RVESVi ≥80) vs AHA 2024 INDICATOR PVR framework, SPVR vs TPVR, SCD risk scores, pre-PVR EP mapping, and VT ablation."
 ---
 
 # Tetralogy of Fallot (Repaired) — Adult Management
 
-## Definition
+## Introduction
 
-Tetralogy of Fallot (TOF) is one of the most common forms of congenital heart disease. The classic anatomy consists of: (1) large VSD, (2) aorta overriding the VSD, (3) right ventricular outflow tract (RVOT) obstruction, and (4) right ventricular hypertrophy. Following surgical repair (typically in infancy), adults with repaired TOF require lifelong surveillance for hemodynamic sequelae, arrhythmias, and risk of sudden cardiac death (SCD).
+Tetralogy of Fallot (TOF; 34 per 100,000 live births; up to 25% chromosomal anomalies such as 22q11.2 deletion or trisomy 21) comprises a large VSD, overriding aorta, RVOT obstruction, and RV hypertrophy. Infant surgical repair achieves ~90% 30-year survival, leaving adults facing chronic **pulmonary regurgitation (PR)**, RV–PA conduit degeneration, ventricular–ventricular interaction, arrhythmias, and late sudden cardiac death (SCD). Care centers on optimally timed **pulmonary valve replacement (PVR)** and targeted ventricular tachycardia (VT) risk mitigation.
 
-## Key Concepts
+## Summary of Guidelines and Expert Consensus
 
-### RVOT Dysfunction After Repair
-- Most common physiological sequela is RVOT dysfunction: **pulmonary regurgitation (PR)**, pulmonary stenosis, or mixed
-- **Moderate PR** defined as CMR-measured regurgitant fraction ≥25%
-- **Moderate pulmonary stenosis** defined as RV systolic pressure ≥2/3 systemic due to RVOT obstruction
-- Transannular patch repair → large dyskinetic/aneurysmal RV free wall; fibrotic scar
-- Other sequelae: residual VSDs, tricuspid regurgitation, LV dysfunction (up to 20% of adults with TOF), aortic root dilation
-- At least 15% born with TOF have pulmonary atresia and required RV-to-PA conduit — conduit replacement needed with time
-[[sources/ACHD-AHA-2025]] — very high
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Imaging Surveillance | • **Echocardiography** for gradients, TR, and residual lesions<br>• **CMR** gold standard for PR fraction, RV/LV volumes, function, and LGE<br>• **Cardiac CT** pre-TPVR for coronary compression/anatomy | • CMR intervals: **36 mo** (Stage A), **24–36 mo** (B), **12–24 mo** (C), **≤12 mo** (D) ([[sources/TOF-Circ-2024\|AHA 2024 rTOF]], rating: high)<br>• AHA 2025: **3–5 y** normal/≤mild PR vs **2–3 y** dysfunction/≥mod PR ([[sources/ACHD-AHA-2025\|ACC/AHA 2025]], rating: very high) | ACC/AHA: COR 1 (B-NR); ESC: Standard |
+| PVR Criteria (Symptomatic & Asymptomatic) | • **Symptomatic** + ≥mod PR/RVOTO → **PVR recommended**<br>• **Asymptomatic** severe PR/RVOTO → intervene before irreversible mechanoelectrical cardiomyopathy | • **AHA 2025 (COR 2a):** ≥mod PR + **≥2 of 5**: **RVESVi >80 mL/m²**, RVEDV ≥2× LVEDV, **RVEF ≤46%**, **LVEF ≤50%**, ↓exercise<br>• **ESC 2020 (IIa/C):** severe PR + **≥1** criterion incl. **RVESVi ≥80** *and/or* **RVEDVi ≥160 mL/m²**, ≥mod TR, RVSP >80 ([[sources/ACHD-ESC-2021\|ESC 2020]], rating: very high)<br>• **AHA 2024:** adds **INDICATOR score ≥3** | ACC/AHA: COR 1 / 2a (B-NR); ESC: I–IIa/C |
+| TPVR vs Surgical PVR | • **TPVR preferred** for failing non-native RV–PA conduits when anatomically feasible<br>• Pre-TPVR **coronary compression test** mandatory | • Self-expanding native-RVOT TPVR (Harmony, Alterra, Venus P, Pulsta) expands eligibility beyond Melody/SAPIEN<br>• SPVR favored for coexisting surgical lesions, coronary risk, active IE, or pseudoaneurysm | ESC: I/C; AHA 2024: Framework |
+| SCD Risk, EP Study & ICD/Ablation | • Secondary-prevention **ICD** for cardiac arrest/sustained VT<br>• Primary-prevention **ICD** for multiple SCD risk factors<br>• **Adjunctive ablation** for ICD + recurrent monomorphic VT | • Pre-PVR **3D EP mapping** of slowly conducting anatomical isthmuses (**SCAI**): **EHRA 2018** & **ESC 2020 (IIa/C)** vs **AHA 2025 (COR 2b, C-LD)**<br>• Ablation monotherapy in preserved EF: **IIb** (ESC/AHA) vs **III** prophylactic alone ([[sources/ACHD-Arrhythmia-HR-2014\|PACES/HRS 2014]], rating: very high; [[sources/Arrhythmias-ACHD-Europace-2018\|EHRA 2018]], rating: very high) | ACC/AHA: COR 2a–2b; ESC: I–IIb/C |
 
-### Surveillance Imaging
-- **Echocardiography (COR 1, B-NR):** Assess pulmonary and tricuspid valve dysfunction, right atrial size, ventricular size and function, residual VSDs, RVSP estimation
-- **CMR imaging (COR 1, B-NR):** Gold standard for quantifying PR, ventricular volumes and function, PA anatomy and flow, branch PA stenosis, ventricular fibrosis (LGE)
-  - Normal function + ≤mild PR: CMR every 3–5 years
-  - Ventricular dysfunction or ≥moderate PR: CMR every 2–3 years
-- **Cardiac CT (COR 1, B-NR):** Required for assessment of coronary artery compression risk before transcatheter PVR (balloon-expandable platform); required for native RVOT anatomy before self-expanding transcatheter PVR
-[[sources/ACHD-AHA-2025]] — very high
+## Detailed Discussion
 
-### Pulmonary Valve Replacement (PVR) Criteria
+### RVOT Dysfunction, PVR Timing & INDICATOR Evidence
 
-**Symptomatic (COR 1, B-NR):**
-- Moderate or greater pulmonary valve dysfunction + symptoms → PVR recommended
+- **Shift from RVEDVi to RVESVi & INDICATOR:** Mild–moderate RV dilation after PVR does not impair prognosis, driving AHA 2025 away from isolated RVEDVi (150–160 mL/m²) toward **RVESVi >80 mL/m²** (which captures both RV size and contractility). In the **INDICATOR** propensity-matched study (**n=1,143**, mean F/U 8.3 ± 5.2 y), PVR cut death or sustained VT by **59%** (HR **0.41**, 95% CI 0.21–0.81, *P* <0.01), peaking when **RVESVi >80 mL/m²** (HR **0.32**, 95% CI 0.16–0.62) ([[sources/TOF-Circ-2024|AHA 2024 rTOF]], rating: high).
+- **Reverse remodeling:** CMR shows **30%–40%** reduction in RVEDV/RVESV within 4–6 months post-PVR; depressed pre-PVR **RVEF <40%** predicts adverse late outcomes.
+- **Coronary safety:** ≥5%–6% of TOF patients have **anomalous LAD from RCA** risking compression during balloon-expandable TPVR; pre-procedure CTA or simultaneous balloon-inflation aortography is mandatory. For device platforms, SPVR vs TPVR trade-offs, and RV–PA conduit durability, see [[concepts/Pulmonary-Stenosis-and-RVOT-Lesions]].
 
-**Asymptomatic (COR 2a, B-NR) — requires moderate/greater PR PLUS ≥2 of the following 5:**
-1. RV end-systolic volume index (RVESVi) **>80 mL/m²**
-2. RV end-diastolic volume ≥2× LV end-diastolic volume
-3. RV ejection fraction **≤46%**
-4. LV ejection fraction **≤50%**
-5. Progressive decline in exercise capacity
+### SCD & Mortality Risk Stratification Scores
 
-> **Key 2025 change:** Prior guidelines emphasized indexed RVEDV; 2025 shifts emphasis to **RVESVi >80 mL/m²** as primary threshold, reflecting stronger correlation with outcomes and the fact that mild-moderate RV dilation post-PVR is not associated with adverse outcomes
+| Score | Cohort / Endpoint | Validated | Key Inputs | Risk Strata / Event Rate |
+| --- | --- | --- | --- | --- |
+| **PREVENTION-ACHD** | Case-control (n=783); AHA 2025 Table 33 | No | CAD, NYHA, SVT, systemic/subpulmonary EF, QRS ≥120 ms, QT dispersion | 0–2: <1%/y; 3: 1–2%; 4: 3–4%; 5: 5–10%; 6: 11–25%; 7: >25% |
+| **Brompton (UK)** | n=550, F/U 6.4 y; mortality | No | **RV/LV LGE**, RVEF, LVEF, peak VO₂ ≤17, BNP ≥127 ng/L, atrial arrhythmia, age >50 y | Low 0–20 (0.20%/y); Med 21–39/50 (0.90%/y); High ≥40/51 |
+| **Netherlands (CONCOR)** | n=575, F/U 7.1 y; mortality/VT | No | Pre-repair shunt, **QRS ≥180 ms**, ventriculotomy, prior VT, LVEF <45%, RVEF <30% | Low 0–1; Mod 2–3; High 4–6; Very High ≥7 |
+| **PACES** | n=286–288 case-control; SCD/VT/ICD | No | Surgical era, symptoms, LV/RV dysfunction, RV load/HTN, age at repair, shunt, QRS ≥180, VT | Low <3; Mod 3–6; High 7–9; Very High >9 |
+| **INDICATOR** | n=1,552, F/U 9.5 y; 102 deaths | **Yes** | Age at CMR, BMI ≥30 kg/m², repair type (RV–PA conduit highest), **RVESVi**, **BVGFI** | Low ≤4; High >4 (**AHA 2024 PVR framework: ≥3**) |
 
-**Progressive ventricular systolic dysfunction (COR 2a, C-LD):** PVR reasonable to preserve ventricular function
+Existing models explain only **25%–30%** of outcome variance ([[sources/TOF-Circ-2024|AHA 2024 rTOF]], rating: high).
 
-**Progressive functional TR ≥moderate + RV dilation (COR 2b, C-LD):** Pulmonary valve intervention may be reasonable to prevent worsening
+### Arrhythmias, Pre-PVR EP Mapping & Device Selection
 
-[[sources/ACHD-AHA-2025]] — very high
+- **Burden & substrate:** Supraventricular arrhythmias (mostly IART; AF rising after age 50) affect **~30%** of adults. Sustained monomorphic VT accounts for **70%–86%** of VA episodes (cumulative severe VA incidence **6%–14%**), driven by slowly conducting anatomical isthmuses (**SCAI**) around VSD/RVOT scars.
+- **Pre-PVR EP study:** Routine prospective multicenter pre-PVR EP testing revealed inducible sustained VT in **23%** → catheter ablation (**15%**), surgical cryoablation (**3%**), and ICD (**8%**), vital because valve hardware can subsequently block catheter access ([[sources/TOF-Circ-2024|AHA 2024 rTOF]], rating: high).
+- **ICD selection:** **S-ICD** avoids transvenous lead failure/infection in young rTOF patients but **cannot deliver ATP** for monomorphic VT; prefer transvenous ICD when monomorphic VT predominates and S-ICD for polymorphic VT/VF.
 
-### SCD Risk Stratification
-**Established risk factors for sustained monomorphic VT/SCD (Table 32):**
-- QRS duration ≥180 ms
-- Moderate/greater LV or RV dysfunction
-- Prior ventriculotomy
-- Late age at definitive repair
-- Symptomatic non-sustained VT / arrhythmic symptoms
-- QRS fragmentation
-- Inducible sustained VA at invasive EP study
+## Other Subtopics & Evidences
 
-**Published risk scores (Table 33):**
-| Score | Design | Key Inputs | Annual Event Rate |
-|-------|---------|-----------|-------------------|
-| PREVENTION-ACHD | Case-control (n=783) | CAD, NYHA, SVT, systemic/subpulmonary EF, QRS ≥120, QT dispersion | Score 0–2: <1%; 3: 1–2%; 4: 3–4%; 5: 5–10%; 6: 11–25%; 7: >25% |
-| Brompton (UK) | Observational (n=550) | RV LGE extent, LV LGE, RVEF, LVEF, peak VO₂, BNP, akinetic RVOT length, RV pressure | 0–20: 0.20%/yr; 21–39: 0.90%/yr; ≥40: 3.70%/yr |
-| PACES | Case-control (n=286) | Surgical era, arrhythmic symptoms, LV/RV dysfunction, RV pressure/volume, age at repair, QRS ≥180, VT | Low (<3), Moderate (3–6), High (7–9), Very High (>9) |
+- **Unselected PVS screening:** [[sources/ACHD-Arrhythmia-HR-2014|PACES/HRS 2014]] assigns **Class III (LOE B)** to routine programmed ventricular stimulation in unselected asymptomatic TOF without additional SCD risk factors.
+- **Concomitant tricuspid valve surgery:** Mixed evidence on whether TV repair at surgical PVR improves late TR durability ([[sources/ACHD-AHA-2025|ACC/AHA 2025]], rating: very high).
 
-[[sources/ACHD-AHA-2025]] — very high
+## Knowledge Gaps
 
-### Arrhythmia Management
-- **Moderate risk for sustained VT/SCD:** Invasive EP evaluation reasonable (COR 2a, B-NR)
-- **High risk (by risk score or clinical markers):** ICD placement reasonable (COR 2a, B-NR)
-- **ICD + recurrent appropriate therapies for monomorphic VT:** Adjunctive catheter ablation reasonable (COR 2a, B-NR) — new 2025 recommendation
-- **Before PVR (elective):** Pre-emptive EP study ± 3D mapping may be considered (COR 2b, C-LD); actionable results in ~25% of patients; ablation more challenging after valve insertion
-- **Hemodynamically tolerated monomorphic VT with well-defined isthmus:** Ablation monotherapy may be considered in lieu of ICD at ACHD EP centres (COR 2b, C-LD)
-- **Atrial flutter** most commonly involves prior atriotomy or tricuspid annulus substrate → catheter ablation effective
-- **Atrial fibrillation** associated with reduced survival in repaired TOF
-[[sources/ACHD-AHA-2025]] — very high
+- **Optimal timing after RVESVi shift:** Dropping isolated RVEDVi criteria may defer PVR in select asymptomatic adults; long-term outcomes of INDICATOR ≥3 timing remain unvalidated prospectively.
+- **Ablation monotherapy vs ICD:** Whether complete bidirectional block across VT anatomical isthmuses allows safe omission of an ICD in preserved biventricular function remains investigational.
+- **Direct INDICATOR *JACC* 2023 source:** Core findings are currently summarized via [[sources/TOF-Circ-2024|AHA 2024 rTOF]]; full primary registry article (`Bokma et al.`) is not yet ingested separately.
 
-### Coronary Artery Considerations
-- ≥5% of TOF patients have anomalous LAD from RCA → risk for coronary compression during percutaneous PVR
-- Pre-intervention coronary assessment mandatory: CT angiography or simultaneous aortography during balloon expansion in RVOT/PA
-[[sources/ACHD-AHA-2025]] — very high
+## Related Topics & Sources
 
-## Contradictions / Open Questions
-- Tricuspid valve intervention at time of surgical PVR: mixed evidence — some studies show improved TR, others show no difference or worsening
-- Optimal timing of PVR in asymptomatic patients remains debated; RVEDVI threshold removal may lead to later intervention in some patients who would have qualified previously
-- Role of VT ablation as monotherapy (without ICD) in carefully selected patients is investigational and centre-dependent
-[[sources/ACHD-AHA-2025]] — very high
+### Related Topics
 
-## Connections
-- Related to [[concepts/ACHD-AP-Classification]] — TOF is Class II anatomy
-- Related to [[concepts/Pulmonary-Hypertension]] — PH assessment in TOF
-- Related to [[concepts/Late-Gadolinium-Enhancement]] — LGE extent guides VT substrate localisation and SCD risk
-- Related to [[concepts/TAVI]] — transcatheter pulmonary valve replacement parallels transcatheter aortic valve technology
+- [[concepts/Adult-Congenital-Heart-Disease]] · [[concepts/Pulmonary-Stenosis-and-RVOT-Lesions]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/VT-Ablation]] · [[entities/ICD]] · [[entities/S-ICD-and-EV-ICD]] · [[concepts/Pulmonary-Hypertension]]
 
-## Sources
+### Sources
+
 - [[sources/ACHD-AHA-2025]]
+- [[sources/ACHD-ESC-2021]]
+- [[sources/TOF-Circ-2024]]
+- [[sources/ACHD-Arrhythmia-HR-2014]]
+- [[sources/Arrhythmias-ACHD-Europace-2018]]

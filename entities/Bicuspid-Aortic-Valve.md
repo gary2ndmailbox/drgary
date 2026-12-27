@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Bicuspid Aortic Valve"
 tags: [valvular-heart-disease, bicuspid-aortic-valve, congenital-heart-disease, genetics, aortic-stenosis]
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 aliases: ["BAV"]
 summary: "Congenital bicuspid aortic valve epidemiology, genetics, accelerated CAVD/AR, aortopathy repair thresholds (ESC 2024 vs AHA 2022), family screening, and TAVI evidence gaps."
 ---
@@ -18,8 +18,8 @@ Bicuspid aortic valve (BAV) is the most common congenital valve malformation (~1
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |
 | Aortopathy Repair Thresholds | Operate for root/ascending aorta ≥55 mm generally, lower for root phenotype or concomitant valve surgery ([[sources/AD-PAD-ESC-2024\|ESC 2024 Aorta]], rating: very high; [[sources/AD-AHA-2022\|ACC/AHA 2022 Aorta]], rating: very high) | • ESC 2024: ≥55 mm any (I/B); **≥50 mm root phenotype (I/B)**; **>52 mm ascending low-risk (IIa/B)**; area/height ≥10 cm²/m (IIa/B)<br>• AHA 2022: ≥55 mm (I); 5.0–5.4 cm + risk factor (IIa); ≥4.5 cm concomitant AV surgery (IIa) | ESC: I/B & IIa/B; AHA: I & IIa |
-| Surveillance & Growth Trigger | Lifelong aortic surveillance starting at 4.0 cm, continuing even after isolated AV surgery ([[sources/AD-PAD-ESC-2024\|ESC 2024 Aorta]], rating: very high) | Growth **≥0.3 cm/year** triggers intervention in BAV (half the sporadic aortic threshold) | ESC: I |
-| Family & Genetic Screening | • TTE screening in first-degree relatives<br>• No routine genetic testing for isolated BAV ([[sources/AD-PAD-ESC-2024\|ESC 2024 Aorta]], rating: very high) | • TTE: Class I for root phenotype or isolated AR; IIa for all BAV<br>• Genetic testing reserved for syndromic features, family aortic disease, extra-aortic aneurysms, or root phenotype | ESC: I / IIa |
+| Surveillance & Growth Trigger | • Lifelong aortic surveillance starting at **4.0 cm**, continuing even after isolated AV surgery<br>• Valve replacement reviewed by **heart valve + ACHD expert team** using SDM | • **AHA 2025** upgrades >4.0 cm lifelong surveillance and valve + ACHD Heart Team SDM to **COR 1** ([[sources/ACHD-AHA-2025\|ACC/AHA 2025]], rating: very high)<br>• Growth **≥0.3 cm/year** triggers intervention ([[sources/AD-PAD-ESC-2024\|ESC 2024 Aorta]], rating: very high) | ACC/AHA: COR 1; ESC: I |
+| Family & Genetic Screening | • **One-time TTE screening** in first-degree relatives<br>• No routine genetic testing for isolated BAV | • **7% BAV prevalence** in relatives (**30% aortic disease** if relatives also have BAV, AHA 2025)<br>• ESC: **I** root phenotype/isolated AR, **IIa** all BAV; **CoA** lowers ESC 2020 ascending aorta cutoff to **≥50 mm (IIa/C)** ([[sources/ACHD-ESC-2021\|ESC 2020]], rating: very high) | ESC: I / IIa; ACC/AHA: Standard |
 | TAVI in BAV Stenosis | Reserve TAVI for high surgical risk with suitable anatomy per Heart Team ([[sources/vhd-esc-2025\|ESC/EACTS 2025]], rating: very high) | Historically excluded from major device RCTs (PARTNER 3, Evolut LR, ALIGN-AR); SMART allowed BAV without reporting subgroup data | ESC: IIb / B |
 
 ## Detailed Discussion
@@ -61,7 +61,7 @@ No medically targetable pathway modifies congenital BAV morphology; management r
 
 ### Related Topics
 
-- [[concepts/Aortic-Stenosis]] · [[concepts/Aortic-Regurgitation]] · [[concepts/TAVI]] · [[concepts/Valvular-Heart-Disease]] · [[concepts/Heritable-Thoracic-Aortic-Disease]] · [[concepts/Thoracic-Aortic-Aneurysm]] · [[entities/Marfan-Syndrome]]
+- [[concepts/Aortic-Stenosis]] · [[concepts/Aortic-Regurgitation]] · [[concepts/TAVI]] · [[concepts/Valvular-Heart-Disease]] · [[concepts/Adult-Congenital-Heart-Disease]] · [[concepts/Coarctation-of-the-Aorta]] · [[concepts/Coronary-Artery-Anomalies]] · [[concepts/Heritable-Thoracic-Aortic-Disease]] · [[concepts/Thoracic-Aortic-Aneurysm]] · [[entities/Marfan-Syndrome]]
 
 ### Sources
 
@@ -71,3 +71,5 @@ No medically targetable pathway modifies congenital BAV morphology; management r
 - [[sources/vhd-mechanism-aha-2024]]
 - [[sources/tavr-smart-nejm-2024]]
 - [[sources/International-Nomenclature-Classification-AnnThorac-2021]]
+- [[sources/ACHD-AHA-2025]]
+- [[sources/ACHD-ESC-2021]]
