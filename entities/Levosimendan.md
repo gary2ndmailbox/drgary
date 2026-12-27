@@ -2,8 +2,8 @@
 dg-publish: true
 title: "Levosimendan"
 tags: [calcium-sensitizer, inotropes, advanced-heart-failure, pharmacology, heart-failure]
-last_updated: 2026-12-25
-aliases: ["Calcium Sensitizer Inodilator", "OR-1896"]
+last_updated: 2026-12-27
+aliases: ["Calcium Sensitizer Inodilator", "OR-1896", "Simdax"]
 summary: "Intravenous pyridazinone-dinitrile calcium sensitizer and KATP channel opener (pro-drug with ~80-hour active metabolite OR-1896) used for acute decompensated heart failure, beta-blocked low-output states, and intermittent advanced HFrEF support; not FDA-approved in the United States."
 ---
 

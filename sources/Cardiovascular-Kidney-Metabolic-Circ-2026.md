@@ -388,7 +388,7 @@ Note: Full reference criteria tables (Tables 3 to 5 in the published guideline) 
 - [[entities/Tirzepatide|Tirzepatide]]
 - [[entities/Finerenone|Finerenone]]
 - [[entities/Sacubitril-Valsartan|Sacubitril-Valsartan (ARNI)]]
-- [[entities/Inclisiran|Inclisiran]]
+- [[concepts/PCSK9-Inhibitors|Inclisiran]]
 - Liraglutide
 - Orlistat, phentermine, phentermine-topiramate, naltrexone-bupropion
 - Metformin

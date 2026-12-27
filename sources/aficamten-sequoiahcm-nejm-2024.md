@@ -101,9 +101,9 @@ Hypertrophic cardiomyopathy, obstructive HCM, aficamten, cardiac myosin inhibito
 - [[concepts/HCM-Mechanism]] — upstream mechanism; myosin inhibition reduces cross-bridge cycling → reduces Ca²⁺ demand
 
 ## Key Entities Mentioned
-- [[entities/Aficamten]] — drug under study; first phase 3 RCT evidence vs placebo in obstructive HCM
+- [[concepts/Cardiac-Myosin-Inhibitors|Aficamten]] — drug under study; first phase 3 RCT evidence vs placebo in obstructive HCM
 - [[entities/HCM]] — obstructive subtype; pharmacological management
-- [[entities/Mavacamten]] — same drug class; comparison context
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] — same drug class; comparison context
 
 ## Wiki Pages Updated
 - `wiki/sources/aficamten-sequoiahcm-nejm-2024.md` — created

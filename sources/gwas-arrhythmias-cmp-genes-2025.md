@@ -127,7 +127,7 @@ Inherited arrhythmias; inherited cardiomyopathies; GWAS; polygenic risk score; h
 - [[entities/MYH7]] — common variation confirmed by HCM GWAS
 - [[entities/SCN5A]] — BrS explains only 30%; SCN5A–SCN10A hotspot in GWAS
 - [[entities/TTN]] — DCM; common variant modifiers interact with TTNtv penetrance
-- [[entities/Mavacamten]] — mechanism context for inverse HCM-DCM therapeutic hypothesis
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] — mechanism context for inverse HCM-DCM therapeutic hypothesis
 
 ## Wiki Pages Updated
 - `wiki/sources/gwas-arrhythmias-cmp-genes-2025.md` (created)

@@ -123,7 +123,7 @@ Hypertrophic cardiomyopathy; Left ventricular outflow tract obstruction; Sarcome
 - [[concepts/HCM-Risk-SCD]] — primary-prevention risk markers and ICD selection
 - [[concepts/HCM-Exercise]] — activity recommendations
 - [[concepts/Atrial-Cardiomyopathy|HCM atrial myopathy]] — LA enlargement/fibrosis and AF
-- [[entities/Mavacamten]], [[entities/Aficamten]] — cardiac myosin inhibitors
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]], [[concepts/Cardiac-Myosin-Inhibitors|Aficamten]] — cardiac myosin inhibitors
 - [[entities/Atrial-Fibrillation]], [[entities/Heart-Failure]] — major complications
 
 ## Key Entities Mentioned

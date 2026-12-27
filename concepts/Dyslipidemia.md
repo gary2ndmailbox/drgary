@@ -15,7 +15,7 @@ Dyslipidemias are disorders of blood lipids encompassing elevated LDL-C and tota
 
 - **Pharmacotherapy & targets:** [[concepts/Dyslipidemia-Management]] (stepwise escalation, statin intensity, SAMS, nonstatins, secondary prevention, STAREE)
 - **Genetic & residual-risk disorders:** [[concepts/Familial-Hypercholesterolemia]] (HeFH/HoFH, cascade screening, targets) · [[concepts/Lipoprotein-a]] (structure, LPA genetics, thresholds, pipeline) · [[concepts/Hypertriglyceridemia-Management]] (pancreatitis thresholds, fibrates, icosapent ethyl, APOC3 inhibition)
-- **Targeted & emerging lipid therapies:** [[concepts/PCSK9-Inhibitors]] · [[entities/Evolocumab]] · [[entities/Inclisiran]] · [[concepts/ANGPTL3-Inhibition]] · [[concepts/CETP-Inhibitors]]
+- **Targeted & emerging lipid therapies:** [[concepts/PCSK9-Inhibitors]] · [[concepts/PCSK9-Inhibitors|Evolocumab]] · [[concepts/PCSK9-Inhibitors|Inclisiran]] · [[concepts/ANGPTL3-Inhibition]] · [[concepts/CETP-Inhibitors]]
 
 ## Summary of Guidelines and Expert Consensus
 
@@ -86,7 +86,7 @@ Major stances synthesize [[sources/lipid-aha-2026|ACC/AHA 2026]], [[sources/lipi
 | Moderate-intensity statin | 30-49% LDL-C reduction | Oral daily | [[concepts/Dyslipidemia-Management]] |
 | Ezetimibe | 18% alone; +25% with statin (LDL-C) | Oral daily | [[concepts/Dyslipidemia-Management]] |
 | PCSK9 mAb | 45-64% LDL-C reduction | SC every 2-4 weeks | [[concepts/PCSK9-Inhibitors]] |
-| Inclisiran | 48-52% LDL-C reduction | SC every 6 months | [[entities/Inclisiran]] |
+| Inclisiran | 48-52% LDL-C reduction | SC every 6 months | [[concepts/PCSK9-Inhibitors\|Inclisiran]] |
 | Bempedoic acid | 21-24% alone; +17-18% with statin (LDL-C) | Oral daily | [[concepts/Dyslipidemia-Management]] |
 | Bile acid sequestrants | 10-27% LDL-C reduction | Oral | [[concepts/Dyslipidemia-Management]] |
 | Obicetrapib (investigational) | ~30% add-on LDL-C reduction | Oral daily | [[concepts/CETP-Inhibitors]] |
@@ -126,8 +126,8 @@ In [[sources/lipid-staree-nejm-2026|STAREE]] (primary prevention, age >=70), ato
 - [[concepts/Lipoprotein-a]] - Structure, LPA genetics, assay standardization, and pipeline
 - [[concepts/Hypertriglyceridemia-Management]] - TG strata, fibrates, icosapent ethyl, and APOC3 inhibition
 - [[concepts/PCSK9-Inhibitors]] - FOURIER, ODYSSEY OUTCOMES, and HoFH dosing
-- [[entities/Evolocumab]] - Anti-PCSK9 monoclonal antibody
-- [[entities/Inclisiran]] - Twice-yearly PCSK9 siRNA
+- [[concepts/PCSK9-Inhibitors|Evolocumab]] - Anti-PCSK9 monoclonal antibody
+- [[concepts/PCSK9-Inhibitors|Inclisiran]] - Twice-yearly PCSK9 siRNA
 - [[concepts/ANGPTL3-Inhibition]] - LDLR-independent lowering in HoFH
 - [[concepts/CETP-Inhibitors]] - Obicetrapib emerging oral add-on
 - [[concepts/Lipid-Gene-Therapy]] - Single-infusion base editing (VERVE-102)

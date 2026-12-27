@@ -36,7 +36,7 @@ Thick, thin, C-zone, and elastic filament components dictate distinct cardiomyop
 
 ### Crossbridge Cycling and Myofilament Ca²⁺ Sensitivity
 
-During systole, Ca²⁺ binding to troponin C shifts tropomyosin so myosin S1 heads bind actin; ADP release generates force, ATP binding triggers detachment, and ATP hydrolysis resets the head. Most HCM variants converge on increased myofilament Ca²⁺ sensitivity, leaving crossbridges active at diastolic Ca²⁺ levels and impairing relaxation ([[sources/mybpc3-gene-2015|MYBPC3 Review 2015]], rating: medium). In EXPLORER-HCM (N=251), the allosteric myosin inhibitor [[entities/Mavacamten|mavacamten]] stabilized myosin in its folded-back OFF state, lowering LVOT gradient by 35.6 mmHg and reducing NT-proBNP by 80% more than placebo ([[sources/mavacamten-explorer-hcm-lancet-2020|EXPLORER-HCM]], rating: very high).
+During systole, Ca²⁺ binding to troponin C shifts tropomyosin so myosin S1 heads bind actin; ADP release generates force, ATP binding triggers detachment, and ATP hydrolysis resets the head. Most HCM variants converge on increased myofilament Ca²⁺ sensitivity, leaving crossbridges active at diastolic Ca²⁺ levels and impairing relaxation ([[sources/mybpc3-gene-2015|MYBPC3 Review 2015]], rating: medium). In EXPLORER-HCM (N=251), the allosteric myosin inhibitor [[concepts/Cardiac-Myosin-Inhibitors|mavacamten]] stabilized myosin in its folded-back OFF state, lowering LVOT gradient by 35.6 mmHg and reducing NT-proBNP by 80% more than placebo ([[sources/mavacamten-explorer-hcm-lancet-2020|EXPLORER-HCM]], rating: very high).
 
 ### Haploinsufficiency Versus Dominant-Negative Mechanisms
 
@@ -61,7 +61,7 @@ Truncating variants (nonsense, frameshift, splice-site) are cleared by nonsense-
 
 - **CASQ2 AAV translation:** *CASQ2* gene replacement represents the most clinically advanced inherited CPVT gene therapy paradigm illustrating autosomal recessive haploinsufficiency rescue ([[sources/channelopathies-jaha-2025|Channelopathies JAHA 2025]]).
 - **UPS proteotoxicity amplifier:** Ageing and neurohumoral stressors impair UPS clearance in *Mybpc3* mutant mice, compounding haploinsufficiency via proteotoxic load ([[sources/mybpc3-gene-2015|MYBPC3 Review 2015]], rating: medium).
-- **Mavacamten and aficamten mechanism class:** Both allosteric myosin inhibitors reduce crossbridge cycling downstream of genotype; see [[entities/Mavacamten|mavacamten]], [[entities/Aficamten|aficamten]], and [[concepts/HCM-Mechanism|HCM Mechanism]].
+- **Mavacamten and aficamten mechanism class:** Both allosteric myosin inhibitors reduce crossbridge cycling downstream of genotype; see [[concepts/Cardiac-Myosin-Inhibitors|mavacamten]], [[concepts/Cardiac-Myosin-Inhibitors|aficamten]], and [[concepts/HCM-Mechanism|HCM Mechanism]].
 
 ## Knowledge Gaps
 
@@ -84,7 +84,7 @@ Truncating variants (nonsense, frameshift, splice-site) are cleared by nonsense-
 - [[entities/SCN5A]]
 - [[entities/CASQ2]]
 - [[concepts/HCM-Mechanism]]
-- [[entities/Mavacamten]]
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]]
 - [[concepts/Early-Onset-Atrial-Fibrillation]]
 - [[concepts/Genetic-Testing-in-AF]]
 - [[concepts/AAV-Gene-Delivery]]

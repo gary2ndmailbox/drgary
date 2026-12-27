@@ -2,8 +2,8 @@
 dg-publish: true
 title: "Cardiac Glycosides"
 tags: [cardiac-glycosides, digoxin, digitoxin, heart-failure, HFrEF, antiarrhythmic-drugs, drug-toxicity]
-last_updated: 2026-12-26
-aliases: ["Digoxin", "Digitoxin", "Digitalis", "Cardiac Glycosides in HFrEF"]
+last_updated: 2026-12-27
+aliases: ["Digoxin", "Lanoxin", "Digitoxin", "Digitalis", "Cardiac Glycosides in HFrEF"]
 summary: "Na+/K+-ATPase inhibitors (digoxin, digitoxin) providing positive inotropy and vagotonic AV nodal slowing; reduce HFrEF hospitalization (HR 0.79; DIGIT-HF composite HR 0.82) without mortality reduction."
 ---
 

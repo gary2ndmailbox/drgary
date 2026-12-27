@@ -2,9 +2,9 @@
 dg-publish: true
 title: "Beta-Blockers"
 tags: [beta-blockers, heart-failure, myocardial-infarction, COPD, antiarrhythmic-drugs]
-aliases: ["Beta-Adrenergic Antagonists", "Beta Blockers"]
+aliases: ["Beta-Adrenergic Antagonists", "Beta Blockers", "Bisoprolol", "Carvedilol", "Metoprolol", "Nebivolol", "Propranolol", "Nadolol", "Atenolol"]
 summary: "Class overview of beta-adrenergic receptor antagonists covering pharmacology, β1 selectivity, guideline-directed HF and cardiovascular indications, contemporary post-MI de-escalation, resistant hypertension signals, and COPD safety."
-last_updated: 2026-12-25
+last_updated: 2026-12-27
 ---
 
 # Beta-Blockers
@@ -40,21 +40,11 @@ Beyond heart failure, beta-blockers remain central for ventricular arrhythmia su
 
 ### Post-MI De-Escalation with Preserved Ejection Fraction
 
-Whereas historical pre-reperfusion trials established benefit in large MIs with LV dysfunction, modern PCI, statins, and antithrombotic therapy have reshaped the risk-benefit balance for patients with preserved LVEF. Full post-MI analysis appears on [[concepts/Beta-Blocker-Post-MI]]; the class-level evidence rests on four landmark reports:
-
-- **REDUCE-AMI** (n=5,020; LVEF ≥50%; metoprolol or bisoprolol vs no beta-blocker; median 3.5 years) showed no reduction in death or new MI (7.9% vs 8.3%; HR 0.96, 95% CI 0.79–1.16; P=0.64) and no favorable secondary endpoint ([[sources/bb-mi-reduceami-nejm-2024]]).
-- **Preplanned IPD meta-analysis** (REBOOT, REDUCE-AMI, BETAMI, DANBLOCK, CAPITAL-RCT; n=17,801; LVEF ≥50%) confirmed no benefit on death, MI, or HF (HR 0.97, 95% CI 0.87–1.07; P=0.54), contrasting with a companion LVEF 40–49% IPD meta-analysis showing a 25% risk reduction (HR 0.75, 95% CI 0.58–0.97) ([[sources/bb-mi-nejm-2026]]).
-- **ABYSS** (n=3,698; LVEF ≥40%; median 2.9 years post-MI) failed to demonstrate noninferiority of interruption (23.8% vs 21.1%; HR 1.16, 95% CI 1.01–1.33; P=0.44 for noninferiority), driven by cardiovascular hospitalizations while hard outcomes (death, MI, stroke) remained similar ([[sources/bb-mi-abyss-nejm-2024]]).
-- **SMART-DECISION** (n=2,540; LVEF ≥40%, no HF, ≥1 year prior therapy; median 4.7 years post-MI) showed noninferiority of discontinuation on death, MI, or HF hospitalization (7.2% vs 9.0%; HR 0.80, 95% CI 0.57–1.13; P=0.001 for noninferiority) ([[sources/BB-SMARTDECISION-NEJM-2026]]).
+Contemporary trials show no routine benefit for beta-blocker initiation or continuation after revascularized MI when LVEF is ≥50% without another compelling indication: [[sources/bb-mi-reduceami-nejm-2024|REDUCE-AMI]] (HR 0.96, P=0.64) and the 5-trial IPD meta-analysis (n=17,801; HR 0.97, P=0.54) were neutral at LVEF ≥50%, contrasting with benefit at LVEF 40–49% (HR 0.75; [[sources/bb-mi-nejm-2026|BBTC 2026]]). Discontinuation trials [[sources/bb-mi-abyss-nejm-2024|ABYSS]] (missed NI on CV hospitalization; HR 1.16) and [[sources/BB-SMARTDECISION-NEJM-2026|SMART-DECISION]] (met NI on hard endpoints; HR 0.80) diverge on soft hospitalizations. For the full LVEF-stratified matrix and bedside de-escalation strategy, see **[[concepts/Beta-Blocker-Post-MI|Beta-Blocker Therapy Post-MI]]**.
 
 ### Respiratory Safety in COPD
 
-Whether beta-blockers are safe in COPD hinges on the presence of a compelling cardiac indication and the specific molecule chosen. Prior observational studies suggesting reduced exacerbations and mortality with beta-blockers are now largely attributed to residual confounding and immortal time bias.
-
-- **BLOCK COPD** (n=532; moderate-to-severe COPD without a cardiac indication; extended-release metoprolol vs placebo) was stopped early for futility and safety: time to first exacerbation was unchanged (202 vs 222 days; HR 1.05; P=0.66), while hospitalizations for severe exacerbation rose sharply (HR 1.91, 95% CI 1.29–2.83) with numerically higher mortality (11 vs 5 deaths) ([[sources/metoprolol-block-copd-nejm-2019]]).
-- **Bisoprolol COPD meta-analysis** (35 RCTs; n=3,269) reported improved FEV1 (+0.46 L), FVC (+0.20 L), 6-minute walk distance, and lower inflammatory markers (IL-6, IL-8, CRP) with no excess adverse events (RR 0.83; P=0.38) ([[sources/bisoprolol-copd-jcopd-2023]]). However, 32 of 35 included trials were Chinese, only 2 were blinded, and only 2 used placebo controls, limiting certainty relative to BLOCK COPD.
-
-Consistent with ESC 2026, cardioselective beta-blockers should not be withheld or stopped during a COPD exacerbation when an established cardiac indication exists; initiating them purely for COPD without a cardiac indication is unsupported ([[sources/HF-ESC-2026]]; [[sources/metoprolol-block-copd-nejm-2019]]).
+When a compelling cardiac indication exists, prefer cardioselective agents (bisoprolol ~14:1 β1:β2, metoprolol succinate, nebivolol) and do not stop them during a COPD exacerbation ([[sources/HF-ESC-2026|ESC 2026]]). Conversely, avoid initiating beta-blockers solely for COPD prophylaxis: [[sources/metoprolol-block-copd-nejm-2019|BLOCK COPD]] stopped early for higher severe exacerbation hospitalizations (HR 1.91), whereas the lower-certainty bisoprolol meta-analysis reported improved FEV1 (+0.46 L; [[sources/bisoprolol-copd-jcopd-2023|J COPD 2023]]). See [[concepts/Beta-Blocker-Post-MI|Beta-Blocker Therapy Post-MI]] and [[entities/COPD|COPD]] for reconciliation.
 
 ## Other Subtopics & Evidences
 

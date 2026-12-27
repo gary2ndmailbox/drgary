@@ -254,8 +254,8 @@ Section 10 applies the ADA lettered evidence-grading system (**A**, **B**, **C**
 - [[entities/MASLD|MASLD]]: component of CKM syndrome alongside ASCVD, HF, and CKD
 - [[entities/Frailty-in-Cardiovascular-Disease|Frailty in Cardiovascular Disease]]: individualized BP/statin targets in older adults (>75 yr) and multimorbidity
 - [[concepts/PCSK9-Inhibitors|Alirocumab]]: PCSK9 mAb (ODYSSEY OUTCOMES, ODYSSEY ALTERNATIVE)
-- [[entities/Evolocumab|Evolocumab]]: PCSK9 mAb (FOURIER incl. T1DM, VESALIUS-CV, GAUSS 1-3)
-- [[entities/Inclisiran|Inclisiran]]: PCSK9 siRNA (ORION-1/3/10/11; ongoing CVOTs)
+- [[concepts/PCSK9-Inhibitors|Evolocumab]]: PCSK9 mAb (FOURIER incl. T1DM, VESALIUS-CV, GAUSS 1-3)
+- [[concepts/PCSK9-Inhibitors|Inclisiran]]: PCSK9 siRNA (ORION-1/3/10/11; ongoing CVOTs)
 - [[entities/Finerenone|Finerenone]]: nonsteroidal MRA (FIDELIO-DKD, FIGARO-DKD, FIDELITY, FINEARTS-HF)
 - [[entities/Semaglutide|Semaglutide]]: SC (SUSTAIN-6, FLOW, STEP-HFpEF DM, STRIDE) and oral (SOUL)
 - [[entities/Tirzepatide|Tirzepatide]]: dual GIP/GLP-1 RA (SURPASS-CVOT, SUMMIT)

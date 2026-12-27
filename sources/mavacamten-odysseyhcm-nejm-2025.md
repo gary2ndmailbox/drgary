@@ -91,7 +91,7 @@ Hypertrophic cardiomyopathy, nonobstructive HCM, mavacamten, cardiac myosin inhi
 - [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]] — mavacamten mechanism as cardiac myosin inhibitor
 
 ## Key Entities Mentioned
-- [[entities/Mavacamten]] — drug under study; established in obstructive HCM; now shown ineffective in nonobstructive HCM
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] — drug under study; established in obstructive HCM; now shown ineffective in nonobstructive HCM
 - [[entities/HCM]] — nonobstructive subtype, 30–50% of all HCM patients
 
 ## Wiki Pages Updated

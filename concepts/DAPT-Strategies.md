@@ -2,8 +2,8 @@
 dg-publish: true
 title: "DAPT Strategies in ACS and CCD"
 tags: [acute-coronary-syndrome, chronic-coronary-disease, antiplatelet-therapy, DAPT, bleeding-risk, secondary-prevention]
-last_updated: 2026-12-25
-aliases: ["DAPT", "Dual Antiplatelet Therapy"]
+last_updated: 2026-12-27
+aliases: ["DAPT", "Dual Antiplatelet Therapy", "P2Y12 Inhibitors", "Clopidogrel", "Plavix", "Ticagrelor", "Brilinta", "Prasugrel", "Effient", "Aspirin"]
 summary: "Dual antiplatelet therapy (DAPT) combines aspirin and an oral P2Y12 receptor inhibitor (clopidogrel, prasugrel, or ticagrelor) to prevent recurrent atherothrombotic events after ACS or PCI while balancing bleeding risk."
 ---
 

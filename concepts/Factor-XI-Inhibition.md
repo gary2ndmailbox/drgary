@@ -3,7 +3,7 @@ dg-publish: true
 title: "Factor XI Inhibition"
 tags: [factor-xi-inhibition, anticoagulation, asundexian, abelacimab, atrial-fibrillation, ischemic-stroke, bleeding]
 last_updated: 2026-12-27
-aliases: ["Factor XI", "Factor XIa Inhibitors", "Asundexian", "Abelacimab", "OCEANIC-STROKE", "OCEANIC-AF", "AZALEA-TIMI 71"]
+aliases: ["Factor XI", "FXI", "Factor XIa Inhibitors", "Asundexian", "Abelacimab", "Milvexian", "OCEANIC-STROKE", "OCEANIC-AF", "AZALEA-TIMI 71"]
 summary: "Hemostasis-sparing anticoagulation targeting Factor XI/XIa; contrasts cardioembolic AF failure (OCEANIC-AF) and bleeding reduction (AZALEA-TIMI 71) against the positive 2026 Phase 3 OCEANIC-STROKE trial."
 ---
 

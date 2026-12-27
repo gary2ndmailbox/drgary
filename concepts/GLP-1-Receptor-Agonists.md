@@ -2,8 +2,8 @@
 dg-publish: true
 title: "GLP-1 Receptor Agonists and Incretin (NuSH) Therapies"
 tags: [GLP-1-receptor-agonist, GIP-receptor-agonist, glucagon-receptor-agonist, NuSH-therapy, retatrutide, type-2-diabetes, chronic-kidney-disease, cardiovascular-outcomes, obesity, weight-management, cardiovascular-prevention]
-last_updated: 2026-12-25
-aliases: ["GLP-1 RA", "GLP-1 Receptor Agonists", "NuSH Therapies", "Incretin Therapies", "Retatrutide"]
+last_updated: 2026-12-27
+aliases: ["GLP-1 RA", "GLP-1", "GLP1RA", "GLP-1 Receptor Agonists", "Incretin Therapies", "NuSH Therapies", "Semaglutide", "Ozempic", "Wegovy", "Rybelsus", "Tirzepatide", "Mounjaro", "Zepbound", "Liraglutide", "Dulaglutide", "Retatrutide"]
 summary: "Comprehensive hub for GLP-1 receptor agonists, dual GIP/GLP-1 receptor agonists (tirzepatide), the ACC 2025 NuSH therapy framework, and investigational triple agonism (retatrutide), integrating FLOW, SELECT, SOUL, STEP-HFpEF, SUMMIT, ESSENCE, and TRIUMPH-1 with 2024-2027 guidelines."
 ---
 
@@ -39,40 +39,25 @@ The matrix below harmonizes stances across [[sources/Cardiovascular-Kidney-Metab
 
 ### Major Cardiovascular Outcome Trials and Oral vs Injectable Formulations
 
-Across dedicated cardiovascular outcome trials (CVOTs) in type 2 diabetes (T2DM) and obesity, long-acting GLP-1 receptor agonists reduced 3-point major adverse cardiovascular events (MACE), whereas lixisenatide and extended-release exenatide (EXSCEL) were not superior to placebo ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]).
-
-- **Liraglutide (LEADER, T2DM high CV risk, n=9,340):** MACE HR 0.87 (95% CI 0.78-0.97; P=0.01 superiority), the first GLP-1 RA CVOT demonstrating superiority ([[sources/weight-mx-acc-2025|ACC 2025]]).
-- **Subcutaneous semaglutide (SUSTAIN-6, T2DM high CV risk, n=3,297):** MACE HR 0.74 (95% CI 0.58-0.95; P=0.02) over 2.1 years ([[sources/weight-mx-acc-2025|ACC 2025]]).
-- **Dulaglutide (REWIND, T2DM, n=9,901):** MACE HR 0.88 (P=0.026); albiglutide (Harmony Outcomes) and efpeglenatide (AMPLITUDE-O) also demonstrated CV benefit ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]).
-- **[[sources/Semaglutide-Cardiovascular-Obesity-NEJM-2023|SELECT]] (SC semaglutide 2.4 mg, CVD + BMI >=27 kg/m2, no T2DM, n=17,604):** Over 39.8 months, MACE dropped 20% (6.5% vs 8.0%; HR 0.80, 95% CI 0.72-0.90; P<0.001; NNT 67) with -8.51 percentage-point weight difference (-9.1 kg per ACC 2025), establishing MACE benefit independent of diabetes status.
-- **[[sources/oral-semaglutide-soul-nejm-2025|SOUL]] (oral semaglutide 14 mg daily, T2DM + ASCVD/CKD, n=9,650):** Over median 49.5 months, 3-point MACE fell 14% (HR 0.86, 95% CI 0.77-0.96; P=0.006; 3-year NNT 50), driven by nonfatal MI (HR 0.74), the first oral GLP-1 RA achieving CV superiority.
+Across dedicated CVOTs in type 2 diabetes and obesity, long-acting GLP-1 RAs reduced 3-point MACE (liraglutide LEADER HR 0.87; dulaglutide REWIND HR 0.88; albiglutide and efpeglenatide positive), whereas lixisenatide and exenatide ER (EXSCEL) were neutral ([[sources/weight-mx-acc-2025|ACC 2025]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]). For detailed trial tables on semaglutide (SUSTAIN-6, [[sources/Semaglutide-Cardiovascular-Obesity-NEJM-2023|SELECT]], [[sources/oral-semaglutide-soul-nejm-2025|SOUL]]), see [[entities/Semaglutide|Semaglutide]].
 
 | Parameter | Oral Semaglutide (Rybelsus) | Injectable Semaglutide (Ozempic / Wegovy) |
 | --- | --- | --- |
-| Bioavailability and dosing | • 0.4-1% bioavailability<br>• Max 14 mg once daily orally<br>• Requires fasting, <=120 mL water, and 30-min pre-meal delay | • 89% bioavailability<br>• Once-weekly SC injection<br>• 0.5-1.0 mg (T2DM) or 2.4 mg (obesity) |
-| Cardiovascular outcomes | • SOUL MACE HR 0.86 (P=0.006)<br>• Achieves comparable MACE reduction despite 100-fold lower bioavailability | • SUSTAIN-6 MACE HR 0.74 (T2DM)<br>• SELECT MACE HR 0.80 (obesity + CVD, no T2DM)<br>• FLOW MACE HR 0.82 (T2DM + CKD) |
-| Kidney outcomes and preference | • SOUL 5-point kidney composite HR 0.91 (P=0.19; baseline eGFR 73.8)<br>• Surveys favor oral route when injection hesitancy exists | • FLOW major kidney composite HR 0.76 (P=0.0003; baseline eGFR 47.0)<br>• Established preferred route for nephroprotection |
+| Bioavailability and dosing | • 0.4-1% bioavailability<br>• Max 14 mg daily (fasting, <=120 mL water, 30 min pre-meal) | • 89% bioavailability<br>• Once-weekly SC: 0.5-1.0 mg (T2DM) or 2.4 mg (obesity) |
+| Cardiovascular outcomes | • SOUL MACE HR 0.86 (P=0.006; NNT 50)<br>• Comparable MACE drop despite lower bioavailability | • SUSTAIN-6 HR 0.74; SELECT HR 0.80 (no T2DM, NNT 67)<br>• FLOW MACE HR 0.82 (T2DM + CKD) |
+| Kidney outcomes and route | • SOUL kidney composite HR 0.91 (P=0.19; eGFR 73.8)<br>• Preferred when injection hesitancy exists | • FLOW kidney composite HR 0.76 (P=0.0003; eGFR 47.0)<br>• Preferred route for nephroprotection |
 
 ### Nephroprotection (FLOW and SOUL)
 
-**Clinical rationale:** Residual kidney failure and cardiovascular mortality remain high in T2DM with chronic kidney disease (CKD) despite renin-angiotensin system (RAS) inhibitors, SGLT2 inhibitors, and nonsteroidal MRAs; FLOW establishes GLP-1 receptor agonism as a fourth foundational cardiorenal pillar in albuminuric diabetic CKD.
-
-- **[[sources/Semaglutide-Chronic-Kidney-NEJM-2024|FLOW]] (SC semaglutide 1.0 mg weekly, T2DM + CKD, n=3,533, baseline eGFR 47.0 mL/min/1.73 m2):** Stopped early at median 3.4 years, semaglutide lowered the primary kidney/CV composite by 24% (18.7% vs 23.2%; HR 0.76, 95% CI 0.66-0.88; P=0.0003; 3-year NNT 20), slowed total annual eGFR decline by 1.16 mL/min/1.73 m2/year (P<0.001), reduced 3-point MACE (HR 0.82; P=0.029), cut all-cause mortality (HR 0.80; P=0.01), and lowered UACR by 32% relative to placebo. Cystatin C-based and creatinine-based eGFR changes at week 104 were concordant (+3.39 vs +3.30 mL/min/1.73 m2), confirming true filtration preservation independent of muscle loss.
-- **SGLT2i background in FLOW:** Only 15.6% used SGLT2 inhibitors at baseline (HR 1.07, 95% CI 0.69-1.67 vs HR 0.73 without SGLT2i), leaving the interaction underpowered with no formal heterogeneity signal.
-- **[[sources/oral-semaglutide-soul-nejm-2025|SOUL]] comparison (oral semaglutide 14 mg daily, eGFR 73.8 mL/min/1.73 m2):** The confirmatory kidney composite was neutral (HR 0.91, 95% CI 0.80-1.05; P=0.19), likely reflecting higher baseline eGFR, fewer kidney events (CV death comprised 71.2% of the composite), and 100-fold lower oral bioavailability (0.4-1% vs 89%).
+**Clinical rationale:** [[sources/Semaglutide-Chronic-Kidney-NEJM-2024|FLOW]] establishes SC semaglutide 1.0 mg weekly as a fourth cardiorenal pillar in albuminuric diabetic CKD (baseline eGFR 47.0: primary kidney/CV composite HR 0.76, P=0.0003, 3-y NNT 20; death HR 0.80; cystatin C-confirmed eGFR slope +1.16 mL/min/1.73 m²/y), whereas oral [[sources/oral-semaglutide-soul-nejm-2025|SOUL]] (eGFR 73.8) was neutral on its kidney composite (HR 0.91, P=0.19). Background SGLT2i use in FLOW was only 15.6% (HR 1.07 vs 0.73 without; underpowered). Full trial breakdowns sit on [[entities/Semaglutide|Semaglutide]].
 
 ### Heart Failure With Preserved Ejection Fraction and Obesity
 
-- **[[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]] (SC semaglutide 2.4 mg, obesity-HFpEF without T2DM, n=529, 52 wk):** Dual primary endpoints improved significantly with KCCQ-CSS +7.8 points and body weight -10.7 percentage points (both P<0.001), alongside 6MWD +20.3 m and CRP ratio 0.61.
-- **[[sources/semaglutide-stephfpef-dm-nejm-2024|STEP-HFpEF DM]] (SC semaglutide 2.4 mg, obesity-HFpEF + T2DM, n=616, 52 wk):** KCCQ-CSS improved +7.3 points and weight fell -6.4 percentage points (both P<0.001), with 6MWD +14.3 m, win ratio 1.58, and CRP ratio 0.67; benefit was directionally consistent but attenuated in SGLT2i users (KCCQ +5.3 vs +8.3).
-- **[[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]] (tirzepatide up to 15 mg weekly, obesity-HFpEF, n=731, 104 wk):** First hard-outcome benefit in obesity-HFpEF, cutting CV death or worsening HF by 38% (HR 0.62, 95% CI 0.41-0.95; P=0.026) and raising KCCQ-CSS by +6.9 points.
-- **[[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]]:** Recommends semaglutide or tirzepatide for symptomatic HFpEF with BMI >=30 kg/m2 alongside exercise and nutritional support to mitigate sarcopenic obesity; neither BMI <30 nor mortality reduction is established.
+In obesity-HFpEF, SC semaglutide 2.4 mg improved symptoms and weight in [[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]] (KCCQ-CSS +7.8, weight −10.7 pp) and [[sources/semaglutide-stephfpef-dm-nejm-2024|STEP-HFpEF DM]] (+7.3, −6.4 pp; attenuated with SGLT2i), while [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]] gave the first hard-outcome reduction with tirzepatide (CV death or WHF HR 0.62, P=0.026; KCCQ +6.9). [[sources/HFpEF-ACC-JACC-2026|ACC 2026 HFpEF ECDP]] endorses either agent at BMI >=30 kg/m² with exercise and nutrition support. Full individual-trial data sit on [[entities/Semaglutide|Semaglutide]] and [[entities/Tirzepatide|Tirzepatide]].
 
 ### Liver Disease (MASLD and MASH)
 
-- **Semaglutide (ESSENCE phase 3, n=800, MASH F2-F3, 72 wk):** Met both histologic co-primary endpoints, with 32.7% vs 16.1% achieving combined MASH resolution and fibrosis reduction; a phase 2b trial in compensated cirrhosis (n=71) failed to improve fibrosis or resolve MASH ([[sources/masld-nejm-2025|masld-nejm-2025]]).
-- **Tirzepatide (SYNERGY-NASH phase 2b, n=190, F2-F3, 52 wk):** MASH resolution occurred in 56-62% vs 44% placebo and >=1-stage fibrosis reduction in 51-55% vs 30% ([[sources/masld-nejm-2025|masld-nejm-2025]]).
-- **Retatrutide (phase 2a substudy):** Delivered substantial liver-fat reduction, the largest reported for an incretin-based therapy at the time of review ([[sources/masld-nejm-2025|masld-nejm-2025]]).
+Both SC semaglutide (ESSENCE phase 3, F2-F3: 32.7% vs 16.1% combined resolution + fibrosis improvement; ineffective in cirrhosis) and tirzepatide (SYNERGY-NASH phase 2b: 56-62% resolution vs 44%) show pre-cirrhotic MASH benefit, while retatrutide delivered substantial phase 2a liver-fat reduction ([[sources/masld-nejm-2025|NEJM 2025]]). Detailed histologic tables appear on [[entities/Semaglutide|Semaglutide]] and [[entities/Tirzepatide|Tirzepatide]].
 
 ### ACC 2025 NuSH Therapy Framework and Practical Prescribing
 

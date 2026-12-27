@@ -112,8 +112,8 @@ P<0.001 for all four co-primary endpoints
 - [[concepts/Familial-Hypercholesterolemia]] — HeFH enrolled in both trials; COR 2a in FH patients not at goal
 
 ## Key Entities Mentioned
-- [[entities/Inclisiran]] — the drug studied; ORION-10/11 are the Phase 3 efficacy/safety trials
-- [[entities/Evolocumab]] and [[concepts/PCSK9-Inhibitors|Alirocumab]] — mAb comparator class context
+- [[concepts/PCSK9-Inhibitors|Inclisiran]] — the drug studied; ORION-10/11 are the Phase 3 efficacy/safety trials
+- [[concepts/PCSK9-Inhibitors|Evolocumab]] and [[concepts/PCSK9-Inhibitors|Alirocumab]] — mAb comparator class context
 
 ## Wiki Pages Updated
 - `wiki/sources/inclisiran-orion-nejm-2020.md` — created (this file)

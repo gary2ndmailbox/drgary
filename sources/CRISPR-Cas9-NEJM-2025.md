@@ -115,9 +115,9 @@ Percent change in ANGPTL3 was measured at 30 days; lipid biomarker changes are r
 - [[concepts/Hypertriglyceridemia-Management|APOC3 Inhibition]] — parallel hepatically-targeted TG-lowering pathway
 
 ## Key Entities Mentioned
-- [[entities/CTX310]] — the investigational drug product itself
+- [[concepts/ANGPTL3-Inhibition|CTX310]] — the investigational drug product itself
 - [[concepts/ANGPTL3-Inhibition|Evinacumab]] — anti-ANGPTL3 monoclonal antibody; efficacy benchmarks directly comparable to CTX310 in this trial
-- [[entities/CTX310]] — sponsor and developer of CTX310 (also CTX320 for Lp(a), CTX340 for AGT)
+- [[concepts/ANGPTL3-Inhibition|CTX310]] — sponsor and developer of CTX310 (also CTX320 for Lp(a), CTX340 for AGT)
 - [[concepts/Familial-Hypercholesterolemia]] — enrolled population and primary future indication
 
 ## Wiki Pages Updated

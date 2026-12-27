@@ -2,7 +2,8 @@
 dg-publish: true
 title: "CETP Inhibitors"
 tags: [dyslipidemia, CETP-inhibitor, LDL-cholesterol, lipid-lowering-therapy, ASCVD]
-last_updated: 2026-12-25
+last_updated: 2026-12-27
+aliases: ["CETP", "CETPi", "Obicetrapib"]
 summary: "Mechanism, predecessor trial failures (torcetrapib, dalcetrapib, evacetrapib, anacetrapib), obicetrapib pharmacology and BROADWAY phase 3 results, and ongoing BROOKLYN cardiovascular outcomes positioning."
 ---
 

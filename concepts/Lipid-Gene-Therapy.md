@@ -10,7 +10,7 @@ summary: "Hepatocyte-targeted LNP/GalNAc gene editing therapies (PCSK9, ANGPTL3,
 
 ## Introduction
 
-Lipid gene therapy delivers permanent in vivo genome edits to hepatically expressed lipoprotein genes (*PCSK9*, *ANGPTL3*, *LPA*, *APOC3*) via lipid nanoparticles (LNPs) or GalNAc conjugates ([[sources/gene-editing-acc-2026|ACC 2026 Gene Editing]], rating: very high). Exploiting naturally protective human loss-of-function alleles, single-infusion Phase 1 candidates (`VERVE-102`, [[entities/CTX310|CTX310]]) achieved durable LDL-C reductions of 49–62%, though multi-decade safety and outcomes remain unproven ([[sources/verve102-pcsk9-nejm-2026|VERVE-102 NEJM 2026]], rating: high).
+Lipid gene therapy delivers permanent in vivo genome edits to hepatically expressed lipoprotein genes (*PCSK9*, *ANGPTL3*, *LPA*, *APOC3*) via lipid nanoparticles (LNPs) or GalNAc conjugates ([[sources/gene-editing-acc-2026|ACC 2026 Gene Editing]], rating: very high). Exploiting naturally protective human loss-of-function alleles, single-infusion Phase 1 candidates (`VERVE-102`, [[concepts/ANGPTL3-Inhibition|CTX310]]) achieved durable LDL-C reductions of 49–62%, though multi-decade safety and outcomes remain unproven ([[sources/verve102-pcsk9-nejm-2026|VERVE-102 NEJM 2026]], rating: high).
 
 ## Summary of Guidelines and Expert Consensus
 
@@ -29,7 +29,7 @@ Sources: [[sources/gene-editing-acc-2026|ACC 2026 Gene Editing]] (very high), [[
 | --- | --- | --- | --- |
 | **`VERVE-102` / Heart-2** (*PCSK9*) | Adenine base editor (`ABE8.8`), GalNAc-LNP | Phase 1 (`NCT06164730`, n=35): at 1.0 mg/kg **PCSK9 −88%, LDL-C −62% (−78 mg/dL, 128→51)**; stable ≥18 mo (n=15 ≥1 y) | 0 DLTs/deaths/thrombocytopenia; 20% mild IRR; ALT ≤2.4× ULN in 3/35 (resolved d8) |
 | **`YOLT-101` / `ART002`** (*PCSK9*) | LNP editing / silencing | Phase 1: >50% LDL-C reduction in small cohorts | Early clinical safety follow-up |
-| **[[entities/CTX310\|CTX310]]** (*ANGPTL3*) | CRISPR-Cas9 nuclease, LNP | Phase 1A (n=15): 0.8 mg/kg (n=4) **LDL-C −48.9%, TG −55.2% (60 d)**; ANGPTL3 −73.2% (30 d) | 0 DLTs/related SAEs; 1 unrelated death d179 (0.1 mg/kg); 0.7 mg/kg had deeper protein drop (−79.7%) yet less lipid drop |
+| **[[concepts/ANGPTL3-Inhibition\|CTX310]]** (*ANGPTL3*) | CRISPR-Cas9 nuclease, LNP | Phase 1A (n=15): 0.8 mg/kg (n=4) **LDL-C −48.9%, TG −55.2% (60 d)**; ANGPTL3 −73.2% (30 d) | 0 DLTs/related SAEs; 1 unrelated death d179 (0.1 mg/kg); 0.7 mg/kg had deeper protein drop (−79.7%) yet less lipid drop |
 | **`VERVE-201` / Pulse-1** (*ANGPTL3*) | Adenine base editor, GalNAc-LNP | Phase 1b (`NCT06451770`) | HoFH focus (LDLR-independent pathway) |
 | **`CTX320` / `VERVE-301`** (*LPA*) | Cas9 nuclease / base edit | Preclinical NHP: **Lp(a) −94% at 7 mo**; Phase 1 initiating | Targets Lp(a), untouched by statins/PCSK9i |
 | **`CS-121`** (*APOC3*) | Base editing | Phase 1 (`NCT07176923`) | Familial chylomicronemia syndrome |
@@ -51,7 +51,7 @@ Sources: [[sources/verve102-pcsk9-nejm-2026|VERVE-102 NEJM 2026]], [[sources/CRI
 ## Related Topics & Sources
 
 ### Related Topics
-- [[concepts/Cardiogenetics]] · [[concepts/Cardiac-Gene-Editing]] · [[entities/CTX310]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Gene-Silencing-Therapy]]
+- [[concepts/Cardiogenetics]] · [[concepts/Cardiac-Gene-Editing]] · [[concepts/ANGPTL3-Inhibition|CTX310]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Gene-Silencing-Therapy]]
 - [[concepts/Dyslipidemia-Management]] · [[concepts/Familial-Hypercholesterolemia]] · [[entities/ATTR-Amyloidosis]]
 
 ### Sources

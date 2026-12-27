@@ -113,7 +113,7 @@ hypertrophic cardiomyopathy (HCM), sudden cardiac death (SCD), ion channel, reen
 - [[entities/HCM]] — central subject of the review
 - [[entities/MYBPC3]] — most common HCM mutation gene; 50% of identified cases
 - [[entities/MYH7]] — second most common; high-risk mutations (R403Q, R453C, G716R, R719W) for SCD
-- [[entities/Mavacamten]] — myosin ATPase inhibitor; PIONEER-, EXPLORER-, MAVERICK-, VALOR-HCM trials
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] — myosin ATPase inhibitor; PIONEER-, EXPLORER-, MAVERICK-, VALOR-HCM trials
 - [[entities/RYR2]] — RyR2-MYBPC3 interaction in HCM; RyR hyperphosphorylation; CaMKII
 
 ## Limitations of the Document

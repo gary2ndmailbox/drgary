@@ -58,7 +58,7 @@ Cardiac myosin inhibitors must never be co-administered with disopyramide, thoug
 - **SEQUOIA-HCM:** Aficamten raised peak VO2 by 1.7 ml/kg/min and reduced Valsalva gradients by 50 mmHg, with gradients, KCCQ-CSS, and LVEF reverting toward baseline during a 4-week washout ([[sources/aficamten-sequoiahcm-nejm-2024|SEQUOIA-HCM]], rating: very high).
 - **MAPLE-HCM:** Aficamten monotherapy outperformed metoprolol on peak VO2 and gradient reduction, while metoprolol lowered heart rate by 23.4 bpm with only a -3.8 mmHg gradient change and rising NT-proBNP and LAVi ([[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]], rating: very high).
 
-For drug-specific pharmacology, dosing, REMS rules, and head-to-head comparisons, see [[entities/Mavacamten|Mavacamten]] and [[entities/Aficamten|Aficamten]].
+For drug-specific pharmacology, dosing, REMS rules, and head-to-head comparisons, see [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] and [[concepts/Cardiac-Myosin-Inhibitors|Aficamten]].
 
 ## Other Subtopics & Evidences
 
@@ -85,8 +85,8 @@ Verapamil illustrates phenotype-specific framing: [[sources/esc-cmp-2023|ESC 202
 
 **Related Topics**
 - [[entities/HCM|Hypertrophic Cardiomyopathy (HCM)]]
-- [[entities/Mavacamten|Mavacamten]]
-- [[entities/Aficamten|Aficamten]]
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]]
+- [[concepts/Cardiac-Myosin-Inhibitors|Aficamten]]
 - [[concepts/Septal-Reduction-Therapy|Septal Reduction Therapy]]
 - [[concepts/Aortic-Stenosis|Aortic Stenosis]]
 - [[entities/Cardiac-Glycosides|Cardiac Glycosides]]

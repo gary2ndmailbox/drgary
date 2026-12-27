@@ -84,7 +84,7 @@ Hypertrophic cardiomyopathy, mavacamten, cardiac myosin inhibitor, LVOT gradient
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — pVO2 and VE/VCO2 slope used as endpoints
 
 ## Key Entities Mentioned
-- [[entities/Mavacamten]] — pivotal phase 3 efficacy and safety data
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] — pivotal phase 3 efficacy and safety data
 - [[entities/HCM]] — disease under study
 
 ## Wiki Pages Updated

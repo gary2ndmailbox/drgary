@@ -2,8 +2,8 @@
 dg-publish: true
 title: "NOAC Management in Atrial Fibrillation"
 tags: [atrial-fibrillation, anticoagulation, noac, doac, stroke-prevention, pharmacokinetics]
-last_updated: 2026-12-25
-aliases: ["DOAC", "NOAC", "Direct Oral Anticoagulants", "Blood Thinners"]
+last_updated: 2026-12-27
+aliases: ["NOAC", "DOAC", "NOACs", "DOACs", "Direct Oral Anticoagulants", "Blood Thinners", "Apixaban", "Eliquis", "Rivaroxaban", "Xarelto", "Dabigatran", "Pradaxa", "Edoxaban", "Lixiana", "Savaysa"]
 summary: "Practical clinical reference for eligibility, Cockcroft-Gault dosing, organ dysfunction, drug interactions, plasma assays, periprocedural interruption, reversal, switching, and post-guideline RCT updates for the four NOACs/DOACs in atrial fibrillation."
 ---
 
@@ -188,17 +188,7 @@ Rapid DOAC offset eliminates perioperative heparin bridging, early post-stroke i
 
 **Acute ischemic stroke and post-stroke initiation:** IV thrombolysis may proceed if NOAC level is undetectable or last intake >48 h (normal renal function), after **idarucizumab reversal** for dabigatran, or (in selected FXa cases) 24–48 h post-dose / calibrated level <30 ng/mL; endovascular thrombectomy proceeds regardless ([[sources/2021-European-Heart-Europace-2021|EHRA 2021 NOAC Guide]]). **Do not bridge with heparin** (COR 3; [[sources/ais-aha-2026|AHA 2026 AIS]]). In [[sources/elan-doac-timing-nejm-2023|ELAN]] (n=2,013, median NIHSS 3), imaging-guided early DOAC (≤48 h minor/moderate) yielded a 30-day composite of 2.9% vs 4.1% (RD −1.18 pp, 95% CI −2.84 to 0.47; sICH 0.2% both arms). Complementing ELAN, [[sources/Optimal-Timing-Anticoagulation-Lancet-2024|OPTIMAS]] *(supplementary)* (n=3,621 mITT UK patients) confirmed noninferiority of early (≤4 d) versus delayed (7–14 d) DOAC at 90 days (3.3% vs 3.3%; NI P=0.0003; sICH 0.6% vs 0.7%). Synthesizing these trials with CATALYST (n=5,441; 30-d OR 0.70), [[sources/AF2-APHRS-2026|APHRS 2026 Part II]] assigns **early DOAC ≤4 d for minor-to-moderate stroke (NIHSS ≤15) Class I/A** (superseding 2021 EHRA bands). See [[concepts/AF-Special-Populations]] and [[entities/Ischemic-Stroke]].
 
-**AF with CAD and ACS/PCI:** Four post-PCI RCTs (PIONEER AF-PCI, RE-DUAL PCI, AUGUSTUS, ENTRUST-AF PCI) established that DOAC plus P2Y12 inhibitor (predominantly clopidogrel) reduces major bleeding ~40%–42% vs VKA triple therapy.
-
-| Clinical Setting | Default Timeline | Key Modifiers and Evidence |
-|---|---|---|
-| **Elective PCI (CCS)** | Triple ≤1 wk → Dual (NOAC + clopidogrel) to 6 mo → NOAC monotherapy | • New-generation DES + routine PPI<br>• Extend triple up to 30 d only if high stent-thrombosis risk |
-| **ACS with PCI** | Triple ≤1 wk → Dual to 12 mo (6 mo if high bleed risk) → NOAC monotherapy | • Avoid ticagrelor/prasugrel in triple therapy<br>• Rivaroxaban 15 mg QD (10 mg CrCl 30–49) used in PIONEER AF-PCI |
-| **Medically managed NSTE-ACS** | Dual (NOAC + clopidogrel) → NOAC monotherapy at 6–12 mo | Avoid triple therapy |
-| **Chronic coronary syndrome (≥1 yr)** | **NOAC monotherapy** (Class I/A) | • [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019\|AFIRE]] (rivaroxaban)<br>• [[sources/edoxaban-af-cad-nejm-2024\|EPIC-CAD]] (edoxaban ≥6 mo CCS)<br>• [[sources/adapt-af-des-nejm-2026\|ADAPT AF-DES]] (DOAC ≥12 mo) |
-| **Post-CABG / LV thrombus** | • SAPT + NOAC then monotherapy at 1 yr (CABG)<br>• **VKA** for LV thrombus | • Avoid triple post-CABG<br>• Reserve off-label NOAC in LV thrombus only if INR impossible |
-
-As supplementary evidence for shorter dual therapy, [[sources/Month-Versus-12-Lancet-2026|OPTIMA-AF]] *(supplementary)* (n=1,079 Japanese, ~94% CCS) met noninferiority for death/thromboembolism (5.4% vs 4.3%; HR 1.25) and halved major/CRNM bleeding (4.5% vs 8.8%; HR 0.50, P=0.0041; NNT ~23) with 1-month vs 12-month dual therapy post-DES (see [[concepts/AF-Stable-CAD-Antithrombotic]]).
+**AF with CAD and ACS/PCI:** Four post-PCI RCTs (PIONEER AF-PCI, RE-DUAL PCI, AUGUSTUS, ENTRUST-AF PCI) established ~40%–42% lower major bleeding with DOAC plus P2Y12 inhibitor (mostly clopidogrel) vs VKA triple therapy: keep triple therapy ≤1 wk (up to 30 d if high stent-thrombosis risk), step down to dual therapy (6 mo elective CCS; 6–12 mo ACS), and transition to **NOAC monotherapy at ≥1 yr** (Class I/A; [[sources/Antithrombotic-Therapy-Atrial-NEJM-2019|AFIRE]], [[sources/edoxaban-af-cad-nejm-2024|EPIC-CAD]], [[sources/adapt-af-des-nejm-2026|ADAPT AF-DES]]). For the full post-PCI timeline matrix, OPTIMA-AF ([[sources/Month-Versus-12-Lancet-2026|OPTIMA-AF]]), post-CABG, and LV thrombus (VKA) protocols, see **[[concepts/AF-Stable-CAD-Antithrombotic|AF and Stable CAD Antithrombotic Therapy]]**.
 
 **AF catheter ablation:** Perform ablation under **uninterrupted or minimally interrupted** NOAC (Class I/A; ACT 300–350 s; resume 3–5 h post-sheath; [[sources/2021-European-Heart-Europace-2021|EHRA 2021 NOAC Guide]]). For long-term OAC, [[sources/AF-ESC-2024|ESC 2024 AF]] and [[sources/AF-AHA-2023|AHA 2023 AF]] continue indefinitely by stroke score, whereas [[sources/Antithrombotic-Therapy-Successful-NEJM-2026|OCEAN]] (n=1,284, ≥1 yr AF-free, mean CHA2DS2-VASc 2.2) showed rivaroxaban 15 mg QD was not superior to aspirin for stroke/SE/covert infarct ≥15 mm (0.8% vs 1.4%; RR 0.56, 95% CI 0.19–1.65; P=0.28) and raised CRNM bleeding (5.5% vs 1.6%; HR 3.51). Similarly, [[sources/Anticoagulation-Discontinuation-Catheter-JAMA-2025|ALONE-AF]] *(supplementary)* (n=840 South Koreans, mean CHA2DS2-VASc 2.1) lowered 2-year stroke/SE/major bleeding after stopping OAC vs continuing DOAC (0.3% vs 2.2%; AD −1.9 pp; P=0.02; NNT 53), driven by fewer major bleeds (0 vs 1.4%). Citing both trials, [[sources/AF2-APHRS-2026|APHRS 2026 Part II]] adds a **Class IIb/A** cessation option at CHA2DS2-VASc 0–2 under continuous surveillance (see [[concepts/Catheter-Ablation-AF]]).
 

@@ -65,7 +65,7 @@ Unlike Hunter syndrome, heterozygous women with AFD should be managed as **patie
 
 ## Other Subtopics & Evidences
 
-- **Cardiomyopathy mimicry and misused HCM tools:** Because ~0.9% of screened LVH patients have AFD, underimplemented pre-treatment α-Gal A testing risks inappropriate exposure to sarcomeric therapies such as [[entities/Mavacamten|mavacamten]] or unvalidated [[concepts/HCM-Risk-SCD|HCM Risk-SCD]] calculators ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/fabry-ehj-2024|EHJ 2024 Fabry]]).
+- **Cardiomyopathy mimicry and misused HCM tools:** Because ~0.9% of screened LVH patients have AFD, underimplemented pre-treatment α-Gal A testing risks inappropriate exposure to sarcomeric therapies such as [[concepts/Cardiac-Myosin-Inhibitors|mavacamten]] or unvalidated [[concepts/HCM-Risk-SCD|HCM Risk-SCD]] calculators ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/fabry-ehj-2024|EHJ 2024 Fabry]]).
 - **ERT paradox in cardiac MRI and histology:** A systematic review noted a meta-analysis of 11 cardiac MRI studies in which ERT augmented LGE, alongside biopsy findings of vacuolization, disarray, cell death, and fibrosis after ≥18 months of therapy ([[sources/fabry-pcvd-2025|PCVD 2025 Fabry]]). Whether this reflects natural progression, selection bias, or direct harm remains unresolved.
 - **Amiodarone contraindication:** [[entities/Amiodarone|Amiodarone]] interferes with lysosomal function, worsens enzymatic deficiency, and may attenuate ERT and migalastat efficacy ([[sources/fabry-ehj-2024|EHJ 2024 Fabry]]).
 

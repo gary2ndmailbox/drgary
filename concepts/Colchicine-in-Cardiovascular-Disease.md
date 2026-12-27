@@ -2,8 +2,8 @@
 dg-publish: true
 title: "Colchicine in Cardiovascular Disease"
 tags: [colchicine, anti-inflammatory-therapy, secondary-prevention, acute-myocardial-infarction, coronary-artery-disease]
-last_updated: 2026-12-25
-aliases: ["Low-Dose Colchicine", "LoDoCo2", "COLCOT", "CLEAR"]
+last_updated: 2026-12-27
+aliases: ["Low-Dose Colchicine", "Colchicine", "Lodoco", "Colcrys", "LoDoCo2", "COLCOT", "CLEAR"]
 summary: "Low-dose colchicine (0.5 mg daily) targets NLRP3 inflammasome-mediated vascular inflammation; early positive coronary trials (COLCOT, LoDoCo2) contrast with three neutral recent trials (CLEAR, CHANCE-3, CONVINCE)."
 ---
 

@@ -77,7 +77,7 @@ In 10,225 HCM patients followed for a median of 6.2 years, 18% underwent septal 
 
 **Related Topics**
 - [[entities/HCM|Hypertrophic Cardiomyopathy (HCM)]]
-- [[entities/Mavacamten|Mavacamten]]
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]]
 - [[concepts/LVOTO|Left Ventricular Outflow Tract Obstruction (LVOTO)]]
 - [[concepts/HCM-Risk-SCD|HCM Risk-SCD]]
 

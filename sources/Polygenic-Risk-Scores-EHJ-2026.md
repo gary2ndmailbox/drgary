@@ -90,7 +90,7 @@ Genomics; Cardiology; Polygenic risk scores; Clinical trials
 - [[entities/Ischemic-Stroke]] (GigaStroke Consortium multi-ancestry PRS)
 - [[entities/TTN]] (titin truncating and loss-of-function variant penetrance modulation)
 - [[concepts/PCSK9-Inhibitors|Alirocumab]] (ODYSSEY OUTCOMES post hoc CAD-PRS stratification)
-- [[entities/Evolocumab]] (FOURIER post hoc CAD-PRS stratification)
+- [[concepts/PCSK9-Inhibitors|Evolocumab]] (FOURIER post hoc CAD-PRS stratification)
 - MI-GENES trial (sole prospective randomized trial of CAD-PRS disclosure, n=203)
 - JUPITER, ASCOT, CARE, PROVE IT-TIMI 22, WOSCOPS (post hoc statin PRS analyses)
 - ALLHAT (retrospective SBP-PRS analysis for chlorthalidone)

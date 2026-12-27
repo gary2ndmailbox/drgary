@@ -90,7 +90,7 @@ Hypertension; RNA interference; small interfering RNA; angiotensinogen; renin–
 ## Key Entities Mentioned
 - [[entities/Hypertension]]
 - [[entities/Zilebesiran]]
-- [[entities/Inclisiran]]
+- [[concepts/PCSK9-Inhibitors|Inclisiran]]
 
 ## Wiki Pages Updated
 - [[entities/Zilebesiran]]

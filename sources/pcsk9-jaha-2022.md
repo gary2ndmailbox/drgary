@@ -95,7 +95,7 @@ atherosclerosis, PCSK9, inflammation, TLR4, NF-κB, oxidized LDL, foam cells, re
 - [[concepts/Atherosclerosis-Pathophysiology]] — comprehensive overview of plaque initiation, oxidation, foam cell formation, and PCSK9's role in the inflammatory cycle
 
 ## Key Entities Mentioned
-- [[entities/Evolocumab]] — antioxidant effect in vitro (H2O2 model); but no CRP reduction in FOURIER
+- [[concepts/PCSK9-Inhibitors|Evolocumab]] — antioxidant effect in vitro (H2O2 model); but no CRP reduction in FOURIER
 
 ## Wiki Pages Updated
 - Created: `wiki/sources/pcsk9-jaha-2022.md`

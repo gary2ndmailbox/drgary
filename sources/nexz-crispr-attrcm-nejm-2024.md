@@ -82,14 +82,14 @@ ATTR cardiomyopathy, CRISPR-Cas9, nexiguran ziclumeran, NTLA-2001, transthyretin
 ## Key Concepts Mentioned
 - [[concepts/Cardiac-Gene-Editing|CRISPR Cas9 in Channelopathies]] — CRISPR-Cas9 gene editing technology; this paper represents first clinical application in ATTR-CM
 - [[entities/ATTR-Amyloidosis]] — disease entity and indication
-- [[entities/Nexiguran-Ziclumeran]] — the investigational therapy described in this paper
+- [[concepts/TTR-Silencer-and-Editing-Therapy|Nexiguran Ziclumeran]] — the investigational therapy described in this paper
 - [[concepts/TTR-Stabilizer-Therapy]] — comparator drug class requiring lifelong dosing vs single-dose gene editing
 
 ## Key Entities Mentioned
-- [[entities/Nexiguran-Ziclumeran]] — CRISPR-Cas9 LNP investigational TTR gene knockout therapy; sponsor Intellia Therapeutics/Regeneron
+- [[concepts/TTR-Silencer-and-Editing-Therapy|Nexiguran Ziclumeran]] — CRISPR-Cas9 LNP investigational TTR gene knockout therapy; sponsor Intellia Therapeutics/Regeneron
 - [[entities/ATTR-Amyloidosis]] — disease entity; both ATTRwt and ATTRv included
-- [[entities/Vutrisiran]] — comparator RNAi agent (referenced for TTR knockdown magnitude comparison)
-- [[entities/Vutrisiran|Patisiran]] — comparator RNAi agent (referenced for TTR knockdown magnitude comparison)
+- [[concepts/TTR-Silencer-and-Editing-Therapy|Vutrisiran]] — comparator RNAi agent (referenced for TTR knockdown magnitude comparison)
+- [[concepts/TTR-Silencer-and-Editing-Therapy|Patisiran]] — comparator RNAi agent (referenced for TTR knockdown magnitude comparison)
 
 ## Wiki Pages Updated
 - Created `wiki/sources/nexz-crispr-attrcm-nejm-2024.md`

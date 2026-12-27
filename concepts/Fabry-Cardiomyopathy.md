@@ -87,7 +87,7 @@ For SCD prevention, the [[concepts/HCM-Risk-SCD|HCM Risk-SCD calculator]] is exp
 - [[concepts/Conduction-Disorders-in-Young-Adults]]: short PR and bradyarrhythmia device context
 - [[concepts/AAV-Gene-Delivery]]: investigational gene therapy platforms
 - [[entities/Amiodarone]]: contraindicated in AFD
-- [[entities/Mavacamten]]: contraindicated in non-sarcomeric HCM genocopies
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]]: contraindicated in non-sarcomeric HCM genocopies
 - [[concepts/Danon-Disease]]: parallel storage disorder with ICD/CRT-D considerations
 
 ### Sources

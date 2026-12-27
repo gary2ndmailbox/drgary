@@ -2,8 +2,8 @@
 dg-publish: true
 title: "TTR Stabilizer Therapy"
 tags: [attr-cardiomyopathy, TTR-stabilizer, tafamidis, acoramidis, heart-failure, amyloidosis, pharmacology]
-last_updated: 2026-12-25
-aliases: ["Tafamidis", "Acoramidis", "Attruby", "AG10", "TTR Stabilizers"]
+last_updated: 2026-12-27
+aliases: ["Tafamidis", "Vyndaqel", "Vyndamax", "Acoramidis", "Attruby", "AG10", "TTR Stabilizers"]
 summary: "Small-molecule stabilizers (tafamidis and acoramidis) bind T4 pockets at the transthyretin tetramer interface to block amyloidogenic dissociation; both are FDA-approved and Class I therapies for ATTRwt and ATTRv cardiomyopathy."
 ---
 
@@ -15,7 +15,7 @@ Transthyretin (TTR) stabilizers bind the thyroxine (T4)-binding pockets at the d
 
 **Related amyloidosis spokes:**
 - **Disease hub:** [[entities/ATTR-Amyloidosis]]
-- **Competing/complementary classes:** [[entities/Vutrisiran]] (RNAi silencers, including [[entities/Vutrisiran|patisiran]]) · [[entities/Nexiguran-Ziclumeran]] (CRISPR-Cas9 editing) · [[concepts/Cardiac-Amyloidosis-Imaging]]
+- **Competing/complementary classes:** [[concepts/TTR-Silencer-and-Editing-Therapy|Vutrisiran]] (RNAi silencers, including [[concepts/TTR-Silencer-and-Editing-Therapy|patisiran]]) · [[concepts/TTR-Silencer-and-Editing-Therapy|Nexiguran Ziclumeran]] (CRISPR-Cas9 editing) · [[concepts/Cardiac-Amyloidosis-Imaging]]
 
 ## Summary of Guidelines and Expert Consensus
 
@@ -66,8 +66,8 @@ Baseline serum TTR (prealbumin) is frequently low or low-normal in ATTR-CM becau
 
 ## Other Subtopics & Evidences
 
-- **Stabilizers versus RNAi silencers:** Tafamidis (HR 0.70), acoramidis (numerical trend; OLE HR 0.70 in ATTRwt-CM), and [[entities/Vutrisiran]] (HELIOS-B: ACM HR 0.65 through 42 months) each have positive Phase 3 data ([[sources/vutrisiran-attrcm-heliosb-nejm-2025]]). By contrast, [[entities/Vutrisiran|patisiran]] (APOLLO-B, 12 months) preserved functional capacity but missed hard endpoints ([[sources/patisiran-attrcm-apollob-nejm-2023]]).
-- **Trial duration vs potency in RNAi context:** [[entities/Vutrisiran|Patisiran]] achieved deeper TTR knockdown (87% vs 81%) without mortality significance over 12 months, whereas vutrisiran showed survival benefit over 42 months; without a powered comparator trial, duration, adherence, and drug effects cannot be separated ([[sources/patisiran-attrcm-apollob-nejm-2023]]).
+- **Stabilizers versus RNAi silencers:** Tafamidis (HR 0.70), acoramidis (numerical trend; OLE HR 0.70 in ATTRwt-CM), and [[concepts/TTR-Silencer-and-Editing-Therapy|Vutrisiran]] (HELIOS-B: ACM HR 0.65 through 42 months) each have positive Phase 3 data ([[sources/vutrisiran-attrcm-heliosb-nejm-2025]]). By contrast, [[concepts/TTR-Silencer-and-Editing-Therapy|patisiran]] (APOLLO-B, 12 months) preserved functional capacity but missed hard endpoints ([[sources/patisiran-attrcm-apollob-nejm-2023]]).
+- **Trial duration vs potency in RNAi context:** [[concepts/TTR-Silencer-and-Editing-Therapy|Patisiran]] achieved deeper TTR knockdown (87% vs 81%) without mortality significance over 12 months, whereas vutrisiran showed survival benefit over 42 months; without a powered comparator trial, duration, adherence, and drug effects cannot be separated ([[sources/patisiran-attrcm-apollob-nejm-2023]]).
 
 ## Knowledge Gaps
 
@@ -80,7 +80,7 @@ Baseline serum TTR (prealbumin) is frequently low or low-normal in ATTR-CM becau
 
 ### Related Topics
 
-- [[entities/ATTR-Amyloidosis]] · [[entities/Vutrisiran]] · [[entities/Nexiguran-Ziclumeran]] · [[concepts/Cardiac-Amyloidosis-Imaging]] · [[concepts/Gene-Silencing-Therapy]]
+- [[entities/ATTR-Amyloidosis]] · [[concepts/TTR-Silencer-and-Editing-Therapy|Vutrisiran]] · [[concepts/TTR-Silencer-and-Editing-Therapy|Nexiguran Ziclumeran]] · [[concepts/Cardiac-Amyloidosis-Imaging]] · [[concepts/Gene-Silencing-Therapy]]
 
 ### Sources
 

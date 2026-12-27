@@ -165,7 +165,7 @@ At the same time, clinicians reading this December 2026 reaffirmation should rec
 
 - [[entities/HCM]] (hypertrophic cardiomyopathy)
 - [[concepts/LVOTO]] (left ventricular outflow tract obstruction)
-- [[entities/Mavacamten]] and [[entities/Aficamten]] (cardiac myosin inhibitors; aficamten cited only in 2023 phase 2 reference)
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] and [[concepts/Cardiac-Myosin-Inhibitors|Aficamten]] (cardiac myosin inhibitors; aficamten cited only in 2023 phase 2 reference)
 - Beta blockers (metoprolol, bisoprolol, labetalol, pindolol, propranolol, atenolol), verapamil, diltiazem, disopyramide, valsartan, phenylephrine, low-molecular-weight heparin, warfarin, DOACs
 - [[entities/Amiodarone]], sotalol, dofetilide, mexiletine, flecainide, propafenone, dronedarone
 - [[concepts/Septal-Reduction-Therapy]] (surgical septal myectomy, modified Konno procedure, alcohol septal ablation, apical myectomy)

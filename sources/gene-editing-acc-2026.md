@@ -112,7 +112,7 @@ Gene editing therapy, CRISPR-Cas9, base editing, prime editing, epigenome editin
 
 ## Key Entities Mentioned
 - [[entities/ATTR-Amyloidosis]] — primary CVD application of GET; MAGNITUDE pause
-- [[entities/Nexiguran-Ziclumeran]] — NTLA-2001; Phase 1 nex-z data; MAGNITUDE Phase 3
+- [[concepts/TTR-Silencer-and-Editing-Therapy|Nexiguran Ziclumeran]] — NTLA-2001; Phase 1 nex-z data; MAGNITUDE Phase 3
 - [[entities/Familial-Hypercholesterolemia]] — GET target via PCSK9/ANGPTL3
 
 ## Wiki Pages Updated

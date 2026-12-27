@@ -28,7 +28,7 @@ Sources: [[sources/vutrisiran-attrcm-heliosb-nejm-2025|HELIOS-B NEJM 2025]] (ver
 
 | Drug / Target | Modality & Delivery | Headline Outcome / Stage | Key Strategic Note |
 | --- | --- | --- | --- |
-| **[[entities/Vutrisiran\|Vutrisiran]]** (*TTR*) | GalNAc-siRNA (SC 25 mg Q12W) | HELIOS-B (n=655): **TTR −81%**; **HR 0.72** death+CV events, **HR 0.65** mortality 42 mo (P=0.01); 6MWT +26.5 m, KCCQ +5.8 | First siRNA with proven cardiac mortality benefit |
+| **[[concepts/TTR-Silencer-and-Editing-Therapy\|Vutrisiran]]** (*TTR*) | GalNAc-siRNA (SC 25 mg Q12W) | HELIOS-B (n=655): **TTR −81%**; **HR 0.72** death+CV events, **HR 0.65** mortality 42 mo (P=0.01); 6MWT +26.5 m, KCCQ +5.8 | First siRNA with proven cardiac mortality benefit |
 | **Patisiran** (*TTR*) | LNP-siRNA (IV) | Phase 3 ATTR benefit; first approved CV-adjacent RNAi | Superseded operationally by quarterly SC GalNAc-siRNA |
 | **Inclisiran** (*PCSK9*) | GalNAc-siRNA (SC) | Sustained LDL-C reduction at 240 d after 2 doses | Hepatic GalNAc limits use to liver-expressed targets |
 | **[[entities/Zilebesiran\|Zilebesiran]]** (*AGT*) | GalNAc-siRNA (SC 800 mg) | >90% AGT drop 24 wk; −22.5/−10.8 mmHg 24-h BP (n=8) | Non-genetic target; blunted by high salt, boosted by irbesartan |
@@ -52,7 +52,7 @@ Sources: [[sources/vutrisiran-attrcm-heliosb-nejm-2025|HELIOS-B]], [[sources/zil
 
 ### Related Topics
 - [[concepts/Cardiogenetics]] · [[concepts/Gene-Therapy-in-Arrhythmia]] · [[concepts/SupRep-Therapy]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Cardiac-Gene-Editing]] · [[concepts/Noncoding-RNA-in-CVD]]
-- [[entities/ATTR-Amyloidosis]] · [[entities/Vutrisiran]] · [[entities/Zilebesiran]] · [[entities/PLN]] · [[entities/RYR2]] · [[entities/KCNH2]] · [[entities/CPVT]] · [[entities/Long-QT-Syndrome]] · [[entities/DCM]]
+- [[entities/ATTR-Amyloidosis]] · [[concepts/TTR-Silencer-and-Editing-Therapy|Vutrisiran]] · [[entities/Zilebesiran]] · [[entities/PLN]] · [[entities/RYR2]] · [[entities/KCNH2]] · [[entities/CPVT]] · [[entities/Long-QT-Syndrome]] · [[entities/DCM]]
 
 ### Sources
 - [[sources/gene-therapy-arrhythmia-cjca-2026]]

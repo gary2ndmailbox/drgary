@@ -118,7 +118,7 @@ Guidelines • Arrhythmia • Arrhythmogenic right ventricular cardiomyopathy �
 - [[entities/NDLVC]] — new phenotypic category; high SCD risk
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — maintained as phenotype; LV-dominant disease → NDLVC
 - [[entities/RCM]] — rare; transplantation-oriented management
-- [[entities/Mavacamten]] — cardiac myosin ATPase inhibitor; Class IIa, Level A for obstructive HCM
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] — cardiac myosin ATPase inhibitor; Class IIa, Level A for obstructive HCM
 - [[entities/ATTR-Amyloidosis]] — tafamidis therapy; scintigraphy diagnosis
 - [[entities/Anderson-Fabry-Disease]] — ERT; specific CMR pattern
 - [[entities/LMNA]] — gene-specific ICD risk calculator; highest malignant VA risk

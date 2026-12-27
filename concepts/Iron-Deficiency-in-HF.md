@@ -2,9 +2,9 @@
 dg-publish: true
 title: "Iron Deficiency in Heart Failure"
 tags: [iron-deficiency, heart-failure, HFrEF, intravenous-iron, ferric-carboxymaltose, ferric-derisomaltose]
-aliases: ["IV Iron HF", "Ferric Carboxymaltose"]
+aliases: ["IV Iron HF", "Ferric Carboxymaltose", "Ferinject", "Ferric Derisomaltose", "Monofer"]
 summary: "Evidence synthesis on iron deficiency in heart failure covering ferritin vs TSAT <20% diagnostic criteria, intravenous ferric carboxymaltose and ferric derisomaltose trials (AFFIRM-AHF, IRONMAN, HEART-FID), oral iron avoidance, and ESC 2021–2026 guideline evolution."
-last_updated: 2026-12-25
+last_updated: 2026-12-27
 ---
 
 # Iron Deficiency in Heart Failure

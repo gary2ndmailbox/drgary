@@ -123,7 +123,7 @@ Volanesorsen causes roughly 60% injection-site reactions and more pronounced thr
 - [[concepts/ASCVD-Risk-Assessment]] - TRL remnants and TG as emerging risk modifiers
 - [[concepts/Gene-Silencing-Therapy]] - ASO and siRNA oligonucleotide modalities
 - [[concepts/Lipid-Gene-Therapy]] - Durable in vivo lipid gene editing
-- [[entities/CTX310]] - Phase 1 CRISPR-Cas9 ANGPTL3 editing candidate
+- [[concepts/ANGPTL3-Inhibition|CTX310]] - Phase 1 CRISPR-Cas9 ANGPTL3 editing candidate
 - [[concepts/Heart-Healthy-Dietary-Patterns]] - Non-pharmacologic dietary foundation
 
 ### Key Sources

@@ -2,8 +2,8 @@
 dg-publish: true
 title: "Antiarrhythmic Drugs"
 tags: [antiarrhythmic-drugs, atrial-fibrillation, ventricular-arrhythmias, pharmacology, proarrhythmia]
-last_updated: 2026-12-26
-aliases: ["AAD", "AADs", "Vaughan Williams"]
+last_updated: 2026-12-27
+aliases: ["AAD", "AADs", "Vaughan Williams", "Sotalol", "Dofetilide", "Propafenone", "Mexiletine", "Quinidine", "Procainamide", "Lidocaine", "Ibutilide", "Vernakalant"]
 summary: "Master hub for antiarrhythmic drugs (AADs), covering Vaughan Williams classes, substrate-dependent selection, landmark trials (CAST, ATHENA, PALLAS, VANISH, SCD-HeFT), and multisystem toxicity."
 ---
 

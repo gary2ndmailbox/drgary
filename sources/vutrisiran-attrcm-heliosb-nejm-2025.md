@@ -98,7 +98,7 @@ Transthyretin amyloidosis, cardiomyopathy, vutrisiran, RNA interference, siRNA, 
 
 ## Key Entities Mentioned
 - [[entities/ATTR-Amyloidosis]] — primary disease studied; vutrisiran as new disease-modifying therapy
-- [[entities/Vutrisiran]] — the therapeutic agent studied in HELIOS-B
+- [[concepts/TTR-Silencer-and-Editing-Therapy|Vutrisiran]] — the therapeutic agent studied in HELIOS-B
 - [[entities/Heart-Failure]] — primary clinical manifestation and outcome domain
 - [[entities/Sotatercept]] — N/A (not mentioned, but context of expanding ATTR therapeutic options)
 

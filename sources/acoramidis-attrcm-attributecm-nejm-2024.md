@@ -92,7 +92,7 @@ Transthyretin amyloid cardiomyopathy, ATTR-CM, acoramidis, AG10, TTR stabilizer,
 
 ## Key Entities Mentioned
 - [[entities/ATTR-Amyloidosis]] — disease being treated
-- [[entities/Vutrisiran]] — comparator context (RNAi class; HELIOS-B 2025)
+- [[concepts/TTR-Silencer-and-Editing-Therapy|Vutrisiran]] — comparator context (RNAi class; HELIOS-B 2025)
 
 ## Wiki Pages Updated
 - Created `wiki/sources/acoramidis-attrcm-attributecm-nejm-2024.md`

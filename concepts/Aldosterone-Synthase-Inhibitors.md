@@ -2,8 +2,8 @@
 dg-publish: true
 title: "Aldosterone Synthase Inhibitors"
 tags: [aldosterone-synthase-inhibitor, resistant-hypertension, hypertension, mineralocorticoid, renin-angiotensin-aldosterone-system]
-last_updated: 2026-12-25
-aliases: ["ASI", "ASIs", "CYP11B2 Inhibitors", "Baxdrostat", "Lorundrostat"]
+last_updated: 2026-12-27
+aliases: ["ASI", "ASIs", "CYP11B2 Inhibitors", "Baxdrostat", "Lorundrostat", "Vicadrostat"]
 summary: "Aldosterone synthase inhibitors (baxdrostat, lorundrostat) selectively block CYP11B2 to lower aldosterone production and blood pressure in uncontrolled and resistant hypertension without antiandrogenic effects."
 ---
 

@@ -103,9 +103,9 @@ Hypertrophic cardiomyopathy, obstructive HCM, aficamten, metoprolol, beta-blocke
 - [[concepts/Septal-Reduction-Therapy]] — context: beta-blockers and myosin inhibitors are alternatives before considering SRT
 
 ## Key Entities Mentioned
-- [[entities/Aficamten]] — drug under study; proven superior to metoprolol as monotherapy in obstructive HCM
+- [[concepts/Cardiac-Myosin-Inhibitors|Aficamten]] — drug under study; proven superior to metoprolol as monotherapy in obstructive HCM
 - [[entities/HCM]] — obstructive subtype; treatment algorithm implications
-- [[entities/Mavacamten]] — same drug class (cardiac myosin inhibitor); MAPLE-HCM is the first head-to-head trial vs beta-blockers for either myosin inhibitor
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] — same drug class (cardiac myosin inhibitor); MAPLE-HCM is the first head-to-head trial vs beta-blockers for either myosin inhibitor
 
 ## Wiki Pages Updated
 - `wiki/sources/aficamten-maplehcm-nejm-2025.md` — created

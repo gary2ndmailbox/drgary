@@ -14,7 +14,7 @@ summary: "Nucleic-acid therapeutics (gene replacement, RNA silencing, SupRep, an
 Gene therapy in arrhythmia delivers nucleic-acid therapeutics to replace, silence, or edit causal genes in cardiomyocytes rather than merely suppressing electrical triggers with drugs or ICDs ([[sources/gene-therapy-arrhythmia-cjca-2026|Gene Therapy CJC 2026]], rating: high). Five human Phase I/Ib programs are active across *PKP2*-ARVC, *RYR2*-CPVT1, and *PLN* p.R14del cardiomyopathy, constrained primarily by AAV cargo limits (~4.5–4.7 kb) and vector safety ([[sources/gene-therapy-arrhythmia-2025|Gene Therapy 2025]], rating: high).
 
 - **Platform spokes:** [[concepts/AAV-Gene-Delivery|AAV Gene Delivery]] (serotypes, delivery routes, and transduction thresholds), [[concepts/Gene-Silencing-Therapy|Gene Silencing Therapy]] (ASOs, siRNA, shRNA, CRISPRi), [[concepts/SupRep-Therapy|SupRep Therapy]] (mutation-agnostic suppression-replacement), and [[concepts/Cardiac-Gene-Editing|Cardiac Gene Editing]] (CRISPR/base/prime editing and ACC 2026 governance).
-- **Adjacent therapeutics and models:** [[concepts/Lipid-Gene-Therapy|Lipid Gene Therapy]], [[entities/CTX310]], [[entities/Nexiguran-Ziclumeran]], and [[concepts/iPSC-Derived-Cardiomyocytes|iPSC-Derived Cardiomyocytes]].
+- **Adjacent therapeutics and models:** [[concepts/Lipid-Gene-Therapy|Lipid Gene Therapy]], [[concepts/ANGPTL3-Inhibition|CTX310]], [[concepts/TTR-Silencer-and-Editing-Therapy|Nexiguran Ziclumeran]], and [[concepts/iPSC-Derived-Cardiomyocytes|iPSC-Derived Cardiomyocytes]].
 
 ## Summary of Guidelines and Expert Consensus
 

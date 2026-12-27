@@ -107,9 +107,9 @@ DTC-GT panels include ClinGen definitive/strong, ACMG SF v3.2 actionable FH gene
 - [[concepts/DTC-Genetic-Testing]] - Gene-first screening, CLIA confirmation, and GINA limitations
 - [[concepts/ANGPTL3-Inhibition]] - [[concepts/ANGPTL3-Inhibition|Evinacumab]] and LDLR-independent HoFH therapy
 - [[concepts/PCSK9-Inhibitors]] - [[concepts/PCSK9-Inhibitors|Alirocumab]] (ODYSSEY OUTCOMES) and HoFH genotype responses
-- [[entities/Evolocumab]] - Genotype-specific HoFH dosing and FOURIER CVOT
+- [[concepts/PCSK9-Inhibitors|Evolocumab]] - Genotype-specific HoFH dosing and FOURIER CVOT
 - [[concepts/CETP-Inhibitors]] - Obicetrapib HeFH subgroup
-- [[entities/CTX310]] - ANGPTL3 CRISPR-Cas9 phase 1 gene editing
+- [[concepts/ANGPTL3-Inhibition|CTX310]] - ANGPTL3 CRISPR-Cas9 phase 1 gene editing
 
 ### Key Sources
 - [[sources/lipid-aha-2026|2026 ACC/AHA Dyslipidemia Guideline]]

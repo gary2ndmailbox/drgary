@@ -156,9 +156,9 @@ Hypertrophic cardiomyopathy, nonobstructive HCM, aficamten, cardiac myosin inhib
 - [[concepts/Septal-Reduction-Therapy]] — of no use in nonobstructive disease, so a pharmacological option matters more here
 
 ## Key Entities Mentioned
-- [[entities/Aficamten]] — the drug under study; extends its evidence base from obstructive to nonobstructive HCM
+- [[concepts/Cardiac-Myosin-Inhibitors|Aficamten]] — the drug under study; extends its evidence base from obstructive to nonobstructive HCM
 - [[entities/HCM]] — the parent disease and the nonobstructive phenotype
-- [[entities/Mavacamten]] — the comparator by implication, via ODYSSEY-HCM
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] — the comparator by implication, via ODYSSEY-HCM
 - Cytokinetics — sponsor. No wiki page exists and none is warranted on the strength of a single funding disclosure
 
 ## Wiki Pages Updated

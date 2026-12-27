@@ -2,9 +2,9 @@
 dg-publish: true
 title: "ANGPTL3 Inhibition"
 tags: [angptl3, dyslipidemia, lipid-lowering-therapy, familial-hypercholesterolemia, atherosclerotic-cardiovascular-disease]
-last_updated: 2026-12-25
-aliases: ["Evinacumab"]
-summary: "Biology, genetic validation, evinacumab HoFH/refractory trials and guideline recommendations, ASO/siRNA programs (vupanorsen, ARO-ANG3), and CRISPR gene editing (CTX310, VERVE-201) targeting ANGPTL3."
+last_updated: 2026-12-27
+aliases: ["ANGPTL3", "Evinacumab", "Evkeeza", "CTX310", "CRISPR Therapeutics", "CTX320", "CTX340", "VERVE-201", "Zodasiran", "Solbinsiran"]
+summary: "Biology, genetic validation, evinacumab HoFH/refractory trials and guideline recommendations, ASO/siRNA programs (vupanorsen, ARO-ANG3), and CRISPR gene editing (CTX310 Phase 1A, sibling CTX320/CTX340, VERVE-201) targeting ANGPTL3."
 ---
 
 # ANGPTL3 Inhibition
@@ -74,9 +74,17 @@ Recommendations integrate [[sources/lipid-aha-2026|ACC/AHA 2026]] and [[sources/
 
 - **Preclinical base editing (BE3-Angptl3; Chadwick et al.):** Third-generation base editor targeting murine Angptl3 Gln135 yielded median 35% editing, no off-target mutagenesis across the top 10 sites, -49% ANGPTL3, -31% TG, and -19% LDL-C.
 - **VERVE-201 (Pulse-1):** Adenine base editor delivered via GalNAc-LNP in Phase 1b targeting HoFH via LDLR-independent lipid lowering ([[sources/gene-editing-acc-2026]]).
-- **CTX310 Phase 1 primary data (NEJM 2025):** Single IV infusion of LNP-encapsulated Cas9 mRNA plus ANGPTL3 guide RNA in 15 patients with refractory dyslipidemia (40% FH, 40% clinical ASCVD). No dose-limiting toxic effects and no drug-attributed serious adverse events occurred. Day 30 ANGPTL3 changes were +9.6% (0.1 mg/kg), +9.4% (0.3), -32.7% (0.6), -79.7% (0.7), and -73.2% (0.8), showing no engagement at the lowest two doses. At 0.8 mg/kg (n=4; day 60), LDL-C fell -48.9% and TG fell -55.2% ([[sources/CRISPR-Cas9-NEJM-2025]]). The investigators cite reductions similar to evinacumab, making evinacumab the de facto efficacy benchmark despite no head-to-head trial.
-- **Target-effect discordance:** The 0.7 mg/kg cohort (n=2) achieved deeper ANGPTL3 knockdown (-79.7%) yet smaller lipid effects (-21.0% LDL-C, -19.2% TG) than 0.8 mg/kg (n=4; -73.2% ANGPTL3). Beyond small cohort sizes, authors cite hepatic steatosis, inflammation, and genetic/metabolic background as potential modifiers.
-- **CTX310 safety:** Infusion-related reactions occurred in 20% (grade 2 back pain and nausea starting minutes post-infusion, managed by pausing), plus one allergic upper-torso rash and one transient grade 2 aminotransferase rise (3-5x baseline, peaking day 4, normalizing day 14 without bilirubin, alkaline phosphatase, or prothrombin-time elevation), a milder hepatic profile than vupanorsen. One death occurred 179 days after the 0.1 mg/kg dose and was reported as unrelated ([[sources/CRISPR-Cas9-NEJM-2025]]).
+- **CTX310 Phase 1A formulation and design (`ACTRN12623000809639`, NEJM 2025):** Co-encapsulated methylated-pseudouridine Cas9 mRNA plus 100-mer sgRNA in a 4-lipid LNP enters hepatocytes via ApoE/LDLR and scavenger receptors. Fifteen adults (median 53 y, 87% male, 40% FH, 40% ASCVD, mean LDL-C 155 mg/dL) received single IV ascending doses (lean body weight) on stable lipid therapy ([[sources/CRISPR-Cas9-NEJM-2025]]). Sponsor-funded trial; initial analyses were independently confirmed at the Cleveland Clinic Coordinating Center.
+
+| CTX310 Dose (mg/kg) | Cohort Size | 30-Day ANGPTL3 Change | Key 60-Day Lipid and Safety Findings |
+| --- | --- | --- | --- |
+| 0.1 / 0.3 | n=3 / n=3 | +9.6% / +9.4% | Subtherapeutic; 1 unrelated death d179 (0.1 mg/kg); 1 rash (0.3 mg/kg) |
+| 0.6 | n=3 | −32.7% | 2 grade-2 IRRs (back pain/nausea; resolved by pausing) |
+| 0.7 | n=2 | −79.7% | Paradoxically smaller lipid drop (−21.0% LDL-C, −19.2% TG) |
+| **0.8** | n=4 | **−73.2%** | • −48.9% LDL-C (range −86.6 to −19.5%), −55.2% TG<br>• 1 grade-2 ALT/AST 3–5× baseline (resolved d14) |
+
+- **CTX310 safety and sibling pipeline:** Overall outcomes showed 0 DLTs, 0 drug-related SAEs, 20% grade-2 IRRs, 7% rash, and 7% transient transaminase rise (normal bilirubin, ALP, and PT), milder than vupanorsen. Lipid reductions rival approved evinacumab while simultaneously lowering LDL-C and TG. Sibling hepatic LNP-Cas9 candidates include `CTX320` (*LPA*, 94% Lp(a) drop in non-human primates at 7 mo) and `CTX340` (*AGT*) for refractory hypertension ([[sources/gene-editing-acc-2026|ACC 2026]]).
+- **Target-effect discordance:** The 0.7 mg/kg cohort (n=2) achieved deeper ANGPTL3 knockdown (−79.7%) yet smaller lipid effects (−21.0% LDL-C, −19.2% TG) than 0.8 mg/kg (n=4; −73.2% ANGPTL3); authors cite small cohort size, hepatic steatosis, inflammation, and genetic/metabolic background as potential modifiers.
 
 ## Other Subtopics & Evidences
 
@@ -102,7 +110,8 @@ Recommendations integrate [[sources/lipid-aha-2026|ACC/AHA 2026]] and [[sources/
 - [[concepts/Hypertriglyceridemia-Management]] - Parallel APOC3 TG-lowering pathway
 - [[concepts/GWAS-Cardiac-Genetics]] - Genetics-to-therapeutics discovery paradigm
 - [[concepts/Gene-Silencing-Therapy]] - ASO and siRNA therapeutic platforms
-- [[entities/CTX310]] - Lead CRISPR-Cas9 ANGPTL3 editing candidate
+- [[concepts/Cardiac-Gene-Editing]] - Broader in vivo cardiovascular editing candidacy framework
+- [[concepts/PCSK9-Inhibitors]] - LDLR-dependent comparator class for HeFH and ASCVD
 
 ### Key Sources
 - [[sources/angptl3-inhibition-tcm-2024|ANGPTL3 Inhibition Review (TCM 2024)]]

@@ -216,8 +216,8 @@ Moving away from rigid first- vs second-line hierarchies, the guideline recommen
 - [[entities/Semaglutide]]
 - [[entities/Sacubitril-Valsartan]]
 - [[concepts/PCSK9-Inhibitors|Alirocumab]]
-- [[entities/Evolocumab]]
-- [[entities/Inclisiran]]
+- [[concepts/PCSK9-Inhibitors|Evolocumab]]
+- [[concepts/PCSK9-Inhibitors|Inclisiran]]
 - [[entities/ICD]]
 - [[entities/CRT-Devices]]
 - Clinical entities without dedicated pages: Aspirin, Clopidogrel, Ticagrelor, Prasugrel, Rivaroxaban, Apixaban, Dabigatran, Edoxaban, Bempedoic acid, Ezetimibe, Colchicine, Ivabradine, Ranolazine, Nicorandil, Trimetazidine, Acetylcholine, Adenosine, Coronary sinus reducer, Risk Factor-Weighted Clinical Likelihood (RF-CL) model, CACS-CL model, SYNTAX score, STS-PROM score, PRECISE-DAPT score, ARC-HBR criteria, SCORE2, Duke Treadmill Score, ISCHEMIA, ISCHEMIA-EXTEND, SCOT-HEART, PROMISE, ORBITA, ORBITA-2, ORBITA-COSMIC, HOST-EXAM, TWILIGHT, GLOBAL LEADERS, MASTER-DAPT, COMPASS, PEGASUS-TIMI 54, DAPT Study, AUGUSTUS, AFIRE, ALPHEUS, THEMIS, SELECT, COLCOT, LoDoCo2, CLEAR Outcomes, STICH, REVIVED-BCIS2, FAME-1, FAME-2, FAME-3, FAVOR III China, DEFINE-FLAIR, iFR-SWEDEHEART, EXCEL, NOBLE, SYNTAX, PRECOMBAT, FREEDOM, RENOVATE-COMPLEX PCI, OCTOBER, ILUMIEN IV, CorMicA, ILIAS, SECURE, WARRIOR, PRIZE.

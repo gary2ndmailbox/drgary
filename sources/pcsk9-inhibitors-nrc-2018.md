@@ -131,9 +131,9 @@ PCSK9, LDL cholesterol, LDL receptor, familial hypercholesterolemia, evolocumab,
 - [[concepts/Lipoprotein-a]] — Lp(a) reduced ~25% by PCSK9 mAbs
 
 ## Key Entities Mentioned
-- [[entities/Evolocumab]] — FOURIER trial; HoFH genotype-specific response; PAD benefit
+- [[concepts/PCSK9-Inhibitors|Evolocumab]] — FOURIER trial; HoFH genotype-specific response; PAD benefit
 - [[concepts/PCSK9-Inhibitors|Alirocumab]] — ODYSSEY Outcomes; titration scheme; nominal mortality signal
-- [[entities/Inclisiran]] — ORION-1 Phase II siRNA; Q6-month dosing; future CVOT
+- [[concepts/PCSK9-Inhibitors|Inclisiran]] — ORION-1 Phase II siRNA; Q6-month dosing; future CVOT
 
 ## Wiki Pages Updated
 - Created: `wiki/sources/pcsk9-inhibitors-nrc-2018.md`

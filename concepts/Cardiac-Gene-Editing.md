@@ -29,8 +29,8 @@ Sources: [[sources/gene-editing-acc-2026|ACC 2026 Gene Editing]] (very high), [[
 
 | Target / Disease | Editing Modality & Delivery | Headline Evidence & Stage | Key Limitation / Safety Note |
 | --- | --- | --- | --- |
-| **ATTR-CM (*TTR*)** | CRISPR-Cas9 nuclease knockout, **LNP** ([[entities/Nexiguran-Ziclumeran\|nex-z]]) | Phase 1 (n=36): **TTR −89% (28 d), −90% (12 mo)**, durable 24 mo | **MAGNITUDE Phase 3 paused Oct 2025** (severe hepatotoxicity incl. 1 death) |
-| **Dyslipidemia (*ANGPTL3*)** | CRISPR-Cas9 nuclease, **LNP** ([[entities/CTX310\|CTX310]]) | Phase 1 (n=15): **LDL-C −48.9%, TG −55.2% (60 d)** at 0.8 mg/kg; 0 DLTs | 1 unrelated death d179 (low dose); small n cannot exclude rare toxicity |
+| **ATTR-CM (*TTR*)** | CRISPR-Cas9 nuclease knockout, **LNP** ([[concepts/TTR-Silencer-and-Editing-Therapy\|nex-z]]) | Phase 1 (n=36): **TTR −89% (28 d), −90% (12 mo)**, durable 24 mo | **MAGNITUDE Phase 3 paused Oct 2025** (severe hepatotoxicity incl. 1 death) |
+| **Dyslipidemia (*ANGPTL3*)** | CRISPR-Cas9 nuclease, **LNP** ([[concepts/ANGPTL3-Inhibition\|CTX310]]) | Phase 1 (n=15): **LDL-C −48.9%, TG −55.2% (60 d)** at 0.8 mg/kg; 0 DLTs | 1 unrelated death d179 (low dose); small n cannot exclude rare toxicity |
 | **Dyslipidemia (*PCSK9*)** | Adenine base editing, **GalNAc-LNP** (`VERVE-102`) | Phase 1 (n=35): **PCSK9 −88%, LDL-C −62% (−78 mg/dL)** at 1.0 mg/kg, ≥18 mo | No thrombocytopenia/DLTs; DSB-free advantage vs CTX310 unproven |
 | **CPVT1 (*RYR2*-R4496C)** | AAV9-SaCas9 nuclease | Mouse: **~41% editing**; 0/7 treated vs 7/8 control arrhythmias (Pan 2023) | Allele-specific (impractical across >150 *RYR2* variants) |
 | **LQT3 (*SCN5A*-M1875T)** | Dual-AAV9 base editor (`ABE8e-SpRY`) | Mouse: **54% editing**, late I<sub>Na</sub> −66%; **~20%** stops VT (Qi 2024) | Split dual-AAV inefficiency; base edits limited to specific transitions |
@@ -66,7 +66,7 @@ Evaluate five domains before pursuing editing: **(1) disease severity**, **(2) i
 
 ### Related Topics
 - [[concepts/Cardiogenetics]] · [[concepts/Gene-Therapy-in-Arrhythmia]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/SupRep-Therapy]] · [[concepts/Gene-Silencing-Therapy]]
-- [[concepts/Lipid-Gene-Therapy]] · [[entities/CTX310]] · [[entities/Nexiguran-Ziclumeran]] · [[entities/ATTR-Amyloidosis]] · [[concepts/Familial-Hypercholesterolemia]]
+- [[concepts/Lipid-Gene-Therapy]] · [[concepts/ANGPTL3-Inhibition|CTX310]] · [[concepts/TTR-Silencer-and-Editing-Therapy|Nexiguran Ziclumeran]] · [[entities/ATTR-Amyloidosis]] · [[concepts/Familial-Hypercholesterolemia]]
 - [[concepts/iPSC-Derived-Cardiomyocytes]] · [[entities/CPVT]] · [[entities/Long-QT-Syndrome]] · [[entities/RYR2]] · [[entities/HCM]]
 
 ### Sources

@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Hypertension"
 tags: [hypertension, blood-pressure, hmod, resistant-hypertension, type-2-diabetes, pharmacotherapy, guidelines, cardiovascular-risk]
-last_updated: 2026-12-25
+last_updated: 2026-12-27
 aliases: ["HTN", "High Blood Pressure", "Hypertension Management", "Hypertension-Mediated Organ Damage", "HMOD", "Blood Pressure Target in T2DM"]
 summary: "Unified clinical hub comparing ESC 2024 and AHA 2025 hypertension frameworks, PREVENT-CVD ≥7.5% and SCORE2 risk stratification, BP monitoring, secondary causes, HMOD thresholds, SPC pharmacotherapy, comorbidity targets including T2DM (BPROAD vs ACCORD-BP/SPRINT), and resistant hypertension."
 ---
@@ -105,7 +105,7 @@ Affecting **8.5–20%** of hypertensive adults, resistant HTN (BP above target o
 | **Baxdrostat (ASI, 1–2 mg/d)** | Office SBP −8.7 to −9.8 mmHg (BaxHTN); 24-h SBP −15.81 mmHg (#1 NMA) | • Phase 3 [[sources/baxdrostat-baxhtn-nejm-2025\|BaxHTN]] (n=794): selective CYP11B2 blockade without MRA aldosterone rebound<br>• Hyperkalemia (6–11%), hyponatremia (~20%), reversible eGFR dip; no CV outcome RCT |
 | **Lorundrostat (ASI, 50 mg/d)** | 24-h SBP −7.9 mmHg (ADVANCE-HTN, P=0.001; 53% Black participants) | • Phase 2b [[sources/lorundrostat-advancehtn-nejm-2025\|ADVANCE-HTN]] (n=285): lowest AE odds in 2026 NMA (OR 0.53)<br>• Inhibits renal MATE1 causing spurious creatinine rise; monitor with cystatin C ([[concepts/Aldosterone-Synthase-Inhibitors\|ASIs]]) |
 | **Renal denervation (RDN)** | Daytime SBP −4.7 to −8.5 mmHg vs sham (60–70% drop ≥5 mmHg) | • ESC IIb / AHA COR 2b; Symplicity Spyral (RF) and Paradise (US; US > RF in RADIOSOUND-HTN)<br>• SAEs <1%, RAS 0.2%/y; Class III if eGFR <40 or first-line ([[concepts/Renal-Denervation\|RDN]]) |
-| **Zilebesiran (AGT siRNA)** | 24-h SBP >10 mmHg at ≥200 mg (−22.5/−10.8 at 800 mg) for 24 wk | • Phase 1 [[sources/zilebesiran-ht-nejm-2023\|zilebesiran]] (n=107): >90% AGT suppression; high salt reversed drop<br>• Excluded DM, CVD, CKD, HF, and age >65 y ([[entities/Zilebesiran\|Zilebesiran]]) |
+| **Zilebesiran (AGT siRNA)** | • Phase 1: 24-h SBP >10 mmHg at ≥200 mg for 24 wk<br>• KARDIA-2 (600 mg SC): 3-mo 24-h SBP −12.1 (indapamide), −9.7 (amlodipine), −4.5 mmHg (olmesartan) | • Phase 1 [[sources/zilebesiran-ht-nejm-2023\|NEJM 2023]] & phase 2 add-on [[sources/Zilebesiran-RHT-JAMA-2025\|KARDIA-2]] (rating: medium; n=663)<br>• Mild hyperkalemia (5.5% vs 1.8%), hypotension (4.3% vs 2.1%), and AKI (4.9% vs 1.5%); excluded eGFR <30 or HF ([[entities/Zilebesiran\|Zilebesiran]]) |
 
 ## Other Subtopics & Evidences
 
@@ -161,6 +161,7 @@ Affecting **8.5–20%** of hypertensive adults, resistant HTN (BP above target o
 - [[sources/baxdrostat-baxhtn-nejm-2025|BaxHTN Trial: Baxdrostat in Uncontrolled and Resistant HTN (NEJM 2025)]]
 - [[sources/lorundrostat-advancehtn-nejm-2025|ADVANCE-HTN Trial: Lorundrostat in Uncontrolled HTN (NEJM 2025)]]
 - [[sources/zilebesiran-ht-nejm-2023|Zilebesiran RNAi Therapeutic for Hypertension (NEJM 2023)]]
+- [[sources/Zilebesiran-RHT-JAMA-2025|KARDIA-2 Trial: Add-On Zilebesiran for Uncontrolled HTN (JAMA 2025)]]
 - [[sources/Resistant-HT-JAHA-2026|Comparative Efficacy of Treatments for Resistant HTN: NMA (JAHA 2026)]]
 - [[sources/Comparative-Efficacy-Pharmacological-EurJ-2026|Comparative Efficacy of Add-On Agents in Resistant HTN: Bayesian NMA (Eur J 2026)]]
 - [[sources/Handbook-HA-2024|Handbook of Internal Medicine, 9th Edition (Hospital Authority, Hong Kong, 2024)]]

@@ -226,7 +226,7 @@ AHA Scientific Statements · athlete · atrial fibrillation · cardiac myosin in
 
 ## Key Entities Mentioned
 - [[entities/HCM]] — primary subject
-- [[entities/Mavacamten]] — Class I second-line obstructive HCM; contraindicated in pregnancy
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] — Class I second-line obstructive HCM; contraindicated in pregnancy
 - [[entities/MYBPC3]] — most common HCM gene
 - [[entities/MYH7]] — second most common HCM gene
 - [[entities/Atrial-Fibrillation]] — major morbidity in HCM; anticoagulation required regardless of CHA2DS2-VASc
@@ -244,7 +244,7 @@ AHA Scientific Statements · athlete · atrial fibrillation · cardiac myosin in
 ## Wiki Pages Updated
 - `wiki/sources/HCM-AHA-2024.md` (this file — created)
 - [[entities/HCM]] (updated: AHA 2024 clinical criteria, risk factors, exercise paradigm, valsartan)
-- [[entities/Mavacamten]] (updated: Class I AHA 2024, pregnancy contraindication, REMS, discontinuation rule)
+- [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] (updated: Class I AHA 2024, pregnancy contraindication, REMS, discontinuation rule)
 - [[concepts/LVOTO]] (updated: AHA 2024 step 3 algorithm, verapamil contraindication rule)
 - [[concepts/HCM-Risk-SCD]] (updated: AHA 2024 major risk factor approach, pediatric tools, apical aneurysm as Class IIa)
 - [[concepts/Septal-Reduction-Therapy]] (updated: AHA 2024 outcome benchmarks, indication criteria, ASA long-term data)

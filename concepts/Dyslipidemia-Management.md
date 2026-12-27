@@ -68,7 +68,7 @@ Recommendations integrate [[sources/2026-ACC-AHA-Circ-2026|ACC/AHA 2026 Primary 
 
 - **[[sources/Bempedoic-Acid-Cardiovascular-NEJM-2023|CLEAR Outcomes]]:** Among 13,970 statin-intolerant patients (69.9% secondary prevention, 48.2% female; median 40.6 mo; baseline LDL-C 139.0 mg/dL), bempedoic acid 180 mg daily lowered LDL-C 29.2 mg/dL vs placebo at 6 months (21.1 pp; time-averaged 22.0 mg/dL) and hsCRP 21.6 pp, reducing 4-component MACE (11.7% vs 13.3%; NNT 64; HR 0.87, 95% CI 0.79-0.96, P=0.004), 3-component MACE (HR 0.85), MI (HR 0.77), and coronary revascularization (HR 0.81). Stroke (HR 0.85, P=0.16), CV death (HR 1.04), and all-cause death (HR 1.03) were neutral.
 - **CLEAR Outcomes safety:** Myalgia (5.6% vs 6.8%), CK >5x ULN (0.1% each), and new-onset diabetes (11.1% vs 11.5%) did not increase. Excess events included hyperuricemia (10.9% vs 5.6%), gout (3.1% vs 2.1%; NNH ~98), cholelithiasis (2.2% vs 1.2%; NNH ~99), renal impairment (11.5% vs 8.6%; creatinine +0.05 vs +0.01 mg/dL), and elevated liver enzymes (4.5% vs 3.0%; confirmed ALT >3x ULN 1.2% vs 0.8%).
-- **PCSK9-directed summary:** Monoclonal antibodies reduce MACE ~15% down to very low LDL-C with no safety signal ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018 Review]]). In [[sources/inclisiran-orion-nejm-2020|ORION-4]] (n=15,000), inclisiran showed HR 0.84 (P=0.01), missing its prespecified P<0.005 threshold, consistent with ~50% vs ~60% LDL-C lowering; full trial details live on [[concepts/PCSK9-Inhibitors]] and [[entities/Inclisiran]].
+- **PCSK9-directed summary:** Monoclonal antibodies reduce MACE ~15% down to very low LDL-C with no safety signal ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018 Review]]). In [[sources/inclisiran-orion-nejm-2020|ORION-4]] (n=15,000), inclisiran showed HR 0.84 (P=0.01), missing its prespecified P<0.005 threshold, consistent with ~50% vs ~60% LDL-C lowering; full trial details live on [[concepts/PCSK9-Inhibitors]] and [[concepts/PCSK9-Inhibitors|Inclisiran]].
 
 ### Primary Prevention, Secondary Prevention, and Monitoring
 
@@ -116,7 +116,7 @@ Discontinuation for "participant unwilling" (15.6% vs 16.2%) exceeded discontinu
 ### Related Pages
 - [[concepts/Dyslipidemia]] - Parent hub covering goals, ApoB/non-HDL-C, screening, lifestyle, and emerging classes
 - [[concepts/PCSK9-Inhibitors]] - Full FOURIER, ODYSSEY OUTCOMES, HoFH dosing, and safety
-- [[entities/Inclisiran]] - Twice-yearly PCSK9 siRNA pharmacology and ORION data
+- [[concepts/PCSK9-Inhibitors|Inclisiran]] - Twice-yearly PCSK9 siRNA pharmacology and ORION data
 - [[concepts/CETP-Inhibitors]] - Obicetrapib oral add-on evidence
 - [[concepts/Hypertriglyceridemia-Management]] - Fibrates, icosapent ethyl, and APOC3 inhibition
 - [[concepts/ASCVD-Risk-Assessment]] - PREVENT and SCORE2/SCORE2-OP estimation
