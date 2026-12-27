@@ -142,7 +142,7 @@ The authors position LRFM as an integral disease-modifying component of the 2024
 - [[concepts/Renal-Denervation]]
 - [[concepts/GLP-1-Receptor-Agonists]]
 - [[concepts/Beta-Blockers]]
-- [[concepts/OSA-Arrhythmogenic-Substrate]]
+- [[entities/Obstructive-Sleep-Apnea|OSA Arrhythmogenic Substrate]]
 - [[entities/Atrial-Fibrillation|epicardial adipose tissue arrhythmogenesis]]
 - [[entities/Hypertension|Hypertension Management]]
 - [[entities/HFrEF]]

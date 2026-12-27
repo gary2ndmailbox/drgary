@@ -1,93 +1,73 @@
 ---
 dg-publish: true
 title: "Frailty in Cardiovascular Disease"
-tags: [frailty, elderly, cardiovascular-disease, physical-function, secondary-prevention]
-last_updated: 2026-10-15
+tags: [frailty, elderly, cardiovascular-disease, cardiac-surgery, tavi, prehabilitation, cardiac-rehabilitation, sarcopenia]
+last_updated: 2026-12-27
+aliases: ["Frailty", "Cardiovascular Frailty", "Prehabilitation"]
+summary: "Multidimensional low-reserve syndrome affecting 32%–68% of older ACS/structural-heart cohorts; assessed with 5-m gait speed, CFS, EFT, Fried, SPPB, and CT psoas area, and modifiable via multidomain rehab (PIpELINe HR 0.57)."
 ---
 
 # Frailty in Cardiovascular Disease
 
-## Details of the Concept
-Frailty is a multidimensional syndrome of reduced physiological reserve and increased vulnerability to stressors, characterized by decreased physical function, nutritional deficiencies, and susceptibility to adverse outcomes. In cardiovascular disease, frailty is highly prevalent (68% frail or prefrail in elderly post-MI patients) and independently predicts rehospitalization, disability, and death. Despite its powerful prognostic value, frailty is underassessed in routine cardiac care. Structured multidomain rehabilitation that includes physical exercise, dietary counseling, and CV risk factor management can meaningfully improve physical performance and reduce cardiovascular hospitalizations in frail elderly patients after MI (PIpELINe trial, NEJM 2025).
+## Introduction
 
----
+**Frailty** is a multidimensional syndrome of diminished physiological reserve and heightened vulnerability to stressors, prevalent in **32%–68%** of older acute MI and structural-heart patients. It independently predicts mortality, delirium, prolonged hospitalization, and loss of independence beyond traditional surgical or ACS scores. Structured two-step screening (e.g., **5-m gait speed**, **CFS**, **Essential Frailty Toolset**, **SPPB**) guides Heart Team decisions, **prehabilitation**, and multidomain cardiac rehabilitation (**PIpELINe HR `0.57`**).
 
-## Key Facts
+## Summary of Guidelines and Expert Consensus
 
-### Assessment Tools
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Preinterventional screening (surgery & TAVI) | Use two-step **Heart Team + geriatrician** assessment: fast screen (**5-m gait speed `<0.8 m/s`** + **CFS `≥4`** in surgery or **albumin `≤3.5 g/dL`** in TAVI), then deeper phenotyping | • **EACTS/EAPC 2024** recommends EFT (`≥3`) for TAVI mortality, CT psoas area (`<8.5`/`<6.5 cm²/m²`), Fried (`≥3`), and SPPB (`<10`)<br>• **AHA 2024 NCS** assigns COR 2a (`≥65 yrs`) | • EACTS/EAPC 2024: Consensus statement (no COR/LOE)<br>• AHA 2024 NCS: COR 2a |
+| Prehabilitation | Combine `4–8 wks` of physical exercise (`≥4 wks` minimum), respiratory training, high-calorie nutrition (`≥2–7 d`), and psychological support | • Depression affects nearly one-third of cardiac surgery patients<br>• Evidence strongest in CABG; sparse in TAVI | EACTS/EAPC 2024: Consensus statement |
+| Post-MI multidomain rehab | • Screen frailty at CR entry (SPPB, grip strength, gait speed, **TUG `≥12 s`**)<br>• Include strength training and fall prevention | **PIpELINe (NEJM 2025)** provides RCT evidence for SPPB `4–9` elderly post-MI patients | • AHA/AACVPR 2024 CR: Scientific statement<br>• PIpELINe 2025: RCT (no COR/LOE) |
+| Elderly NSTEMI invasive strategy | • Do **NOT** exclude frail older patients from angiography solely due to frailty<br>• Use shared decision-making weighing competing non-CV mortality | **SENIOR-RITA** showed neutral overall primary endpoint with no frailty interaction and `<1%` procedural complications | SENIOR-RITA 2024: RCT (no COR/LOE) |
 
-#### Short Physical Performance Battery (SPPB)
-- Validated, standardized measure of global physical function; widely used in older patients with frailty; predictive of disability, mortality, and major adverse cardiac events
-- Score 0–12; lower score = more severe impairment; three equally weighted components:
-  1. Standing balance test
-  2. 4-m gait speed test
-  3. Strength test: time to rise from a chair five times
-- **SPPB 4–9** = impaired but not maximally compromised — the actionable rehabilitation zone in PIpELINe (neither too fit to benefit nor too compromised for intervention to be feasible)
-- Predicts all-cause mortality across multiple populations (Pavasini 2016 BMC Med systematic review) ([[sources/pipeline-mi-nejm-2025]], rating: very high)
+## Detailed Discussion
 
-#### Fried's Frailty Phenotype (5 Components)
-- (1) Unintentional weight loss; (2) self-reported exhaustion; (3) weak grip strength on dynamometry; (4) slow walking speed; (5) low physical activity
-- **Frail:** ≥3 components; **Prefrail:** 1–2 components; **Robust:** 0 components
-- In PIpELINe post-MI elderly cohort (median age 80): frail 4%, prefrail 64%, robust 32%; 68% combined frail/prefrail ([[sources/pipeline-mi-nejm-2025]], rating: very high)
+### Validated Frailty Assessment Tools (EACTS/EAPC 2024 + CR)
 
-#### Other Functional Measures
-- **Hand-grip strength:** independently predicts cardiac adverse events in pooled individual-patient meta-analysis (Pavasini 2019 Heart)
-- **10-m gait speed:** slow gait speed predicts reduced CR participation after MI (Flint 2018 J Am Heart Assoc)
-- **Timed Up and Go (TUG):** ≥12 s = fall risk; used at cardiac rehabilitation entry (AHA/AACVPR 2024) ([[sources/cardiac-rehab-aha-2024]], rating: very high)
-- **Berg Balance Scale:** 41–56 independent; 21–40 walking assistance needed; 0–20 wheelchair-bound
-- **30-Second Chair Stand:** age/sex normative data; identifies lower-extremity strength impairment
+| Tool | Frailty Cutoff | Cardiac Surgery | TAVI / Post-MI / CR Role |
+| --- | --- | --- | --- |
+| **5-Meter Gait Speed** | `<0.8 m/s` | First-step screen; predicts mortality | First-step TAVI screen; predicts **all outcomes** (mortality, delirium, LOS, discharge) ([[sources/Frailty-Assessment-EurJ-2024\|EACTS/EAPC 2024]], rating: high) |
+| **Clinical Frailty Scale (CFS)** | `≥4` (Rockwood `≥5` in SENIOR-RITA) | First-step bedside surgical screen | Best rapid NCS predictor; used in SENIOR-RITA stratification |
+| **Essential Frailty Toolset (EFT)** | `≥3` (albumin, Hb, MMSE, chair stand) | Less studied | Highly accepted TAVI score; strong **mortality** predictor (QoL/LOS less studied) |
+| **Psoas Muscle Area Index (CT)** | M `<8.5` · F `<6.5 cm²/m²` | Predicts all outcomes (needs CT) | Ideal in TAVI (routine planning CT); limited QoL/readmission data |
+| **Fried Frailty Phenotype** | `≥3/5` (1–2 prefrail, 0 robust) | Geriatric gold standard (all outcomes) | Strong TAVI mortality predictor; does **NOT** predict delirium/LOS in TAVI |
+| **SPPB** (`0–12` score) | `<10` (surgery) · `4–9` (PIpELINe rehab zone) | Top 5 surgical morbidity/LOS/QoL tool | Balance + 4-m walk + 5× chair stand; actionable post-MI rehab target |
+| **Serum Albumin** | `≤3.5 g/dL` *(typo `g/l` in source)* | Nutritional proxy | Routine TAVI lab; predicts all outcomes (nutrition, not pure frailty) |
+| **TUG / Grip / Berg / 30-s Chair** | `TUG ≥12 s` (fall risk) | Functional adjuncts | CR entry screening ([[sources/cardiac-rehab-aha-2024\|AHA/AACVPR 2024]], rating: very high); handgrip predicts cardiac events |
 
-### Frailty and Post-MI Trajectory
-- After MI, older adults represent the least physically active group; physical decline, disability, and loss of independence accelerate post-event
-- Aerobic capacity declines >20% per decade after age 70 (Fleg 2005 Circulation); functional recovery after ACS is disproportionately impaired in this population
-- Frailty and impaired physical performance at 1 month post-MI independently predict 1-year CV death and CV rehospitalization ([[sources/pipeline-mi-nejm-2025]], rating: very high)
-- Malnutrition co-occurs with frailty and further increases adverse event risk post-ACS (Tonet 2020 Clin Nutr)
-- SPPB and grip strength improve prediction of major adverse cardiac events in elderly ACS patients beyond traditional risk scores (Campo 2020 J Gerontol)
+### Landmark Trials: PIpELINe & SENIOR-RITA
 
-### Multidomain Rehabilitation in Frail/Elderly Post-MI Patients — PIpELINe Trial (NEJM 2025)
-- **Design:** multicenter RCT; 7 Italian sites; n=512 (342 intervention, 170 control); median age 80; 36% women; 68% frail/prefrail; SPPB 4–9 at 1 month post-MI; 2:1 allocation ([[sources/pipeline-mi-nejm-2025]], rating: very high)
-- **Intervention (12 months):** CV risk factor management + dietary counseling + exercise training (Otago Program: balance/strength exercises; ≥20 min moderate walking ≥4×/week; 6 on-site supervised sessions; home-based between sessions; intensity from 1-km treadmill test)
-- **Primary outcome** (CV death or unplanned CV hospitalization at 1 year): **HR 0.57** (95% CI 0.36–0.89; P=0.01); NNT ≈12.5
-- **HF hospitalization:** HR 0.20 (95% CI 0.07–0.56) — most dramatic reduction
-- **CV death:** HR 0.69 (NS); **Unplanned CV hospitalization:** HR 0.48
-- **Physical performance:** SPPB, gait speed, and grip strength all improved at 6 months and 1 year
-- **Quality of life (EQ-5D-5L):** improved with intervention
-- No serious adverse events; compliance 71% overall (75% excluding deaths)
-- Subgroup benefit consistent across diabetes, CKD, LVEF ≤40%, prefrail status, NSTEMI, age ≥75
+- **[[sources/pipeline-mi-nejm-2025|PIpELINe]] (NEJM 2025, `n=512`, median age 80, SPPB `4–9` at 1 mo post-MI, `68%` frail/prefrail; rating: very high):** 12-month multidomain rehab (Otago balance/strength + `≥20 min` walk `≥4×/wk` + diet + CV risk care) reduced **CV death or unplanned CV hospitalization** (**`HR 0.57`**, 95% CI `0.36–0.89`, `P=0.01`; NNT `~12.5`), driven by **HF hospitalization `HR 0.20`** (`0.07–0.56`) and unplanned CV hospitalization `HR 0.48` (CV death `HR 0.69`, NS). SPPB, gait speed, grip strength, and EQ-5D-5L all improved with zero serious adverse events (`71%` adherence).
+- **[[sources/PCI-Elderly-SENIORRITA-NEJM-2024|SENIOR-RITA]] (NEJM 2024, `n=1,518`, mean age 82, `32.4%` Fried frail, `62.5%` MoCA `<26`; rating: very high):** Radial angiography (`89.3%`) had **`<1%` procedural complications** — frailty is not a contraindication to angiography. The neutral overall primary result showed no frailty effect modification. See [[concepts/NSTE-ACS-Management]].
 
-### Frailty and Invasive Strategy in Elderly NSTEMI — SENIOR-RITA (NEJM 2024)
-- 32.4% of SENIOR-RITA patients (n=1,518; mean age 82) were frail by the Fried Frailty Index (≥3 criteria); 62.5% had cognitive impairment (MoCA <26); median Charlson Comorbidity Index was 5 ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
-- Despite this high-risk frail population, coronary angiography was safe: radial access in 89.3%, procedural complications <1% — **frailty is NOT a contraindication to angiography** per se ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
-- Subgroup analyses in SENIOR-RITA showed findings consistent across frail and non-frail patients — the neutral primary result was not driven by frailty as an effect modifier ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
-- The Fried Frailty Index and modified Rockwood Clinical Frailty Scale were both used in SENIOR-RITA; Rockwood ≥5 defined frailty for stratification ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
-- Frailty assessment at the time of NSTEMI presentation should inform shared decision-making about invasive strategy: frailty increases competing non-cardiovascular mortality, which limits long-term benefit from coronary revascularisation ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
-- See [[concepts/NSTE-ACS-Management|NSTEMI Invasive Strategy in Elderly]] for the full trial synthesis and clinical interpretation
+## Other Subtopics & Evidences
 
-### Frailty in Other Cardiovascular Contexts
-- Frail/prefrail patients are systematically under-enrolled in traditional hospital-based cardiac rehabilitation ([[sources/cardiac-rehab-aha-2024]], rating: very high)
-- AHA/AACVPR 2024 strength training component specifically targets frailty and fall prevention as a standalone goal
-- Frailty assessment at CR entry (SPPB, grip strength, gait speed, TUG) is recommended; strength training component addresses sarcopenia
-- Class III obesity is a relative contraindication to cardiac transplantation; frailty similarly heightens perioperative risk across cardiac procedures
+- **Age-related decline:** Aerobic capacity declines **`>20%` per decade after age 70**; malnutrition co-occurs with frailty and compounds post-ACS risk.
+- **Prehabilitation components ([[sources/Frailty-Assessment-EurJ-2024|EACTS/EAPC 2024]]):** Exercise/strength training (`≥4 wks`), respiratory muscle training, high-calorie nutrition (`2–7 d` pre-op), and preoperative CBT (reduces LOS, depression, and anxiety post-CABG in Dao RCT).
+- **Systematic CR under-enrollment:** Frail/prefrail older adults remain sharply underrepresented in hospital-based CR; AHA/AACVPR 2024 designates strength training for frailty/fall prevention as a standalone goal.
 
----
+## Knowledge Gaps
 
-## Contradictions / Open Questions
-- **No benefit in PAD subgroup:** PIpELINe participants with peripheral artery disease showed HR 1.06 (no benefit) despite the overall trial benefit (HR 0.57); PAD likely limits exercise adherence and functional response; unclear whether dietary/risk factor components alone provide benefit in this subgroup ([[sources/pipeline-mi-nejm-2025]], rating: very high)
-- **Frail vs. prefrail threshold:** Paradoxically, the "frail" subgroup (≥3 Fried criteria, n=31) showed HR 0.87 (numerically no benefit), whereas prefrail showed HR 0.48 (strong benefit); sample too small for definitive conclusion; optimal SPPB or Fried threshold for patient selection remains empirical
-- **Cognitive impairment gap:** PIpELINe excluded patients with cognitive impairment; frailty and cognitive decline co-occur frequently in post-MI elderly; no data to guide rehabilitation in this combined high-risk population
-- **Longer-term durability:** 1-year benefit is established; whether it persists or erodes at 2–3 years is unknown; longer follow-up ongoing
-- **Component isolation:** Multidomain design precludes determining whether exercise, diet, or risk factor management individually drives the benefit; cannot optimize resource-limited implementation
-- **Frailty as effect modifier in SENIOR-RITA — no significant interaction:** SENIOR-RITA enrolled 32% frail NSTEMI patients but found no significant benefit or harm from invasive strategy in the frail subgroup (consistent across frail/non-frail). This argues against routine exclusion of frail elderly from angiography — frailty increases absolute procedural risk but also absolute background event rate, potentially maintaining or narrowing relative risk. However, the neutral overall primary result means neither frail nor non-frail patients showed a clear aggregate benefit from routine invasive management. ([[sources/PCI-Elderly-SENIORRITA-NEJM-2024]], rating: very high)
+- **PAD & frail-only paradox in PIpELINe:** PAD subgroup showed `HR 1.06` (no benefit), and Fried-frail (`n=31`) showed `HR 0.87` vs prefrail `HR 0.48` — small samples prevent firm cutoffs ([[sources/pipeline-mi-nejm-2025|PIpELINe]]).
+- **Cognitive impairment exclusion:** PIpELINe excluded cognitively impaired patients despite `62.5%` prevalence in SENIOR-RITA.
+- **Prehabilitation RCT deficit:** Hard-outcome RCT evidence for prehabilitation before TAVI and structural heart procedures remains sparse ([[sources/Frailty-Assessment-EurJ-2024|EACTS/EAPC 2024]]).
+- **Component isolation & durability:** Unclear whether exercise, diet, or risk-factor care drives PIpELINe's 1-year benefit and whether gains persist at 2–3 years.
 
-## Connections
-- Related to [[concepts/Cardiac-Rehabilitation]] — frailty as key barrier and rehabilitation target; PIpELINe as the RCT evidence base for tailored CR in elderly post-MI
-- Related to [[entities/Acute-Coronary-Syndrome]] — post-MI frailty prevalence and secondary prevention context
-- Related to [[entities/Heart-Failure]] — HF hospitalization heavily reduced in frail post-MI patients; parallel with REHAB-HF trial
-- Related to [[entities/Peripheral-Artery-Disease]] — PAD subgroup did not benefit from multidomain rehabilitation (PIpELINe HR 1.06)
-- Related to [[entities/Peripheral-Artery-Disease]] — exercise therapy context for PAD patients
-- Related to [[concepts/NSTE-ACS-Management|NSTEMI Invasive Strategy in Elderly]] — SENIOR-RITA; frailty and safety of invasive management in elderly NSTEMI
+## Related Topics & Sources
 
-## Sources
+### Related Topics
+- [[concepts/Cardiac-Rehabilitation]]: Frailty target and home/hybrid CR design
+- [[concepts/Perioperative-Cardiovascular-Assessment]]: Pre-op frailty (`3.71×` 30-d mortality) in NCS
+- [[concepts/TAVI]]: Pre-TAVI EFT, gait speed, albumin, and CT psoas screening
+- [[concepts/NSTE-ACS-Management]]: SENIOR-RITA shared decision-making in elderly NSTEMI
+- [[entities/Acute-Coronary-Syndrome]]: Post-MI frailty trajectory
+- [[entities/Heart-Failure]]: Dramatic HFH reduction in PIpELINe (`HR 0.20`)
+- [[entities/Peripheral-Artery-Disease]]: Non-responsive PAD subgroup (`HR 1.06`)
+
+### Sources
+- [[sources/Frailty-Assessment-EurJ-2024]]
 - [[sources/pipeline-mi-nejm-2025]]
-- [[sources/cardiac-rehab-aha-2024]]
 - [[sources/PCI-Elderly-SENIORRITA-NEJM-2024]]
+- [[sources/cardiac-rehab-aha-2024]]

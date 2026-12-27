@@ -281,10 +281,10 @@ Major complications are defined as events resulting in permanent injury or death
 
 | Complication | Reported Rate (%) | Key Timing, Risk Factors & Management Details |
 | --- | --- | --- |
-| Periprocedural death | **0.05% to 0.1%** | [[Cardiac-Tamponade]] accounts for **25%** of all fatalities |
+| Periprocedural death | **0.05% to 0.1%** | [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]] accounts for **25%** of all fatalities |
 | Atrioesophageal fistula (AEF) | **0.02% to 0.1%** (surveys: 0.016%–0.026%) | **POTTER-AF** (n=553,729, 214 centers): **0.025%** overall (**0.038% RF vs. 0.0015% cryoballoon**, P < 0.0001; center range 0.0066%–0.4%). Median onset **18 days** (0–60), diagnosis **21 days** (2–63). Fever, chest pain, odynophagia, neurologic septic emboli. Diagnose via **IV contrast chest CT** (normal CT does not exclude; **no barium swallow; avoid air endoscopy**, CO2 only). Overall mortality **65.8%** (surgery **51.9%**, endoscopic **56.5%**, conservative **89.5%**; older series 83%–100% without vs. 34% with surgery) |
 | Periprocedural thromboembolism (stroke/TIA) | **0.15% to 0.5%** | Typically within 24 h (high-risk window 2 weeks). Prevent with uninterrupted/minimally interrupted OAC, thrombus screening, UFH pre-TSP, **ACT >300 s** |
-| [[Cardiac-Tamponade]] | **0.4% to 1.3%** (delayed: **0.2%**) | Most frequent life-threatening complication; higher in women; **4.85x higher perforation without ICE**. Emergent pericardiocentesis; direct venous autotransfusion feasible; drain typically >=12 h (early removal safe if no reaccumulation); surgical backup/transfer plan mandatory |
+| [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]] | **0.4% to 1.3%** (delayed: **0.2%**) | Most frequent life-threatening complication; higher in women; **4.85x higher perforation without ICE**. Emergent pericardiocentesis; direct venous autotransfusion feasible; drain typically >=12 h (early removal safe if no reaccumulation); surgical backup/transfer plan mandatory |
 | Severe PV stenosis (>70%) | **0% to 0.5%** | Mild <50%, moderate 50%–70%, severe >70%. Dyspnea, hemoptysis, cough, recurrent pneumonia weeks–months postablation. Diagnose via CTA/CMR. Treat symptomatic cases with angioplasty/large or drug-eluting stents (**restenosis up to 50%** after balloon angioplasty); avoid surgery |
 | Permanent phrenic nerve palsy | **0.08% to 0.1%** | Mainly cryoballoon/right PN (23 mm balloon > 28 mm, distal wedging). **97.0% recover by 12 mo** (n=17,356 registry; 0.1% permanent). Prevent via PN pacing + **CMAP (>=30% amplitude drop)**. Diaphragmatic plication if permanent and severely symptomatic |
 | Vascular complications | **1% to 4%** | Most common major complication (hematoma, pseudoaneurysm, AV fistula, retroperitoneal bleed). Prevent with routine **ultrasound-guided** puncture |
@@ -345,9 +345,9 @@ Major complications are defined as events resulting in permanent injury or death
 - [[Arrhythmia-Induced-Cardiomyopathy]]
 - [[Early-Onset-Atrial-Fibrillation]]
 - [[Genetic-Testing-in-AF]]
-- [[Cardiac-Tamponade]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]]
 - [[Late-Gadolinium-Enhancement]]
-- [[OSA-Arrhythmogenic-Substrate]]
+- [[entities/Obstructive-Sleep-Apnea|OSA Arrhythmogenic Substrate]]
 - [[entities/Atrial-Fibrillation|epicardial adipose tissue arrhythmogenesis]]
 - [[Colchicine-in-Cardiovascular-Disease]]
 - [[Renal-Denervation]]

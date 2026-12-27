@@ -13,7 +13,7 @@ summary: "Loss of pericardial elasticity causing impaired diastolic filling and 
 
 Constrictive pericarditis (CP) results from loss of pericardial elasticity impairing diastolic ventricular filling, producing a heart failure syndrome with preserved ejection fraction, elevated equalized diastolic pressures, and a dip-and-plateau waveform ([[sources/pericarditis-acc-2025]], rating: very high; [[sources/hemodynamics-circ-2012]], rating: high). Separating external pericardial constraint from intrinsic myocardial stiffness in [[entities/RCM]] guides definitive management between anti-inflammatory therapy, radical pericardiectomy, and medical or transplant care.
 
-**Related hubs and mimics:** [[entities/RCM]] (restrictive cardiomyopathy phenotype and genetics) · [[entities/Cardiomyopathy]] (master phenotype hub) · [[concepts/Cardiac-Tamponade]] · [[concepts/Pericarditis]]
+**Related hubs and mimics:** [[entities/RCM]] (restrictive cardiomyopathy phenotype and genetics) · [[entities/Cardiomyopathy]] (master phenotype hub) · [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]] · [[concepts/Pericarditis]]
 
 ## Summary of Guidelines and Expert Consensus
 
@@ -104,7 +104,7 @@ The decisive finding is **respiratory ventricular interdependence** ([[sources/h
 
 ### Related Topics
 - **Phenotypes and hubs:** [[entities/RCM]] · [[entities/Cardiomyopathy]] · [[entities/Heart-Failure]] · [[entities/ATTR-Amyloidosis]] · [[entities/Anderson-Fabry-Disease]]
-- **Pericardial and hemodynamic topics:** [[concepts/Pericarditis]] · [[concepts/Pericardial-Effusion]] · [[concepts/Cardiac-Tamponade]] · [[concepts/RHC-Clinical-Applications]] · [[concepts/RHC-Haemodynamic-Interpretation]] · [[concepts/Pulmonary-Hypertension]] · [[concepts/Late-Gadolinium-Enhancement]]
+- **Pericardial and hemodynamic topics:** [[concepts/Pericarditis]] · [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]] · [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]] · [[concepts/RHC-Clinical-Applications]] · [[concepts/RHC-Haemodynamic-Interpretation]] · [[concepts/Pulmonary-Hypertension]] · [[concepts/Late-Gadolinium-Enhancement]]
 
 ### Sources
 - [[sources/hemodynamics-circ-2012]]

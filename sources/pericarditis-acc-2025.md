@@ -192,7 +192,7 @@ Pericarditis, pericardial effusion, cardiac tamponade, constrictive pericarditis
 ## Key Concepts Mentioned
 - [[concepts/Pericarditis]] — primary subject; novel diagnostic criteria, phenotyping, management algorithm
 - [[concepts/Constrictive-Pericarditis]] — transient vs chronic forms, imaging, surgical management
-- [[concepts/Pericardial-Effusion]] — sizing, characterization, imaging, drainage indications
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]] — sizing, characterization, imaging, drainage indications
 - [[concepts/Cancer-Therapy-Related-CV-Toxicity]] — pericarditis in oncology patients
 
 ## Key Entities Mentioned

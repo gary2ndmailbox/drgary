@@ -160,7 +160,7 @@ Chest pain is the second most common adult ED complaint in the United States (>6
 - [[concepts/Acute-Aortic-Syndrome]]
 - [[concepts/Pulmonary-Embolism-Management]]
 - [[concepts/Pericarditis]]
-- [[concepts/Pericardial-Effusion]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]]
 - [[concepts/Immune-Mediated-Myocardial-Inflammation]]
 - [[concepts/Valvular-Heart-Disease]]
 - [[concepts/Aortic-Stenosis]]

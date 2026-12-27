@@ -129,7 +129,7 @@ Atrial fibrillation; left atrial appendage occlusion; consensus statement; WATCH
 ## Key Concepts Mentioned
 - [[concepts/Atrial-Cardiomyopathy]]
 - [[concepts/Atrial-Septal-Defect]]
-- [[concepts/Cardiac-Tamponade]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]]
 - [[concepts/Catheter-Ablation-AF]]
 - [[concepts/CHA2DS2-VA]]
 - [[concepts/Chronic-Kidney-Disease]]
@@ -138,7 +138,7 @@ Atrial fibrillation; left atrial appendage occlusion; consensus statement; WATCH
 - [[concepts/Mitral-Stenosis]]
 - [[concepts/NOAC-AF-Management]]
 - [[concepts/Patent-Foramen-Ovale]]
-- [[concepts/Pericardial-Effusion]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]]
 - [[concepts/Pericarditis]]
 - [[concepts/TAVI]]
 - Device-related thrombus (DRT)

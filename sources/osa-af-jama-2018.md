@@ -100,7 +100,7 @@ Obstructive sleep apnea, atrial fibrillation, CPAP, arrhythmogenic substrate, at
 - Most lifestyle intervention studies were not specifically performed in AF + OSA populations.
 
 ## Key Concepts Mentioned
-- [[concepts/OSA-Arrhythmogenic-Substrate]] — central concept of the paper; dual mechanism (acute + chronic) creating dynamic AF substrate
+- [[entities/Obstructive-Sleep-Apnea|OSA Arrhythmogenic Substrate]] — central concept of the paper; dual mechanism (acute + chronic) creating dynamic AF substrate
 - [[concepts/Catheter-Ablation-AF]] — OSA reduces PVI success; CPAP partially restores it
 - [[concepts/AF-CARE]] — sleep apnoea treatment is a component of comorbidity management
 - [[entities/Atrial-Fibrillation|AF staging]] — OSA modulates AF progression

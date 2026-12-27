@@ -111,7 +111,7 @@ Note: One HA patient had a staged procedure due to endocardial equipment malfunc
 - [[concepts/Antiarrhythmic-Drugs]] (off-AAD rhythm outcomes and blanking-period use)
 - [[concepts/Atrial-Cardiomyopathy]] (non-PV triggers and LA remodeling)
 - [[concepts/Pericarditis]] (1 HA case requiring pericardiocentesis)
-- [[concepts/Cardiac-Tamponade]] (0 events in both arms)
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]] (0 events in both arms)
 - Single-stage thoracoscopic hybrid ablation
 - Left atrial posterior wall box isolation
 - Left atrial appendage clipping and isolation

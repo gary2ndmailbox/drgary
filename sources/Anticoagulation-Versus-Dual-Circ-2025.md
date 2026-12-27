@@ -121,7 +121,7 @@ For clinicians managing post-LAAC patients without absolute contraindications to
 - [[concepts/DAPT-Strategies]]
 - [[concepts/CHA2DS2-VA]]
 - [[concepts/Chronic-Kidney-Disease]]
-- [[concepts/Pericardial-Effusion]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]]
 - Plain-text clinical entities: Watchman / Watchman FLX, Amplatzer Amulet, apixaban, rivaroxaban, edoxaban, dabigatran, aspirin, clopidogrel, vitamin K antagonists, HAS-BLED score, BARC bleeding criteria, device-related thrombosis, peridevice leak, transesophageal echocardiography.
 
 ## Wiki Pages Updated

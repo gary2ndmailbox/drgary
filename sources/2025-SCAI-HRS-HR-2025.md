@@ -93,7 +93,7 @@ Atrial fibrillation; left atrial appendage occlusion; anticoagulation; antiplate
 - [[concepts/Chronic-Kidney-Disease]]
 - [[concepts/DAPT-Strategies]]
 - [[concepts/NOAC-AF-Management]]
-- [[concepts/Pericardial-Effusion]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]]
 - [[concepts/TAVI]]
 - Peridevice leak (PDL)
 - Device-related thrombus (DRT)

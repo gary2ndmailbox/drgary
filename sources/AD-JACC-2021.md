@@ -83,7 +83,7 @@ Acute aortic syndrome · classic dissection · intramural haematoma · penetrati
 
 ## Key Concepts Mentioned
 
-[[concepts/Acute-Aortic-Syndrome]] · [[concepts/Acute-Aortic-Syndrome]] · [[concepts/Thoracic-Aortic-Aneurysm]] · [[concepts/Hypertensive-Crisis]] · [[entities/Acute-Coronary-Syndrome]] · [[concepts/Cardiac-Tamponade]] · [[concepts/Cardiogenic-Shock]]
+[[concepts/Acute-Aortic-Syndrome]] · [[concepts/Acute-Aortic-Syndrome]] · [[concepts/Thoracic-Aortic-Aneurysm]] · [[concepts/Hypertensive-Crisis]] · [[entities/Acute-Coronary-Syndrome]] · [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]] · [[concepts/Cardiogenic-Shock]]
 
 ## Key Entities Mentioned
 

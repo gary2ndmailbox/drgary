@@ -101,7 +101,7 @@ Reinterventions included crossover to epicardial ablation, electrical or pharmac
 - [[entities/Atrial-Fibrillation|AF staging]] (persistent AF and long-standing persistent AF durability)
 - [[concepts/Antiarrhythmic-Drugs]] (class I/III AAD-free survival at 24 months)
 - [[concepts/Atrial-Cardiomyopathy]] (progressive cardiomyopathy framing and epicardial-endocardial dissociation)
-- [[concepts/Cardiac-Tamponade]] (0 HA vs 1 CA over 730 days)
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]] (0 HA vs 1 CA over 730 days)
 - [[concepts/Pericarditis]] (1 HA vs 1 CA over 730 days)
 - Thoracoscopic hybrid ablation durability
 - Left atrial appendage exclusion

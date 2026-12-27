@@ -164,7 +164,7 @@ Economic value statements use 2025 US prices and inform **population-level polic
 - [[concepts/Chronic-Kidney-Disease|Chronic Kidney Disease]]
 - [[entities/Chronic-Coronary-Disease|Chronic Coronary Disease]]
 - [[concepts/Cardiac-Rehabilitation|Cardiac Rehabilitation]]
-- [[concepts/OSA-Arrhythmogenic-Substrate|OSA Arrhythmogenic Substrate]]
+- [[entities/Obstructive-Sleep-Apnea|OSA Arrhythmogenic Substrate]]
 - [[concepts/Sudden-Cardiac-Death|Sudden Cardiac Death]]
 - [[concepts/Dyslipidemia|Dyslipidemia]]
 - [[entities/HFpEF|HFpEF]]

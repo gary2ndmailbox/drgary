@@ -169,7 +169,7 @@ APHRS 2026 reaffirms the **ABC (Atrial fibrillation Better Care)** pathway (orig
 - [[concepts/AF-Special-Populations]]
 - [[concepts/CHA2DS2-VA]]
 - [[concepts/NOAC-AF-Management]]
-- [[concepts/OSA-Arrhythmogenic-Substrate]]
+- [[entities/Obstructive-Sleep-Apnea|OSA Arrhythmogenic Substrate]]
 - [[concepts/Poststroke-AF-Monitoring]]
 - [[concepts/Remote-Patient-Monitoring]]
 - [[concepts/Subclinical-AF]]

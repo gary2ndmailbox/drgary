@@ -87,7 +87,7 @@ Placed alongside the larger [[sources/Anticoagulation-Versus-Dual-Circ-2025|ANDE
 - [[entities/Ischemic-Stroke]]
 - [[concepts/DAPT-Strategies]]
 - [[concepts/CHA2DS2-VA]]
-- [[concepts/Cardiac-Tamponade]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]]
 - Plain-text clinical entities: Amplatzer Amulet, LAmbre, Watchman FLX, apixaban, aspirin, clopidogrel, low-molecular-weight heparin, vitamin K antagonists, HAS-BLED score, BARC bleeding criteria, device-related thrombosis, peridevice leak, hypoattenuated thickening, transesophageal echocardiography, cardiac CT.
 
 ## Wiki Pages Updated

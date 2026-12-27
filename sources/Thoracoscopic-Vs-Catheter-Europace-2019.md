@@ -99,8 +99,8 @@ Note: Overall mean age was 56 +/- 8 years, 81% male, 34% persistent AF, and 67% 
 - Pulmonary vein isolation
 - Ganglionic plexus ablation
 - [[concepts/Antiarrhythmic-Drugs]]
-- [[concepts/Cardiac-Tamponade]]
-- [[concepts/Pericardial-Effusion]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]]
 - [[concepts/CHA2DS2-VA]]
 - [[concepts/Permanent-Pacing-Indications]]
 - Left atrial appendage excision

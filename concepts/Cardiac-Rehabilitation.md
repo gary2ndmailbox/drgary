@@ -143,7 +143,7 @@ Traditional CR was built for younger post-surgical patients, leaving older and f
 ### Related Topics
 - [[entities/Acute-Coronary-Syndrome]]: post-MI/PCI discharge referral
 - [[entities/Heart-Failure]] · [[entities/HFpEF]] · [[concepts/Decompensated-HF-Management]]: HF indications, phenotypes, and delivery-mode debate
-- [[concepts/Cardiopulmonary-Exercise-Testing]] · [[concepts/VO2max]] · [[concepts/HCM-Exercise]]: threshold testing and exercise physiology
+- [[concepts/Cardiopulmonary-Exercise-Testing]] · [[concepts/Cardiopulmonary-Exercise-Testing|VO2max]] · [[concepts/HCM-Exercise]]: threshold testing and exercise physiology
 - [[concepts/Iron-Deficiency-in-HF]] · [[concepts/Cardiac-Resynchronization-Therapy]] · [[entities/COPD]]: key HF comorbidities and device synergy
 - [[concepts/Dyslipidemia]] · [[concepts/Heart-Healthy-Dietary-Patterns]] · [[entities/Obesity|Obesity Paradox]]: secondary-prevention risk-factor targets
 - [[entities/Frailty-in-Cardiovascular-Disease]]: SPPB screening, Otago program, and PIpELINe

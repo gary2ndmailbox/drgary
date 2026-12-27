@@ -74,7 +74,7 @@ Blunt traumatic aortic injury is graded 1–4: grade 1 (intimal tear) is managed
 
 ### Related Topics
 - Hub & sister aortic pages: [[concepts/Aortic-Disease]] · [[concepts/Thoracic-Aortic-Aneurysm]] · [[concepts/Abdominal-Aortic-Aneurysm]] · [[concepts/Heritable-Thoracic-Aortic-Disease]]
-- Predisposing & complication pages: [[entities/Marfan-Syndrome]] · [[entities/Loeys-Dietz-Syndrome]] · [[entities/Bicuspid-Aortic-Valve]] · [[concepts/Hypertensive-Crisis]] · [[entities/Hypertension]] · [[concepts/Aortic-Regurgitation]] · [[concepts/Cardiac-Tamponade]] · [[concepts/Cardiogenic-Shock]] · [[entities/Acute-Coronary-Syndrome]]
+- Predisposing & complication pages: [[entities/Marfan-Syndrome]] · [[entities/Loeys-Dietz-Syndrome]] · [[entities/Bicuspid-Aortic-Valve]] · [[concepts/Hypertensive-Crisis]] · [[entities/Hypertension]] · [[concepts/Aortic-Regurgitation]] · [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]] · [[concepts/Cardiogenic-Shock]] · [[entities/Acute-Coronary-Syndrome]]
 
 ### Sources
 - [[sources/AD-JACC-2021]]

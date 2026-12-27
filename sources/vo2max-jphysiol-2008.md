@@ -103,7 +103,7 @@ Maximal oxygen uptake, VO2max, Fick equation, cardiac output, endurance athletes
 - Quantitative figures (largest published CO, SV, VO2max) are anecdotal high watermarks, not population estimates
 
 ## Key Concepts Mentioned
-- [[concepts/VO2max]] — primary topic; Fick equation; parametric limits; athlete determinants; altitude; fatigue mechanisms
+- [[concepts/Cardiopulmonary-Exercise-Testing|VO2max]] — primary topic; Fick equation; parametric limits; athlete determinants; altitude; fatigue mechanisms
 - [[concepts/Athletes-Heart]] — LV compliance; EDV; pericardial constraint; diastolic suction; Starling mechanism
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — peak VO2 as prognostic marker; VO2max measurement methodology
 
@@ -114,6 +114,6 @@ Maximal oxygen uptake, VO2max, Fick equation, cardiac output, endurance athletes
 - `wiki/sources/vo2max-jphysiol-2008.md` — created
 - [[wiki/wikiindex]] — updated
 - [[wiki/sourceindex]] — updated
-- [[concepts/VO2max]] — new concept page created
+- [[concepts/Cardiopulmonary-Exercise-Testing|VO2max]] — new concept page created
 - [[concepts/Athletes-Heart]] — new concept page created
 - [[concepts/Cardiopulmonary-Exercise-Testing]] — updated with VO2max physiological basis

@@ -156,7 +156,7 @@ atrial fibrillation; Asia-Pacific; risk factor management; comorbidities; hypert
 - [[entities/Hypertension|Hypertension Management]]
 - [[concepts/NOAC-AF-Management]]
 - [[concepts/NOAC-Perioperative]]
-- [[concepts/OSA-Arrhythmogenic-Substrate]]
+- [[entities/Obstructive-Sleep-Apnea|OSA Arrhythmogenic Substrate]]
 - [[concepts/Poststroke-AF-Monitoring]]
 - [[concepts/Remote-Patient-Monitoring]]
 - [[concepts/Subclinical-AF]]

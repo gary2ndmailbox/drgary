@@ -68,7 +68,7 @@ Maximal feasible inspired oxygen during CPR, arterial blood gas interpretation, 
 
 ### Reversible Causes and Special Circumstances Cross-Reference
 
-The 5Hs and 5Ts framework remains essential in PEA and asystole: hypovolemia, hypoxia, hydrogen ion (acidosis), hyper/hypokalemia, hypothermia; tension pneumothorax, tamponade, toxins, pulmonary thrombosis, and coronary thrombosis ([[sources/Handbook-HA-2024|HA Handbook 2024]]). See [[concepts/Cardiac-Tamponade]], [[entities/Pulmonary-Embolism]], [[concepts/Acute-Aortic-Syndrome]], and [[entities/Acute-Coronary-Syndrome]]. Management of hyperkalemia, toxic ingestions, pregnancy, and post-cardiac-surgery arrest is explicitly partitioned to **AHA 2025 Part 10 (*Special Circumstances*)** rather than Part 9 ([[sources/Part-Adult-Advanced-Circ-2025|AHA 2025 ALS]]).
+The 5Hs and 5Ts framework remains essential in PEA and asystole: hypovolemia, hypoxia, hydrogen ion (acidosis), hyper/hypokalemia, hypothermia; tension pneumothorax, tamponade, toxins, pulmonary thrombosis, and coronary thrombosis ([[sources/Handbook-HA-2024|HA Handbook 2024]]). See [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]], [[entities/Pulmonary-Embolism]], [[concepts/Acute-Aortic-Syndrome]], and [[entities/Acute-Coronary-Syndrome]]. Management of hyperkalemia, toxic ingestions, pregnancy, and post-cardiac-surgery arrest is explicitly partitioned to **AHA 2025 Part 10 (*Special Circumstances*)** rather than Part 9 ([[sources/Part-Adult-Advanced-Circ-2025|AHA 2025 ALS]]).
 
 ### Post-Resuscitation Care, ECPR, and Mechanical CPR Scope
 
@@ -108,7 +108,7 @@ Key IV AF/AFl acute rate-control doses (AHA 2025 Table 2): diltiazem 0.25 mg/kg 
 - [[concepts/SVT-Management]]
 - [[concepts/Atrioventricular-Block]]
 - [[concepts/Cardiogenic-Shock]]
-- [[concepts/Cardiac-Tamponade]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]]
 - [[concepts/Acute-Aortic-Syndrome]]
 - [[entities/Heart-Failure]]
 - [[entities/Acute-Coronary-Syndrome]]

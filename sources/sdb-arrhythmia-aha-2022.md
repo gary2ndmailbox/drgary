@@ -124,7 +124,7 @@ Sleep-disordered breathing, obstructive sleep apnea, central sleep apnea, Cheyne
 
 ## Key Concepts Mentioned
 - [[entities/Obstructive-Sleep-Apnea]] — primary topic; OSA/CSA/CSB definitions, endotypes, diagnostic framework
-- [[concepts/OSA-Arrhythmogenic-Substrate]] — extended mechanistic framework; circadian, VTA, bradyarrhythmia additions
+- [[entities/Obstructive-Sleep-Apnea|OSA Arrhythmogenic Substrate]] — extended mechanistic framework; circadian, VTA, bradyarrhythmia additions
 - [[concepts/Catheter-Ablation-AF]] — OSA increases AF recurrence post-PVI; CPAP observational benefit
 - [[concepts/AF-CARE]] — SDB management as comorbidity pillar
 - [[concepts/Sudden-Cardiac-Death]] — OSA as SCD risk factor; nocturnal SCD predilection

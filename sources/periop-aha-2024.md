@@ -315,7 +315,7 @@ AHA Scientific Statements · anesthetics · biomarkers · cardiac · preoperativ
 - [[concepts/Primary-Mitral-Regurgitation]] — perioperative MR management
 - [[concepts/TAVI]] — NCS timing after TAVI
 - [[entities/HFpEF]] — SGLT2i perioperative discontinuation
-- [[concepts/OSA-Arrhythmogenic-Substrate]] — perioperative OSA screening and management
+- [[entities/Obstructive-Sleep-Apnea|OSA Arrhythmogenic Substrate]] — perioperative OSA screening and management
 
 ## Key Entities Mentioned
 - [[entities/Atrial-Fibrillation]] — perioperative AF management; new-onset POAF stroke risk

@@ -1,128 +1,104 @@
 ---
 dg-publish: true
 title: "Cardiac Output Measurement"
-tags: [cardiac-output, hemodynamic-monitoring, thermodilution, pulmonary-artery-catheter, fick-principle, pulse-contour-analysis, critical-care]
-last_updated: 2026-12-13
-aliases: ["CO Measurement", "Thermodilution", "Fick Cardiac Output"]
-summary: "Six families of cardiac output measurement, Critchley-Critchley statistical criteria, Fick methods (direct O2 and NICO CO2 rebreathing), invasive indicator dilution (PAC bolus/continuous thermodilution, PiCCO, COstatus, LiDCO), and setting-based selection."
+tags: [cardiac-output, hemodynamic-monitoring, thermodilution, pulmonary-artery-catheter, fick-principle, pulse-contour-analysis, echocardiography, critical-care]
+last_updated: 2026-12-27
+aliases: ["CO Measurement", "Thermodilution", "Fick Cardiac Output", "Pulse Contour Cardiac Output", "Noninvasive Cardiac Output Monitoring", "Cardiac Output Noninvasive Methods"]
+summary: "Comprehensive reference uniting all six cardiac output measurement families: Critchley-Critchley criteria, Fick/NICO, invasive indicator dilution (PAC, PiCCO, COstatus, LiDCO), calibrated/uncalibrated pulse contour (Geerts table), echo-Doppler, bioimpedance, and esCCO."
 ---
 
 # Cardiac Output Measurement
 
-**Contents.** [Definition](#definition) · [Statistical Evaluation and Precision Standards](#statistical-evaluation-and-precision-standards) · [Fick Principle](#fick-principle) · [Indicator Dilution Methods](#indicator-dilution-methods) · [Pulse Contour, Echo-Doppler, and Noninvasive Methods Overview](#pulse-contour-echo-doppler-and-noninvasive-methods-overview) · [Choosing by Setting](#choosing-by-setting) · [Contradictions / Open Questions](#contradictions--open-questions) · [Connections](#connections) · [Sources](#sources)
+## Introduction
 
-**Detailed pages.**
+Cardiac output (**CO**) is measured across six method families — **Fick**, **indicator dilution**, **pulse contour analysis**, **echo-Doppler**, **thoracic bioimpedance/bioreactance**, and **pulse wave transit time** — each trading accuracy, precision, continuity, and invasiveness. **Direct Fick** is the laboratory reference standard and **pulmonary artery (PA) thermodilution** is the clinical reference. This page integrates both invasive and **noninvasive/pulse-contour methods** (merged) with setting-based selection.
 
-| Detailed page | Covers |
-|---|---|
-| [[concepts/Cardiac-Output-Noninvasive-Methods]] | Pulse contour analysis (PiCCO, PRAM, LiDCO, Vigileo/FloTrac, Modelflow), Geerts comparative table, echo-Doppler (TOD/ODM, CCE, USCOM), bioimpedance/bioreactance, and esCCO |
-| [[concepts/RHC-Technique-and-Measurement]] | Pulmonary artery catheter insertion, PAWP/CO technique, and tricuspid regurgitation pitfalls |
-| [[concepts/RHC-Haemodynamic-Interpretation]] | Pressure, saturation, and vascular resistance interpretation alongside thermodilution |
-| [[concepts/Right-Heart-Catheterization]] | Procedure indications, safety, and mixed-venous sampling |
+## Summary of Guidelines and Expert Consensus
 
-## Definition
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+| --- | --- | --- | --- |
+| Method validation standard | • Apply **Bland-Altman** bias and limits of agreement (NOT correlation/regression)<br>• Require **Critchley-Critchley** limits `≤±28%` vs `±20%` reference TD | • Commonly quoted `±30%` assumes looser reference precision<br>• No method replaces 3 ventilatory-synchronized TD injections (`±10%`) | Methodological consensus (no formal COR/LOE) |
+| Invasive PAC / CCOM | • Use PA thermodilution (`3` synchronized injections) in cardiac ICU, RV failure, PAH, and mixed shock<br>• Avoid wedging in PAH or severe MR | ESC/AHA HF & PH guidelines guide selective RHC use; medical ICU RCTs showed no routine mortality benefit | Critical-care / HF consensus (no standalone COR/LOE) |
+| Noninvasive & pulse contour | • Prefer trained **critical care echocardiography (CCE)** (`25%` error) or **calibrated** pulse contour (Modelflow, LiDCOplus)<br>• NICE supports **esophageal Doppler (ODM)** in high-risk surgery | Avoid USCOM (`42.7%` error), bioimpedance/bioreactance (NICOM failure), and esCCO in unstable shock | NICE guidance (ODM); ASE/ESICM competencies (CCE) |
 
-Cardiac output (CO) is the volume of blood ejected per minute, measured across six method families: Fick, indicator dilution, pulse contour analysis, echo-Doppler, thoracic bioimpedance or bioreactance, and pulse wave transit time. No single method is simultaneously accurate, precise, operator-independent, fast-responding, noninvasive, continuous, easy to use, inexpensive, and safe; every technique trades one property against another. ([[sources/co-bjcp-2010]], rating: high)
+## Detailed Discussion
 
-| Class | Principle | What it measures | Representative methods | Clinical status |
-|---|---|---|---|---|
-| Fick | Mass balance of O₂ or CO₂ across the lungs | Total CO (direct O₂); effective pulmonary perfusion (CO₂ rebreathing) | Direct Fick; NICO partial CO₂ rebreathing | Direct Fick is the laboratory reference standard; neither is routine |
-| Indicator dilution | Stewart-Hamilton curve after a known indicator | Total CO unless a shunt recirculates indicator | PA thermodilution (bolus and continuous); transpulmonary thermodilution (PiCCO); ultrasound dilution (COstatus); lithium dilution (LiDCO) | PA thermodilution is the clinical reference |
-| Pulse contour | Arterial pressure waveform + mathematical model | Beat-to-beat CO | PiCCO; PRAM; LiDCO/PulseCO; Vigileo/FloTrac; Modelflow | Calibrated systems acceptable; uncalibrated variable |
-| Echo-Doppler | Doppler velocity × valve cross-sectional area | LV or RV output by window | Transesophageal Doppler; transthoracic Doppler; critical care echocardiography; USCOM | Acceptable in trained hands; intermittent |
-| Thoracic bioimpedance / bioreactance | Thoracic electrical properties | CO surrogate | Bioimpedance; bioreactance (Cheetah Medical) | Not interchangeable with bolus thermodilution |
-| Pulse wave transit time | ECG-to-pulse-oximeter delay | CO surrogate | esCCO | Poor accuracy in unstable patients |
+### Six Method Families & Precision Standards
 
-## Key Concepts
+| Family | Principle & Key Methods | Clinical Status |
+| --- | --- | --- |
+| Fick | Mass balance of `O₂`/`CO₂` (Direct Fick; NICO partial `CO₂` rebreathing) | Direct Fick = lab reference; NICO captures effective lung perfusion only |
+| Indicator dilution | Stewart-Hamilton curve (PA bolus/CPATD, PiCCO, COstatus, LiDCO) | PA thermodilution = clinical reference (`3.5%`–`15%` 2 SD) |
+| Pulse contour | Arterial waveform + Windkessel model (Modelflow, LiDCO, PiCCO, Vigileo, PRAM) | Calibrated acceptable; uncalibrated degrades in shock |
+| Echo-Doppler | Velocity × CSA (TOD/ODM, TTD, CCE, USCOM) | CCE (`25%` error) diagnoses shock etiology too |
+| Bioimpedance / bioreactance | Thoracic AC impedance or phase shift (NICOM) | Fails interchangeability with bolus TD |
+| Pulse wave transit time | ECG-to-SpO₂ delay (esCCO, Moens-Korteweg) | Poor accuracy during vasomotor swings |
 
-### Statistical Evaluation and Precision Standards
-- **Critchley-Critchley criterion:** a new CO method is acceptable only if its 2 SD precision does not exceed the reference method. When reference PA thermodilution has 2 SD precision of ±20%, Bland-Altman limits of agreement must be below √(20² + 20²) = **±28%** (tighter than the commonly quoted ±30%). ([[sources/co-bjcp-2010]], rating: high)
-- **Bland-Altman over regression:** linear regression and correlation coefficients are range-dependent; method comparison requires Bland-Altman bias ± 2 SD. Reference precision depends heavily on injection protocol:
+**Reference precision (2 SD):** `3` ventilatory-synchronized TD injections = **`3.5%`** (minimum significant change `13%`; overall method comparison limit `±10%` sync / `±20%` random / `±30%` single) ([[sources/co-bjcp-2010|BJCP 2010]], rating: high; [[sources/co-indicator-anesthanalg-2010|Anesth Analg 2010]], rating: high).
 
-| Reference condition | 2 SD precision |
-|---|---|
-| Three injections synchronized to the ventilatory cycle | 10% |
-| Three random injections | 20% |
-| Single injection | 30% |
+### Fick Principle & Invasive Indicator Dilution
 
-### Fick Principle
+- **Direct Fick (`O₂`):** `CO = VO₂ / (CaO₂ − CvO₂)`. Accurate lab standard, but `FiO₂ >60%`, instability, and compounded errors preclude routine ICU use.
+- **Partial `CO₂` rebreathing (NICO):** `CO = ΔVCO₂ / (S × ΔEtCO₂)` (bias `−4.35%`, limits `±35%`, 2 SD `29%`) — misses intrapulmonary shunts and requires mechanical ventilation ([[sources/co-ccmj-2015|CCMJ 2015]], rating: high).
+- **Bolus PA thermodilution (IB-PATD):** `10 mL` cold saline; Swan-Ganz Stewart-Hamilton curve. **9 error sources:** pre-injection warming (`+1°C → +3%` CO), intra-catheter loss (`9%–17% → +20%`), post-injection rewarming, volume error (`9` vs `10 mL → +11%`), left-to-right shunt recirculation (underestimates), malposition, tricuspid regurgitation, concurrent IV baseline drift, and respiratory SV swings (up to `50%`).
+- **Continuous PA thermodilution (CPATD):** Heating filament pulses; **`50%` response `~9 min`, `80%` `~12 min`** (modern CCOM reports 20 s displayed updates; lag persists during acute changes) ([[sources/co-cocc-2022|COCC 2022]], rating: medium).
+- **Transcardiopulmonary TD (PiCCO):** Central vein + femoral artery cold bolus (`r >0.9`, bias `<10%` vs IB-PATD); adds **GEDV** (preload) and **EVLW** (pulmonary water), without PA pressures or `SvO₂`.
+- **COstatus (ultrasound dilution):** Extracorporeal AV loop isotonic saline; detects pediatric shunts (**Sn `95.7%`, Sp `97.6%`, AUC `0.97`**; underestimates small/moderate `Qp/Qs`) ([[sources/shunt-nature-sr-2020|Sci Rep 2020]], rating: medium).
+- **LiDCO (lithium dilution):** Peripheral vein + arterial line; contraindicated on lithium, high-dose neuromuscular blockade, `<40 kg`, or T1 pregnancy.
 
-| Method | Invasiveness | Accuracy | Precision | Continuous | Key limitation |
-|---|---|---|---|---|---|
-| Direct Fick for O₂ | High (PAC + spirometry/calorimetry) | Highest (laboratory reference) | Moderate | No | Labor-intensive; FiO₂ >60% degrades accuracy; needs stability |
-| Partial CO₂ rebreathing (NICO) | Low (rebreathing loop) | Low | Low | No | Measures effective lung perfusion, not total CO; requires mechanical ventilation |
+### Pulse Contour & Noninvasive Methods (Merged from Noninvasive Methods)
 
-- **Direct Fick for O₂:** `CO = VO₂ / (CaO₂ − CvO₂)` (VO₂ from spirometry with CO₂ absorber or indirect calorimetry; CvO₂ from PAC mixed venous blood). Laboratory gold standard, but compounded multi-variable error, FiO₂ >60% inaccuracy, stability requirement, and labor preclude routine ICU monitoring. ([[sources/co-bjcp-2010]])
-- **Partial CO₂ rebreathing (NICO):** `CO = ΔVCO₂ / (S × ΔEtCO₂)`. In full content-difference derivation, pairing non-rebreathing and added-dead-space partial rebreathing states eliminates pulmonary-arterial CO₂ content (`Cpaco₂`) under the assumption it remains constant during brief rebreathing (CO₂ diffuses ~22× faster than O₂): `CO = (V̇CO₂,non − V̇CO₂,rebr) / (Csaco₂,rebr − Csaco₂,non)`, estimating `Csaco₂` from hemoglobin and PaCO₂ and correcting intrapulmonary shunt via Nunn iso-shunt plots ([[sources/co-ccmj-2015]], rating: high). Because it captures only effective lung perfusion, shunts and V/Q mismatch underestimate total CO; against PAC thermodilution, bias is −4.35%, limits ±35%, and 2 SD precision 29% (unacceptable as a replacement for triplicate thermodilution). ([[sources/co-bjcp-2010]])
+**Geerts 2010 Comparative Meta-Analysis vs PAC Thermodilution** ([[sources/co-bjcp-2010|BJCP 2010]]):
 
-### Indicator Dilution Methods
+| Method | N | Bias (%) | Limits (`±%`) | Replaces 3-Sync TD? | Replaces 3-Random TD? |
+| --- | --- | --- | --- | --- | --- |
+| **Modelflow (calibrated)** | `995` | `0.00` | **`17`** | No | **Yes** |
+| **LiDCOplus** | `452` | `0.91` | **`24`** | No | **Yes** |
+| **Modelflow (uncalibrated)** | `924` | `5.63` | `31` | No | No |
+| **PiCCOplus** | `1,802` | `0.73` | `32` | No | No |
+| **FloTrac-Vigileo** (pre-2009) | `1,777` | `4.55` | `41` | No | No |
+| **CO₂ rebreathing (NICO)** | `601` | `−4.35` | `35` | No | No |
 
-| Method | Access | Indicator | Measures | Key limitation |
-|---|---|---|---|---|
-| Intermittent bolus PAC thermodilution | PAC (RA → PA) | Cold saline | RV output (systemic CO unless shunt) | Tricuspid regurgitation; 9 error sources |
-| Continuous PAC thermodilution | PAC with heating filament | Heat | RV output | 9–12 min response delay |
-| Transcardiopulmonary thermodilution (PiCCO) | Central vein + femoral artery | Cold saline | Total CO + GEDV + EVLW | Needs arterial line; no PA pressures or mixed SvO₂ |
-| Transpulmonary ultrasound dilution (COstatus) | Existing extracorporeal AV loop | Isotonic saline | CO and Qp/Qs | Pediatric/ECMO use; underestimates shunt magnitude |
-| Lithium dilution (LiDCO) | Peripheral vein + arterial line | Lithium chloride | CO | Contraindications; needs 3 runs for precision |
+- **Pulse contour nuances:** Recalibrate **LiDCO** q8h and **PiCCO** `≤q1h` or after SVR shifts; **PRAM** had sparse 2010 validation; all degrade in aortic valve disease, arrhythmia, or VA-ECMO circuits.
+- **Echo-Doppler:** **TOD/ODM** (esophageal `35–45 cm`, fails if angle `>20°`, `10%–12%` variability) reliable for trending; **CCE** (TTE/TEE) hits **`25%` error** vs PAC while diagnosing shock etiology (good agreement even in pregnancy); **USCOM** pooled error **`42.7%`** (unacceptable).
+- **Bioimpedance, bioreactance & esCCO:** Bioimpedance failed meta-analyses (Raaijmakers; Sanders 2020); **NICOM** bioreactance correlated poorly in cardiogenic shock; **esCCO** (Moens-Korteweg `V = k(Eh/ρD)^(1/2)`) fails during vasomotor tone shifts ([[sources/co-ccmj-2015|CCMJ 2015]]; [[sources/co-cocc-2022|COCC 2022]]).
 
-- **Stewart-Hamilton basis:** `CO = indicator amount / ∫c(t)dt` (Stewart 1897 `C₀V₀/(C₁×t)`; Hamilton 1928 integral form), assuming complete mixing, zero indicator loss, and steady flow; thermodilution substitutes temperature depression for concentration. ([[sources/co-indicator-anesthanalg-2010]], rating: high)
-- **PAC revival and modern features:** after medical ICU trials showed no mortality benefit, PAC use revived in cardiac ICUs for RV failure, pulmonary arterial hypertension, LV failure, and mixed shock. An RV port displays simultaneous PA and RV waveforms (RVEDP overlapping PAEDP is the earliest sign of RV decompensation); continuous cardiac output monitoring (CCOM) via heating filament displays CO, SV, SvO₂, SVR, and RVEF every 20 seconds without cold-saline volume load. PAC measures right-sided output (invalid for LV CO in shunts/TR), wedging is contraindicated in PAH and severe MR (PA rupture risk; severe MR mimics PA trace), and misinterpretation is the leading cause of complications. ([[sources/co-cocc-2022]], rating: medium)
-- **Intermittent bolus PA thermodilution (IB-PATD):** 10 mL iced or room-temperature saline into RA with PA thermistor; Swan-Ganz equation `CO = V_I(T_B − T_I) K₁ K₂ / ∫₀^∞ ΔT_B(t)dt` (K₁ density/specific-heat ratio, K₂ catheter dead space/heat-exchange/rate constant). Three assumptions (finite integral, perfect mixing, accurate ΔT) fail in TR, frequent injections, low flow, and post-CPB thermal drift ([[sources/co-ccmj-2015]]). 2 SD precision is **3.5%** (3 ventilatory-synchronized injections), **10%** (3 random), and **15%** (single); minimum significant change is **13%** (triplicate) vs **22%** (single). Complications: PA rupture, PE, infection. ([[sources/co-bjcp-2010]]; [[sources/co-indicator-anesthanalg-2010]])
+### Choosing by Clinical Setting
 
-| Source of IB-PATD error | Effect | Correction or note |
-|---|---|---|
-| Pre-injection indicator loss | +1°C warming → ~3% CO overestimate | Discard first measurement in each series |
-| Intra-catheter conductive warming | 9–17% loss → ~20% CO overestimate | Catheter-specific computation constant K₂ |
-| Post-injection conductive rewarming | Worse in low flow and longer transit (TCPTD) | — |
-| Injectate volume error | 9 mL assumed 10 mL → 11% CO overestimate | Exact volume control |
-| Recirculation | Left-to-right shunt prolongs curve → CO underestimate | Blind to systemic shunt flow |
-| Malpositioning | Tip in collapsed lung branch → CO underestimate | Verify PA position |
-| Tricuspid regurgitation | Conflicting direction: overestimate in low flow, underestimate in high flow | Severity-dependent and unresolved |
-| Baseline temperature fluctuation | Concurrent IV infusions, respiratory swings | Ensure thermal stability |
-| Respiratory cycle variation | SV varies up to 50% across cycle | 3 synchronized injections standard |
+| Setting | First-Line Method | Rationale | Avoid |
+| --- | --- | --- | --- |
+| Cardiac ICU / mixed shock | PAC (IB-PATD or CCOM) + CCE | Separates RV vs LV failure; PA pressures + `SvO₂` | Uncalibrated pulse contour |
+| General ICU | CCE/TTE or calibrated pulse contour | Noninvasive diagnosis or beat-to-beat tracking | Bioimpedance, esCCO, USCOM |
+| Pediatric / shunt | COstatus | Measures `Qp/Qs` from recirculation | PAC TD (blind to shunts) |
+| High-risk surgery | Esophageal Doppler / calibrated pulse contour | NICE-supported trend monitoring | Uncalibrated devices during rapid SVR swings |
+| Research reference | Direct Fick | Mass-balance gold standard | Routine bedside ICU monitoring |
 
-- **Continuous PA thermodilution (CPATD):** SVC electric filament heats blood intermittently (Vigilance II pseudorandom 1–4 s pulses; Q2plus 20 s every 40 s) with stochastic cross-correlation. **50% response takes ~9 min and 80% ~12 min** (averaging prior 1–6 min, up to 12 min), making it unsuitable for rapid changes; IB-PATD outperforms CPATD during post-CPB/liver-transplant hypothermia. ([[sources/co-indicator-anesthanalg-2010]]; [[sources/co-bjcp-2010]])
-- **Transcardiopulmonary thermodilution (TCPTD — PiCCO):** central venous cold bolus detected at femoral/axillary/brachial arterial thermistor without a PAC (r >0.9, bias <10% vs IB-PATD; slight LV-RV difference from cold-induced sinus slowing). Adds **GEDV** (`ITTV − PTV`, superior preload index to PAWP/CVP) and **EVLW** (`ITTV − GEDV − ITBV`, guiding earlier extubation/shorter ICU stay), paired with pulse-contour CO; cannot measure PA pressures or mixed SvO₂. ([[sources/co-indicator-anesthanalg-2010]])
-- **Transpulmonary ultrasound dilution (COstatus):** body-temperature isotonic saline into an extracorporeal AV loop exploits ultrasound velocity difference (saline 1,530 vs blood 1,560–1,585 m/s) for CO and Qp/Qs from curve asymmetry. In 44 children (mean 12 months, ASD/VSD), shunt detection achieved **Sn 95.7%, Sp 97.6%, AUC 0.97**, though Qp/Qs magnitude was underestimated in small/moderate shunts. ([[sources/shunt-nature-sr-2020]], rating: medium)
-- **Lithium dilution (LiDCO):** 1–2 mL IV isotonic LiCl (150–300 mmol) read by arterial ion-selective electrode: `CO = (Li dose × 60) / [(1 − PCV) × ∫Δc_Li dt]`. Needs only peripheral venous + arterial access (3 runs for precision; combines with PulseCO in LiDCO-Plus). Contraindicated in active lithium therapy, high-dose neuromuscular blockade (electrode drift), weight <40 kg, and first-trimester pregnancy. ([[sources/co-indicator-anesthanalg-2010]]; [[sources/co-bjcp-2010]])
+## Other Subtopics & Evidences
 
-### Pulse Contour, Echo-Doppler, and Noninvasive Methods Overview
-Full detail: [[concepts/Cardiac-Output-Noninvasive-Methods]].
+- **PAC revival features:** RV port displays simultaneous PA and RV waveforms (RVEDP overlapping PAEDP = earliest sign of RV decompensation); misinterpretation remains the leading complication ([[sources/co-cocc-2022|COCC 2022]]).
+- **Thermodilution vs Doppler correlation:** Mean-weighted correlations were `0.85` (TD) vs `0.80` (Doppler) — narrow gap compared with invasiveness trade-offs ([[sources/co-ccmj-2015|CCMJ 2015]]).
 
-Calibrated pulse-contour systems (**Modelflow calibrated** ±17% limits, **LiDCOplus** ±24%) can replace averaged random triplicate thermodilution, whereas **PiCCOplus** (±32%), uncalibrated **Modelflow** (±31%), and pre-2009 **FloTrac-Vigileo** (±41%) cannot, and none replaces 3 ventilatory-synchronized injections (±10%). **Critical care echocardiography (TTE/TEE)** achieves 25% percentage error against PAC while diagnosing shock etiology, whereas **USCOM** (42.7% error), **thoracic bioimpedance/bioreactance** (poor correlation in NICOM cardiogenic shock), and **esCCO pulse wave transit time** fail clinical interchangeability. ([[sources/co-bjcp-2010]]; [[sources/co-cocc-2022]])
+## Knowledge Gaps
 
-### Choosing by Setting
+- **TR contradiction:** [[sources/co-indicator-anesthanalg-2010|Anesth Analg 2010]] warns significant TR invalidates IB-PATD (flow-dependent direction), whereas [[sources/rhc-hf-ehj-2025|RHC HF 2025]] asserts TD remains accurate even in significant TR.
+- **CPATD lag vs CCOM 20 s update:** 9–12 min step-response lag conflicts with newer 20 s display claims without step-change validation.
+- **PAC validation paradox:** New devices validate against PAC despite neutral medical-ICU PAC mortality trials (no cardiac-ICU-specific RCT exists).
+- **Instability & software drift:** Undefined cutoff where uncalibrated pulse contour fails, plus proprietary updates (e.g., FloTrac versions) confounding cross-era comparisons.
 
-| Setting | First-line | Reason | Avoid |
-|---|---|---|---|
-| Cardiac ICU, mixed shock | PAC (IB-PATD or CCOM); CCE | Separates RV vs LV failure; provides PA pressures and SvO₂ | Uncalibrated pulse contour during instability |
-| General ICU | CCE/TTE; calibrated pulse contour if arterial line present | Noninvasive, or beat-to-beat with acceptable agreement | Bioimpedance; esCCO; USCOM |
-| Pediatric or shunt | COstatus | Estimates Qp/Qs from recirculation | PAC thermodilution (blind to shunt) |
-| High-risk surgery | Esophageal Doppler; calibrated pulse contour | Trend monitoring with NICE support | Uncalibrated devices during rapid SVR swings |
-| Research or reference | Direct Fick | Laboratory reference standard | Routine clinical monitoring |
+## Related Topics & Sources
 
-## Contradictions / Open Questions
-- **Tricuspid regurgitation and thermodilution:** [[sources/co-indicator-anesthanalg-2010]] concludes significant TR invalidates IB-PATD with flow-dependent directional error, whereas [[sources/rhc-hf-ehj-2025]] asserts thermodilution remains accurate even in significant TR; likely reflects severity cohorts and methodology differences.
-- **CPATD 9–12 min lag vs 20 s CCOM update:** [[sources/co-indicator-anesthanalg-2010]] (high) documents 9–12 min step response while [[sources/co-cocc-2022]] (medium) cites 20-second CCOM updates without validation data proving lag elimination.
-- **PAC validation paradox and survival trials:** three medical-ICU RCTs found no mortality benefit from PACs (no cardiac-ICU-specific RCT exists), yet nearly all newer devices are validated against PACs rather than experimental standards — risking reproduction of PAC error. Direct Fick itself rests on physiological convention rather than large prospective comparison against thermodilution. ([[sources/co-ccmj-2015]], rating: high; [[sources/co-cocc-2022]])
-- **Statistical and operational gaps:** optimal asynchronous injection count is unestablished; lithium-derived EVLW remains unconfirmed clinically; CO₂ rebreathing underestimates shunt-affected total CO unpredictably; and much of the historical literature relies on range-dependent correlation coefficients (0.85 thermodilution vs 0.80 Doppler) rather than Bland-Altman limits. ([[sources/co-indicator-anesthanalg-2010]]; [[sources/co-ccmj-2015]])
-- Noninvasive and pulse-contour controversies (instability thresholds, Vigileo software revisions) are detailed in [[concepts/Cardiac-Output-Noninvasive-Methods]].
+### Related Topics
+- [[concepts/RHC-Technique-and-Measurement]]: PAC insertion, PAWP/CO technique, and TR pitfalls
+- [[concepts/RHC-Haemodynamic-Interpretation]]: Pressure, saturation, and PVR interpretation
+- [[concepts/Right-Heart-Catheterization]]: Indications, safety, and mixed venous sampling
+- [[concepts/Cardiogenic-Shock]]: Cardiac power output (`CPO = [MAP × CO]/451`) and ECPELLA pitfalls
+- [[concepts/Right-Ventricular-Failure]]: PAPi and RV-PA coupling
+- [[concepts/Intracardiac-Shunts]]: COstatus `Qp/Qs` and TD shunt error
 
-## Connections
-- Detailed noninvasive & pulse-contour methods: [[concepts/Cardiac-Output-Noninvasive-Methods]]
-- Related to [[concepts/RHC-Technique-and-Measurement]] — PAWP/CO technique and TR contradiction
-- Related to [[concepts/RHC-Haemodynamic-Interpretation]] — pressure and saturation interpretation
-- Related to [[concepts/Right-Heart-Catheterization]] — PAC access and mixed venous blood
-- Related to [[concepts/Cardiogenic-Shock]] — cardiac power output `CPO = (MAP × CO)/451`
-- Related to [[concepts/Right-Ventricular-Failure]] — PAPi derived from PAC hemodynamics
-- Related to [[concepts/Intracardiac-Shunts]] — COstatus Qp/Qs recirculation and thermodilution error
-- Related to [[entities/Heart-Failure]] — EVLW and ICU hemodynamic monitoring
-- Related to [[concepts/Cardiogenic-Shock|ECPELLA]] — pulse contour unreliable on VA-ECMO circuits
-
-## Sources
-- [[sources/co-indicator-anesthanalg-2010]]
-- [[sources/shunt-nature-sr-2020]]
+### Sources
 - [[sources/co-bjcp-2010]]
-- [[sources/co-cocc-2022]]
+- [[sources/co-indicator-anesthanalg-2010]]
 - [[sources/co-ccmj-2015]]
+- [[sources/co-cocc-2022]]
 - [[sources/rhc-hf-ehj-2025]]
+- [[sources/shunt-nature-sr-2020]]

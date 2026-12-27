@@ -89,7 +89,7 @@ Acute myocardial infarction, mechanical complications, papillary muscle rupture,
 - [[concepts/Mitral-Regurgitation]]
 - [[concepts/Primary-Mitral-Regurgitation]]
 - [[concepts/Secondary-Mitral-Regurgitation]]
-- [[concepts/Cardiac-Tamponade]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]]
 - [[concepts/Right-Ventricular-Failure]]
 - [[concepts/Right-Heart-Catheterization]]
 - [[concepts/Chronic-Kidney-Disease]]

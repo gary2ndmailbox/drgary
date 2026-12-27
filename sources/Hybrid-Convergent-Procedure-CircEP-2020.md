@@ -110,8 +110,8 @@ The prespecified 30-day MAE composite comprised cardiac tamponade (hemodynamic c
 - [[entities/Atrial-Fibrillation|AF staging]] (persistent and long-standing persistent AF substrate progression)
 - [[concepts/Antiarrhythmic-Drugs]] (class I/III AAD failure requirement and off-AAD endpoints)
 - [[concepts/Atrial-Cardiomyopathy]] (structural and electrical remodeling limiting PVI-only durability)
-- [[concepts/Cardiac-Tamponade]] (prespecified MAE component; 0 cardiac perforations)
-- [[concepts/Pericardial-Effusion]] (delayed inflammatory effusions driving 30-day MAEs)
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]] (prespecified MAE component; 0 cardiac perforations)
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]] (delayed inflammatory effusions driving 30-day MAEs)
 - [[concepts/Pericarditis]] (Dressler syndrome and anti-inflammatory prophylaxis protocol amendment)
 - Hybrid epicardial-endocardial ablation (Hybrid Convergent)
 - Posterior wall ablation and isolation

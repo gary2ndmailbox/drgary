@@ -112,7 +112,7 @@ Atrial fibrillation, sleep apnea, sleep-disordered breathing, respiratory distur
 - **The 1-day lag result cuts both ways:** it is presented as evidence of a transient mechanism, but it also means the association is confined to measurement windows that overlap in the early morning — the RDI is measured midnight to 5:00 AM and the AF "day" begins at midnight — so temporal precedence between the two pathways is less clean than the three-step framing implies
 
 ## Key Concepts Mentioned
-- [[concepts/OSA-Arrhythmogenic-Substrate]] — the bidirectional substrate this study gives day-level temporal support to
+- [[entities/Obstructive-Sleep-Apnea|OSA Arrhythmogenic Substrate]] — the bidirectional substrate this study gives day-level temporal support to
 - [[entities/Obstructive-Sleep-Apnea]] — the wider taxonomy, diagnosis and treatment evidence
 - [[concepts/Subclinical-AF]] — device-detected AF is the exposure and outcome throughout
 - [[concepts/Subclinical-AF|AF burden]] — the 6-minute threshold and device-detected burden measurement

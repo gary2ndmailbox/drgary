@@ -131,7 +131,7 @@ Four publicly available databases underpin the cross-study REG synthesis ([[sour
 - [[concepts/Arrhythmogenic-Cardiomyopathy]]
 - [[entities/Atrial-Fibrillation]]
 - [[concepts/Electrical-Remodeling]]
-- [[concepts/OSA-Arrhythmogenic-Substrate]]
+- [[entities/Obstructive-Sleep-Apnea|OSA Arrhythmogenic Substrate]]
 - [[entities/PKP2]]
 - [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSG2]]
 - [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSC2]]

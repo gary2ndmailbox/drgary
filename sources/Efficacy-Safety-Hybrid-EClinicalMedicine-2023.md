@@ -119,7 +119,7 @@ Notes: One HA patient had 2 events (MI and non-disabling stroke); one CA patient
 - [[entities/Atrial-Fibrillation|AF staging]] (persistent AF with dilated LA and long-standing persistent AF)
 - [[concepts/Antiarrhythmic-Drugs]] (class I/III AAD failure and off-AAD endpoints)
 - [[concepts/Atrial-Cardiomyopathy]] (epicardial-endocardial dissociation and advanced LA dilation)
-- [[concepts/Cardiac-Tamponade]] (0 HA vs 1 CA event)
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]] (0 HA vs 1 CA event)
 - [[concepts/Pericarditis]] (1 HA vs 1 CA major complication)
 - [[concepts/CHA2DS2-VA]] (baseline stroke risk distribution reported via CHA2DS2-VASc)
 - [[concepts/NOAC-AF-Management]] (90.9% baseline oral anticoagulation)

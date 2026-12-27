@@ -92,7 +92,7 @@ Two practical signals stand out. First, early major bleeding during the first 6 
 - [[entities/Hypertension]]
 - [[entities/Type-2-Diabetes]]
 - [[concepts/DAPT-Strategies]]
-- [[concepts/Pericardial-Effusion]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]]
 - [[concepts/CHA2DS2-VA]]
 - AMPLATZER Amulet occluder
 - Watchman 2.5 device

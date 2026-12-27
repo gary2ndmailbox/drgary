@@ -70,12 +70,12 @@ left atrial appendage closure, nonvalvular atrial fibrillation, embolic stroke p
 - [[concepts/AF-CARE]]
 - [[concepts/AF-Special-Populations]]
 - [[concepts/Atrial-Septal-Defect]]
-- [[concepts/Cardiac-Tamponade]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]]
 - [[concepts/Catheter-Ablation-AF]]
 - [[concepts/CHA2DS2-VA]]
 - [[concepts/DAPT-Strategies]]
 - [[concepts/NOAC-AF-Management]]
-- [[concepts/Pericardial-Effusion]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]]
 - [[concepts/TAVI]]
 
 ## Key Entities Mentioned

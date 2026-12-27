@@ -91,7 +91,7 @@ mean delta-HR, sleep arousal, atrial fibrillation, obstructive sleep apnea, Slee
 - **Incremental prediction metrics not reported:** Although adjusted for CHARGE-AF, formal C-statistic improvement, calibration, and NRI were not evaluated.
 
 ## Key Concepts Mentioned
-- [[concepts/OSA-Arrhythmogenic-Substrate]]: nocturnal autonomic surge, arousal-triggered reactivity, and atrial remodeling beyond AHI
+- [[entities/Obstructive-Sleep-Apnea|OSA Arrhythmogenic Substrate]]: nocturnal autonomic surge, arousal-triggered reactivity, and atrial remodeling beyond AHI
 - [[concepts/AF-CARE]]: comorbidity assessment and sleep-disordered breathing risk profiling
 
 ## Key Entities Mentioned

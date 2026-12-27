@@ -235,13 +235,13 @@ Checkmarks indicate whether a guideline addresses the intervention (including po
 - [[entities/Atrial-Fibrillation|AF staging]]: context distinguishing secondary/provoked POAF from persistent or nonsurgical AF
 - [[concepts/Antiarrhythmic-Drugs]]: class III and rate/rhythm agents in perioperative prophylaxis and treatment
 - [[concepts/Beta-Blockers]]: perioperative prophylaxis (COR IIa, LOE B-R), withdrawal risk, carvedilol vs metoprolol, landiolol
-- [[concepts/Cardiac-Tamponade]]: reduced by left posterior pericardiotomy; potential risk with temporary epicardial pacing wires
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]]: reduced by left posterior pericardiotomy; potential risk with temporary epicardial pacing wires
 - [[concepts/Colchicine-in-Cardiovascular-Disease]]: COPPS and COPPS-2 regimens, efficacy vs GI intolerance (COR IIb, LOE B-R)
 - [[concepts/Coronary-Revascularization]]: CABG incidence, registry outcomes, NSAID boxed warning
 - [[entities/Atrial-Fibrillation|epicardial adipose tissue arrhythmogenesis]]: autonomic/inflammatory rationale and negative botulinum toxin/fat-pad excision trials
 - [[concepts/NOAC-AF-Management]]: DOAC vs VKA safety, pharmacokinetics, labeled dosing, mechanical valve exclusion
 - [[concepts/NOAC-Perioperative]]: deferral of DOAC initiation until secure surgical hemostasis and stabilized chest tube output
-- [[concepts/Pericardial-Effusion]]: mechanistic link between posterolateral effusion (≥10 mm) and POAF reduction via posterior pericardiotomy
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]]: mechanistic link between posterolateral effusion (≥10 mm) and POAF reduction via posterior pericardiotomy
 - [[concepts/Perioperative-Cardiovascular-Assessment]]: perioperative beta-blocker continuation and risk-stratification context
 - [[concepts/Poststroke-AF-Monitoring]]: comparison with extended ICM monitoring (REVEAL AF) and postdischarge POAF detection
 - [[concepts/Subclinical-AF]]: low cumulative burden on post-CABG implantable loop recorders vs elevated annualized detection

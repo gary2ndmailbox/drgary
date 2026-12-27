@@ -87,7 +87,7 @@ Two caveats temper direct extrapolation. First, the primary effectiveness endpoi
 - [[entities/Atrial-Fibrillation]]
 - [[entities/Ischemic-Stroke]]
 - [[concepts/NOAC-AF-Management]]
-- [[concepts/Pericardial-Effusion]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Pericardial Effusion]]
 - [[concepts/DAPT-Strategies]]
 - [[concepts/CHA2DS2-VA]]
 - Watchman FLX

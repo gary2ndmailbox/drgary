@@ -167,7 +167,7 @@ cardiopulmonary resuscitation; ACLS; defibrillation; atrial fibrillation; rate c
 
 ## Key Concepts Mentioned
 
-[[concepts/Cardiopulmonary-Resuscitation]], [[concepts/Acute-Aortic-Syndrome]], [[concepts/Cardiac-Tamponade]], [[concepts/Decompensated-HF-Management]], [[concepts/Hypertensive-Crisis]], [[concepts/Infective-Endocarditis]], [[concepts/Perioperative-Cardiovascular-Assessment]], [[concepts/NOAC-Perioperative]], [[concepts/Orthostatic-Hypotension]], [[concepts/Syncope]], [[entities/Acute-Coronary-Syndrome]], [[entities/Heart-Failure]], [[entities/Pulmonary-Embolism]]
+[[concepts/Cardiopulmonary-Resuscitation]], [[concepts/Acute-Aortic-Syndrome]], [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]], [[concepts/Decompensated-HF-Management]], [[concepts/Hypertensive-Crisis]], [[concepts/Infective-Endocarditis]], [[concepts/Perioperative-Cardiovascular-Assessment]], [[concepts/NOAC-Perioperative]], [[concepts/Orthostatic-Hypotension]], [[concepts/Syncope]], [[entities/Acute-Coronary-Syndrome]], [[entities/Heart-Failure]], [[entities/Pulmonary-Embolism]]
 
 ## Key Entities Mentioned
 

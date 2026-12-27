@@ -105,7 +105,7 @@ Placed alongside [[sources/CA-AF-NEJM-2018|CASTLE-AF]] and [[sources/CA-HF-CASTL
 - Pulmonary vein isolation
 - [[concepts/Antiarrhythmic-Drugs]]
 - Oral anticoagulation
-- [[concepts/Cardiac-Tamponade]]
+- [[concepts/Pericardial-Effusion-and-Cardiac-Tamponade|Cardiac Tamponade]]
 - Pulmonary vein stenosis
 - Atrioesophageal fistula
 - Pseudoaneurysm
