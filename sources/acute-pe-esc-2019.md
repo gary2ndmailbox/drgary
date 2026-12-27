@@ -306,7 +306,7 @@ Guidelines · pulmonary embolism · venous thrombosis · shock · dyspnoea · he
 - **Conflict of interest and sponsorship.** Standard ESC disclosure process; corresponding author affiliated with the Center for Thrombosis and Hemostasis, Mainz. No independent funding statement is given in the document itself
 
 ## Key Concepts Mentioned
-- [[concepts/Acute-PE-Clinical-Categories]] — this guideline's four-tier scheme is the scheme the AHA/ACC A–E categories replaced; the mapping between them is the central translational problem in acute PE
+- [[entities/Pulmonary-Embolism|Acute PE Clinical Categories]] — this guideline's four-tier scheme is the scheme the AHA/ACC A–E categories replaced; the mapping between them is the central translational problem in acute PE
 - [[concepts/Venous-Thromboembolism-Anticoagulation]] — source for the recurrence-risk categorisation (Table 11) that structures duration decisions, and for the NOAC-over-VKA recommendation
 - [[concepts/Pulmonary-Hypertension]] — the 2022 ESC/ERS guideline that supersedes this document's mPAP threshold for CTEPH
 - [[concepts/Cancer-Associated-VTE]] — LMWH first-line for the first 6 months; NOAC alternatives only outside gastrointestinal cancer

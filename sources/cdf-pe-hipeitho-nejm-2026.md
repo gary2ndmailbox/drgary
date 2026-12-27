@@ -95,7 +95,7 @@ Pulmonary embolism, intermediate-risk, catheter-directed fibrinolysis, ultrasoun
 - Predominantly US/European sample; generalisability to more ethnically diverse populations uncertain
 
 ## Key Concepts Mentioned
-- [[concepts/Acute-PE-Clinical-Categories]] — trial population corresponds to Cat C3/D (intermediate-high risk with cardiorespiratory distress); results inform CDL recommendation upgrade
+- [[entities/Pulmonary-Embolism|Acute PE Clinical Categories]] — trial population corresponds to Cat C3/D (intermediate-high risk with cardiorespiratory distress); results inform CDL recommendation upgrade
 - [[concepts/Balloon-Pulmonary-Angioplasty]] — separate modality for CTEPH; not directly relevant but shares PE vascular context
 
 ## Key Entities Mentioned

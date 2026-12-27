@@ -310,7 +310,7 @@ The guideline's own declared gaps (its Table 11) — distinct from the methodolo
 - **One prognostic estimate is too imprecise to use.** The individual-patient-data meta-analysis reports PE-related death at **OR 22.9 (95% CI 2.89–181)** — a lower bound near 3 and an upper bound near 181. It is cited on the page for completeness but cannot support a specific risk estimate
 
 ## Key Concepts Mentioned
-- [[concepts/Acute-PE-Clinical-Categories]] — central classification system (A–E) driving all management decisions; also carries the summary of the risk scores below
+- [[entities/Pulmonary-Embolism|Acute PE Clinical Categories]] — central classification system (A–E) driving all management decisions; also carries the summary of the risk scores below
 - **CPES (Composite Pulmonary Embolism Shock)** — six-item unweighted score (range **0–6**; 0–5 lower risk vs 6 higher risk) predicting normotensive shock (cardiac index ≤2.2 L/min/m²); the score most closely tied to Category D, and itself one of the D2 hypoperfusion markers alongside SCAI stage
 - **Bova score** — the third accepted alternative to PESI/sPESI for the Category B-vs-C severity gate (low = Bova ≤4), frequently omitted from summaries of the scheme
 - **Shock Index and NEWS/NEWS2** — generic scores that the guideline notes perform comparably to PE-specific scores in some studies, with the advantage of being recalculable from routine vital signs; NEWS2 ≥9 = high risk

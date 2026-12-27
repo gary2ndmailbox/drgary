@@ -111,7 +111,7 @@ Sequentially performed BPA has been applied for residual PH after PEA and rarely
 ### Related Topics
 - [[entities/Pulmonary-Embolism|Pulmonary Embolism]]
 - [[concepts/Pulmonary-Hypertension|Pulmonary Hypertension]]
-- [[concepts/Acute-PE-Clinical-Categories|Acute PE Clinical Categories]]
+- [[entities/Pulmonary-Embolism|Acute PE Clinical Categories]]
 - [[concepts/PAH-Risk-Stratification|PAH Risk Stratification]]
 - [[concepts/Balloon-Pulmonary-Angioplasty|Balloon Pulmonary Angioplasty]]
 - [[concepts/Right-Heart-Catheterization|Right Heart Catheterization]]

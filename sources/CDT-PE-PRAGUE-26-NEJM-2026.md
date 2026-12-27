@@ -124,7 +124,7 @@ The authors note the treatment-response pattern was "similar to that reported in
 - **No comparison against systemic thrombolysis or against ultrasound-facilitated catheter therapy** — the comparator is anticoagulation alone, so the trial does not establish that catheter-directed delivery is preferable to systemic lysis, only that it beats anticoagulation alone
 
 ## Key Concepts Mentioned
-- [[concepts/Acute-PE-Clinical-Categories]] — the risk stratification framework within which intermediate-high–risk is defined; PRAGUE-26 provides the second RCT supporting catheter-directed lysis in this category
+- [[entities/Pulmonary-Embolism|Acute PE Clinical Categories]] — the risk stratification framework within which intermediate-high–risk is defined; PRAGUE-26 provides the second RCT supporting catheter-directed lysis in this category
 - [[entities/Pulmonary-Embolism]] — the condition
 - [[concepts/Right-Ventricular-Failure]] — RV dysfunction is both an inclusion criterion and the mechanism of decompensation; the RV/LV ratio improvement at 24 h is the mechanistic readout
 - [[concepts/Venous-Thromboembolism-Anticoagulation]] — the comparator arm; the interaction between thrombolysis and heparin intensity (including the reduced-intensity heparin during infusion) is directly relevant

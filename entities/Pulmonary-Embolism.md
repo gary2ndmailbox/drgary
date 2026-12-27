@@ -1,91 +1,82 @@
 ---
 dg-publish: true
 title: "Pulmonary Embolism"
-tags:
-  - pulmonary-embolism
-  - venous-thromboembolism
-  - anticoagulation
-last_updated: 2026-12-13
-aliases: ["PE", "Acute PE", "Pulmonary Thromboembolism"]
-summary: "Acute obstruction of the pulmonary arterial circulation (third commonest acute CV syndrome); covers Wells/Geneva/PERC/YEARS diagnosis, AHA/ACC 2026 Categories A–E, RV imaging, and links to PERT/reperfusion management."
+tags: [pulmonary-embolism, venous-thromboembolism, risk-stratification, guidelines, right-ventricle, anticoagulation]
+last_updated: 2026-12-27
+aliases: ["PE", "Acute PE", "Pulmonary Thromboembolism", "Acute PE Clinical Categories", "Categories A-E", "CPES"]
+summary: "Third most common acute CV syndrome; absorbs Acute-PE-Clinical-Categories with full AHA/ACC 2026 Categories A–E, ESC 2019 mapping, Table 6 risk scores (incl. CPES), diagnosis, and 8-parameter RV imaging."
 ---
 
 # Pulmonary Embolism
 
-**Contents.** [[#Details]] · [[#Key Facts]] · [[#Diagnosis]] · [[#AHA/ACC 2026 Categories and Risk Scores]] · [[#RV Imaging and Biomarkers]] · [[#Management Overview]] · [[#Contradictions / Open Questions]] · [[#Connections]] · [[#Sources]]
+## Introduction
 
-**Detailed pages.**
+Acute pulmonary embolism (PE) is obstruction of the pulmonary arterial circulation by thrombus, most commonly from lower-extremity deep vein thrombosis, and represents the third most common acute cardiovascular syndrome after myocardial infarction and stroke ([[sources/acute-pe-aha-2026|AHA/ACC 2026]], rating: very high). Severity spans incidental subclinical clots to refractory cardiogenic shock driven by acute right ventricular (RV) pressure overload. The 2026 AHA/ACC guideline replaces prior 3- and 4-tier systems with unified **Categories A–E** plus a respiratory modifier (**R**).
 
-| Detailed page | Covers |
-|---|---|
-| [[concepts/Pulmonary-Embolism-Management]] | Anticoagulation (AHA 2026 vs ESC 2019 vs HA Handbook), PERT, HI-PEITHO & PRAGUE-26 CDL, thrombectomy, thrombolysis, IVC filters, and CTEPD/CTEPH follow-up |
-| [[concepts/Acute-PE-Clinical-Categories]] | Full AHA/ACC 2026 Categories A–E definitions, respiratory modifier (R), and ESC 2019 mapping |
-| [[concepts/Venous-Thromboembolism-Anticoagulation]] | Broader VTE anticoagulation selection, renal dosing, and extended secondary prevention |
-| [[entities/CTEPH]] | Chronic thromboembolic pulmonary hypertension diagnosis, PEA, BPA, and medical therapy |
+## Summary of Guidelines and Expert Consensus
 
-## Details
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Pretest Probability & Rule-Out | • Apply Wells, Revised Geneva, and PERC (8 criteria, if probability <15%)<br>• Use age-adjusted D-dimer (>50 yr: age x 10 ug/L) or YEARS algorithm (<500 if >=1 item; <1,000 if 0 items) | Pregnancy-adapted YEARS cuts first-trimester CTPA use by 65% | AHA/ACC 2026 2a/B-R (YEARS) |
+| Diagnostic Imaging | • CTPA is first-line (report numerical RV/LV >=1.0)<br>• V/Q SPECT preferred over planar V/Q when CTPA contraindicated<br>• Do not use TTE to diagnose or exclude PE | TTE is restricted solely to RV risk stratification in Categories C to D (COR 1/A) | AHA/ACC 2026 1/B-R (CTPA), 3: No Benefit (TTE dx) |
+| Risk Classification | • AHA/ACC 2026 uses Categories A to E (with R modifier) integrating scores, troponin, RV dysfunction, and perfusion<br>• ESC 2019 uses 4 tiers (low, intermediate-low, intermediate-high, high) | • ESC 2019 lacks Category D (normotensive shock) and Category A (incidental PE)<br>• ESC avoids "unprovoked" language and uses Hestia for home triage rather than risk tier | AHA/ACC 2026 I<br>ESC 2019 I |
+| RV & Biomarker Stratification | • Assess troponin, BNP/NT-proBNP, and lactate (Cat C to E)<br>• Evaluate all 8 TTE RV parameters because 34% of clinically low-risk PE still harbor RV dysfunction | Modality mismatch: CTPA uses RV/LV >=1.0 while TTE uses >0.9; TAPSE <1.6 cm (PE) vs >=17 mm (general RV) | AHA/ACC 2026 1/B-NR (echo/lactate) |
+| Treatment Link | Activate PERT for Categories C to E (COR 1); full therapy in [[concepts/Pulmonary-Embolism-Management\|PE Management]] | • AHA 2026 favors LMWH (C1 to E1); ESC 2019 favors IV UFH bolus in high-risk shock<br>• HI-PEITHO and PRAGUE-26 support CDL in Cat C3 | AHA/ACC 2026 1 (PERT)<br>ESC 2019 I/C |
 
-Acute pulmonary embolism (PE) is obstruction of the pulmonary arterial circulation by thrombus — typically arising from lower-extremity DVT — and is the third most common acute cardiovascular syndrome after myocardial infarction and stroke. Severity spans incidental subclinical clots to cardiogenic shock and cardiac arrest, driven primarily by acute right ventricular (RV) pressure overload. The **2026 AHA/ACC guideline** replaces the ESC 2019 four-tier scheme with unified **Categories A–E** (plus respiratory modifier **R**). ([[sources/acute-pe-aha-2026]], rating: very high; [[sources/acute-pe-esc-2019]], rating: very high)
+## Detailed Discussion
 
-## Key Facts
+### AHA/ACC 2026 Categories A–E (Absorbed Clinical Categories)
+Categories A–E replace AHA 2011 (low/submassive/massive) and ESC 2019 (low/intermediate-low/intermediate-high/high). **Respiratory modifier (R)** is appended to B–D when O₂ >6 L/min, nonrebreather mask, or RR >25 is required, and to E-R when NIV or invasive ventilation is needed.
 
-- **Rule-out efficiency:** Age-adjusted D-dimer (`age × 10 μg/L` over age 50) and the **YEARS algorithm** (<500 μg/L if ≥1 item; <1,000 μg/L if 0 items; COR 2a/B-R) safely exclude PE (<2% 3-month VTE); pregnancy-adapted YEARS cuts first-trimester CTPA use by 65%.
-- **Imaging rules:** CTPA is first-line (COR 1/B-R; report numerical **RV/LV ≥1.0**); V/Q SPECT is preferred over planar V/Q when CTPA is contraindicated (COR 2a). **Echocardiography does NOT diagnose or exclude PE (COR 3: No Benefit)** — use it solely for RV risk stratification in Categories C–D (COR 1/A).
-- **Hidden RV dysfunction:** **34%** of clinically low-risk PE patients still show RV dysfunction on imaging, and RV dysfunction carries OR 2.0 all-cause mortality (OR 4.81 short-term death in IPD meta-analysis).
-- **2026 reperfusion shift:** Two landmark RCTs (**HI-PEITHO** RR 0.39; **PRAGUE-26** RR 0.10) demonstrated that catheter-directed lysis reduces 7-day decompensation in intermediate-high-risk PE (Category C3) without systemic thrombolysis's ICH excess. Full detail: [[concepts/Pulmonary-Embolism-Management]].
-
-## Diagnosis
-
-- **Pretest probability:** **Wells** (Low <2, Mod 2–6, High >6; likely >4), **Revised Geneva**, and **PERC** (8 criteria: age <50, HR <100, SpO₂ ≥95%, no hemoptysis, no estrogen, no prior VTE, no unilateral leg swelling, no recent surgery/trauma — if all met and clinical probability <15%, no testing needed).
-- **D-dimer & imaging:** Standard cutoff 500 μg/L FEU; age-adjusted >50y or YEARS (COR 2a/B-R). Local HA Handbook reports CTPA sensitivity 91% / specificity 78% and high-probability V/Q sensitivity 41% / specificity 97%. ([[sources/acute-pe-aha-2026]], rating: very high; [[sources/Handbook-HA-2024]], rating: high)
-
-## AHA/ACC 2026 Categories and Risk Scores
-
-Full mapping and ESC 2019 predecessor comparison: [[concepts/Acute-PE-Clinical-Categories]].
-
-| Category | Definition | Core Disposition |
+| Category | Definition & ESC 2019 Mapping | Disposition & Key Therapy |
 |---|---|---|
-| **A** | Subclinical / incidental asymptomatic PE | ED discharge; anticoagulate by location & DVT |
-| **B1 / B2** | Symptomatic, low score (PESI ≤85, sPESI 0, Hestia 0, Bova ≤4); subsegmental (B1) vs proximal (B2) | Early / outpatient discharge |
-| **C1** | Elevated score; normal troponin & no RV dysfunction | Hospitalize 24–72 h; no advanced therapy |
-| **C2** | Elevated score; troponin **or** RV dysfunction | Hospitalize; advanced therapy unresolved |
-| **C3** | Elevated score; troponin **and** RV dysfunction (PEITHO / HI-PEITHO / PRAGUE-26) | Hospitalize; PERT; CDL supported by 2026 RCTs |
-| **D1 / D2** | Transient hypotension (<15 min or fluid-responsive) without (D1) vs with hypoperfusion (D2: lactate >2, AKI, UOP <0.5 mL/kg/h, AMS, CI <2.2, MAP <60, or elevated CPES) | Hospitalize; ≤500 mL fluid bolus; vasopressors & consider CDL/thrombectomy in D2 |
-| **E1 / E2** | Persistent shock (E1, SCAI C) vs refractory shock / arrest >30 min without ROSC (E2, SCAI D–E) | ICU; E1 lysis/CDL/thrombectomy/surgery (COR 2a); E2 VA-ECMO (COR 2a; no surgery) |
+| **A** (Subclinical / Incidental) | • Asymptomatic clot found on staging/unrelated CT (A1 example: incidental subsegmental)<br>• No ESC 2019 equivalent tier | ED discharge home; anticoagulate by location & DVT status; no PERT |
+| **B1 / B2** (Low Severity) | • Symptomatic; PESI <=85, sPESI 0, Hestia 0, or Bova <=4<br>• Subsegmental (B1) vs segmental/proximal (B2); maps to ESC Low | Early/outpatient discharge (HOME-PE: Hestia vs sPESI equivalent, <1.5% 30-d adverse events) |
+| **C1** (Elevated Score, Normal RV/Tn) | • PESI >85, sPESI >=1, or Bova >4; normal troponin and no RV dysfunction<br>• Maps to ESC Intermediate-Low | Hospitalize 24 to 72 h; anticoagulation; PERT; no advanced therapy |
+| **C2** (Single Marker Positive) | • Elevated score plus either troponin OR RV dysfunction<br>• Maps to ESC Intermediate-Low | Hospitalize; anticoagulation; PERT; routine lysis COR 3: Harm |
+| **C3** (Both Markers Positive) | • Elevated score plus BOTH troponin AND RV dysfunction<br>• Maps to ESC Intermediate-High (PEITHO / HI-PEITHO / PRAGUE-26) | Hospitalize; monitor 24 to 72 h (MAP >80 NPV 97.7%); PERT; CDL supported by 2026 RCTs |
+| **D1 / D2** (Normotensive Shock) | • Transient hypotension (<15 min or fluid-responsive) without (D1) vs with hypoperfusion (D2: lactate >2, AKI, UOP <0.5 mL/kg/h, CI <=2.2, MAP <60, SCAI B/C, or CPES 6/6)<br>• FLASH: 34% of intermediate-risk PE; no ESC equivalent | Hospitalize; <=500 mL fluid bolus; vasopressors; PERT; consider CDL/MT (2b) |
+| **E1 / E2** (Cardiopulmonary Failure) | • Persistent shock (E1, SCAI C) vs refractory shock/arrest >30 min without ROSC (E2, SCAI D to E)<br>• Maps to ESC High | ICU; PERT; E1 lysis/CDL/MT/surgery (2a); E2 VA-ECMO (2a, no surgery 3: NB) |
 
-- **Respiratory modifier (R):** Appended to B–D if O₂ >6 L/min, nonrebreather, or RR >25; appended to E-R if NIV/intubation required.
-- **Clinical scores (AHA Table 6):** **PESI** (I–V), **sPESI** (0 vs ≥1), **Hestia** (11 criteria for home care), **Bova** (0–7; low ≤4), **CPES** (6 unweighted items — **all-or-nothing: 6/6 = high risk** for normotensive shock and itself a Category D2 criterion), and generic **NEWS2 ≥9** / Shock Index. No single score strongly predicts individual outcomes; use as triage aids. ([[sources/acute-pe-aha-2026]], rating: very high)
+### Clinical Risk Scores (AHA/ACC Table 6)
 
-## RV Imaging and Biomarkers
+| Score | Range | Risk Cut-Off | Key Variables |
+|---|---|---|---|
+| PESI | Class I to V | <=85 pts (Class I to II) = low risk | Age, sex, comorbidities, vital signs |
+| sPESI | Low / High | 0 pts = low risk | 6 binary items (age, cancer, cardiopulmonary, SBP, HR, SpO₂) |
+| Hestia | Neg / Pos | All 11 criteria negative = low risk | Clinical and social home-treatment exclusions |
+| Bova | 0 to 7 | Stage I (0 to 2) low; <=4 low severity gate | SBP 90 to 100 (2), troponin (2), RV dysfunction (2), HR >=110 (1) |
+| **CPES** | **0 to 6** | **6/6 = higher risk** (all-or-nothing D2 marker) | Troponin, BNP, mod-severe RV dysfunction, saddle PE, DVT, HR >=100 bpm |
+| NEWS2 / Shock Index | 0 to 20 / cont. | NEWS2 >=9 = high risk | Generic physiology scores; comparable triage accuracy |
 
-- **Biomarkers:** Elevated **troponin** (all-cause mortality OR 4.33, n=10,842), **BNP/NT-proBNP** (OR 6.57), and **lactate** (OR 5.13 overall, OR 9.05 PE-related death; COR 1/B-NR in Categories C–E).
-- **8-parameter TTE RV evaluation (COR 1/B-NR; echo preferred over CT COR 2a):** Report RV/LV ratio (**>0.9** on TTE vs **≥1.0** on CTPA — not interchangeable!), RV EDD (>30 mm; basal >42 mm), **TAPSE <1.6 cm**, pulmonary acceleration time <90 ms or RV–RA gradient >30 mmHg, TR velocity >2.6 m/s, McConnell's sign, paradoxical septal motion, and IVC collapse. Multiple abnormal indices increase accuracy.
-- **Shunting PFO & right heart thrombus:** Present in ~25% of adults, a PFO opens when RV failure raises RA pressure, driving paradoxical stroke and mortality (DVT is found in 7–27% of PFO-associated stroke workups). Treat via PE anticoagulation; closure is evaluated separately after stroke workup. See [[concepts/Patent-Foramen-Ovale]]. ([[sources/acute-pe-esc-2019]], rating: very high; [[sources/pfo-jama-2025]], rating: high)
+- **Score Caveat:** No single score reliably predicts individual deterioration; the guideline permits PESI ≤85, sPESI = 0, or Bova ≤4 interchangeably to define low clinical severity ([[sources/acute-pe-aha-2026|AHA/ACC 2026]]).
 
-## Management Overview
+### Diagnosis, Biomarkers, and 8-Parameter RV Imaging
+- **Diagnosis & Local Performance:** Standard D-dimer cutoff is 500 μg/L FEU. Local HA Handbook reports CTPA sensitivity 91% / specificity 78%, and high-probability V/Q sensitivity 41% / specificity 97% ([[sources/Handbook-HA-2024|HA Handbook 2024]], rating: high).
+- **Biomarkers:** Elevated **troponin** (mortality OR 4.33, n = 10,842), **BNP/NT-proBNP** (OR 6.57), and **lactate** (OR 5.13 overall, OR 9.05 PE-related death; COR 1/B-NR).
+- **8-Parameter TTE Evaluation (COR 1/B-NR; echo preferred over CT, COR 2a):** Report RV/LV ratio (>0.9 on TTE vs ≥1.0 on CTPA), RV EDD (>30 mm; basal >42 mm), TAPSE (<1.6 cm abnormal), pulmonary acceleration time <90 ms or RV–RA gradient >30 mmHg, TR systolic velocity >2.6 m/s, McConnell's sign, paradoxical septal motion, and IVC collapse. Note that 34% (95% CI 30%–39%) of clinically low-risk PE patients still show RV dysfunction ([[sources/acute-pe-esc-2019|ESC 2019]], rating: very high).
+- **Shunting PFO:** Present in ~25% of adults; elevated RA pressure opens right-to-left shunting, increasing paradoxical stroke and mortality (DVT found in 7%–27% of PFO-stroke workups) ([[sources/pfo-jama-2025|JAMA 2025]], rating: high).
 
-Full detail: [[concepts/Pulmonary-Embolism-Management]].
+## Other Subtopics & Evidences
 
-- **Anticoagulation:** AHA 2026 favors LMWH over UFH in Cat C1–E1 and DOACs over VKAs (VKA required for thrombotic APS; LMWH/UFH only in pregnancy). ESC 2019 still favors immediate IV UFH bolus in suspected high-risk/shock PE.
-- **PERT & reperfusion:** Activate PERT for Cat C–E (COR 1); avoid deep sedation/intubation unless mandatory (COR 3: Harm). Systemic thrombolysis (rt-PA 100 mg/2h) is COR 2a in E1–E2 (COR 3: Harm in A–C2). **HI-PEITHO** and **PRAGUE-26** show catheter-directed lysis cuts 7-day decompensation in Cat C3 without bleeding excess.
-- **Long-term & CTEPH:** Stop at 3–6 months after major reversible triggers; extend indefinitely (half-dose apixaban 2.5 mg BID or rivaroxaban 10 mg daily, RENOVE, COR 1/A) when unprovoked or persistent risk; evaluate persistent dyspnea ≥3 months with TTE + V/Q SPECT for CTEPD/[[entities/CTEPH]] (~3% incidence).
+### Three Structural Divergences: ESC 2019 vs AHA/ACC 2026
+1. **Category D Missing in ESC 2019:** Normotensive shock patients are lumped into intermediate-risk in ESC 2019, masking incipient failure.
+2. **Category A Missing in ESC 2019:** Incidental PE is addressed only inside the cancer section (treated like symptomatic PE).
+3. **Trial Enrollment Mapping:** Because [[sources/CDT-PE-PRAGUE-26-NEJM-2026|PRAGUE-26]] and [[sources/cdf-pe-hipeitho-nejm-2026|HI-PEITHO]] enrolled ESC intermediate-high-risk criteria, clinicians must map results onto Category C3/D before selecting advanced therapy.
 
-## Contradictions / Open Questions
+## Knowledge Gaps
 
-- **Modality mismatch on RV/LV & TAPSE cutoffs:** CTPA uses RV/LV ≥1.0 while TTE uses >0.9 (not transferable), and PE TTE Table 4 sets TAPSE <1.6 cm vs ≥17 mm normal on [[concepts/Right-Ventricular-Failure]], with no rule specifying how many abnormal parameters shift Category C1 → C2/C3.
-- **Inconsistent D2 text vs figure thresholds & local handbook gap:** AHA 2026 text states UOP <720 mL/24h and CI ≤2.2 while Figure 2 states <0.5 mL/kg/h and <2.2; [[sources/Handbook-HA-2024]] uses neither ESC 2019 nor AHA 2026 category names.
-- **CTEPH hemodynamic definition drift:** ESC 2019 PE defines CTEPH at mPAP ≥25 mmHg whereas ESC/ERS 2022 PH lowered pulmonary hypertension to >20 mmHg.
-- **Shunting PFO & thrombus burden paradox:** A shunting PFO predicts worse outcomes without trial-proven PFO-specific PE intervention, and higher CTPA thrombus obstruction paradoxically associates with lower mortality in meta-analysis (do not risk-stratify Cat A–C by clot burden alone).
+- **Modality cut-point mismatch:** CTPA uses RV/LV ≥1.0 (85% sens / 72% spec; ≥0.9 gives 92% / 56%) while TTE uses >0.9; TAPSE <1.6 cm conflicts with ≥17 mm normal on [[concepts/Right-Ventricular-Failure|Right Ventricular Failure]], with no count rule specifying how many abnormal echo indices change C1 → C2/C3.
+- **D2 text vs figure & subsegmental B1:** AHA 2026 text states UOP <720 mL/24 h and CI ≤2.2 while Figure 2 states <0.5 mL/kg/h and <2.2; optimal management of isolated asymptomatic subsegmental PE (B1) remains debated.
+- **CTEPH cutoff drift & thrombus paradox:** ESC 2019 defines CTEPH at mPAP ≥25 mmHg vs ESC/ERS 2022 PH >20 mmHg, and higher CTPA clot burden paradoxically tracks lower mortality in meta-analysis.
 
-## Connections
+## Related Topics & Sources
 
-- Management spoke — [[concepts/Pulmonary-Embolism-Management]]
-- Risk & anticoagulation spokes — [[concepts/Acute-PE-Clinical-Categories]], [[concepts/Venous-Thromboembolism-Anticoagulation]]
-- Sequelae & right heart — [[entities/CTEPH]], [[concepts/Pulmonary-Hypertension]], [[concepts/Right-Ventricular-Failure]], [[concepts/RV-PA-Coupling]]
-- Paradoxical embolism — [[concepts/Patent-Foramen-Ovale]]
+### Related Topics
+- Management & VTE spokes: [[concepts/Pulmonary-Embolism-Management]] · [[concepts/Venous-Thromboembolism-Anticoagulation]] · [[concepts/Cancer-Associated-VTE]]
+- Sequelae, right heart & paradoxical stroke: [[entities/CTEPH]] · [[concepts/Pulmonary-Hypertension]] · [[concepts/Right-Ventricular-Failure]] · [[concepts/RV-PA-Coupling]] · [[concepts/Patent-Foramen-Ovale]]
 
-## Sources
-
+### Sources
 - [[sources/acute-pe-aha-2026]]
 - [[sources/acute-pe-esc-2019]]
 - [[sources/pfo-jama-2025]]

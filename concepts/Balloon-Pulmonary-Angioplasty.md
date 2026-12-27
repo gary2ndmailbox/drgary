@@ -113,7 +113,7 @@ New BPA programs should launch only inside experienced CTEPH centers that alread
 - [[concepts/Pulmonary-Hypertension|Pulmonary Hypertension]]
 - [[concepts/PAH-Risk-Stratification|PAH Risk Stratification]]
 - [[concepts/Right-Heart-Catheterization|Right Heart Catheterization]]
-- [[concepts/Acute-PE-Clinical-Categories|Acute PE Clinical Categories]]
+- [[entities/Pulmonary-Embolism|Acute PE Clinical Categories]]
 
 ### Sources
 - [[sources/BPA-AHA-2024|AHA 2024 BPA]]

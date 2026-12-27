@@ -123,7 +123,7 @@ AHA Scientific Statements, angioplasty balloon, endarterectomy, hypertension pul
 
 ## Key Concepts Mentioned
 - [[concepts/Balloon-Pulmonary-Angioplasty]] — primary subject; procedural framework, patient selection, complications
-- [[concepts/Acute-PE-Clinical-Categories]] — CTEPH as post-PE complication
+- [[entities/Pulmonary-Embolism|Acute PE Clinical Categories]] — CTEPH as post-PE complication
 - [[concepts/PAH-Risk-Stratification]] — haemodynamic targets; riociguat role
 - [[concepts/Right-Heart-Catheterization]] — Pd:Pa ratio; haemodynamic endpoints; post-BPA RHC
 
