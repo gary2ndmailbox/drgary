@@ -1,127 +1,126 @@
 ---
 dg-publish: true
 title: "PCSK9 Inhibitors"
-tags: [PCSK9-inhibitors, LDL-cholesterol, dyslipidemia, cardiovascular-outcomes, lipid-lowering-therapy, monoclonal-antibody, siRNA]
+tags: [PCSK9-inhibitors, LDL-cholesterol, dyslipidemia, cardiovascular-outcomes, lipid-lowering-therapy, monoclonal-antibody, siRNA, oral-PCSK9]
 last_updated: 2026-12-27
-aliases: ["PCSK9i", "PCSK9", "Evolocumab", "Repatha", "Alirocumab", "Praluent", "Inclisiran", "Leqvio"]
-summary: "PCSK9 inhibitors prevent hepatic LDLR degradation to increase LDL-C clearance and lower ASCVD events; approved agents comprise evolocumab (Repatha), alirocumab (Praluent), and the twice-yearly GalNAc-siRNA inclisiran (Leqvio), with VERVE-102 base editing in phase 1."
+aliases: ["PCSK9i", "PCSK9", "Evolocumab", "Repatha", "Alirocumab", "Praluent", "Inclisiran", "Leqvio", "Enlicitide"]
+summary: "Unified drug-by-drug hub for PCSK9-directed therapies covering evolocumab (Repatha), alirocumab (Praluent), twice-yearly GalNAc-siRNA inclisiran (Leqvio; CVOTs ongoing), daily oral enlicitide (approved July 2026; CVOT ongoing), and investigational VERVE-102 base editing."
 ---
 
 # PCSK9 Inhibitors
 
 ## Introduction
 
-Proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors prevent degradation of hepatic LDL receptors (LDLR), increasing LDL-C clearance and lowering cardiovascular risk in ASCVD and familial hypercholesterolemia. This unified class hub consolidates both fully human monoclonal antibodies (evolocumab [Repatha] and alirocumab [Praluent]) and the twice-yearly GalNAc-siRNA inclisiran (Leqvio). Added to maximally tolerated statins, monoclonal antibodies lower LDL-C by ~60% with proven outcome benefits, inclisiran lowers LDL-C by ~50%, and single-infusion base editing (VERVE-102) remains investigational.
+Proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors prevent lysosomal degradation of hepatic LDL receptors (LDLR), accelerating LDL-C clearance to reduce atherosclerotic cardiovascular events. Clinical modalities span fully human monoclonal antibodies (evolocumab, alirocumab), twice-yearly GalNAc-siRNA (inclisiran), and daily oral macrocyclic inhibition (enlicitide, approved July 2026). Investigational single-infusion base editing (VERVE-102) remains in phase 1 testing.
 
 ## Summary of Guidelines and Expert Consensus
 
 | Domain | Major Clinical Stance | Key Differences | Consensus Grade |
 | --- | --- | --- | --- |
-| Stepwise LDL-C lowering role | • Positioned as third-line add-on therapy after maximally tolerated statin plus ezetimibe<br>• Very-high-risk guideline target remains LDL-C <55 mg/dL (AHA/ACC 2026) | • Clinical trials show monotonic benefit down to LDL-C <10 mg/dL and support <=20 mg/dL<br>• Guidelines remain one step more conservative than trial-achieved levels | Established class positioning; ACC/AHA 2026 target <55 mg/dL ([[sources/pcsk9-inhibitors-nrc-2018\|NRC 2018]]) |
-| Approved monoclonal antibodies (evolocumab, alirocumab) | • Evolocumab: 140 mg SC Q2W or 420 mg monthly (~60% LDL-C reduction)<br>• Alirocumab: 75 mg Q2W titrated to 150 mg Q2W (~45-50%), 150 mg Q2W fixed (~60%), or 300 mg Q4W (~55-60%) | • IgG2 (evolocumab) vs IgG1 (alirocumab) with no head-to-head RCT<br>• Both reduce Lp(a) ~25%, ApoB ~50%, and TG ~15% without lowering CRP<br>• Fully human structure avoids neutralizing antibodies seen with bococizumab | Phase 3 CVOT-proven: FOURIER and ODYSSEY Outcomes ([[sources/pcsk9-inhibitors-nrc-2018\|NRC 2018]]) |
-| Inclisiran (GalNAc-siRNA) | • 284 mg SC on day 1, day 90, then Q6 months administered by a health care professional<br>• Reduces LDL-C by ~50% on maximally tolerated statin therapy | • Twice-yearly supervised dosing targets adherence barriers vs self-injected mAbs<br>• ORION-4 (HR 0.84; P=0.01) missed its pre-specified P<0.005 threshold | ACC/AHA 2026 COR 2a in FH/ASCVD not at goal; CVOT neutral by pre-specified criteria ([[sources/inclisiran-orion-nejm-2020\|ORION-10/11]]) |
-| High-risk patient selection and HoFH | • Greatest absolute benefit in high baseline LDL-C and high 10-year MACE risk (recent MI, multiple MIs, multivessel CAD, PAD)<br>• PAD subgroup: 42% fewer major adverse limb events (HR 0.58; P=0.009) | • HoFH response tracks residual LDLR activity (up to ~47% with two defective alleles)<br>• Null-null LDLR homozygotes show no response and require LDLR-independent therapy | Subgroup- and genotype-informed prioritization ([[sources/pcsk9-inhibitors-nrc-2018\|NRC 2018]]) |
-| Investigational durability approaches | • VERVE-102 base editing (single IV infusion) achieves durable PCSK9 and LDL-C knockdown in phase 1<br>• Anti-PCSK9 peptide vaccines remain preclinical | • Permanent single-infusion editing contrasts with reversible mAbs and slowly reversible siRNA (~2%/month offset)<br>• Long-term safety and CV outcomes remain unproven | Phase 1 / preclinical only; no guideline COR/LOE ([[sources/verve102-pcsk9-nejm-2026\|VERVE-102]]; [[sources/pcsk9-jaha-2022\|JAHA 2022]]) |
+| Secondary prevention and very-high-risk ASCVD | • Add PCSK9 mAb after maximally tolerated statin plus ezetimibe when LDL-C >=55 mg/dL (non-HDL-C >=85 mg/dL)<br>• Statin + ezetimibe + PCSK9 mAb achieves ~75-80% LDL-C reduction | • [[sources/lipid-aha-2026\|ACC/AHA 2026]]: COR 2a for very-high-risk ASCVD add-on<br>• [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]: Grade A for established ASCVD + diabetes (LDL-C <55 mg/dL)<br>• Trials show monotonic benefit down to LDL-C <10 mg/dL | Strong ([[sources/lipid-aha-2026\|ACC/AHA 2026]]; [[sources/lipid-esc-2025\|ESC 2025]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]) |
+| High-risk primary prevention, diabetes, and FH | • Prioritize PREVENT >=10% (diabetes), CAC >=1000 AU, HeFH, and high-risk diabetes without prior MI/stroke<br>• HeFH targets: <100 (no extra RF), <70 (RF/CAC), <55 mg/dL (ASCVD) | • VESALIUS-CV (2026) supports evolocumab in high-risk adults without prior MI/stroke ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]; [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026\|CKM 2026]])<br>• HoFH response requires residual LDLR function; null-null disease needs LDLR-independent therapy | Strong for HeFH and high-risk DM (COR 1 / Grade A; [[sources/lipid-aha-2026\|ACC/AHA 2026]]) |
+| Statin intolerance (SAMS) and elevated Lp(a) | • Established ASCVD + SAMS: reduced statin + bempedoic acid, ezetimibe, and/or PCSK9 mAb<br>• ASCVD + elevated Lp(a) not at goal on max statin: add PCSK9 mAb (~15-30% Lp(a) drop) | • PCSK9 mAbs are not FDA-approved specifically for Lp(a) lowering<br>• High-risk primary prevention + SAMS: bempedoic acid +/- ezetimibe first, then PCSK9 mAb if above goal | Strong (ACC/AHA 2026 COR 1; [[sources/lipid-aha-2026\|ACC/AHA 2026]]) |
+| Modality hierarchy (mAbs vs inclisiran vs enlicitide) | • Injectable PCSK9 mAbs (evolocumab, alirocumab) remain preferred due to completed CVOTs<br>• Reserve inclisiran or oral enlicitide when mAbs are unavailable, unaccepted, or not tolerated | • Inclisiran: [[sources/lipid-aha-2026\|ACC/AHA 2026]] COR 2a; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]] Grade E (ORION-4 / VICTORION-2P ongoing)<br>• Enlicitide: approved July 2026; CORALreef Outcomes ongoing | Preferred: mAbs (CVOT-proven); alternatives: COR 2a / Grade E ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]) |
+| Pregnancy and long-term safety | • Stop lipid-lowering therapy pre-conception and avoid without reliable contraception<br>• Do not withhold for neurocognitive concerns | • May continue in FH or prior ASCVD when benefit exceeds risk (ADA 10.24 Grade E)<br>• No excess incident diabetes, myalgia, hemorrhagic stroke, or cognitive decline | Stop pre-conception: Grade B ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]) |
 
 ## Detailed Discussion
 
-### PCSK9 Biology and Genetic Validation
+### Class Mechanism, Genetic Validation, and Drug Comparison
 
-Hepatocytes secrete PCSK9, which binds the EGF-A domain of the LDL receptor (LDLR) on the cell surface and diverts the internalized complex toward lysosomal degradation rather than normal recycling (~100 cycles) ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]], rating: very high). Gain-of-function PCSK9 mutations cause autosomal dominant familial hypercholesterolemia, whereas loss-of-function carriers in ARIC (~28% lower LDL-C) experienced an 88% reduction in coronary heart disease risk. Mendelian randomization across 14 studies (n=112,772) confirmed identical CHD odds ratios per 10 mg/dL LDL-C reduction for PCSK9 and HMGCR variants (OR 0.81 each), underscoring the cumulative LDL-C burden (LDL-C × years) concept.
+Hepatocytes secrete PCSK9, which binds the EGF-A domain of the hepatic LDLR and diverts the internalized complex to lysosomal degradation rather than normal recycling (~100 cycles) ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]], rating: very high). Gain-of-function PCSK9 mutations cause autosomal dominant familial hypercholesterolemia, whereas loss-of-function carriers in ARIC (~28% lower LDL-C) experienced 88% lower CHD risk. Mendelian randomization (14 studies, n=112,772) confirmed identical CHD odds ratios per 10 mg/dL LDL-C drop for PCSK9 and HMGCR variants (OR 0.81 each), anchoring the cumulative LDL-C burden (LDL-C × years) model.
 
-### Class Comparison: Evolocumab, Alirocumab, Inclisiran, and Base Editing
+| Agent | Modality and Target | Route and Dosing | LDL-C / Lp(a) Reduction | Half-Life / Offset | CVOT Status and Niche |
+| --- | --- | --- | --- | --- | --- |
+| **Evolocumab (Repatha)** | Fully human IgG2 mAb (circulating PCSK9) | 140 mg SC Q2W or 420 mg SC monthly | • LDL-C: ~60%<br>• Lp(a): ~25%; ApoB: ~50% | ~2-3 wk (weeks to wash out) | • FOURIER & VESALIUS-CV positive<br>• Broadest CVOT, PAD & HoFH evidence |
+| **Alirocumab (Praluent)** | Fully human IgG1 mAb (circulating PCSK9) | • 75 mg SC Q2W (titrate to 150 mg)<br>• 150 mg Q2W or 300 mg Q4W | • LDL-C: 45-60%<br>• Lp(a): ~25%; ApoB: ~50% | ~2-3 wk (weeks to wash out) | • ODYSSEY OUTCOMES (post-ACS)<br>• Flexible titration from 75 mg |
+| **Inclisiran (Leqvio)** | Triantennary GalNAc-siRNA (hepatic PCSK9 mRNA) | 284 mg SC d1, d90, then Q6 mo (HCP-given) | • LDL-C: ~48-52% (~45% yr 4)<br>• Lp(a): ~25% | Plasma <48 h; RISC offset ~2%/mo (~2 y) | • ORION-4 / VICTORION-2P ongoing<br>• Twice-yearly adherence option |
+| **Enlicitide** | Oral PCSK9 inhibitor (approved July 2026) | Once-daily oral | • LDL-C: 56% (59% HeFH)<br>• No oral Lp(a) detail ingested | Daily reversible dosing | • CORALreef Outcomes ongoing<br>• Needle-free alternative |
+| **VERVE-102** | GalNAc-LNP adenine base editor (DNA splice site) | Single IV infusion (investigational) | • LDL-C: −62% (1.0 mg/kg)<br>• PCSK9: −88% (phase 1) | LNP t1/2 <20 h; permanent edit | • Phase 1 Heart-2 only<br>• Investigational durable therapy |
 
-| Parameter | Evolocumab (Repatha) | Alirocumab (Praluent) | Inclisiran (Leqvio) | VERVE-102 (Investigational) |
-| --- | --- | --- | --- | --- |
-| **Modality and target** | Fully human IgG2 mAb (circulating PCSK9 protein) | Fully human IgG1 mAb (circulating PCSK9 protein) | GalNAc-siRNA (hepatic PCSK9 mRNA via RISC) | GalNAc-LNP adenine base editor (intron 1 splice site) |
-| **Dosing schedule** | 140 mg SC Q2W or 420 mg SC monthly | • 75 mg Q2W titrated to 150 mg Q2W<br>• 150 mg Q2W fixed or 300 mg Q4W | 284 mg SC day 1, day 90, then Q6 mo (HCP-administered) | Single IV infusion (1.0 mg/kg cohort) |
-| **LDL-C reduction** | ~60% (no renal/hepatic dose adjustment) | • Titrated: ~45-50%<br>• Fixed 150 mg Q2W: ~60%; Q4W: ~55-60% | ~50% (day-510: 52.3% ORION-10, 49.9% ORION-11) | 62% mean (−78 mg/dL) durable >=18 mo in phase 1 |
-| **Other lipids / hsCRP** | Lp(a) −25%, ApoB −50%, TG −15%; CRP neutral | Lp(a) −25%, ApoB −50%, TG −15%; CRP neutral | Reduces TC, non-HDL-C, ApoB, TG, Lp(a) ~25%; CRP neutral | PCSK9 −88% (phase 1, n=35) |
-| **Half-life / offset** | ~2-3 wk (weeks to wash out) | ~2-3 wk (weeks to wash out) | Plasma <24-48 h; RISC offset ~2%/mo (up to ~2 y) | Permanent DNA edit |
-| **CVOT status** | FOURIER met primary & key secondary endpoints | ODYSSEY Outcomes met primary endpoint | ORION-4: HR 0.84, P=0.01 (missed P<0.005) | No CVOT (phase 1 safety) |
+### Evolocumab (Repatha)
 
-Unlike evolocumab and alirocumab, the humanized antibody bococizumab induced neutralizing antibodies that attenuated LDL-C lowering from 59% (14 weeks) to 38% (2 years), prompting program termination ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]).
+- **Pharmacology and dosing:** Fully human IgG2 mAb (Amgen) administered at **140 mg SC every 2 weeks** or **420 mg SC monthly** (equivalent ~60% LDL-C lowering across HeFH, statin-intolerant, and statin-treated patients; MENDEL-2, LAPLACE-2, RUTHERFORD-2). Also lowers Lp(a) ~25%, ApoB ~50%, and TG ~15%, with neutral hsCRP and **no renal or hepatic dose adjustment** required ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]). No neutralizing antibodies have emerged.
+- **Cardiovascular outcome trials:**
+  - **FOURIER** (n=27,564; established ASCVD on optimized statin; median 2.2 y): lowered LDL-C from 92 to median 30 mg/dL (−59%; −56 mg/dL), reducing the primary composite (CV death, MI, stroke, revascularization, or UA) by **HR 0.85 (95% CI 0.79-0.92)** and key secondary (CV death, MI, stroke) by **HR 0.80 (95% CI 0.73-0.88)** (MI −21%, stroke −21%, urgent revasc −27%; CV death/UA neutral; landmark RRR 16% yr 1 to 25% >yr 1; [[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]). Baseline LDL-C <70 mg/dL (achieved 21 mg/dL) showed HR 0.70; high-risk coronary subgroups achieved >3% 3-year ARR vs ~1%.
+  - **FOURIER PAD and diabetes strata:** In [[entities/Peripheral-Artery-Disease|PAD]] (n=3,642), ARR reached 3.5% vs 1.4% non-PAD, with **42% fewer major adverse limb events (HR 0.58; P=0.009)**. Across diabetes strata cited in [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]] (39.3% T2DM, 0.7% T1DM), hazard ratios were 0.66 (95% CI 0.32-1.38) in T1DM, 0.84 (0.75-0.93) in T2DM, and 0.87 (0.79-0.96) without diabetes.
+  - **VESALIUS-CV (2026, no prior MI/stroke):** In high-risk patients with diabetes (~50% of cohort) or coronary atherosclerosis without prior MI/stroke, evolocumab achieved a **29% CV event reduction** in diabetes (median LDL-C 47 vs 109 mg/dL; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]; [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|CKM 2026]]; primary trial PDF not yet ingested).
+- **Statin intolerance and HoFH:** **GAUSS-1/2** lowered LDL-C −55%/−56% vs ezetimibe −19%/−16%; **GAUSS-3** showed −54.5% vs −16.7% with fewer musculoskeletal AEs (20.7% vs 28.8%; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]). In homozygous [[concepts/Familial-Hypercholesterolemia|FH]] (HoFH), mean LDL-C fell 31% in **TESLA Part B** (20% monthly and 28% Q2W in **TAUSSIG**), strictly tracking residual LDLR activity:
 
-### Monoclonal Antibody Outcome Trials: FOURIER and ODYSSEY Outcomes
-
-Both fully human mAbs significantly lowered MACE on top of optimized statins ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]):
-
-| Trial Parameter | FOURIER (Evolocumab) | ODYSSEY Outcomes (Alirocumab) |
+| HoFH Genotype (Evolocumab) | LDL-C Reduction | Clinical Implication |
 | --- | --- | --- |
-| **Sample and population** | • n=27,564; established ASCVD (MI, stroke, or symptomatic PAD)<br>• Optimized statin (69% high-intensity) | • n=18,924; recent ACS 1-12 months post-hospitalization<br>• LDL-C >=70 mg/dL on high-intensity statin (89%) |
-| **Design and follow-up** | • 140 mg SC Q2W or 420 mg monthly<br>• Median follow-up 2.2 years | • Target LDL-C 25-50 mg/dL; stopped if persistently <15 mg/dL<br>• Median follow-up 2.8 years |
-| **LDL-C change** | Baseline 92 to median 30 mg/dL (−59%; absolute −56 mg/dL) | Baseline 87 mg/dL; −57% at wk 4, attenuated to −36% end-of-study |
-| **Primary endpoint** | CV death, MI, stroke, revasc, or UA: HR 0.85 (95% CI 0.79-0.92) | CHD death, MI, ischemic stroke, or UA: HR 0.85 (95% CI 0.78-0.93; P=0.003) |
-| **Secondary / components** | • Key secondary (CV death/MI/stroke): HR 0.80 (0.73-0.88)<br>• MI −21%, stroke −21%, urgent revasc −27%, elective −13%<br>• CV death & UA neutral; landmark RRR 16% yr 1 vs 25% >yr 1 | • Components directionally consistent<br>• All-cause death HR 0.85 (0.73-0.98; nominal 15% RRR)<br>• Not significant under hierarchical testing (CHD/CV death NS) |
-| **Safety** | • No excess DM, myalgias, cataracts, ICH, or neurocognitive harm<br>• Injection-site reactions +0.2%/y | • No excess DM, cataracts, myalgias, or neurocognitive harm<br>• Injection-site reactions ~+0.6%/y |
+| Two defective LDLR alleles (2-25% uptake) | ~47% | Substantial add-on response |
+| One defective + one negative allele (<2% uptake) | ~25% | Partial response; add LDLR-independent agent |
+| Two negative LDLR alleles (null-null) | No response | Requires [[concepts/ANGPTL3-Inhibition\|evinacumab]], lomitapide, or apheresis |
+| APOB mutation | ~47% | Preserved LDLR-mediated clearance |
+| Compound heterozygote (PCSK9 GoF + LDLR negative) | ~6% | Minimal response |
 
-In ODYSSEY Outcomes, the apparent non-monotonic baseline LDL-C subgroup pattern reflected protocol-mediated down-titration and discontinuation at low achieved LDL-C rather than diminished biological efficacy ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]).
+- **Safety, monitoring, and positioning:** No excess new-onset diabetes (including prediabetes), myalgias, cataracts, hemorrhagic stroke, or aminotransferase elevation; **EBBINGHAUS** (n=1,974) confirmed neutral neurocognition across achieved LDL-C levels; mild injection-site reactions +0.2%/year. Preferred when the broadest evidence base (ASCVD, PAD, high-risk primary/diabetes via VESALIUS-CV, HoFH) is needed.
 
-### FOURIER Subgroups, Very Low LDL-C, and Safety (EBBINGHAUS)
+### Alirocumab (Praluent)
 
-FOURIER established a monotonic relationship between achieved LDL-C down to <10 mg/dL and lower cardiovascular risk without safety penalty ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]):
-- **Baseline LDL-C <70 mg/dL (n=~3,000):** Achieved LDL-C fell to 21 mg/dL, with CV death, MI, or stroke HR 0.70 (95% CI 0.48–1.01; 30% RRR). Combined with IMPROVE-IT, REVEAL, and Sabatine et al. (2018), evidence supports LDL-C <=20 mg/dL, though guidelines retain <55 mg/dL for very-high-risk patients.
-- **High-risk coronary subgroups (recent MI, multiple prior MIs, multivessel CAD):** Baseline risk was 40–100% higher, yielding 21–30% RRR and >3% ARR at 3 years (vs ~1% in lower-risk patients).
-- **[[entities/Peripheral-Artery-Disease|PAD]] subgroup (n=3,642; 13.2% of cohort):** Baseline 2.5-year MACE was 13.0% vs 7.6% non-PAD; evolocumab yielded 27% RRR (ARR 3.5% vs 1.4%) and 42% fewer major adverse limb events (HR 0.58; 95% CI 0.38–0.88; P=0.009).
-- **Safety and EBBINGHAUS (n=1,974):** No excess new-onset diabetes (even in prediabetes), myalgias, cataracts, hemorrhagic stroke, transaminase elevation, or neutralizing antibodies occurred. EBBINGHAUS confirmed no cognitive differences on the Cambridge Neuropsychological Test Automated Battery and no correlation between achieved LDL-C and cognition.
+- **Pharmacology and dosing:** Fully human IgG1 mAb (Regeneron/Sanofi) with three approved SC regimens: (1) **75 mg Q2W titrated to 150 mg Q2W** if LDL-C >=70 mg/dL at week 4 (~45-50% mean drop); (2) **150 mg Q2W fixed** (~60% drop, matching evolocumab); or (3) **300 mg Q4W** (~55-60% drop, ODYSSEY CHOICE I) ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]). Lowers Lp(a) ~25%, ApoB ~50%, and TG ~15%, CRP neutral, with no neutralizing antibodies.
+- **Cardiovascular outcomes and specialty trials:**
+  - **ODYSSEY OUTCOMES** (n=18,924; recent ACS 1-12 mo, LDL-C >=70 mg/dL on 89% high-intensity statin; median 2.8 y): targeted LDL-C 25-50 mg/dL (stopped if persistently <15 mg/dL), lowering LDL-C −57% at week 4 (−36% end-of-study). Primary composite (CHD death, MI, ischemic stroke, UA) fell **HR 0.85 (95% CI 0.78-0.93; P=0.003)**; nominal all-cause mortality HR 0.85 (0.73-0.98) was NS under hierarchical testing of CHD/CV death ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]). Absolute risk reduction was larger in diabetes (**2.3% vs 1.2%** in preDM/normoglycemia; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]).
+  - **HeFH, HoFH, and statin intolerance:** **ODYSSEY FH I/II** (n=735) lowered LDL-C 40-60%; HoFH response spanned +7% to −64% by LDLR genotype ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]). **ODYSSEY ALTERNATIVE** (statin-intolerant) lowered LDL-C −54.8% vs ezetimibe −20.1% ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]).
+- **Trial-design nuance, safety, and positioning:** Apparent attenuation among low-baseline LDL-C subgroups in ODYSSEY OUTCOMES resulted from protocol-mandated down-titration/stopping at <15 mg/dL, not reduced biological benefit. No excess diabetes, myalgias, cataracts, or cognitive events; mild injection-site reactions ~+0.6%/year. Useful for recent post-ACS alignment or stepwise 75→150 mg titration; no head-to-head RCT compares alirocumab with evolocumab.
 
-### Inclisiran (GalNAc-siRNA): ORION-10, ORION-11, and ORION-4
+### Inclisiran (Leqvio)
 
-Inclisiran links three GalNAc ligands to an siRNA for ASGPR-mediated hepatocyte uptake and catalytic RISC cleavage of PCSK9 mRNA ([[sources/inclisiran-orion-nejm-2020|ORION-10/11]], rating: high). Plasma peaks at ~4 hours and clears within 24–48 hours with no repeat-dose accumulation, yet durable intrahepatic RISC binding maintains uniform twice-yearly silencing (~2%/month offset up to ~2 years off therapy).
+- **Pharmacology and pharmacokinetics:** Chemically modified double-stranded siRNA linked to three GalNAc ligands (Novartis) for selective hepatocyte uptake via ASGPR ([[sources/inclisiran-orion-nejm-2020|ORION-10/11]], rating: high). Inside hepatocytes, loading into RISC catalyzes sequence-specific PCSK9 mRNA cleavage. Plasma peaks at ~4 hours and clears within 24-48 hours (no accumulation), whereas durable intrahepatic RISC residence maintains silencing with a slow off-treatment reversal rate of **~2%/month** (partial effect up to ~2 years).
+- **Dosing and efficacy trials:** **284 mg SC** (300 mg inclisiran sodium) on **day 1, day 90, and every 6 months** administered by a health care professional.
+  - **ORION-10 (US ASCVD, n=1,561) and ORION-11 (Europe/SA ASCVD or risk equivalent, n=1,617; 540 d):** Day-510 placebo-corrected LDL-C fell **−52.3%** (time-adjusted −53.8%; −54.1 mg/dL; PCSK9 −83.3%) and **−49.9%** (time-adjusted −49.2%; −51.9 mg/dL; PCSK9 −79.3%; all P<0.001), consistently across all subgroups, with minimal within-interval fluctuation ([[sources/inclisiran-orion-nejm-2020|ORION-10/11]]). Exploratory non-adjudicated MedDRA CV composites were 7.4% vs 10.2% and 7.8% vs 10.3%.
+  - **ORION-3 durability (yr 4):** Sustained ~45% LDL-C reduction at year 4 (23% diabetes, 33% no statin; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]).
+- **CVOT status and safety:** **Dedicated CVOTs (`ORION-4`, `VICTORION-2P`, and primary prevention `NCT05739383`) remain ongoing** ([[sources/lipid-aha-2026|ACC/AHA 2026]]; [[sources/lipid-esc-2025|ESC 2025]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]). Safety matched placebo across liver, renal, CK, hsCRP, platelets, cancer, and mortality; only mild injection-site reactions increased (2.6% vs 0.9%; 4.7% vs 0.5%), and transient low-titer antidrug antibodies (2.0-2.5%) matched background.
+- **Positioning:** ACC/AHA 2026 COR 2a / ADA 2027 Grade E; reserve primarily for adherence-limited patients who cannot reliably self-inject or obtain PCSK9 mAbs, balancing twice-yearly supervised delivery against ~10 percentage points less LDL-C lowering and pending CVOT confirmation.
 
-| Endpoint (Day 510 vs Placebo) | ORION-10 (US; ASCVD; n=1,561) | ORION-11 (Europe/SA; ASCVD or Risk Equiv.; n=1,617) |
-| --- | --- | --- |
-| **Co-primary LDL-C change** | −52.3% (95% CI −55.7 to −48.8; P<0.001) | −49.9% (95% CI −53.1 to −46.6; P<0.001) |
-| **Time-adjusted LDL-C (d90-540)** | −53.8% (P<0.001) | −49.2% (P<0.001) |
-| **Absolute LDL-C / PCSK9 change** | −54.1 mg/dL / −83.3% (both P<0.001) | −51.9 mg/dL / −79.3% (both P<0.001) |
-| **Exploratory MedDRA CV composite** | 7.4% vs 10.2% (non-adjudicated) | 7.8% vs 10.3% (non-adjudicated) |
-| **Safety (inclisiran vs placebo)** | • Injection-site AE: 2.6% vs 0.9% (mild)<br>• SAEs: 22.4% vs 26.3%; deaths: 1.5% vs 1.4% | • Injection-site AE: 4.7% vs 0.5% (mild)<br>• SAEs: 22.3% vs 22.5%; deaths: 1.7% vs 1.9% |
+### Enlicitide (Oral PCSK9 Inhibitor)
 
-No hepatic, renal, CK, hsCRP, platelet, or cancer excess occurred; low-titer transient antidrug antibodies (2.0–2.5%) matched assay background ([[sources/inclisiran-orion-nejm-2020|ORION-10/11]]). Twice-yearly HCP-administered injections address medication nonadherence. However, in ORION-4 (HPS-4/TIMI 65; n=15,000; Lancet 2024), inclisiran yielded HR 0.84 (P=0.01), missing its pre-specified significance threshold (P<0.005) and remaining statistically neutral by its own criteria.
+- **Pharmacology and approval:** Daily **oral PCSK9 inhibitor** approved in **July 2026**, providing a needle-free alternative to injectable mAbs and twice-yearly siRNA ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]; [[sources/DCRM-Multispecialty-Diabetes-Metabolism-2026|DCRM 2026]]).
+- **Clinical evidence:** Achieved **56% LDL-C reduction vs placebo** in CORALreef Lipids and **59% reduction in HeFH** ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]; primary trial PDFs not yet ingested in the vault).
+- **CVOT status and positioning:** **CORALreef Outcomes** is ongoing; until hard cardiovascular outcomes are proven, guidelines prefer injectable PCSK9 mAbs (evolocumab or alirocumab) over enlicitide.
+
+### VERVE-102 (Investigational In Vivo Base Editing)
+
+- **Mechanism and delivery:** Single IV infusion of GalNAc-LNP carrying ABE8.8 adenine base editor mRNA plus guide RNA disrupting the 5' splice site of PCSK9 intron 1 (A·T to G·C substitution causing read-through stop codon) ([[sources/verve102-pcsk9-nejm-2026|VERVE-102]], rating: high). Requires dexamethasone + H1/H2 antihistamine premedication; LNP terminal half-life is <20 hours.
+- **Heart-2 (`NCT06164730`, Phase 1, n=35 HeFH or premature CAD):** At **1.0 mg/kg** (n=7), mean PCSK9 fell **−88%** and mean LDL-C fell **−62% (−78 mg/dL, 128 to 51 mg/dL)**, durable through >=18 months across follow-up (n=15 >=1 year, persisting beyond hepatocyte turnover of 200-300 days).
+- **Safety and limitations:** **0 DLTs, 0 deaths, and 0 thrombocytopenia** (major advantage of GalNAc-LNP over predecessor VERVE-101); grade 1-2 IRRs 20%, transient ALT <=2.4×ULN resolving by day 8, and 1 unrelated aspiration pneumonitis. Investigational only; FDA mandates 15-year safety follow-up for permanent gene editing. See [[concepts/Lipid-Gene-Therapy|Lipid Gene Therapy]].
 
 ## Other Subtopics & Evidences
 
-### HoFH Genotype-Specific Response
-
-In homozygous [[concepts/Familial-Hypercholesterolemia|familial hypercholesterolemia]] (HoFH), PCSK9 mAb efficacy depends strictly on residual LDLR activity ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]). Evolocumab achieved a mean 31% LDL-C reduction in TESLA Part B (20% monthly and 28% Q2W in open-label TAUSSIG), while alirocumab ranged from +7% to −64% across HoFH genotypes (ODYSSEY FH I/FH II in HeFH lowered LDL-C 40–60%).
-
-| LDLR Genotype (Evolocumab) | LDL-C Reduction |
-| --- | --- |
-| Two defective alleles (2-25% normal LDL uptake) | ~47% |
-| One defective plus one negative allele (<2% LDL uptake) | ~25% |
-| Two negative alleles (null-null) | No response (requires LDLR-independent therapy) |
-| APOB mutation | ~47% |
-| Compound heterozygote (PCSK9 GoF plus LDLR negative) | ~6% |
-
-### Preclinical LDLR-Independent Roles and Emerging Modalities
-
-- **Preclinical vascular inflammation:** PCSK9 expressed in plaque macrophages and smooth muscle cells stimulates IL-1β, IL-6, TNF-α, CXCL2, and MCP-1 via TLR4/NF-κB pathways and binds CAP1 via its resistin-like C-terminal CRD; *in vitro* evolocumab reduces H2O2-induced oxidative injury, and the murine AT04A vaccine lowers inflammation and lesion size ([[sources/pcsk9-jaha-2022|JAHA 2022]], rating: medium). Clinical translation remains unproven (hsCRP unchanged in FOURIER).
-- **Base editing (VERVE-102; Heart-2, NEJM 2026):** In phase 1 testing (n=35; HeFH or premature CAD), a single 1.0 mg/kg IV infusion of GalNAc-LNP ABE8.8 mRNA plus guide RNA lowered PCSK9 88% and LDL-C 62% (−78 mg/dL, from 128 to 51 mg/dL) durably through >=18 months, with zero DLTs, deaths, or thrombocytopenia (mild IRRs and transient ALT <=2.4×ULN only; [[sources/verve102-pcsk9-nejm-2026|VERVE-102]], rating: high). See [[concepts/Lipid-Gene-Therapy|Lipid Gene Therapy]].
+- **Why fully human mAbs matter (bococizumab lesson):** Unlike fully human evolocumab (IgG2) and alirocumab (IgG1), humanized bococizumab induced neutralizing antibodies that blunted LDL-C lowering from 59% (wk 14) to 38% (yr 2), terminating its clinical program ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]).
+- **Cost-effectiveness prioritization:** Because ARR = baseline risk × RRR (proportional to absolute mg/dL LDL-C drop), the Sabatine-Giugliano nomogram prioritizes patients with elevated baseline LDL-C and high 10-year MACE risk (recent/multiple MI, multivessel CAD, PAD, diabetes, FH).
+- **Preclinical LDLR-independent vascular roles:** Plaque macrophage/VSMC PCSK9 stimulates IL-1β, IL-6, TNF-α, CXCL2, and MCP-1 via TLR4/NF-κB signaling and binds CAP1 via its resistin-like C-terminal CRD; murine AT04A peptide vaccines and *in vitro* evolocumab reduce oxidative/inflammatory markers ([[sources/pcsk9-jaha-2022|JAHA 2022]], rating: medium). Clinical confirmation is lacking (hsCRP unchanged in FOURIER).
 
 ## Knowledge Gaps
 
-- **Definitive CV mortality benefit:** Neither CV death in FOURIER (2.2 y) nor hierarchical mortality endpoints in ODYSSEY Outcomes (2.8 y) reached significance; longer 5-year follow-up is needed ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]).
-- **Mendelian randomization vs RCT diabetes signal:** Genetic PCSK9 loss-of-function slightly raises diabetes risk, yet FOURIER and ODYSSEY Outcomes showed no excess new-onset diabetes over 2–3 years.
-- **No head-to-head mAb or mAb-vs-siRNA trials:** Evolocumab vs alirocumab and mAbs (~60% LDL-C drop) vs inclisiran (~50% drop; ORION-4 HR 0.84, P=0.01 vs P<0.005 threshold) lack direct comparison trials.
-- **Optimal LDL-C floor and multi-decade safety:** No RCT prospectively targets <=20 mg/dL; absence of harm at <10 mg/dL over 2–3 years does not guarantee multi-decade safety.
-- **Preclinical-clinical anti-inflammatory discordance:** Direct macrophage TLR4 binding is unproven, hsCRP was unchanged in FOURIER, and plaque imaging studies conflict ([[sources/pcsk9-jaha-2022|JAHA 2022]]).
-- **Null-null HoFH nonresponse and population diversity:** Null-null HoFH patients require LDLR-independent drugs such as [[concepts/ANGPTL3-Inhibition|evinacumab]], lomitapide, or apheresis; ORION-11 enrolled predominantly White European participants, and elderly PROSPER carriers showed attenuated CHD benefit.
+- **Definitive CV mortality benefit:** Neither CV death in FOURIER (2.2 y) nor hierarchical mortality endpoints in ODYSSEY Outcomes (2.8 y) reached statistical significance; longer 5-year follow-up is required ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018]]).
+- **Ongoing CVOTs for inclisiran and oral enlicitide:** `ORION-4`, `VICTORION-2P`, primary prevention `NCT05739383` (inclisiran), and `CORALreef Outcomes` (enlicitide) remain ongoing; primary PDFs for VESALIUS-CV and CORALreef Lipids are not yet ingested in the vault ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]).
+- **No head-to-head class comparisons:** Evolocumab vs alirocumab, mAbs (~60% LDL-C) vs inclisiran (~50%), and oral enlicitide vs injectables lack direct head-to-head outcome trials.
+- **Mendelian randomization vs RCT diabetes signal:** Genetic PCSK9 loss-of-function slightly raises diabetes risk, yet FOURIER and ODYSSEY Outcomes showed no excess new-onset diabetes over 2-3 years.
+- **Optimal LDL-C floor and multi-decade safety:** No RCT prospectively targets <=20 mg/dL; 2-3 year safety below 10 mg/dL does not establish multi-decade safety.
+- **Preclinical-clinical anti-inflammatory discordance and elderly paradox:** Direct macrophage TLR4 binding is unproven, hsCRP was unchanged in FOURIER, plaque imaging studies conflict, and elderly PROSPER carriers showed attenuated CHD benefit ([[sources/pcsk9-jaha-2022|JAHA 2022]]).
+- **Null-null HoFH and gene-editing durability:** Null-null HoFH patients require LDLR-independent therapy such as [[concepts/ANGPTL3-Inhibition|evinacumab]]; VERVE-102 long-term off-target editing and malignancy surveillance require 15-year follow-up ([[sources/verve102-pcsk9-nejm-2026|VERVE-102]]).
 
 ## Related Topics & Sources
 
 ### Related Topics
-- [[concepts/Familial-Hypercholesterolemia|Familial Hypercholesterolemia]] (HeFH and genotype-stratified HoFH management)
-- [[concepts/Dyslipidemia-Management|Dyslipidemia Management]] (stepwise LDL-C lowering algorithm and treatment thresholds)
-- [[concepts/Lipoprotein-a|Lipoprotein(a)]] (secondary ~25% Lp(a) reduction with PCSK9 inhibition)
-- [[entities/Peripheral-Artery-Disease|Peripheral Artery Disease]] (FOURIER PAD subgroup MACE and limb event benefit)
+- [[concepts/Dyslipidemia-Management|Dyslipidemia Management]] (stepwise LDL-C lowering algorithm, CLEAR Outcomes, and SAMS)
+- [[concepts/Familial-Hypercholesterolemia|Familial Hypercholesterolemia]] (HeFH targets and genotype-stratified HoFH care)
+- [[concepts/Lipoprotein-a|Lipoprotein(a)]] (secondary ~15-30% Lp(a) reduction with PCSK9 mAbs)
+- [[entities/Peripheral-Artery-Disease|Peripheral Artery Disease]] (FOURIER major adverse limb event reduction)
 - [[concepts/Lipid-Gene-Therapy|Lipid Gene Therapy]] (RNA silencing, VERVE-102 base editing, and vaccine strategies)
 - [[concepts/ANGPTL3-Inhibition|ANGPTL3 Inhibition]] (LDLR-independent alternative for null-null HoFH)
 - [[concepts/CETP-Inhibitors|CETP Inhibitors]] (oral nonstatin LDL-C lowering pipeline)
-- [[concepts/ASCVD-Risk-Assessment|ASCVD Risk Assessment]] (risk stratification driving absolute benefit and cost-effectiveness)
+- [[concepts/ASCVD-Risk-Assessment|ASCVD Risk Assessment]] (risk stratification driving absolute benefit)
 - [[concepts/Atherosclerosis-Pathophysiology|Atherosclerosis Pathophysiology]] (plaque inflammatory signaling and Ox-LDL context)
 
 ### Sources
 - [[sources/pcsk9-inhibitors-nrc-2018]]
 - [[sources/pcsk9-jaha-2022]]
-- [[sources/verve102-pcsk9-nejm-2026]]
 - [[sources/inclisiran-orion-nejm-2020]]
+- [[sources/verve102-pcsk9-nejm-2026]]
+- [[sources/lipid-aha-2026]]
+- [[sources/lipid-esc-2025]]
+- [[sources/10-Cardiovascular-Disease-DiabetesCare-2027]]
+- [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026]]
+- [[sources/DCRM-Multispecialty-Diabetes-Metabolism-2026]]

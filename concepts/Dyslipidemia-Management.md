@@ -2,7 +2,7 @@
 dg-publish: true
 title: "Dyslipidemia Management"
 tags: [dyslipidemia, ldl-c, statin, ezetimibe, PCSK9-inhibitors, bempedoic-acid, inclisiran, secondary-prevention, statin-intolerance]
-last_updated: 2026-12-25
+last_updated: 2026-12-27
 aliases: ["Lipid Lowering", "Statin Therapy", "LDL Management"]
 summary: "Stepwise lipid-lowering pharmacotherapy covering statin intensity, ezetimibe, PCSK9 inhibitors, bempedoic acid (CLEAR Outcomes), inclisiran, SAMS, primary prevention thresholds, CCD/ACS, special populations, and STAREE."
 ---
@@ -54,21 +54,22 @@ Recommendations integrate [[sources/2026-ACC-AHA-Circ-2026|ACC/AHA 2026 Primary 
 
 ### Nonstatin Agents and CLEAR Outcomes
 
-**Clinical rationale:** Nonstatin selection separates agents with proven hard-outcome reductions (ezetimibe, PCSK9 mAbs, bempedoic acid) from those with pending or threshold-missed outcome evidence (inclisiran, investigational obicetrapib).
+**Clinical rationale:** Nonstatin selection separates agents with proven hard-outcome reductions (ezetimibe, PCSK9 mAbs, bempedoic acid) from agents with ongoing cardiovascular outcome trials (inclisiran, oral enlicitide, investigational obicetrapib).
 
 | Agent | LDL-C Reduction | Route | Key Evidence |
 | --- | --- | --- | --- |
 | Ezetimibe | 18% alone; +25% with statin | Oral daily | IMPROVE-IT (7% RRR; greater absolute gain with >=3 high-risk features) |
-| Evolocumab | 45-64% | SC every 2 weeks | FOURIER (~15% MACE reduction) |
+| Evolocumab | 45-64% | SC every 2 weeks or monthly | FOURIER (~15% MACE reduction); VESALIUS-CV (no prior MI/stroke) |
 | Alirocumab | 45-64% | SC every 2-4 weeks | ODYSSEY OUTCOMES (~15% MACE reduction) |
-| Inclisiran | 48-52% | SC, then every 6 months | [[sources/inclisiran-orion-nejm-2020\|ORION-10/11]]; ORION-4 missed prespecified P<0.005 |
+| Inclisiran | 48-52% (~45% yr 4) | SC, then every 6 months | [[sources/inclisiran-orion-nejm-2020\|ORION-10/11]]; CVOTs (ORION-4, VICTORION-2P) ongoing |
+| Enlicitide (oral PCSK9i) | 56% (59% HeFH) | Oral daily | Approved July 2026; CORALreef Outcomes ongoing ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]) |
 | Bempedoic acid | 21-24% alone; +17-18% with statin | Oral daily | [[sources/Bempedoic-Acid-Cardiovascular-NEJM-2023\|CLEAR Outcomes]] (HR 0.87, P=0.004) |
 | Bile acid sequestrants | 10-27% | Oral | Limited outcome data; GI side effects |
 | Obicetrapib (investigational) | ~30% add-on | Oral daily | BROADWAY; outcomes trial ongoing ([[concepts/CETP-Inhibitors]]) |
 
 - **[[sources/Bempedoic-Acid-Cardiovascular-NEJM-2023|CLEAR Outcomes]]:** Among 13,970 statin-intolerant patients (69.9% secondary prevention, 48.2% female; median 40.6 mo; baseline LDL-C 139.0 mg/dL), bempedoic acid 180 mg daily lowered LDL-C 29.2 mg/dL vs placebo at 6 months (21.1 pp; time-averaged 22.0 mg/dL) and hsCRP 21.6 pp, reducing 4-component MACE (11.7% vs 13.3%; NNT 64; HR 0.87, 95% CI 0.79-0.96, P=0.004), 3-component MACE (HR 0.85), MI (HR 0.77), and coronary revascularization (HR 0.81). Stroke (HR 0.85, P=0.16), CV death (HR 1.04), and all-cause death (HR 1.03) were neutral.
 - **CLEAR Outcomes safety:** Myalgia (5.6% vs 6.8%), CK >5x ULN (0.1% each), and new-onset diabetes (11.1% vs 11.5%) did not increase. Excess events included hyperuricemia (10.9% vs 5.6%), gout (3.1% vs 2.1%; NNH ~98), cholelithiasis (2.2% vs 1.2%; NNH ~99), renal impairment (11.5% vs 8.6%; creatinine +0.05 vs +0.01 mg/dL), and elevated liver enzymes (4.5% vs 3.0%; confirmed ALT >3x ULN 1.2% vs 0.8%).
-- **PCSK9-directed summary:** Monoclonal antibodies reduce MACE ~15% down to very low LDL-C with no safety signal ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018 Review]]). In [[sources/inclisiran-orion-nejm-2020|ORION-4]] (n=15,000), inclisiran showed HR 0.84 (P=0.01), missing its prespecified P<0.005 threshold, consistent with ~50% vs ~60% LDL-C lowering; full trial details live on [[concepts/PCSK9-Inhibitors]] and [[concepts/PCSK9-Inhibitors|Inclisiran]].
+- **PCSK9-directed summary:** Monoclonal antibodies reduce MACE ~15% down to very low LDL-C with no safety signal ([[sources/pcsk9-inhibitors-nrc-2018|NRC 2018 Review]]). Dedicated CVOTs for inclisiran (`ORION-4`, `VICTORION-2P`, primary prevention `NCT05739383`) and oral enlicitide (`CORALreef Outcomes`, approved July 2026) remain ongoing ([[sources/lipid-aha-2026|ACC/AHA 2026]]; [[sources/lipid-esc-2025|ESC 2025]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]); full drug-by-drug details live on [[concepts/PCSK9-Inhibitors|PCSK9 Inhibitors]].
 
 ### Primary Prevention, Secondary Prevention, and Monitoring
 
@@ -106,7 +107,7 @@ Discontinuation for "participant unwilling" (15.6% vs 16.2%) exceeded discontinu
 ## Knowledge Gaps
 
 - **Outdated CCS/AHA 2023 nonstatin ranking:** [[sources/CCS-AHA-2023|CCS/AHA 2023]] lists bempedoic acid and inclisiran at COR 2b citing no outcome data, predating [[sources/Bempedoic-Acid-Cardiovascular-NEJM-2023|CLEAR Outcomes]] (HR 0.87); [[sources/lipid-esc-2025|ESC 2025]] already upgraded bempedoic acid to COR I B for statin intolerance.
-- **Inclisiran outcome gap:** Why [[sources/inclisiran-orion-nejm-2020|ORION-4]] missed its prespecified P<0.005 threshold (HR 0.84, P=0.01) despite ~50% LDL-C lowering remains unresolved; twice-yearly clinician administration mainly favors adherence-limited patients.
+- **Inclisiran and oral enlicitide outcome gap:** Dedicated CVOTs for inclisiran (`ORION-4`, `VICTORION-2P`) and oral enlicitide (`CORALreef Outcomes`) remain ongoing; injectable PCSK9 mAbs remain preferred pending hard-outcome data, while twice-yearly clinician-administered inclisiran primarily addresses adherence barriers ([[sources/lipid-aha-2026|ACC/AHA 2026]]; [[sources/lipid-esc-2025|ESC 2025]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]).
 - **SAMS head-to-head and ACS timing trials:** No trial compares "reduce statin and add nonstatin" vs "switch statin" in SAMS, nor bempedoic acid vs PCSK9 mAb in complete statin intolerance. Neither ESC 2025 (COR IIa B) nor ACC/AHA 2025 (Class IIb/B-R) cites a direct timing trial of upfront vs delayed ezetimibe post-ACS (IMPROVE-IT initiated at median 5 days).
 - **ACC/AHA 2026 secondary-prevention wording:** For non-very-high-risk ASCVD, wording sets LDL-C <70 mg/dL yet adds intensifying to <55 mg/dL (COR 2a), leaving ambiguity between a universal target and a permissive floor ([[sources/lipid-aha-2026|ACC/AHA 2026]]).
 - **STAREE age boundary and deprescribing:** Guidelines address "age >75" while [[sources/lipid-staree-nejm-2026|STAREE]] enrolled >=70 and showed nonfatal benefit without disability-free survival or mortality gain alongside a four-fold hepatobiliary event signal; long-term deprescribing in multimorbid older adults remains unstudied ([[sources/2026-ACC-AHA-Circ-2026|ACC/AHA 2026]]).
@@ -133,4 +134,5 @@ Discontinuation for "participant unwilling" (15.6% vs 16.2%) exceeded discontinu
 - [[sources/lipid-staree-nejm-2026|STAREE Trial (NEJM 2026)]]
 - [[sources/Bempedoic-Acid-Cardiovascular-NEJM-2023|CLEAR Outcomes Trial (NEJM 2023)]]
 - [[sources/pcsk9-inhibitors-nrc-2018|PCSK9 Inhibitors Review (Nat Rev Cardiol 2018)]]
-- [[sources/inclisiran-orion-nejm-2020|ORION-10/11 / ORION-4 (NEJM 2020)]]
+- [[sources/inclisiran-orion-nejm-2020|ORION-10/11 (NEJM 2020)]]
+- [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027 Standards of Care: Section 10]]
