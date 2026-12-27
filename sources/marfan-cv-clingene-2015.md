@@ -118,7 +118,7 @@ angiotensin receptor blockers (ARBs), calcium channel blockers, cardiomyopathy, 
 - Aortic stiffness and dissection risk
 
 ## Key Entities Mentioned
-- [[entities/FBN1]] — structural protein; RGD sequence; force-transmitting role; circulating fragment biomarkers; SSS/WMS/AD fibrillinopathies
+- [[entities/Marfan-Syndrome|FBN1]] — structural protein; RGD sequence; force-transmitting role; circulating fragment biomarkers; SSS/WMS/AD fibrillinopathies
 - [[entities/Loeys-Dietz-Syndrome]] — LDS; valvular disease 20-30%; LDS cardiac dysfunction case report
 - [[entities/Loeys-Dietz-Syndrome]] — new entity; SMAD3 mutations; AOS features
 

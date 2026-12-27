@@ -2,98 +2,76 @@
 dg-publish: true
 title: "Heritable Thoracic Aortic Disease"
 tags: [heritable-thoracic-aortic-disease, aortic-disease, genetics, marfan-syndrome, loeys-dietz-syndrome, vascular-ehlers-danlos, turner-syndrome, cascade-screening]
-last_updated: 2026-10-25
+last_updated: 2026-12-27
+aliases: ["HTAD", "Familial TAAD", "Syndromic Aortopathy"]
+summary: "Inherited syndromic and non-syndromic thoracic aortic aneurysms and dissections; integrates gene-specific surgical thresholds (EACTS/STS 2024, ACC/AHA 2022, ESC 2024), cascade screening, pregnancy, and activity guidance."
 ---
 
 # Heritable Thoracic Aortic Disease
 
-## Definition
+## Introduction
 
-Heritable thoracic aortic disease (HTAD) is aortic aneurysm or dissection attributable to an inherited genetic predisposition — either **syndromic** (Marfan, Loeys-Dietz, vascular Ehlers-Danlos, Turner) or **non-syndromic** (familial, often with an identified variant in *ACTA2*, *MYH11*, *MYLK*, *PRKG1*, *TGFBR1/2*, *SMAD3* or *LOX*). Its clinical importance is that the thresholds, growth rates and family obligations differ from sporadic disease, and that **the specific gene changes the threshold**. ([[sources/AD-AHA-2022]], rating: very high)
+Heritable thoracic aortic disease (HTAD) comprises inherited aortic aneurysms and dissections, divided into **syndromic** disorders ([[entities/Marfan-Syndrome|Marfan]], [[entities/Loeys-Dietz-Syndrome|Loeys-Dietz]], vascular Ehlers-Danlos, Turner) and **non-syndromic** familial disease (*ACTA2*, *MYH11*, *MYLK*, *PRKG1*, *LOX*) ([[sources/AD-AHA-2022|ACC/AHA 2022]], rating: very high). Affected patients grow faster and dissect younger at smaller diameters than sporadic cases. Genetic confirmation governs surgical thresholds, imaging scope, and mandatory cascade family screening.
 
-## Key Concepts
+## Summary of Guidelines and Expert Consensus
 
-### Why it is a separate category
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Genetic Testing & Cascade Screening | • Obtain a 3-generation family history in all thoracic aneurysm or dissection patients<br>• Offer genetic testing for TAD <60 yr, family history, multi-segment aneurysms, or syndromic features<br>• Screen first-degree relatives by imaging when no variant is found | • ESC 2024 recommends cascade testing irrespective of age (I/C), departing from deferred adult-only testing<br>• EACTS/STS 2024 recommends targeted Sanger sequencing for family members (I/C) | ACC/AHA 2022 I/B<br>EACTS/STS 2024 I/C<br>ESC 2024 I/C |
+| Gene-Specific Surgical Thresholds | • Lower prophylactic root/ascending thresholds below sporadic 55 mm based on the causative gene<br>• Record exact aortic diameter in Type A dissection operative notes to guide relatives | • EACTS/STS 2024 explicitly specifies distinct thresholds for *TGFBR1/2*, *SMAD3*, *SMAD2/TGFB2*, *TGFB3*, *ACTA2*, *PRKG1*, and *MYLK/MYH11*<br>• Use ASI, AHI, or Z-score indexing alongside raw diameter | EACTS/STS 2024 I/B to IIb/C<br>ACC/AHA 2022 I/C (indexing) |
+| Medical Therapy | • Prescribe maximally tolerated beta-blocker or ARB in Marfan syndrome<br>• Consider celiprolol in vascular Ehlers-Danlos syndrome | • Beta-blocker plus ARB dual therapy is reasonable (IIa) in Marfan and LDS (ESC IIa/A)<br>• Extrapolation of ARB evidence beyond Marfan rests on biological analogy | ACC/AHA 2022 I/A (Marfan)<br>ESC/ESVS 2024 I/IIa (celiprolol) |
+| Pregnancy & Delivery | • Preconception whole-aorta imaging, counseling, and continuation of beta-blockers<br>• Strictly discontinue ARBs in pregnancy (Class III) | • Preconception surgery: Marfan >=45 mm (I/C), 40 to 45 mm with risk factors (IIb); *TGFBR1/2* or *SMAD3* >=40 mm (IIb)<br>• Vaginal delivery <40 mm (I/C); C-section >=45 mm (IIa/C) or prior dissection (I/C) | EACTS/STS 2024 I/C<br>ESC 2024 III (ARBs) |
+| Exercise & Psychosocial Care | • Avoid intense isometric exertion, Valsalva lifting, burst exertion, and collision sports<br>• Recommend moderate aerobic exercise tailored to diameter | Screen for anxiety, depression, and PTSD in significant aortic disease (IIa) and refer for cardiac rehab post-repair | ACC/AHA 2022 I<br>ESC 2024 I/IIa |
 
-- **Heritable disease dissects younger, at smaller diameters, and grows faster** — Marfan roots grow at 0.26 cm/year versus as little as 0.01 cm/year in sporadic tricuspid aortas. ([[sources/AD-AHA-2022]])
-- **The growth trigger for intervention is lower:** ≥0.3 cm in one year in HTAD, versus ≥0.5 cm in one year or ≥0.3 cm/year over two consecutive years in sporadic disease.
-- **The repair threshold is lower and is indexed to the gene**, not just to the diameter.
-- **Family members are at risk even when the proband is not.** This is the category in which cascade screening finds asymptomatic aneurysms that would otherwise present as dissection.
+## Detailed Discussion
 
-### Genetic testing and family screening
+### Gene-Specific Surgical Thresholds
 
-- **Take a three-generation family history** in anyone with an aortic root or ascending aneurysm, or a dissection — covering thoracic aortic disease, unexplained sudden death, and peripheral or intracranial aneurysms (I/B).
-- **Offer genetic testing** where there is a family history or features suggesting HTAD (I/B). A pathogenic or likely pathogenic variant is not required for management, but it changes counselling and cascade testing.
-- **Cascade testing of at-risk biological relatives is recommended** where a variant is found (I/B), and **irrespective of age** in the ESC formulation (I/C) — a deliberate departure from the usual practice of starting testing in adulthood ([[sources/AD-PAD-ESC-2024]], rating: very high).
-- **Where no variant is identified, screen relatives by imaging anyway** (I/B for first-degree relatives of any aortic root/ascending aneurysm or dissection; I/C where HTAD is suspected but no variant found).
-- **Record the aortic diameter in the operative note** at type A dissection repair (I) — this is what allows the affected relatives' management to be informed, and it is routinely omitted.
+| Syndrome / Gene | Root / Ascending Threshold | High-Risk Lower Threshold | Distal Aorta & Special Notes |
+|---|---|---|---|
+| [[entities/Marfan-Syndrome\|Marfan]] (*FBN1*) | >=50 mm (I/B) | >=45 mm (IIa/B; area/height >=10 cm²/m IIa) | • Arch, descending, or AAA >=50 mm (IIa/C)<br>• Growth trigger >=0.3 cm/yr (avg 0.26 cm/yr) |
+| [[entities/Loeys-Dietz-Syndrome\|Loeys-Dietz]] (*TGFBR1* / *TGFBR2*) | >=45 mm (I/C) | >=40 mm (*TGFBR2* IIa/C; *TGFBR1* IIb/C) | • Arch/desc/AAA >=45 mm (IIb/C)<br>• Whole-arterial-tree head-to-pelvis imaging |
+| [[entities/Loeys-Dietz-Syndrome\|Loeys-Dietz]] (*SMAD3*) | >=45 mm (IIa/C) | Individualized with family history | • Early-onset osteoarthritis (AOS)<br>• Arch/desc/AAA >=45 mm (IIb/C) |
+| [[entities/Loeys-Dietz-Syndrome\|Loeys-Dietz]] (*SMAD2* / *TGFB2*) | >=45 mm (IIb/C) | >=45 mm preconception (IIa) | Multidisciplinary team review (I/C) |
+| [[entities/Loeys-Dietz-Syndrome\|Loeys-Dietz]] (*TGFB3*) | >=50 mm (IIb/C) | >=45 mm preconception (IIa) | Individualized by variant and family history |
+| *ACTA2* (Non-syndromic) | >=45 mm (IIa/C) | >=42 mm (IIb/C) | Livedo reticularis, iris flocculi, premature CAD/moyamoya |
+| *PRKG1* (Non-syndromic) | >=42 mm (IIb/C) | >=40 mm (IIb/C) | Early dissections at small diameters |
+| *MYLK* / *MYH11* (Non-syndromic) | >=45 mm (IIb/C) | Guided by relative event diameters | PDA association with *MYH11* |
+| Turner Syndrome (45,X) | ASI >=2.5 cm/m² + risk factors (IIa) | Individualized preconception (>=2.5 cm/m² I) | Screen for [[entities/Bicuspid-Aortic-Valve\|BAV]] and [[concepts/Coarctation-of-the-Aorta\|CoA]] at diagnosis |
+| Vascular Ehlers-Danlos (*COL3A1*) | Individualized (tissue fragility) | Celiprolol first; defer elective surgery | Non-invasive imaging only; avoid catheter angiography |
 
-### Thresholds by syndrome
+*(Sources: [[sources/Acute-Aortic-Syndrome-EurJ-2024|EACTS/STS 2024]], rating: very high; [[sources/AD-AHA-2022|ACC/AHA 2022]], rating: very high; [[sources/AD-PAD-ESC-2024|ESC 2024]], rating: very high.)*
 
-| Syndrome | Repair threshold | Class |
-|---|---|---|
-| **Marfan** | Root ≥50 mm | I/B |
-| Marfan with additional risk features | ≥45 mm | IIa |
-| Marfan, area/height ratio | ≥10 cm²/m | IIa |
-| **Loeys-Dietz, *TGFBR1/2* or *SMAD3*** | Root ≥45 mm; arch/descending/abdominal ≥45 mm (IIb) | IIa |
-| Loeys-Dietz, *TGFB2/3* | ≥45 mm before pregnancy | IIa |
-| **Non-syndromic HTAD, no identified gene** | Gene/diameter guided by affected relatives' event diameters; ~45 mm where that information is unavailable and there are high-risk features | I–IIa |
-| ***ACTA2*** | ~45 mm (lower, ~42 mm, with risk features) | IIa/IIb |
-| ***PRKG1*** | ~42 mm (~40 mm with risk features) | IIb |
-| **Turner syndrome** | ASI ≥2.5 cm/m² plus risk factors | IIa |
-| **Vascular Ehlers-Danlos** | Individualised — tissue fragility dominates; celiprolol first, surgery deferred | IIa |
+- **Key Difference from Sporadic Disease:** Open repair is strongly preferred over elective endovascular stent-grafting across Marfan, LDS, and vEDS because weakened adjacent aortic walls tolerate radial force poorly ([[sources/AD-PAD-ESC-2024|ESC 2024]]).
+- **Growth Velocity Trigger:** **≥0.3 cm in 1 year** triggers surgical review in HTAD (versus ≥0.5 cm/year or ≥0.3 cm/year × 2 years in sporadic disease).
 
-- **The gene-specific numbers above 4.2 cm are not interchangeable.** A *PRKG1* dissection at 40 mm and an *ACTA2* dissection at 44 mm mean the family's threshold is that number minus a margin, not the population's 50 mm.
-- **Measure and report an index** in HTAD — ASI, AHI or z-score (I/C). Absolute diameter alone is not adequate.
+### Surveillance by Syndrome
+- **Marfan:** TTE at diagnosis, 6 months, then annually; baseline whole-thoracic CT/MRI; post-root replacement imaging annually for 2 years then every 2 years; abdominal aorta every 3–5 years ([[sources/AD-AHA-2022|ACC/AHA 2022]]).
+- **Loeys-Dietz:** Baseline head-to-pelvis MRI/CT (I); TTE every 6–12 months; head-to-pelvis imaging every 1–3 years; cerebral surveillance every 2–3 years.
+- **Turner:** TTE plus cardiac MRI at diagnosis (I); at least annual imaging if ASI >2.3 cm/m².
+- **Vascular Ehlers-Danlos:** Baseline non-invasive aortic and peripheral arterial imaging; avoid invasive angiography.
 
-### Medical therapy
+### Acute Dissection in Pregnancy
+First or second trimester acute Type A dissection requires urgent aortic repair with fetal monitoring (I/C); third trimester requires urgent cesarean delivery immediately followed by aortic surgery (I/C). Uncomplicated acute Type B dissection in pregnancy is managed with OMT (I/C) ([[sources/Acute-Aortic-Syndrome-EurJ-2024|EACTS/STS 2024]]).
 
-- **Marfan: beta-blocker or ARB at maximal tolerated dose, Class I, Level A** — the only Class I/A medical recommendation in the entire aortopathy section. ([[sources/AD-AHA-2022]])
-- **Both together is reasonable (IIa)** in Marfan and should be considered in Loeys-Dietz (IIa/A per ESC).
-- **Vascular Ehlers-Danlos: celiprolol should be considered (IIa/B)** ([[sources/AD-PAD-ESC-2024]]) — the one syndrome with a specific drug recommendation.
-- **Angiotensin receptor blockade does not replace beta-blockade**, and the trial evidence for ARB comes from Marfan specifically; extrapolation to other HTAD is by analogy.
-- **Fluoroquinolones should be avoided** where an alternative exists — associated with increased dissection and aneurysm risk.
+## Other Subtopics & Evidences
 
-### Surveillance
+### Genetic Classification and Variants of Uncertain Significance
+Of 67 genes reported with thoracic aortic disease, 11 carry established high-validity disease-causing classification ([[sources/Acute-Aortic-Syndrome-EurJ-2024|EACTS/STS 2024]]). Variants of uncertain significance (VUS) must **not** be used for predictive cascade testing or surgical threshold lowering; manage VUS-negative families by phenotype and serial imaging ([[sources/AD-AHA-2022|ACC/AHA 2022]]). Avoid fluoroquinolones in HTAD when safe alternatives exist.
 
-- **Marfan:** TTE at diagnosis, again at 6 months to establish growth rate, then annually; CT or MRI of the whole thoracic aorta at baseline; after root replacement, imaging annually for 2 years then every 2 years; abdominal aorta every 3–5 years. Complete vascular imaging at first evaluation then every 3–5 years if stable.
-- **Loeys-Dietz:** baseline head-to-pelvis MRI or CT (I); TTE every 6–12 months; head-to-pelvis imaging every 1–3 years; cerebral artery surveillance every 2–3 years. Loeys-Dietz is a **whole-arterial-tree disease**, not an aortic one.
-- **Turner:** TTE and cardiac MRI at diagnosis, with explicit assessment for bicuspid valve, root/ascending dilatation, coarctation and other congenital defects (I). ASI >2.3 cm/m² prompts at least annual imaging.
-- **Vascular Ehlers-Danlos:** imaging of the aorta and peripheral arteries at baseline, and **non-invasive imaging only** — catheter angiography is avoided because of tissue fragility.
+## Knowledge Gaps
 
-### Pregnancy
+- **Thin retrospective thresholds:** *ACTA2*, *PRKG1*, *MYLK*, and *MYH11* thresholds derive from small family registries (Level C consensus) rather than prospective cohorts.
+- **Pediatric cascade testing ethics:** ESC 2024 age-agnostic cascade testing conflicts with pediatric autonomy/insurance concerns in other regions.
+- **Beyond Marfan pharmacotherapy:** No randomized trials test ARBs, celiprolol replication, SGLT2i, or finerenone specifically across non-Marfan HTAD genes.
 
-- **Preconception imaging and counselling** for all aortopathies (I), with a maternal–fetal medicine specialist and cardiologist managing the pregnancy.
-- **Surgery before pregnancy:** Marfan root >45 mm (I), 40–45 mm may be considered (IIb); non-syndromic HTAD ≥45 mm (I); Loeys-Dietz *TGFB2/3* ≥45 mm (IIa) and *TGFBR1/2* or *SMAD3* ≥40 mm (IIb); Turner ASI ≥2.5 cm/m² (I).
-- **Beta-blocker throughout pregnancy and postpartum** (I). **ARBs are contraindicated in pregnancy (III)** — the one place where the Marfan medical recommendation must be withdrawn.
-- **Delivery:** vaginal if the diameter is <40 mm (I); caesarean reasonable at ≥45 mm (IIa); caesarean after chronic dissection (I).
-- **Acute type A dissection in the third trimester:** caesarean immediately followed by aortic surgery (I). In the first or second trimester: aortic surgery with fetal monitoring (I).
+## Related Topics & Sources
 
-### Activity and counselling
+### Related Topics
+- Hub & sister aortic pages: [[concepts/Aortic-Disease]] · [[entities/Marfan-Syndrome]] · [[entities/Loeys-Dietz-Syndrome]] · [[concepts/Thoracic-Aortic-Aneurysm]] · [[concepts/Acute-Aortic-Syndrome]] · [[entities/Bicuspid-Aortic-Valve]] · [[concepts/Coarctation-of-the-Aorta]]
+- Genetics & pregnancy: [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Adverse-Pregnancy-Outcomes]] · [[concepts/mWHO-Classification]]
 
-- **Avoid intense isometric exercise, burst exertion, Valsalva and collision sports** (I). This is a Class I lifestyle recommendation, which is unusual and reflects the mechanism.
-- **Regular moderate aerobic exercise is recommended for most Marfan patients** (I), with intensity informed by aortic diameter — the guideline is not asking for inactivity.
-- **Screen for anxiety, depression and PTSD** in significant aortic disease (IIa), and provide postoperative cardiac rehabilitation (I).
-
-## Contradictions / Open Questions
-
-- **The evidence for gene-specific thresholds is retrospective and thin.** The *ACTA2* and *PRKG1* numbers come from family series, not trials, and the guidelines grade them IIa/IIb while still expecting them to be used.
-- **Cascade testing irrespective of age** (ESC) conflicts with the common practice of deferring predictive testing in children, and neither guideline discusses the ethical and insurance consequences.
-- **Marfan's Class I/A status for beta-blockers or ARB rests on a small number of trials**, one of which (the ARB trials) was partly negative on the primary endpoint; the recommendation survived on pooled and secondary analyses.
-- **Vascular Ehlers-Danlos management is almost entirely expert opinion**, and the celiprolol trial was small, single-centre and not replicated.
-- **Loeys-Dietz is a moving target** — the phenotype is being split by gene as sequencing becomes routine, and the thresholds have not kept pace.
-- **No HTAD-specific data exist for the newer aortic drugs** (finerenone, SGLT2 inhibitors, statins) that are being studied in sporadic aneurysm.
-
-## Connections
-
-- Related to [[entities/Marfan-Syndrome]] — the most detailed syndrome page in the wiki
-- Related to [[entities/Bicuspid-Aortic-Valve]] — heritable, but managed on its own phenotype-based thresholds
-- Related to [[concepts/Thoracic-Aortic-Aneurysm]] — the sporadic counterpart, with the thresholds this page overrides
-- Related to [[concepts/Acute-Aortic-Syndrome]] — the event this page exists to prevent, and often the presentation that first identifies a family
-- Related to [[concepts/Adverse-Pregnancy-Outcomes]] — shared preconception counselling
-- Related to [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Cardiogenetic Centers]] — where genetic testing and counselling are delivered
-
-## Sources
-
+### Sources
 - [[sources/AD-AHA-2022]]
 - [[sources/AD-PAD-ESC-2024]]
+- [[sources/Acute-Aortic-Syndrome-EurJ-2024]]

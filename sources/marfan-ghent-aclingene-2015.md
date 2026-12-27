@@ -120,7 +120,7 @@ Marfan syndrome, Ghent nosology, diagnosis, FBN1, mutation, aorta, atenolol, los
 - [[entities/Marfan-Syndrome]] — comparative analysis of Ghent-1 vs Ghent-2; quality framework
 
 ## Key Entities Mentioned
-- [[entities/FBN1]] — >1,500 mutations; VUS burden; role in diagnostic certainty
+- [[entities/Marfan-Syndrome|FBN1]] — >1,500 mutations; VUS burden; role in diagnostic certainty
 - [[entities/Loeys-Dietz-Syndrome]] — key alternative diagnosis requiring TGFBR1/2 testing
 
 ## Wiki Pages Updated

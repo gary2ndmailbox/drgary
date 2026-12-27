@@ -138,11 +138,11 @@ Marfan syndrome, FBN1, fibrillin-1, aortic aneurysm, TGF-beta, connective tissue
 
 ## Key Concepts Mentioned
 - [[entities/Marfan-Syndrome]] — primary subject of this source
-- [[entities/FBN1]] — causative gene; molecular genetics
+- [[entities/Marfan-Syndrome|FBN1]] — causative gene; molecular genetics
 - [[entities/Loeys-Dietz-Syndrome]] — important differential diagnosis, shared TGF-β pathway
 
 ## Key Entities Mentioned
-- [[entities/FBN1]] — primary mutant gene in MFS
+- [[entities/Marfan-Syndrome|FBN1]] — primary mutant gene in MFS
 - [[entities/Loeys-Dietz-Syndrome]] — new syndrome described concurrently (TGFBR1/TGFBR2)
 - [[entities/Bicuspid-Aortic-Valve]] — differential diagnosis (BAV with aortic aneurysm)
 

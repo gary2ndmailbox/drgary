@@ -1,102 +1,66 @@
 ---
 dg-publish: true
 title: "Acute Limb Ischemia (ALI)"
-tags: [peripheral-artery-disease, vascular-emergency, revascularization]
-last_updated: 2026-04-24
+tags: [acute-limb-ischemia, peripheral-artery-disease, vascular-emergency, revascularization, compartment-syndrome]
+last_updated: 2026-12-27
+aliases: ["ALI", "Acute Arterial Occlusion", "Rutherford ALI"]
+summary: "Acute (<=2 weeks) limb-threatening hypoperfusion; covers 6 Ps, Rutherford I to III triage, UFH vs ESC IIb/C, CDT vs surgical thromboembolectomy, compartment syndrome, and VOYAGER PAD secondary prevention."
 ---
 
 # Acute Limb Ischemia (ALI)
 
-## Definition
-ALI is defined as **acute (≤2 weeks) hypoperfusion of the limb** that threatens its viability. It is one of the most treatable yet potentially devastating presentations of [[entities/Peripheral-Artery-Disease]]. Timely recognition and revascularisation are critical — skeletal muscle tolerates ischaemia for approximately **4–6 hours** before irreversible damage occurs. Incidence in symptomatic PAD cohorts: ~1.7% (0.8/100 patient-years over 30 months). [[sources/PVD-AHA-2024]]
+## Introduction
 
-## Key Concepts
+Acute limb ischemia (ALI) is sudden (≤2 weeks) hypoperfusion of a limb threatening its viability, occurring in ~1.7% (0.8/100 patient-years) of symptomatic [[entities/Peripheral-Artery-Disease|PAD]] cohorts ([[sources/PVD-AHA-2024|ACC/AHA 2024]], rating: very high). Because skeletal muscle tolerates ischemia for only 4–6 hours, ALI is a time-critical vascular emergency. Triage relies on motor and sensory deficits plus bedside handheld Doppler rather than pulse palpation alone.
 
-### Clinical Presentation — "6 Ps"
-Pain, Pallor, Pulselessness, Poikilothermia (coolness), Paresthesias, Paralysis. Severity of motor and sensory loss determines limb category. [[sources/PVD-AHA-2024]]
+## Summary of Guidelines and Expert Consensus
 
-### Rutherford Classification of ALI
-| Class | Description | Doppler |
-|---|---|---|
-| **I — Viable** | Not immediately threatened; no sensory or motor loss | Arterial + venous audible |
-| **IIa — Salvageable/Marginally threatened** | Mild-moderate sensory loss (toes only); no motor loss | Arterial often inaudible; venous audible |
-| **IIb — Salvageable/Immediately threatened** | Sensory loss beyond toes; mild-moderate motor weakness | Arterial inaudible; venous audible |
-| **III — Irreversible** | Complete sensory + motor loss (anesthetic/paralysis) | Both arterial and venous inaudible |
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Emergency Assessment & Imaging | • Urgent assessment by experienced vascular clinician with bedside continuous-wave Doppler (arterial and venous signals)<br>• Do not delay treatment for noninvasive imaging in threatened limbs; provide immediate analgesia | • Imaging is acceptable only when it does not delay reperfusion (e.g., complex prior revascularization, AHA IIb)<br>• ESC 2024 emphasizes immediate analgesia (I/C) | ACC/AHA 2024 I<br>ESC 2024 I/C |
+| Initial Anticoagulation | Consider unfractionated heparin (UFH) upon diagnosis unless contraindicated to prevent thrombus propagation | • ACC/AHA 2024 strongly endorses immediate UFH<br>• ESC 2024 downgrades routine upfront heparin on diagnosis to IIb/C | ACC/AHA 2024 I<br>ESC 2024 IIb/C |
+| Revascularization vs Amputation | • Urgent revascularization for salvageable limbs (Rutherford IIa/IIb) via surgical thromboembolectomy or catheter-directed thrombolysis/thrombectomy<br>• Never revascularize irreversible nonviable limbs (Rutherford III, COR 3: Harm); perform primary amputation | Both guidelines deem surgical and endovascular strategies complementary based on anatomy, duration (<14 d for CDT), and expertise | ACC/AHA 2024 I/A, III<br>ESC 2024 I/C |
+| Compartment Syndrome & Follow-Up | • Monitor all revascularized patients for compartment syndrome; perform fasciotomy promptly<br>• Investigate underlying etiology (AF, LV thrombus, aortic aneurysm, hypercoagulable state) | Post-revascularization, consider DAPT or rivaroxaban 2.5 mg BID plus aspirin if no other OAC indication (ESC IIa/C) | ACC/AHA 2024 I, IIa<br>ESC 2024 I/C, IIa/C |
 
-[[sources/PVD-AHA-2024]]
+## Detailed Discussion
 
-### Causes of ALI
-- Embolism (cardiac source — AF, LV thrombus; proximal aortic/aneurysm source)
-- Thrombosis of native artery (acute-on-chronic atherosclerosis)
-- Thrombosis of previous revascularisation site (graft or stent)
-- Peripheral aneurysm with distal embolisation
-- Trauma
-- Prothrombotic/inflammatory states (cancer chemotherapy, COVID-19/SARS-CoV-2, tyrosine kinase inhibitors) [[sources/PVD-AHA-2024]]
+### Clinical Presentation ("6 Ps") and Rutherford Classification
+The **6 Ps** are Pain, Pallor, Pulselessness, Poikilothermia (coolness), Paresthesias, and Paralysis. Loss of both arterial and venous Doppler signals signifies probable irreversibility ([[sources/PVD-AHA-2024|ACC/AHA 2024]]).
 
-### Initial Evaluation (COR 1 C-LD)
-- **Emergency evaluation by experienced clinician** (COR 1 C-EO) — if local expertise unavailable, urgent transfer required
-- Focused history (symptom duration, prior revascularisation, AF, known aneurysm)
-- **Handheld continuous-wave Doppler at bedside** — assess arterial and venous signals; pulse palpation is inaccurate in ALI
-  - Loss of arterial Doppler signal = threatened limb
-  - Loss of both arterial AND venous signals = likely irreversible (Class III)
-- Additional noninvasive imaging (duplex US, CTA, MRA) generally **not required** before treatment; can be considered in patients with complex prior revascularisation history (COR 2b) [[sources/PVD-AHA-2024]]
+| Rutherford Class | Clinical Findings | Doppler Signals | Urgency & Action |
+|---|---|---|---|
+| I (Viable) | No sensory or motor loss; not immediately threatened | Arterial + venous audible | Urgent workup and planned revascularization |
+| IIa (Marginally Threatened) | Mild-to-moderate sensory loss (toes only); no motor loss | Arterial often inaudible; venous audible | Prompt revascularization (imaging if rapid) |
+| IIb (Immediately Threatened) | Sensory loss beyond toes; mild-to-moderate motor weakness | Arterial inaudible; venous audible | Immediate emergency revascularization |
+| III (Irreversible) | Complete anesthesia and paralysis | Both arterial and venous inaudible | Revascularization **COR 3: Harm**; primary amputation |
 
-### Management
+### Etiology and Revascularization Modalities
+- **Major Causes:** Cardiac embolism ([[entities/Atrial-Fibrillation|AF]], LV thrombus), proximal aortic/aneurysm embolization, acute-on-chronic native arterial thrombosis, graft/stent thrombosis, peripheral aneurysm thrombosis, trauma, and prothrombotic/inflammatory states (cancer chemotherapy, COVID-19, TKIs). Key risk factors include prior lower-extremity revascularization, AF, and low ABI.
+- **Surgical Thromboembolectomy (Fogarty):** Historically primary; optimal for embolic ALI and severe IIb deficits needing rapid reperfusion.
+- **Catheter-Directed Thrombolysis (CDT) & Thrombectomy:** Four RCTs show limb salvage comparable to surgery with higher bleeding risk; benefit is minimal beyond 14 days. Ultrasound-accelerated CDT achieves faster lysis with lower lytic dose in a single RCT. Pharmacomechanical/vacuum-assisted thrombectomy achieves >80% limb salvage in observational series. Adjunctive culprit-lesion revascularization post-CDT improves durability (COR 2a).
+- **Post-Revascularization Secondary Prevention:** In [[sources/Rivaroxaban-PAD-NEJM-2020|VOYAGER PAD]] (n = 6,564, median 28 mo, supplementary), rivaroxaban 2.5 mg BID plus aspirin cut subsequent ALI by 33% (5.2% vs 7.8%; HR 0.67, 95% CI 0.55–0.82, P < 0.001), supporting ESC 2024 IIa/C post-reperfusion antithrombotic escalation when bleeding risk is acceptable.
 
-**Immediate anticoagulation:**
-- Unfractionated heparin administered immediately upon diagnosis (in absence of contraindications) to prevent proximal and distal clot propagation [[sources/PVD-AHA-2024]]
+### Compartment Syndrome and Etiologic Workup
+Reperfusion releases oxygen free radicals causing capillary leak and elevated fascial compartment pressure (most commonly lower leg). Prophylactic fasciotomy is reasonable for Class IIa/IIb (COR 2a B-NR); early concurrent amputation may prevent catastrophic reperfusion collapse in prolonged ischemia (COR 2a C-EO). After limb stabilization, obtain ECG/cardiac monitoring (new AF), echocardiography (LV thrombus/valve), aortic/arterial imaging, and selective thrombophilia testing ([[sources/PVD-AHA-2024|ACC/AHA 2024]]; [[sources/AD-PAD-ESC-2024|ESC 2024]]).
 
-**Revascularisation (COR 1A for salvageable limb):**
-Both surgical and catheter-based approaches are effective; choice based on patient factors, anatomy, severity of ischaemia, and local expertise.
-- **Surgical thromboembolectomy** (Fogarty catheter via arterial cutdown): historically primary approach; most effective for embolic ALI
-- **Catheter-directed thrombolysis (CDT):** four RCTs show similar limb salvage rates to surgery; higher bleeding risk. Duration of ALI <14 days is key; after 14 days, benefit of thrombolysis minimal
-- **Ultrasound-accelerated CDT:** single RCT shows faster thrombolysis with less lytic agent vs standard CDT
-- **Pharmacomechanical/vacuum-assisted thrombectomy:** emerging techniques; limb salvage >80% in case series; excellent safety profile
-- After initial thrombolysis, adjunctive revascularisation of underlying culprit lesion (COR 2a) improves durability [[sources/PVD-AHA-2024]]
+## Other Subtopics & Evidences
 
-**ALI in prothrombotic/chemotherapy states (COR 2b):**
-- More deliberate planning before definitive revascularisation; multidisciplinary discussion; treat with anticoagulation and monitor; consider underlying systemic illness trajectory [[sources/PVD-AHA-2024]]
+### Prothrombotic and Chemotherapy-Associated ALI
+In cancer chemotherapy or prothrombotic states, AHA 2024 suggests deliberate multidisciplinary planning before urgent revascularization (COR 2b), balancing anticoagulation against procedural thrombosis and systemic trajectory ([[sources/PVD-AHA-2024|ACC/AHA 2024]]).
 
-**Nonsalvageable limb (Class III):**
-- Revascularisation of nonviable tissue is **COR 3:Harm** — reperfusion of prolonged ischaemia causes ischaemic metabolite release, multiorgan failure, and cardiovascular collapse
-- Primary amputation is the appropriate intervention [[sources/PVD-AHA-2024]]
+## Knowledge Gaps
 
-### Adjunctive Therapies — Compartment Syndrome
-- All patients with ALI must be **monitored for compartment syndrome** after revascularisation (endovascular or surgical): COR 1 C-EO
-- Mechanism: reperfusion → oxygen free radical release → capillary leak → elevated fascial compartment pressures → progressive ischaemia
-- More likely with prolonged ischaemia and severe initial ischaemia
-- **Prophylactic fasciotomy reasonable** for Category IIa/IIb (COR 2a B-NR) based on clinical findings
-- For prolonged ischaemia with revascularisation, early concurrent amputation can be beneficial to avoid severe reperfusion morbidity (COR 2a C-EO)
-- Lower leg is the most common compartment syndrome site [[sources/PVD-AHA-2024]]
+- **CDT vs modern thrombectomy:** Historic CDT vs surgery RCTs enrolled some subacute (>2 wk) limbs; modern pharmacomechanical and vacuum-assisted thrombectomy devices lack large head-to-head RCTs against open surgery.
+- **Immediate vs staged culprit revascularization:** Optimal timing after successful CDT lacks randomized evidence.
+- **Upfront heparin discrepancy:** ESC 2024 (IIb/C) vs ACC/AHA 2024 (immediate UFH) divergence reflects sparse randomized ALI trial data.
 
-### Diagnostic Evaluation for Cause of ALI (COR 1)
-After revascularisation, identify the underlying cause:
-- ECG and cardiac monitoring (new AF)
-- Echocardiography (LV thrombus, valvular source)
-- Aortic and arterial imaging (aneurysm, proximal atherosclerosis)
-- Hypercoagulable workup when appropriate [[sources/PVD-AHA-2024]]
+## Related Topics & Sources
 
-### Risk Factors for ALI
-Among symptomatic PAD patients: previous lower extremity revascularisation, atrial fibrillation, and lower ABI values are independently associated with increased ALI incidence. [[sources/PVD-AHA-2024]]
+### Related Topics
+- Hub & sibling spoke: [[entities/Peripheral-Artery-Disease]] · [[concepts/CLTI]]
+- Embolic & aortic links: [[entities/Atrial-Fibrillation]] · [[concepts/Aortic-Disease]] · [[concepts/Acute-Aortic-Syndrome]]
 
-### ESC 2024 — timing, fasciotomy and post-reperfusion therapy
-
-- **Urgent assessment by an experienced vascular clinician comes first (I/C)**, then revascularisation, with imaging only where it does not delay treatment. With a neurological deficit, revascularisation is urgent and imaging is recommended to guide it (I/C); without one, timing is case-by-case within hours of imaging. ([[sources/AD-PAD-ESC-2024]], rating: very high)
-- **Analgesia is recommended as soon as possible** (I/C) — pain control is part of the pathway, not an adjunct.
-- **Monitor for compartment syndrome after revascularisation and perform fasciotomy** (I/C). Reperfusion injury, not the initial ischaemia, is what costs the limb in a proportion of cases.
-- **Establish the cause** — thrombosis versus embolisation — because it determines long-term therapy (I/C).
-- **After revascularisation, if not anticoagulated for another reason, DAPT or rivaroxaban 2.5 mg twice daily plus aspirin 100 mg should be considered (IIa/C).** Heparin on confirmation of diagnosis is now only IIb/C, a downgrade from earlier practice.
-
-## Contradictions / Open Questions
-- **CDT vs surgical thromboembolectomy:** Four RCTs show equivalent limb salvage but higher bleeding with thrombolysis. Several of these RCTs included relatively chronic ischaemia (>2 wk), limiting applicability to acute presentations. No recent large RCT comparing modern pharmacomechanical devices to surgery. [[sources/PVD-AHA-2024]]
-- **Timing of adjunctive culprit lesion revascularisation:** Role of immediate vs staged adjunctive revascularisation after successful CDT is not defined by RCT evidence. [[sources/PVD-AHA-2024]]
-
-## Connections
-- Related to [[entities/Peripheral-Artery-Disease]]
-- Related to [[concepts/CLTI]]
-- Related to [[entities/Atrial-Fibrillation]] (major embolic source for ALI)
-- Related to [[entities/Peripheral-Artery-Disease]]
-
-## Sources
+### Sources
 - [[sources/PVD-AHA-2024]]
 - [[sources/AD-PAD-ESC-2024]]
+- [[sources/Rivaroxaban-PAD-NEJM-2020]]

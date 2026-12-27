@@ -114,11 +114,11 @@ Marfan syndrome, FBN1, fibrillin-1, TGF-beta, losartan, echocardiography, dural 
 
 ## Key Concepts Mentioned
 - [[entities/Marfan-Syndrome]] — primary subject; updated with new data from this review
-- [[entities/FBN1]] — mutation count updated; exon 24–32 correlation added
+- [[entities/Marfan-Syndrome|FBN1]] — mutation count updated; exon 24–32 correlation added
 - [[entities/Loeys-Dietz-Syndrome]] — subclassification into Type I vs II added
 
 ## Key Entities Mentioned
-- [[entities/FBN1]] — updated mutation data; exon 24-32 cluster
+- [[entities/Marfan-Syndrome|FBN1]] — updated mutation data; exon 24-32 cluster
 - [[entities/Loeys-Dietz-Syndrome]] — LDS Type I vs Type II subclassification
 
 ## Wiki Pages Updated

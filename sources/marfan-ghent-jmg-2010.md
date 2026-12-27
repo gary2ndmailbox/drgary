@@ -161,7 +161,7 @@ Marfan syndrome, Ghent nosology, FBN1, fibrillin-1, aortic root aneurysm, ectopi
 - [[entities/Marfan-Syndrome]] — the 2010 revision of the 1996 Ghent criteria is the main contribution
 
 ## Key Entities Mentioned
-- [[entities/FBN1]] — primary causative gene; bona fide mutation criteria defined (Box 3)
+- [[entities/Marfan-Syndrome|FBN1]] — primary causative gene; bona fide mutation criteria defined (Box 3)
 - [[entities/Loeys-Dietz-Syndrome]] — critical differential; TGFBR1/2 mutations; more aggressive natural history; discriminating features tabulated
 
 ## Wiki Pages Updated

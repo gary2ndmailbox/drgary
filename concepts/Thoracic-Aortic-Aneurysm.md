@@ -2,111 +2,71 @@
 dg-publish: true
 title: "Thoracic Aortic Aneurysm"
 tags: [thoracic-aortic-aneurysm, aortic-disease, surveillance, tevar, aortic-repair, bicuspid-aortic-valve, heritable-thoracic-aortic-disease]
-last_updated: 2026-10-25
+last_updated: 2026-12-27
+aliases: ["TAA", "Ascending Aortic Aneurysm", "Descending Thoracic Aortic Aneurysm", "Aortic Arch Aneurysm"]
+summary: "Focal enlargement of the thoracic aorta; compares ACC/AHA 2022, ESC 2024, and EACTS/STS 2024 definitions, surveillance, repair thresholds (50, 52, 55 mm), TEVAR vs open surgery, and organ protection."
 ---
 
 # Thoracic Aortic Aneurysm
 
-## Definition
+## Introduction
 
-A thoracic aortic aneurysm is a permanent, focal enlargement of the thoracic aorta. The US convention in force since 2022 calls the thoracic aorta **dilated at ≥4.0 cm and aneurysmal at ≥4.5 cm** — deliberately lower than the conventional "1.5 times expected diameter", because dissection risk rises sharply between 4.0 and 4.5 cm and the conventional definition would set the label above the size at which surgery is already offered. ([[sources/AD-AHA-2022]], rating: very high)
+Thoracic aortic aneurysm (TAA) is permanent focal enlargement of the aortic root, ascending aorta, arch, or descending thoracic aorta, with root and ascending lesions accounting for roughly 60% of cases ([[sources/Acute-Aortic-Syndrome-EurJ-2024|EACTS/STS 2024]], rating: very high). Because dissection risk climbs sharply below traditional size thresholds, contemporary guidelines favor proactive diameter reporting, body-size indexing, and etiology-specific repair triggers. Management aligns surgical timing with valve phenotype, aortic growth rate, and multidisciplinary team risk.
 
-The ESC 2024 guideline prefers not to use the word at all: it recommends reporting **"significant aortic dilatation"** with the diameter or indexed diameter stated, on the grounds that intervention commonly precedes any aneurysmal threshold. ([[sources/AD-PAD-ESC-2024]], rating: very high)
+## Summary of Guidelines and Expert Consensus
 
-## Key Concepts
+| Domain | Major Clinical Stance | Key Differences | Consensus Grade |
+|---|---|---|---|
+| Definition & Measurement | • Measure perpendicular to blood flow via double-oblique CT/MRI centerline (inner-edge to inner-edge) or TTE (leading-edge to leading-edge)<br>• Evaluate the entire aorta at baseline and confirm >=3 mm/yr TTE growth by CT/MRI | • ACC/AHA 2022 defines >=4.0 cm as dilated and >=4.5 cm as aneurysmal<br>• ESC 2024 avoids aneurysm labels and reports significant aortic dilatation with raw or indexed diameter | ESC 2024 III/C (TTE alone distal)<br>ACC/AHA 2022 I |
+| Sporadic Root / Ascending Threshold | • Symptomatic dilatation warrants repair at any diameter<br>• Asymptomatic TAV or BAV root/tubular aneurysm: operate at >=55 mm | • ACC/AHA 2022 lowers threshold to >=50 mm at experienced aortic teams<br>• EACTS/STS 2024 sets >=50 mm for root phenotype (BAV I/B, TAV IIa/B) and >52 mm for low-risk ascending phenotype (IIa/C) | EACTS/STS 2024 I/B (55 mm, BAV root 50 mm)<br>EACTS/STS 2024 IIa/C (>52 mm) |
+| Arch & Descending Thresholds | • Isolated asymptomatic aortic arch >=55 mm: consider repair<br>• Descending thoracic aneurysm >=55 mm: repair recommended; TEVAR preferred over open repair in suitable non-HTAD anatomy | • Degenerative thoracoabdominal aneurysms use >=60 mm (or >=55 mm in expert hands)<br>• Open repair remains mandatory over endografts in Marfan, LDS, and vEDS intact TAAA | EACTS/STS 2024 I/C (desc >=55 mm)<br>ESC 2024 I/B (TEVAR desc) |
+| Organ Protection | • Use CSF drainage for high-risk open thoracoabdominal repair and cold blood/crystalloid renal perfusion when involving renal arteries<br>• Revascularize left subclavian artery before planned TEVAR coverage | CSF drainage and cold renal perfusion represent rare Level A surgical recommendations across aortic guidelines | ESC/AHA I/A (CSF, renal)<br>I/B (LSA revasc) |
 
-### Measurement — the part that changes decisions
+## Detailed Discussion
 
-- **Measure perpendicular to the axis of blood flow, at reproducible landmarks.** Axial images overestimate a tortuous aorta; double-oblique reconstruction is required on CT and MRI.
-- **Modality fixes the convention:** inner-edge to inner-edge on ECG-gated CT/MR, leading-edge to leading-edge on echocardiography. Mixing conventions manufactures apparent growth.
-- **The root is reported as the maximum sinus-to-sinus diameter**, with both long- and short-axis views where it is asymmetric.
-- **Index to body size when the patient is unusually short or tall**, by aortic size index (diameter/BSA), aortic height index (diameter/height), or cross-sectional area/height. A ratio ≥10 cm²/m is an intervention trigger in both the sporadic and bicuspid settings (2a).
-- **A ≥3 mm/year rise on echocardiography should be confirmed by CT or MRI** before it is acted on.
+### Etiology, Growth Rates, and Modifiers
 
-### Causes and what they change
-
-| Group | Examples | What it alters |
+| Etiology | Typical Growth Rate | Management Impact |
 |---|---|---|
-| **Degenerative/sporadic** | Hypertension, age, smoking | Slowest growth; standard thresholds |
-| **Heritable (HTAD)** | Marfan, Loeys-Dietz, vascular Ehlers-Danlos, *ACTA2*, *PRKG1* | Earlier surgery, family screening, genetic testing — see [[concepts/Heritable-Thoracic-Aortic-Disease]] |
-| **Bicuspid aortic valve** | Ascending or root phenotype | Different thresholds by phenotype — see [[entities/Bicuspid-Aortic-Valve]] |
-| **Inflammatory** | Takayasu, giant cell arteritis | Steroids first; operate in remission |
-| **Infectious** | Mycotic aneurysm | Open repair preferred; ≥6 weeks of intravenous antibiotics |
-| **Congenital** | Coarctation, aberrant subclavian, Kommerell's diverticulum | Associated lesions must be sought |
+| Degenerative / Sporadic (TAV) | • Ascending ~0.1 to 0.3 mm/yr (as low as 0.01 cm/yr in cohorts)<br>• Arch ~0.25 cm/yr; descending/TAAA ~0.19 cm/yr | Standard thresholds (50 to 55 mm); growth trigger >=0.5 cm in 1 yr or >=0.3 cm/yr over 2 yr |
+| [[entities/Bicuspid-Aortic-Valve\|Bicuspid Aortic Valve]] | Root phenotype ~0.06 cm/yr; ascending ~0.03 cm/yr (0.2 to 0.6 mm/yr range) | Root phenotype >=50 mm (I/B in [[sources/Acute-Aortic-Syndrome-EurJ-2024\|EACTS/STS 2024]]); ascending >=50 mm with risk modifiers |
+| [[concepts/Heritable-Thoracic-Aortic-Disease\|Heritable (HTAD)]] | [[entities/Marfan-Syndrome\|Marfan]] root ~0.26 cm/yr (0.46 cm/yr above 6.0 cm) | Gene-specific lower thresholds (40 to 50 mm); growth trigger >=0.3 cm/yr |
+| Inflammatory (Takayasu, GCA) | Variable; driven by active wall inflammation | Immunosuppression first; operate in remission |
+| Infectious (Mycotic) | Rapid, saccular, rupture-prone | Open repair preferred plus >=6 wk IV antibiotics |
+| Congenital (CoA, Kommerell) | Linked to coexisting arch anomalies | Screen entire arch and branch anatomy; see [[concepts/Coarctation-of-the-Aorta\|Coarctation of the Aorta]] |
 
-### Growth rate
+- **Additional Risk Modifiers (EACTS/STS 2024 IIa/C for BAV, IIb/C for TAV):** Age <50 years, short stature (<1.69 m), **ascending aortic length >11 cm** (centerline annulus to innominate rim), growth >3 mm/year, refractory hypertension, shared decision-making, cross-sectional area/height ≥10 cm²/m, and (for BAV) family history of AAS or coarctation ([[sources/Acute-Aortic-Syndrome-EurJ-2024|EACTS/STS 2024]]).
+- **Concomitant Cardiac Surgery:** Replace ascending/root at ≥45 mm during aortic valve surgery (IIa/C) and ≥50 mm during non-aortic-valve cardiac surgery (IIa/C).
 
-- Marfan aortic root **0.26 cm/year** (0.46 cm/year above 6.0 cm); bicuspid root phenotype 0.06 cm/year and ascending phenotype 0.03 cm/year; sporadic tricuspid ascending aorta as little as **0.01 cm/year**; arch 0.25 cm/year; descending and thoracoabdominal 0.19 cm/year. ([[sources/AD-AHA-2022]])
-- Growth rate is itself an intervention trigger: **≥0.5 cm in one year, or ≥0.3 cm/year over two consecutive years** in sporadic disease; **≥0.3 cm in one year** in HTAD or bicuspid valve.
-- Women grow faster than men (0.96 vs 0.45 mm/year in the ESC data) despite smaller baseline diameters — one reason a single diameter threshold undertreats women.
+### Repair Modality Comparison
+- **Root and Ascending:** Valve-sparing root replacement (David/Yacoub) is Class I in experienced centers whenever valve anatomy permits ([[sources/AD-PAD-ESC-2024|ESC 2024]], rating: very high).
+- **Aortic Arch:** Open repair for low-risk symptomatic (any size, I/C) or asymptomatic ≥55 mm (IIa/B); hybrid/endovascular arch approaches reserved for high surgical risk (IIb).
+- **Descending Thoracic:** TEVAR preferred over open repair in suitable non-HTAD anatomy (I/B); open repair reserved for unsuitable anatomy, HTAD, or fit patients with ≥10-year life expectancy.
+- **Thoracoabdominal (TAAA):** Open repair standard for rupture (I) and HTAD (I); fenestrated/branched endografts (FEVAR/BEVAR) IIa at expert centers with suitable anatomy.
 
-### Surveillance
+### Surveillance Schedules
+Baseline TTE plus whole-thoracic CT/MRI establishes anatomy, followed by repeat imaging at 6–12 months to define growth velocity and every 6–24 months thereafter based on size ([[sources/AD-AHA-2022|ACC/AHA 2022]], rating: very high). **TTE alone is insufficient for distal ascending, arch, or descending segments (ESC III/C).** After TEVAR, obtain CT at 1 month, 12 months, and annually thereafter; after open repair without residual disease, obtain CT/MRI within 1 year then every 5 years (annually if residual aortopathy remains).
 
-- **At diagnosis:** transthoracic echocardiography for valve anatomy and function plus root and ascending diameters; CT or MRI for the whole thoracic aorta.
-- **Then 6–12 months to establish the growth rate**, and if stable every 6–24 months depending on diameter.
-- **Echocardiography is not adequate for the distal ascending aorta, arch or descending aorta (III/C).** Those segments require CT or MRI — an explicitly negative recommendation, and one of the few in the guideline. ([[sources/AD-PAD-ESC-2024]])
-- **After TEVAR:** CT at 1 month and 12 months, then annually if stable.
-- **After open repair without residual disease:** CT or MRI within a year, then every 5 years. With residual aortopathy, annually.
-- Aortic disease is a **whole-aorta disease**: assessment at baseline covers the entire aorta, and 20–30% of AAA patients also have a thoracic aneurysm.
+## Other Subtopics & Evidences
 
-### Repair thresholds
+### Sex Differences and Non-Size Risks
+ESC data document faster growth in women than men (0.96 vs 0.45 mm/year) despite smaller baseline aortic diameters. Saccular morphology carries higher rupture risk at smaller diameters than fusiform dilatation and warrants earlier individualized evaluation ([[sources/AD-PAD-ESC-2024|ESC 2024]]).
 
-| Segment / context | Threshold | Class |
-|---|---|---|
-| Ascending, symptomatic | Any size | I |
-| Ascending, sporadic, asymptomatic | ≥55 mm | I |
-| Ascending, sporadic, experienced aortic team | ≥50 mm | IIa |
-| Ascending tubular aorta, low predicted risk | >52 mm | IIa |
-| Ascending at tricuspid valve surgery | ≥45 mm (experienced team) / ≥50 mm | IIa |
-| Arch, asymptomatic, low risk | ≥55 mm | IIa |
-| Descending thoracic | ≥55 mm | I |
-| Thoracoabdominal, degenerative | ≥60 mm (≥55 mm in expert hands) | I / IIa |
-| Growth | ≥5 mm in 6 months or ≥10 mm/year (ESC, IIb) | IIb |
-| Saccular morphology | Consider earlier — higher risk at the same size | — |
+## Knowledge Gaps
 
-- **The two guidelines now converge on numerically similar ascending thresholds via different routes.** ACC/AHA lowered 5.5 cm to 5.0 cm for experienced teams; ESC sets 55 mm as Class I and 52 mm as IIa in low-risk patients. Neither is a single number, and neither document will answer "when do I operate?" without knowing the patient and the surgeon.
-- **Increasing the threshold for high perioperative risk is legitimate** and explicitly permitted — the threshold is a population average, not a property of the aorta alone.
+- **Dissections below threshold:** Roughly 80% of acute Type A dissections occur below 55 mm ([[sources/AD-JACC-2021|JACC 2021]], rating: high), leaving diameter-based prophylaxis incomplete.
+- **Unstandardized team-dependent cutoffs:** Lowering ascending thresholds to 50–52 mm depends on "low surgical risk" and "experienced aortic team" judgments lacking uniform global certification.
+- **Observational evidence predominance:** Almost all thoracic surgical diameter cutoffs remain Level B or C without randomized surgical-timing trials.
+- **Post-repair surveillance cadence:** Annual post-TEVAR imaging versus 5-year post-open-repair imaging lacks comparative outcome trials.
 
-### Repair: open versus endovascular
+## Related Topics & Sources
 
-- **Descending thoracic aorta, no HTAD, suitable anatomy: TEVAR over open repair (I/B).** Open repair is for unsuitable anatomy in patients with acceptable comorbidity and ≥10 years of life expectancy.
-- **Arch: open repair for low-risk asymptomatic patients at ≥55 mm**; hybrid or endovascular approaches for high surgical risk (IIb). Hemiarch at the time of ascending repair if dilatation extends into the proximal arch (>50 mm).
-- **Thoracoabdominal: open repair remains standard for rupture (I);** fenestrated and branched endografts are IIa in expert centres with suitable anatomy.
-- **Marfan, Loeys-Dietz and vascular Ehlers-Danlos: open repair over endovascular** for intact thoracoabdominal aneurysm (I). Endografts in these patients are a bridge, not a destination.
-- **Valve-sparing root replacement is Class I** in experienced centres when the valve is repairable — the aortic valve is not automatically replaced by root surgery.
+### Related Topics
+- Hub & sister aortic pages: [[concepts/Aortic-Disease]] · [[concepts/Acute-Aortic-Syndrome]] · [[concepts/Abdominal-Aortic-Aneurysm]] · [[concepts/Heritable-Thoracic-Aortic-Disease]]
+- Associated syndromes & valves: [[entities/Bicuspid-Aortic-Valve]] · [[entities/Marfan-Syndrome]] · [[entities/Loeys-Dietz-Syndrome]] · [[concepts/Coarctation-of-the-Aorta]] · [[concepts/Aortic-Regurgitation]] · [[entities/Hypertension]]
 
-### Protecting organs during repair
-
-- **Cerebrospinal fluid drainage** in open thoracoabdominal repair at high risk of spinal cord ischaemia (Class I, Level A) — one of the few Level A recommendations in the entire guideline.
-- **Cold blood or crystalloid renal perfusion** for thoracoabdominal repair involving the renal arteries (Class I, Level A).
-- **Revascularise the left subclavian artery before TEVAR with planned coverage** to reduce spinal cord ischaemia and stroke (I/B).
-- **Delayed spinal cord dysfunction is treatable**: raise mean arterial pressure, drain CSF, and consider left subclavian revascularisation.
-
-### When not to offer repair
-
-- **AAA and thoracic repair in patients with life expectancy <2 years is not recommended** (III/B for AAA). This is the clearest statement in either guideline that the operation serves the patient's future, not the diameter.
-
-## Contradictions / Open Questions
-
-- **Two definitions of aneurysm are in simultaneous use.** ACC/AHA says 4.5 cm; ESC says report "significant dilatation" with the number and effectively declines to define an aneurysmal threshold. A patient at 4.4 cm is aneurysmal in one system and not the other.
-- **The 5.0 cm ascending threshold is conditional on an unmeasurable variable.** It applies "when performed by experienced surgeons in a Multidisciplinary Aortic Team" — so the recommendation cannot be tested, audited or applied outside a centre that already claims to meet it.
-- **Women may be systematically undertreated.** They dissect at smaller diameters and grow faster, yet the thresholds are largely sex-neutral; ACC/AHA indexes to body size only in patients "significantly shorter or taller than average", which is not the same as sex-specific criteria.
-- **Most type A dissections occur below the surgical threshold.** Around 80% of acute aortic syndromes occur below 55 mm, which means diameter-triggered prophylactic surgery prevents a minority of events. ([[sources/AD-JACC-2021]], rating: high) No alternative trigger has been validated.
-- **The evidence behind the size thresholds is observational and almost entirely Level C.** Only the AAA threshold carries Level A.
-- **Post-repair surveillance intervals for open versus endovascular repair differ by a factor of five** (5 years versus annually) without outcome data comparing the two schedules.
-
-## Connections
-
-- Related to [[concepts/Acute-Aortic-Syndrome]] — the dissection and rupture end-points the thresholds exist to prevent, sharing the same repair strategy
-- Related to [[concepts/Abdominal-Aortic-Aneurysm]] — tandem disease in 20–30%
-- Related to [[concepts/Heritable-Thoracic-Aortic-Disease]] — gene-specific thresholds that override the numbers above
-- Related to [[entities/Bicuspid-Aortic-Valve]] — phenotype-specific thresholds
-- Related to [[entities/Marfan-Syndrome]] — the best-characterised aortopathy
-- Related to [[entities/Hypertension]] — the dominant modifiable risk factor
-- Related to [[concepts/Aortic-Regurgitation]] — aneurysmal root disease causes it, and valve-sparing repair treats both
-
-## Sources
-
+### Sources
 - [[sources/AD-AHA-2022]]
 - [[sources/AD-PAD-ESC-2024]]
 - [[sources/AD-JACC-2021]]
+- [[sources/Acute-Aortic-Syndrome-EurJ-2024]]
