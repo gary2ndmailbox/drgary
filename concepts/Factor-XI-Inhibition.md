@@ -31,6 +31,20 @@ Factor XI/XIa inhibitors target the amplification phase of coagulation to preven
 | [[sources/asundexian-oceanicaf-nejm-2025\|OCEANIC-AF]] (AF, phase 3, n = 14,810; rating: very high) | • Asundexian (oral FXIa inhibitor), 50 mg daily vs apixaban<br>• 92% trough / 94% peak FXIa suppression | • Stroke/SE: 1.3% vs 0.4% (**HR 3.79**, 2.46 to 5.83)<br>• Net outcome favored apixaban (**HR 1.61**, 1.21 to 2.15) | • Major/CRNM: 1.1% vs 2.6% (**HR 0.44**, 0.34 to 0.57)<br>• Major bleed HR 0.32; ICH HR 0.16; fatal bleed 0 vs 4 |
 | [[sources/Asundexian-Secondary-Stroke-NEJM-2026\|OCEANIC-STROKE]] (Noncardioembolic stroke/TIA, phase 3, n = 12,327; rating: high) | Asundexian 50 mg daily vs placebo **on top of background SAPT/DAPT** within 72 h of event | • Ischemic stroke: **6.2% vs 8.4%** (**HR 0.74**, 0.65 to 0.84, P < 0.001)<br>• CV death/MI/stroke: 9.2% vs 11.1% (HR 0.83, P < 0.001) | • ISTH major bleeding: **1.9% vs 1.7%** (HR 1.10, 0.85 to 1.44, P = 0.46)<br>• Major/CRNM: 5.5% vs 5.0% (P = 0.16) |
 
+### Asundexian
+- **Class and pharmacokinetics:** Oral small-molecule Factor XIa inhibitor achieving 92% trough and 94% peak FXIa suppression at 50 mg daily, with terminal half-life 16–18 hours and <15% renal elimination ([[sources/asundexian-oceanicaf-nejm-2025|OCEANIC-AF]]).
+- **Cardioembolic AF failure (OCEANIC-AF):** Terminated early (n = 14,810) because asundexian cut major/CRNM bleeding vs apixaban (HR 0.44; major bleed HR 0.32; ICH HR 0.16) but raised stroke/SE 3.8-fold (1.3% vs 0.4%; HR 3.79, 2.46 to 5.83).
+- **Noncardioembolic stroke/TIA success (OCEANIC-STROKE):** First positive Phase 3 efficacy trial for the class (n = 12,327; [[sources/Asundexian-Secondary-Stroke-NEJM-2026|OCEANIC-STROKE]]): added to background SAPT/DAPT within 72 h, asundexian 50 mg daily cut recurrent ischemic stroke 26% vs placebo (6.2% vs 8.4%; HR 0.74, P < 0.001) without excess ISTH major bleeding (1.9% vs 1.7%; HR 1.10, P = 0.46). No specific reversal antidote exists.
+
+### Abelacimab
+- **Class and mechanism:** Monthly subcutaneous human monoclonal antibody that locks zymogen FXI in an inactive conformation and blocks FXIa, achieving 99% free FXI suppression ([[sources/abelacimab-azaleatimi71-nejm-2025|AZALEA-TIMI 71]]).
+- **Bleeding reduction (AZALEA-TIMI 71):** In phase 2b AF (n = 1,287), abelacimab 90/150 mg SC monthly slashed major/CRNM bleeding vs rivaroxaban (HR 0.38 for 150 mg; major bleed HR 0.33), including a marked drop in GI bleeding (**HR 0.11**, 2 vs 18 events). The trial was underpowered for stroke (1.21 and 1.24 vs 0.59/100 py).
+- **Ongoing trial and reversal:** **LILAC-TIMI 76** (`NCT05712200`) tests abelacimab vs placebo in high-risk AF patients unsuitable for DOACs. No validated reversal antidote exists.
+
+### Milvexian
+- **Class and development status:** Investigational oral Factor XIa inhibitor evaluated in the ongoing **LIBREXIA** Phase 3 program, including **LIBREXIA-AF** comparing milvexian versus apixaban in atrial fibrillation ([[sources/AF2-APHRS-2026|APHRS 2026 Part II]]).
+- **Evidence limitation:** Primary milvexian and LIBREXIA trial PDFs are **not yet ingested in the vault**; Phase 3 efficacy, safety, and pharmacokinetic figures are intentionally omitted until primary publications are ingested.
+
 ### Mechanistic Biology and Why Outcomes Diverged
 Factor XI is activated by FXIIa (contact pathway) and thrombin (amplification loop), driving clot propagation with minimal role in extrinsic-pathway hemostasis ([[sources/asundexian-oceanicaf-nejm-2025|OCEANIC-AF]]). Inherited FXI deficiency protects against cardioembolic stroke without spontaneous hemorrhage.
 - **Why OCEANIC-STROKE succeeded where OCEANIC-AF failed:** In high-flow **arterial** noncardioembolic stroke on background antiplatelet therapy, blocking FXIa suppresses plaque-driven thrombus amplification **without** competing against apixaban's benchmark efficacy in low-flow left-atrial-appendage stasis (cardioembolic AF).
@@ -58,3 +72,4 @@ AZALEA-TIMI 71 enrolled 92% anticoagulation-experienced AF patients (≥60 d), w
 - [[sources/abelacimab-azaleatimi71-nejm-2025]]
 - [[sources/asundexian-oceanicaf-nejm-2025]]
 - [[sources/Asundexian-Secondary-Stroke-NEJM-2026]]
+- [[sources/AF2-APHRS-2026]]

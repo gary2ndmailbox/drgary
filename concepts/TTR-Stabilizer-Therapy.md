@@ -37,16 +37,28 @@ TTR circulates as a homotetramer; the pathogenic cascade proceeds from tetramer 
 - **Acoramidis binding mode:** Primarily enthalpic (hydrogen bonding mimicking T119M, confirmed by X-ray crystallography of acoramidis-TTR cocrystals), achieving >90% stabilization across the dosing interval ([[sources/acoramidis-attrcm-attributecm-nejm-2024]]).
 - **Dose-response principle:** In the tafamidis long-term extension (median 58 months), more complete TTR stabilization associated with improved clinical outcomes.
 
-### Pivotal Clinical Trials and Pharmacological Comparison
+### Tafamidis (Vyndaqel / Vyndamax)
 
-- **Tafamidis (ATTR-ACT, NEJM 2018):** First FDA-approved ATTR-CM stabilizer (2019; ATTRwt and ATTRv). Active dose is 80 mg meglumine (61 mg free acid equivalent) once daily; 20 mg was less effective. Over 30 months, tafamidis reduced all-cause mortality (HR 0.70) and CV hospitalization (HR 0.68), with 30-month survival of 70.5% in combined tafamidis arms and slower decline in 6MWT and KCCQ-OS (cited as comparator context in [[sources/acoramidis-attrcm-attributecm-nejm-2024]]).
-- **Acoramidis (ATTRibute-CM, NEJM 2024):** Phase 3 RCT (AG10; BridgeBio Pharma; n=632; 90.3% ATTRwt; 30 months; 800 mg hydrochloride salt BID, listed as 712 mg free base in ISA 2026; [[sources/acoramidis-attrcm-attributecm-nejm-2024]], rating: very high).
-  - 4-step primary hierarchical endpoint (death, CV hospitalization, NT-proBNP, 6MWT): win ratio 1.8 (95% CI 1.4–2.2; P<0.001).
-  - CV hospitalization relative risk ratio: 0.496 (P<0.001).
-  - NT-proBNP geometric mean factor change ratio: 0.529 at 30 months.
-  - 6MWT difference: +39.6 m (P<0.001); KCCQ-OS: +9.94 points (P<0.001); serum TTR: +7.01 mg/dL (P<0.001).
-  - 30-month survival: 80.7% vs 74.3%; the Cox model violated proportional hazards, log-rank sensitivity analysis was not significant, and curves diverged at ~19 months. Post-hoc open-label extension analysis cited by ISA 2026 reported month-42 ACM reduction in ATTRwt-CM (HR 0.70, 95% CI 0.50–0.98; P=0.04; [[sources/Diagnosis-Treatment-ATTR-Amyloid-2026|ISA 2026 ATTRwt]]).
-  - Serious adverse events: 54.6% vs 64.9% (fewer with acoramidis). FDA approved in 2024 as Attruby.
+- **Mechanism and binding:** First-in-class T4-pocket stabilizer binding primarily via entropic (hydrophobic) interactions, providing partial kinetic stabilization across the dosing interval.
+- **Dosing and approval:** First FDA-approved ATTR-CM stabilizer (2019) for wild-type and variant ATTR-CM; active dose is 80 mg meglumine (61 mg free acid equivalent) once daily (20 mg was less effective).
+- **Pivotal efficacy (ATTR-ACT, NEJM 2018):** Over 30 months, reduced all-cause mortality (HR 0.70) and CV hospitalization (HR 0.68), with 70.5% survival in combined tafamidis arms and slower decline in 6MWT and KCCQ-OS (cited as comparator context in [[sources/acoramidis-attrcm-attributecm-nejm-2024|ATTRibute-CM 2024]]).
+- **Guideline status:** [[sources/Diagnosis-Treatment-ATTR-Amyloid-2026|ISA 2026 ATTRwt]] assigns COR I, LOE B-R alongside acoramidis and vutrisiran; shared decision-making is advised in frail or very elderly patients.
+
+### Acoramidis (Attruby / AG10)
+
+- **Mechanism and binding:** Next-generation stabilizer binding primarily via enthalpic hydrogen bonding that mimics the protective T119M variant (confirmed by X-ray crystallography), achieving >90% TTR stabilization across the dosing interval.
+- **Dosing and approval:** FDA-approved in 2024 as Attruby for wild-type and variant ATTR-CM; dosed at 800 mg hydrochloride salt (712 mg free base per ISA 2026) twice daily.
+- **Pivotal efficacy (ATTRibute-CM, NEJM 2024):** Phase 3 RCT (BridgeBio Pharma; n=632; 90.3% ATTRwt; 30 months; [[sources/acoramidis-attrcm-attributecm-nejm-2024|ATTRibute-CM 2024]], rating: very high) met its 4-step hierarchical primary endpoint (death, CV hospitalization, NT-proBNP, 6MWT: win ratio 1.8, 95% CI 1.4–2.2; P<0.001), reduced CV hospitalization (RR 0.496, P<0.001), and improved NT-proBNP (ratio 0.529), 6MWT (+39.6 m, P<0.001), KCCQ-OS (+9.94 points, P<0.001), and serum TTR (+7.01 mg/dL, P<0.001).
+- **Mortality nuance and safety:** 30-month survival was 80.7% vs 74.3% (Cox model violated proportional hazards; log-rank sensitivity analysis NS; curves diverged at ~19 months). Post-hoc open-label extension analysis cited by ISA 2026 reported month-42 ACM reduction in ATTRwt-CM (HR 0.70, 95% CI 0.50–0.98; P=0.04; [[sources/Diagnosis-Treatment-ATTR-Amyloid-2026|ISA 2026 ATTRwt]]). Serious adverse events were lower with acoramidis (54.6% vs 64.9%).
+- **Guideline status:** [[sources/Diagnosis-Treatment-ATTR-Amyloid-2026|ISA 2026 ATTRwt]] assigns COR I, LOE B-R without head-to-head comparison to tafamidis.
+
+### Off-Label Diflunisal
+
+- **Role and guideline grade:** Not a routine first-line stabilizer; [[sources/Diagnosis-Treatment-ATTR-Amyloid-2026|ISA 2026 ATTRwt]] assigns COR IIb, LOE C-LD solely when approved agents are inaccessible.
+- **Patient selection and monitoring:** Restrict to selected patients with eGFR >45 mL/min/1.73 m², stable heart failure, and acceptable bleeding risk, with close renal and tolerability monitoring.
+- **Toxicity and discontinuation:** Observational discontinuation rates reach ~40%, driven primarily by renal dysfunction, gastrointestinal adverse effects, and bleeding risk.
+
+### Pivotal Clinical Trials and Pharmacological Comparison
 
 | Feature | Tafamidis | Acoramidis (Attruby) |
 |---|---|---|

@@ -39,6 +39,26 @@ Choosing among oral P2Y12 inhibitors matches onset, potency, reversible binding,
 
 Resume DAPT 24–72 h after CABG when bleeding risk permits and continue for at least 12 months post-ACS (ESC Class I/C) ([[sources/ACS-AHA-2025]]; [[sources/2023-ESC-Guidelines-EHJ-2023]]).
 
+### Aspirin
+- **Standard maintenance and acute stroke:** Aspirin 81 mg daily is the standard lifelong SAPT in stable CCD (COR 1/A; ADAPTABLE, n=15,076, found no efficacy or bleeding difference vs 325 mg; [[sources/CCS-AHA-2023]]). Load 325 mg with clopidogrel for minor AIS or high-risk TIA (× 21 days), or use aspirin monotherapy within 24–48 h of AIS if no IVT/EVT (IST/CAST, COR 1/A; [[sources/ais-aha-2026]]).
+- **Duration, dose caps, and holds:** Stop aspirin at 1–3 months for ticagrelor monotherapy after event-free DES-PCI, but avoid in-hospital withdrawal in STEMI (NEOMINDSET); cap maintenance at ≤100 mg daily with ticagrelor. Avoid if platelets <10,000/μL in active cancer (ESC Class III/C); hold 4 days before elective NCS if needed (continue if feasible for urgent NCS).
+
+### Clopidogrel (Plavix)
+- **CYP2C19 prodrug and default roles:** Clopidogrel (300–600 mg load; 75 mg daily) is a prodrug requiring CYP2C19 activation (~30%–40% hyporesponders), motivating CYP2C19-guided de-escalation (POPular Genetics) and poor-metabolizer switching to ticagrelor in minor AIS/TIA (CHANCE-2; [[sources/ais-aha-2026]]). It is the default P2Y12 inhibitor for STEMI with fibrinolysis, HBR, concomitant OAC (TAT/DAT), older adults (≥70–75 y; ACC 2026 favors ≥75 y or HBR), active cancer, and 21-day minor AIS/TIA DAPT (CHANCE, POINT).
+- **Interactions and surgical holds:** Avoid omeprazole/esomeprazole on labeling (CYP2C19 interaction), though COGENT showed no clinical ischemic excess ([[sources/CCS-AHA-2023]]). Avoid if platelets <30,000/μL in active cancer (ESC Class III/C); hold 5 days before elective CABG (5–7 days elective NCS) and ideally ≥24 h if urgent.
+
+### Ticagrelor (Brilinta)
+- **Reversible P2Y12 and key indications:** Ticagrelor (180 mg load; 90 mg BID maintenance) is a reversible oral P2Y12 inhibitor indicated for NSTE-ACS ± PCI, STEMI-PCI, and medically managed ACS (ESC Class I/B regardless of strategy), and serves as the primary agent for P2Y12 monotherapy after 1–3 months post-DES (TWILIGHT, TICO, [[sources/Ticagrelor-Alone-Versus-Lancet-2024|ULTIMATE-DAPT]]). Extended 60 mg BID plus aspirin up to 3 years post-MI is an option in low bleeding risk (PEGASUS-TIMI 54, COR 2b/A; [[sources/CCS-AHA-2023]]).
+- **Key caveats and surgical holds:** Cap concomitant aspirin at ≤100 mg daily ([[sources/Ticagrelor-Prasugrel-Acute-NEJM-2019|ISAR-REACT 5]]). Transient dyspnea occurs in 10%–15% (a common driver of discontinuation), and ticagrelor is a recognized extrinsic cause of bradycardia ([[sources/Cardiac-Pacing-Cardiac-EHJ-2021|ESC 2021 Pacing]]). Avoid in TAT and if platelets <50,000/μL in active cancer (ESC Class III/C); hold 3–5 days before elective CABG/NCS and ideally ≥24 h if urgent.
+
+### Prasugrel (Effient)
+- **Irreversible potency and ISAR-REACT 5:** Prasugrel (60 mg load; 10 mg daily, reduced to 5 mg daily if <60 kg or ≥75 y) is an irreversible thienopyridine indicated for STEMI or NSTE-ACS proceeding to PCI. ESC 2023 favors prasugrel over ticagrelor (Class IIa/B) after [[sources/Ticagrelor-Prasugrel-Acute-NEJM-2019|ISAR-REACT 5]] (1-year death/MI/stroke 6.9% vs 9.3%; HR 1.36 for ticagrelor, P=0.006, NNT 42; similar BARC 3–5 bleeding), whereas ACC/AHA 2025 and ACC 2026 treat both as co-equal.
+- **Contraindications, cautions, and holds:** Contraindicated with prior stroke or TIA; use with caution (5 mg) if age ≥75 y. Avoid routine NSTE-ACS pretreatment prior to angiography ([[sources/Pretreatment-Prasugrel-Non-NEJM-2013|ACCOAST]] nearly doubled TIMI major bleeding, HR 1.90; ESC Class III/A). Avoid in TAT and if platelets <50,000/μL in active cancer (ESC Class III/C); hold 7 days before elective CABG (7–10 days elective NCS) and ideally ≥24 h if urgent.
+
+### Cangrelor
+- **IV reversible PCI bridge:** Cangrelor (30 mcg/kg IV bolus plus 4 mcg/kg/min infusion ≥2 h) provides immediate, reversible platelet inhibition in P2Y12-naive PCI patients (ESC Class IIb/A; ACC Class IIb/B-R), particularly when oral loading is unfeasible or absorption is unreliable (cardiogenic shock, cardiac arrest, mechanical ventilation, active vomiting) ([[sources/2023-ESC-Guidelines-EHJ-2023]]; [[sources/Pharmacologic-Management-Myocardial-JACC-2026]]).
+- **Oral transition rules:** Load ticagrelor during the cangrelor infusion for seamless coverage; give clopidogrel or prasugrel immediately after stopping the infusion (ESC also notes prasugrel may start 30 min pre-stop).
+
 ### DAPT Duration, De-Escalation, and Extended Therapy Matrix
 Modern second-generation DES lower stent thrombosis enough to shorten aspirin exposure after early healing, while high-ischemic-risk patients still benefit from targeted extended dual therapy.
 
@@ -139,3 +159,4 @@ Combining full-dose anticoagulation with prolonged triple therapy sharply raises
 - [[sources/Rivaroxaban-Without-Aspirin-NEJM-2017]]
 - [[sources/Aspirin-Versus-Clopidogrel-Circ-2023]]
 - [[sources/Ticagrelor-Alone-Versus-Lancet-2024]]
+- [[sources/Cardiac-Pacing-Cardiac-EHJ-2021]]

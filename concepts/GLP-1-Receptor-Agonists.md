@@ -37,15 +37,57 @@ The matrix below harmonizes stances across [[sources/Cardiovascular-Kidney-Metab
 - **Cardiometabolic modulation:** Therapy lowers HbA1c, body weight, visceral and epicardial adiposity, systolic blood pressure, triglycerides, non-HDL cholesterol, and high-sensitivity C-reactive protein (hsCRP). Proposed direct cardiac effects include anti-inflammatory signaling, hemodynamic unloading (reduced pericardial restraint and blood volume), and myocardial GLP-1 receptor activation.
 - **Multi-receptor expansion:** Glucose-dependent insulinotropic polypeptide (GIP) receptor agonism (tirzepatide) adds greater weight reduction and potential local anti-inflammatory effects in epicardial adipocytes. Glucagon receptor agonism (investigational retatrutide) adds increased energy expenditure and hepatic fat oxidation.
 
-### Major Cardiovascular Outcome Trials and Oral vs Injectable Formulations
+### Liraglutide (LEADER and SCALE)
 
-Across dedicated CVOTs in type 2 diabetes and obesity, long-acting GLP-1 RAs reduced 3-point MACE (liraglutide LEADER HR 0.87; dulaglutide REWIND HR 0.88; albiglutide and efpeglenatide positive), whereas lixisenatide and exenatide ER (EXSCEL) were neutral ([[sources/weight-mx-acc-2025|ACC 2025]]; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]). For detailed trial tables on semaglutide (SUSTAIN-6, [[sources/Semaglutide-Cardiovascular-Obesity-NEJM-2023|SELECT]], [[sources/oral-semaglutide-soul-nejm-2025|SOUL]]), see [[entities/Semaglutide|Semaglutide]].
+Liraglutide (Victoza for T2DM; Saxenda for obesity) is a once-daily subcutaneous GLP-1 RA initiated at 0.6 mg SC daily and titrated weekly to 3.0 mg daily for weight management ([[sources/weight-mx-acc-2025|ACC 2025 NuSH CCG]], rating: very high).
+
+- **Cardiovascular and kidney outcomes (LEADER):** In T2DM with high CV risk (n=9,340, 3.8 y), liraglutide reduced 3-point MACE (HR 0.87, 95% CI 0.78-0.97), the first GLP-1 RA CVOT demonstrating superiority ([[sources/weight-mx-acc-2025|ACC 2025]]). It also lowered the composite renal outcome (HR 0.78), driven primarily by reduced macroalbuminuria ([[sources/cardiorenal-aha-2019|AHA 2019 Cardiorenal]], rating: high).
+- **Weight management (SCALE):** In obesity over 56 weeks (n=3,731), liraglutide 3.0 mg reduced body weight by -8.0% vs -2.6% placebo, with >=5% weight loss in 63.2% vs 27.1% ([[sources/weight-mx-acc-2025|ACC 2025]]).
+- **Clinical positioning:** Less effective than once-weekly semaglutide or tirzepatide and carries higher US annual cost (~$15,738 in 2024), so weekly agents are generally preferred ([[sources/weight-mx-acc-2025|ACC 2025]]).
+
+### Dulaglutide (REWIND) and Other Weekly GLP-1 RAs
+
+Across a 7-trial T2DM meta-analysis (Sattar et al. 2021, excluding ELIXA), GLP-1 RAs reduced 3-point MACE (HR 0.85, 95% CI 0.80-0.90, NNT 61, P<0.0001), CV death (HR 0.85), MI (HR 0.88), stroke (HR 0.81), and HF hospitalization (HR 0.88) ([[sources/Cardiovascular-Disease-Diabetes-EHJ-2023|ESC 2023 Diabetes]], rating: very high). Primary CVOT PDFs for the agents below are not ingested in this vault; guideline summaries define their status:
+
+| Agent | Dosing / Status | Key Cardiovascular Outcome Summary | Guideline Role |
+| --- | --- | --- | --- |
+| Dulaglutide (Trulicity) | Once-weekly SC GLP-1 RA | REWIND: positive 3-point MACE reduction (HR 0.88; primary PDF not ingested) | Proven CV benefit; [[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]] (10.42, A) and [[sources/Cardiovascular-Disease-Diabetes-EHJ-2023\|ESC 2023]] |
+| Albiglutide | Once-weekly SC GLP-1 RA (withdrawn) | Harmony Outcomes: positive MACE reduction (primary PDF not ingested) | Historical positive CVOT; not marketed ([[sources/Cardiovascular-Disease-Diabetes-EHJ-2023\|ESC 2023]]) |
+| Efpeglenatide | Once-weekly SC exendin-based GLP-1 RA | AMPLITUDE-O: positive MACE reduction (primary PDF not ingested) | Proven CV benefit where available ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]; [[sources/Cardiovascular-Disease-Diabetes-EHJ-2023\|ESC 2023]]) |
+| Lixisenatide | Once-daily SC GLP-1 RA | ELIXA: neutral for MACE superiority (primary PDF not ingested) | Excluded from CVD risk-reduction recommendations ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]) |
+| Exenatide ER | Once-weekly SC GLP-1 RA | EXSCEL: neutral for MACE superiority (primary PDF not ingested) | Excluded from CVD risk-reduction recommendations ([[sources/10-Cardiovascular-Disease-DiabetesCare-2027\|ADA 2027]]) |
+
+*(Do not combine any GLP-1 RA with a DPP-4 inhibitor; [[sources/Cardiovascular-Disease-Diabetes-EHJ-2023|ESC 2023]].)*
+
+### Semaglutide and Tirzepatide (Dedicated Spoke Profiles)
+
+Both preferred NuSH agents maintain full trial-level tables and dosing details in their dedicated entity pages:
+
+- **[[entities/Semaglutide|Semaglutide]] (GLP-1 RA; Ozempic, Wegovy, Rybelsus):** Once-weekly SC (0.25 mg titrated to 0.5-1.0 mg T2DM/CKD or 1.7-2.4 mg obesity) or daily oral (max 14 mg fasting). Proven across SUSTAIN-6 (T2DM MACE HR 0.74), [[sources/Semaglutide-Cardiovascular-Obesity-NEJM-2023|SELECT]] (obesity + CVD, no T2DM, MACE HR 0.80, NNT 67), [[sources/oral-semaglutide-soul-nejm-2025|SOUL]] (oral MACE HR 0.86, NNT 50; kidney HR 0.91 NS), [[sources/Semaglutide-Chronic-Kidney-NEJM-2024|FLOW]] (diabetic CKD kidney/CV composite HR 0.76, NNT 20), [[sources/semaglutide-stephfpef-nejm-2023|STEP-HFpEF]] / [[sources/semaglutide-stephfpef-dm-nejm-2024|DM]] (obesity-HFpEF symptoms), ESSENCE (MASH F2-F3), and STRIDE (PAD walking capacity per [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]]).
+- **[[entities/Tirzepatide|Tirzepatide]] (dual GIP/GLP-1 RA; Mounjaro, Zepbound):** Once-weekly SC (2.5 mg titrated to 5, 10, or 15 mg). Delivers up to -20.9% weight loss (SURMOUNT-1, 72 wk), first hard composite reduction in obesity-HFpEF in [[sources/tirzepatide-hfpef-summit-nejm-2025|SUMMIT]] (CV death or WHF HR 0.62, P=0.026; KCCQ +6.9), pre-cirrhotic MASH resolution (SYNERGY-NASH), and ADA 2027 Grade A for HF events in obese T2DM + HFpEF (10.46d). SURPASS-CVOT (cited by [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027]] without primary PDF here) and SURMOUNT-MMO (est. 2027) define broader MACE outcomes.
 
 | Parameter | Oral Semaglutide (Rybelsus) | Injectable Semaglutide (Ozempic / Wegovy) |
 | --- | --- | --- |
 | Bioavailability and dosing | • 0.4-1% bioavailability<br>• Max 14 mg daily (fasting, <=120 mL water, 30 min pre-meal) | • 89% bioavailability<br>• Once-weekly SC: 0.5-1.0 mg (T2DM) or 2.4 mg (obesity) |
-| Cardiovascular outcomes | • SOUL MACE HR 0.86 (P=0.006; NNT 50)<br>• Comparable MACE drop despite lower bioavailability | • SUSTAIN-6 HR 0.74; SELECT HR 0.80 (no T2DM, NNT 67)<br>• FLOW MACE HR 0.82 (T2DM + CKD) |
+| Cardiovascular outcomes | • SOUL MACE HR 0.86 (P=0.006; NNT 50)<br>• PIONEER 6 HR 0.79 (noninferior; ESC 2023) | • SUSTAIN-6 HR 0.74; SELECT HR 0.80 (no T2DM, NNT 67)<br>• FLOW MACE HR 0.82 (T2DM + CKD) |
 | Kidney outcomes and route | • SOUL kidney composite HR 0.91 (P=0.19; eGFR 73.8)<br>• Preferred when injection hesitancy exists | • FLOW kidney composite HR 0.76 (P=0.0003; eGFR 47.0)<br>• Preferred route for nephroprotection |
+
+### Retatrutide (Investigational Triple Agonist)
+
+Retatrutide (Eli Lilly; investigational) is a once-weekly subcutaneous triple agonist of GIP, GLP-1, and glucagon receptors adding increased energy expenditure and hepatic fat oxidation to incretin appetite suppression ([[sources/Retatrutide-Obesity-NEJM-2026|TRIUMPH-1 NEJM 2026]]). Phase 2 (n=338) showed -24.2% weight at 48 weeks with 12 mg, plus substantial phase 2a liver-fat reduction ([[sources/masld-nejm-2025|masld-nejm-2025]]).
+
+- **TRIUMPH-1 phase 3 obesity trial (n=2,339, no diabetes, 131 sites in 11 countries, mean age 48.4 y, 65.6% women, mean BMI 40.0, 77.4% BMI >=35):** Fixed escalation to 4, 9, or 12 mg SC weekly (up to two permanent reductions allowed for GI events in first 20 weeks, or anytime for poor intake, BMI <=22, or excessive loss). At week 80, primary treatment-regimen weight change was **-17.6%, -23.7%, and -25.0%** vs -3.9% placebo (differences -13.7, -19.8, -21.0 pp; P<0.001); efficacy estimand reached **-19.0%, -25.9%, and -28.3%** vs +2.2%. Weight loss >=35% occurred in 5.7-21.1% (vs 0.2%), BMI <30 in 40.1-57.1%, BMI <25 in 12.0-26.3%, and waist-to-height ratio <0.5 in 10.1-20.4%. In the ~500-participant week-104 extension, treatment-regimen loss reached -25.7% (4 mg), -28.7% (9 mg), and -29.9% (12 mg).
+- **Basket substudies:** In moderate-to-severe knee osteoarthritis (n=574), week-80 WOMAC pain fell -3.2, -3.5, and -3.6 vs -1.9 placebo (hybrid-treatment differences -1.6 and -1.8 for 9/12 mg; P<0.001; ITT differences -1.4 and -1.6). In obstructive sleep apnea (n=243, AHI >=15), apnea-hypopnea index dropped -22.9, -34.3, and -31.7 vs -9.9 events/h (hybrid differences -24.4 and -21.9 for 9/12 mg; P<0.001; ITT -24.7 and -22.5).
+- **Cardiometabolic effects:** Waist circumference -15.7 to -21.6 cm; SBP -7.6 to -10.4 mm Hg; triglycerides -30.9% to -38.0%; non-HDL cholesterol -16.7% to -21.9%; fasting insulin -43.1% to -54.5%; hsCRP -57.7% to -62.6%; prediabetes reversion to normoglycemia 89.4-93.2% vs 54.2% placebo.
+- **Safety and pipeline:** GI events led (nausea 28.6-42.4%, diarrhea 25.2-34.1%, constipation 23.8-26.1%, vomiting 10.6-25.3%); AE discontinuations 4.1%, 6.5%, and 11.1% vs 4.6% (for excessive weight loss: 0.3%, 1.0%, 5.3% vs 0%); SAEs 7.7%, 7.7%, 10.5% vs 5.5%. Distinctive signals included dose-dependent **dysesthesia** (5.1%, 12.3%, 12.5% vs 0.9%), injection-site reactions (5.5-12.2% vs 3.8%), hypotension (2.7-8.8% vs 0.9%), UTIs (7.5-8.7% vs 5.3%), and transient pulse rise peaking at week 20. No MTC or drug-induced liver injury occurred; adjudicated pancreatitis (1, 3, 4 vs 2) and MACE (1, 5, 3 vs 1) were too sparse for conclusions. **TRIUMPH-Outcomes (NCT06383390)** is evaluating CV and kidney outcomes.
+
+| Agent | Receptors | Weight Loss in Obesity Trials | Key Cardiovascular Data |
+| --- | --- | --- | --- |
+| [[entities/Semaglutide\|Semaglutide]] 2.4 mg | GLP-1 | ~15-17% at 68 wk | SELECT MACE HR 0.80; STEP-HFpEF KCCQ +7.8 |
+| [[entities/Tirzepatide\|Tirzepatide]] 15 mg | GIP + GLP-1 | ~20-22% at 72 wk | SUMMIT HFpEF composite HR 0.62 |
+| Retatrutide 12 mg (investigational) | GIP + GLP-1 + glucagon | ~25% at 80 wk (28.3% efficacy) | No CVOT yet; TRIUMPH-Outcomes ongoing |
+
+*(Indirect cross-trial comparison; populations, durations, and estimands differ.)*
 
 ### Nephroprotection (FLOW and SOUL)
 
@@ -85,23 +127,6 @@ The [[sources/weight-mx-acc-2025|2025 ACC Concise Clinical Guidance]] introduced
 - **Common and serious adverse events:** Dose-dependent gastrointestinal effects (nausea, vomiting, diarrhea, abdominal pain, constipation) peak during titration and drive discontinuation in 4.3-15% depending on formulation and trial (4.3-7.1% across obesity NuSH trials). Gallbladder disorders carry a small increased class risk (consider ursodiol in cholelithiasis). Acute pancreatitis incidence is low (~0.4% in SOUL; 0.6% vs 0.4% in FLOW), without excess malignancy at class level. Serious adverse events were lower overall in SOUL (47.9% vs 50.3%; P=0.02) and FLOW (49.6% vs 53.8%), driven by fewer cardiac and infectious events.
 - **Ophthalmic nuance:** FLOW reported more serious eye disorders with semaglutide (3.0% vs 1.7%), although systematically recorded diabetic retinopathy events were balanced (22.8% vs 22.5%) ([[sources/Semaglutide-Chronic-Kidney-NEJM-2024|FLOW]]).
 - **Contraindications (all NuSH therapies):** Personal or family history of medullary thyroid carcinoma (MTC), multiple endocrine neoplasia syndrome type 2 (MEN2), or hypersensitivity to product or excipients. Screening thyroid ultrasound is NOT required before initiation. Additional cautions include renal impairment and suicidal behavior/ideation ([[sources/weight-mx-acc-2025|ACC 2025]]).
-
-### Triple Agonism: Retatrutide
-
-Retatrutide (Eli Lilly; investigational) is a once-weekly subcutaneous triple agonist of GIP, GLP-1, and glucagon receptors adding increased energy expenditure and hepatic fat oxidation to incretin appetite suppression ([[sources/Retatrutide-Obesity-NEJM-2026|TRIUMPH-1 NEJM 2026]]). Phase 2 (n=338) showed -24.2% weight at 48 weeks with 12 mg, plus substantial phase 2a liver-fat reduction ([[sources/masld-nejm-2025|masld-nejm-2025]]).
-
-- **TRIUMPH-1 phase 3 obesity trial (n=2,339, no diabetes, 131 sites in 11 countries, mean age 48.4 y, 65.6% women, mean BMI 40.0, 77.4% BMI >=35):** Fixed escalation to 4, 9, or 12 mg SC weekly (up to two permanent reductions allowed for GI events in first 20 weeks, or anytime for poor intake, BMI <=22, or excessive loss). At week 80, primary treatment-regimen weight change was **-17.6%, -23.7%, and -25.0%** vs -3.9% placebo (differences -13.7, -19.8, -21.0 pp; P<0.001); efficacy estimand reached **-19.0%, -25.9%, and -28.3%** vs +2.2%. Weight loss >=35% occurred in 5.7-21.1% (vs 0.2%), BMI <30 in 40.1-57.1%, BMI <25 in 12.0-26.3%, and waist-to-height ratio <0.5 in 10.1-20.4%. In the ~500-participant week-104 extension, treatment-regimen loss reached -25.7% (4 mg), -28.7% (9 mg), and -29.9% (12 mg).
-- **Basket substudies:** In moderate-to-severe knee osteoarthritis (n=574), week-80 WOMAC pain fell -3.2, -3.5, and -3.6 vs -1.9 placebo (hybrid-treatment differences -1.6 and -1.8 for 9/12 mg; P<0.001; ITT differences -1.4 and -1.6). In obstructive sleep apnea (n=243, AHI >=15), apnea-hypopnea index dropped -22.9, -34.3, and -31.7 vs -9.9 events/h (hybrid differences -24.4 and -21.9 for 9/12 mg; P<0.001; ITT -24.7 and -22.5).
-- **Cardiometabolic effects:** Waist circumference -15.7 to -21.6 cm; SBP -7.6 to -10.4 mm Hg; triglycerides -30.9% to -38.0%; non-HDL cholesterol -16.7% to -21.9%; fasting insulin -43.1% to -54.5%; hsCRP -57.7% to -62.6%; prediabetes reversion to normoglycemia 89.4-93.2% vs 54.2% placebo.
-- **Safety and pipeline:** GI events led (nausea 28.6-42.4%, diarrhea 25.2-34.1%, constipation 23.8-26.1%, vomiting 10.6-25.3%); AE discontinuations 4.1%, 6.5%, and 11.1% vs 4.6% (for excessive weight loss: 0.3%, 1.0%, 5.3% vs 0%); SAEs 7.7%, 7.7%, 10.5% vs 5.5%. Distinctive signals included dose-dependent **dysesthesia** (5.1%, 12.3%, 12.5% vs 0.9%), injection-site reactions (5.5-12.2% vs 3.8%), hypotension (2.7-8.8% vs 0.9%), UTIs (7.5-8.7% vs 5.3%), and transient pulse rise peaking at week 20. No MTC or drug-induced liver injury occurred; adjudicated pancreatitis (1, 3, 4 vs 2) and MACE (1, 5, 3 vs 1) were too sparse for conclusions. **TRIUMPH-Outcomes (NCT06383390)** is evaluating CV and kidney outcomes.
-
-| Agent | Receptors | Weight Loss in Obesity Trials | Key Cardiovascular Data |
-| --- | --- | --- | --- |
-| [[entities/Semaglutide\|Semaglutide]] 2.4 mg | GLP-1 | ~15-17% at 68 wk | SELECT MACE HR 0.80; STEP-HFpEF KCCQ +7.8 |
-| [[entities/Tirzepatide\|Tirzepatide]] 15 mg | GIP + GLP-1 | ~20-22% at 72 wk | SUMMIT HFpEF composite HR 0.62 |
-| Retatrutide 12 mg (investigational) | GIP + GLP-1 + glucagon | ~25% at 80 wk (28.3% efficacy) | No CVOT yet; TRIUMPH-Outcomes ongoing |
-
-*(Indirect cross-trial comparison; populations, durations, and estimands differ.)*
 
 ## Other Subtopics & Evidences
 
@@ -162,3 +187,5 @@ Issued at 2025 US drug prices to guide health-system policy rather than individu
 - [[sources/Cardiovascular-Kidney-Metabolic-Circ-2026|2026 AHA/ACC/ADA/ASN CKM Syndrome Guideline]]
 - [[sources/10-Cardiovascular-Disease-DiabetesCare-2027|ADA 2027 Standards of Care: Section 10]]
 - [[sources/Executive-Summary-KDIGO-KidneyInt-2024|KDIGO 2024 CKD Guideline Executive Summary]]
+- [[sources/Cardiovascular-Disease-Diabetes-EHJ-2023|2023 ESC Guidelines for CVD in Diabetes]]
+- [[sources/cardiorenal-aha-2019|2019 AHA Cardiorenal Syndrome Scientific Statement]]

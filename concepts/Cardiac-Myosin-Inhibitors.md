@@ -40,6 +40,22 @@ Both agents bind cardiac myosin to inhibit myosin ATPase, decrease active actin-
 | **Nonobstructive HCM RCTs** | ODYSSEY-HCM (negative on both co-primary endpoints) | ACACIA-HCM (positive on both co-primary endpoints) |
 | **Head-to-head trial** | None | None |
 
+### Mavacamten (Camzyos / MYK-461)
+
+- **Pharmacology and metabolism:** First-in-class selective cardiac myosin ATPase inhibitor with a steeper exposure-response curve, slower washout, and CYP2C19/CYP3A4 metabolism that creates clinically important drug-drug interactions.
+- **Dosing and REMS surveillance:** EXPLORER-HCM used 5 to 15 mg daily and ODYSSEY-HCM used 1, 2.5, 5, 10, and 15 mg (core-lab LVEF-guided). Mandatory US REMS oversight requires serial echocardiography; persistent LVEF <50% mandates interruption regardless of symptoms (5.7% attributable; 7 to 10% including confounders in obstructive HCM).
+- **Phase 3 evidence:** Positive in obstructive HCM ([[sources/mavacamten-explorer-hcm-lancet-2020|EXPLORER-HCM]]: peak VO2 + NYHA composite 37% vs 17%, P=0.0005; [[sources/esc-cmp-2023|VALOR-HCM]]: SRT avoidance at 16 and 32 weeks), but negative in nonobstructive HCM ([[sources/mavacamten-odysseyhcm-nejm-2025|ODYSSEY-HCM]]: peak VO2 +0.47 mL/kg/min, P=0.07; KCCQ-CSS +2.7, P=0.06; LVEF <50% 21.5% vs 1.7%).
+- **Contraindications and restrictions:** Adults only; contraindicated in pregnancy due to teratogenicity (AHA Class III: Harm); avoid disopyramide co-use due to absent safety data (beta-blocker or non-DHP CCB co-use permitted).
+- **When to choose:** Add-on therapy for symptomatic obstructive HCM persisting despite beta-blocker or non-DHP CCB (AHA 2024 Class I, Level B-R at step 3; ESC 2023 Class IIa, Level A at step 4); not endorsed for nonobstructive HCM.
+
+### Aficamten (CK-3773274)
+
+- **Pharmacology and kinetics:** Next-generation selective allosteric cardiac myosin inhibitor with a shallow exposure-response curve, no clinically important drug-drug interactions, and rapid 4-week reversal on washout (no formal CYP-driven REMS burden noted).
+- **Dosing and LVEF profile:** Started at 5 mg daily and titrated up to 20 mg daily by echocardiographic LVEF (76% in MAPLE-HCM and 55.8% in ACACIA-HCM reached 15 to 20 mg); transient LVEF <50% occurred in 1% (MAPLE-HCM) to 3.5% (SEQUOIA-HCM) vs 10.5% in nonobstructive ACACIA-HCM.
+- **Phase 3 evidence:** Positive in obstructive HCM both as add-on ([[sources/aficamten-sequoiahcm-nejm-2024|SEQUOIA-HCM]]: peak VO2 +1.7 mL/kg/min vs placebo, P<0.001) and as monotherapy ([[sources/aficamten-maplehcm-nejm-2025|MAPLE-HCM]]: peak VO2 +2.3 mL/kg/min vs metoprolol, P<0.001). In nonobstructive HCM ([[sources/aficamten-acaciahcm-nejm-2026|ACACIA-HCM]]), both co-primary endpoints were met below conventional MCIDs (KCCQ-CSS +3.0 vs 5-point MCID, P=0.02; peak VO2 +0.67 vs 1.0 mL/kg/min MCID, P=0.003).
+- **Restrictions and class precautions:** Updated guideline sequences have not yet independently positioned aficamten; shares class precautions for serial LVEF surveillance, pregnancy contraindication, and avoiding disopyramide co-use (though SEQUOIA-HCM enrolled 13% on background disopyramide).
+- **When to choose:** Option for symptomatic obstructive HCM where CYP2C19/CYP3A4 drug interactions, steep titration kinetics, or beta-blocker intolerance limit therapy; nonobstructive HCM use remains unendorsed pending evaluation of sub-MCID gains versus 10.5% LVEF <50%.
+
 ### Obstructive HCM Pivotal Trials
 
 | Trial (Agent) | Design & Size | Population | Primary Endpoint | Key Secondary Endpoints | LVEF <50% / Safety |
