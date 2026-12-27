@@ -111,7 +111,7 @@ Arrhythmogenesis combines three interlocking mechanisms: directional ion channel
 
 ### Entities & Concepts
 - **Parent hub & siblings:** [[entities/HCM|Hypertrophic Cardiomyopathy (HCM)]], [[concepts/HCM-Management|HCM Management]], [[concepts/HCM-Risk-SCD|HCM Risk-SCD]]
-- **Genes & molecular biology:** [[entities/MYBPC3|MYBPC3]], [[entities/MYH7|MYH7]], [[entities/RYR2|RYR2]], [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]], [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Haploinsufficiency]]
+- **Genes & molecular biology:** [[entities/MYBPC3|MYBPC3]], [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]], [[entities/RYR2|RYR2]], [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]], [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Haploinsufficiency]]
 - **Electrophysiology & models:** [[concepts/Electrical-Remodeling|Electrical Remodeling]], [[concepts/Cardiac-Action-Potential|Cardiac Action Potential]], [[concepts/Channelopathies|Channelopathies]], [[concepts/Sudden-Cardiac-Death|Sudden Cardiac Death]], [[concepts/Late-Gadolinium-Enhancement|Late Gadolinium Enhancement]], [[concepts/iPSC-Derived-Cardiomyocytes|iPSC-Derived Cardiomyocytes]], [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]]
 
 ### Key Sources

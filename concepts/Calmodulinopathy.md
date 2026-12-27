@@ -67,7 +67,7 @@ Because all three *CALM* genes encode identical protein with distinct nucleotide
 
 ### Related Topics
 - [[concepts/Channelopathies]] · [[concepts/Cardiogenetics]]
-- [[entities/Long-QT-Syndrome]] · [[entities/CPVT]] · [[entities/RYR2]] · [[entities/KCNQ1]]
+- [[entities/Long-QT-Syndrome]] · [[entities/CPVT]] · [[entities/RYR2]] · [[entities/Long-QT-Syndrome|KCNQ1]]
 - [[concepts/Cardiac-Action-Potential]] · [[concepts/HCM-Mechanism]] · [[concepts/iPSC-Derived-Cardiomyocytes]]
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow]] · [[concepts/Sudden-Cardiac-Death]]
 - [[concepts/SupRep-Therapy]] · [[concepts/Gene-Silencing-Therapy]]

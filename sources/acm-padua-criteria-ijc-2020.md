@@ -103,8 +103,8 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; biventricular ACM; Padua criteria; ca
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - [[entities/NDLVC]]
-- [[entities/DSP]]
-- [[entities/FLNC]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]]
 - [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSG2]]
 - [[entities/PKP2]]
 

@@ -81,8 +81,8 @@ Beta-blockers cut postpartum major cardiac events from **`3.7%` to `0.8%`**; in 
 - [[entities/Long-QT-Syndrome]]: Core LQTS entity page
 - [[concepts/Torsades-de-Pointes]]: TdP pathophysiology and acute treatment
 - [[concepts/Left-Cardiac-Sympathetic-Denervation]]: Pre-pregnancy LCSD indications
-- [[entities/KCNH2]]: LQT2 (highest postpartum risk)
-- [[entities/KCNQ1]]: LQT1
+- [[entities/Long-QT-Syndrome|KCNH2]]: LQT2 (highest postpartum risk)
+- [[entities/Long-QT-Syndrome|KCNQ1]]: LQT1
 - [[entities/SCN5A]]: LQT3 (mexiletine/ranolazine)
 - [[concepts/Sudden-Cardiac-Death]]: SCD prevention
 

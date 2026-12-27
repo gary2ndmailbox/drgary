@@ -65,7 +65,7 @@ In 4,782 patients tested with a broad combined CMP + arrhythmia panel (up to 150
 ### Related Topics
 - [[concepts/Cardiogenetics]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Incidental-and-Secondary-Cardiovascular-Variants]] · [[concepts/DTC-Genetic-Testing]]
 - [[entities/Cardiomyopathy]] · [[entities/HCM]] · [[entities/DCM]] · [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[entities/RCM]]
-- [[entities/LMNA]] · [[entities/TTN]] · [[entities/MYBPC3]] · [[entities/MYH7]] · [[entities/PKP2]] · [[entities/DSP]] · [[entities/FLNC]] · [[entities/PLN]] · [[entities/RBM20]]
+- [[entities/LMNA]] · [[entities/TTN]] · [[entities/MYBPC3]] · [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] · [[entities/PKP2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] · [[entities/NDLVC|PLN]] · [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|RBM20]]
 - [[concepts/Mitochondrial-Cardiomyopathy]] · [[concepts/Genetic-Testing-in-Arrhythmias]] · [[concepts/Genetic-Testing-in-AF]] · [[entities/ATTR-Amyloidosis]] · [[entities/Anderson-Fabry-Disease]] · [[concepts/Fabry-Cardiomyopathy]]
 
 ### Sources

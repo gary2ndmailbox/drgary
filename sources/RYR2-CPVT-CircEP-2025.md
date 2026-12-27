@@ -113,7 +113,7 @@ exons, humans, incidence, phenotype, treatment outcome
 ## Key Entities Mentioned
 - [[entities/RYR2]] — 263 variants cataloged; domain-specific structure-function analysis; calstabin2 binding; PKA phosphorylation at Ser2808
 - [[entities/CPVT]] — 964-patient clinical database; median onset 11y; variant-specific treatment responses
-- [[entities/CASQ2]] — second CPVT gene (~5%, AR); calsequestrin-2 in RYR2 calcium release unit
+- [[entities/CPVT|CASQ2]] — second CPVT gene (~5%, AR); calsequestrin-2 in RYR2 calcium release unit
 - [[entities/Flecainide]] — most common add-on antiarrhythmic; mechanism debate (Na⁺ channel vs direct RYR2 inhibition)
 
 ## Wiki Pages Updated

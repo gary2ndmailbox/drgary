@@ -93,7 +93,7 @@ A **"multiple hit" vasculohormonal model** explains postpartum predominance:
 - [[concepts/Preeclampsia]]: Preeclampsia `aOR 3.3` for PPCM
 - [[concepts/Adverse-Pregnancy-Outcomes]]: Disparities and fourth-trimester follow-up
 - [[entities/Heart-Failure]]: Acute HF and GDMT foundations
-- [[entities/TTN]] · [[entities/FLNC]] · [[entities/DSP]]: Key cardiomyopathy genes
+- [[entities/TTN]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]]: Key cardiomyopathy genes
 
 ### Sources
 - [[sources/CV-Disease-Pregnancy-EHJ-2025]]

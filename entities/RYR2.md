@@ -76,7 +76,7 @@ Variant-level therapy response (small n=4–94): beta-blocker effectiveness was 
 
 ### Related Topics
 - [[concepts/Channelopathies]] · [[concepts/Cardiogenetics]]
-- [[entities/CPVT]] · [[entities/CASQ2]] · [[entities/Flecainide]] · [[concepts/Calmodulinopathy]]
+- [[entities/CPVT]] · [[entities/CPVT|CASQ2]] · [[entities/Flecainide]] · [[concepts/Calmodulinopathy]]
 - [[entities/HCM]] · [[entities/MYBPC3]] · [[entities/Idiopathic-Ventricular-Fibrillation]] · [[concepts/Early-Onset-Atrial-Fibrillation]]
 - [[concepts/VT-Management]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow]]
 - [[concepts/Cardiac-Gene-Editing]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Gene-Silencing-Therapy]]

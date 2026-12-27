@@ -72,7 +72,7 @@ In reperfused STEMI, **23–44% show non-diagnostic ECGs** over 5 years despite 
 - [[entities/Cardiomyopathy]] (master hub integrating CMR across all five phenotypes)
 - [[entities/HCM]] · [[concepts/HCM-Risk-SCD]] · [[entities/DCM]] · [[entities/NDLVC]] · [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] · [[entities/RCM]]
 - [[entities/Anderson-Fabry-Disease]] · [[entities/ATTR-Amyloidosis]] · [[concepts/Cardiac-Amyloidosis-Imaging]]
-- [[entities/DSP]] · [[entities/LMNA]] · [[entities/PLN]] · [[concepts/VA-Risk-Stratification-DCM]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]] · [[entities/LMNA]] · [[entities/NDLVC|PLN]] · [[concepts/VA-Risk-Stratification-DCM]]
 - [[concepts/Myocardial-Viability]] · [[concepts/Q-Wave-Remodeling]] · [[concepts/Atrial-Cardiomyopathy]]
 - [[concepts/Immune-Mediated-Myocardial-Inflammation]] · [[concepts/Cancer-Therapy-Related-CV-Toxicity]]
 

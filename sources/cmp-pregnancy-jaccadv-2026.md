@@ -137,7 +137,7 @@ Arrhythmogenic cardiomyopathy · genetic cardiomyopathy · peripartum cardiomyop
 
 ## Key Entities Mentioned
 
-[[entities/Peripartum-Cardiomyopathy]] · [[entities/HCM]] · [[entities/DCM]] · [[entities/NDLVC]] · [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] · [[entities/LMNA]] · [[entities/TTN]] · [[entities/FLNC]] · [[entities/PKP2]] · [[entities/MYBPC3]] · [[entities/MYH7]] · [[entities/DSP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]] · [[entities/PLN]] · [[entities/SCN5A]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|JUP]]
+[[entities/Peripartum-Cardiomyopathy]] · [[entities/HCM]] · [[entities/DCM]] · [[entities/NDLVC]] · [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] · [[entities/LMNA]] · [[entities/TTN]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] · [[entities/PKP2]] · [[entities/MYBPC3]] · [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]] · [[entities/NDLVC|PLN]] · [[entities/SCN5A]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|JUP]]
 
 Named but unlinked: *BAG3* · *RBM20* · *DSG2* · *DSC2* · *TNNI3* · *TNNT2* · *TPM1* · *MYL2* · *MYL3* · *ACTC1* · *TNNC1* · *MYH6* · *JPH2* · *DMD* · *DMD*-DCM · CARPREG II · PGT-M · PULSE · REBIRTH
 
@@ -151,6 +151,6 @@ Named but unlinked: *BAG3* · *RBM20* · *DSG2* · *DSC2* · *TNNI3* · *TNNT2* 
 - [[entities/Peripartum-Cardiomyopathy]] — universal genetic counselling, subsequent-pregnancy recovery thresholds
 - [[entities/HCM]] — LVOTO, myosin inhibitor teratogenicity, assisted second stage
 - [[entities/DCM]] — mWHO III/IV thresholds and pre-pregnancy LVEF
-- [[entities/FLNC]] — the Case 1 genotype and its penetrance
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] — the Case 1 genotype and its penetrance
 - [[concepts/Cascade-Family-Screening]] — reproductive cascade and PGT-M eligibility
 - [[wiki/wikiindex]] · [[wiki/sourceindex]]

@@ -105,9 +105,9 @@ Every 5-unit BMI increment confers a 16% higher SCD risk, mediated by LV hypertr
 - [[entities/Idiopathic-Ventricular-Fibrillation]]
 - [[entities/Early-Repolarization-Syndrome]]
 - [[entities/Andersen-Tawil-Syndrome]]
-- [[entities/PLN]]
+- [[entities/NDLVC|PLN]]
 - [[entities/LMNA]]
-- [[entities/FLNC]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]]
 - [[entities/Obesity]]
 - [[entities/Atrial-Fibrillation|epicardial adipose tissue arrhythmogenesis]]
 

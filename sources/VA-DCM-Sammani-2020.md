@@ -112,8 +112,8 @@ Dilated cardiomyopathy; Sudden cardiac death; Implantable cardiac-defibrillator;
 ## Key Entities Mentioned
 - [[entities/DCM]] — primary subject; multi-parameter risk stratification needed for ICD candidacy
 - [[entities/LMNA]] — significantly associated with VA; non-pooled but meta-analysed by reference 12
-- [[entities/PLN]] — significantly associated with VA; non-pooled; 82% VA/SCD in FLNC cohort
-- [[entities/FLNC]] — truncating variants: 82% VA/SCD rate in cohort studies
+- [[entities/NDLVC|PLN]] — significantly associated with VA; non-pooled; 82% VA/SCD in FLNC cohort
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] — truncating variants: 82% VA/SCD rate in cohort studies
 
 ## Wiki Pages Updated
 - wiki/sources/VA-DCM-Sammani-2020.md — created

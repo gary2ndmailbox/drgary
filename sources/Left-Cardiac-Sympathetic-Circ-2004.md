@@ -110,8 +110,8 @@ Across 85 patients with paired ECGs, QTc shortened by a mean of 39±54 ms (P<0.0
 
 ## Key Entities Mentioned
 - [[entities/Long-QT-Syndrome]]
-- [[entities/KCNQ1]]
-- [[entities/KCNH2]]
+- [[entities/Long-QT-Syndrome|KCNQ1]]
+- [[entities/Long-QT-Syndrome|KCNH2]]
 - [[entities/SCN5A]]
 - [[entities/ICD]]
 - Jervell and Lange-Nielsen syndrome

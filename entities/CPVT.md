@@ -2,8 +2,8 @@
 dg-publish: true
 title: "Catecholaminergic Polymorphic Ventricular Tachycardia (CPVT)"
 tags: [channelopathies, inherited-arrhythmias, sudden-cardiac-death, CPVT]
-last_updated: 2026-12-26
-aliases: ["Catecholaminergic Polymorphic Ventricular Tachycardia", "CPVT"]
+last_updated: 2026-12-27
+aliases: ["Catecholaminergic Polymorphic Ventricular Tachycardia", "CPVT", "CASQ2", "Calsequestrin-2", "CSQ2", "CPVT2 Gene"]
 summary: "Inherited calcium-handling arrhythmia presenting with exercise- or emotion-triggered bidirectional or polymorphic VT and a normal resting ECG, managed sequentially with nonselective beta-blockers, flecainide, left cardiac sympathetic denervation, and last-resort ICD."
 ---
 
@@ -13,7 +13,7 @@ summary: "Inherited calcium-handling arrhythmia presenting with exercise- or emo
 
 Catecholaminergic polymorphic ventricular tachycardia (CPVT) is a lethal inherited arrhythmia defined by exercise- or emotion-triggered bidirectional or polymorphic ventricular tachycardia (VT) in a structurally normal heart with a normal resting QT interval. Gain-of-function *RYR2* variants (60–70%) and rarer *CASQ2*, *TECRL*, *TRDN*, or calmodulin defects drive diastolic calcium leak and triggered arrhythmias. Management escalates stepwise from nonselective beta-blockade to flecainide, left cardiac sympathetic denervation (LCSD), and last-resort implantable cardioverter-defibrillator (ICD) therapy.
 
-- Companion topics: [[entities/RYR2|RYR2]], [[entities/CASQ2|CASQ2]], [[entities/Flecainide|Flecainide]], [[concepts/Left-Cardiac-Sympathetic-Denervation|Left Cardiac Sympathetic Denervation]], [[concepts/Calmodulinopathy|Calmodulinopathy]].
+- Companion topics: [[entities/RYR2|RYR2]], [[entities/Flecainide|Flecainide]], [[concepts/Left-Cardiac-Sympathetic-Denervation|Left Cardiac Sympathetic Denervation]], [[concepts/Calmodulinopathy|Calmodulinopathy]].
 
 ## Summary of Guidelines and Expert Consensus
 
@@ -34,16 +34,16 @@ CPVT has an estimated prevalence of ~1:10,000 (1:20,000 in some consensus tables
 | Gene | Subtype | Inheritance | Share | ClinGen Status | Primary Defect / Route to DAD |
 | --- | --- | --- | --- | --- | --- |
 | *RYR2* | CPVT1 | AD | 60–70% | Definitive | Gain-of-function (96% missense); diastolic SR Ca²⁺ leak → NCX1 inward current |
-| *CASQ2* | CPVT2 | AR (AD rare) | 2–5% | Definitive (AR); Moderate (AD) | Two-hit loss of luminal buffering + RYR2 inhibition via triadin/junctin; earlier/BB-resistant |
-| *TECRL* | CPVT3 | AR | <1% | Definitive | ER oxidoreductase loss lowers RYR2/CASQ2 protein; CPVT/LQTS overlap |
-| *TRDN* | CPVT5 | AR | <1% | Definitive | Triadin loss disrupts dyad/calcium release unit |
+| *CASQ2* (1p13.1) | CPVT2 | AR (AD rare) | 2–5% | Definitive (AR, 01/2021); Moderate (AD); **Disputed (HCM, 05/2022)**; ACMG SF CV | Two-hit loss of Ca²⁺-dependent polymerization: (1) luminal buffering + (2) tonic RyR2 inhibition via triadin/junctin; **100% penetrance**, earlier onset, BB-resistant, rare neurologic features |
+| *TECRL* | CPVT3 | AR | <1% | Definitive | ER oxidoreductase loss reduces both RyR2 and CASQ2; distinctive CPVT + LQTS overlap |
+| *TRDN* | CPVT5 / TKOS | AR | <1% | Definitive | Anchors CASQ2 to RyR2; loss reduces RyR2, CASQ2, and junctin together (CPVT/LQTS arrest phenotype) |
 | *CALM1/2/3* | CPVT4/6 | AD | <1% | Moderate (*CALM1/3*; Strong in 2022 consensus) | Apo-calmodulin fails to stabilize RYR2 closed state; neonatal bidirectional VT |
 | *PKP2*, *KCNJ2*, *ANK2* | Mimics | Variable | Rare | Disputed (01/2021) | Phenocopies only (*PKP2*-ARVC, ATS); not causal CPVT without corroboration |
 
 Sources: [[sources/clingen-summary-2026-05-09|ClinGen 2026]] (high); [[sources/membrane-potential-physrev-2021|Phys Rev 2021]] (very high); [[sources/calm-fcvm-2018|Calmodulin FCVM 2018]] (high); [[sources/genetics-va-fcvm-2022|Genetics VA Front CVM 2022]] (medium).
 
 - **Penetrance and diagnostic yield:** Overall penetrance is 63–78% (75–80% *RYR2*; 100% biallelic *CASQ2*; ~1/3 of heterozygous *CASQ2* carriers meet criteria). Genetic yield is **60% in strong phenotypes (score >3.5)** versus **15–20% in less typical phenotypes**; ~1/3 remain genotype-negative, so a negative panel never excludes CPVT ([[sources/Rhythm-Rhythm-Asia-Europace-2022|2022 Genetic Consensus]]; [[sources/inherited-arrhythmias-nrdp-2020|NRDP 2020]], very high).
-- ***RYR2* background noise and exome pitfalls:** Rare *RYR2* missense variants occur in **slightly >3% of healthy controls** (false positive ~1 in 6 vs 1:20 in strong phenotype; score >3.5 upgrades VUS with 95% confidence). In 6,517 unselected exomes, 8.8% carried rare *RYR2*/*CASQ2* variants (97.7% VUS) vs 6.0% ExAC controls, and **0 of 140** low-pretest pediatric referrals had clinical CPVT ([[sources/cpvt-exome-circep-2017|Circ EP 2017]], high). Use targeted panels covering all 105 *RYR2* exons, never opportunistic exome interpretation.
+- ***RYR2*/*CASQ2* background noise and exome pitfalls:** Rare *RYR2* missense variants occur in **slightly >3% of healthy controls** (false positive ~1 in 6 vs 1:20 in strong phenotype; score >3.5 upgrades VUS with 95% confidence). In 6,517 unselected exomes, 8.8% carried rare *RYR2*/*CASQ2* variants (97.7% VUS; *CASQ2* = 15.5% [8.6% LP, all heterozygous without clinical CPVT]) vs 6.0% ExAC controls, and **0 of 140** low-pretest pediatric referrals had clinical CPVT ([[sources/cpvt-exome-circep-2017|Circ EP 2017]], high). Do not over-call isolated heterozygous *CASQ2* exome findings; use targeted panels covering all 105 *RYR2* exons.
 - **Opposite *RYR2* phenotype:** Loss-of-function *RYR2* variants cause **calcium release deficiency syndrome (CRDS)** (short-coupled torsades at rest, exon 3 deletion LVNC overlap), not CPVT; variant direction cannot be inferred from position alone ([[sources/arrhythmia-genetics-mgenetik-2025|mgenetik 2025]], high).
 
 ### Diagnosis, Exercise Testing, and Giudicessi Scorecard
@@ -101,7 +101,7 @@ CPVT management follows a strict escalation sequence designed to suppress adrene
 
 ## Other Subtopics & Evidences
 
-- **Emerging gene therapies and clinical trial:** Because *RYR2* (~15,000 nt) exceeds AAV packaging (~4.7 kb), strategies target pathway modulation or editing rather than full replacement ([[sources/gene-therapy-arrhythmia-2025|Gene Therapy 2025]], high; [[sources/gene-therapy-arrhythmia-cjca-2026|CJC 2026]], high; [[sources/gene-editing-cv-tcm-2025|TCM 2025]], medium). Preclinically, **AAV9-*CASQ2*** abolished VT in CPVT2 mice (>85% R33Q reduction ≥1 y) and suppressed *RYR2*-CPVT1 (1.5–2× WT target); CaMKII inhibitory peptide (AIP) worked in R176Q mice; allele-specific siRNA reached ~60% knockdown; **CRISPR-SaCas9** achieved 41% editing (0/7 vs 7/8 arrhythmic). In humans, Phase Ib **NCT07148089** tests **AAV8-*CASQ2*** in *RYR2*-CPVT1 (~18 patients; adult dose-finding then ages 7–17; day-180 exercise arrhythmia score endpoint; 5-yr follow-up; ICD required in first 2 per cohort).
+- **Emerging gene therapies and clinical trial (*CASQ2* lead target):** Because *RYR2* (~15,000 nt) exceeds AAV packaging (~4.7 kb), strategies target pathway modulation or editing rather than full replacement ([[sources/gene-therapy-arrhythmia-2025|Gene Therapy 2025]], high; [[sources/gene-therapy-arrhythmia-cjca-2026|CJC 2026]], high; [[sources/gene-editing-cv-tcm-2025|TCM 2025]], medium). Preclinically, **AAV9-*CASQ2*** (Denegri 2012/2014) abolished VT in *CASQ2*-KO mice (≥3 mo) and achieved **>85% reduction ≥1 y** in R33Q mice (**>33% transduction** needed in D307H to abolish VT), plus suppressed *RYR2*-CPVT1 (AAV9-*TRDN* also rescues *CASQ2*-deficient mice); CaMKII inhibitory peptide (AIP) and engineered CaM worked in KO/R33Q/R176Q models (engineered CaM carries theoretical proarrhythmic risk given *CALM1–3* lethality); allele-specific *CASQ2*-R33Q siRNA achieved ~60% knockdown but required 3 injections q2wk (poor durability); **CRISPR-SaCas9** achieved 41% editing (0/7 vs 7/8 arrhythmic). **Defect-class nuance:** *CASQ2* dimerization-blocking variants are degraded (amenable to WT overexpression), whereas polymerization-blocking variants stay in the SR as dominant-negative "poison peptides" whose rescue by overexpression remains untested. In humans, Phase Ib **NCT07148089** tests **IV AAV8-*CASQ2*** (shifted from preclinical AAV9) in ~18 *RYR2*-CPVT1 patients (2 adult cohorts + ages 7–17; day-180 exercise VA score; 5-yr follow-up; ICD required in first 2 per cohort).
 - **Differential diagnosis and bereavement care:** Distinguish bidirectional VT from [[entities/Andersen-Tawil-Syndrome|Andersen-Tawil syndrome]] ([[concepts/VT-Management|VT Management]]). Address psychological morbidity in young-SCD families (21% prolonged grief, 44% PTSD) via formal referral (COR 1, LOE B-NR) ([[sources/Investigation-Decedents-Sudden-HR-2021|APHRS/HRS 2020]]).
 
 ## Knowledge Gaps
@@ -110,13 +110,12 @@ CPVT management follows a strict escalation sequence designed to suppress adrene
 - **ICD paradox and hierarchy:** Shocks worsen CPVT through adrenergic storms, yet aborted arrest remains ESC Class I for ICD (2022) alongside Class IIa for syncope/VT on maximal therapy. Optimal balance between triple therapy and device protection remains unresolved.
 - **Unresolved pathophysiology and therapy targets:** The wedge (reentry/anti-dispersion) and His-Purkinje (DAD focus) models coexist; flecainide's mechanism spans 3 hypotheses; and optimal ablation targets (RVOT vs LV basal anterior/septal/biventricular) lack prospective mapping validation.
 - **Asymptomatic carriers and variant-specific dosing:** One-third lack a known gene, and lifelong prophylactic beta-blockade in asymptomatic carriers lacks validated risk clearance ("wholly unsatisfying," [[sources/inherited-arrhythmias-nrdp-2020|NRDP 2020]]). Variant-specific outcomes (n=3–91) and intragenic penetrance extremes (p.M3978I vs p.G155R) are too thin for guideline-level prescriptions.
-- **Gene therapy safety margin:** *RYR2*-silencing strategies risk inducing loss-of-function CRDS, yet neither preclinical studies nor NCT07148089 screen for organ-level CRDS; AD *CASQ2* poison-peptide variants remain untested for overexpression rescue, and pregnancy data rest on a single study.
+- **Gene therapy safety margin & heterozygote paradox:** *RYR2*-silencing strategies risk inducing loss-of-function CRDS, yet neither preclinical studies nor NCT07148089 screen for organ-level CRDS; AD *CASQ2* polymerization-defective poison-peptide variants and human *CASQ2*:*TRDN*:*ASPH* stoichiometry remain untested; reconciling ~1/3 heterozygous *CASQ2* penetrance in consensus reviews against frequent benign-acting WES heterozygotes remains unresolved; and pregnancy data rest on a single study.
 
 ## Related Topics & Sources
 
 ### Related Topics
 - [[entities/RYR2|RYR2]]
-- [[entities/CASQ2|CASQ2]]
 - [[entities/Flecainide|Flecainide]]
 - [[entities/ICD|ICD]]
 - [[entities/Andersen-Tawil-Syndrome|Andersen-Tawil Syndrome]]
@@ -163,3 +162,7 @@ CPVT management follows a strict escalation sequence designed to suppress adrene
 - [[sources/gene-therapy-arrhythmia-2025|Gene Therapy Arrhythmia 2025]]
 - [[sources/gene-therapy-arrhythmia-cjca-2026|Gene Therapy Arrhythmia CJC 2026]]
 - [[sources/gene-editing-cv-tcm-2025|Gene Editing TCM 2025]]
+- [[sources/aav-gene-therapy-arrhythmia-hr-2024|AAV Gene Therapy HR 2024]]
+- [[sources/genetic-test-aha-2020|AHA 2020 Genetic Testing]]
+- [[sources/incident-gene-aha-2023|AHA 2023 Secondary Findings]]
+- [[sources/consumer-genetictest-aha-2025|AHA 2025 DTC Genetic Testing]]

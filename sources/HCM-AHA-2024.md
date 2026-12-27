@@ -228,7 +228,7 @@ AHA Scientific Statements · athlete · atrial fibrillation · cardiac myosin in
 - [[entities/HCM]] — primary subject
 - [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] — Class I second-line obstructive HCM; contraindicated in pregnancy
 - [[entities/MYBPC3]] — most common HCM gene
-- [[entities/MYH7]] — second most common HCM gene
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] — second most common HCM gene
 - [[entities/Atrial-Fibrillation]] — major morbidity in HCM; anticoagulation required regardless of CHA2DS2-VASc
 
 ## Limitations of the Document

@@ -128,7 +128,7 @@ Penetrance was assessed in the 52 genotype-positive participants by AF genetic s
 
 ## Key Entities Mentioned
 
-[[entities/TTN]] · [[entities/LMNA]] · [[entities/SCN5A]] · [[entities/PKP2]] · [[entities/FLNC]] · [[entities/DSP]] · [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|EMD]] · [[entities/MYH7]] · [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH6]] · [[entities/KCNQ1]] · [[entities/ATTR-Amyloidosis]] · [[entities/HCM]] · [[entities/DCM]] · [[entities/Atrial-Fibrillation]]
+[[entities/TTN]] · [[entities/LMNA]] · [[entities/SCN5A]] · [[entities/PKP2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]] · [[concepts/Atrial-and-Nuclear-Envelope-Cardiomyopathy-Genes|EMD]] · [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] · [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH6]] · [[entities/Long-QT-Syndrome|KCNQ1]] · [[entities/ATTR-Amyloidosis]] · [[entities/HCM]] · [[entities/DCM]] · [[entities/Atrial-Fibrillation]]
 
 Named but unlinked: HFE · CPT2 · LZTR1 · TRPM4 · MYBPC3 · GJA5 · HARMS2-AF
 

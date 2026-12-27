@@ -147,7 +147,7 @@ The guideline assigns pathogenic criteria as very strong (`PVS1`), strong (`PS1`
 
 ## Key Entities Mentioned
 
-- [[entities/MYH7]]
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]]
 - [[entities/HCM]]
 - ClinVar
 - ExAC

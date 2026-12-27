@@ -173,7 +173,7 @@ At the same time, clinicians reading this December 2026 reaffirmation should rec
 - [[entities/Atrial-Fibrillation]], [[concepts/Catheter-Ablation-AF]], surgical maze procedure
 - [[concepts/VT-in-HCM]] (sustained monomorphic VT, NSVT, ventricular fibrillation, ventricular flutter)
 - [[concepts/Late-Gadolinium-Enhancement]], CMR, transthoracic echocardiography, exercise stress testing, CPET
-- [[entities/MYH7]], [[entities/MYBPC3]], *TNNI3*, *TNNT2*, *TPM1*, *MYL2*, *MYL3*, *ACTC1*
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]], [[entities/MYBPC3]], *TNNI3*, *TNNT2*, *TPM1*, *MYL2*, *MYL3*, *ACTC1*
 - [[concepts/Fabry-Cardiomyopathy]] / [[entities/Anderson-Fabry-Disease]] (*GLA*), [[concepts/Danon-Disease]] (*LAMP2*), *PRKAG2*, [[entities/ATTR-Amyloidosis]], [[concepts/Mitochondrial-Cardiomyopathy]], [[concepts/Athletes-Heart]]
 - [[concepts/HCM-Risk-SCD]], HCM-AF score, [[concepts/Cascade-Family-Screening]], [[concepts/HCM-Exercise]], [[concepts/Sports-Cardiology-SDM]]
 

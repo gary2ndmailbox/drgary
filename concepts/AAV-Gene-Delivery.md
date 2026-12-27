@@ -72,7 +72,7 @@ Sources: [[sources/aav9-danon-nejm-2025|Danon NEJM 2025]] (high), [[sources/aav9
 ### Related Topics
 - [[concepts/Cardiogenetics]] · [[concepts/Gene-Therapy-in-Arrhythmia]] · [[concepts/SupRep-Therapy]] · [[concepts/Gene-Silencing-Therapy]] · [[concepts/Cardiac-Gene-Editing]]
 - [[concepts/Danon-Disease]] · [[concepts/Pompe-Disease]] · [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[concepts/Epigenetics-Cardiac-Arrhythmia]]
-- [[entities/CPVT]] · [[entities/Long-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/PKP2]] · [[entities/RYR2]] · [[entities/SCN5A]] · [[entities/CASQ2]]
+- [[entities/CPVT]] · [[entities/Long-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/PKP2]] · [[entities/RYR2]] · [[entities/SCN5A]] · [[entities/CPVT|CASQ2]]
 
 ### Sources
 - [[sources/gene-editing-acc-2026]]

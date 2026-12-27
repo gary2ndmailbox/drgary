@@ -220,7 +220,7 @@ Guidelines endorse concomitant surgical ablation and LAAO during cardiac surgery
 | [[concepts/Genetic-Testing-in-AF]] | Common AF variants (4q25) and rare cardiomyopathy genes in rhythm control |
 | [[concepts/Atrial-Cardiomyopathy\|HCM atrial myopathy]] | Fibrotic atrial substrate in sarcomeric hypertrophic cardiomyopathy |
 
-Additional linked entities: [[entities/Atrial-Fibrillation]], [[entities/HFrEF]], [[entities/HCM]], [[entities/MYBPC3]], [[entities/MYH7]].
+Additional linked entities: [[entities/Atrial-Fibrillation]], [[entities/HFrEF]], [[entities/HCM]], [[entities/MYBPC3]], [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]].
 
 ### Sources
 

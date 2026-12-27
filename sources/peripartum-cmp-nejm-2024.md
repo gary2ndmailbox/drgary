@@ -114,8 +114,8 @@ Peripartum cardiomyopathy, heart failure, prolactin, sFlt-1, TTN, dilated cardio
 ## Key Entities Mentioned
 - [[entities/DCM]] — shared genetic spectrum; PPCM as DCM variant triggered by pregnancy
 - [[entities/TTN]] — most common genetic variant in PPCM (~2/3 of genetic cases)
-- [[entities/FLNC]] — associated with ventricular arrhythmia risk in PPCM
-- [[entities/DSP]] — associated with ventricular arrhythmia risk in PPCM
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] — associated with ventricular arrhythmia risk in PPCM
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]] — associated with ventricular arrhythmia risk in PPCM
 
 ## Wiki Pages Updated
 - Created: `wiki/sources/peripartum-cmp-nejm-2024.md`

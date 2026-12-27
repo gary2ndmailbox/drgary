@@ -175,7 +175,7 @@ Novel pre-test probability tool for CPVT1 (RyR2-mediated CPVT). Integrates:
 - [[entities/CPVT]] — comprehensive clinical review; Giudicessi scorecard; restricted ICD role; LCSD triple therapy; catheter ablation LV origin data
 - [[entities/RYR2]] — hotspot regions; de novo variant severity; penetrance; CNV analysis
 - [[entities/Flecainide]] — 2–3 mg/kg/day dosing; 14-patient RCT; 247-patient multinational cohort; mechanism debate
-- [[entities/CASQ2]] — CPVT2 features; novel neurological manifestations; AAV replacement target
+- [[entities/CPVT|CASQ2]] — CPVT2 features; novel neurological manifestations; AAV replacement target
 
 ## Wiki Pages Updated
 - wiki/entities/CPVT.md — Giudicessi diagnostic scorecard; nadolol hazard ratio data; non-adherence data; BB-free strategy; LCSD triple therapy + 63-patient series; restricted ICD role meta-analysis + registry data + S-ICD; catheter ablation LV origin finding; ivabradine/verapamil/dantrolene negative data; updated contradictions

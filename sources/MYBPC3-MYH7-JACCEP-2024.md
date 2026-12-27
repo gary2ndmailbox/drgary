@@ -105,7 +105,7 @@ Hypertrophic cardiomyopathy, atrial fibrillation, catheter ablation, MYBPC3, MYH
 
 ## Key Entities Mentioned
 - [[entities/MYBPC3]] — most common HCM gene; associated with greater LA fibrosis and more ablation procedures
-- [[entities/MYH7]] — second most common HCM gene; predilection for lateral LA dense scar
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] — second most common HCM gene; predilection for lateral LA dense scar
 - [[entities/HCM]] — disease context; AF management within HCM
 - [[entities/Atrial-Fibrillation]] — clinical condition being ablated
 

@@ -80,7 +80,7 @@ Catecholaminergic polymorphic ventricular tachycardia; genetic testing; genomics
 ## Key Concepts Mentioned
 - [[entities/CPVT]] — the disease
 - [[entities/RYR2]] — the major CPVT gene and hotspot topology
-- [[entities/CASQ2]] — the recessive CPVT2 gene
+- [[entities/CPVT|CASQ2]] — the recessive CPVT2 gene
 - [[concepts/Incidental-and-Secondary-Cardiovascular-Variants|Incidental Cardiovascular Variants]] — the interpretation framework
 - [[concepts/Incidental-and-Secondary-Cardiovascular-Variants|ACMG Secondary Findings]] — reporting policy for incidental CPVT variants
 - [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Reclassification]] — why "VUS" labels are provisional

@@ -117,8 +117,8 @@ In time-dependent multivariable Cox regression adjusting for family clustering w
 
 ## Key Entities Mentioned
 - [[entities/Long-QT-Syndrome]]
-- [[entities/KCNQ1]]
-- [[entities/KCNH2]]
+- [[entities/Long-QT-Syndrome|KCNQ1]]
+- [[entities/Long-QT-Syndrome|KCNH2]]
 - [[entities/SCN5A]]
 - [[entities/ICD]]
 - Nadolol

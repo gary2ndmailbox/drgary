@@ -63,7 +63,7 @@ Sources: [[sources/Rhythm-Rhythm-Asia-Europace-2022|EHRA/HRS/APHRS/LAHRS 2022]],
 ### Related Topics
 - [[concepts/Cardiogenetics]] · [[concepts/Channelopathies]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Incidental-and-Secondary-Cardiovascular-Variants]]
 - [[entities/Long-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/CPVT]] · [[entities/Short-QT-Syndrome]] · [[entities/Early-Repolarization-Syndrome]] · [[entities/Idiopathic-Ventricular-Fibrillation]] · [[concepts/Calmodulinopathy]]
-- [[entities/SCN5A]] · [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[entities/Andersen-Tawil-Syndrome]]
+- [[entities/SCN5A]] · [[entities/Long-QT-Syndrome|KCNQ1]] · [[entities/Long-QT-Syndrome|KCNH2]] · [[entities/RYR2]] · [[entities/CPVT|CASQ2]] · [[entities/Andersen-Tawil-Syndrome]]
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Genetic-Testing-in-AF]] · [[concepts/DTC-Genetic-Testing]] · [[concepts/Pharmacological-Provocation-Testing]] · [[concepts/Sudden-Cardiac-Death]] · [[concepts/Polygenic-Risk-Score]]
 
 ### Sources

@@ -56,7 +56,7 @@ Because truncating variants trigger nonsense-mediated decay (**haploinsufficienc
 ## Related Topics & Sources
 
 ### Related Topics
-- [[concepts/Cardiogenetics]] · [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes]] · [[entities/DSP]] · [[entities/SCN5A]]
+- [[concepts/Cardiogenetics]] · [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]] · [[entities/SCN5A]]
 - [[concepts/Exercise-Restriction-in-ARVC]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Early-Onset-Atrial-Fibrillation]] · [[entities/Atrial-Fibrillation]]
 - [[concepts/Gene-Therapy-in-Arrhythmia]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow]]
 

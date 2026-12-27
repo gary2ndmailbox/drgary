@@ -103,8 +103,8 @@ Long QT syndrome; pregnancy; β-blocker
 
 ## Key Entities Mentioned
 - [[entities/Long-QT-Syndrome]] — primary clinical entity; management across all subtypes
-- [[entities/KCNQ1]] — LQT1 subtype
-- [[entities/KCNH2]] — LQT2 subtype; highest postpartum risk
+- [[entities/Long-QT-Syndrome|KCNQ1]] — LQT1 subtype
+- [[entities/Long-QT-Syndrome|KCNH2]] — LQT2 subtype; highest postpartum risk
 - [[entities/SCN5A]] — LQT3 subtype; mexiletine/ranolazine add-on therapy
 
 ## Wiki Pages Updated

@@ -102,8 +102,8 @@ Genetic testing, Long QT syndrome, Precision therapy, Sudden cardiac death
 ## Key Entities Mentioned
 - [[entities/Long-QT-Syndrome]] — comprehensive precision treatment data for LQT1/2/3
 - [[entities/SCN5A]] — LQT3 specific management; propranolol INaLate blockade; transplant variants
-- [[entities/KCNQ1]] — LQT1 treatment spectrum; compound heterozygous high-risk variants
-- [[entities/KCNH2]] — LQT2 treatment including IPAP and mexiletine off-label; SQ-ICD caution
+- [[entities/Long-QT-Syndrome|KCNQ1]] — LQT1 treatment spectrum; compound heterozygous high-risk variants
+- [[entities/Long-QT-Syndrome|KCNH2]] — LQT2 treatment including IPAP and mexiletine off-label; SQ-ICD caution
 
 ## Wiki Pages Updated
 - wiki/sources/precision-lqts-tcm-2024.md (created)

@@ -27,8 +27,8 @@ Sources: [[sources/gene-therapy-arrhythmia-cjca-2026|Gene Therapy CJC 2026]] (hi
 
 | Target Disease / Gene | Construct Design | Key Preclinical Outcome | Critical Caveat |
 | --- | --- | --- | --- |
-| LQT1 ([[entities/KCNQ1\|*KCNQ1*]]) | AAV9 shRNA + `shIMM` *KCNQ1* cDNA (lentivirus in hiPSC-CMs) | Covered 4 different *KCNQ1* variants in hiPSC-CMs; normalized rabbit QTi/APD90, dispersion, and β-adrenergic shortening on ~30% mutant mRNA knockdown | Arrhythmia inducibility not comprehensively tested; ubiquitous U6 promoter risks inner-ear/gut/kidney/thyroid knockdown |
-| LQT2 ([[entities/KCNH2\|*KCNH2*]]) | AAV9 shRNA + `shIMM` *KCNH2* cDNA | Normalized rabbit QTc (**470 → 414 ms**), APD90 (519 → 424 ms), and β-adrenergic shortening; suppressed EADs and TdP | Exact knockdown-to-replacement stoichiometry unmeasured in treated animals |
+| LQT1 ([[entities/Long-QT-Syndrome\|*KCNQ1*]]) | AAV9 shRNA + `shIMM` *KCNQ1* cDNA (lentivirus in hiPSC-CMs) | Covered 4 different *KCNQ1* variants in hiPSC-CMs; normalized rabbit QTi/APD90, dispersion, and β-adrenergic shortening on ~30% mutant mRNA knockdown | Arrhythmia inducibility not comprehensively tested; ubiquitous U6 promoter risks inner-ear/gut/kidney/thyroid knockdown |
+| LQT2 ([[entities/Long-QT-Syndrome\|*KCNH2*]]) | AAV9 shRNA + `shIMM` *KCNH2* cDNA | Normalized rabbit QTc (**470 → 414 ms**), APD90 (519 → 424 ms), and β-adrenergic shortening; suppressed EADs and TdP | Exact knockdown-to-replacement stoichiometry unmeasured in treated animals |
 | SQTS1 (*KCNH2*-N588K) | shRNA-only silencing (no replacement needed for GOF) | Prolonged QTc (**283 → 333 ms**); TdP dropped **5/7 → 1/8**; 60% silencing recovered apicobasal APD₉₀ and normalized I<sub>Kr</sub> in 47% of cells | Over-silencing risks iatrogenic LQT2 |
 | [[concepts/Calmodulinopathy\|Calmodulinopathy]] (*CALM1–3*) | Universal **3 shRNAs** (*CALM1/2/3*) + `shIMM` *CALM1* cDNA | Normalized APD across *CALM1*-F142L, *CALM2*-D130G, and *CALM3*-D130G hiPSC-CMs | Unique to identical-protein *CALM* family; GOF interface rescue unproven |
 
@@ -51,7 +51,7 @@ Excess suppression without sufficient replacement worsens LQTS (loss of I<sub>Ks
 
 ### Related Topics
 - [[concepts/Cardiogenetics]] · [[concepts/Gene-Therapy-in-Arrhythmia]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Gene-Silencing-Therapy]] · [[concepts/iPSC-Derived-Cardiomyocytes]]
-- [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/KCNQ1]] · [[entities/KCNH2]] · [[concepts/Calmodulinopathy]] · [[entities/PLN]]
+- [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/Long-QT-Syndrome|KCNQ1]] · [[entities/Long-QT-Syndrome|KCNH2]] · [[concepts/Calmodulinopathy]] · [[entities/NDLVC|PLN]]
 
 ### Sources
 - [[sources/gene-therapy-arrhythmia-2025]]

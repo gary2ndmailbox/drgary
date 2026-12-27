@@ -377,7 +377,7 @@ Major complications are defined as events resulting in permanent injury or death
 - [[Ischemic-Stroke]]
 - [[concepts/Pulsed-Field-Ablation]]
 - [[SCN5A]]
-- [[KCNQ1]]
+- [[entities/Long-QT-Syndrome|KCNQ1]]
 - [[TTN]]
 - Rivaroxaban, apixaban, dabigatran, edoxaban, warfarin, unfractionated heparin, protamine, idarucizumab, andexanet alfa
 - AtriClip (Pro-V, FLEX-V), Isolator Synergy / EnCompass clamp, EPi-Sense with VisiTrax, Cobra Fusion 150, Coolrail, Cardioblate BP2/LP/CryoFlex/Gemini-S, cryoFORM, cryoICE

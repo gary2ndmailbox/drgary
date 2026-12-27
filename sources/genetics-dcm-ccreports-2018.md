@@ -120,13 +120,13 @@ Dilated cardiomyopathy; next-generation sequencing; genotype–phenotype correla
 ## Key Entities Mentioned
 - [[entities/DCM]]
 - [[entities/LMNA]]
-- [[entities/FLNC]]
-- [[entities/DSP]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]]
 - [[entities/TTN]]
 - [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]]
-- [[entities/PLN]]
+- [[entities/NDLVC|PLN]]
 - [[entities/SCN5A]]
-- [[entities/RBM20]]
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|RBM20]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 

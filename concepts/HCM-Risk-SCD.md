@@ -120,7 +120,7 @@ Comparison integrates [[sources/esc-cmp-2023|ESC 2023 CMP]], [[sources/VA-SCD-ES
 ### Entities & Concepts
 - **Parent hub & siblings:** [[entities/HCM|Hypertrophic Cardiomyopathy (HCM)]], [[entities/HCM|HCM Diagnosis and Phenotype]], [[concepts/HCM-Management|HCM Management]], [[concepts/HCM-Mechanism|HCM Mechanism]], [[concepts/VT-in-HCM|VT in HCM]]
 - **Imaging & AI-ECG:** [[concepts/Late-Gadolinium-Enhancement|Late Gadolinium Enhancement]], [[entities/HCM|HCM AI-ECG Scar]]
-- **Arrhythmias, devices & genetics:** [[concepts/Sudden-Cardiac-Death|Sudden Cardiac Death]], [[entities/ICD|ICD]], [[concepts/ICD-Programming|ICD Programming]], [[entities/MYBPC3|MYBPC3]], [[entities/MYH7|MYH7]]
+- **Arrhythmias, devices & genetics:** [[concepts/Sudden-Cardiac-Death|Sudden Cardiac Death]], [[entities/ICD|ICD]], [[concepts/ICD-Programming|ICD Programming]], [[entities/MYBPC3|MYBPC3]], [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]]
 
 ### Key Sources
 

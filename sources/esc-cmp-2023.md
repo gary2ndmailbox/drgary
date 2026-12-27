@@ -122,9 +122,9 @@ Guidelines • Arrhythmia • Arrhythmogenic right ventricular cardiomyopathy �
 - [[entities/ATTR-Amyloidosis]] — tafamidis therapy; scintigraphy diagnosis
 - [[entities/Anderson-Fabry-Disease]] — ERT; specific CMR pattern
 - [[entities/LMNA]] — gene-specific ICD risk calculator; highest malignant VA risk
-- [[entities/DSP]] — ring-like LGE; NDLVC archetype
-- [[entities/PLN]] — gene-specific risk calculator; NDLVC
-- [[entities/FLNC]] — high-risk NDLVC genotype
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]] — ring-like LGE; NDLVC archetype
+- [[entities/NDLVC|PLN]] — gene-specific risk calculator; NDLVC
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] — high-risk NDLVC genotype
 - [[entities/TTN]] — most common DCM gene; peripartum CMP association
 - [[entities/PKP2]] — ARVC desmosomal gene; gene therapy target
 

@@ -101,7 +101,7 @@ The statement outlines a four-step diagnostic algorithm (Figure 1, Tables 2 and 
 - [[entities/Heart-Failure]]
 - [[entities/HFpEF]]
 - [[entities/DCM]]
-- [[entities/DSP]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]]
 - [[entities/ICD]]
 - Cardiac sarcoidosis, myocarditis, giant cell myocarditis, eosinophilic myocarditis, immune checkpoint inhibitor myocarditis, systemic lupus erythematosus (SLE), systemic sclerosis (SSc), idiopathic inflammatory myopathies, rheumatoid arthritis, psoriatic disease, antiphospholipid syndrome, giant cell arteritis, Takayasu arteritis, Kawasaki disease, hydroxychloroquine, methotrexate, prednisone, infliximab, 18F-FDG, 68Ga-DOTATATE, 64Cu-DOTA-ECL1i, 11C-PK11195
 

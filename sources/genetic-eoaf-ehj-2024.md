@@ -128,9 +128,9 @@ Genetic testing • Atrial fibrillation • Cardiomyopathy • Rare variants •
 - [[entities/LMNA]] — AF + conduction disease precede ventricular DCM; actionable variant
 - [[entities/PKP2]] — ARVC gene enriched in EOAF; exercise restriction implication
 - [[entities/MYBPC3]] — truncating variants (HCM) enriched in EOAF
-- [[entities/MYH7]] — associated with higher AF in HCM; MYH7 variants in EOAF
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] — associated with higher AF in HCM; MYH7 variants in EOAF
 - [[entities/SCN5A]] — GOF → LQTS-associated EOAF; LOF → Brugada + atrial arrhythmia
-- [[entities/KCNQ1]] — GOF and LOF both co-segregate with EOAF; QT abnormalities and SCD risk
+- [[entities/Long-QT-Syndrome|KCNQ1]] — GOF and LOF both co-segregate with EOAF; QT abnormalities and SCD risk
 - [[entities/DCM]] — genetic yield in non-familial DCM (~10%) comparable to EOAF; Class IB ESC recommendation for testing
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — PKP2 truncating variants enriched in EOAF; exercise restriction
 - [[entities/HCM]] — MYBPC3/MYH7 variants enriched in EOAF; sarcomere variants → AF and atrial myopathy

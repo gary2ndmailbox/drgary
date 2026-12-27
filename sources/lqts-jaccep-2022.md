@@ -202,8 +202,8 @@ Long QT syndrome, LQTS, LQT1, LQT2, LQT3, KCNQ1, KCNH2, SCN5A, torsades de point
 
 ## Key Entities Mentioned
 - [[entities/Long-QT-Syndrome]] — main subject of this review
-- [[entities/KCNQ1]] — LQT1 gene; 40–45% of genotype-positive cases
-- [[entities/KCNH2]] — LQT2 gene; ~40% of genotype-positive cases
+- [[entities/Long-QT-Syndrome|KCNQ1]] — LQT1 gene; 40–45% of genotype-positive cases
+- [[entities/Long-QT-Syndrome|KCNH2]] — LQT2 gene; ~40% of genotype-positive cases
 - [[entities/SCN5A]] — LQT3 gene; 5–10% of genotype-positive cases
 
 ## Wiki Pages Updated

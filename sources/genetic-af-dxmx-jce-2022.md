@@ -114,7 +114,7 @@ Additional considerations:
 - [[entities/TTN]] — TTNtv in 25% familial DCM; AF preceding structural cardiomyopathy; no LV dysfunction at AF diagnosis in familial AF cohort
 - [[entities/LMNA]] — laminopathies associated with higher AF rates; heightened VA/AV block surveillance
 - [[entities/SCN5A]] — AF in lone AF and structural heart disease; LQT3 and Brugada overlap
-- [[entities/KCNQ1]] — GOF → early AF with normal QTc + LV dilation; LOF → LQT1
+- [[entities/Long-QT-Syndrome|KCNQ1]] — GOF → early AF with normal QTc + LV dilation; LOF → LQT1
 - [[entities/Atrial-Fibrillation]] — genetic architecture, testing framework, treatment outcomes
 - [[entities/DCM]] — TTN/LMNA cardiomyopathy–AF overlap; surveillance for VA/LV dysfunction
 

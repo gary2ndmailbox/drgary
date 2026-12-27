@@ -81,7 +81,7 @@ Pregnancy raises cardiac output 50%–80% during labor and triggers postpartum a
 - [[concepts/Arrhythmia-in-Pregnancy]]: Antiarrhythmic and ICD management in pregnancy
 - [[entities/Peripartum-Cardiomyopathy]]: PPCM genetics, EORP data, and recovery thresholds
 - [[entities/HCM]] · [[entities/DCM]] · [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]: Core cardiomyopathy hubs
-- [[entities/LMNA]] · [[entities/FLNC]] · [[entities/TTN]]: High-impact cardiomyopathy genes
+- [[entities/LMNA]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] · [[entities/TTN]]: High-impact cardiomyopathy genes
 - [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]]: Teratogenicity and 6-mo washout
 - [[concepts/Cascade-Family-Screening]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]]: Identifying carriers pre-conception
 

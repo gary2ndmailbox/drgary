@@ -127,8 +127,8 @@ Long QT syndrome, QT interval, torsades de pointes, beta-blockers, mexiletine, l
 
 ## Key Entities Mentioned
 - [[entities/Long-QT-Syndrome]] — comprehensive genotype-specific clinical framework updated
-- [[entities/KCNQ1]] — LQT1 (~50%); IKs loss-of-function; recessive JLN with KCNE1
-- [[entities/KCNH2]] — LQT2 (~40%); IKr loss-of-function; mexiletine effective in ~70%
+- [[entities/Long-QT-Syndrome|KCNQ1]] — LQT1 (~50%); IKs loss-of-function; recessive JLN with KCNE1
+- [[entities/Long-QT-Syndrome|KCNH2]] — LQT2 (~40%); IKr loss-of-function; mexiletine effective in ~70%
 - [[entities/SCN5A]] — LQT3 (~10%); INaLate gain-of-function; first gene-specific therapy (mexiletine, 1995)
 - [[entities/Andersen-Tawil-Syndrome]] — separate channelopathy entity
 

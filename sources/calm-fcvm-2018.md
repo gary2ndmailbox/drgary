@@ -101,7 +101,7 @@ Calmodulin mutations, ion channels, repolarization, Ca²⁺ handling, arrhythmia
 - [[entities/Long-QT-Syndrome]] — LQTS phenotype of calmodulinopathy; CDI mechanism
 - [[entities/CPVT]] — CPVT phenotype; calmodulinopathy CPVT subtype
 - [[entities/RYR2]] — CaM pre-bound regulation of RyR2 closed state; CPVT mutations disrupt via 3D interface
-- [[entities/KCNQ1]] — IKs modulation by CaM; spared in LQTS calmodulinopathy (PIP2 compensation hypothesised)
+- [[entities/Long-QT-Syndrome|KCNQ1]] — IKs modulation by CaM; spared in LQTS calmodulinopathy (PIP2 compensation hypothesised)
 
 ## Wiki Pages Updated
 - wiki/sources/calm-fcvm-2018.md — created

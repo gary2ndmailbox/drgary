@@ -139,7 +139,7 @@ This is the review's conceptual core and is treated on its own page: [[concepts/
 
 ## Key Entities Mentioned
 
-[[entities/CPVT]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/SCN5A]] · [[entities/PKP2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|TMEM43]] · [[entities/PLN]] · [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] · [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/Atrial-Fibrillation]]
+[[entities/CPVT]] · [[entities/RYR2]] · [[entities/CPVT|CASQ2]] · [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/SCN5A]] · [[entities/PKP2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|TMEM43]] · [[entities/NDLVC|PLN]] · [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] · [[entities/Long-QT-Syndrome|KCNQ1]] · [[entities/Long-QT-Syndrome|KCNH2]] · [[entities/Atrial-Fibrillation]]
 
 Named but unlinked: DSC2 · DSP · FLNC · LMNA · RBM20 · GJA1 · GJA5 · SCN10A · MOG1 · DWORF · TECRL · TRDN · HEROIC-PKP2 · RIDGE-1 · RP-A601 · PULSE
 
@@ -151,9 +151,9 @@ Named but unlinked: DSC2 · DSP · FLNC · LMNA · RBM20 · GJA1 · GJA5 · SCN1
 - [[concepts/Gene-Silencing-Therapy]] — palmitic-acid conjugation, the CALM ASO, tunability
 - [[concepts/Calmodulinopathy]] — CRISPRi, universal Sup-Rep, ASO
 - [[entities/PKP2]] — three named Phase I trials with designs
-- [[entities/PLN]] — PULSE trial, mechanism revision, ASO and DWORF
+- [[entities/NDLVC|PLN]] — PULSE trial, mechanism revision, ASO and DWORF
 - [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|TMEM43]] — gene replacement data and the haploinsufficiency-tolerance argument
 - [[entities/CPVT]] — CASQ2 Phase Ib trial, CRDS safety concern, CaMKII AIP
-- [[entities/CASQ2]] — autosomal dominant variants and the transduction threshold
+- [[entities/CPVT|CASQ2]] — autosomal dominant variants and the transduction threshold
 - [[entities/Brugada-Syndrome]] · [[entities/SCN5A]] — SCN10A-short as a second sodium-current route
 - [[Genetics-index]] · [[wiki/wikiindex]] · [[wiki/sourceindex]]

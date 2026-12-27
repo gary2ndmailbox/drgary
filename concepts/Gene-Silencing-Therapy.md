@@ -32,7 +32,7 @@ Sources: [[sources/vutrisiran-attrcm-heliosb-nejm-2025|HELIOS-B NEJM 2025]] (ver
 | **Patisiran** (*TTR*) | LNP-siRNA (IV) | Phase 3 ATTR benefit; first approved CV-adjacent RNAi | Superseded operationally by quarterly SC GalNAc-siRNA |
 | **Inclisiran** (*PCSK9*) | GalNAc-siRNA (SC) | Sustained LDL-C reduction at 240 d after 2 doses | Hepatic GalNAc limits use to liver-expressed targets |
 | **[[entities/Zilebesiran\|Zilebesiran]]** (*AGT*) | GalNAc-siRNA (SC 800 mg) | >90% AGT drop 24 wk; −22.5/−10.8 mmHg 24-h BP (n=8) | Non-genetic target; blunted by high salt, boosted by irbesartan |
-| ***PLN* p.R14del** | SC siRNA (**PULSE `NCT07241104`**) & palmitate-ASO | **Phase I** (LVEF ≤45%, EMB mRNA); mouse ASO **tripled survival** (7.5→24 wk, 50% PLN drop) | Only non-viral re-dosable arrhythmia gene-therapy trial |
+| ***PLN* p.R14del** | SC siRNA (**PULSE `NCT07241104`**), palmitate-ASO, DWORF, CRISPR KO | **Phase I** (LVEF ≤45%, EMB mRNA); mouse ASO **tripled survival** (7.5→24+ wk, 50% PLN drop); DWORF cleared SR/ER clusters (7–8→17–20 wk); CRISPR KO (15–20% drop) | Only non-viral re-dosable arrhythmia gene-therapy trial |
 | ***CALM1*** / ***CASQ2*-R33Q** / ***RYR2*** | Palmitate-ASO / siRNA / shRNA | *CALM1* ASO >85% silencing abolished VT (4 wk); *CASQ2* siRNA ~60% drop (3 doses q2wk) | Allele-specific RNAi impractical across heterogeneous loci |
 | **Anti-miRs** (`CDR132L`, anti-miR-92a) | LNA-anti-miR | Phase I (`NCT04045405`, `NCT03603431`/`NCT03494712`) | EU-approved LNA-anti-miR-155 exists for CTCL |
 
@@ -52,7 +52,7 @@ Sources: [[sources/vutrisiran-attrcm-heliosb-nejm-2025|HELIOS-B]], [[sources/zil
 
 ### Related Topics
 - [[concepts/Cardiogenetics]] · [[concepts/Gene-Therapy-in-Arrhythmia]] · [[concepts/SupRep-Therapy]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Cardiac-Gene-Editing]] · [[concepts/Noncoding-RNA-in-CVD]]
-- [[entities/ATTR-Amyloidosis]] · [[concepts/TTR-Silencer-and-Editing-Therapy|Vutrisiran]] · [[entities/Zilebesiran]] · [[entities/PLN]] · [[entities/RYR2]] · [[entities/KCNH2]] · [[entities/CPVT]] · [[entities/Long-QT-Syndrome]] · [[entities/DCM]]
+- [[entities/ATTR-Amyloidosis]] · [[concepts/TTR-Silencer-and-Editing-Therapy|Vutrisiran]] · [[entities/Zilebesiran]] · [[entities/NDLVC]] · [[entities/RYR2]] · [[entities/CPVT]] · [[entities/Long-QT-Syndrome]] · [[entities/DCM]]
 
 ### Sources
 - [[sources/gene-therapy-arrhythmia-cjca-2026]]

@@ -69,7 +69,7 @@ In Iceland WGS (**n=57,933**), **4.0%** (1 in 25) carried ≥1 actionable ACMG S
 ### Related Topics
 - [[concepts/Cardiogenetics]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow]] · [[concepts/Cascade-Family-Screening]] · [[concepts/DTC-Genetic-Testing]]
 - [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Genetic-Testing-in-Arrhythmias]] · [[concepts/Familial-Hypercholesterolemia]]
-- [[entities/MYBPC3]] · [[entities/KCNQ1]] · [[entities/PLN]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[entities/ATTR-Amyloidosis]] · [[entities/Anderson-Fabry-Disease]]
+- [[entities/MYBPC3]] · [[entities/Long-QT-Syndrome|KCNQ1]] · [[entities/NDLVC|PLN]] · [[entities/RYR2]] · [[entities/CPVT|CASQ2]] · [[entities/ATTR-Amyloidosis]] · [[entities/Anderson-Fabry-Disease]]
 
 ### Sources
 - [[sources/ACMG-SF-V3-GenetMed-2025]]

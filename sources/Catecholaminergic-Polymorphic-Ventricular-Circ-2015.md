@@ -100,7 +100,7 @@ Incomplete LCSD (sparing lower-half T1 or T4) markedly increased arrhythmic recu
 ## Key Entities Mentioned
 - [[entities/CPVT]]
 - [[entities/RYR2]]
-- [[entities/CASQ2]]
+- [[entities/CPVT|CASQ2]]
 - [[entities/Flecainide]]
 - [[entities/ICD]]
 - Nadolol

@@ -100,8 +100,8 @@ Inherited cardiac arrhythmias; Cardiac ion channel disorders; Cardiogenetics; Lo
 - [[entities/Short-QT-Syndrome]] — SLC4A3 as core gene, phenocopies
 - [[entities/SCN5A]] — BrS, LQT3, CCD, AF, DCM phenotypes summarised
 - [[entities/RYR2]] — CPVT1 and CRDS (new loss-of-function spectrum)
-- [[entities/KCNQ1]] — LQT1 (LOF), SQTS2 (GOF), Jervell-Lange-Nielsen syndrome
-- [[entities/KCNH2]] — LQT2 (LOF), SQTS1 (GOF)
+- [[entities/Long-QT-Syndrome|KCNQ1]] — LQT1 (LOF), SQTS2 (GOF), Jervell-Lange-Nielsen syndrome
+- [[entities/Long-QT-Syndrome|KCNH2]] — LQT2 (LOF), SQTS1 (GOF)
 - [[entities/Andersen-Tawil-Syndrome|KCNJ2]] — ATS/LQT7 (LOF), SQTS3 (GOF)
 
 ## Wiki Pages Updated

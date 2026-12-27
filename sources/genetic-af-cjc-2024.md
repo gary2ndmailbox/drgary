@@ -137,7 +137,7 @@ Atrial fibrillation • Catheter ablation • Dilated cardiomyopathy • Genetic
 - [[entities/LMNA]] — Case 3: laminopathy presenting as AF; rate control preferred; OAC regardless of score; dismal ablation outcomes; AV block post-cardioversion is key clinical clue
 - [[entities/MYBPC3]] — Case 2: HCM splice site variant presenting as AF with post-ablation VT; flecainide contraindicated in HCM
 - [[entities/TTN]] — strongest replicated rare variant association with AF in large case-control studies; OR 5.9 for onset <30 years
-- [[entities/KCNQ1]] — first AF gene (2003, linkage analysis); LOF → LQT1; GOF → AF + short QT
+- [[entities/Long-QT-Syndrome|KCNQ1]] — first AF gene (2003, linkage analysis); LOF → LQT1; GOF → AF + short QT
 - [[entities/SCN5A]] — AF in BrS and LQT3; one of 3 genes with definitive ClinGen evidence for AF panels; SCN5A-p.D1275N → atrial standstill
 - [[entities/Atrial-Fibrillation]] — three-tier approach; OAC beyond CHA2DS2-VASc for certain genotypes
 

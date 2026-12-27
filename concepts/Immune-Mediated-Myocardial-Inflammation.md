@@ -84,7 +84,7 @@ No single biomarker or modality captures spatial, temporal, and molecular activi
 ### Related Topics
 - [[concepts/Late-Gadolinium-Enhancement]], [[concepts/Coronary-Microvascular-Dysfunction]], [[concepts/Coronary-Vasospasm]]
 - [[concepts/Cancer-Therapy-Related-CV-Toxicity]], [[concepts/Cardio-Oncology]]
-- [[entities/DSP]], [[entities/HFpEF]], [[entities/Heart-Failure]], [[entities/DCM]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]], [[entities/HFpEF]], [[entities/Heart-Failure]], [[entities/DCM]]
 - [[concepts/Pericarditis]], [[concepts/Constrictive-Pericarditis]], [[concepts/Pulmonary-Hypertension]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]], [[concepts/Atrioventricular-Block]], [[concepts/Cardiogenic-Shock]]
 

@@ -124,7 +124,7 @@ Inherited arrhythmias; inherited cardiomyopathies; GWAS; polygenic risk score; h
 - [[entities/Long-QT-Syndrome]] — NOS1AP as key modifier; diLQT PRS clinical utility
 - [[concepts/Modifier-Genes|NOS1AP]] — most validated QTc modifier; mechanistically confirmed in hiPSC-CMs
 - [[entities/MYBPC3]] — HCM GWAS-validated; inverse DCM risk locus
-- [[entities/MYH7]] — common variation confirmed by HCM GWAS
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] — common variation confirmed by HCM GWAS
 - [[entities/SCN5A]] — BrS explains only 30%; SCN5A–SCN10A hotspot in GWAS
 - [[entities/TTN]] — DCM; common variant modifiers interact with TTNtv penetrance
 - [[concepts/Cardiac-Myosin-Inhibitors|Mavacamten]] — mechanism context for inverse HCM-DCM therapeutic hypothesis

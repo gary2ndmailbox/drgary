@@ -79,8 +79,8 @@ Short QT syndrome, long QT syndrome, antiarrhythmic drugs, gene variants, genoty
 ## Key Entities Mentioned
 - [[entities/Short-QT-Syndrome]]
 - [[entities/Long-QT-Syndrome]]
-- [[entities/KCNH2]]
-- [[entities/KCNQ1]]
+- [[entities/Long-QT-Syndrome|KCNH2]]
+- [[entities/Long-QT-Syndrome|KCNQ1]]
 - [[entities/Andersen-Tawil-Syndrome|KCNJ2]]
 - [[entities/SCN5A]]
 - [[entities/Flecainide]]

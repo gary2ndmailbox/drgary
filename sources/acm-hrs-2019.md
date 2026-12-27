@@ -136,14 +136,14 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; Cascade family screening; Catheter ab
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — best-characterized ACM; desmosomal disease
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]] — LV-predominant ACM; less-defined diagnostic criteria
 - [[entities/PKP2]] — most common ARVC gene; plakophilin-2
-- [[entities/DSP]] — desmoplakin; causes both ARVC and ALVC; cardiocutaneous syndromes
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]] — desmoplakin; causes both ARVC and ALVC; cardiocutaneous syndromes
 - [[entities/LMNA]] — lamin A/C; causes progressive conduction disease + ALVC
-- [[entities/PLN]] — phospholamban; R14del founder variant; high HF/SCD risk
-- [[entities/FLNC]] — filamin-C; truncating variants → ALVC + myofibrillar myopathy
+- [[entities/NDLVC|PLN]] — phospholamban; R14del founder variant; high HF/SCD risk
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] — filamin-C; truncating variants → ALVC + myofibrillar myopathy
 - [[entities/SCN5A]] — sodium channel; arrhythmogenic DCM/LVNC; functional link to desmosome
 - [[entities/Brugada-Syndrome]] — differential diagnosis; loss-of-function SCN5A overlap
-- [[entities/KCNQ1]] — discussed in context of TRPM4 and potassium channel defects in ACM
-- [[entities/KCNH2]] — SQTS/LQTS gene; potassium channel overlap with ACM phenotypes
+- [[entities/Long-QT-Syndrome|KCNQ1]] — discussed in context of TRPM4 and potassium channel defects in ACM
+- [[entities/Long-QT-Syndrome|KCNH2]] — SQTS/LQTS gene; potassium channel overlap with ACM phenotypes
 
 ## Limitations of the Document
 - Diagnostic criteria for ALVC do not yet exist; phenotypic overlap with DCM creates diagnostic ambiguity.

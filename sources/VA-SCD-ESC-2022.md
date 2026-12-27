@@ -214,7 +214,7 @@ Guidelines · Anti-arrhythmic drugs · Cardiac magnetic resonance · Cardiomyopa
 - [[entities/DCM]] — multi-risk-factor ICD threshold formalized (LVEF <50% + ≥2 factors)
 - [[entities/LMNA]] — competitive sports contraindicated (Class III) with LMNA mutation
 - [[entities/SCN5A]] — BrS genetic testing Class I
-- [[entities/KCNQ1]], [[entities/KCNH2]] — LQTS management
+- [[entities/Long-QT-Syndrome|KCNQ1]], [[entities/Long-QT-Syndrome|KCNH2]] — LQTS management
 - [[entities/RYR2]] — CPVT management
 
 ## Wiki Pages Updated

@@ -99,7 +99,7 @@ MYBPC3; cardiac myosin-binding protein C; cardiomyopathies; hypertrophy; posttra
 - [[entities/MYBPC3]] — primary subject of review
 - [[entities/HCM]] — primary disease context
 - [[entities/DCM]] — secondary disease context (MYBPC3 as 2nd most common DCM gene)
-- [[entities/MYH7]] — context as second most common HCM gene
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] — context as second most common HCM gene
 
 ## Wiki Pages Updated
 - `wiki/sources/mybpc3-gene-2015.md` — created (this file)

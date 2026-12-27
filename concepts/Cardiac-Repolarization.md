@@ -116,8 +116,8 @@ Population QT interval heritability ranges from 25 to 50% ([[sources/repolarisat
 - [[entities/Short-QT-Syndrome]]: abbreviated repolarization, ECG signatures, and risk stratification
 - [[entities/Brugada-Syndrome]]: *CACNA1C*/*CACNB2* overlap phenotype with short QTc
 - [[entities/SCN5A]]: *I*NaLate gain-of-function driving LQT3 delayed T-wave onset
-- [[entities/KCNQ1]]: *I*Ks loss-of-function driving exercise-triggered LQT1
-- [[entities/KCNH2]]: *I*Kr loss-of-function driving LQT2 bifid T-waves and drug-induced TdP
+- [[entities/Long-QT-Syndrome|KCNQ1]]: *I*Ks loss-of-function driving exercise-triggered LQT1
+- [[entities/Long-QT-Syndrome|KCNH2]]: *I*Kr loss-of-function driving LQT2 bifid T-waves and drug-induced TdP
 - [[entities/Andersen-Tawil-Syndrome|KCNJ2]]: *I*K1 subunit linked to Andersen-Tawil syndrome (LQT7) and SQT3
 
 ### Sources

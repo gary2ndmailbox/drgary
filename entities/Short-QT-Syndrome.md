@@ -2,8 +2,8 @@
 dg-publish: true
 title: "Short QT Syndrome"
 tags: [channelopathies, inherited-arrhythmias, sudden-cardiac-death, SQTS, KCNH2, quinidine]
-last_updated: 2026-12-26
-aliases: ["SQTS", "Short QT"]
+last_updated: 2026-12-27
+aliases: ["SQTS", "Short QT", "SQTS1 Gene", "SQTS2 Gene"]
 summary: "Rare autosomal dominant channelopathy defined by accelerated repolarization (QTc ≤360 ms plus supporting criteria, or ≤320 ms standalone), causing atrial fibrillation, ventricular fibrillation, and sudden cardiac death managed with ICD and quinidine."
 ---
 
@@ -33,8 +33,8 @@ Adult SQTS prevalence is 0.02–0.1% with male predominance and low penetrance, 
 
 | Subtype | Gene | Current / Mechanism | Consensus Frequency | ClinGen Classification | Key Clinical Notes |
 | --- | --- | --- | --- | --- | --- |
-| SQT1 | [[entities/KCNH2\|*KCNH2*]] | I<sub>Kr</sub> gain-of-function | <10% | Definitive | Later arrhythmia onset, more frequent AF; amiodarone and sotalol ineffective |
-| SQT2 | [[entities/KCNQ1\|*KCNQ1*]] | I<sub>Ks</sub> gain-of-function | 5% | Strong (Moderate in 2025 review) | Accelerated phase 3 repolarization |
+| SQT1 | *KCNH2* (see [[entities/Long-QT-Syndrome\|LQTS]]) | I<sub>Kr</sub> gain-of-function | <10% | Definitive | Later arrhythmia onset, more frequent AF; amiodarone and sotalol ineffective |
+| SQT2 | *KCNQ1* (see [[entities/Long-QT-Syndrome\|LQTS]]) | I<sub>Ks</sub> gain-of-function | 5% | Strong (Moderate in 2025 review) | Accelerated phase 3 repolarization |
 | SQT3 | *KCNJ2* ([[entities/Andersen-Tawil-Syndrome\|ATS/KCNJ2]]) | I<sub>K1</sub> gain-of-function | ±1% | Moderate | Opposite of LOF Andersen-Tawil syndrome |
 | SQT4–6 | *CACNA1C*, *CACNB2*, *CACNA2D1* | I<sub>Ca,L</sub> loss-of-function | Rare | Limited / weak causality | Overlap with [[entities/Brugada-Syndrome\|Brugada syndrome]] |
 | SQT7 | [[entities/SCN5A\|*SCN5A*]] (R689H) | I<sub>Na</sub> loss-of-function | Rare | Not curated for SQTS | Overlap phenotype |
@@ -67,13 +67,13 @@ Source: [[sources/arrhythmia-genetics-mgenetik-2025|MedGenetik 2025]] and [[sour
 
 - **ICD (Class I post-SCA/sustained VT/VF):** Prior non-fatal cardiac arrest carries an estimated **10%/year recurrence risk**, anchoring secondary-prevention ICD therapy for patients with >30 years life expectancy ([[sources/VA-SCD-ESC-2022|ESC 2022]]; [[sources/inherited-arrhythmias-nrdp-2020|NRDP 2020]]). Asymptomatic carriers with QTc 300–360 ms are monitored off medication, though QTc ≤300 ms may confer elevated resting/sleep SCD risk.
 - **Quinidine / hydroquinidine (Class IIb):** The only drug consistently lengthening QTc and preventing recurrent events and ICD shocks, with strongest effect in *KCNH2* (SQTS1). Used when ICD is contraindicated/refused, for storm/shocks, or selectively in high-risk families ([[sources/VA-SCD-ESC-2022|ESC 2022]]; [[sources/Rhythm-Rhythm-Asia-Europace-2022|EHRA/HRS/APHRS/LAHRS 2022]]).
-- **Why sotalol and amiodarone fail in SQTS1:** Despite blocking wild-type I<sub>Kr</sub>, *KCNH2* gain-of-function mutations (e.g., N588K) alter channel inactivation and drug-binding conformation so sotalol and amiodarone lose potency (20-fold rise in d-sotalol IC50 vs 5.8-fold for quinidine and 1.5-fold for disopyramide) ([[sources/channelopathies-jaha-2025|JAHA 2025]]; [[sources/Gene-Pharmacological-EBioMed-2024|EBioMed 2024]], rating: low, narrative review of small series and preclinical models).
+- **Why sotalol and amiodarone fail in SQTS1:** Despite blocking wild-type I<sub>Kr</sub>, *KCNH2* gain-of-function mutations (e.g., `N588K`) disrupt C-type inactivation and `F656`/`Y652` drug binding so sotalol and amiodarone lose potency (**20× rise in d-sotalol IC50** vs **5.8× quinidine** vs **1.5× disopyramide**; `N588K+S631A` abolishes disopyramide block) ([[sources/channelopathies-jaha-2025|JAHA 2025]]; [[sources/Gene-Pharmacological-EBioMed-2024|EBioMed 2024]], rating: low, narrative review of small series and preclinical models).
 - **Electrical storm (Class IIb):** Intravenous isoproterenol (isoprenaline) restores action potential plateau current and suppresses refractory VF ([[sources/VA-SCD-ESC-2022|ESC 2022]]; [[sources/inherited-arrhythmias-nrdp-2020|NRDP 2020]]).
 
 ## Other Subtopics & Evidences
 
 - **Variant-specific preclinical drug profiling:** In *KCNH2*-N588K hiPSC-CMs, ivabradine, ajmaline, mexiletine, and vernakalant prolonged APD, while chloroquine blocked *KCNJ2*-D172N more potently than quinidine in SQTS3 models; in SQTS2 simulations, quinidine suppressed *KCNQ1*-V307L but not V141M, and 3 of 5 *KCNH2*-T618I patients had persistent PVCs/NSVT on quinidine despite QTc prolongation ([[sources/Gene-Pharmacological-EBioMed-2024|EBioMed 2024]], rating: low, small case series and preclinical models).
-- **Silencing-only gene therapy concept:** Unlike LQT2 [[concepts/SupRep-Therapy|SupRep]] (silencing plus replacement), SQTS1 gain-of-function theoretically needs allele-specific shRNA silencing alone, carrying a narrow window against iatrogenic LQT2 ([[sources/gene-therapy-arrhythmia-2025|Gene Therapy 2025]], rating: high).
+- **Silencing-only gene therapy concept:** Unlike LQT2 [[concepts/SupRep-Therapy|SupRep]] (silencing plus replacement), SQTS1 gain-of-function uses allele-specific shRNA silencing alone; in transgenic SQTS1 rabbits, *KCNH2*-`N588K` shRNA prolonged **QTc (283→333 ms)** and cut TdP inducibility (**5/7→1/8**), carrying a narrow safety window against iatrogenic LQT2 ([[sources/gene-therapy-arrhythmia-2025|Gene Therapy 2025]], rating: high).
 
 ## Knowledge Gaps
 
@@ -87,8 +87,7 @@ Source: [[sources/arrhythmia-genetics-mgenetik-2025|MedGenetik 2025]] and [[sour
 ### Related Topics
 - [[concepts/Channelopathies]] · [[concepts/Cardiogenetics]]
 - [[entities/Long-QT-Syndrome]] · [[entities/Early-Repolarization-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/Andersen-Tawil-Syndrome]]
-- [[entities/KCNH2]] · [[entities/KCNQ1]] · [[entities/SCN5A]]
-- [[concepts/Cardiac-Action-Potential]] · [[concepts/Cardiac-Repolarization]] · [[concepts/Electrical-Storm]] · [[concepts/Sudden-Cardiac-Death]]
+- [[entities/SCN5A]] · [[concepts/Cardiac-Action-Potential]] · [[concepts/Cardiac-Repolarization]] · [[concepts/Electrical-Storm]] · [[concepts/Sudden-Cardiac-Death]]
 - [[concepts/Genetic-Testing-in-Arrhythmias]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow]] · [[concepts/Polygenic-Risk-Score]] · [[concepts/SupRep-Therapy]]
 
 ### Sources

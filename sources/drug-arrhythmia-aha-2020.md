@@ -116,7 +116,7 @@ AHA Scientific Statements, atrial fibrillation, bradycardia, Brugada syndrome, t
 - [[entities/Brugada-Syndrome]] — drug-induced unmasking; sodium channel blocker drug list; 0.08%/year SCD risk
 - [[entities/Long-QT-Syndrome]] — ~30% of drug-induced TdP patients carry latent LQTS variants; repolarization reserve concept
 - [[entities/Atrial-Fibrillation]] — comprehensive drug-induced AF catalog
-- [[entities/KCNH2]] — IKr as the primary target of TdP-inducing drugs
+- [[entities/Long-QT-Syndrome|KCNH2]] — IKr as the primary target of TdP-inducing drugs
 
 ## Wiki Pages Updated
 - Created: `wiki/sources/drug-arrhythmia-aha-2020.md`

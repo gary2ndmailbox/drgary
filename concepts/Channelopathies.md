@@ -13,9 +13,9 @@ summary: "Inherited primary electrical diseases caused by abnormal cardiac ion-c
 
 Channelopathies are inherited primary electrical heart diseases where abnormal ion-channel function drives arrhythmia risk in a structurally normal heart. Direction of current effect (gain versus loss of function), rather than gene identity alone, dictates phenotype and therapy across six core syndromes accounting for over half of sudden cardiac death (SCD) under age 50 ([[sources/channelopathies-jaha-2025|Channelopathies JAHA 2025]], rating: high). Part of [[concepts/Cardiogenetics]].
 
-- **Repolarization syndromes:** [[entities/Long-QT-Syndrome|Long QT Syndrome]] ([[entities/KCNQ1]], [[entities/KCNH2]], [[entities/SCN5A]]), [[entities/Short-QT-Syndrome|Short QT Syndrome]], and [[concepts/Calmodulinopathy]] (de novo *CALM1/2/3*).
+- **Repolarization syndromes:** [[entities/Long-QT-Syndrome|Long QT Syndrome]] ([[entities/Long-QT-Syndrome|KCNQ1]], [[entities/Long-QT-Syndrome|KCNH2]], [[entities/SCN5A]]), [[entities/Short-QT-Syndrome|Short QT Syndrome]], and [[concepts/Calmodulinopathy]] (de novo *CALM1/2/3*).
 - **J-wave and depolarization syndromes:** [[entities/Brugada-Syndrome|Brugada Syndrome]] ([[entities/SCN5A]]) and [[entities/Early-Repolarization-Syndrome|Early Repolarization Syndrome]].
-- **Calcium-handling and overlap syndromes:** [[entities/CPVT|CPVT]] ([[entities/RYR2]], [[entities/CASQ2]]), [[entities/Andersen-Tawil-Syndrome|Andersen-Tawil Syndrome]], and [[entities/Idiopathic-Ventricular-Fibrillation|Idiopathic VF]].
+- **Calcium-handling and overlap syndromes:** [[entities/CPVT|CPVT]] ([[entities/RYR2]], [[entities/CPVT|CASQ2]]), [[entities/Andersen-Tawil-Syndrome|Andersen-Tawil Syndrome]], and [[entities/Idiopathic-Ventricular-Fibrillation|Idiopathic VF]].
 - **Diagnostic testing:** [[concepts/Pharmacological-Provocation-Testing|Pharmacological Provocation Testing]], [[concepts/Genetic-Testing-in-Arrhythmias|Genetic Testing in Arrhythmias]], and [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|Variant Interpretation and Cardiogenetic Workflow]].
 
 ## Summary of Guidelines and Expert Consensus
@@ -132,7 +132,7 @@ Sources: [[sources/channelopathies-jaha-2025|JAHA 2025]], [[sources/inherited-ar
 ### Related Topics
 - **Parent hub:** [[concepts/Cardiogenetics]]
 - **Syndromes:** [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/Early-Repolarization-Syndrome]] · [[entities/CPVT]] · [[entities/Andersen-Tawil-Syndrome]] · [[entities/Idiopathic-Ventricular-Fibrillation]]
-- **Flagship genes:** [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/SCN5A]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[concepts/Calmodulinopathy]]
+- **Flagship genes:** [[entities/Long-QT-Syndrome|KCNQ1]] · [[entities/Long-QT-Syndrome|KCNH2]] · [[entities/SCN5A]] · [[entities/RYR2]] · [[entities/CPVT|CASQ2]] · [[concepts/Calmodulinopathy]]
 - **Diagnostics and genetics:** [[concepts/Pharmacological-Provocation-Testing]] · [[concepts/Genetic-Testing-in-Arrhythmias]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Polygenic-Risk-Score]] · [[concepts/GWAS-Cardiac-Genetics]]
 - **Physiology and clinical overlap:** [[concepts/Cardiac-Action-Potential]] · [[concepts/Cardiac-Repolarization]] · [[concepts/Torsades-de-Pointes]] · [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[concepts/Sudden-Cardiac-Death]] · [[concepts/LQTS-Pregnancy-Management]] · [[concepts/Epigenetics-Cardiac-Arrhythmia]]
 - **Therapy:** [[concepts/Antiarrhythmic-Drugs]] · [[concepts/Left-Cardiac-Sympathetic-Denervation]] · [[entities/ICD]] · [[concepts/Sports-Cardiology-SDM]] · [[concepts/SupRep-Therapy]]

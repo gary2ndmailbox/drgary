@@ -99,7 +99,7 @@ Only 3 appropriate ICD shocks occurred in 2 patients during the trial; there wer
 - [[entities/Flecainide]]
 - [[entities/CPVT]]
 - [[entities/RYR2]]
-- [[entities/CASQ2]]
+- [[entities/CPVT|CASQ2]]
 - [[entities/ICD]]
 - Nadolol
 - Atenolol

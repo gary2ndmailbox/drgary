@@ -101,9 +101,9 @@ Arrhythmogenic cardiomyopathy; ARVC; ALVC; biventricular ACM; European Task Forc
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
 - [[entities/NDLVC]]
-- [[entities/DSP]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]]
 - [[entities/PKP2]]
-- [[entities/FLNC]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]]
 - [[entities/DCM]]
 
 ## Wiki Pages Updated

@@ -154,8 +154,8 @@ First-degree relatives of DCM index patient should be screened with ECG + echoca
 - [[entities/DCM]] — primary subject; Pinto criteria, LVRR data, gene table, exercise echo, sports criteria
 - [[entities/LMNA]] — accelerated disease, AV block, LVRR data, p38 MAPK trial, sports prohibition
 - [[entities/TTN]] — most common; higher LVRR rates; metabolic targeting
-- [[entities/PLN]] — R14del ICD threshold; DCM+ARVC overlap; low QRS
-- [[entities/FLNC]] — ICD Class IIa at LVEF <45%; high-intensity sports prohibition even gene+/phenotype−
+- [[entities/NDLVC|PLN]] — R14del ICD threshold; DCM+ARVC overlap; low QRS
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] — ICD Class IIa at LVEF <45%; high-intensity sports prohibition even gene+/phenotype−
 - [[entities/SCN5A]] — pR222Q GOF → Na-channel blocker response
 
 ## Wiki Pages Updated

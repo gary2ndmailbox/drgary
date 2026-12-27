@@ -2,8 +2,8 @@
 dg-publish: true
 title: "Long QT Syndrome"
 tags: [channelopathies, inherited-arrhythmias, sudden-cardiac-death, LQTS, beta-blockers, left-cardiac-sympathetic-denervation, precision-medicine]
-last_updated: 2026-12-26
-aliases: ["LQTS", "Long QT", "Congenital Long QT Syndrome", "LQTS Genetics and Pathophysiology", "LQTS Management", "Precision Medicine in LQTS"]
+last_updated: 2026-12-27
+aliases: ["LQTS", "Long QT", "Congenital Long QT Syndrome", "LQTS Genetics and Pathophysiology", "LQTS Management", "Precision Medicine in LQTS", "KCNQ1", "Kv7.1", "IKs Channel", "LQT1 Gene", "KCNH2", "hERG", "Kv11.1", "LQT2 Gene"]
 summary: "Most prevalent cardiac channelopathy (~1:2,000–2,534 live births), driven primarily by KCNQ1, KCNH2, and SCN5A variants that delay ventricular repolarization and predispose to torsades de pointes, syncope, and sudden cardiac death."
 ---
 
@@ -40,8 +40,8 @@ Autosomal dominant inheritance predominates; Jervell and Lange-Nielsen syndrome 
 
 | Subtype / Gene | Current / Mechanism | Share of Genotype+ LQTS | ClinGen Validity | Key Clinical & Electrophysiologic Signature |
 | --- | --- | --- | --- | --- |
-| LQT1 ([[entities/KCNQ1\|*KCNQ1*]]) | I<sub>Ks</sub> loss-of-function | 30–50% (40–55% consensus; ~50% prospective) | Definitive | Broad-based T-wave; exercise/swimming triggers; JLNS when biallelic (35% SCD risk by 40 y) |
-| LQT2 ([[entities/KCNH2\|*KCNH2*]]) | I<sub>Kr</sub> loss-of-function | 25–40% (30–45% consensus) | Definitive | Low-amplitude bifid/notched T-wave; auditory/emotion/postpartum triggers; pore variants highest risk |
+| LQT1 (*KCNQ1*, 11p15.5) | I<sub>Ks</sub> loss-of-function (GOF → SQTS2, EOAF) | 30–50% (40–55% consensus; ~50% prospective) | Definitive (LQTS/JLNS); Strong (SQTS) | Broad-based T-wave; exercise/swimming triggers; JLNS when biallelic (35% SCD risk by 40 y) |
+| LQT2 (*KCNH2*/hERG, 7q35–q36) | I<sub>Kr</sub> loss-of-function (GOF → SQTS1, rare BrS/ERS `p.V392I`) | 25–40% (30–45% consensus) | Definitive (LQTS & SQTS) | Low-amplitude bifid/notched T-wave; auditory/emotion/postpartum triggers; pore/S6 variants highest risk |
 | LQT3 ([[entities/SCN5A\|*SCN5A*]]) | I<sub>NaLate</sub> gain-of-function | 5–10% | Definitive (broad *SCN5A* rhythm disorder) | Long ST segment, late-peaked T-wave; rest/sleep triggers; more lethal first event; post-pubertal onset |
 | *CALM1/2/3* | Impaired Ca²⁺-dependent inactivation of Ca<sub>v</sub>1.2 (I<sub>Ca,L</sub> ↑) | <1% | Definitive | 93% de novo (7% germline mosaicism, n=74); QTc ~600 ms; 78% LAE; 58% perinatal presentation |
 | LQT8 (*CACNA1C*) | I<sub>Ca,L</sub> gain-of-function | <1% | Definitive (TS) / Moderate (LQTS) | Timothy syndrome: severe QT, syndactyly, autism, immunodeficiency |
@@ -114,7 +114,18 @@ The **1-2-3 LQTS Risk Calculator** estimates pre-therapy risk before ICD decisio
 | Nadolol vs no beta-blocker (mean 0.9 mg/kg/d) | 0.38 (0.15–0.93) | 0.03 | Propranolol HR 0.74 (P=0.47); selective BBs HR 0.79 (P=0.56) |
 | Non-nadolol (propranolol/metoprolol) vs nadolol (≥50% target dose) | 2.77 (1.11–6.94) | 0.03 | Pooled non-nadolol vs none in Central Illustration: HR 0.76 |
 
-*Variant-level hierarchy:* Annual severe event rates to age 40 are LQT1 0.2–0.5% (peak ages 1–19 y), LQT2 0.3–0.7% (peak 30–39 y), and LQT3 0.3–1.1% (peak 15–19 y). Transmembrane pore > other transmembrane > N/C terminus, and dominant-negative > haploinsufficiency: *KCNQ1*-A341V confers 80% event risk by age 40 versus 30% for other LQT1 variants, whereas *KCNQ1*-Y111C is low risk (0.05%/yr over 25 y); in LQT3, ΔKPQ and *SCN5A*-G1631D exceed E1784K and D1790G ([[sources/lqts-jaccep-2022|LQTS JACCEP 2022]]; [[sources/Rhythm-Rhythm-Asia-Europace-2022|EHRA/HRS/APHRS/LAHRS 2022]]).
+*Variant-level hierarchy, founders, and modifiers:* Annual severe event rates to age 40 are LQT1 0.2–0.5% (peak ages 1–19 y), LQT2 0.3–0.7% (peak 30–39 y), and LQT3 0.3–1.1% (peak 15–19 y). Transmembrane pore > other transmembrane > N/C terminus, and dominant-negative > haploinsufficiency; in LQT3, ΔKPQ and *SCN5A*-G1631D exceed E1784K and D1790G ([[sources/lqts-jaccep-2022|LQTS JACCEP 2022]]; [[sources/Rhythm-Rhythm-Asia-Europace-2022|EHRA/HRS/APHRS/LAHRS 2022]]). Both *KCNQ1* and *KCNH2* exhibit bidirectional genetics (opposite GOF phenotypes cause [[entities/Short-QT-Syndrome|SQTS2/SQTS1]] and, for *KCNQ1*, **6% [n=8/1,293] of early-onset AF <66 y**, e.g., `S140G`, median onset 43 y; [[sources/eoaf-jama-2021|EOAF JAMA 2021]], high), and *KCNQ1* is among 7 ACMG SF v3.0 CV genes showing death-certificate disease signal in Iceland WGS (n=57,933) despite neutral group survival ([[sources/genotype-lifespan-nejm-2023|Iceland WGS NEJM 2023]], high).
+
+| Gene / Modifier | Cohort / Origin | Clinical Impact |
+| --- | --- | --- |
+| *KCNQ1*-`A341V` | South African founder (~500 members, ~200 carriers; n=438 Crotti) | **80% cardiac-event risk by age 40** vs 30% in non-A341V LQT1 |
+| *KCNQ1*-`Y111C` | Swedish founder (n=80 Winbo) | Low risk: **0.05%/year SAE** over 25 years |
+| *AKAP9* (yotiao) / *ADRA2C*-Del322-325 / *ADRB1*-R389 | South African A341V modifiers | Longer QTc and higher HR / event-risk trend via cAMP/PKA I<sub>Ks</sub> regulation |
+| *KCNQ1*-rs2074238 (intronic T allele) | 112 discordant pairs; validated in 336 LQT1 | **Protective modifier:** shorter QTc and lower arrhythmic risk (nominal QTc effect only in LQT2) |
+| *KCNQ1* 3'-UTR variants (in trans with WT) | WT:mutant mRNA ratio modifier | Failed replication in 3 founder populations |
+| *KCNH2*-`K897T` (p.Lys897Thr) | Trans w/ `A1116V`; Finnish *KCNQ1*-`G589D`; post-AMI | Converts latent LQT2 to arrest, prolongs exercise QTc in LQT1, elevates post-AMI VA (paradoxically shorter population QTc) |
+
+Sources: [[sources/modifier-genes-scd-ehj-2018|Modifier Genes EHJ 2018]] (high) and [[sources/lqts-jaccep-2022|LQTS JACCEP 2022]].
 
 ### Stepwise Management, LCSD, and Precision Medicine
 
@@ -141,7 +152,7 @@ Universal care combines CredibleMeds drug avoidance, rapid correction of hypokal
 
 - **Pregnancy and postpartum:** Pregnancy is relatively protective, but the first **9 months postpartum** carry **2.7× cardiac-event** and **4.1× life-threatening-event risk**, concentrated in **LQT2 (16% vs <1% LQT1)**. Continue beta-blockers (Class I) for ≥40 weeks postpartum (events drop **3.7% to 0.8%**); avoid atenolol (class D, IUGR) and amiodarone. Fetal death is 24.4% (affected mother) vs 3.4% (affected father). Oxytocin warrants electrolyte optimization and 1–2 h ECG checks (stop if QTc >500 ms or +60 ms); LQTS does not require intrapartum telemetry, and neonatal ECG is unreliable before week 2 unless QTc >500 ms ([[sources/lqts-pregnancy-medicina-2022|Medicina 2022]]; [[sources/inherited-arrhythmias-nrdp-2020|NRDP 2020]]). See [[concepts/LQTS-Pregnancy-Management|LQTS Pregnancy Management]].
 - **Competitive sports:** The 2025 AHA/ACC statement replaces rigid 2015 exclusions with shared decision-making ([[sources/competitive-sports-aha-2025|AHA/ACC 2025 Sports]], rating: very high; [[sources/competitive-athletes-channelopathies-aha-2015|AHA/ACC 2015 Sports]], rating: high): concealed LQTS (QTc <460 ms; n=494, 0 deaths, 0.3 events/100 PY) and phenotypic LQTS on therapy with AED/emergency plan (0 deaths, 1.16 events/100 athlete-years) are reasonable; LQT1 swimming may be considered with CPR-trained supervision, pool over open water, and ≥3 months event-free. Never implant an ICD solely for sports (~5%/yr inappropriate shocks, ~4%/yr complications). See [[concepts/Sports-Cardiology-SDM|Sports Cardiology SDM]].
-- **Gene therapy and emerging small molecules:** [[concepts/SupRep-Therapy|SupRep]] AAV9 suppression-replacement constructs normalize APD/QTc in LQT1 and LQT2 rabbit models (QTc 470 to 414 ms) and span *CALM1/2/3* mutation-agnostically; dual-AAV9 ABE8e-SpRY base editing corrects *SCN5A*-M1875T in mice (54% editing, 66% late I<sub>Na</sub> drop); and lumacaftor (CFTR potentiator for *KCNH2* trafficking) is in Phase II (NCT04581408) ([[sources/gene-therapy-arrhythmia-2025|Gene Therapy 2025]], rating: high; [[sources/lqts-nejm-2025|NEJM 2025]]). Ranolazine lacks sufficient clinical evidence.
+- **Gene therapy and emerging small molecules:** [[concepts/SupRep-Therapy|SupRep]] AAV9 suppression-replacement constructs normalize QTi/APD90, restore beta-adrenergic QT shortening, and reduce dispersion in **LQT1** rabbits (mutation-agnostic against hundreds of rare alleles) and **LQT2** rabbits (**QTc 470→414 ms, APD90 519→424 ms**, suppressing EADs/TdP), and span *CALM1/2/3* mutation-agnostically; adenoviral *KCNH2*-`G628S` cut porcine AF (RR 0.44) but faded by ~21 days; dual-AAV9 ABE8e-SpRY base editing corrects *SCN5A*-M1875T in mice (54% editing, 66% late I<sub>Na</sub> drop); and **lumacaftor** (ER-trafficking pharmacological chaperone rescuing misfolded K<sub>v</sub>11.1 in hiPSC-CMs) is in Phase II (`NCT04581408`) ([[sources/gene-therapy-arrhythmia-2025|Gene Therapy 2025]], rating: high; [[sources/lqts-nejm-2025|NEJM 2025]]). Ranolazine lacks sufficient clinical evidence.
 
 ## Knowledge Gaps
 
@@ -157,7 +168,7 @@ Universal care combines CredibleMeds drug avoidance, rapid correction of hypokal
 ### Related Topics
 - **Channelopathy hub:** [[concepts/Channelopathies]] · [[concepts/Cardiogenetics]]
 - **Phenotype and overlap:** [[entities/Short-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/CPVT]] · [[entities/Andersen-Tawil-Syndrome]]
-- **Genes and biology:** [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/SCN5A]] · [[concepts/Calmodulinopathy]] · [[concepts/Modifier-Genes]] · [[concepts/Polygenic-Risk-Score]] · [[concepts/GWAS-Cardiac-Genetics]] · [[concepts/Epigenetics-Cardiac-Arrhythmia]]
+- **Genes and biology:** [[entities/SCN5A]] · [[concepts/Calmodulinopathy]] · [[concepts/Early-Onset-Atrial-Fibrillation]] · [[concepts/Incidental-and-Secondary-Cardiovascular-Variants]] · [[concepts/Modifier-Genes]] · [[concepts/Polygenic-Risk-Score]] · [[concepts/GWAS-Cardiac-Genetics]] · [[concepts/Epigenetics-Cardiac-Arrhythmia]]
 - **Electrophysiology:** [[concepts/Cardiac-Action-Potential]] · [[concepts/Cardiac-Repolarization]] · [[concepts/Torsades-de-Pointes]] · [[concepts/Electrical-Remodeling]] · [[concepts/Circadian-Rhythm-Cardiac-Electrophysiology]]
 - **Diagnostics and genetics:** [[concepts/Drug-Induced-Arrhythmia]] · [[concepts/Pharmacological-Provocation-Testing]] · [[concepts/Genetic-Testing-in-Arrhythmias]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow]]
 - **Therapy and translational:** [[concepts/Beta-Blockers]] · [[concepts/Antiarrhythmic-Drugs]] · [[concepts/Left-Cardiac-Sympathetic-Denervation]] · [[entities/ICD]] · [[concepts/LQTS-Pregnancy-Management]] · [[concepts/Sports-Cardiology-SDM]] · [[concepts/SupRep-Therapy]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/iPSC-Derived-Cardiomyocytes]]
@@ -189,3 +200,5 @@ Universal care combines CredibleMeds drug avoidance, rapid correction of hypokal
 - [[sources/membrane-potential-physrev-2021]]
 - [[sources/modifier-genes-scd-ehj-2018]]
 - [[sources/repolarisation-jaccep-2023]]
+- [[sources/eoaf-jama-2021]]
+- [[sources/genotype-lifespan-nejm-2023]]

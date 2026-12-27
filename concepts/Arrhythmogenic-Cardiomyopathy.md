@@ -68,12 +68,12 @@ Per ClinGen expert curation ([[sources/clingen-summary-2026-05-09]], rating: hig
 | Gene | Class / Mechanism | Hallmark Phenotype and Clinical Profile |
 | --- | --- | --- |
 | [[entities/PKP2]] | Desmosomal (definitive) | Most common ARVC gene (truncating predominate; 1% to 2% large deletions); strongest exercise risk |
-| [[entities/DSP]] | Desmosomal (definitive) | ARVC and ALVC; Carvajal syndrome (recessive); subepicardial/mid-wall LGE precedes LV dysfunction; myocarditis-like hot phases; low limb-lead voltage |
+| [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]] | Desmosomal (definitive) | ARVC and ALVC; Carvajal syndrome (recessive); subepicardial/mid-wall LGE precedes LV dysfunction; myocarditis-like hot phases; low limb-lead voltage |
 | [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes\|DSG2]] / [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes\|DSC2]] | Desmosomal (definitive) | Less common ARVC/ACM; rarely recessive |
 | [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes\|JUP]] | Desmosomal (rare) | Naxos disease (recessive cardiocutaneous syndrome) |
-| [[entities/FLNC]] | Cytoskeletal | Ring-like subepicardial/mid-myocardial LV LGE and VA; minor repolarization changes only (ECG insensitive) |
+| [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] | Cytoskeletal | Ring-like subepicardial/mid-myocardial LV LGE and VA; minor repolarization changes only (ECG insensitive) |
 | [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes\|DES]] | Intermediate filament (moderate) | Non-desmosomal ALVC/myopathy overlap; minor repolarization changes only |
-| [[entities/PLN]] | Calcium handling (moderate) | Inferolateral LGE, VA, generalized low limb-lead voltage (e.g., p.Arg14del) |
+| [[entities/NDLVC|PLN]] | Calcium handling (moderate) | Inferolateral LGE, VA, generalized low limb-lead voltage (e.g., p.Arg14del) |
 | [[entities/LMNA]] / [[entities/SCN5A]] / *RBM20* | Nuclear / Na+ channel / splicing | *LMNA*: AV block, AF, VA; *SCN5A*: conduction disease, VA; *RBM20*: LV-dominant arrhythmic phenotype |
 
 Additional phenotypic modifiers across ALVC genes include conduction disease, skeletal myopathy, lipodystrophy, and low-voltage ECG ([[sources/acm-hrs-2019]]).
@@ -137,7 +137,7 @@ Suspect ARVC in exercise-induced palpitations or syncope, cardiac arrest survivo
 
 ### Related Topics
 - **Phenotypes and hubs:** [[entities/NDLVC]] · [[entities/Cardiomyopathy]] · [[concepts/Late-Gadolinium-Enhancement]] · [[concepts/Pharmacological-Provocation-Testing]]
-- **Genetics and screening:** [[entities/PKP2]] · [[entities/DSP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSG2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSC2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|JUP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|TMEM43]] · [[entities/FLNC]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]] · [[entities/PLN]] · [[entities/LMNA]] · [[entities/SCN5A]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Cascade-Family-Screening]]
+- **Genetics and screening:** [[entities/PKP2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSG2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSC2]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|JUP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|TMEM43]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]] · [[entities/NDLVC|PLN]] · [[entities/LMNA]] · [[entities/SCN5A]] · [[concepts/Variant-Interpretation-and-Cardiogenetic-Workflow|ClinGen Gene Disease Validity]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]] · [[concepts/Cascade-Family-Screening]]
 - **Arrhythmia and outcomes:** [[concepts/Sudden-Cardiac-Death]] · [[concepts/Electrical-Storm]] · [[concepts/Circadian-Rhythm-Cardiac-Electrophysiology]] · [[concepts/Early-Onset-Atrial-Fibrillation]]
 - **Therapy and lifestyle:** [[concepts/Exercise-Restriction-in-ARVC]] · [[concepts/Sports-Cardiology-SDM]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Gene-Silencing-Therapy]] · [[concepts/SupRep-Therapy]]
 

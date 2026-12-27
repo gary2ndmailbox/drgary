@@ -64,7 +64,7 @@ Over 350 variants exist; >60% are truncating (nonsense, indels, splice) degraded
 ## Related Topics & Sources
 
 ### Related Topics
-- [[concepts/Cardiogenetics]] · [[entities/HCM]] · [[entities/DCM]] · [[entities/MYH7]] · [[entities/RYR2]]
+- [[concepts/Cardiogenetics]] · [[entities/HCM]] · [[entities/DCM]] · [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] · [[entities/RYR2]]
 - [[concepts/HCM-Mechanism]] · [[concepts/HCM-Risk-SCD]] · [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms]] · [[concepts/Incidental-and-Secondary-Cardiovascular-Variants]]
 - [[concepts/Cascade-Family-Screening]] · [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]] · [[concepts/Atrial-Cardiomyopathy]] · [[concepts/Catheter-Ablation-AF]] · [[concepts/AAV-Gene-Delivery]]
 

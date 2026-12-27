@@ -40,7 +40,7 @@ Sources: [[sources/Biobank-AF-JAMA-2024|UK Biobank JAMA 2024]] (high), [[sources
 ### Molecular Mechanism, Isoform Switching, and PTMs
 
 - **Triple *TTNtv* pathomechanism (Fomin 2021):** (1) haploinsufficiency (fewer sarcomeres), (2) stable **truncated poison-peptide aggregates** (up to 50% of pool; correlates with younger transplant), and (3) ubiquitin-proteasome (MuRF1) failure with compensatory autophagy (CRISPR correction in hiPSC-CMs restores contractility) ([[sources/TTN-CVResearch-2022|TTN CVRes 2022]]). Shifts metabolism from fatty acids to glycolysis via mTORC1 with less hypertrophy than *LMNA*/*MYH7* ([[sources/HF-Precision-Medicine-AHA-2019|AHA 2019]], high; [[sources/DCM-Lancet-2023|DCM Lancet 2023]], very high).
-- **Isoforms & *RBM20*:** Healthy LV maintains ~30:70 **N2BA** (3.2–3.8 MDa, compliant) to **N2B** (3 MDa, stiff) plus Novex-3 and Cronos; [[entities/RBM20|*RBM20*]] promotes stiff N2B (mutations produce oversized compliant N2BA and blunted Frank-Starling length-dependent activation).
+- **Isoforms & *RBM20*:** Healthy LV maintains ~30:70 **N2BA** (3.2–3.8 MDa, compliant) to **N2B** (3 MDa, stiff) plus Novex-3 and Cronos; [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|*RBM20*]] promotes stiff N2B (mutations produce oversized compliant N2BA and blunted Frank-Starling length-dependent activation).
 - **Beat-to-beat PTM tuning:** N2Bus phosphorylation (PKA/PKG/ERK2/CaMKIIδ) **lowers** stiffness whereas PEVK phosphorylation (PKCα/CaMKIIδ) **raises** it; UnDOx Ig-cysteine S-glutathionylation lowers vs disulfide bonding raises stiffness; SIRT1 loss raises HFpEF acetylation stiffness (yet cGMP-PKG trials **RELAX, VITALITY, SOCRATES** were neutral).
 
 ### Clinical Course and Management
@@ -60,7 +60,7 @@ Sources: [[sources/Biobank-AF-JAMA-2024|UK Biobank JAMA 2024]] (high), [[sources
 ## Related Topics & Sources
 
 ### Related Topics
-- [[concepts/Cardiogenetics]] · [[entities/DCM]] · [[entities/NDLVC]] · [[entities/Heart-Failure]] · [[entities/RBM20]] · [[entities/Peripartum-Cardiomyopathy]]
+- [[concepts/Cardiogenetics]] · [[entities/DCM]] · [[entities/NDLVC]] · [[entities/Heart-Failure]] · [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|RBM20]] · [[entities/Peripartum-Cardiomyopathy]]
 - [[entities/Atrial-Fibrillation]] · [[concepts/Early-Onset-Atrial-Fibrillation]] · [[concepts/Genetic-Testing-in-AF]] · [[concepts/Genetic-Testing-in-Cardiomyopathy]]
 - [[concepts/Arrhythmogenic-Cardiomyopathy]] · [[concepts/VA-Risk-Stratification-DCM]] · [[concepts/Cascade-Family-Screening]] · [[concepts/Pregnancy-in-Genetic-Cardiomyopathy]]
 

@@ -109,7 +109,7 @@ Cardiomyopathy · dilated · embolism · genes · prognosis
 
 ## Key Entities Mentioned
 
-[[entities/DCM]] · [[entities/TTN]] · [[entities/MYH7]] · [[entities/MYBPC3]] · [[entities/LMNA]] · [[entities/FLNC]] · [[entities/DSP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]] · [[entities/SCN5A]] · [[entities/PLN]]
+[[entities/DCM]] · [[entities/TTN]] · [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] · [[entities/MYBPC3]] · [[entities/LMNA]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DSP]] · [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|DES]] · [[entities/SCN5A]] · [[entities/NDLVC|PLN]]
 
 Named but unlinked: *BAG3* · *RBM20* · *TNNC1* · *TNNT2* · fractal dimension · Petersen criteria · MESA
 
@@ -119,9 +119,9 @@ Named but unlinked: *BAG3* · *RBM20* · *TNNC1* · *TNNT2* · fractal dimension
 - [[entities/DCM|LV Hypertrabeculation]] — created
 - [[entities/DCM]] — hypertrabeculation as a prognostic null
 - [[entities/TTN]] — 38% prevalence in *TTN*-DCM
-- [[entities/MYH7]] — 71% prevalence, the highest of any gene
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] — 71% prevalence, the highest of any gene
 - [[entities/LMNA]] — 5% prevalence, lowest of any gene
-- [[entities/FLNC]] — 7% prevalence
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] — 7% prevalence
 - [[concepts/VA-Risk-Stratification-DCM]] — genotype beats trabeculation
 - [[concepts/Late-Gadolinium-Enhancement]] — LGE HR 3.1 for MVA in genotyped DCM
 - [[wiki/wikiindex]] · [[wiki/sourceindex]]

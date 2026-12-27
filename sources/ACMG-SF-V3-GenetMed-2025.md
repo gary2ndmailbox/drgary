@@ -80,7 +80,7 @@ PLN is the sole newly nominated cardiovascular gene added in ACMG SF v3.3, refle
 
 ## Key Entities Mentioned
 
-- [[entities/PLN]]
+- [[entities/NDLVC|PLN]]
 - [[entities/DCM]]
 - [[entities/HCM]]
 - [[entities/Heart-Failure]]

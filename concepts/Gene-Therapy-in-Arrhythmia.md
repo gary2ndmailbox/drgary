@@ -36,7 +36,7 @@ Standard AAV capacity (~4.5–4.7 kb) accommodates small replacement targets (*P
 | ***PKP2*-ARVC** | *PKP2* (~40%) | AAV replacement | **3 Phase I trials** | `NCT05885412` (AAVrh74), `NCT06228924` (AAV9), `NCT06109181` (AAVrh10); 2.0–6.0×10¹³ vg/kg |
 | **CPVT1** | *RYR2* (~70%) | Pathway AAV (*CASQ2*) / silencing | **Phase Ib** | `NCT07148089` (AAV8-*CASQ2*, adults then ages 7–17, day-180 EST score) |
 | ***PLN*-CM** | *PLN* p.R14del | SC siRNA (non-viral) | **Phase I** | `NCT07241104` (PULSE); sole re-dosable non-viral arrhythmia program |
-| **CPVT2** | *CASQ2* (~5%) | Replacement | Preclinical | AAV9-*CASQ2* protects ≥12 mo; >33% transduction abolishes arrhythmia |
+| **CPVT2** | *CASQ2* (~5%) | Replacement | Preclinical | AAV9-*CASQ2* protects ≥12 mo; >33% transduction abolishes VT (dimerization-null rescued; polymerization poison-peptides untested) |
 | **LQT1 / LQT2** | *KCNQ1*, *KCNH2* | [[concepts/SupRep-Therapy\|SupRep]] | Preclinical (rabbit/hiPSC) | Single construct covers 4 LQT1 variants; ~30% knockdown normalizes QT |
 | **LQT3** | *SCN5A* | Dual-AAV base editing | Preclinical | ABE8e-SpRY (54% editing; 20% prevents VT without normalizing QT) |
 | **SQT1** | *KCNH2* (GOF) | Silencing / SupRep | Preclinical (rabbit) | 60% mutant silencing recovers QTc and dispersion |
@@ -71,7 +71,7 @@ Absorbing prior Biological Pacemaker content, somatic reprogramming seeks autono
 
 ### Related Topics
 - [[concepts/Cardiogenetics]] · [[concepts/AAV-Gene-Delivery]] · [[concepts/Gene-Silencing-Therapy]] · [[concepts/SupRep-Therapy]] · [[concepts/Cardiac-Gene-Editing]]
-- [[entities/CPVT]] · [[entities/PKP2]] · [[entities/PLN]] · [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/SCN5A]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[concepts/Calmodulinopathy]]
+- [[entities/CPVT]] · [[entities/PKP2]] · [[entities/NDLVC]] · [[entities/Long-QT-Syndrome]] · [[entities/Short-QT-Syndrome]] · [[entities/Brugada-Syndrome]] · [[entities/SCN5A]] · [[entities/RYR2]] · [[concepts/Calmodulinopathy]]
 - [[concepts/Danon-Disease]] · [[concepts/Pompe-Disease]] · [[entities/ICD]] · [[concepts/Left-Cardiac-Sympathetic-Denervation]] · [[concepts/Permanent-Pacing-Indications]] · [[concepts/Arrhythmogenic-Cardiomyopathy]]
 
 ### Sources

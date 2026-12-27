@@ -55,7 +55,7 @@ SCD in one parent elevates offspring SCD risk **2.6×**, and in both parents **9
 
 ### Related Topics
 - [[concepts/Cardiogenetics]] · [[concepts/Polygenic-Risk-Score]] · [[concepts/GWAS-Cardiac-Genetics]] · [[concepts/Epigenetics-Cardiac-Arrhythmia]]
-- [[entities/Long-QT-Syndrome]] · [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/SCN5A]] · [[concepts/iPSC-Derived-Cardiomyocytes]] · [[concepts/Sudden-Cardiac-Death]]
+- [[entities/Long-QT-Syndrome]] · [[entities/Long-QT-Syndrome|KCNQ1]] · [[entities/Long-QT-Syndrome|KCNH2]] · [[entities/SCN5A]] · [[concepts/iPSC-Derived-Cardiomyocytes]] · [[concepts/Sudden-Cardiac-Death]]
 
 ### Sources
 - [[sources/modifier-genes-scd-ehj-2018]]

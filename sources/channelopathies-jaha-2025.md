@@ -105,9 +105,9 @@ cardiac electrophysiology, channelopathies, heart rhythm disorders, inherited ar
 - [[entities/Idiopathic-Ventricular-Fibrillation]] — exclusionary diagnosis; DPP6 biomarker
 - [[entities/SCN5A]] — key gene for BrS (loss-of-function), LQT3 (gain-of-function), IVF, ERS; most causative single gene for BrS
 - [[entities/RYR2]] — predominant CPVT gene (CPVT1, 60–70%); ryanodine receptor 2; gain-of-function → excess SR Ca²⁺ release → delayed afterdepolarizations
-- [[entities/CASQ2]] — second most common CPVT gene (2–5%); loss-of-function; autosomal recessive; regulates Ca²⁺ buffering and RYR2; target of active AAV gene therapy
-- [[entities/KCNQ1]] — LQT1 gene (loss-of-function, 30–35%); slow delayed rectifier IKs; also gain-of-function → SQTS2; homozygous → Jervell and Lange-Nielsen syndrome
-- [[entities/KCNH2]] — LQT2 gene (loss-of-function, 25–30%); IKr rapid delayed rectifier; pore-region variants carry highest event risk; gain-of-function → SQTS1
+- [[entities/CPVT|CASQ2]] — second most common CPVT gene (2–5%); loss-of-function; autosomal recessive; regulates Ca²⁺ buffering and RYR2; target of active AAV gene therapy
+- [[entities/Long-QT-Syndrome|KCNQ1]] — LQT1 gene (loss-of-function, 30–35%); slow delayed rectifier IKs; also gain-of-function → SQTS2; homozygous → Jervell and Lange-Nielsen syndrome
+- [[entities/Long-QT-Syndrome|KCNH2]] — LQT2 gene (loss-of-function, 25–30%); IKr rapid delayed rectifier; pore-region variants carry highest event risk; gain-of-function → SQTS1
 - [[entities/Andersen-Tawil-Syndrome|KCNJ2]] — LQT7 (Andersen-Tawil syndrome, loss-of-function); also SQTS3 and minor CPVT gene; encodes Kir2.1 inward rectifier
 - `CACNA1C` — LQT8 (Timothy syndrome, gain-of-function); loss-of-function in BrS (6.6%), ERS (4.1%), SQTS4; encodes Cav1.2 L-type calcium channel α-subunit
 - `CALM1` — LQT14 and CPVT; gain-of-function → abnormal calcium signalling; autosomal sporadic/dominant. See [[concepts/Calmodulinopathy]]

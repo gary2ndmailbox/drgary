@@ -141,7 +141,7 @@ Long QT syndrome; short QT syndrome; catecholaminergic polymorphic ventricular t
 - [[entities/Andersen-Tawil-Syndrome]]
 - [[entities/Early-Repolarization-Syndrome]]
 - [[entities/Idiopathic-Ventricular-Fibrillation]]
-- [[entities/KCNQ1]] · [[entities/KCNH2]] · [[entities/SCN5A]] · [[entities/Andersen-Tawil-Syndrome|KCNJ2]] · [[entities/RYR2]] · [[entities/CASQ2]] · [[entities/PKP2]]
+- [[entities/Long-QT-Syndrome|KCNQ1]] · [[entities/Long-QT-Syndrome|KCNH2]] · [[entities/SCN5A]] · [[entities/Andersen-Tawil-Syndrome|KCNJ2]] · [[entities/RYR2]] · [[entities/CPVT|CASQ2]] · [[entities/PKP2]]
 - [[entities/ICD]]
 - [[entities/Flecainide]]
 - [[entities/Amiodarone]]

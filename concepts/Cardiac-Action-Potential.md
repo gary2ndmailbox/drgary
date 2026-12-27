@@ -127,8 +127,8 @@ Sex hormones modulate repolarizing currents: estradiol decreases *I*Kr and incre
 - [[entities/Heart-Failure]]: AP prolongation with ↑*I*NaLate, ↑NCX, ↑*I*f, and ↓K⁺ currents
 - [[entities/HCM]]: pre-structural *I*NaLate upregulation and electromechanical dysfunction
 - [[entities/SCN5A]]: bidirectional Nav1.5 gene driving LQT3 and Brugada syndrome
-- [[entities/KCNQ1]]: *I*Ks pore subunit driving LQT1 and SQT2
-- [[entities/KCNH2]]: *I*Kr/hERG subunit driving LQT2, SQT1, and drug-induced TdP
+- [[entities/Long-QT-Syndrome|KCNQ1]]: *I*Ks pore subunit driving LQT1 and SQT2
+- [[entities/Long-QT-Syndrome|KCNH2]]: *I*Kr/hERG subunit driving LQT2, SQT1, and drug-induced TdP
 
 ### Sources
 

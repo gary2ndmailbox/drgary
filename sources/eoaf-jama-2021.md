@@ -90,11 +90,11 @@ Atrial fibrillation, early-onset, rare variants, whole genome sequencing, cardio
 
 ## Key Entities Mentioned
 - [[entities/TTN]] — most common gene harboring P/LP variants (27%)
-- [[entities/MYH7]] — second most common (13%); HCM-associated
+- [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH7]] — second most common (13%); HCM-associated
 - [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|MYH6]] — third (7%); α-myosin, atrium-predominant
 - [[entities/LMNA]] — 6% of P/LP variants; arrhythmogenic DCM with early AF
-- [[entities/KCNQ1]] — 6% of P/LP variants; LQT1 gene
-- [[entities/FLNC]] — common VUS gene; AC/DCM overlap
+- [[entities/Long-QT-Syndrome|KCNQ1]] — 6% of P/LP variants; LQT1 gene
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|FLNC]] — common VUS gene; AC/DCM overlap
 - [[entities/RYR2]] — common VUS gene; CPVT gene
 - [[entities/Atrial-Fibrillation]] — primary clinical phenotype
 - [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]] — genetic overlap syndrome (2.9%)

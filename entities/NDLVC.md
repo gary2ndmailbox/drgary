@@ -2,9 +2,9 @@
 dg-publish: true
 title: "Non-Dilated Left Ventricular Cardiomyopathy (NDLVC)"
 tags: [cardiomyopathy, sudden-cardiac-death, genetics, multimodality-imaging]
-last_updated: 2026-12-25
-aliases: ["Non-Dilated Left Ventricular Cardiomyopathy", "NDLVC", "Hypokinetic Non-Dilated Cardiomyopathy"]
-summary: "ESC 2023 cardiomyopathy phenotype defined by non-ischemic LV scar or fatty replacement or isolated global LV hypokinesia without dilation; CMR-guided diagnosis, DSP, FLNC, PLN, LMNA, RBM20, and SCN5A genetics, ICD thresholds, and ALVC nomenclature divergence."
+last_updated: 2026-12-27
+aliases: ["Non-Dilated Left Ventricular Cardiomyopathy", "NDLVC", "Hypokinetic Non-Dilated Cardiomyopathy", "PLN", "Phospholamban", "PLN p.Arg14del", "PLN R14del"]
+summary: "ESC 2023 cardiomyopathy phenotype defined by non-ischemic LV scar or fatty replacement or isolated global LV hypokinesia without dilation; CMR-guided diagnosis, DSP, FLNC, PLN p.Arg14del (ACMG SF v3.3, PULSE siRNA), LMNA, RBM20, and SCN5A genetics, ICD thresholds, and ALVC nomenclature divergence."
 ---
 
 # Non-Dilated Left Ventricular Cardiomyopathy (NDLVC)
@@ -45,9 +45,24 @@ Ambulatory ECG monitoring is critical because arrhythmias and conduction delay c
 
 ### Genetic Architecture and Overlap
 
-ESC 2023 recommends genetic testing in all NDLVC patients and precautionary long-term evaluation of first-degree relatives because penetrance is age-dependent ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Core implicated genes include *DSP*, truncating *FLNC*, *DES*, *LMNA*, *PLN*, and *RBM20*, with substantial overlap across [[entities/DCM]], [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]], and [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]. *DSP* variants cause a distinctive phenotype featuring prominent LV fibrosis and recurrent myocarditis-like inflammatory episodes.
+ESC 2023 recommends genetic testing in all NDLVC patients and precautionary long-term evaluation of first-degree relatives because penetrance is age-dependent ([[sources/esc-cmp-2023|ESC 2023 CMP]]). Core implicated genes include *DSP*, truncating *FLNC*, *DES*, *LMNA*, *PLN*, and *RBM20*, with substantial overlap across [[entities/DCM]], [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]], and [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]. *DSP* variants cause a distinctive phenotype featuring prominent LV fibrosis, recurrent myocarditis-like "hot phases" (classified by AHA 2026 as fibrotic-dominant in stable remodeling rather than active sarcoidosis), and gene-specific **Carrick 2024 risk scoring** (see [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|Desmosomal and Cytoskeletal Cardiomyopathy Genes]]).
 
 Within the broader [[sources/acm-hrs-2019|HRS 2019 ACM]] core panel, *SCN5A* variants account for roughly 2% of ACM and cause arrhythmogenic DCM or hypertrabeculation phenotypes; Nav1.5 co-precipitates with PKP2 and N-cadherin, linking primary desmosomal defects to secondary sodium-current impairment.
+
+### *PLN* p.Arg14del Cardiomyopathy (ACMG SF v3.3 & PULSE Trial)
+
+*PLN* encodes phospholamban, a sarcoplasmic reticulum (SR) membrane regulator of SERCA2a Ca²⁺ cycling ([[sources/acm-hrs-2019|HRS 2019 ACM]], very high). The Dutch founder deletion **p.Arg14del (`R14del`)** causes 10–15% of Dutch DCM/ARVC (~1% US ARVC; also reported in Spain, Germany, Greece, Canada, and Norway) and was **newly added to ACMG SF v3.3 (2025)** (evaluate carriers aged ≥25 y; 403-carrier SMR 1.7, 95% CI 1.4–2.0) ([[sources/ACMG-SF-V3-GenetMed-2025|ACMG SF v3.3 2025]], high).
+
+- **Phenotype, predictors & ICD:** Mixed malignant VA + end-stage HF/transplant phenotype with ECG microvoltages, precordial TWI, and ring-like/subepicardial LGE. Independent predictors in Dutch cohort (n=403) are **LVEF <45%** and **NSVT/sustained VT** ([[sources/genetics-dcm-ccreports-2018|CCReports 2018]], medium); HRS 2019 recommends ICD for LVEF <45% or NSVT (**COR IIa, LOE B-NR**), and ESC 2023 endorses **`plnriskcalculator.shinyapps.io`** (Verstraelen 2021; usable in G+/P− carriers).
+- **Exercise departure (Muller 2025):** Unlike *PKP2*/*TMEM43*, **exercise and male sex do NOT drive penetrance, VA, or HF** in *PLN* p.R14del — mild-to-moderate activity may not require restriction in carriers without VA risk factors ([[sources/ACM-Genotype-Mx-JCE-2024|ACM Genotype Mx JCE 2024]], high).
+- **Active RNA-silencing & preclinical therapies ([[sources/gene-therapy-arrhythmia-cjca-2026|Gene Therapy CJC 2026]], high):** Emerging data favor toxic SR/ER aggregate polarity (clearing clusters) over simple SERCA2a activation:
+
+| Strategy | Model / Trial | Key Outcome |
+| --- | --- | --- |
+| **SC siRNA (PULSE, `NCT07241104`)** | **Human Phase I** (LVEF ≤45%, 3 SAD + 3 MAD) | First non-viral re-dosable arrhythmia gene-therapy trial (EMB *PLN* mRNA endpoint) |
+| Palmitate-ASO | Homozygous p.R14del mice (3 wk) | **50% PLN drop tripled median survival (7.5 → 24+ wk)**; restored low voltage |
+| CRISPR mutant KO | Heterozygous p.R14del mice | 15–20% allele drop; improved function & fewer arrhythmias |
+| DWORF overexpression | Homozygous p.R14del mice | Survival 7–8 → 17–20 wk by reducing **SR/ER protein clusters** |
 
 ### Heart Failure Management, SCD Risk Stratification, and ICD Thresholds
 
@@ -69,6 +84,7 @@ Gene-specific calculators support individualized counseling for *LMNA* (https://
 - **Non-interchangeable nomenclature without prognostic comparison:** The same patient can be labeled NDLVC under ESC 2023 or ALVC under HRS 2019, Padua 2020, or European TF 2024 criteria, and no study has directly compared prognostic performance across these frameworks ([[sources/esc-cmp-2023|ESC 2023 CMP]]; [[sources/acm-european-tf-criteria-rcm-2024|European TF 2024]]).
 - **Observational evidence for preserved-EF ICD implantation:** Arrhythmic risk in *PLN* and *DSP* frequently exceeds what LVEF predicts even when LVEF is >50%, yet genotype-guided primary-prevention ICD recommendations at LVEF >35% rely largely on observational cohorts ([[sources/esc-cmp-2023|ESC 2023 CMP]]).
 - **Unresolved internal ESC thresholds:** Differences between the ESC 2022 VA/SCD LVEF <50% multi-factor rule and the ESC 2023 LVEF >35% high-risk genotype rule create ambiguity for borderline patients ([[sources/VA-SCD-ESC-2022|ESC 2022 VA/SCD]]; [[sources/esc-cmp-2023|ESC 2023 CMP]]).
+- ***PLN* p.R14del mechanistic & generalizability gaps:** Whether p.R14del acts chiefly via SERCA2a misfolding/toxic SR/ER aggregates remains under study (DWORF rescue favors silencing over SERCA2a activation); `plnriskcalculator` generalizability to non-Dutch/non-`R14del` alleles is unvalidated; and the mild-activity vs acute exercise-arrhythmia paradox persists.
 
 ## Related Topics & Sources
 
@@ -76,8 +92,8 @@ Gene-specific calculators support individualized counseling for *LMNA* (https://
 - [[entities/Cardiomyopathy|Cardiomyopathy]] (master phenotypic hub)
 - [[concepts/Arrhythmogenic-Cardiomyopathy|Arrhythmogenic Cardiomyopathy]] (competing ACM/ALVC taxonomy)
 - [[entities/DCM]], [[concepts/Arrhythmogenic-Cardiomyopathy|ARVC]], [[concepts/Arrhythmogenic-Cardiomyopathy|ALVC]]
-- [[entities/DSP]], [[entities/FLNC]], [[entities/PLN]], [[entities/LMNA]], [[entities/RBM20]], [[entities/SCN5A]]
-- [[concepts/Late-Gadolinium-Enhancement]], [[concepts/Sudden-Cardiac-Death]], [[concepts/Cascade-Family-Screening]]
+- [[concepts/Desmosomal-and-Cytoskeletal-Cardiomyopathy-Genes|Desmosomal & Cytoskeletal Genes]] (*DSP*, *FLNC*), [[entities/LMNA]], [[concepts/Sarcomere-Biology-and-Cardiomyopathy-Mechanisms|Sarcomere Biology]] (*RBM20*), [[entities/SCN5A]]
+- [[concepts/Late-Gadolinium-Enhancement]], [[concepts/Sudden-Cardiac-Death]], [[concepts/Cascade-Family-Screening]], [[concepts/Gene-Silencing-Therapy]], [[concepts/Incidental-and-Secondary-Cardiovascular-Variants]]
 
 ### Sources
 - [[sources/VA-SCD-ESC-2022]]
@@ -85,3 +101,8 @@ Gene-specific calculators support individualized counseling for *LMNA* (https://
 - [[sources/acm-hrs-2019]]
 - [[sources/acm-padua-criteria-ijc-2020]]
 - [[sources/esc-cmp-2023]]
+- [[sources/ACMG-SF-V3-GenetMed-2025]]
+- [[sources/ACM-Genotype-Mx-JCE-2024]]
+- [[sources/genetics-dcm-ccreports-2018]]
+- [[sources/gene-therapy-arrhythmia-cjca-2026]]
+- [[sources/VA-DCM-Sammani-2020]]
